@@ -6,8 +6,9 @@
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <title>Still Open — find calls for your paper</title>
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=59e72b817d">
+<link rel="stylesheet" href="style.css?v=117eba0c25">
 <meta name="description" content="A hub for academic calls across disciplines — collected automatically, updated daily">
 
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
@@ -175,13 +176,15 @@
     <p>The database is updated automatically, about once a day.</p>
 
     <p>"Find calls for my paper" compares your title, abstract or keywords with each call's
-    title, sections and themes, disciplines, organizer and announcement text (a word in the
-    title counts three times, in a section or discipline twice) and ranks the calls by similarity
-    (BM25 on word stems, so "polarisation" also finds "polarized"). It runs entirely in your
-    browser: your text is never sent anywhere.</p>
+    title, sections and themes, key topics, disciplines, organizer and announcement text (a word
+    in the title counts three times, in a section, key topic or discipline twice) and ranks the
+    calls by similarity (BM25 on word stems, so "polarisation" also finds "polarized"). Key
+    topics are short English phrases a language model writes for each call, including English
+    versions of the topics of calls in other languages; they are used only for matching. It runs
+    entirely in your browser: your text is never sent anywhere.</p>
 
     <p>Sources (the list keeps growing): <span id="src-list"><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (international conferences)</a>, <a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (interdisciplinary)</a>, <a href="https://www.hsozkult.de/" target="_blank" rel="noopener">H-Soz-Kult</a>, <a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Calls)</a>, <a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Conferences)</a>, <a href="https://www.mpsanet.org/" target="_blank" rel="noopener">MPSA</a>, <a href="https://ispp.org/" target="_blank" rel="noopener">ISPP</a>, <a href="https://eisa-net.org/" target="_blank" rel="noopener">EISA</a>, <a href="https://councilforeuropeanstudies.org/" target="_blank" rel="noopener">Council for European Studies</a>, <a href="https://www.ipsa.org/na/call-for-papers-event/all" target="_blank" rel="noopener">IPSA (Call for Proposals)</a>, <a href="https://www.ipsa.org/na/news/all" target="_blank" rel="noopener">IPSA (News)</a>, <a href="https://www.ipsa.org/na/event/all" target="_blank" rel="noopener">IPSA (Events)</a>, <a href="https://philevents.org/conferenceCfps?max=60" target="_blank" rel="noopener">PhilEvents (CFPs)</a>, <a href="https://networks.h-net.org/h-announce" target="_blank" rel="noopener">H-Net (H-Announce)</a></span></p>
-  <p id="about-generated" class="muted">77 conferences in the database. Data updated 30 November 2026, 02:52 UTC.</p>
+  <p id="about-generated" class="muted">85 conferences in the database. Data updated 30 November 2026, 02:52 UTC.</p>
   </div>
 </details>
 
@@ -254,6 +257,7 @@
            autocomplete="off">
     <span id="counter" class="counter"></span>
   </div>
+  <div class="viewbar" id="viewbar" hidden></div>
   <noscript><p class="muted">Without JavaScript only the list below works
   (conferences open for submissions). For filters and search, open the file
   in a browser — e.g. "Share → Open in Safari/Chrome".</p></noscript>
@@ -277,7 +281,7 @@
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=6955ecb14e"></script>
+<script src="data.js?v=0a803548e8"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -368,10 +372,10 @@ const FEEDBACK = ["conferences.hub.com+feedback", "gmail.com"];
 // адрес карточки: опубликованный сайт (так и из standalone.html, и из локальной
 // копии получается ссылка, которую можно отправить), иначе — текущая страница
 function cardURL(c) {
+  // у каждого призыва своя страница (call-<id>): мессенджер показывает по ссылке
+  // название, дедлайн и место; без адреса сайта — якорь на этой странице
   const site = DATA.site_url ? (DATA.site_url.endsWith("/") ? DATA.site_url : DATA.site_url + "/") : "";
-  const base = site ? site + (PAGE === "archive" ? "archive.html" : "")
-                    : location.href.split("#")[0];
-  return `${base}#c-${c.id}`;
+  return site ? `${site}call-${c.id}` : `${location.href.split("#")[0]}#c-${c.id}`;
 }
 function reportLink(c) {
   const a = el("a", "report", "Report a problem with this card");
@@ -544,6 +548,153 @@ function copyLink(ev, a, c) {
     done(fallbackCopy(url));
 }
 
+// --- ★ сохранённые, «новое с прошлого визита», поиск в адресе страницы. Всё хранится
+// в этом браузере (localStorage), без аккаунтов. Нет хранилища (частный режим и т.п.) —
+// сайт работает как раньше, просто ничего не помнит.
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const CALL_ID = /^[0-9a-f]{12}$/;
+const SAVED = new Set([].concat(store.get("saved-calls", []) || []).filter(x => CALL_ID.test(x)));
+const saveStars = () => store.set("saved-calls", [...SAVED]);
+// saved — только сохранённые; fresh — только новые; shared — список из ссылки ?calls=
+const VIEW = {saved: false, fresh: false, shared: null};
+// прошлый визит (день): первый заход за день запоминает предыдущий день визита,
+// повторные заходы в тот же день видят ту же отметку «New»; на Current
+const PREV_VISIT = (() => {
+  if (PAGE !== "main") return null;
+  const last = store.get("last-visit", null);
+  let prev = null;
+  if (typeof last === "string" && last < todayISO) { prev = last; store.set("prev-visit", last); }
+  else if (last === todayISO) { const p = store.get("prev-visit", null); prev = typeof p === "string" ? p : null; }
+  store.set("last-visit", todayISO);
+  return prev;
+})();
+const isNew = c => !!(PREV_VISIT && c.first_seen && c.first_seen > PREV_VISIT);
+
+function starButton(c) {
+  const b = el("button", "star");
+  b.type = "button";
+  const sync = () => {
+    const on = SAVED.has(c.id), t = on ? "Remove from saved calls" : "Save this call";
+    b.textContent = on ? "★" : "☆";
+    b.setAttribute("aria-pressed", String(on));
+    b.title = t; b.setAttribute("aria-label", t);
+  };
+  sync();
+  b.addEventListener("click", () => {
+    if (SAVED.has(c.id)) SAVED.delete(c.id); else SAVED.add(c.id);
+    saveStars(); sync();
+    if (VIEW.saved) apply(); else updateViewBar();  // в «Saved» снятая звезда убирает карточку
+  });
+  return b;
+}
+
+function copyText(text, btn, label) {
+  const done = ok => {
+    btn.textContent = ok ? "Link copied" : "Copy the link from the address bar";
+    clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = label; }, 2000);
+  };
+  if (navigator.clipboard && window.isSecureContext)
+    navigator.clipboard.writeText(text).then(() => done(true), () => done(fallbackCopy(text)));
+  else done(fallbackCopy(text));
+}
+function pageBase() {
+  const site = DATA.site_url ? DATA.site_url.replace(/\/?$/, "/") : "";
+  return site ? site + (PAGE === "archive" ? "archive" : "") : location.href.split(/[?#]/)[0];
+}
+
+// строка над списком: ★ Saved, New, ссылка на поиск или на список; список из чужой ссылки
+function updateViewBar() {
+  const bar = document.getElementById("viewbar");
+  if (!bar || PAGE === "match") return;
+  bar.replaceChildren();
+  const btn = (label, cls) => { const b = el("button", "pill" + (cls ? " " + cls : ""), label); b.type = "button"; bar.appendChild(b); return b; };
+  if (VIEW.shared) {
+    const n = ALL.filter(c => VIEW.shared.has(c.id)).length;
+    bar.appendChild(el("span", "vb-note",
+      n ? `A list of ${n} ${n === 1 ? "call" : "calls"} someone shared with you.`
+        : "The calls in this shared link are no longer on this page."));
+    if (n) btn("★ Save them all").addEventListener("click", () => {
+      ALL.forEach(c => { if (VIEW.shared.has(c.id)) SAVED.add(c.id); });
+      saveStars(); VIEW.shared = null; VIEW.saved = true; apply();
+    });
+    btn("Show all calls").addEventListener("click", () => { VIEW.shared = null; apply(); });
+  } else {
+    const nSaved = ALL.filter(c => SAVED.has(c.id)).length;
+    if (nSaved || VIEW.saved) {
+      const b = btn(`★ Saved (${nSaved})`, "vb-toggle");
+      b.setAttribute("aria-pressed", String(VIEW.saved));
+      b.title = VIEW.saved ? "Show all calls" : "Show only the calls you saved with ☆";
+      b.addEventListener("click", () => { VIEW.saved = !VIEW.saved; apply(); });
+    }
+    if (PREV_VISIT) {
+      const nNew = ALL.filter(c => status(c) === "open" && isNew(c)).length;
+      if (nNew || VIEW.fresh) {
+        const b = btn(`New since your last visit (${nNew})`, "vb-toggle");
+        b.setAttribute("aria-pressed", String(VIEW.fresh));
+        b.addEventListener("click", () => { VIEW.fresh = !VIEW.fresh; apply(); });
+      }
+    }
+    if (VIEW.saved && nSaved) {
+      const label = "🔗 Copy a link to these calls";
+      const b = btn(label);
+      b.title = "Open the link on another device or send it to a colleague";
+      b.addEventListener("click", () => copyText(
+        pageBase() + "?calls=" + ALL.filter(c => SAVED.has(c.id)).map(c => c.id).join(","), b, label));
+    } else if (location.search) {
+      const label = "🔗 Copy a link to this search";
+      const b = btn(label);
+      b.addEventListener("click", () => copyText(location.href.split("#")[0], b, label));
+    }
+  }
+  bar.hidden = !bar.childNodes.length;
+}
+
+// поиск и фильтры — в адресе страницы (?q=…&disc=…): ссылку можно сохранить или переслать
+const URL_LISTS = ["fmt", "disc", "region", "more"];
+function writeURL() {
+  if (PAGE === "match") return;  // текст доклада в адрес не пишем
+  const p = new URLSearchParams();
+  const q = document.getElementById("q").value.trim();
+  if (q) p.set("q", q);
+  if (PAGE === "main" && checked("open")[0] === "no") p.set("open", "no");
+  for (const k of URL_LISTS) for (const v of checked(k)) p.append(k, v);
+  if (dlRange) p.set("deadline", dlRange.join(".."));
+  if (evRange) p.set("dates", evRange.join(".."));
+  if (VIEW.shared) p.set("calls", [...VIEW.shared].join(","));
+  const qs = p.toString();
+  const url = location.pathname + (qs ? "?" + qs : "") + location.hash;
+  if (url !== location.pathname + location.search + location.hash) {
+    try { history.replaceState(null, "", url); } catch (e) {}
+  }
+}
+function readURL() {
+  if (PAGE === "match") return;
+  const p = new URLSearchParams(location.search);
+  if (p.has("q")) document.getElementById("q").value = p.get("q");
+  if (PAGE === "main" && p.get("open") === "no") {
+    const r = document.querySelector('input[name="open"][value="no"]');
+    if (r) r.checked = true;
+  }
+  for (const k of URL_LISTS) {
+    const want = new Set(p.getAll(k));
+    if (want.size) document.querySelectorAll(`.sidebar input[name="${k}"]`)
+      .forEach(i => { if (want.has(i.value)) i.checked = true; });
+  }
+  const range = (key, id) => {
+    const m = /^(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})$/.exec(p.get(key) || "");
+    const sl = document.getElementById(id);
+    // set() вызывает событие update, оно и выставляет dlRange / evRange
+    if (m && sl && sl.noUiSlider) sl.noUiSlider.set([Date.parse(m[1]), Date.parse(m[2])]);
+  };
+  range("deadline", "dl-slider");
+  range("dates", "ev-slider");
+  const ids = (p.get("calls") || "").split(",").filter(x => CALL_ID.test(x));
+  if (ids.length) VIEW.shared = new Set(ids);
+}
+
 function render(items, help) {
   const list = document.getElementById("list");
   list.replaceChildren();
@@ -568,11 +719,16 @@ function render(items, help) {
     const body = el("div", "body");
     const h2 = el("h2", null, c.title);
     const perma = el("a", "permalink", "🔗");
-    perma.href = "#c-" + c.id;
+    perma.href = cardURL(c);
     perma.title = "Copy a link to this call";
     perma.setAttribute("aria-label", "Copy a link to this call");
     perma.addEventListener("click", ev => copyLink(ev, perma, c));
-    h2.append(" ", perma);
+    h2.append(" ", perma, starButton(c));
+    if (PAGE === "main" && isNew(c) && status(c) === "open") {
+      const nm = el("span", "newmark", "New");
+      nm.title = "Added since your last visit";
+      h2.prepend(nm, " ");
+    }
     body.appendChild(h2);
     body.appendChild(el("p", "ww", whenWhere(c)));
     const fx = cardFacts(c);
@@ -932,7 +1088,7 @@ const MATCH = (() => {
     return out;
   }
 
-  const W = {title: 3, sec: 2, disc: 2, org: 1, text: 1};
+  const W = {title: 3, sec: 2, kw: 2, disc: 2, org: 1, text: 1};
   const PREFIX = 7;        // общее начало основ, по которому формы считаются одним словом
   const FAMILY = 0.6;      // совпадение по «родственной» форме весит меньше точного
   const PHRASE = 0.5;      // бонус за словосочетание запроса, найденное подряд
@@ -952,6 +1108,9 @@ const MATCH = (() => {
       add(card.title || "", W.title);
       // каждая секция отдельно: словосочетания не склеиваются через границу секций
       for (const sct of card.sections || []) add(sct, W.sec);
+      // ключевые темы на английском (sections.py): немецкий призыв находится по английскому
+      // запросу, призыв про refugees — по слову migration; каждая тема отдельно
+      for (const kw of card.keywords || []) add(kw, W.kw);
       add((card.disciplines || []).join(" "), W.disc);
       add(card.organizer || "", W.org);
       add(card.text || "", W.text);
@@ -1281,6 +1440,11 @@ const CAL = (() => {
       "SUMMARY:" + esc("Deadline: " + c.title), "DESCRIPTION:" + esc(details(c))];
     const l = bestLink(c);
     if (l) lines.push("URL:" + l);
+    // напоминания за 7, 3 и 1 день, в 9 утра: событие «на весь день» начинается в 00:00
+    // дня дедлайна, поэтому «за 7 дней в 9:00» — это 6 дней 15 часов до начала
+    for (const [trig, when] of [["-P6DT15H", "in 7 days"], ["-P2DT15H", "in 3 days"], ["-PT15H", "tomorrow"]])
+      lines.push("BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:" + trig,
+                 "DESCRIPTION:" + esc(`Deadline ${when}: ${c.title}`), "END:VALARM");
     lines.push("END:VEVENT", "END:VCALENDAR");
     return lines.map(fold).join("\r\n") + "\r\n";
   }
@@ -1305,7 +1469,7 @@ const CAL = (() => {
     menu.appendChild(sum);
     const p = el("p", "calchoices");
     const a = el("a", null, "Apple Calendar / Outlook");
-    a.title = "Download an .ics file with the deadline";
+    a.title = "Download an .ics file with the deadline and reminders 7, 3 and 1 day before";
     a.href = "#";
     a.addEventListener("click", ev => { ev.preventDefault(); download(c); menu.open = false; });
     p.appendChild(a);
@@ -1319,6 +1483,8 @@ const CAL = (() => {
     g.addEventListener("click", () => { menu.open = false; });
     p.appendChild(g);
     menu.appendChild(p);
+    menu.appendChild(el("p", "calnote", "The file for Apple Calendar and Outlook reminds you 7, 3 " +
+                        "and 1 day before the deadline. Google Calendar uses your usual reminder."));
     return menu;
   }
   // календари дедлайнов по областям — кнопка над списком
@@ -1368,7 +1534,9 @@ function apply() {
 
   // предикаты фильтров по отдельности — нужны и для выдачи, и для счётчиков
   // (в архиве прошедшие все — статус-фильтр не действует)
-  const passStatus = c => PAGE === "archive" || wantOpen === (status(c) === "open");
+  // в «Saved» и в присланном списке статус не важен: видно и закрытые
+  const passStatus = c => PAGE === "archive" || VIEW.saved || !!VIEW.shared ||
+    wantOpen === (status(c) === "open");
   // токены короче 3 букв (предлоги «по», «на») не делаем обязательными
   const qTokens = normText(needle).split(" ").filter(t => t.length >= 3);
   // подбор под доклад (MATCH) действует как ещё один поиск: остаются только подобранные
@@ -1388,8 +1556,12 @@ function apply() {
     (c.event_start && c.event_start >= evRange[0] && c.event_start <= evRange[1]);
   const passRegion = c => !regSel.length || regSel.includes(c.region);
   const passMore = c => moreSel.every(k => MORE[k].test(c));
+  // вид: только сохранённые ★, только новые, только присланный список
+  const passView = c => (!VIEW.saved || SAVED.has(c.id)) && (!VIEW.fresh || isNew(c)) &&
+    (!VIEW.shared || VIEW.shared.has(c.id));
+  const VIEWALL = ALL.filter(passView);
 
-  const passing = ALL.filter(c =>
+  const passing = VIEWALL.filter(c =>
     passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) &&
     passDl(c) && passEv(c) && passRegion(c) && passMore(c));
 
@@ -1399,12 +1571,12 @@ function apply() {
 
   // счётчики «(N)»: сколько карточек даст пункт с учётом ВСЕХ остальных
   // фильтров (кроме собственной группы — иначе невыбранные пункты обнулялись бы)
-  const baseNoFmt = ALL.filter(c =>
+  const baseNoFmt = VIEWALL.filter(c =>
     passStatus(c) && passSearch(c) && passDisc(c) && passDl(c) && passEv(c) &&
     passRegion(c) && passMore(c));
   for (const [v, span] of Object.entries(countSpans.fmt))
     span.textContent = `(${MATCH.count(baseNoFmt.filter(c => c.format === v))})`;
-  const baseNoDisc = ALL.filter(c =>
+  const baseNoDisc = VIEWALL.filter(c =>
     passStatus(c) && passSearch(c) && passFmt(c) && passDl(c) && passEv(c) &&
     passRegion(c) && passMore(c));
   for (const [v, span] of Object.entries(countSpans.disc))
@@ -1413,13 +1585,13 @@ function apply() {
   for (const gr of discGroups)
     gr.cnt.textContent =
       `(${MATCH.count(baseNoDisc.filter(c => (c.disciplines || []).some(d => gr.fields.includes(d))))})`;
-  const baseNoRegion = ALL.filter(c =>
+  const baseNoRegion = VIEWALL.filter(c =>
     passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) && passDl(c) && passEv(c) &&
     passMore(c));
   for (const [v, span] of Object.entries(countSpans.region))
     span.textContent = `(${MATCH.count(baseNoRegion.filter(c => c.region === v))})`;
   // «More» действует через И: счётчик пункта — с ним самим и прочими отмеченными
-  const baseNoMore = ALL.filter(c =>
+  const baseNoMore = VIEWALL.filter(c =>
     passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) && passDl(c) && passEv(c) &&
     passRegion(c));
   for (const [v, span] of Object.entries(countSpans.more))
@@ -1428,7 +1600,7 @@ function apply() {
 
   if (PAGE === "match" && !MATCH.active) {
     // вкладка Match до первого запроса: карточек не показываем, только приглашение
-    const n = ALL.filter(c => passStatus(c)).length;
+    const n = VIEWALL.filter(c => passStatus(c)).length;
     document.getElementById("counter").textContent = `${n} ${n === 1 ? "call" : "calls"} to match against`;
     MATCH.hint([]);
     render([], {text: "Paste the title, abstract or keywords of your paper above and press " +
@@ -1437,18 +1609,27 @@ function apply() {
   }
   document.getElementById("counter").textContent = MATCH.active
     ? `${items.length} ${items.length === 1 ? "call matches" : "calls match"} your paper (of ${ALL.length})`
-    : `showing ${items.length} of ${ALL.length}`;
+    : `showing ${items.length} of ${VIEWALL.length}` +
+      (VIEW.shared ? " shared calls" : VIEW.saved ? " saved calls" : VIEW.fresh ? " new calls" : "");
   MATCH.hint(items);
+  writeURL(); updateViewBar();
+  if (!items.length && (VIEW.saved || VIEW.fresh || VIEW.shared) && !MATCH.active) {
+    render(items, {text: VIEW.saved && !VIEWALL.length
+      ? "You have no saved calls yet. Click ☆ next to a call’s title to save it."
+      : "None of these calls matches the search and filters.", button: "Show all calls",
+      action: () => { VIEW.saved = VIEW.fresh = false; VIEW.shared = null; apply(); }});
+    return;
+  }
   render(items, items.length || MATCH.active ? null : emptyHelp({
     needle, wantOpen,
     // все совпадения строки поиска, без статуса и прочих фильтров
-    all: ALL.filter(c => passSearch(c)),
+    all: VIEWALL.filter(c => passSearch(c)),
     // те же фильтры, но другой статус приёма заявок
-    otherStatus: PAGE === "archive" ? [] : ALL.filter(c =>
+    otherStatus: PAGE === "archive" ? [] : VIEWALL.filter(c =>
       !passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) && passDl(c) && passEv(c) &&
       passRegion(c) && passMore(c)),
     // тот же статус, без остальных фильтров
-    sameStatus: ALL.filter(c => passStatus(c) && passSearch(c)),
+    sameStatus: VIEWALL.filter(c => passStatus(c) && passSearch(c)),
   }));
 }
 
@@ -1504,6 +1685,7 @@ document.getElementById("reset").addEventListener("click", () => {
     if (el && el.noUiSlider) el.noUiSlider.reset();
   }
   dlRange = null; evRange = null;
+  VIEW.saved = VIEW.fresh = false; VIEW.shared = null;
   MATCH.reset();  // сбросить и подбор под доклад
   apply();
 });
@@ -1605,6 +1787,7 @@ if (window.matchMedia && matchMedia("(max-width: 760px)").matches) {
   if (f) f.open = false;
 }
 initSliders();
+readURL();
 apply();
 focusHash();
 </script>

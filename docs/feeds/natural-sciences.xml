@@ -5,13 +5,20 @@
 <link>https://stillopen.org/index.html</link>
 <description>New open academic calls (Natural sciences) — A hub for academic calls across disciplines — collected automatically, updated daily</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 19:41:41 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 22:03:55 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/natural-sciences.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>North American Summer School in Logic, Language, and Information (NASSLLI)</title>
-<link>https://openreview.net/group?id=NASSLLI/2027/Summer_School</link>
+<title>North American Summer School in Logic, Language, and Information</title>
+<link>https://salogan.github.io/nasslli2027/</link>
 <guid isPermaLink="false">still-open-d05c00a93a5a</guid>
-<description>Submission deadline: 18 December 2026 · Event: 21–25 June 2027 · City: Manhattan · Format: In person · Disciplines: Mathematics; Computer and information sciences; Languages and literature; Philosophy, ethics and religion · Organizer: Department of Philosophy, Kansas State University</description>
+<description>Submission deadline: 18 December 2026 · Event: 21–25 June 2027 · City: Manhattan · Format: In person · Disciplines: Computer and information sciences; Other social sciences; Philosophy, ethics and religion · Organizer: Department of Philosophy, Kansas State University</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>6th Workshop on AI &amp; Epistemology</title>
+<link>https://icr.uni.lu/workshop.html</link>
+<guid isPermaLink="false">still-open-5dc0ef6df8e8</guid>
+<description>Submission deadline: 30 December 2026 · Event: 4–5 March 2027 · City: Bochum · Format: In person · Disciplines: Computer and information sciences; Philosophy, ethics and religion · Organizer: Aleks Knoks, Leonard Dung, Albert Newen</description>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>

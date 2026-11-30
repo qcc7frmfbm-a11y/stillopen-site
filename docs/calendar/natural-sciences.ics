@@ -7,16 +7,28 @@ X-WR-CALNAME:Still Open — deadlines: Natural sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-d05c00a93a5a@still-open
-DTSTAMP:20261130T194141Z
+DTSTAMP:20261130T220355Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
- formation (NASSLLI)
+ formation
 DESCRIPTION:Submission deadline: North American Summer School in Logic\, La
- nguage\, and Information (NASSLLI)\nEvent: 21–25 June 2027\nCity: Manhat
- tan\nFormat: In person\nhttps://openreview.net/group?id=NASSLLI/2027/Summe
- r_School\nAlways check the details on the organizer's website.
+ nguage\, and Information\nEvent: 21–25 June 2027\nCity: Manhattan\nForma
+ t: In person\nhttps://salogan.github.io/nasslli2027/\nAlways check the det
+ ails on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://openreview.net/group?id=NASSLLI/2027/Summer_School
+URL:https://salogan.github.io/nasslli2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-5dc0ef6df8e8@still-open
+DTSTAMP:20261130T220355Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: 6th Workshop on AI & Epistemology
+DESCRIPTION:Submission deadline: 6th Workshop on AI & Epistemology\nEvent: 
+ 4–5 March 2027\nCity: Bochum\nFormat: In person\nhttps://icr.uni.lu/work
+ shop.html\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://icr.uni.lu/workshop.html
 END:VEVENT
 END:VCALENDAR

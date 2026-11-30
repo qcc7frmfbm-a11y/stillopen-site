@@ -6,21 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:Still Open — deadlines: Engineering and technology
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-UID:deadline-70cbf6c716fc@still-open
-DTSTAMP:20261130T194141Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Destination Management and Mobility Justice for Sustainab
- le Human and More-than-human Futures: Approaching Florence (and Destinatio
- ns Beyond) in Motion
-DESCRIPTION:Submission deadline: Destination Management and Mobility Justic
- e for Sustainable Human and More-than-human Futures: Approaching Florence 
- (and Destinations Beyond) in Motion\nEvent: 11–12 March 2027\nCity: Flor
- ence\nFormat: In person\nhttps://www.gonzaga.edu/gonzaga-in-florence/publi
- c-events/conferences/dstm-2027-conference\nAlways check the details on the
-  organizer's website.
+UID:deadline-2112f58a1f30@still-open
+DTSTAMP:20261130T220355Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Knowledge and Innovation in the Context of Global Transfo
+ rmations: Canadian International Conference CIMEGS-IC 2027
+DESCRIPTION:Submission deadline: Knowledge and Innovation in the Context of
+  Global Transformations: Canadian International Conference CIMEGS-IC 2027\
+ nEvent: 21–23 March 2027\nCity: Hammamet\nFormat: Hybrid\nhttps://events
+ .cimeg.ca/cimegs-ic2027/\nAlways check the details on the organizer's webs
+ ite.
 TRANSP:TRANSPARENT
-URL:https://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/d
- stm-2027-conference
+URL:https://events.cimeg.ca/cimegs-ic2027/
 END:VEVENT
 END:VCALENDAR

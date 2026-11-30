@@ -6,7 +6,8 @@
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <title>Still Open — statistics</title>
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=59e72b817d">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=117eba0c25">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="stats">
@@ -85,7 +86,7 @@
 <main class="stats">
   <div class="about" style="padding: 12px 16px;">
     <p><b>Dataset:</b> <a href="dataset.csv" download>dataset.csv</a> —
-    77 conferences, updated 30 November 2026, 02:52 UTC. Format: CSV (UTF-8), one row per conference;
+    85 conferences, updated 30 November 2026, 02:52 UTC. Format: CSV (UTF-8), one row per conference;
     multi-valued fields (disciplines, sources) are separated by ";".
     Columns: id, title, organizer, disciplines, event_start, event_end,
     submission_deadline, location, format, status, in_site (whether it is shown
@@ -94,7 +95,8 @@
     country, region, fee_min and fee_max (registration fee: lowest and highest rate;
     0 = free; empty = not stated), fee_currency, travel_support (1 / 0 / empty = not
     stated), audience (open, graduate, early_career, undergraduate), submission_types,
-    languages, sections (panels, streams or themes named in the call).</p>
+    languages, sections (panels, streams or themes named in the call), keywords (short
+    English key topics written by a language model; used only for matching).</p>
   </div>
 
   <section class="tiles" id="viz-tiles" aria-label="Key numbers"></section>
@@ -118,7 +120,7 @@
     </p>
   </div>
 </footer>
-<script src="data.js?v=6955ecb14e"></script>
+<script src="data.js?v=0a803548e8"></script>
 <script>
 (() => {
 "use strict";
