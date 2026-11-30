@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stillopen.org/sitemap.xml

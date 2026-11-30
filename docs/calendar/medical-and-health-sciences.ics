@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Still Open — deadlines: Medical and health sciences
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:deadline-2112f58a1f30@still-open
+DTSTAMP:20261130T194141Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Knowledge and Innovation in the Context of Global Transfo
+ rmations: Canadian International Conference CIMEGS-IC 2027
+DESCRIPTION:Submission deadline: Knowledge and Innovation in the Context of
+  Global Transformations: Canadian International Conference CIMEGS-IC 2027\
+ nEvent: 21–23 March 2027\nCity: Hammamet\nFormat: Hybrid\nhttps://events
+ .cimeg.ca/cimegs-ic2027/submit.php\nAlways check the details on the organi
+ zer's website.
+TRANSP:TRANSPARENT
+URL:https://events.cimeg.ca/cimegs-ic2027/submit.php
+END:VEVENT
+END:VCALENDAR

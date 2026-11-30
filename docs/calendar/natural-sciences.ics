@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Still Open — deadlines: Natural sciences
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:deadline-d05c00a93a5a@still-open
+DTSTAMP:20261130T194141Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
+ formation (NASSLLI)
+DESCRIPTION:Submission deadline: North American Summer School in Logic\, La
+ nguage\, and Information (NASSLLI)\nEvent: 21–25 June 2027\nCity: Manhat
+ tan\nFormat: In person\nhttps://openreview.net/group?id=NASSLLI/2027/Summe
+ r_School\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://openreview.net/group?id=NASSLLI/2027/Summer_School
+END:VEVENT
+END:VCALENDAR

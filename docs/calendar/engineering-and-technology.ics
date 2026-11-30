@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Still Open — deadlines: Engineering and technology
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:deadline-70cbf6c716fc@still-open
+DTSTAMP:20261130T194141Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Destination Management and Mobility Justice for Sustainab
+ le Human and More-than-human Futures: Approaching Florence (and Destinatio
+ ns Beyond) in Motion
+DESCRIPTION:Submission deadline: Destination Management and Mobility Justic
+ e for Sustainable Human and More-than-human Futures: Approaching Florence 
+ (and Destinations Beyond) in Motion\nEvent: 11–12 March 2027\nCity: Flor
+ ence\nFormat: In person\nhttps://www.gonzaga.edu/gonzaga-in-florence/publi
+ c-events/conferences/dstm-2027-conference\nAlways check the details on the
+  organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/d
+ stm-2027-conference
+END:VEVENT
+END:VCALENDAR
