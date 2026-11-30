@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open — deadlines: Medical and health sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261130T225142Z
+DTSTAMP:20261130T231528Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -20,20 +20,5 @@ DESCRIPTION:Submission deadline: The Architecture of Healthcare: Rights\, D
 TRANSP:TRANSPARENT
 URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
  cess-2027.html
-END:VEVENT
-BEGIN:VEVENT
-UID:deadline-2112f58a1f30@still-open
-DTSTAMP:20261130T225142Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Deadline: Knowledge and Innovation in the Context of Global Transfo
- rmations: Canadian International Conference CIMEGS-IC 2027
-DESCRIPTION:Submission deadline: Knowledge and Innovation in the Context of
-  Global Transformations: Canadian International Conference CIMEGS-IC 2027\
- nEvent: 21–23 March 2027\nCity: Hammamet\nFormat: Hybrid\nhttps://events
- .cimeg.ca/cimegs-ic2027/\nAlways check the details on the organizer's webs
- ite.
-TRANSP:TRANSPARENT
-URL:https://events.cimeg.ca/cimegs-ic2027/
 END:VEVENT
 END:VCALENDAR

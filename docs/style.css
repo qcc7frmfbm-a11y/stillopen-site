@@ -196,6 +196,8 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 }
 .chart h2 { font-size: 1.08rem; margin: 0 0 4px; }
 .chart .sub { color: var(--muted); font-size: .9rem; margin: 0 0 10px; }
+.chart .viz-sub { font-size: .92rem; font-weight: 600; margin: 12px 0 4px; }
+.chart .viz-note { font-size: .9rem; margin: 8px 0 0; }
 .chart .plot { width: 100%; }
 .stats .about a { color: var(--accent); }
 .chart svg { display: block; overflow: visible; }

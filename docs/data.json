@@ -1,6 +1,6 @@
 {
   "version": "0.23.0",
-  "generated_at": "2026-11-30T22:51:42+00:00",
+  "generated_at": "2026-11-30T23:15:28+00:00",
   "crawled_at": "2026-11-30T02:52:18+00:00",
   "today": "2026-11-30",
   "sources_info": [
@@ -149,7 +149,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 78
+      "n": 77
     },
     {
       "name": "Natural sciences",
@@ -157,24 +157,19 @@
       "n": 2
     },
     {
-      "name": "Engineering and technology",
-      "file": "calendar/engineering-and-technology.ics",
-      "n": 1
-    },
-    {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 2
+      "n": 1
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 38
+      "n": 37
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 60
+      "n": 59
     }
   ],
   "feeds": [
@@ -185,10 +180,6 @@
     {
       "name": "Natural sciences",
       "file": "feeds/natural-sciences.xml"
-    },
-    {
-      "name": "Engineering and technology",
-      "file": "feeds/engineering-and-technology.xml"
     },
     {
       "name": "Medical and health sciences",
@@ -2866,57 +2857,6 @@
       "sections": [],
       "keywords": [],
       "text": "2027 Inter-Asian Perspectives Virtual Symposium Series Jin Wang • 11/25/2026 Announcement Call for Papers Date November 20, 2026 - January 31, 2027 Subject Fields Art, Art History & Visual Studies , Asian History / Studies CALL FOR PAPERS Spring 2027 Inter-Asian Perspectives Symposium The Inter-Asian Perspectives Work Group (IAP) at the CUNY Graduate Center invites submissions for the Spring 2027 Inter-Asian Perspectives Symposium, a virtual series taking place across three monthly sessions in March, April and May 2027. IAP seeks to foster a collaborative intellectual community for scholars working on modern and contemporary Asian art. Bringing together research across East, South, Southeast, Northeast, Central, and West Asia, we encourage comparative, cross-regional, and transnational approaches that rethink established geographic, cultural, and disciplinary boundaries. We welcome submissions from advanced stage doctoral students and emerging scholars working on modern and contemporary Asian art. We are particularly interested in research that engages with one or more of the following areas: Transnational, transregional, and transcultural currents: Artistic exchanges, movements, and networks that traverse national, regional, and cultural boundaries. Inter-Asian dialogues: Connections, encounters, and circulations within and across Asia, particularly those involving underrepresented regions, communities, and histories. Rethinking Asia: Theoretical and methodological interventions that critically examine how Asia is defined, represented, and studied in art history. Alternative modernisms and contemporaneity: Approaches that challenge Eurocentric narratives, national art histories, and conventional models of art history. Temporality of Asian modern/contemporary: Alternative histories, frameworks, and concepts that engage with competing, overlapping, and nonlinear temporalities in Asian art. These themes are intended as points of departure rather than restrictive categories. We welcome proposals that introduce new questions, methods, and perspectives, and we encourage submissions that bring different regions and scholarly frameworks into conversation. Each session will feature three to four presenters sharing research drawn from a paper, article, dissertation chapter, or work in progress. Presentations will be approximately 15–20 minutes each, followed by a discussion moderated by a scholar with expertise in the session’s topic. Participants are required to attend all three sessions. As a virtual event, the symposium seeks to facilitate participation across national borders and time zones, particularly prioritizing scholars based outside of the United States. Interested participants are invited to submit 1) a 250–300 word abstract with title; 2) a short biography; 3) your current location and potential time conflict by January 15, 2027 to interasianperspectives@gmail.com . Please email us with any questions. Contact Information Please submit to interasianperspectives@gmail.com and questions to jin.wang76@gc.cuny.edu . Contact Email interasianperspectives@gmail.com Attachments cfpiap-symposium-2027.pdf Текст информационного письма (cfpiap-symposium-2027.pdf): CALL FOR PAPERS Spring 2027 Inter-Asian Perspectives Symposium The Inter-Asian Perspectives Work Group (IAP) at the CUNY Graduate Center invites submissions for the Spring 2027 Inter-Asian Perspectives Symposium, a virtual series taking place across three monthly sessions in March, April and May 2027. IAP seeks to foster a collaborative intellectual community for scholars working on modern and contemporary Asian art. Bringing together research across East, South, Southeast, Northeast, Central, and West Asia, we encourage comparative, cross-regional, and transnational approaches that rethink established geographic, cultural, and disciplinary boundaries. We welcome submissions from advanced stage doctoral students and emerging scholars working on modern and contemporary Asian art. We are particularly interested in research that engages with one or more of the following areas: ● Transnational, transregional, and transcultural currents: Artistic exchanges, movements, and networks that traverse national, regional, and cultural boundaries. ● Inter-Asian dialogues: Connections, encounters, and circulations within and across Asia, particularly those involving underrepresented regions, communities, and histories. ● Rethinking Asia: Theoretical and methodological interventions that critically examine how Asia is defined, represented, and studied in art history. ● Alternative modernisms and contemporaneity: Approaches that challenge Eurocentric narratives, national art histories, and conventional models of art history. ● Temporality of Asian modern/contemporary: Alternative histories, frameworks, and concepts that engage with competing, overlapping, and nonlinear temporalities in Asian art. These themes are intended as points of departure rather than restrictive categories. We welcome proposals that introduce new questions, methods, and perspectives, and we encourage submissions that bring different regions and scholarly frameworks into conversation. Each session will feature three to four presenters sharing research drawn from a paper, article, dissertation chapter, or work in progress. Presentations will be approximately 15–20 minutes each, followed by a discussion moderated by a scholar with expertise in the session’s topic. Participants are required to attend all three sessions. As a virtual event, the symposium seeks to facilitate participation across national borders and time zones, particularly prioritizing scholars based outside of the United States. Interested participants are invited to submit 1) a 250–300 word abstract with title; 2) a short biography; 3) your current location and potential time conflict by January 15, 2027 to interasianperspectives@gmail.com. Please email us with any questions. Art History Department, CUNY Graduate Cen"
-    },
-    {
-      "id": "2112f58a1f30",
-      "title": "Knowledge and Innovation in the Context of Global Transformations: Canadian International Conference CIMEGS-IC 2027",
-      "organizer": "Canadian Institute for Middle East & Gulf Studies",
-      "disciplines": [
-        "Environmental biotechnology",
-        "Health sciences (incl. public health)",
-        "Other social sciences",
-        "Other humanities"
-      ],
-      "event_start": "2027-03-21",
-      "event_end": "2027-03-23",
-      "submission_deadline": "2027-01-15",
-      "location": "Hammamet",
-      "format": "Hybrid",
-      "official_url": "https://events.cimeg.ca/cimegs-ic2027/",
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "hnet_announce",
-          "source_name": "H-Net (H-Announce)",
-          "url": "https://networks.h-net.org/group/announcements/20171030/knowledge-and-innovation-context-global-transformations-canadian",
-          "published_date": null
-        }
-      ],
-      "country": "Tunisia",
-      "region": "Middle East & North Africa",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract",
-        "full_paper"
-      ],
-      "languages": [
-        "French",
-        "Arabic",
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "Knowledge and Innovation in the Context of Global Transformations: Canadian International Conference CIMEGS-IC 2027 (Hammamet, Tunisia, 21–23 March 2027) Mohsen Brahmi • 11/25/2026 Announcement Call for Papers Date March 21, 2027 - March 23, 2027 Location Tunisia Subject Fields Environmental History / Studies , Humanities , Public Health , Research and Methodology , Social Sciences CIMEGS-IC 2027: Canadian International Conference (2nd edition) Knowledge and Innovation in the Context of Global Transformations: Challenges of Sustainable Development and Future Prospects 21–23 March 2027, Hammamet, Tunisia. Hybrid (in-person and online). Deadline for abstracts or full papers: 15 January 2027. The Canadian Institute for Middle East & Gulf Studies (CIMEGS) invites contributions to the second edition of its international conference. As the United Nations 2030 Agenda for Sustainable Development approaches its target date, the need to reassess what scientific research has contributed grows more pressing. CIMEGS-IC 2027 brings together the natural, engineering, health, social and human sciences to understand and guide development transitions in a context of rapid global transformation. The first edition, held in Hammamet in March 2026, drew more than 130 research contributions from 16 countries. The conference welcomes theoretical, fundamental, applied and critical research, including quantitative, qualitative, mixed-methods and comparative studies, grounded theory research and systematic reviews. Thematic tracks Environment, Resources, Natural Systems and Sustainable Urban and Rural Areas Engineering and Computing Knowledge, Education, Heritage and Capacity Building Digital Transformation and Responsible Scientific and Technological Innovation Economics, Finance and Entrepreneurship Health, Well-being and Social Justice Submission An abstract (250 to 500 words) or a full paper, in English, Arabic or French, through the online portal: https://events.cimeg.ca/cimegs-ic2027/submit.php. Oral presentations and posters; thematic sessions and workshops may also be proposed. Notification within one week of submission. Publication All accepted abstracts appear in a book of abstracts with an International Standard Book Number (ISBN) and a Digital Object Identifier (DOI). Authors may then choose the official proceedings (ISBN) or indexed partner journals, including Scopus and Web of Science titles. Keynote speakers Prof. Komlan T. Sedzro (School of Management, Université du Québec à Montréal, ESG-UQAM, Canada); Prof. Moez Rhimi (French National Research Institute for Agriculture, Food and Environment, INRAE, Paris-Saclay University, France); Dr. Zeineb Djebali (University of Liverpool Management School, UK). Three free workshops, including one on scientific publishing. Key dates Abstracts or full papers: 15 January 2027 Early registration: 31 January 2027 Conference: 21–23 March 2027 Full papers after the conference: 20 April 2027 Organizers Canadian Institute for Middle East & Gulf Studies (Canada), ESG-UQAM, Université du Québec à Montréal (Canada), and the Faculty of Sciences, University of Gafsa (Tunisia), in partnership with the Faculty of Business Economics and Entrepreneurship, Belgrade (Serbia), the Research & Development Center, Belgrade (Serbia), and the International Woman Studies Center and Society (Serbia). Website: https://events.cimeg.ca/cimegs-ic2027/ Contact: cimegs-ic@cimeg.ca Contact Information Organizing Committee, CIMEGS-IC 2027 Canadian Institute for Middle East & Gulf Studies (CIMEGS), Canada E-mail: cimegs-ic@cimeg.ca Website: https://events.cimeg.ca/cimegs-ic2027/ Contact Email cimegs-ic@cimeg.ca URL https://events.cimeg.ca/cimegs-ic2027/ Текст сайта конференции (https://events.cimeg.ca/cimegs-ic2027/): Call for conference contributions 2nd edition Canadian International Conference C I M E G S - I C 2 0 2 7 : Knowledge and Innovation in the Context of Global Transformations Challenges of Sustainable Development and Future Prospects 21–23 March 2027 Hammamet, Tunisia Hybrid: in-person and online Submit your abstract Download the call (PDF) Dates 21–23 March 2027 Venue Hammamet, Tunisia Format Hybrid: in-person and online Languages English · Arabic · French Abstract deadline 15 January 2027 Publication Book of abstracts (ISBN & DOI), proceedings & indexed journals Organizers & partners Organizers & partners Canada Tunisia Canada Tunisia Serbia Serbia Serbia Organized by In partnership with 130+ research contributions in 2026 16 countries in 2026 6 thematic tracks in 2027 3 free workshops Second edition From knowledge and innovation to impact As the United Nations 2030 Agenda for Sustainable Development approaches its target date, the need to reassess what scientific research has contributed grows more pressing. CIMEGS-IC 2027 brings together the natural, engineering, health, social and human sciences to understand and guide development transitions in a context of rapid global transformation. This edition builds on CIMEGS-IC 2026, held in Hammamet from 27 to 29 March 2026, which drew more than 130 research contributions from 16 countries. Read the full call Central research question In an era of global transformations accelerated by generative artificial intelligence, how do different forms of knowledge and research approaches complement one another in understanding the challenges of sustainable development, and what conditions make it possible to advance innovation and assess its scholarly and societal impacts across different contexts and time horizons? Six thematic tracks One question, six ways in The tracks welcome theoretical, fundamental, applied and critical research, as well as quantitative, qualitative, mixed-methods and comparative studies, grounded theory research and systematic reviews, as appropriate to the topic. A paper may fall under more than one track, but authors should indicate the main track at submission. Track 1 01 Environment, Resources, Natural Systems and Su"
     },
     {
       "id": "1635af1cb634",

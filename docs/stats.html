@@ -8,7 +8,7 @@
 <meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=f3a9646ca9">
+<link rel="stylesheet" href="style.css?v=898aadeab4">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="stats">
@@ -86,7 +86,7 @@
 <main class="stats">
   <div class="about" style="padding: 12px 16px;">
     <p><b>Dataset:</b> <a href="dataset.csv" download>dataset.csv</a> —
-    85 conferences, updated 30 November 2026, 02:52 UTC. Format: CSV (UTF-8), one row per conference;
+    84 conferences, updated 30 November 2026, 02:52 UTC. Format: CSV (UTF-8), one row per conference;
     multi-valued fields (disciplines, sources) are separated by ";".
     Columns: id, title, organizer, disciplines, event_start, event_end,
     submission_deadline, location, format, status, in_site (whether it is shown
@@ -103,6 +103,9 @@
   <section class="chart" id="viz-months"></section>
   <section class="chart" id="viz-disc"></section>
   <section class="chart" id="viz-lead"></section>
+  <section class="chart" id="viz-who"></section>
+  <section class="chart" id="viz-where"></section>
+  <section class="chart" id="viz-fees"></section>
   <section class="chart" id="viz-src"></section>
   <noscript><p class="muted">The charts are drawn by JavaScript; all numbers are in dataset.csv.</p></noscript>
 
@@ -130,11 +133,11 @@
     <p>Spotted a mistake? Every card has a <b>Report a problem with this card</b> link: it opens an email with
       the card already named, and we correct the card by hand. And always check the details on the
       organizer's website before you submit: <a href="guide.html">Spot predatory calls</a> shows how.</p>
-    <p>Use a feed reader? New open calls are also published as RSS feeds: <a href="feed.xml">All disciplines</a>, <a href="feeds/natural-sciences.xml">Natural sciences</a>, <a href="feeds/engineering-and-technology.xml">Engineering and technology</a>, <a href="feeds/medical-and-health-sciences.xml">Medical and health sciences</a>, <a href="feeds/social-sciences.xml">Social sciences</a>, <a href="feeds/humanities-and-the-arts.xml">Humanities and the arts</a>.</p>
+    <p>Use a feed reader? New open calls are also published as RSS feeds: <a href="feed.xml">All disciplines</a>, <a href="feeds/natural-sciences.xml">Natural sciences</a>, <a href="feeds/medical-and-health-sciences.xml">Medical and health sciences</a>, <a href="feeds/social-sciences.xml">Social sciences</a>, <a href="feeds/humanities-and-the-arts.xml">Humanities and the arts</a>.</p>
   </section>
 
   <div id="sources">
-<section class="chart"><h2>Where we look</h2><p class="sub">Every source is checked with each daily update. The table shows the result of the latest check and how many calls on the site came from each source; a call found in two sources counts in both.</p><div class="table-wrap"><table class="src-table"><thead><tr><th>Source</th><th>Type</th><th>Latest check</th><th class="num">Calls on the site</th></tr></thead><tbody><tr><td><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (international conferences)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">8</td></tr><tr><td><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (interdisciplinary)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">2</td></tr><tr><td><a href="https://www.hsozkult.de/" target="_blank" rel="noopener">H-Soz-Kult</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">5</td></tr><tr><td><a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Calls)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Conferences)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">5</td></tr><tr><td><a href="https://www.mpsanet.org/" target="_blank" rel="noopener">MPSA</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://ispp.org/" target="_blank" rel="noopener">ISPP</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://eisa-net.org/" target="_blank" rel="noopener">EISA</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://councilforeuropeanstudies.org/" target="_blank" rel="noopener">Council for European Studies</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td><a href="https://www.ipsa.org/na/call-for-papers-event/all" target="_blank" rel="noopener">IPSA (Call for Proposals)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td><a href="https://www.ipsa.org/na/news/all" target="_blank" rel="noopener">IPSA (News)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">1</td></tr><tr><td><a href="https://www.ipsa.org/na/event/all" target="_blank" rel="noopener">IPSA (Events)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">7</td></tr><tr><td><a href="https://philevents.org/conferenceCfps?max=60" target="_blank" rel="noopener">PhilEvents (CFPs)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">48</td></tr><tr><td><a href="https://networks.h-net.org/h-announce" target="_blank" rel="noopener">H-Net (H-Announce)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td>Mailing lists</td><td>email</td><td>read with every update</td><td class="num">0</td></tr></tbody></table></div></section>
+<section class="chart"><h2>Where we look</h2><p class="sub">Every source is checked with each daily update. The table shows the result of the latest check and how many calls on the site came from each source; a call found in two sources counts in both.</p><div class="table-wrap"><table class="src-table"><thead><tr><th>Source</th><th>Type</th><th>Latest check</th><th class="num">Calls on the site</th></tr></thead><tbody><tr><td><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (international conferences)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">8</td></tr><tr><td><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (interdisciplinary)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">2</td></tr><tr><td><a href="https://www.hsozkult.de/" target="_blank" rel="noopener">H-Soz-Kult</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">5</td></tr><tr><td><a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Calls)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Conferences)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">5</td></tr><tr><td><a href="https://www.mpsanet.org/" target="_blank" rel="noopener">MPSA</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://ispp.org/" target="_blank" rel="noopener">ISPP</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://eisa-net.org/" target="_blank" rel="noopener">EISA</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://councilforeuropeanstudies.org/" target="_blank" rel="noopener">Council for European Studies</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td><a href="https://www.ipsa.org/na/call-for-papers-event/all" target="_blank" rel="noopener">IPSA (Call for Proposals)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td><a href="https://www.ipsa.org/na/news/all" target="_blank" rel="noopener">IPSA (News)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">1</td></tr><tr><td><a href="https://www.ipsa.org/na/event/all" target="_blank" rel="noopener">IPSA (Events)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">7</td></tr><tr><td><a href="https://philevents.org/conferenceCfps?max=60" target="_blank" rel="noopener">PhilEvents (CFPs)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">48</td></tr><tr><td><a href="https://networks.h-net.org/h-announce" target="_blank" rel="noopener">H-Net (H-Announce)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">2</td></tr><tr><td>Mailing lists</td><td>email</td><td>read with every update</td><td class="num">0</td></tr></tbody></table></div></section>
   </div>
 </main>
 <div id="viz-tip" class="viz-tip" role="status" hidden></div>
@@ -152,7 +155,7 @@
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
   </div>
 </footer>
-<script src="data.js?v=ad5d51b521"></script>
+<script src="data.js?v=71e0618ed0"></script>
 <script>
 (() => {
 "use strict";
@@ -301,6 +304,11 @@ function tiles() {
     ["Deadline within 30 days", closing.length],
     ["Fields with open calls", fields.size],
     ["Sources", sources.size],
+    // взнос 0 = организаторы прямо пишут, что участие бесплатное
+    ["Free to attend", open.filter(c => c.fee_max === 0).length],
+    ["Travel support offered", open.filter(c => c.travel_support === true).length],
+    ["Open to everyone", open.filter(c => c.audience === "open").length],
+    ["Hybrid or online", open.filter(c => c.format === "Hybrid" || c.format === "Online").length],
   ];
   box.replaceChildren(...items.map(([label, value]) => {
     const t = h("div", "tile");
@@ -483,6 +491,95 @@ function sources() {
   tableView(sec, ["Source", "Calls", "Share of calls"], rows.map(r => [r.full, r.value, pct(r.value, total)]));
 }
 
+// --- кто может подавать и в каком формате; где проходят; взносы ---
+const AUD_LABEL = {open: "Open to everyone", graduate: "Graduate students only",
+                   early_career: "PhD students and early-career only", undergraduate: "Undergraduates only"};
+function countBy(key) {
+  const m = new Map();
+  for (const c of ALL) { const k = key(c); m.set(k, (m.get(k) || 0) + 1); }
+  return m;
+}
+function rowsInOrder(m, order) {
+  return order.filter(k => m.get(k)).map(k => ({label: k, full: k, value: m.get(k)}));
+}
+function whoHow() {
+  const total = ALL.length;
+  const sec = chartCard("viz-who", "Who can apply and how",
+    "Who each call is open to, and whether the event is in person, hybrid or online.");
+  if (!total) { emptyNote(sec, "No calls yet."); return; }
+  const aud = rowsInOrder(countBy(c => AUD_LABEL[c.audience] || "Not stated"),
+                          [...Object.values(AUD_LABEL), "Not stated"]);
+  const fmts = rowsInOrder(countBy(c => c.format || "Not stated"),
+                           ["In person", "Hybrid", "Online", "Not stated"]);
+  sec.appendChild(h("h3", "viz-sub", "Who can apply"));
+  plot(sec, W => drawBars(W, aud, "call", total));
+  sec.appendChild(h("h3", "viz-sub", "Format"));
+  plot(sec, W => drawBars(W, fmts, "call", total));
+  tableView(sec, ["", "Calls", "Share"], [...aud, ...fmts].map(r => [r.full, r.value, pct(r.value, total)]));
+}
+function where() {
+  const total = ALL.length;
+  const sec = chartCard("viz-where", "Where the conferences take place",
+    "Country of the venue. Events held only online have no country.");
+  if (!total) { emptyNote(sec, "No calls yet."); return; }
+  const m = new Map();
+  let online = 0, none = 0;
+  for (const c of ALL) {
+    if (c.country) m.set(c.country, (m.get(c.country) || 0) + 1);
+    else if (c.format === "Online") online++;
+    else none++;
+  }
+  const rows = topRows(m, 10, x => x);
+  if (online) rows.push({label: "Online only", full: "Held only online", value: online});
+  if (none) rows.push({label: "Not stated", full: "Country not stated", value: none});
+  plot(sec, W => drawBars(W, rows, "call", total));
+  tableView(sec, ["Country", "Calls", "Share"], rows.map(r => [r.full, r.value, pct(r.value, total)]));
+}
+// взносы: у большинства открытых призывов суммы ещё нет — её публикуют вместе с
+// регистрацией; медиана по валюте — только когда в валюте набралось 10 призывов
+const FEE_MIN_N = 10;
+function median(a) {
+  const v = [...a].sort((x, y) => x - y), n = v.length;
+  return n ? (n % 2 ? v[(n - 1) / 2] : (v[n / 2 - 1] + v[n / 2]) / 2) : null;
+}
+function fees() {
+  const total = ALL.length;
+  const sec = chartCard("viz-fees", "Registration fees",
+    "Most calls do not name a fee yet: organisers usually publish it when registration opens, " +
+    "often after the abstracts are selected.");
+  if (!total) { emptyNote(sec, "No calls yet."); return; }
+  const stated = ALL.filter(c => typeof c.fee_max === "number");
+  const paid = stated.filter(c => c.fee_max > 0), free = stated.length - paid.length;
+  const rows = [
+    {label: "Fee stated", full: "A fee is stated", value: paid.length},
+    {label: "Free to attend", full: "Free to attend (no fee)", value: free},
+    {label: "Not published yet", full: "Fee not published yet", value: total - stated.length},
+  ].filter(r => r.value);
+  plot(sec, W => drawBars(W, rows, "call", total));
+  const byCur = new Map();
+  for (const c of paid) {
+    if (!c.fee_currency) continue;
+    if (!byCur.has(c.fee_currency)) byCur.set(c.fee_currency, []);
+    byCur.get(c.fee_currency).push(c);
+  }
+  const typical = [...byCur.entries()].filter(([, cs]) => cs.length >= FEE_MIN_N)
+    .sort((a, b) => b[1].length - a[1].length);
+  const money = (v, cur) => `${fmt(Math.round(v))} ${cur}`;
+  if (typical.length) {
+    for (const [cur, cs] of typical)
+      sec.appendChild(h("p", "viz-note",
+        `In ${cur} (${cs.length} calls): the lowest rate is typically ${money(median(cs.map(c => c.fee_min ?? c.fee_max)), cur)}, ` +
+        `the highest ${money(median(cs.map(c => c.fee_max)), cur)}.`));
+  } else {
+    sec.appendChild(h("p", "viz-note",
+      `Typical fees will appear here once at least ${FEE_MIN_N} calls in one currency name a fee.`));
+  }
+  const travel = ALL.filter(c => c.travel_support === true).length;
+  sec.appendChild(h("p", "viz-note",
+    `${fmt(travel)} of ${fmt(total)} calls offer travel grants, bursaries or help with travel costs.`));
+  tableView(sec, ["", "Calls", "Share"], rows.map(r => [r.full, r.value, pct(r.value, total)]));
+}
+
 // --- 3. сколько дней дают на подачу (гистограмма) ---
 // Дата анонса — дата публикации в источнике; если её нет — первое появление у
 // нас, но только не в самый первый сбор: там «первое появление» — день запуска
@@ -572,6 +669,9 @@ function drawHist(W, counts, BIN, median) {
 tiles();
 months();
 disciplines();
+whoHow();
+where();
+fees();
 lead();
 sources();
 })();
