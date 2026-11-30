@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=117eba0c25">
+<link rel="stylesheet" href="style.css?v=bc500ca171">
 <meta name="description" content="A hub for academic calls across disciplines — collected automatically, updated daily">
 
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
@@ -281,7 +281,7 @@
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=fb77e16e5c"></script>
+<script src="data.js?v=6c7fb0755b"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -573,12 +573,14 @@ const PREV_VISIT = (() => {
 })();
 const isNew = c => !!(PREV_VISIT && c.first_seen && c.first_seen > PREV_VISIT);
 
+// значок закладки (контур; у сохранённых — залит цветом); разметка постоянная, своя
+const BM_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg>';
 function starButton(c) {
-  const b = el("button", "star");
+  const b = el("button", "bm");
   b.type = "button";
+  b.innerHTML = BM_SVG;
   const sync = () => {
-    const on = SAVED.has(c.id), t = on ? "Remove from saved calls" : "Save this call";
-    b.textContent = on ? "★" : "☆";
+    const on = SAVED.has(c.id), t = on ? "Remove bookmark" : "Bookmark this call";
     b.setAttribute("aria-pressed", String(on));
     b.title = t; b.setAttribute("aria-label", t);
   };
@@ -616,7 +618,7 @@ function updateViewBar() {
     bar.appendChild(el("span", "vb-note",
       n ? `A list of ${n} ${n === 1 ? "call" : "calls"} someone shared with you.`
         : "The calls in this shared link are no longer on this page."));
-    if (n) btn("★ Save them all").addEventListener("click", () => {
+    if (n) btn("Bookmark them all").addEventListener("click", () => {
       ALL.forEach(c => { if (VIEW.shared.has(c.id)) SAVED.add(c.id); });
       saveStars(); VIEW.shared = null; VIEW.saved = true; apply();
     });
@@ -624,9 +626,11 @@ function updateViewBar() {
   } else {
     const nSaved = ALL.filter(c => SAVED.has(c.id)).length;
     if (nSaved || VIEW.saved) {
-      const b = btn(`★ Saved (${nSaved})`, "vb-toggle");
+      const b = btn("", "vb-toggle vb-bm");
+      b.innerHTML = BM_SVG;
+      b.append(` Bookmarks (${nSaved})`);
       b.setAttribute("aria-pressed", String(VIEW.saved));
-      b.title = VIEW.saved ? "Show all calls" : "Show only the calls you saved with ☆";
+      b.title = VIEW.saved ? "Show all calls" : "Show only the calls you bookmarked";
       b.addEventListener("click", () => { VIEW.saved = !VIEW.saved; apply(); });
     }
     if (PREV_VISIT) {
@@ -723,7 +727,7 @@ function render(items, help) {
     perma.title = "Copy a link to this call";
     perma.setAttribute("aria-label", "Copy a link to this call");
     perma.addEventListener("click", ev => copyLink(ev, perma, c));
-    h2.append(" ", perma, starButton(c));
+    h2.append(" ", perma);
     if (PAGE === "main" && isNew(c) && status(c) === "open") {
       const nm = el("span", "newmark", "New");
       nm.title = "Added since your last visit";
@@ -751,6 +755,7 @@ function render(items, help) {
     }
     body.appendChild(cardDetails(c));
     card.appendChild(body);
+    card.appendChild(starButton(c));  // закладка — в правом верхнем углу плитки
     list.appendChild(card);
   }
 }
@@ -1534,7 +1539,7 @@ function apply() {
 
   // предикаты фильтров по отдельности — нужны и для выдачи, и для счётчиков
   // (в архиве прошедшие все — статус-фильтр не действует)
-  // в «Saved» и в присланном списке статус не важен: видно и закрытые
+  // в закладках и в присланном списке статус не важен: видно и закрытые
   const passStatus = c => PAGE === "archive" || VIEW.saved || !!VIEW.shared ||
     wantOpen === (status(c) === "open");
   // токены короче 3 букв (предлоги «по», «на») не делаем обязательными
@@ -1610,12 +1615,12 @@ function apply() {
   document.getElementById("counter").textContent = MATCH.active
     ? `${items.length} ${items.length === 1 ? "call matches" : "calls match"} your paper (of ${ALL.length})`
     : `showing ${items.length} of ${VIEWALL.length}` +
-      (VIEW.shared ? " shared calls" : VIEW.saved ? " saved calls" : VIEW.fresh ? " new calls" : "");
+      (VIEW.shared ? " shared calls" : VIEW.saved ? " bookmarked calls" : VIEW.fresh ? " new calls" : "");
   MATCH.hint(items);
   writeURL(); updateViewBar();
   if (!items.length && (VIEW.saved || VIEW.fresh || VIEW.shared) && !MATCH.active) {
     render(items, {text: VIEW.saved && !VIEWALL.length
-      ? "You have no saved calls yet. Click ☆ next to a call’s title to save it."
+      ? "You have no bookmarks yet. Click the bookmark icon at the top right of a call to add it."
       : "None of these calls matches the search and filters.", button: "Show all calls",
       action: () => { VIEW.saved = VIEW.fresh = false; VIEW.shared = null; apply(); }});
     return;
