@@ -330,8 +330,11 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .letter p { margin: 7px 0; }
 
 /* --- 🔗: копирует ссылку на призыв; подтверждение — короткой подписью рядом --- */
+/* свой блок с запасом сверху и снизу: у полупрозрачной ссылки Safari обрезал верх
+   эмодзи по высоте строки; отрицательные поля сохраняют высоту строки */
 .permalink {
-  margin-left: 2px; text-decoration: none; font-size: .9em; font-weight: 400;
+  display: inline-block; line-height: 1; padding: .25em .12em; margin: -.25em 0 -.25em 2px;
+  text-decoration: none; font-size: .9em; font-weight: 400;
   opacity: .45; cursor: pointer;
 }
 .permalink:hover, .permalink:focus-visible { opacity: 1; }
