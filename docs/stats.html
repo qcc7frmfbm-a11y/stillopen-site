@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
-<title>Still Open — statistics</title>
+<title>Still Open — statistics and sources</title>
+<meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css?v=f3a9646ca9">
@@ -23,10 +24,9 @@
   <nav class="tabs glass" aria-label="Sections">
     <a href="index.html">Current</a>
     <a href="match.html">Match</a>
-    <a href="archive.html">Archive</a>
     <a href="stats.html" class="active" aria-current="page">Statistics</a>
-    <a href="sources.html">Sources</a>
-    <a href="guide.html">Checklist</a>
+    <a href="guide.html">Spot predatory calls</a>
+    <a href="archive.html">Archive</a>
   </nav>
   <button type="button" class="theme-toggle glass" id="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
     <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -105,6 +105,37 @@
   <section class="chart" id="viz-lead"></section>
   <section class="chart" id="viz-src"></section>
   <noscript><p class="muted">The charts are drawn by JavaScript; all numbers are in dataset.csv.</p></noscript>
+
+  <!-- бывшая вкладка Sources: как делается карточка и откуда берутся призывы -->
+  <section class="chart method" id="method">
+    <h2>How a card is made</h2>
+    <ol>
+      <li><b>Collect.</b> With every daily update Still Open reads the sources listed below:
+        academic associations, CFP aggregators, research networks and mailing lists.</li>
+      <li><b>Filter.</b> A keyword pre-filter and then a majority vote of three open-source
+        language models keep only texts that invite researchers to submit their work.</li>
+      <li><b>Extract.</b> Three other models read each call and fill in the card: dates and
+        deadline, place, format, registration fee, travel support, who can apply and the
+        disciplines (OECD fields of science). A value is published only when at least two
+        models agree; if all three give different dates, the call goes to manual review
+        instead of the site. Disciplines are the exception: they come from the model that
+        chose them best in our test (Gemma 3 12B). Calls for journal issues and edited
+        volumes are set aside. When a call comes from an aggregator or a mailing list, the
+        models also read the conference's own website and trust it over the aggregator when
+        the two disagree.</li>
+      <li><b>Publish.</b> Every card links to the original announcement. ⚑ marks dates on which
+        the models disagreed.</li>
+    </ol>
+    <p><b>How consistent the models are.</b> In the latest large run, the three filtering models agreed on whether a text is a call for papers with κ = 0.87 (182 texts); all three extraction models gave the same submission deadline for 88% of calls and the same start date for 93% of calls (69 calls). Agreement is not the same as accuracy: models can agree on the same mistake. A hand-checked accuracy estimate is being prepared.</p>
+    <p>Spotted a mistake? Every card has a <b>Report a problem with this card</b> link: it opens an email with
+      the card already named, and we correct the card by hand. And always check the details on the
+      organizer's website before you submit: <a href="guide.html">Spot predatory calls</a> shows how.</p>
+    <p>Use a feed reader? New open calls are also published as RSS feeds: <a href="feed.xml">All disciplines</a>, <a href="feeds/natural-sciences.xml">Natural sciences</a>, <a href="feeds/engineering-and-technology.xml">Engineering and technology</a>, <a href="feeds/medical-and-health-sciences.xml">Medical and health sciences</a>, <a href="feeds/social-sciences.xml">Social sciences</a>, <a href="feeds/humanities-and-the-arts.xml">Humanities and the arts</a>.</p>
+  </section>
+
+  <div id="sources">
+<section class="chart"><h2>Where we look</h2><p class="sub">Every source is checked with each daily update. The table shows the result of the latest check and how many calls on the site came from each source; a call found in two sources counts in both.</p><div class="table-wrap"><table class="src-table"><thead><tr><th>Source</th><th>Type</th><th>Latest check</th><th class="num">Calls on the site</th></tr></thead><tbody><tr><td><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (international conferences)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">8</td></tr><tr><td><a href="https://call-for-papers.sas.upenn.edu/" target="_blank" rel="noopener">UPenn CFP (interdisciplinary)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">2</td></tr><tr><td><a href="https://www.hsozkult.de/" target="_blank" rel="noopener">H-Soz-Kult</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">5</td></tr><tr><td><a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Calls)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://linguistlist.org/" target="_blank" rel="noopener">LINGUIST List (Conferences)</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">5</td></tr><tr><td><a href="https://www.mpsanet.org/" target="_blank" rel="noopener">MPSA</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://ispp.org/" target="_blank" rel="noopener">ISPP</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://eisa-net.org/" target="_blank" rel="noopener">EISA</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">0</td></tr><tr><td><a href="https://councilforeuropeanstudies.org/" target="_blank" rel="noopener">Council for European Studies</a></td><td>RSS feed</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td><a href="https://www.ipsa.org/na/call-for-papers-event/all" target="_blank" rel="noopener">IPSA (Call for Proposals)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td><a href="https://www.ipsa.org/na/news/all" target="_blank" rel="noopener">IPSA (News)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">1</td></tr><tr><td><a href="https://www.ipsa.org/na/event/all" target="_blank" rel="noopener">IPSA (Events)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">7</td></tr><tr><td><a href="https://philevents.org/conferenceCfps?max=60" target="_blank" rel="noopener">PhilEvents (CFPs)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">48</td></tr><tr><td><a href="https://networks.h-net.org/h-announce" target="_blank" rel="noopener">H-Net (H-Announce)</a></td><td>web page</td><td>read · 30 November 2026</td><td class="num">3</td></tr><tr><td>Mailing lists</td><td>email</td><td>read with every update</td><td class="num">0</td></tr></tbody></table></div></section>
+  </div>
 </main>
 <div id="viz-tip" class="viz-tip" role="status" hidden></div>
 
@@ -120,7 +151,7 @@
     </p>
   </div>
 </footer>
-<script src="data.js?v=01297fffb0"></script>
+<script src="data.js?v=9dc46eb3c4"></script>
 <script>
 (() => {
 "use strict";
