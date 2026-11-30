@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-11-30T23:15:28+00:00",
+  "generated_at": "2026-11-30T23:32:00+00:00",
   "crawled_at": "2026-11-30T02:52:18+00:00",
   "today": "2026-11-30",
   "sources_info": [
@@ -3786,52 +3786,6 @@ window.CONF_DATA = {
       "text": "Workshop: Parties as Gatekeepers or Facilitators of Change? The Representation of Women in Politics Thu, 03 Dec 2026 - Fri, 04 Dec 2026 Esch-Belval, Luxembourg View Call for Proposals for this Event Organized by: University of Luxembourg Contact: anna-lena.hoegenauer@uni.lu Political parties remain the central institutions of representative democracy. They recruit candidates, shape political careers, formulate policy agendas, and determine who gains access to elected office and positions of political leadership. While some parties have actively promoted gender equality through quotas, parity measures, mentorship schemes, and organizational reforms, others continue to reproduce barriers that limit women’s participation and advancement. This workshop seeks to bring together scholars investigating the complex relationship between political parties and women’s political representation in Europe. The workshop aims to foster dialogue across different theoretical traditions and methodological approaches in order to better understand whether, and under what conditions, political parties act as obstacles to or engines of gender equality in politics. By examining how political parties shape opportunities for women’s political participation and representation, the workshop seeks to contribute to broader debates on democratic inclusion, political equality, and institutional change. We welcome contributions examining the role of political parties as institutions that shape women’s access to political power at local, regional, national, and supranational levels in Europe. Possible themes include candidate recruitment and selection; gender quotas and parity measures; women’s access to party leadership; informal institutions and party culture; party ideology and representation; intersectionality; youth wings and intra-party organizations. We encourage submissions from early-career researchers alongside established scholars. We will be able to reimburse limited accommodation and travel expenses for paper-givers, with the exact ceilings to be communicated at the time of acceptance. Submission Guidelines: Please submit an abstract of up to 300 words together with a short bibliographical note. Abstracts should clearly outline the research question, theoretical framework, methodology, and expected findings. Important Dates Abstract submission deadline : 19 August 2026 Notification of acceptance : Mid-September 2026 Workshop date : 3-4 December 2026 Contact For submissions and enquiries, please contact: anna-lena.hoegenauer@uni.lu ."
     },
     {
-      "id": "1ed09eec7cad",
-      "title": "IPSA World Congress of Political Science",
-      "organizer": "IPSA",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-07-24",
-      "event_end": "2027-07-28",
-      "submission_deadline": "2026-11-04",
-      "location": "Rome",
-      "format": "In person",
-      "official_url": "wc2027ipsa.org",
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "ipsa_events",
-          "source_name": "IPSA (Events)",
-          "url": "https://www.ipsa.org/na/event/2027-ipsa-world-congress-political-science",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "open",
-      "submission_types": [
-        "panel",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "2027 IPSA World Congress of Political Science Sat, 24 Jul 2027 - Wed, 28 Jul 2027 Rome, Italy More information View All Calls for Proposals for this Event Organized by: IPSA The Call for Papers is now open for the 29th IPSA World Congress of Political Science at Luiss Guido Carli in Rome, Italy, from 24-28 July 2027 . The #IPSA2027 World Congress will have a diverse program under the theme Uncertain Democracies: Rethinking Governance in a Changing Global System . Paper and closed panel proposals on any political science-related subject are welcome. Hundreds of open panels are awaiting your paper abstracts. Select the ones best related to your research. Note that you can still submit closed panel proposals until 4 November 2026 . Paper Submissions We invite you to submit a paper or a closed panel proposal. To submit, you will need to have an IPSA online account (free). While IPSA membership is not required for submission, it is mandatory for participation and registration for the IPSA World Congress. For more information, please visit the IPSA Individual Membership page. Researchers are invited to submit a paper proposal to a relevant track or to a specific open panel within a track. The track groups are: Congress Theme (CT) Track; General (GL) Tracks; Local Organizing Committee (LOC) Tracks; Research Committee (RC) Tracks. View Tracks Open to Submissions Paper and Closed Panel Submission Deadline: 4 November 2026 For more information about the 2027 IPSA World Congress, visit wc2027ipsa.org . SUBMIT A PAPER Please use the official hashtag, #IPSA2027 , when posting about the Congress."
-    },
-    {
       "id": "fb8ee582b174",
       "title": "64e Congrès de la SQSP",
       "organizer": "Société québécoise de science politique",
@@ -3926,8 +3880,8 @@ window.CONF_DATA = {
       "text": "2027 Canadian Political Science Association Conference Wed, 26 May 2027 - Fri, 28 May 2027 Vancouver, Canada More information View Call for Proposals for this Event Organized by: Canadian Political Science Association The 2027 Canadian Political Science Association Conference will be held in Vancouver, Canada under the theme Democracy Under Pressure – Challenges and Possibilities. Deadline to submit your proposals : 10 November 2026 Democracy Under Pressure – Challenges and Possibilities Democratic systems of governance are under serious pressure. Several countries have experienced authoritarian backsliding. Many others have seen a rise in popularity of anti-democratic movements and politicians. In addition, technological developments (the rapid advancement of artificial intelligence systems, in particular), the climate crisis and humanitarian disasters, violence, and socio-political polarization raise serious questions about the prospects of democratic governance. Political scientists have their work cut out for them. Yet these challenges also create an urgent opportunity to rethink democratic institutions, practices, and ideals. Political science research thus has a vital role to play in generating new ideas, advancing rigorous evidence, and illuminating pathways toward more resilient, inclusive, and democratic futures. The Programme Committee of the 2027 CPSA Annual Conference invites scholars to present ongoing research not only on the formidable challenges democracy seems to face but also on the possibilities for democratic renewal in response to those challenges. We also invite submissions in all other areas of political science, spanning one or more of our 16 disciplinary sections and competitions (3MT and Posters). CPSA has always embraced a global outlook, and we encourage researchers from all countries and backgrounds to take part by submitting their work. As always, we welcome submissions both for individual papers and pre-organized sessions (i.e., panels, roundtables and Author Meets Critics). Текст сайта конференции (https://mycpsa-cpsa-acsp.ca/cfp/cfp_index): Langues English Francais Login Toggle navigation Home Profile Submitted Proposals CPSA 2027 ● Call for Proposals ● University of British Columbia Wednesday, May 26 - Friday, May 28, 2027 - Vancouver, British Columbia, CANADA UBC Vancouver is located on the traditional, ancestral, and unceded territory of the Musqueam people. The land it is situated on has always been a place of learning for the Musqueam, who for millennia have passed on their culture, history, and traditions from one generation to the next on this site. The Musqueam people’s vision of self-government emphasizes intergenerational wellbeing, sustainability, and a vibrant community grounded in respect, inclusion, and shared responsibility. For political scientists, these commitments offer an important opportunity for reflection. They remind us that governance is not solely the domain of the state, that political communities carry responsibilities across generations, and that political knowledge is rooted in particular histories, relationships, and places. At this year’s CPSA conference, we can ask how these insights might challenge and expand the ways we understand politics, governance, sovereignty, and political community. Video of Musqueam Elder Larry Grant Welcome Message to UBC’s campus Democracy Under Pressure – Challenges and Possibilities Democratic systems of governance are under serious pressure. Several countries have experienced authoritarian backsliding. Many others have seen a rise in popularity of anti-democratic movements and politicians. In addition, technological developments (the rapid advancement of artificial intelligence systems, in particular), the climate crisis and humanitarian disasters, violence, and socio-political polarization raise serious questions about the prospects of democratic governance. Political scientists have their work cut out for them. Yet these challenges also create an urgent opportunity to rethink democratic institutions, practices, and ideals. Political science research thus has a vital role to play in generating new ideas, advancing rigorous evidence, and illuminating pathways toward more resilient, inclusive, and democratic futures. The Programme Committee of the 2027 CPSA Annual Conference invites scholars to present ongoing research not only on the formidable challenges democracy seems to face but also on the possibilities for democratic renewal in response to those challenges. We also invite submissions in all other areas of political science, spanning one or more of our 16 disciplinary sections and competitions (3MT and Posters) . CPSA has always embraced a global outlook, and we encourage researchers from all countries and backgrounds to take part by submitting their work. As always, we welcome submissions both for individual papers and pre-organized sessions (i.e., panels, roundtables and Author Meets Critics). Innovations at 2027 CPSA The 2027 conference introduces two new formats. First, Working Sessions — a format in which every panelist is expected to be involved in discussing every paper — are available this year both for single paper proposals submitted to the Political Behaviour/Sociology section and for pre-organized panels submitted to any section. Submitters who select this format should make sure to familiarize themselves with the expectations for these sessions (see details HERE) . Second, the CPSA Data Café invites scholars to present a poster showcasing an open-access dataset they created that can be used by other political scientists (see details HERE ) The conference will additionally include two events on May 25, the day before the formal start of the conference. REIPP Section Pre-conference Workshop The Race, Ethnicity, Indigenous Peoples and Politics section heads Nicole Bernhardt and Chadwick (Chad) Cowie will be hosting a pre-conference workshop on Tuesday, May 25 under the theme: "
     },
     {
-      "id": "e369772f7d9c",
-      "title": "29th IPSA World Congress of Political Science",
+      "id": "1ed09eec7cad",
+      "title": "IPSA World Congress of Political Science",
       "organizer": "IPSA",
       "disciplines": [
         "Other social sciences"
@@ -3940,19 +3894,16 @@ window.CONF_DATA = {
       "official_url": "wc2027ipsa.org",
       "confidence": 0.983,
       "field_flags": [
-        "title",
-        "organizer",
         "disciplines",
-        "format",
-        "official_url"
+        "format"
       ],
       "first_seen": "2026-11-30",
       "status": "closed",
       "sources": [
         {
-          "source": "ipsa_news",
-          "source_name": "IPSA (News)",
-          "url": "https://www.ipsa.org/na/news/call-proposals-2027-ipsa-world-congress-extended-11-november-2026",
+          "source": "ipsa_events",
+          "source_name": "IPSA (Events)",
+          "url": "https://www.ipsa.org/na/event/2027-ipsa-world-congress-political-science",
           "published_date": null
         }
       ],
@@ -3972,7 +3923,7 @@ window.CONF_DATA = {
       ],
       "sections": [],
       "keywords": [],
-      "text": "Call for Proposals for the 2027 IPSA World Congress Extended to 11 November 2026 Publication date: Tue, 03 Nov 2026 The Call for Proposals deadline for the 29th IPSA World Congress of Political Science on 24-28 July 2026 in Rome has been extended to 11 November 2026 . We hope this extension provides everyone with additional time to submit a paper or closed panel proposal. With thousands of high-quality submissions already received, we extend our sincere thanks to all who have submitted their proposals. Take advantage of this opportunity to submit your research on the theme Uncertain Democracies: Rethinking Governance in a Changing Global System . We welcome paper and closed panel proposals on any topic within the field of political science. Anyone can submit a proposal. While IPSA membership is not required for submission, it is mandatory for participation and registration for the IPSA World Congress. For more information, please visit the IPSA Individual membership page . Researchers are invited to submit a paper proposal to a relevant track or to a specific open panel within a track. The track groups are: Congress Theme (CT) Track; General (GL) Tracks; Local Organizing Committee (LOC) Tracks; Research Committee (RC) Tracks. View Tracks Open to Submissions SUBMIT A PAPER SUBMIT A CLOSED PANEL For more information about the 2027 IPSA World Congress, visit wc2027ipsa.org ."
+      "text": "2027 IPSA World Congress of Political Science Sat, 24 Jul 2027 - Wed, 28 Jul 2027 Rome, Italy More information View All Calls for Proposals for this Event Organized by: IPSA The Call for Papers is now open for the 29th IPSA World Congress of Political Science at Luiss Guido Carli in Rome, Italy, from 24-28 July 2027 . The #IPSA2027 World Congress will have a diverse program under the theme Uncertain Democracies: Rethinking Governance in a Changing Global System . Paper and closed panel proposals on any political science-related subject are welcome. Hundreds of open panels are awaiting your paper abstracts. Select the ones best related to your research. Note that you can still submit closed panel proposals until 4 November 2026 . Paper Submissions We invite you to submit a paper or a closed panel proposal. To submit, you will need to have an IPSA online account (free). While IPSA membership is not required for submission, it is mandatory for participation and registration for the IPSA World Congress. For more information, please visit the IPSA Individual Membership page. Researchers are invited to submit a paper proposal to a relevant track or to a specific open panel within a track. The track groups are: Congress Theme (CT) Track; General (GL) Tracks; Local Organizing Committee (LOC) Tracks; Research Committee (RC) Tracks. View Tracks Open to Submissions Paper and Closed Panel Submission Deadline: 4 November 2026 For more information about the 2027 IPSA World Congress, visit wc2027ipsa.org . SUBMIT A PAPER Please use the official hashtag, #IPSA2027 , when posting about the Congress."
     },
     {
       "id": "968b1937ee10",
