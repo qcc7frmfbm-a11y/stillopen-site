@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open — deadlines: Medical and health sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261130T223316Z
+DTSTAMP:20261130T223820Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -23,7 +23,7 @@ URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2112f58a1f30@still-open
-DTSTAMP:20261130T223316Z
+DTSTAMP:20261130T223820Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Knowledge and Innovation in the Context of Global Transfo
