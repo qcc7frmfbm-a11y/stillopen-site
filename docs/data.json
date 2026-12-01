@@ -1,6 +1,6 @@
 {
   "version": "0.24.0",
-  "generated_at": "2026-12-01T20:08:57+00:00",
+  "generated_at": "2026-12-01T20:46:28+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-01",
   "license": {
@@ -343,7 +343,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 167
+      "n": 166
     },
     {
       "name": "Natural sciences",
@@ -363,7 +363,7 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 76
+      "n": 75
     },
     {
       "name": "Humanities and the arts",
@@ -3051,12 +3051,6 @@
         {
           "source": "isa_sociology",
           "source_name": "International Sociological Association",
-          "url": "https://www.isa-sociology.org/call-for-submissions-dissertation-prize-in-sociology-of-childhood",
-          "published_date": "2026-07-31"
-        },
-        {
-          "source": "isa_sociology",
-          "source_name": "International Sociological Association",
           "url": "https://www.isa-sociology.org/social-resilience-in-times-of-polycrisis-and-ongoing-inequities-extended-deadline-for-abstracts-14-december-2026",
           "published_date": "2026-11-05"
         },
@@ -3065,12 +3059,6 @@
           "source_name": "International Sociological Association",
           "url": "https://www.isa-sociology.org/international-perspectives-on-mental-health-social-work",
           "published_date": "2026-11-06"
-        },
-        {
-          "source": "isa_sociology",
-          "source_name": "International Sociological Association",
-          "url": "https://www.isa-sociology.org/call-for-submissions-futures-research-best-graduate-student-paper-award",
-          "published_date": "2026-09-01"
         }
       ],
       "country": null,
@@ -3105,7 +3093,7 @@
         "global south",
         "sociology"
       ],
-      "text": "Call for submissions: Dissertation Prize in Sociology of Childhood Lola Fri, 31 Jul 2026 - 14:13 Call for submissions: Dissertation Prize in Sociology of Childhood 31 Jul 2026 0 mins read Tags Gender, Sexuality & Families Share: Share on Facebook Share on LinkedIn Copy link Related Articles RC49 NEWS 06 Nov 2026 International Perspectives on Mental Health Social Work A joint event between ISA RC49 Sociology of Mental Health and Illness & the European Social Work Association’s Mental Health Special Interest Group | 1 December 2026, 09:00-10:00 GMT International Perspectives on Mental Health Social Work RC49 NEWS 05 Nov 2026 Social Resilience in Times of Polycrisis and Ongoing Inequities | Extended deadline for abstracts: 14 December 2026 RC49 Online Symposium, 27 January 2027 Social Resilience in Times of Polycrisis and Ongoing Inequities | Extended deadline for abstracts: 14 December 2026 RC32 NEWS 09 Oct 2026 Call for submissions: RC32 Essay Competition for New Scholars from the Economic South Deadline: 21 March 2027 Call for submissions: RC32 Essay Competition for New Scholars from the Economic South Текст информационного письма (cfp-rc49-social-resilience-symposium-deadline-extended-14-december-2026.pdf): CALL FOR PAPERS AND CONTRIBUTIONS DEADLINE EXTENDED Social Resilience in Times of Polycrisis and Ongoing Inequities: Concepts, Cases, and Methodologies from Diverse Geographies and Communities International Online Symposium – Wednesday 27th January, 2027 International Sociological Association (ISA) Research Committee 49 (RC49): Sociology of Mental Health and Illness In Collaboration with: Contemporary societies face multiple, interconnected crises that affect mental health, social relations, and collective well-being. Armed conflicts, forced displacement, escalating rise of authoritarianism and transnational repression, climate change, public health emergencies, and socio-economic precarity and political instability, unfold in diverse historical and sociocultural contexts, often intersecting with and intensifying existing ongoing systemic inequalities. “Social resilience” provides an important framework for understanding how communities and social groups respond to such collective social trauma, such as through sustaining social relations, mobilising resources, and developing capacities for adaptation and transformation. Building on the work of early authors on communal resilience (e.g. Adger, 2000; Moscardino, 2007; Reich, Zuatra and Hall, 2010; Hermann, 2011; Keck and Sakdapolrak, 2013), and more recent contributions from non-Western scholars (e.g. Meili, 2020; Lee, 2025), we approach social resilience not simply as individuals' ability to cope with acute and chronic adversities, but as a collective capacity shaped by social relations, shared practices, institutional arrangements, and broader structural conditions. This perspective draws attention not only to how groups and communities cope with crises, but also to how they maintain resilience and resistance against normalized inequities, to make use of or adapt to changing circumstances, and to potentially transform deeply embedded structural conditions in which they live. From the perspective of the sociology of mental health and illness, this raises important questions about the connections between trauma and resilience across multiple levels of analysis, from the personal to the societal. How are collective capacities to respond to acute and/or chronic social traumas developed and sustained? What roles do interpersonal care, social support networks, communal solidarity and collective action, and institutions and embedded societal structures play? How do social and cultural contexts shape these processes, and how are their benefits and burdens distributed within and across collectives? The symposium aims to bring into conversation sociologists and researchers from other disciplines, mental health practitioners and professionals, and people engaged in community initiatives and activism. We welcome contributions that advance our understanding of “social resilience” through developing and refining concepts and theories, provide case studies from diverse geographies especially from marginalized and under- represented communities, and showcasing fruitful avenues of inquiry by the use of innovative methodologies that deepen our understanding of this complex and evolving phenomenon. Contribution and Participation Contributions addressing, but are not limited to, one or more of the following questions are welcome: 1. How is social resilience understood and experienced across different social and cultural contexts? How do historical experiences, cultural meanings, social relations, and collective identities shape the ways communities respond to acute and chronic collective social traumas? 2. How are social resilience, mental health, and social suffering connected? What roles do social support, belonging, solidarity, and community resources play in responding to distress and sustaining collective well-being? 3. How do social inequalities and institutional conditions shape collective capacities for resilience? How do differences in resources, opportunities, power, and social position influence responses to acute and chronic collective social traumas? How are the responsibilities and burdens of sustaining resilience distributed across social groups? 4. How is social resilience developed and sustained through social relations, collective practices, and institutions and societal structures? What can we learn from families, communities, informal support networks, mental health and other community-based services and initiatives, public, private and third sector institutions, and historically shaped societal structures and governance models? 5. How are social resilience, resistance, and social transformation related? Under what conditions do collective responses to acute and chronic collective social trauma enable positive adaptation, and when d",
+      "text": "Social Resilience in Times of Polycrisis and Ongoing Inequities | Extended deadline for abstracts: 14 December 2026 5 Nov 2026 0 mins read Share: Share on Facebook Share on LinkedIn Copy link",
       "event_kind": null
     },
     {
@@ -3305,8 +3293,50 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Love, Eros, and the Psyche",
+        "Jungian and archetypal approaches to love and desire",
+        "Love, the unconscious, projection, shadow, and individuation",
+        "Anima, animus, and contemporary critiques of gendered psychological models",
+        "Desire, fantasy, obsession, and the erotic imagination",
+        "Love, longing, absence, and the experience of otherness",
+        "Love as a way of knowing",
+        "Arts-based research, poetic inquiry, and embodied knowing",
+        "Attraction, beauty, and aesthetic experience",
+        "Love, attention, curiosity, and the ethics of encounter",
+        "Love in literature, art, and creative practice",
+        "Love poetry, erotic writing, and the language of desire",
+        "The expression of intimacy in music, dance, cinema",
+        "The erotic imagination across artistic movements",
+        "Creative practice as an expression or investigation of love",
+        "The relationship between artist, artwork, and audience",
+        "The body, desire, and intimacy",
+        "Queer love and non-normative relationships",
+        "Love, ageing, illness, and bodily change",
+        "Digital intimacy, virtual relationships, and artificial intelligence",
+        "Desire, consent, and relational ethics",
+        "Love, loss, and transformation",
+        "Love, trauma, healing, and therapeutic relationships",
+        "Forgiveness, reconciliation, and the limits of love",
+        "Love as a catalyst for psychological and creative transformation"
+      ],
+      "keywords": [
+        "love",
+        "eros",
+        "intimacy",
+        "psyche",
+        "desire",
+        "attachment",
+        "art",
+        "literature",
+        "gender",
+        "sexuality",
+        "jungian psychology",
+        "embodiment",
+        "ethics",
+        "transformation",
+        "relationships"
+      ],
       "text": "London Arts-Based Research Centre cultural studies and historical approaches gender studies and sexuality interdisciplinary online conferences theory deadline for submissions: December 15, 2026 Love, Actually? Eros and Intimacy in Arts-Based Research A Transdisciplinary Conference Organised by the London Arts-Based Research Centre (LABRC) Dates: February 8-9, 2027 Where: Online, via Zoom Proposal Deadline: December 15, 2026 Conference Page: https://labrc.co.uk/2026/11/19/love-actually/ Conference Fee: £100 Prices exclude booking fees Call for Presentations What does it mean to love? And what might love allow us to know? Love has long occupied a paradoxical place in human experience. It draws us towards others while unsettling our sense of self; it inspires acts of creativity, devotion, and care, yet also exposes us to longing, vulnerability, loss, and transformation. It can unite and divide, liberate and possess, illuminate and obscure. Across cultures and disciplines, love has been imagined as an emotion, a virtue, a biological impulse, a spiritual practice, a political force, and a way of understanding our relationship with the world. But what if love is not simply something we experience, represent, or study? What if love itself can become a way of knowing? This transdisciplinary conference invites scholars, artists, writers, researchers, therapists, practitioners, and creatives from all disciplines to explore love in its many forms, expressions, and contradictions. Moving beyond the exclusively romantic, we seek to examine love as an aesthetic, psychological, philosophical, cultural, embodied, and relational phenomenon. From the myth of Eros and Psyche to contemporary understandings of intimacy and attachment, from poetic longing to the ethics of care, from the chemistry of attraction to the transformative possibilities of artistic encounter, love continues to shape how we imagine ourselves and our relationships with others. In Jungian psychology and arts-based research, Eros has often been associated with relatedness, connection, and the movement towards relationship. Yet love also complicates the boundaries between self and other, desire and projection, intimacy and possession, knowledge and mystery. What happens when we allow ourselves to be affected by it? Can love deepen understanding without diminishing the otherness of what we seek to know? What emerges, and what do we learn, as we create? Art and literature have long provided spaces in which such questions can be explored without requiring their contradictions to be resolved. A poem may give form to longing without satisfying it. A painting may invite intimacy while preserving distance. Music may communicate experiences for which ordinary language remains inadequate. Through creative practice, love can become not only a subject of representation but a process of discovery. We invite 15-minute presentations that approach love as a question rather than a settled definition, and that explore its capacity to generate knowledge, creative expression, ethical responsibility, and transformation. Contributions may engage with, but are not limited to, the following themes: Love, Eros, and the Psyche: Eros and Psyche in mythology, literature, and psychology Jungian and archetypal approaches to love and desire Love, the unconscious, projection, shadow, and individuation Anima, animus, and contemporary critiques of gendered psychological models Desire, fantasy, obsession, and the erotic imagination Love, longing, absence, and the experience of otherness Love as a way of knowing: Eros as epistemology and research methodology Love, intuition, imagination, and relational knowledge Arts-based research, poetic inquiry, and embodied knowing Attraction, beauty, and aesthetic experience Love, attention, curiosity, and the ethics of encounter Love in literature, art, and creative practice: Representations of love across literary genres and periods Love poetry, erotic writing, and the language of desire Love in painting, photography, sculpture, and performance The expression of intimacy in music, dance, cinema The erotic imagination across artistic movements (Surrealism, Romanticism, Modernism, etc.) Creative practice as an expression or investigation of love The relationship between artist, artwork, and audience The body, desire, and intimacy: Embodied love, sensuality, and sexuality The neuroscience and psychology of attraction and attachment Touch, pleasure, vulnerability, and intimacy Queer love and non-normative relationships Love, ageing, illness, and bodily change Digital intimacy, virtual relationships, and artificial intelligence Desire, consent, and relational ethics Love, loss, and transformation: Unrequited love, heartbreak, and separation Grief, mourning, memory, and continuing bonds Love and the experience of absence Love, trauma, healing, and therapeutic relationships Forgiveness, reconciliation, and the limits of love Love as a catalyst for psychological and creative transformation Love, society, and the politics of care: Feminist, queer, and decolonial theories of love Love, power, possession, and social inequality Care ethics, compassion, and responsibility Motherhood, parenthood, kinship, and chosen families Friendship, community, belonging, and solidarity Love as resistance, activism, and political imagination The commodification of love and intimacy Love beyond the human: Ecological love and relationships with the natural world Biophilia, environmental care, and more-than-human intimacy Love for places, landscapes, objects, and cultural heritage Spiritual, mystical, and divine love Devotion, transcendence, and the sacred Love, technology, and emerging forms of relationality We welcome contributions from across the humanities, arts, social sciences, psychology, education, health, and related fields. We particularly encourage contributions that experiment with how love might be explored, communicated, or investigated through arti",
       "event_kind": "Conference"
     },
@@ -11800,74 +11830,6 @@
       ],
       "text": "GLOCAL 2027 Conference on Linguistic SocioCultural Anthropology: AI, Anthropological Intelligence (Call for Abstracts) Nhan Huynh • 11/25/2026 Announcement Call for Papers Date September 22, 2027 - September 25, 2027 Location United Kingdom Subject Fields Anthropology , Communication , Digital Humanities , Linguistics , Sociology The Global Council for Anthropological Linguistics (GLOCAL) invites abstracts for the GLOCAL Conference on Linguistic SocioCultural Anthropology 2027, themed \"AI, Anthropological Intelligence\", 22-25 September 2027, hybrid: online and at the University of Cambridge. The global expansion of soft and hard technologies, central to which is Artificial Intelligence, raises the question of how the human subject shall now communicatively position themselves in relation to these technologies, and the tension between artificial and anthropological intelligence. The GLOCAL centrally invites papers, organised colloquia, panels and posters on all facets of Linguistic SocioCultural Anthropology, Sociolinguistics, and Language and Society. Keynote speakers: Pia Pichler (Goldsmiths, University of London) and Serge Sharoff (University of Leeds), amongst others. Sessions run 9 am-6 pm UK time (BST; 08:00-17:00 UTC) on 22-24 September 2027, with an optional anthropological excursion on 25 September. Call for abstracts: we welcome general papers, panels, colloquia and posters. Abstracts may be up to 400 words, with titles up to 18 words. Deadline: 15 March 2027. Conference strands: https://glocal-consortium.link/theglocal2027/strands/ Full call and submission portal: https://glocal-consortium.link/theglocal2027/cfp/ Contact Information Nhan Huynh, Head of Communications The Global Council for Anthropological Linguistics (GLOCAL) Email: communications@glocal-consortium.link Contact form: https://glocal-consortium.link/theglocal2027/contact-the-glocal-2027/ Contact Email communications@glocal-consortium.link URL https://glocal-consortium.link/theglocal2027/cfp/ Attachments Call for abstracts image for the GLOCAL 2027 Conference, AI, Anthropological Intelligence, University of Cambridge (hybrid), 22-25 September 2027 Текст сайта конференции (https://glocal-consortium.link/theglocal2027/cfp/): CALL FOR ABSTRACTS Theme Conference Dates Speakers Citations and Publications Location Chronology Strands Submissions Presentations Fees THEME AI, Anthropological Intelligence The (SCOPUS / WoS / ISI) GLOCAL Conference on Linguistic SocioCultural Anthropology 2027, AI, Anthropological Intelligence , is timely. The global expansion of soft and hard technologies, central to which is Artificial Intelligence, has problematised the ontological realities of humanity, the increasing socialisation of humanity into these technologies, the mechanised subjugations of humanity to such generative automation, and the capacity of the human beyond that of generative artificial intelligence, inside and outside of the realm of communication. This unprecedented technological eruption and engulfment of humanity has forced attention to how we as humans must negotiate our discursive and interactive capacities with and through these technologies. Reactions have been complex: fear, uncertainty and trepidation, attempts to align with yet capitalise on new technologies, concern with current and future securities, deliberation on the survival of humanity, a retraining of humanity to compete with these technologies and to hence ameliorate fears of the redundancy of the human, a rethinking of human evolution and its ontology vis-à-vis intelligent technologies, and efforts to ensure that the capacities of the human continue to exceed those of artificial intelligence. However, a central response has been a patent shift in processes of human communication with and through these intelligent technologies. At the core of these discursive linkages between the human and technology is the anthropological question of how language and the social and cultural psychologies of these technologies overlap, that is, how the human subject shall now communicatively position themselves in relation to these technologies. The pathways to address this anthropological question include the following: Understanding the interactions and intersubjectivities of the human with and through emerging technologies Describing the purposes and legitimacies of interaction between the human and technologies Defining the purpose of technologies as devices that mediate human interaction and functional human existence Envisaging new possibilities through which technologies such as ChatGPT can mediate human interaction and purpose, not least of which are language, linguistics, communication, and the maintenance of semiotics at the core of human processes Negotiating the semiotics of these new technologies in (post)structural relation to the human Investigating the technologically mediated potentialities of the interactions of humans, as sentient and sapient beings The above factors crucially respond to the anthropological question of how humanity will communicate with and amongst these new technologies. Until the present time, this question has been inadequately addressed. Yet, the semiotics of interaction, communication, and mediation with relevance to technology are now universal, evidencing that anthropological attention to the discursive interactions of the human with and amongst the intelligent machine will ground resolutions to that which is the most significant issue in modern history, the subjugation of the human to, or the replacement of the human by, the intelligent machine. The (SCOPUS / WoS / ISI) GLOCAL Conference on Linguistic SocioCultural Anthropology 2027, themed AI , Anthropological Intelligence , will bring together linguistic and sociocultural anthropologists, and scholars and experts of technology, social planning, philosophy, sociology, cultural studies, critical theorists, as well as governments, industry forerunners, and beyond, in order to ",
       "event_kind": "Conference"
-    },
-    {
-      "id": "cfa76c16076a",
-      "title": "RC32 Essay Competition for New Scholars from the Economic South",
-      "organizer": "RC32",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-03-21",
-      "event_end": "2027-03-21",
-      "submission_deadline": "2027-03-21",
-      "location": "Online",
-      "format": "Online",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.783,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "isa_sociology",
-          "source_name": "International Sociological Association",
-          "url": "https://www.isa-sociology.org/call-for-submissions-rc32-essay-competition-for-new-scholars-from-the-economic-south",
-          "published_date": "2026-10-09"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "early_career",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [],
-      "sections": [
-        "How is social resilience understood and experienced across different social and cultural contexts?"
-      ],
-      "keywords": [
-        "social resilience",
-        "mental health",
-        "social suffering",
-        "social inequalities",
-        "collective trauma",
-        "social support",
-        "community resources",
-        "social transformation",
-        "cultural contexts",
-        "institutional conditions",
-        "collective action",
-        "narratives",
-        "cultural traditions",
-        "sociology of mental health",
-        "political instability"
-      ],
-      "text": "Call for submissions: RC32 Essay Competition for New Scholars from the Economic South Lola Fri, 9 Oct 2026 - 13:56 Call for submissions: RC32 Essay Competition for New Scholars from the Economic South 9 Oct 2026 0 mins read Share: Share on Facebook Share on LinkedIn Copy link Related Articles RC49 NEWS 06 Nov 2026 International Perspectives on Mental Health Social Work A joint event between ISA RC49 Sociology of Mental Health and Illness & the European Social Work Association’s Mental Health Special Interest Group | 1 December 2026, 09:00-10:00 GMT International Perspectives on Mental Health Social Work RC49 NEWS 05 Nov 2026 Social Resilience in Times of Polycrisis and Ongoing Inequities | Extended deadline for abstracts: 14 December 2026 RC49 Online Symposium, 27 January 2027 Social Resilience in Times of Polycrisis and Ongoing Inequities | Extended deadline for abstracts: 14 December 2026 RC32 NEWS 09 Oct 2026 Call for submissions: RC32 Essay Competition for New Scholars from the Economic South Deadline: 21 March 2027 Call for submissions: RC32 Essay Competition for New Scholars from the Economic South Текст информационного письма (cfp-rc49-social-resilience-symposium-deadline-extended-14-december-2026.pdf): CALL FOR PAPERS AND CONTRIBUTIONS DEADLINE EXTENDED Social Resilience in Times of Polycrisis and Ongoing Inequities: Concepts, Cases, and Methodologies from Diverse Geographies and Communities International Online Symposium – Wednesday 27th January, 2027 International Sociological Association (ISA) Research Committee 49 (RC49): Sociology of Mental Health and Illness In Collaboration with: Contemporary societies face multiple, interconnected crises that affect mental health, social relations, and collective well-being. Armed conflicts, forced displacement, escalating rise of authoritarianism and transnational repression, climate change, public health emergencies, and socio-economic precarity and political instability, unfold in diverse historical and sociocultural contexts, often intersecting with and intensifying existing ongoing systemic inequalities. “Social resilience” provides an important framework for understanding how communities and social groups respond to such collective social trauma, such as through sustaining social relations, mobilising resources, and developing capacities for adaptation and transformation. Building on the work of early authors on communal resilience (e.g. Adger, 2000; Moscardino, 2007; Reich, Zuatra and Hall, 2010; Hermann, 2011; Keck and Sakdapolrak, 2013), and more recent contributions from non-Western scholars (e.g. Meili, 2020; Lee, 2025), we approach social resilience not simply as individuals' ability to cope with acute and chronic adversities, but as a collective capacity shaped by social relations, shared practices, institutional arrangements, and broader structural conditions. This perspective draws attention not only to how groups and communities cope with crises, but also to how they maintain resilience and resistance against normalized inequities, to make use of or adapt to changing circumstances, and to potentially transform deeply embedded structural conditions in which they live. From the perspective of the sociology of mental health and illness, this raises important questions about the connections between trauma and resilience across multiple levels of analysis, from the personal to the societal. How are collective capacities to respond to acute and/or chronic social traumas developed and sustained? What roles do interpersonal care, social support networks, communal solidarity and collective action, and institutions and embedded societal structures play? How do social and cultural contexts shape these processes, and how are their benefits and burdens distributed within and across collectives? The symposium aims to bring into conversation sociologists and researchers from other disciplines, mental health practitioners and professionals, and people engaged in community initiatives and activism. We welcome contributions that advance our understanding of “social resilience” through developing and refining concepts and theories, provide case studies from diverse geographies especially from marginalized and under- represented communities, and showcasing fruitful avenues of inquiry by the use of innovative methodologies that deepen our understanding of this complex and evolving phenomenon. Contribution and Participation Contributions addressing, but are not limited to, one or more of the following questions are welcome: 1. How is social resilience understood and experienced across different social and cultural contexts? How do historical experiences, cultural meanings, social relations, and collective identities shape the ways communities respond to acute and chronic collective social traumas? 2. How are social resilience, mental health, and social suffering connected? What roles do social support, belonging, solidarity, and community resources play in responding to distress and sustaining collective well-being? 3. How do social inequalities and institutional conditions shape collective capacities for resilience? How do differences in resources, opportunities, power, and social position influence responses to acute and chronic collective social traumas? How are the responsibilities and burdens of sustaining resilience distributed across social groups? 4. How is social resilience developed and sustained through social relations, collective practices, and institutions and societal structures? What can we learn from families, communities, informal support networks, mental health and other community-based services and initiatives, public, private and third sector institutions, and historically shaped societal structures and governance models? 5. How are social resilience, resistance, and social transformation related? Under what conditions do collective responses to acute and chronic collective social trauma enable positive adaptation, and when",
-      "event_kind": null
     },
     {
       "id": "bcc8c418ef75",
