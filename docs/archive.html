@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=5515618eda">
+<link rel="stylesheet" href="style.css?v=02cb84b83d">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/archive">
@@ -405,9 +405,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     versions of the topics of calls in other languages; they are used only for matching. It runs
     entirely in your browser: your text is never sent anywhere.</p>
 
-    <p>Sources: <a href="stats#sources">60 so far, listed on the Statistics page</a>.
+    <p>Sources: <a href="stats#sources">61 so far, listed on the Statistics page</a>.
     The list keeps growing.</p>
-  <p id="about-generated" class="muted">210 conferences in the database. Data updated 1 December 2026, 04:22 UTC.</p>
+  <p id="about-generated" class="muted">206 conferences in the database. Data updated 1 December 2026, 04:22 UTC.</p>
   </div>
 </details>
 
@@ -467,9 +467,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <div class="calchoices subchoices"></div></details>
   </div>
   <section class="matcher" id="matcher" hidden>
-    <label for="mq"><b>Find calls for my paper</b> – paste your title, abstract or keywords</label>
+    <label for="mq"><b>Find calls for my paper</b> – paste its title and keywords (they work best) or the abstract</label>
     <textarea id="mq" rows="5"
-      placeholder="e.g. Affective polarisation and protest participation in Western Europe"></textarea>
+      placeholder="e.g. Affective polarisation and protest participation in Western Europe&#10;Keywords: polarisation, protest, social movements, Europe"></textarea>
     <div class="mbar">
       <button id="mgo" type="button">Find matching calls</button>
       <button id="mclear" type="button">Clear</button>
@@ -536,7 +536,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=830ba7fff6"></script>
+<script src="data.js?v=1cecd5cdca"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1383,7 +1383,9 @@ function renderChips(needle) {
 // --- подбор конференций под доклад (BM25 в браузере) ---
 // Запрос и карточки разбиваются на основы слов (стеммер Портера; британские
 // -ise/-isation/-our сводятся к -ize/-ization/-or). Оценка BM25 по полям:
-// название x3, дисциплины x2, организатор x1, текст объявления x1 (c.text).
+// название x3, дисциплины x2, организатор x1, текст объявления x0.5 (c.text; x1 у
+// карточек без ключевых тем и секций). Слово, повторённое в запросе, весит больше
+// (QTF): у аннотации повторы – её тема.
 // Остаются карточки с оценкой >= 25% от лучшей, не больше 40.
 const MATCH = (() => {
   const STOP = new Set((
@@ -1506,7 +1508,10 @@ const MATCH = (() => {
     return out;
   }
 
-  const W = {title: 3, sec: 2, kw: 2, disc: 2, org: 1, text: 1};
+  // текст объявления весит меньше сжатых полей: длинная аннотация делит с длинным
+  // призывом много общих слов (замер 01.12: аннотации 73% -> 85% «лучший в пятёрке»)
+  const W = {title: 3, sec: 2, kw: 2, disc: 2, org: 1, text: 0.5, textBare: 1};
+  const QTF = 2;            // вес повторов слова в запросе: 1 раз – 1, 2 – 1.5, 3 – 1.8
   const PREFIX = 7;        // общее начало основ, по которому формы считаются одним словом
   const FAMILY = 0.6;      // совпадение по «родственной» форме весит меньше точного
   const PHRASE = 0.5;      // бонус за словосочетание запроса, найденное подряд
@@ -1531,7 +1536,9 @@ const MATCH = (() => {
       for (const kw of card.keywords || []) add(kw, W.kw);
       add((card.disciplines || []).join(" "), W.disc);
       add(card.organizer || "", W.org);
-      add(card.text || "", W.text);
+      // у карточки без ключевых тем и секций текст – единственное описание темы
+      const bare = !(card.keywords || []).length && !(card.sections || []).length;
+      add(card.text || "", bare ? W.textBare : W.text);
       for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
       docs.push({card, tf, len, bi});
       total += len;
@@ -1553,6 +1560,9 @@ const MATCH = (() => {
   };
   function score(qterms) {
     const uniq = [...new Set(qterms)];
+    const qn = new Map();
+    for (const t of qterms) qn.set(t, (qn.get(t) || 0) + 1);
+    const qw = t => (QTF + 1) * qn.get(t) / (QTF + qn.get(t));
     // родственные формы каждого термина запроса (кроме него самого)
     const kin = new Map(uniq.map(t => [t, t.length >= PREFIX
       ? (index.fam.get(t.slice(0, PREFIX)) || []).filter(u => u !== t) : []]));
@@ -1573,7 +1583,7 @@ const MATCH = (() => {
           w = FAMILY;
         }
         if (!f) continue;
-        s += w * idfOf(used) * f * (k1 + 1) / (f + k1 * (1 - b + b * d.len / index.avg));
+        s += qw(t) * w * idfOf(used) * f * (k1 + 1) / (f + k1 * (1 - b + b * d.len / index.avg));
         hit.push(t); hl.push(used);
       }
       // словосочетание запроса встречается в объявлении подряд – «affective polarization»
@@ -2029,8 +2039,8 @@ function apply() {
     const n = VIEWALL.filter(c => passStatus(c)).length;
     document.getElementById("counter").textContent = `${n} ${n === 1 ? "call" : "calls"} to match against`;
     MATCH.hint([]);
-    render([], {text: "Paste the title, abstract or keywords of your paper above and press " +
-                      "“Find matching calls”. Use the filters to narrow the results."});
+    render([], {text: "Paste the title and keywords of your paper above (they work best; the abstract " +
+                      "works too) and press “Find matching calls”. Use the filters to narrow the results."});
     return;
   }
   document.getElementById("counter").textContent = MATCH.active

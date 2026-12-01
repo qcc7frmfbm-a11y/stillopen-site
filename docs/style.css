@@ -916,3 +916,43 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
   body::after { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg);
                 -webkit-mask-image: none; mask-image: none; height: calc(70px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* --- Check a call (страница Red flags, 01.12) --- */
+.checker[hidden], .ck-found[hidden] { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+           clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.ck-form { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.ck-form input { flex: 1 1 260px; min-width: 0; padding: 10px 16px; font: inherit; color: var(--text);
+                 background: var(--bg); border: 1px solid var(--border); border-radius: 999px; }
+.ck-form input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ck-form button { padding: 10px 22px; font: inherit; font-weight: 600; cursor: pointer;
+                  color: var(--primary-tx); background: var(--primary-bg); border: 0; border-radius: 999px; }
+.ck-form button:hover { background: var(--primary-hover); }
+.ck-form button:disabled { opacity: .6; cursor: default; }
+.ck-captcha:empty { display: none; }
+.ck-captcha { margin: 8px 0 0; }
+.ck-out .ck-note { margin: 10px 0 0; line-height: 1.5; }
+.ck-out .ck-wait { color: var(--muted); }
+.ck-out .ck-listed, .ck-out .ck-care { padding: 10px 14px; border-radius: 12px; background: var(--gray-bg); }
+.ck-out .ck-care { background: color-mix(in srgb, var(--orange-tx) 13%, var(--card)); }
+.ck-out a { color: var(--accent); }
+.ck-ans { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; border: 0; min-width: 0; }
+.ck-ans label { position: relative; display: inline-flex; align-items: center; padding: 4px 12px;
+                font-size: .86rem; color: var(--muted); cursor: pointer;
+                border: 1px solid var(--border); border-radius: 999px; }
+.ck-ans input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+.ck-ans label:has(input:checked) { color: var(--text); font-weight: 600; border-color: currentColor; }
+.ck-ans label.v-ok:has(input:checked) { color: var(--green-tx); }
+.ck-ans label.v-flag:has(input:checked) { color: var(--orange-tx); }
+.ck-ans label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.checklist .q .ck-found { grid-column: 2; margin: 6px 0 0; font-size: .9rem; color: var(--muted); line-height: 1.5; }
+.ck-found b { color: var(--text); font-weight: 600; }
+.ck-found q { color: var(--text); font-style: italic; }
+.ck-sum .ck-count { font-size: 1.05rem; margin: 6px 0 8px; }
+.ck-sum .n-flag { color: var(--orange-tx); }
+.ck-sum .n-ok { color: var(--green-tx); }
+.ck-sum .ck-reset { padding: 6px 14px; font: inherit; font-size: .92rem; color: var(--text); cursor: pointer;
+                    background: transparent; border: 1px solid var(--border); border-radius: 999px; }
+@media (max-width: 640px) {
+  .ck-ans, .checklist .q .ck-found { grid-column: auto; }
+}

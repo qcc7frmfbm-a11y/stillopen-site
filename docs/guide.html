@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=5515618eda">
+<link rel="stylesheet" href="style.css?v=02cb84b83d">
 <link rel="canonical" href="https://stillopen.org/guide">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -313,6 +313,22 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <span class="flag">worth a closer look</span></p>
   </section>
 
+  <!-- проверка по ссылке: без JavaScript блок скрыт, страница прежняя -->
+  <section class="chart checker" id="check" hidden>
+    <h2>Check a call</h2>
+    <p>Paste a link to a call or a conference website. We read the page once and mark the questions
+      below that it answers, with the words we found; the rest are for you. We don’t keep the link
+      or the page.</p>
+    <form class="ck-form" id="ck-form" novalidate>
+      <label class="sr-only" for="ck-url">Link to the call or the conference website</label>
+      <input id="ck-url" type="url" inputmode="url" autocomplete="off" autocapitalize="off"
+             spellcheck="false" placeholder="https://">
+      <button type="submit" id="ck-go">Check</button>
+    </form>
+    <div id="ck-captcha" class="ck-captcha"></div>
+    <div id="ck-out" class="ck-out" aria-live="polite"></div>
+  </section>
+
   <section class="chart checklist">
     <h2>The organisers</h2>
     <div class="q">
@@ -388,6 +404,276 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       questions above apply to every call, ours included.</p>
   </section>
 </main>
+<script>
+/* Check a call: ответы к вопросам, итог; цитаты со страницы – только как текст (textContent) */
+(function () {
+  var box = document.getElementById("check");
+  if (!box || !window.fetch || !window.Promise) return;
+  box.hidden = false;
+  var SITEKEY = "0x4AAAAAAGbnnr08ec2IY8r_";
+  var form = document.getElementById("ck-form"), input = document.getElementById("ck-url");
+  var btn = document.getElementById("ck-go"), out = document.getElementById("ck-out");
+  var qs = Array.prototype.slice.call(document.querySelectorAll(".checklist .q"));
+  var ANSWERS = [["ok", "Good sign"], ["flag", "Worth a closer look"], ["", "Not sure"]];
+
+  qs.forEach(function (q, i) {
+    var n = i + 1;
+    q.id = q.id || "q" + n;
+    var fs = document.createElement("fieldset");
+    fs.className = "ck-ans";
+    var lg = document.createElement("legend");
+    lg.className = "sr-only";
+    lg.textContent = "Your answer";
+    fs.appendChild(lg);
+    ANSWERS.forEach(function (a) {
+      var lab = document.createElement("label");
+      lab.className = "v-" + (a[0] || "none");
+      var inp = document.createElement("input");
+      inp.type = "radio"; inp.name = "ck-q" + n; inp.value = a[0];
+      if (!a[0]) inp.checked = true;
+      lab.appendChild(inp);
+      lab.appendChild(document.createTextNode(a[1]));
+      fs.appendChild(lab);
+    });
+    var found = document.createElement("p");
+    found.className = "ck-found";
+    found.hidden = true;
+    q.appendChild(fs);
+    q.appendChild(found);
+  });
+
+  // итог – после последнего раздела с вопросами
+  var first = qs.length ? qs[0].closest("section") : null;
+  if (first && !first.id) first.id = "questions";
+  var last = qs.length ? qs[qs.length - 1].closest("section") : null;
+  var sum = document.createElement("section");
+  sum.className = "chart ck-sum";
+  sum.id = "answers";
+  sum.innerHTML = '<h2>Your answers</h2><p class="ck-count" aria-live="polite"></p>' +
+    '<p class="muted">This is a checklist, not a verdict about the event: no single sign decides. ' +
+    'If several questions are worth a closer look, ask your supervisor or your library before you ' +
+    'submit or pay anything.</p><button type="button" class="ck-reset">Clear answers</button>';
+  if (last) last.parentNode.insertBefore(sum, last.nextSibling);
+  var countEl = sum.querySelector(".ck-count");
+
+  function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
+  function update() {
+    var flag = 0, ok = 0, none = 0;
+    qs.forEach(function (q, i) {
+      var c = q.querySelector('input[name="ck-q' + (i + 1) + '"]:checked');
+      var v = c ? c.value : "";
+      if (v === "flag") flag++; else if (v === "ok") ok++; else none++;
+    });
+    countEl.replaceChildren();
+    [[flag, "question worth a closer look", "questions worth a closer look", "n-flag"],
+     [ok, "good sign", "good signs", "n-ok"],
+     [none, "not answered", "not answered", "n-none"]].forEach(function (x, j) {
+      if (j) countEl.appendChild(document.createTextNode(" · "));
+      var b = document.createElement("b");
+      b.className = x[3];
+      b.textContent = x[0];
+      countEl.appendChild(b);
+      countEl.appendChild(document.createTextNode(" " + (x[0] === 1 ? x[1] : x[2])));
+    });
+  }
+  function clearAnswers() {
+    qs.forEach(function (q, i) {
+      var none = q.querySelector('input[name="ck-q' + (i + 1) + '"][value=""]');
+      if (none) none.checked = true;
+      q.classList.remove("ck-auto");
+      var f = q.querySelector(".ck-found");
+      f.hidden = true;
+      f.replaceChildren();
+    });
+    update();
+  }
+  document.addEventListener("change", function (e) {
+    var t = e.target;
+    if (t && t.name && t.name.indexOf("ck-q") === 0) { var q = t.closest(".q"); if (q) q.classList.remove("ck-auto"); update(); }
+  });
+  sum.querySelector(".ck-reset").addEventListener("click", function () { clearAnswers(); out.replaceChildren(); });
+  update();
+
+  function say(text, cls) {
+    var p = document.createElement("p");
+    p.className = "ck-note" + (cls ? " " + cls : "");
+    p.textContent = text;
+    out.appendChild(p);
+    return p;
+  }
+
+  // адрес как в check-index.json (norm_check_url в build_site.py)
+  function normUrl(s) {
+    var u;
+    try { u = new URL(/^[a-z][a-z0-9+.-]*:/i.test(s) ? s : "https://" + s); } catch (e) { return null; }
+    if (u.protocol !== "https:" && u.protocol !== "http:") return null;
+    var host = u.hostname.toLowerCase().replace(/^www[.]/, "");
+    if (!host || host.indexOf(".") < 0) return null;
+    return host + u.pathname.replace(/[/](index[.](html?|php))?$/, "") + (u.search || "");
+  }
+  var index = null;
+  function loadIndex() {
+    if (!index) index = fetch("check-index.json").then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; }).then(function (d) { return d || {calls: [], care: []}; });
+    return index;
+  }
+  function hex(buf) {
+    return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+  }
+  function careFor(host, care) {
+    if (!care || !care.length || !window.crypto || !crypto.subtle || !window.TextEncoder) return Promise.resolve(false);
+    var parts = host.split("."), names = [];
+    for (var i = 0; i < parts.length - 1; i++) names.push(parts.slice(i).join("."));
+    return Promise.all(names.map(function (d) {
+      return crypto.subtle.digest("SHA-256", new TextEncoder().encode("stillopen:" + d)).then(hex);
+    })).then(function (hs) { return hs.some(function (h) { return care.indexOf(h) >= 0; }); })
+      .catch(function () { return false; });
+  }
+
+  // капча Cloudflare Turnstile – только если задан ключ сайта; грузится при первом касании поля
+  var tsWidget = null, tsLoading = null;
+  function loadTurnstile() {
+    if (!SITEKEY) return Promise.resolve(null);
+    if (tsLoading) return tsLoading;
+    tsLoading = new Promise(function (res) {
+      window.stillOpenTurnstile = function () {
+        try {
+          tsWidget = window.turnstile.render("#ck-captcha", {sitekey: SITEKEY, size: "flexible",
+                                                            appearance: "interaction-only"});
+        } catch (e) { tsWidget = null; }
+        res(tsWidget);
+      };
+      var s = document.createElement("script");
+      s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=stillOpenTurnstile";
+      s.async = true;
+      s.onerror = function () { res(null); };
+      document.head.appendChild(s);
+    });
+    return tsLoading;
+  }
+  function captchaToken() {
+    if (!SITEKEY) return Promise.resolve("");
+    return loadTurnstile().then(function () {
+      if (tsWidget === null || !window.turnstile) return "";
+      return new Promise(function (res) {
+        var tries = 0;
+        (function poll() {
+          var t = "";
+          try { t = window.turnstile.getResponse(tsWidget) || ""; } catch (e) {}
+          if (t || ++tries > 50) res(t); else setTimeout(poll, 200);
+        })();
+      });
+    });
+  }
+  input.addEventListener("focus", loadTurnstile);
+
+  var REASONS = {
+    pdf: "This link is a PDF, and we read only web pages.",
+    blocked: "The site did not let us read the page.",
+    timeout: "The site took too long to answer.",
+    unreachable: "We could not reach this site. Please check the link.",
+    script_only: "The page is built by scripts, so we could not read its text.",
+    little_text: "The page has almost no text to read.",
+    not_html: "This link is not a web page.",
+    redirect: "The link redirects to an address we don’t follow."
+  };
+  var ERRORS = {
+    bad_url: "This doesn’t look like a link to a website.",
+    captcha: "The anti-robot check did not pass. Please try again."
+  };
+
+  function showSignals(res) {
+    var byQ = {};
+    (res.signals || []).forEach(function (s) { (byQ[s.q] = byQ[s.q] || []).push(s); });
+    var nFlag = 0, nOk = 0;
+    Object.keys(byQ).forEach(function (k) {
+      var q = qs[+k - 1];
+      if (!q) return;
+      var arr = byQ[k];
+      var kind = arr.some(function (s) { return s.kind === "flag"; }) ? "flag" : "ok";
+      var inp = q.querySelector('input[name="ck-q' + k + '"][value="' + kind + '"]');
+      if (inp) inp.checked = true;
+      q.classList.add("ck-auto");
+      var f = q.querySelector(".ck-found");
+      f.replaceChildren();
+      var head = document.createElement("b");
+      head.textContent = "On the page: ";
+      f.appendChild(head);
+      arr.filter(function (s) { return s.kind === kind; }).forEach(function (s, j) {
+        f.appendChild(document.createTextNode((j ? " " : "") + s.note + (s.quote || s.detail ? " – " : ".")));
+        if (s.quote) { var qq = document.createElement("q"); qq.textContent = s.quote; f.appendChild(qq); }
+        else if (s.detail) f.appendChild(document.createTextNode(s.detail));
+      });
+      f.hidden = false;
+      if (kind === "flag") nFlag++; else nOk++;
+    });
+    update();
+    var rest = qs.length - nFlag - nOk;
+    var p = say("");
+    p.appendChild(document.createTextNode("We read " + (res.host || "the page") + (res.title ? " (" : "")));
+    if (res.title) { var t = document.createElement("i"); t.textContent = res.title.slice(0, 120); p.appendChild(t); p.appendChild(document.createTextNode(")")); }
+    p.appendChild(document.createTextNode(nFlag + nOk === 0
+      ? ". It doesn’t answer any of the questions by itself, so they are all for you. "
+      : ". It answers " + plural(nFlag + nOk, "question", "questions") + ": " + nFlag +
+        " worth a closer look, " + plural(nOk, "good sign", "good signs") + ". The other " + rest +
+        (rest === 1 ? " is" : " are") + " for you. "));
+    var a = document.createElement("a");
+    a.href = "#questions";
+    a.textContent = "Go to the questions";
+    p.appendChild(a);
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var raw = input.value.trim();
+    clearAnswers();
+    out.replaceChildren();
+    if (!raw) { say("Paste a link to a call or a conference website."); return; }
+    var key = normUrl(raw);
+    if (!key) { say(ERRORS.bad_url); return; }
+    var host = key.split("/")[0];
+    if (host === "stillopen.org" || host.slice(-14) === ".stillopen.org") {
+      say("That is a Still Open page. Paste the conference’s own website or the original call."); return;
+    }
+    btn.disabled = true;
+    var wait = say("Reading the page…", "ck-wait");
+    var idxP = loadIndex();
+    var careP = idxP.then(function (idx) { return careFor(host, idx.care); });
+    var apiP = captchaToken().then(function (token) {
+      return fetch("/api/check", {method: "POST", headers: {"content-type": "application/json"},
+                                  body: JSON.stringify({url: raw, token: token})});
+    }).then(function (r) { return r.json(); }).catch(function () { return {ok: false, error: "unavailable"}; });
+    Promise.all([idxP, careP, apiP]).then(function (all) {
+      var idx = all[0], care = all[1], res = all[2] || {ok: false, error: "unavailable"};
+      if (tsWidget !== null && window.turnstile) { try { window.turnstile.reset(tsWidget); } catch (e) {} }
+      btn.disabled = false;
+      wait.remove();
+      var hit = null;
+      for (var i = 0; i < idx.calls.length; i++) if (idx.calls[i][0] === key) { hit = idx.calls[i]; break; }
+      if (hit) {
+        var p = say("This call is listed on Still Open: ", "ck-listed");
+        var a = document.createElement("a");
+        a.href = "call-" + hit[1] + ".html";
+        a.textContent = hit[2];
+        p.appendChild(a);
+        p.appendChild(document.createTextNode(hit[3] === "past" ? " (in the archive)." : "."));
+        p.appendChild(document.createTextNode(" A listing is not an endorsement: the questions still apply."));
+      }
+      if (care) say("We suggest checking this one especially carefully: look up the organiser and the " +
+                    "committee yourself before you submit or pay anything.", "ck-care");
+      if (!res.ok) {
+        say((ERRORS[res.error] || "The automatic check is not available right now.") +
+            " You can still answer the questions below yourself.");
+      } else if (!res.readable) {
+        say((REASONS[res.reason] || (/^http_404$/.test(res.reason || "") ? "The page was not found." :
+             "The site answered with an error.")) + " You can still answer the questions below yourself.");
+      } else {
+        showSignals(res);
+      }
+    });
+  });
+})();
+</script>
 
 <footer>
   <p id="generated">Still Open · v0.24.0 · data updated 1 December 2026, 04:22 UTC</p>

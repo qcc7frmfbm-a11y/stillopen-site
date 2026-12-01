@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-01T19:29:39+00:00",
+  "generated_at": "2026-12-01T20:08:57+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-01",
   "license": {
@@ -137,6 +137,10 @@ window.CONF_DATA = {
     {
       "name": "BISA (events)",
       "url": "https://www.bisa.ac.uk/events"
+    },
+    {
+      "name": "DVPW (Call for Papers)",
+      "url": "https://www.dvpw.de/call-papers"
     },
     {
       "name": "Philosophy of Science Association: calendar RSS",
@@ -339,7 +343,7 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 171
+      "n": 167
     },
     {
       "name": "Natural sciences",
@@ -359,12 +363,12 @@ window.CONF_DATA = {
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 78
+      "n": 76
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 76
+      "n": 74
     }
   ],
   "feeds": [
@@ -1255,7 +1259,7 @@ window.CONF_DATA = {
         "official_url"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "status": "open",
       "sources": [
         {
@@ -1263,6 +1267,18 @@ window.CONF_DATA = {
           "source_name": "PhilEvents (CFPs)",
           "url": "https://philevents.org/event/show/154185",
           "published_date": null
+        },
+        {
+          "source": "philsci_calendar_rss",
+          "source_name": "Philosophy of Science Association: calendar RSS",
+          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=283327711",
+          "published_date": "2026-10-26"
+        },
+        {
+          "source": "shot",
+          "source_name": "Society for the History of Technology",
+          "url": "https://www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-in-history-and-philosophy-of-science-and-technology-at-the-university-of-toronto-janus-faced-science-models-metaphors-and-misrepresentations/",
+          "published_date": "2026-10-02"
         }
       ],
       "country": "Canada",
@@ -1314,167 +1330,6 @@ window.CONF_DATA = {
         "science studies"
       ],
       "text": "CFP: Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027 Submission deadline: December 4, 2026 Conference date(s): April 2, 2027 - April 3, 2027 This event is available both online and in-person Conference Venue: Institute for the History and Philosophy of Science and Technology, University of Toronto Toronto, Canada Topic areas General Philosophy of Science Philosophy of Science, Miscellaneous Details The Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto is pleased to announce the call for papers for our annual graduate conference. This year our theme is Janus-Faced Science: Models, Metaphors, and (Mis)representations. Please see below for details. Submissions are due December 4, 2026. Janus is a two-faced Roman god often taken to symbolize opposites and contrasts. Models, metaphors and (mis)representations in science have a similar kind of duality: the search for truth sometimes requires turning a blind eye to the false assumptions made in the process. This conference explores the ways in which such practices can facilitate and distort scientific understanding. We welcome proposals related to models, metaphors, and (mis)representations from graduate and early-career scholars in history, philosophy, and broader humanistic studies of science. Below are questions we are interested in: Are idealizations just stepping stones towards the truth, or are they themselves ever the end goal? How does acknowledging false assumptions change the ways in which science is viewed, used, or practiced? When have scientists explicitly decided to make assumptions in their work and how did they justify their decisions? How do measurements or representations of invisible phenomena influence our understanding of processes we cannot directly observe? How can we think critically about the relationship between theoretical or idealized constructs, and reality? How are specific communities differentially impacted by the benefits or harms of scientific idealisation? How does the use of idealizations in science impact science communication, funding, or policy? The conference will take place on April 2-3, 2027 at the University of Toronto. Accepted proposals will be matched with a University of Toronto faculty commentator who will provide feedback on the presentation. Those accepted will also have the option to publish their paper in the conference proceedings alongside the faculty commentary in our graduate journal Spontaneous Generations ( https://spontaneousgenerations.com ) Application instructions: Proposals are due by December 4, 2026 and can be submitted using this form: https://docs.google.com/forms/d/e/1FAIpQLSdF4Ur2MBHgEtgl9AN_2vNYsCeuWFQGziCgzxJBGoqbvJ2l6Q/viewform . We intend to respond to all proposals by January 11, 2027. Proposals should be about 500 words (references excluded). Clearly state the main argument of the presentation and how it connects to the conference theme. Once accepted, participants must provide a full paper (max. 8000 words) by February 26, 2027. The conference will be a hybrid format. Please specify whether you would like to attend virtually through Zoom or on-site in Toronto (we will prioritize in-person papers). There is no conference fee, and we are unable to cover travel or accommodation costs. If you have any questions, please reach out to [email protected] . Hongyu Chen, Rebecca Muscant, Kye Palider, and Luna Wang IHPST Graduate Conference Organization Team University of Toronto Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Hongyu Chen Enter your message below. Your message has been sent. Close Report \"Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://spontaneousgenerations.com/): Current issue · Volume 13, Issue 1 Beyond Anthropocentrism: Non-Human Agents and Objects in Science This issue examines how non-human objects and agents participate in and co-produce scientific knowledge. Read the issue Browse the archive Published 2026 Articles 4 Open access Free to read Inside the issue Articles in this issue Complete table of contents Mediating Science: Draper’s Tithonic Rays and Lunar Photography Giulio Galimberti This article examines John William Draper’s practice of lunar photography and his proposal of the so-called “tithonic rays” to argue that scientific phenomena emerge through the material and operational affordances of technical media rather than being merely recorded by them. The article offers... Article page The Dimensions of Value-Ladenness in Dementia Measurement Isabella Braga Dementia staging—the tracking of the progression of dementia—has become a crucial exercise in meeting the healthcare needs of an aging global population with unprecedentedly high life expectancies. Dementia-staging instruments—the tests and/or interviews used to assess the severity of... Article page Hamsters, Pet Trade and Biosecurity During the 2022 COVID-19 Outbreaks in Hong Kong Rachel Yang This paper uses the 2022 mass culling of pet hamsters in Hong Kong during COVID-19 to explore the biosecurity logics that guide responses to zoonotic outbreaks. Drawing on post-humanist perspectives and infrastructure studies, this paper demonstrates how disease transmission emerges through... Article page Can We Epistemically Trust Conversational AI Testimony? Parker DuVall Why do we distrust conversational AI (CAI) testifiers? That is to say, why do many have the intuition that CAI are less epistemically trustworthy than a standard human testifie",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "7aca4f6076bf",
-      "title": "Graduate Conference in History and Philosophy of Science and Technology",
-      "organizer": "Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto",
-      "disciplines": [
-        "History and archaeology"
-      ],
-      "event_start": "2027-04-02",
-      "event_end": "2027-04-03",
-      "submission_deadline": "2026-12-04",
-      "location": "Toronto",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "title",
-        "organizer",
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philsci_calendar_rss",
-          "source_name": "Philosophy of Science Association: calendar RSS",
-          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=283327711",
-          "published_date": "2026-10-26"
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "travel_support": false,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Models",
-        "Metaphors",
-        "(Mis)representations",
-        "Idealizations as stepping stones",
-        "False assumptions",
-        "Scientific assumptions",
-        "Invisible phenomena",
-        "Theoretical constructs and reality",
-        "Science communication",
-        "Funding",
-        "Policy"
-      ],
-      "keywords": [
-        "science",
-        "technology",
-        "philosophy",
-        "history",
-        "models",
-        "metaphors",
-        "misrepresentation",
-        "idealization",
-        "assumptions",
-        "representation",
-        "scientific understanding",
-        "humanities",
-        "epistemology",
-        "scientific practice",
-        "political science"
-      ],
-      "text": "CFP: Graduate Conference in History and Philosophy of Science and Technology at the University of Toronto– Janus-Faced Science: Models, Metaphors, and (Mis)representations The Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto is pleased to announce the call for papers for our annual graduate conference. This year our theme is Janus-Faced Science: Models, Metaphors, and (Mis)representations. Please see below for details. Submissions are due December 4, 2026 via this form . Janus is a two-faced Roman god often taken to symbolize opposites and contrasts. Models, metaphors and (mis)representations in science have a similar kind of duality: the search for truth sometimes requires turning a blind eye to the false assumptions made in the process. This conference explores the ways in which such practices can facilitate and distort scientific understanding. We welcome proposals related to models, metaphors, and (mis)representations from graduate and early-career scholars in history, philosophy, and broader humanistic studies of science. Below are questions we are interested in: Are idealizations just stepping stones towards the truth, or are they themselves ever the end goal? How does acknowledging false assumptions change the ways in which science is viewed, used, or practiced? When have scientists explicitly decided to make assumptions in their work and how did they justify their decisions? How do measurements or representations of invisible phenomena influence our understanding of processes we cannot directly observe? How can we think critically about the relationship between theoretical or idealized constructs, and reality? How are specific communities differentially impacted by the benefits or harms of scientific idealisation? How does the use of idealizations in science impact science communication, funding, or policy? The conference will take place on April 2-3, 2027 at the University of Toronto. Accepted proposals will be matched with a University of Toronto faculty commentator who will provide feedback on the presentation. Those accepted will be considered for publication in the conference proceedings in our graduate journal Spontaneous Generations , alongside the faculty commentary. Application instructions: Proposals are due by December 4, 2026 and can be submitted using this form . We intend to respond to all proposals by January 11, 2027. Proposals should be about 500 words (references excluded). Clearly state the main argument of the presentation and how it connects to the conference theme. Once accepted, participants must provide a full paper (max. 8000 words) by February 26, 2027. The conference will be a hybrid format. Please specify whether you would like to attend virtually through Zoom or on-site in Toronto (we will prioritize in-person papers). There is no conference fee, and we are unable to cover travel or accommodation costs. If you have any questions, please reach out to hapsatconference@gmail.com . Sincerely, Hongyu Chen, Rebecca Muscant, Kye Palider, and Luna Wang IHPST Graduate Conference Organization Team HAPSAT Course Union University of Toronto This conference will be a 2-day hybrid event, held at the University of Toronto. Please specify whether you would like to attend virtually through Zoom or on-site in Toronto (we will prioritize in-person papers). There is no registration fee.",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "58afc90c33f5",
-      "title": "Janus-Faced Science: Models, Metaphors, and (Mis)representations",
-      "organizer": "Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto",
-      "disciplines": [
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-04-02",
-      "event_end": "2027-04-03",
-      "submission_deadline": "2026-12-04",
-      "location": "Toronto",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "shot",
-          "source_name": "Society for the History of Technology",
-          "url": "https://www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-in-history-and-philosophy-of-science-and-technology-at-the-university-of-toronto-janus-faced-science-models-metaphors-and-misrepresentations/",
-          "published_date": "2026-10-02"
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "travel_support": false,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Models",
-        "Metaphors",
-        "(Mis)representations",
-        "Idealizations as stepping stones",
-        "False assumptions",
-        "Scientific assumptions",
-        "Invisible phenomena",
-        "Theoretical constructs and reality",
-        "Idealizations in science communication",
-        "Idealizations in funding",
-        "Idealizations in policy"
-      ],
-      "keywords": [
-        "models",
-        "metaphors",
-        "misrepresentation",
-        "idealization",
-        "assumptions",
-        "science communication",
-        "scientific practice",
-        "history of science",
-        "philosophy of science",
-        "humanities",
-        "scientific funding",
-        "policy",
-        "epistemology",
-        "scientific realism",
-        "social impact"
-      ],
-      "text": "Dear SHOT community, The Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto is pleased to announce the call for papers for their annual graduate conference. This year the theme is Janus-Faced Science: Models, Metaphors, and (Mis)representations. Please see below for details. Submissions are due December 4, 2026 via this form . Janus is a two-faced Roman god often taken to symbolize opposites and contrasts. Models, metaphors and (mis)representations in science have a similar kind of duality: the search for truth sometimes requires turning a blind eye to the false assumptions made in the process. This conference explores the ways in which such practices can facilitate and distort scientific understanding. We welcome proposals related to models, metaphors, and (mis)representations from graduate and early-career scholars in history, philosophy, and broader humanistic studies of science. Below are questions we are interested in: Are idealizations just stepping stones towards the truth, or are they themselves ever the end goal? How does acknowledging false assumptions change the ways in which science is viewed, used, or practiced? When have scientists explicitly decided to make assumptions in their work and how did they justify their decisions? How do measurements or representations of invisible phenomena influence our understanding of processes we cannot directly observe? How can we think critically about the relationship between theoretical or idealized constructs, and reality? How are specific communities differentially impacted by the benefits or harms of scientific idealisation? How does the use of idealizations in science impact science communication, funding, or policy? The conference will take place on April 2-3, 2027 at the University of Toronto. Accepted proposals will be matched with a University of Toronto faculty commentator who will provide feedback on the presentation. Those accepted will be considered for publication in the conference proceedings in our graduate journal Spontaneous Generations , alongside the faculty commentary. Application instructions: Proposals are due by December 4, 2026 and can be submitted using this form . We intend to respond to all proposals by January 11, 2027. Proposals should be about 500 words (references excluded). Clearly state the main argument of the presentation and how it connects to the conference theme. Once accepted, participants must provide a full paper (max. 8000 words) by February 26, 2027. The conference will be a hybrid format. Please specify whether you would like to attend virtually through Zoom or on-site in Toronto (we will prioritize in-person papers). There is no conference fee, and we are unable to cover travel or accommodation costs. If you have any questions, please reach out to hapsatconference@gmail.com . Sincerely, Hongyu Chen, Rebecca Muscant, Kye Palider, and Luna Wang IHPST Graduate Conference Organization Team HAPSAT Course Union University of Toronto",
       "event_kind": "Conference"
     },
     {
@@ -2627,7 +2482,7 @@ window.CONF_DATA = {
         "format"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "status": "open",
       "sources": [
         {
@@ -2635,6 +2490,12 @@ window.CONF_DATA = {
           "source_name": "PhilEvents (CFPs)",
           "url": "https://philevents.org/event/show/153357",
           "published_date": null
+        },
+        {
+          "source": "philsci_calendar_rss",
+          "source_name": "Philosophy of Science Association: calendar RSS",
+          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=276004265",
+          "published_date": "2026-10-26"
         }
       ],
       "country": "United States",
@@ -2678,74 +2539,6 @@ window.CONF_DATA = {
       ],
       "text": "CFP: 2027 Philosophy of Social Science Roundtable Philosophy of Social Science Roundtable Submission deadline: December 11, 2026 Conference date(s): March 12, 2027 - March 13, 2027 Conference Venue: Claremont McKenna College Claremont, United States Topic areas General Philosophy of Science Philosophy of Social Science Details We welcome extended abstracts (between 600-1200 words) for papers on any topic in the philosophy of the social sciences, especially those that allow interdisciplinary research connections and that are consequential for practicing social scientists. Papers in all areas of the philosophy of the social sciences are encouraged, including in the philosophy of economics and political science, as well as in underrepresented areas, such as the philosophy of psychology and philosophy of history. The two-day workshop will allow intensive discussion of the work of its contributors. Selected papers will be published in a special issue of Philosophy of the Social Sciences . Please email submissions to [email protected] no later than December 11, 2026. Abstracts should be anonymized and attached to the email as a Microsoft Word document. In the body of the email, please include your full name and affiliation. We may have a small amount of funding available to partially subsidize travel for graduate students whose papers are accepted and who have no access to institutional funding. Please indicate in your email if you would like to be considered for such a subsidy. This year’s Roundtable will include keynote addresses from Seva Gunitsky (Political Science, University of Toronto) and Lauren Ross (Logic and Philosophy of Science, UC Irvine). The 2027 Roundtable is supported by the Dean of Faculty’s Office, Faculty Research Committee, Gould Center for Humanistic Studies, and Department of Philosophy at Claremont McKenna College. https://possrt.wordpress.com Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: S. Andrew Schroeder Enter your message below. Your message has been sent. Close Report \"2027 Philosophy of Social Science Roundtable\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://possrt.wordpress.com): Announcements Upcoming Roundtable This year’s Philosophy of Social Science Roundtable will be held at Claremont McKenna College in Claremont, California, March 12-13, 2027. The deadline for abstracts is December 11, 2026. More information can be found here . Roundtable Executive Board David Henderson , University of Nebraska, Lincoln Jennifer Jhun , Duke University Kareem Khalifa , University of California, Los Angeles Ron Mallon , Washington University, St. Louis Cailin O’Connor , University of California, Irvine Mark Risjord , Emory University Paul Roth , University of California, Santa Cruz Armin Schulz, Kansas University Jonathan Tsou , University of Texas, Dallas Deborah Tollefsen , University of Memphis Stephen Turner , University of South Florida Sign up for our mailing list We use the mailing list to inform you of the upcoming roundtable and its call for papers. ← Back Thank you for your response. ✨ Copyright Your Company Name – All rights reserved",
       "event_kind": "Conference"
-    },
-    {
-      "id": "0ab535928fc4",
-      "title": "Philosophy of Social Science Roundtable",
-      "organizer": "Claremont McKenna College",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-03-12",
-      "event_end": "2027-03-13",
-      "submission_deadline": "2026-12-11",
-      "location": "Claremont",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philsci_calendar_rss",
-          "source_name": "Philosophy of Science Association: calendar RSS",
-          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=276004265",
-          "published_date": "2026-10-26"
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "philosophy of the social sciences",
-        "philosophy of economics",
-        "philosophy of political science",
-        "philosophy of psychology",
-        "philosophy of history"
-      ],
-      "keywords": [
-        "social sciences",
-        "philosophy",
-        "economics",
-        "political science",
-        "psychology",
-        "history",
-        "interdisciplinary research",
-        "social scientists",
-        "logic",
-        "science",
-        "keynote addresses",
-        "humanistic studies",
-        "political philosophy"
-      ],
-      "text": "Submit extended abstracts (600-1200 words) on any topic in philosophy of the social sciences for consideration for POSS-RT, held in Claremont, CA, March 12-13, 2027. 2027 Philosophy of Social Science Roundtable March 12-13, Claremont McKenna College (Claremont, CA, USA) Call for Abstracts We welcome extended abstracts (between 600-1200 words) for papers on any topic in the philosophy of the social sciences, especially those that allow interdisciplinary research connections and that are consequential for practicing social scientists. Papers in all areas of the philosophy of the social sciences are encouraged, including in the philosophy of economics and political science, as well as in underrepresented areas, such as the philosophy of psychology and philosophy of history. The two-day workshop, to be held at Claremont McKenna College, March 12-13, 2027, will allow intensive discussion of the work of its contributors. Selected papers will be published in a special issue of Philosophy of the Social Sciences . Please email submissions to phi.soc.sci@gmail.com no later than December 11, 2026. Abstracts should be anonymized and attached to the email as a Microsoft Word document. In the body of the email, please include your full name and affiliation. We may have a small amount of funding available to partially subsidize travel for graduate students whose papers are accepted and who have no access to institutional funding. Please indicate in your email if you would like to be considered for such a subsidy. This year’s Roundtable will include keynote addresses from Seva Gunitsky (Political Science, University of Toronto) and Lauren Ross (Logic and Philosophy of Science, UC Irvine). The 2027 Roundtable is supported by the Dean of Faculty’s Office, Faculty Research Committee, Gould Center for Humanistic Studies, and Department of Philosophy at Claremont McKenna College.",
-      "event_kind": null
     },
     {
       "id": "bcc650510c82",
@@ -3237,7 +3030,7 @@ window.CONF_DATA = {
       "location": null,
       "format": "Online",
       "official_url": "https://forms.cloud.microsoft/e/E6r7tBQHg8",
-      "site_is_form": false,
+      "site_is_form": true,
       "confidence": 0.633,
       "field_flags": [
         "title",
@@ -11818,90 +11611,6 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
-      "id": "6510b05bc09f",
-      "title": "El Espíritu y la Missio Dei: continuidades y discontinuidades en el pentecostalismo caribeño",
-      "organizer": "Sociedad para la Teología Pentecostal Caribeña (STPC)",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-08-05",
-      "event_end": "2027-08-07",
-      "submission_deadline": "2027-03-15",
-      "location": "Caribe",
-      "format": "Hybrid",
-      "official_url": "https://www.scptheology.org/es/call-for-papers",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "upenn_cfp_intl",
-          "source_name": "UPenn CFP (international conferences)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110550",
-          "published_date": "2026-11-21"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": 50.0,
-      "fee_max": 75.0,
-      "fee_currency": "USD",
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "Spanish",
-        "English"
-      ],
-      "sections": [
-        "Biblia Hebrea / Antiguo Testamento",
-        "Nuevo Testamento",
-        "Teología sistemática",
-        "Teología práctica y pastoral",
-        "Misiones pentecostales",
-        "Historia del pentecostalismo",
-        "Cristianismo global",
-        "Pneumatología pentecostal",
-        "Pentecostalismo caribeño",
-        "Educación pentecostal",
-        "Diálogo interdenominacional e interreligioso",
-        "Recepción y difusión a través de los medios de comunicación",
-        "Mujeres y hombres pentecostales",
-        "Relación entre el Espíritu y la Missio Dei",
-        "Formación eclesial",
-        "Compromiso intercultural"
-      ],
-      "keywords": [
-        "pentecostalism",
-        "caribbean",
-        "pneumatology",
-        "missio dei",
-        "theology",
-        "evangelization",
-        "interculturality",
-        "historical theology",
-        "global christianity",
-        "spiritual empowerment",
-        "social commitment",
-        "ecclesiastical formation",
-        "transnational networks",
-        "biblical studies",
-        "comparative religion"
-      ],
-      "text": "Sociedad para la Teología Pentecostal Caribeña (STPC) interdisciplinary international conferences journals and collections of essays online conferences religion deadline for submissions: March 15, 2027 Tema: El Espíritu y la Missio Dei: continuidades y discontinuidades en el pentecostalismo caribeño Fechas: 5–7 de agosto de 2027 Modalidad: Presencial en el Caribe (sede por anunciar) y virtual (Zoom) Horario: 08:30–17:30 (AST) Idiomas: español e inglés Fecha límite para resúmenes: 15 de marzo de 2027, a las 17:00 (AST) Tema de la conferencia La relación entre el Espíritu y la Missio Dei constituye una dimensión fundamental de la reflexión teológica cristiana. Dentro de las tradiciones pentecostales, la obra del Espíritu Santo ha moldeado históricamente las concepciones sobre la evangelización, la vida eclesial, el empoderamiento espiritual, el compromiso social y la participación de la iglesia en la misión de Dios en el mundo. Sin embargo, el pentecostalismo caribeño no constituye un fenómeno estático ni homogéneo. Su desarrollo histórico se ha caracterizado por continuidades, discontinuidades, tensiones y transformaciones que reflejan cambios en los compromisos teológicos, los encuentros culturales, las estructuras institucionales y las relaciones transnacionales. Desde sus orígenes históricos y sus trayectorias misioneras hasta sus expresiones contemporáneas en el Caribe y su diáspora, el pentecostalismo ha negociado continuamente su identidad teológica y su participación en la Missio Dei. La Sociedad para la Teología Pentecostal Caribeña (STPC) invita a académicos, investigadores, teólogos, educadores, estudiantes de posgrado y profesionales del ministerio a participar en su conferencia académica de 2027, El Espíritu y la Missio Dei: continuidades y discontinuidades en el pentecostalismo caribeño . Esta conferencia busca examinar críticamente cómo las comunidades pentecostales caribeñas han comprendido, encarnado, negociado y transformado su participación en la Missio Dei. Se prestará especial atención a la relación entre la pneumatología y la misionología, las redes a través de las cuales circulan las ideas teológicas, las prácticas eclesiales y las expresiones culturales, entre otros aspectos. En lugar de presuponer una comprensión uniforme de la misión pentecostal, la conferencia acoge propuestas desde perspectivas críticas, históricas, bíblicas, teológicas e interdisciplinarias que exploren tanto las continuidades como las discontinuidades que configuran las identidades y las prácticas pentecostales caribeñas. Se alientan especialmente las contribuciones que examinen la relación entre el Espíritu Santo, la formación eclesial, el compromiso intercultural, la educación teológica y las transformaciones de las redes pentecostales en el Caribe y más allá de sus fronteras. Público destinatario Se invita a participar a estudiantes, profesores, investigadores, ministros, teólogos y profesionales de disciplinas afines. Las personas interesadas deberán presentar un resumen (abstract) de hasta 250 palabras. Requisitos del resumen El objetivo de la investigación y la pregunta que orienta o sustenta la investigación o reflexión El marco teórico o conceptual La metodología y las fuentes consultadas Una síntesis de los principales resultados esperados o alcanzados Una extensión máxima de 250 palabras Cinco palabras clave Áreas temáticas Las propuestas de ponencias podrán abordar una amplia variedad de temas relacionados con los estudios bíblicos, teológicos y eclesiales, incluidos, entre otros: Biblia Hebrea / Antiguo Testamento; Nuevo Testamento; Teología sistemática; Teología práctica y pastoral; Misiones pentecostales; Historia del pentecostalismo; Cristianismo global; Pneumatología pentecostal; Pentecostalismo caribeño; Educación pentecostal; Diálogo interdenominacional e interreligioso; Recepción y difusión a través de los medios de comunicación (radio, televisión, redes sociales, etc.); Mujeres y hombres pentecostales. También se aceptan áreas interdisciplinarias como las políticas públicas, la educación, la economía, los estudios sobre discapacidad, la sexualidad, el género y el liderazgo. Modalidad de presentación Cada participante contará con 20 minutos de presentación, seguidos de 10 minutos para preguntas y discusión. Oportunidad de publicación Algunas ponencias seleccionadas podrán ser consideradas para su publicación en un volumen editado o en un número de nuestra revista académica, sujeto a revisión de pares. Se proporcionará más información después de la conferencia. Inscripción a la conferencia Inscripción temprana: $50 — hasta el 15 de marzo de 2027 Inscripción regular: $65 — del 16 de marzo al 15 de junio de 2027 Inscripción tardía: $75 — del 16 de junio al 1 de agosto de 2027 Las cuotas de inscripción aplican a la participación en la conferencia. Se ofrecerá información adicional sobre la asistencia presencial y virtual durante el proceso de inscripción. Envíe su resumen: https://www.scptheology.org/es/call-for-papers Inscripción: https://www.scptheology.org/es/event-registration Preguntas: info@scptheology.org Текст сайта конференции (https://www.scptheology.org/es/call-for-papers): Convocatoria de Ponencias Envíe su investigación para el próximo congreso. Convocatoria de ponencias 2027 Convocatoria de ponencias 2027 La Sociedad para la Teología Pentecostal Caribeña invita a presentar ponencias para su Congreso académico 2027, del 5 al 7 de agosto de 2027, presencial en el Caribe y por Zoom. La fecha límite para enviar resúmenes es el 15 de marzo de 2027 a las 17:00 (AST). Tema El Espíritu y la Missio Dei: continuidades y discontinuidades en el pentecostalismo caribeño Fechas 5–7 de agosto de 2027 · 08:30–17:30 (AST) Modalidad Presencial en el Caribe (sede por anunciar) y virtual (Zoom) Idiomas Español e inglés Ponencias 20 minutos, seguidos de 10 minutos de preguntas y discusión Fecha límite para resúmenes 15 de marzo de 2027, 17:00 (AST) Descargar la convocatoria (PDF) Inscr",
-      "event_kind": "Conference"
-    },
-    {
       "id": "8ff552c0f663",
       "title": "The Spirit and the Missio Dei: Continuities and Discontinuities in Caribbean Pentecostalism",
       "organizer": "Society for Caribbean Pentecostal Theology",
@@ -11929,6 +11638,12 @@ window.CONF_DATA = {
           "source": "upenn_cfp_intl",
           "source_name": "UPenn CFP (international conferences)",
           "url": "https://call-for-papers.sas.upenn.edu/node/110549",
+          "published_date": "2026-11-21"
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110550",
           "published_date": "2026-11-21"
         }
       ],
