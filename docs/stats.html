@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+/* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
+try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
 <title>Still Open – statistics and sources</title>
 <meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=0094d436a1">
+<link rel="stylesheet" href="style.css?v=e8e69a4747">
 <link rel="canonical" href="https://stillopen.org/stats">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -145,6 +147,7 @@
   // --- компактная панель: вниз – меньше, вверх – как была ---
   // направление меняется, только когда прокрутили в ту же сторону 24 px подряд
   var lastY = window.scrollY, run = 0, queued = false;
+  var phone = window.matchMedia ? matchMedia("(max-width: 480px)") : null;
   window.addEventListener("scroll", function () {
     if (queued) return; queued = true;
     requestAnimationFrame(function () {
@@ -153,6 +156,8 @@
       if (!dy) return;
       run = (run > 0) === (dy > 0) ? run + dy : dy;
       if (y < 160) document.body.classList.remove("bar-mini");
+      else if (phone && phone.matches && innerHeight + y >= document.documentElement.scrollHeight - 60)
+        document.body.classList.remove("bar-mini");  /* конец страницы: вкладки снова видны */
       else if (run > 24) document.body.classList.add("bar-mini");
       else if (run < -24) document.body.classList.remove("bar-mini");
     });
@@ -347,7 +352,7 @@
   </div>
   <p class="fields-nav"><b>Calls by field</b>: <a href="calls-natural-sciences">Natural sciences</a> · <a href="calls-computer-and-information-sciences">Computer and information sciences</a> · <a href="calls-physical-sciences">Physical sciences</a> · <a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a> · <a href="calls-biological-sciences">Biological sciences</a> · <a href="calls-medical-and-health-sciences">Medical and health sciences</a> · <a href="calls-other-medical-sciences">Other medical sciences</a> · <a href="calls-social-sciences">Social sciences</a> · <a href="calls-psychology">Psychology</a> · <a href="calls-economics-and-business">Economics and business</a> · <a href="calls-educational-sciences">Educational sciences</a> · <a href="calls-sociology">Sociology</a> · <a href="calls-political-science">Political science</a> · <a href="calls-social-and-economic-geography">Social and economic geography</a> · <a href="calls-media-and-communications">Media and communications</a> · <a href="calls-other-social-sciences">Other social sciences</a> · <a href="calls-humanities-and-the-arts">Humanities and the arts</a> · <a href="calls-history-and-archaeology">History and archaeology</a> · <a href="calls-languages-and-literature">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a> · <a href="calls-other-humanities">Other humanities</a></p>
 </footer>
-<script src="data.js?v=9131b0b311"></script>
+<script src="data.js?v=4068a0fb99"></script>
 <script>
 (() => {
 "use strict";
@@ -424,6 +429,8 @@ function showTip(rows, x, y) {
   tip.style.top = Math.max(8, top) + "px";
 }
 function hideTip() { tip.hidden = true; }
+// на телефоне подсказка после касания оставалась и при прокрутке висела над другими графиками
+addEventListener("scroll", () => { if (!tip.hidden) hideTip(); }, { passive: true });
 function tipRow(value, label, key) {
   const r = h("div", "tip-row");
   if (key) r.appendChild(h("span", "tip-key " + key));

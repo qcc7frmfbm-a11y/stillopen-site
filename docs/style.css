@@ -848,16 +848,27 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
   .range-slider .noUi-handle.noUi-active { transform: none; }
   details.calmenu[open] > .calchoices, .viz-tip:not([hidden]), .lg-glow::after, .bm.pop svg, .copied { animation: none; }
 }
-/* --- вкладки: на компьютере – подпись, на телефоне – нижняя панель с иконками (01.12) --- */
+/* --- вкладки: на компьютере – значок и подпись, на телефоне – нижняя панель (01.12) --- */
 .tabs .tab-ico, .tabs .tab-short { display: none; }
+@media (min-width: 481px) {
+  .tabs a { display: inline-flex; align-items: center; gap: 7px; flex: none; }
+  .tabs .tab-ico { display: block; width: 18px; height: 18px; flex: none; }
+}
+@media (min-width: 481px) and (max-width: 860px) {
+  .tabs .tab-full { display: none; }
+  .tabs .tab-short { display: inline; }
+  .tabs a { padding-left: 12px; padding-right: 12px; }
+}
 @media (max-width: 480px) {
   header .subtitle { padding-right: 0; }
   .subtitle .sub-rest { display: none; }
   body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
   .glassbar {
-    position: fixed; top: auto; bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+    position: fixed; top: auto; bottom: calc(8px + env(safe-area-inset-bottom, 0px));
     left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
     height: auto; margin: 0; z-index: 30; justify-content: center;
+    view-transition-name: none;  /* иначе стекло вкладок не размывает страницу под собой */
+    transition: transform .4s var(--lg-spring), opacity .25s ease;
   }
   .glassbar nav.tabs {
     flex: 1 1 auto; justify-content: space-between; gap: 0; padding: 3px; border-radius: 28px;
@@ -873,8 +884,14 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
   .tabs .tab-short { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
   .tabs a.active { color: var(--accent); }
   .tabs .lens { top: 3px; bottom: 3px; border-radius: 25px; }
-  /* прокрутка вниз: панель чуть ниже, подписи остаются (решение Дана: кнопки с текстом) */
-  body.bar-mini .glassbar nav.tabs a { padding: 3px 2px 2px; font-size: .68rem; }
+  /* прокрутка вниз: панель уезжает вниз и прячется, вверх – возвращается (решение Дана);
+     с фокусом клавиатуры внутри видна всегда */
+  body.bar-mini .glassbar { transform: translateY(calc(100% + 24px)); opacity: 0; }
+  body.bar-mini .glassbar > * { pointer-events: none; }
+  body.bar-mini .glassbar:focus-within { transform: none; opacity: 1; }
+  body.bar-mini .glassbar:focus-within > * { pointer-events: auto; }
+  body.bar-mini .glassbar nav.tabs a { padding: 6px 2px 5px; font-size: .68rem; }
+  body.bar-mini::after { opacity: 0; }
   /* край прокрутки сверху не нужен (панели наверху нет); снизу текст гаснет под панелью */
   body::before { display: none; }
   body::after {
@@ -884,14 +901,16 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
     -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
     -webkit-mask-image: linear-gradient(to top, #000 45%, transparent);
     mask-image: linear-gradient(to top, #000 45%, transparent);
+    transition: opacity .25s ease;
   }
 }
-/* iPhone (все браузеры там на WebKit): Safari 26 сам оставляет поле над своей нижней
-   панелью, а ниже её верхнего края закреплённое не рисует (так задумано в WebKit), поэтому
-   свой отступ не нужен – иначе между панелями лишняя полоса */
-@supports (-webkit-touch-callout: none) {
-  @media (max-width: 480px) { .glassbar { bottom: env(safe-area-inset-bottom, 0px); } }
+@media (max-width: 480px) and (prefers-reduced-motion: reduce) {
+  .glassbar, body::after { transition: none; }
 }
+/* Safari 26+ на iPhone: сам оставляет поле над своей плавающей нижней панелью, а ниже её
+   верхнего края закреплённое не рисует (так задумано в WebKit), поэтому свой отступ не
+   нужен. Chrome на iPhone тоже на WebKit, но его панель сплошная – там отступ 8 px. */
+@media (max-width: 480px) { html.sf26 .glassbar { bottom: env(safe-area-inset-bottom, 0px); } }
 @media (max-width: 480px) and (prefers-reduced-transparency: reduce) {
   .glassbar nav.tabs { background: var(--card); }
   body::after { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg);
