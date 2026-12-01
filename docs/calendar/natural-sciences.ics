@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Still Open — deadlines: Natural sciences
+X-WR-CALNAME:Still Open – deadlines: Natural sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-d05c00a93a5a@still-open
-DTSTAMP:20261201T032103Z
+DTSTAMP:20261201T035113Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
@@ -21,7 +21,7 @@ URL:https://salogan.github.io/nasslli2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5dc0ef6df8e8@still-open
-DTSTAMP:20261201T032103Z
+DTSTAMP:20261201T035113Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 6th Workshop on AI & Epistemology
