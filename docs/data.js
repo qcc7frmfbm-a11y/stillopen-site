@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.23.0",
-  "generated_at": "2026-11-30T23:32:00+00:00",
+  "generated_at": "2026-12-01T00:08:31+00:00",
   "crawled_at": "2026-11-30T02:52:18+00:00",
-  "today": "2026-11-30",
+  "today": "2026-12-01",
   "sources_info": [
     {
       "name": "UPenn CFP (international conferences)",
@@ -149,7 +149,7 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 77
+      "n": 71
     },
     {
       "name": "Natural sciences",
@@ -164,12 +164,12 @@ window.CONF_DATA = {
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 37
+      "n": 34
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 59
+      "n": 54
     }
   ],
   "feeds": [
@@ -195,289 +195,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "1202de30041a",
-      "title": "Margin Gatekeepers",
-      "organizer": "Catholic University of Eichstätt-Ingolstadt",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2026-11-30",
-      "event_end": "2026-11-30",
-      "submission_deadline": "2026-11-30",
-      "location": "Eichstätt",
-      "format": "In person",
-      "official_url": null,
-      "confidence": 0.917,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "upenn_cfp_intl",
-          "source_name": "UPenn CFP (international conferences)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110476",
-          "published_date": "2026-11-18"
-        }
-      ],
-      "country": "Germany",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English",
-        "French"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "Catholic University of Eichstätt-Ingolstadt, Germany international conferences deadline for submissions: November 30, 2026 While academic works on Asian Francophone writing have expanded considerably, their focus has largely remained on the colonial memory of Indochina or the dynamics of exile and multi/translingualism. Currently, Asian Francophone production is evolving beyond these confines. Building upon these historiographical and biographical perspectives, our endeavour shifts the lens toward a systematic critique of World Literature. Rather than analysing how Asian authors integrate into or adapt to existing structures, we propose to reverse the perspective: this conference explores the Asian Margin not as a peripheral object of inquiry, but as an active site of resistance and a producer of new epistemologies capable of reshaping the global literary marketplace. While Francophone Studies have primarily focused on Africa, the Indian Ocean, or the Caribbean, Franco-Asian production remains unevenly integrated into global theoretical debates. Through their choice of French as a literary medium, Asian authors establish a foundational tension where poetics emerge to reappropriate language and global narrative structures. This dynamic aligns with Markus Messling's framework of Universality after Universalism (2023), which conceptualises Francophone literature as the locus of \"Minor Universality\": a narrative production of a World articulated from its own trajectories to reconstruct a shared human horizon. To comprehend this \"Minor universality\", it must be situated within World Literature. While Asian Anglophone literature occupies a central position with strong institutional legitimacy (Brouillette 2007), its Francophone counterparts remain little translated and scarcely integrated. As David Damrosch defines it, World Literature refers to \"works that circulate beyond their culture of origin\" (2003:4)—a process that grants hyper-centrality to specific spaces while relegating others, reinforcing Pascale Casanova's (1999) analysis of structural power imbalances in the global literary space. However, circulation cannot be reduced to fluid diffusion; we retain Emily Apter's caveat regarding textual resistance and \"untranslatability\" (2013). This dialectic is evident in Asian exophonic choices and \"Worlding\" (Moraru et al. 2020), which wrests literatures from metropolitan centres. Drawing on Anne Castaing, Lise Guilhamon, and Lætitia Zecchini (2009), we refuse to consider local modernity as a mere copy of Western paradigms, highlighting a sustained negotiation with colonial rupture alongside the reinvention of local traditions. Moving beyond market-oriented visions, Franco-Asian dynamics engage deeply with Pheng Cheah's What Is a World? (2016) and Gayatri Spivak's concept of \"Planetarity\" (2003), generating alternative temporalities and a \"differentiated political space\". This reconfiguration is visible in Ari Gautier and Ananya Jahanara Kabir's (2022) exploration of \"Creole India\", as well as Sheela Mahadevan's (2025, 2026) conceptualisation of multilingualism as writing in interstitial spaces where French becomes a \"resistance laboratory\". Within this context, translation and editorial gatekeeping play an ambivalent role between market entry and cultural domestication (Venuti 2018), where paratextual \"packaging\" manufactures exoticised identities for Western consumption (Watts 2005). Furthermore, while Franco Moretti's \"distant reading\" (2013) analyzes global literary systems, systemic comparison reveals profound asymmetries between global English and marginal French in Asia. Yet, as Jean-Marc Moura (2013) illustrates, French writing outside France produces a distinct aesthetic. Shuangyi Li (2021) demonstrates how Franco-Chinese literature constructs transnational, transmedia forms, while Xiaofan Amy Li (2026) highlights an \"Aesthetics of Risk\" deployed through formal subversion. Additionally, Cécile Sakai and Nao Sawada (2021) confirm that reciprocal translation flows challenge Anglo-American dominance. Grounded in these converging dynamics, this conference explores Asian Francophone texts as generative spaces capable of transforming theories of World Literature. Keynote Speaker We are pleased to announce that Dr. Sheela Mahadevan (University of Liverpool, UK) will open the conference as our keynote speaker. THEMATIC AXES Proposals may relate to the following themes, but are not limited to them: • Axis 1: Postcolonial materiality and packaging — Analyzes how editorial packaging, prefaces, and cover designs essentialise exotic identities to negotiate entry into global markets. • Axis 2: Translation politics and exophony — Explores writing in French as a site of political tension, “untranslatability”, and formal experimentations deploying the “Aesthetics of Risk” • Axis 3: Alternative Mapping and Decentralised Networks — Investigates horizontal, polycentric circuits across postcolonial Indian, post-Indochinese, and East Asian spaces beyond Anglo-American axes. • Axis 4: Translingualism, Transmediality, and Transnational circulations — Examines contemporary hybridisations, migration writing, and visual arts intersecting beyond purely colonial memory. • Axis 5: Comparative perspectives: Linguistic and Literary Hegemonies — Compares Asian Francophone corpora with Anglophone, vernacular (Hindi, Tamil, Vietnamese, Chinese), and global Francophone peripheries. Submission Guidelines & Conference Info Abstracts for presentations (max. 400 words) and a short biographical note (150 words) are requested by 30.11.2026 to Khadija.Benthami@ku.de and asiefrancophone@gmail.com Conference Languages: English and French. | Publication Note: The conference results will be published as a peer-reviewed edited volume. REFERENCES Apter, Emily. Against World Literature: On the Politics of Untranslatability. Verso, 2013. Mahadevan, Sheela. Writing between Languages. Bloomsbury Academic, 2025. Brouillette, Sarah. Post"
-    },
-    {
-      "id": "2d1638a500b8",
-      "title": "3PR Conference on Avicenna, al-Ghazālī and Their Philosophical Legacy",
-      "organizer": "Princeton Project in Philosophy and Religion (3PR) and the PRÈCIS initiative",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-02-12",
-      "event_end": "2027-02-13",
-      "submission_deadline": "2026-11-30",
-      "location": "Princeton",
-      "format": "In person",
-      "official_url": null,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/153785",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": true,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "CFP: 3PR Conference on Avicenna, al-Ghazālī and Their Philosophical Legacy 3PR Annual Conference Submission deadline: November 30, 2026 Conference date(s): February 12, 2027 - February 13, 2027 Conference Venue: Philosophy Project in Philosophy and Religion, Princeton University Princeton, United States Topic areas Philosophical Traditions, Miscellaneous Details Call for Long Abstracts: Avicenna, al-Ghazālī and Their Philosophical Legacy Princeton University · February 12–13, 2027 Avicenna and al-Ghazālī are two of the most influential philosophers of the medieval Islamic world. Their works transformed debates concerning metaphysics, theology, epistemology, psychology, logic and ethics. Their influence also extended across the Islamic world and into Jewish, Christian, and Latin intellectual traditions. This conference seeks to celebrate and explore their rich philosophical legacy. The conference aims to bring together scholars working on Avicenna and al-Ghazālī across the history of philosophy, Islamic philosophy and theology, metaphysics, epistemology, philosophy of religion, logic, philosophy of mind, ethics, and other fields they have exerted influence over (It is a bonus if the paper engages with issues of contention between the two of them!). We also welcome papers that approach these figures from the perspective of contemporary analytic philosophy, provided that they engage substantively with their historical texts and arguments. Likewise, papers need not focus exclusively on Avicenna or al-Ghazālī: contributions concerning their predecessors, contemporaries, students, critics, or later interpreters are welcome where they illuminate their philosophical significance. Confirmed Speakers Lenn Goodman — Vanderbilt University Jon McGinnis — University of Toronto Taneli Kukkonen — NYU Abu Dhabi Mahrad Almotahari — University of Edinburgh Stephen Ogden — University of Notre Dame Hüseyin Güngör — Princeton University & University of Glasgow Submission We invite submissions of abstracts of 500–1,000 words for a conference at Princeton University devoted broadly to the philosophy, theology, and intellectual legacies of Avicenna and al-Ghazālī (Please attach the abstract as an attachment of a word or pdf file to the email body). Abstracts should clearly state the central question or thesis of the paper and provide sufficient detail about the argument and its significance. Submissions should be suitable for a 45-minute conference presentation with a 30 minute Q&A to follow. The travel and accommodation will be provided by Princeton Project in Philosophy and Religion (3PR) and the PRÈCIS initiative. Submission deadline: November 30, 2026 Submission email: [email protected] Please include in the abstract: Title of the paper Abstract (500–1,000 words) Please include in the e-mail subject line : The title of the paper only Please include in the e-mail body : Name and institutional affiliation Email address Organized by Princeton Project in Philosophy and Religion (3PR) and the PRÈCIS initiative. For any queries, please e-mail [email protected] or [email protected] . https://uchv.princeton.edu/events/conference-avicenna-and-al-ghaz%C4%81l%C4%AB-philosophy-theology-and-their-legacies Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Hüseyin Güngör Enter your message below. Your message has been sent. Close Report \"3PR Conference on Avicenna, al-Ghazālī and Their Philosophical Legacy\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://uchv.princeton.edu/events/conference-avicenna-and-al-ghazālī-philosophy-theology-and-their-legacies): A Conference on Avicenna and Al-Ghazālī: Philosophy, Theology, and Their Legacies Princeton Project in Philosophy and Religion (3PR) Annual Conference Date Feb 12, 2027 – Feb 13, 2027 Location TBA Audience Open to the Public Share on X Share on Facebook Share on LinkedIn Event Category Princeton Project in Philosophy and Religion (3PR)"
-    },
-    {
-      "id": "2449c4391a5c",
-      "title": "Southwestern Society of Mind 2027",
-      "organizer": "Southwestern Society of Mind",
-      "disciplines": [
-        "Psychology",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-02-19",
-      "event_end": "2027-02-20",
-      "submission_deadline": "2026-11-30",
-      "location": "Fort Davis",
-      "format": "In person",
-      "official_url": "https://sites.google.com/view/southwestern-society-of-mind",
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/153393",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "CFP: Southwestern Society of Mind 2027 Submission deadline: November 30, 2026 Conference date(s): February 19, 2027 - February 20, 2027 Conference Venue: Southwestern Society of Mind Fort Davis, United States Topic areas General Details https://sites.google.com/view/southwestern-society-of-mind About the Meeting: The meeting is intended to be a small gathering of minds. It will be a two-day event. The first day will consist of a social with light snacks, libations, and a keynote address. On the second day, presentations will run from 9:00 a.m. to 5:00 p.m. Food and drinks will be provided throughout the event. Expect a mix of presentations, conversations, and feasting. Location: The meeting will take place in the rustic charm and modern comfort of the Meeting Hall of Indian Lodge in beautiful Davis Mountains State Park in Fort Davis, Texas. With its white adobe walls, historic aura, and refreshing pool, Indian Lodge is a welcome oasis in the high desert of West Texas. Explore the natural beauty of the Davis Mountains by day, and retire to your room just steps away by night. Accommodations: Indian Lodge is a full-service hotel set in Davis Mountains State Park. You can also stay in nearby Fort Davis, Alpine or Marfa https://sites.google.com/view/southwestern-society-of-mind Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Brian Harding Enter your message below. Your message has been sent. Close Report \"Southwestern Society of Mind 2027\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://sites.google.com/view/southwestern-society-of-mind): Search this site Embedded Files Skip to main content Skip to navigation Southwestern Society of Mind About Us The Southwestern Society of Mind is a small outlaw organization that dispenses with many of the conventions and formalities of the typical academic conference. Instead, we promote relaxed, creative, and unrestrained conversation about the mind. By rejecting disciplinary territoriality and rigid intellectual traditions, we hope to encourage a free-wheeling multidisciplinary dialogue among scholars and thinkers from fields as varied as anthropology, biology, philosophy, physics, psychology, and the arts. Call for Ideas: What Is a Mind? How Does It Work? Come Tell Us What You Think. We welcome scholars from all disciplines, non-scholars with unique perspectives, and any drifters or passers-through who want to stop by, share their ideas, or just listen in at the 8th Annual Meeting of the Southwestern Society of Mind. About the Meeting: The meeting is intended to be a small gathering of minds. It will be a two-day event. The first day will consist of a social with light snacks, libations, and a keynote address. On the second day, presentations will run from 9:00 a.m. to 5:00 p.m. Food and drinks will be provided throughout the event. Expect a mix of presentations, conversations, and feasting. Location: The meeting will take place in the rustic charm and modern comfort of the Meeting Hall of Indian Lodge in beautiful Davis Mountains State Park in Fort Davis, Texas. With its white adobe walls, historic aura, and refreshing pool, Indian Lodge is a welcome oasis in the high desert of West Texas. Explore the natural beauty of the Davis Mountains by day, and retire to your room just steps away by night. Indian Lodge 16453 Park Rd 3 Fort Davis, TX 79734 Accommodations: Indian Lodge is a full-service hotel set in Davis Mountains State Park. You can also stay at one of the historic hotels in nearby Fort Davis. Things to Do: In addition to the meeting, the area offers plenty to explore: Hike the trails of Davis Mountains State Park Visit Fort Davis National Historic Site Tour McDonald Observatory Explore the Chihuahuan Desert Nature Center Visit the Davis Mountains Preserve Explore the Museum of the Big Bend in Alpine Enjoy the art, music, and dining scene in Marfa Presentations: Each presenter will have 15 minutes to share an idea, followed by 15 minutes of discussion. The format is wide open: talks may be empirical, theoretical, speculative, philosophical, artistic, or something we haven't thought of yet. Presenters should avoid discipline-specific jargon and speak to an educated general audience. A computer and projector will be available. Submission Process: Anyone is welcome to submit an abstract of approximately 250 words to the email address below. Briefly describe the idea you would like to share and what you hope to explore. Submissions will be reviewed within two weeks and accepted on a rolling basis. Deadline: November 30 th , 2026 Email: jterrizzijr@twu.edu Meeting Dates: February 19-20, 2027 Registration Fee: $50 Contact Us Google Sites Report abuse Page details Page updated Google Sites Report abuse This site uses cookies from Google to deliver its services and to analyze traffic. Information about your use of this site is shared with Google. By using this site, you agree to its use of cookies. Learn more Got it"
-    },
-    {
-      "id": "d38a9da15033",
-      "title": "Fragile and Magnificent. The Human Condition and the Culture of Care",
-      "organizer": "University of Messina",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-04-08",
-      "event_end": "2027-04-09",
-      "submission_deadline": "2026-11-30",
-      "location": "Messina",
-      "format": "In person",
-      "official_url": "https://www.pusc.it/research-project/care",
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/153681",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "CFP: “Fragile and Magnificent”. The Human Condition and the Culture of Care Submission deadline: November 30, 2026 Conference date(s): April 8, 2027 - April 9, 2027 Conference Venue: University of Messina, Sicily, Italy Messina, Italy Details In the middle of the twentieth century, Hannah Arendt published The Human Condition (1958), a work she had originally intended to title Amor Mundi, as she later recalled. The reference to Augustine, to whom she had devoted her early writings, is explicit and enabled her to delineate, from both an anthropological and political perspective, the place of the human being within the worlds of nature and history. Several decades later, the question of the human condition continues to challenge us, despite profound changes in cultural, scientific, and historical contexts. This conference forms part of the research project For a Culture of Care: A Response to the Anthropological Crisis (https://www.pusc.it/research-project/care) and seeks to further explore this perspective. The focus of our reflection concerns the dual condition of human existence, suspended between two poles: on the one hand, its greatness, expressed in freedom and in the pursuit of justice and the good; on the other, its fragility, rooted in its constitutive finitude. Against this background, alongside the need for a renewed culture of care, stands the universal experience of pain and suffering. Pain and suffering are, indeed, deeply personal experiences, seemingly impossible to communicate in their entirety and therefore often confined to the inner and private sphere. Yet they are continually spoken of, within the complex interplay between lived experience and language, between singularity and interpretation, thereby opening one’s wounded world to the gaze of others. The particular and the universal thus appear here in an exemplary way, making room for the many dimensions of language: from metaphor to broken speech, from the cry of despair to anguished silence, all in an attempt to overcome the abyss of loneliness that surrounds every existence tested by limit situations. Pain and suffering seem capable of becoming a trial and a judgment of the very meaning of existence. While rituals and religions, together with their symbols and myths, seek to provide a vocabulary of evil and suffering, aimed at understanding these experiences within a broader horizon of salvation, philosophy is called upon to overcome the asymmetry between experience and communication. It does so by exploring the relationship between personal experience and its interpretation, opening new spaces for human relations. The crucial question is therefore how to envision renewed forms of relationship marked by proximity and compassion, solidarity and shared vulnerability. At this point, a variety of scientific disciplines also come into play, including psychology, cognitive science, sociology, education, medicine, and law. Law, in particular, is an essential instrument for developing sound healthcare policies capable of alleviating the burden of both personal and social trauma. Against social and cultural dynamics that wound contemporary humanity and seek to shield individuals from any genuine confrontation with suffering, except in isolation, stands the commitment of philosophers and scientists who strive to develop new anthropological and ethical frameworks capable of fostering a renewed culture of care. Suggested Topics Anthropological and social forms of the contemporary human condition A genealogy of suffering in Western history Interpretations of pain in religious rites and myths The masks of suffering in contemporary societies Neuroscience and psychoanalysis in relation to the question of pain Physician and patient: the spectrum of human relationships The triumph of suffering: violence and war Ethical strategies for a culture of care Relations of proximity and mutual care The wound of the other and the utopia of immunitas Technological progress and utopias of perfection Submission Guidelines and Deadlines Scholars wishing to present a paper relevant to the themes of the conference are invited to submit an abstract, in both Italian and English, of no more than 400 words to the conference coordinators: [email protected] ; [email protected] The subject line should read: “Conference Paper Proposal, 8-9 April 2027” Abstracts must be submitted by 30 November 2026. Proposals will be evaluated by a scientific committee, and authors will be notified of the outcome by 7 January 2027. The final version of accepted papers, prepared for publication and not exceeding 20,000 characters (including spaces and footnotes), must be submitted to the Conference Secretariat by 15 April 2027. Submitted papers will undergo peer review for possible inclusion in the conference proceedings. The file should be named: “Surname Name” Each participant may submit only one paper. Oral presentations at the conference will be limited to 15 minutes. Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Luca Valera Enter your message below. Your message has been sent. Close Report \"“Fragile and Magnificent”. The Human Condition and the Culture of Care\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.pusc.it/research-project/care): Salta al contenuto principale ☰ ☰ Menu principale HOME L'Università Rapporti annuali Responsabile Protezione Dati Personali Agenda Prossime Attività Facoltà & Centri Teologia Istituto di Liturgia Dip. Teologia dogmatica Dip. Teologia morale Dip. Teologia spirituale Gruppo di ricerca J. B. Torelló Dip. Sacra Scrittura Dip. Storia della Chiesa Diritto Canonico Filosofia Comunicazione Soc"
-    },
-    {
-      "id": "14695b4f4bcd",
-      "title": "Philosophy and Rugby Tackling Emotions",
-      "organizer": "University of Évora",
-      "disciplines": [
-        "Other social sciences",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-05-25",
-      "event_end": "2027-05-26",
-      "submission_deadline": "2026-11-30",
-      "location": "Évora",
-      "format": "In person",
-      "official_url": "https://sites.google.com/uevora.pt/philosophy-rugby/p%C3%A1gina-inicial",
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/151393",
-          "published_date": null
-        }
-      ],
-      "country": "Portugal",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "CFP: Philosophy and Rugby Tackling Emotions Submission deadline: November 30, 2026 Conference date(s): May 25, 2027 - May 26, 2027 Conference Venue: Department of Philosophy, Praxis: Center of Philosophy, Politics and Culture, University of Évora Évora, Portugal Details “Philosophy and Rugby: Tackling Emotions Rugby is a close cousin of football (soccer), but it’s a far more “glocal” game. It’s played on every continent, yet it’s deeply rooted in some corners of the world while barely registering in the places right next door. Little wonder, then, that sociologists and anthropologists have taken an interest in it. Pierre Sansot and Anne Saouter, for instance, have explored rugby culture in Southwest France from an anthropological angle. Philosophy has been a bit slower to join the scrum, though thinkers like Michel Serres and Catherine Kintzler have long been fascinated by this collective combat sport. Serres even argued that watching rugby gives us a window onto the deep workings of human nature: the tectonic plates that shape how we live in society and relate to the world. And it’s easy to see why. Rugby, in all its beauty and complexity, raises real philosophical questions: how do the individual and the group fit together? How do justice and the law relate? It’s also a perfect illustration of Yves Vargas’s thesis that, in sport, the rule carries ontological value. That’s why work by former players who think about the oval ball game philosophically is especially valuable. Themes of the Conference The conference welcomes contributions from philosophy and from any discipline that can enrich the conversation. Proposals might explore, among others, the following themes. Values, ethics and aesthetics Rugby and values. Respect, solidarity, discipline and sacrifice are often presented as the soul of rugby. But are they genuinely distinctive of the game, or part of a flattering self-image? We invite reflections on how these values are built, transmitted and sometimes betrayed, on and off the pitch. Rugby and ethics. Rugby constantly poses moral dilemmas: fair play versus winning, loyalty to the team versus respect for the opponent, the limits of physical engagement, the professionalization of an amateur ethos. What does it mean to play well, and to play rightly? Rugby and aesthetics. A well-executed passing move, a perfectly timed support run, the collective collapse and rebirth of a maul: rugby has its own beauty. What makes a game beautiful, and how does that beauty relate to rules, risk and effort? Rugby in dialogue with other sports, disciplines and perspectives Rugby and other sports. What sets rugby apart from football, basketball, judo or other team and combat sports? Comparative approaches can illuminate the specificity of the oval ball game, from its relationship to space and contact to its distinctive way of balancing individual and collective play. Rugby and sociology. Rugby is rooted in particular classes, regions, institutions and communities, and it shapes them in return. Contributions might address social identity, class, professionalization, clubs and local belonging. Rugby and gender. Rugby has long been imagined as a masculine world, built around toughness, physical courage and brotherhood. Yet women’s rugby is among the fastest-growing areas of the sport, and it challenges many of those assumptions. We welcome reflections on masculinities and femininities, the history of women’s participation, inclusion and exclusion, the representation of gendered bodies in the media, and what the oval ball game reveals about how sport constructs and contests gender. Rugby and anthropology. Building on the tradition of Pierre Sansot and Anne Saouter, we welcome work on rugby as ritual, territory and shared culture: the third half, the haka and other pre-match rituals, and the rites of initiation and belonging that bind players and supporters. The body, mind, health and performance Rugby and psychology. Fear, courage, aggression, motivation, team cohesion and decision-making under pressure are central to the game. How do players experience and regulate their emotions, and how do these dynamics shape performance and identity? This question connects directly to the conference theme, “Tackling Emotions.” Rugby and performance. What does it mean to perform at the highest level? Performance in rugby involves training, physical preparation, tactics, data analysis and the pursuit of marginal gains, but also pressure, expectation and the constant measuring of the body. We welcome reflections on the limits of optimisation, the tension between performance and well-being, and the ethics of enhancement. The word also invites a broader reading: a match is a performance in front of an audience, in which players enact roles, rituals and identities. Rugby and medical sciences. Rugby is a sport of intense physical contact, which makes injury prevention, concussion management, player welfare and long-term health major concerns. We invite contributions on the ethical, epistemological and practical questions raised by medicine in and around the game. Rugby and mental health. Beyond the physical toll, what are the psychological costs and benefits of playing rugby? Topics might include stress, retirement from the game, depression, anxiety and the role of the team as a community of support. Rules, power and learning Rugby and refereeing. Referees are guardians of the rule and interpreters of the game’s spirit. How do they exercise judgment, authority and fairness in real time? Here rugby offers a vivid case study of the relationship between justice and law. Rugby and violence. Rugby is a combat sport in which controlled violence is part of the game. Where does legitimate force end and abuse begin? We welcome reflections on regulation, risk, consent, masculinity and the transformation of aggression into play. Rugby and education. Schools, universities and youth clubs use rugby to teach values and life skills. What "
-    },
-    {
-      "id": "01c301d2d1db",
-      "title": "Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present",
-      "organizer": "Extending New Narratives in the History of Philosophy (ENN)",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-10-07",
-      "event_end": "2027-10-09",
-      "submission_deadline": "2026-11-30",
-      "location": "Montréal",
-      "format": null,
-      "official_url": "https://www.newnarrativesinphilosophy.net/conferences.html",
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154525",
-          "published_date": null
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "audience": "early_career",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French",
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "text": "CFP: Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present Submission deadline: November 30, 2026 Conference date(s): October 7, 2027 - October 9, 2027 Conference Venue: McGill University Montréal, Canada Details Extending New Narratives in the History of Philosophy (ENN) has been working to reconceive the history of philosophy with the idea that doing so can help to change the standards of practice in philosophy, making the discipline more inclusive and diverse. We have not been alone in this work. Our concluding conference, taking place 7–9 October 2027 in Montréal, Québec, Canada, aims to bring together scholars working across traditions, periods, and areas of philosophy to share the fruits of various efforts to transform the history of philosophy and to imagine together philosophy’s future. We invite participants to consider questions such as: How might we tell the stories of philosophy’s past in the future? How can these stories affect how we do philosophy now and in the future? Amid ongoing shifts in the discipline, the academic environment, and our broader cultural and political landscapes, are these still the right questions to be asking? Efforts to retrieve the work of neglected and marginalized philosophers and philosophical traditions of the past, and to sustain their presence in the discipline, have intensified in recent years. This conference seeks to bring into conversation scholars working on Africana and Black philosophy, women philosophers in European traditions, Indigenous philosophy, Latin American philosophy, and non-canonical figures and traditions more broadly, as well as scholars examining the historiographical and methodological assumptions that have shaped the philosophical canon. The conference will feature a number of panels that have already been accepted, including: ● Afrocentricité et traduction interculturelle en philosophie ● Approaching women philosophers in antiquity: methodological contributions ● Method and narrative in Africana philosophy ● Reflections on the history of the history of women’s moral and political thought ● Unveiling women philosophers in Indian philosophy: methodological exploration and the question of philosophical boundaries ● Writing philosophy beyond the canon: 19th-century Latin American women in the press We now invite faculty members and early-career researchers, including post-docs and graduate students, working on these and related issues to submit abstracts for individual papers. We particularly welcome contributions that recover neglected figures, texts, traditions, or philosophical practices; reconsider established narratives in the history of philosophy; or address the methodological questions raised by efforts to expand and transform the philosophical canon. Submissions may engage with any area of philosophy and are encouraged to connect with one or more of the four broad themes of the ENN project: ● Ethics, Social and Political Philosophy ● Metaphysics and Epistemology ● Philosophy of Mind and Philosophy of Education ● Methodology Submission Guidelines Please submit an abstract of 500–750 words, prepared for anonymous review, together with a separate document containing your name, institutional affiliation, career stage, paper title, and contact information. Papers should be suitable for a presentation of approximately 20–25 minutes, followed by discussion. The conference will be bilingual (English and French), and submissions and presentations are welcome in either language. Please send submissions to [email protected] by November 30, 2026. Notifications of acceptance will be sent by February 28, 2027. The conference will combine plenary sessions, including the panels listed above, and parallel sessions featuring papers selected through this call. We are also planning an exhibit of rare books from McGill’s collection. Time will also be set aside for informal conversations and mentoring opportunities for graduate students and early-career researchers. We expect to accept up to 16 papers. Speakers will not receive honoraria; some funding might be available to help defray some travel expenses. We especially encourage submissions from early-career researchers, members of historically underrepresented groups in philosophy, and scholars whose work crosses established geographical, chronological, or disciplinary boundaries. https://www.newnarrativesinphilosophy.net/conferences.html Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Aline Medeiros Ramos Enter your message below. Your message has been sent. Close Report \"Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.newnarrativesinphilosophy.net/conferences.html): EXTENDING NEW NARRATIVES Home About Project Description Team Postdoctoral Fellows > 2026-27 Post-Doc Ad Governance New Narratives PDG (2015-19) Building Resources ENN Collaborator Publications Digital > Project Vox Project Vox pre-college lesson plans Bibliography of Works by Early Modern Women Philosophers Digital Collections Multimedia > Podcast Youtube Channel Print Journal for New Narratives in the History of Philosophy (JNNHP) Developing Research Conferences Seminars Workshops Works-in-Progress Seminars Reading Groups ENN Blog Other Events News Announcements Media Mentions Publications Related projects Columbia Center for New Narratives in Philosophy In Parenthesis Project Querelle Archeology of the Female Intellectual Identity (AFII) Brazilian Network of Women in Philosophy Center for the History of Women Philosophers and Scientists His"
-    },
     {
       "id": "f5d0c1ec686a",
       "title": "2nd Southwestern Graduate Aesthetics Conference",
@@ -511,6 +228,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -554,6 +272,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -600,6 +319,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -646,6 +366,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -689,6 +410,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -733,6 +455,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -778,6 +501,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -824,6 +548,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": false,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -873,6 +598,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": false,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract",
@@ -919,6 +645,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -965,6 +692,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1011,6 +739,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -1057,6 +786,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1102,6 +832,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1147,6 +878,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "undergraduate",
       "submission_types": [
         "full_paper",
@@ -1194,6 +926,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1241,6 +974,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1288,6 +1022,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "full_paper"
@@ -1333,6 +1068,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1379,6 +1115,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1424,6 +1161,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1470,6 +1208,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -1518,6 +1257,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -1564,6 +1304,7 @@ window.CONF_DATA = {
       "fee_max": 100.0,
       "fee_currency": "GBP",
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1613,6 +1354,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": false,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1659,6 +1401,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "full_paper",
@@ -1706,6 +1449,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -1753,6 +1497,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1797,6 +1542,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1840,6 +1586,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": false,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -1884,6 +1631,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -1930,6 +1678,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -1973,6 +1722,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2020,6 +1770,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -2066,6 +1817,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -2112,6 +1864,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2156,6 +1909,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -2200,6 +1954,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2248,6 +2003,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [],
       "languages": [
@@ -2292,6 +2048,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "full_paper",
@@ -2339,6 +2096,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2385,6 +2143,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "full_paper",
@@ -2430,6 +2189,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -2478,6 +2238,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -2525,6 +2286,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2567,6 +2329,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "graduate",
       "submission_types": [
         "abstract"
@@ -2613,6 +2376,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2659,6 +2423,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2704,6 +2469,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2750,6 +2516,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2797,6 +2564,7 @@ window.CONF_DATA = {
       "fee_max": 80.0,
       "fee_currency": "EUR",
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -2847,6 +2615,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -2892,6 +2661,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -2937,6 +2707,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "full_paper",
@@ -2984,6 +2755,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -3029,6 +2801,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3075,6 +2848,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3121,6 +2895,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3166,6 +2941,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -3218,6 +2994,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3264,6 +3041,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3309,6 +3087,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3357,6 +3136,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3402,6 +3182,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3447,6 +3228,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3493,6 +3275,7 @@ window.CONF_DATA = {
       "fee_max": 40.0,
       "fee_currency": "GBP",
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3539,6 +3322,7 @@ window.CONF_DATA = {
       "fee_max": 75.0,
       "fee_currency": "USD",
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3587,6 +3371,7 @@ window.CONF_DATA = {
       "fee_max": 75.0,
       "fee_currency": "USD",
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3635,6 +3420,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3681,6 +3467,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -3731,6 +3518,7 @@ window.CONF_DATA = {
       "fee_max": 250.0,
       "fee_currency": "USD",
       "travel_support": false,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -3776,6 +3564,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "early_career",
       "submission_types": [
         "abstract"
@@ -3819,6 +3608,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -3866,6 +3656,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract",
@@ -3913,6 +3704,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "panel",
@@ -3961,6 +3753,7 @@ window.CONF_DATA = {
       "fee_max": null,
       "fee_currency": null,
       "travel_support": true,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -4007,6 +3800,7 @@ window.CONF_DATA = {
       "fee_max": 0.0,
       "fee_currency": null,
       "travel_support": null,
+      "panel_deadline": null,
       "audience": "open",
       "submission_types": [
         "abstract"
@@ -4017,6 +3811,295 @@ window.CONF_DATA = {
       "sections": [],
       "keywords": [],
       "text": "Sixty Years of the International Covenants on Human Rights Online International Conference Wed, 16 Dec 2026 - Wed, 16 Dec 2026 Madrid, Spain More information View Call for Proposals for this Event Organized by: IPSA RC26 on Human Rights Contact: humanrights@webphilosophia.com Sixty Years of the International Covenants on Human Rights Online International Conference – 16 December 2026 (Human Rights Day) IPSA's Research Committee on Human Rights (RC26), in collaboration with the Journal of Global Human Rights , will organize an online international conference titled “ Sixty Years of the International Covenants on Human Rights ” on 16 December 2026, to mark Human Rights Day. On 16 December 1966, the United Nations General Assembly adopted resolution 2200 A (XXI), opening for signature the International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR). Together with the Universal Declaration, they form the International Bill of Human Rights. Sixty years later, their promise of freedom from fear and want is still unfulfilled for much of humanity, and the consensus that sustained them is under strain from democratic backsliding, armed conflict, rising inequality, the climate emergency and rapid technological change. To mark this anniversary on Human Rights Day, IPSA Research Committee 26 on Human Rights invites scholars to an online international conference reflecting on what the Covenants have achieved, what remains unfinished, and what challenges lie ahead. We welcome theoretical, empirical and comparative contributions from political science, philosophy, law, sociology, international relations, history and related disciplines. Panels Sixty years of the Covenants: history, legacy and indivisibility. The drafting history and the decision to split the rights into two treaties; Cold War divisions; universality and indivisibility from Tehran 1968 to Vienna 1993 and beyond; whether the Covenants still provide a shared normative language. Civil rights in the digital age. Freedom of expression, hate speech and disinformation; privacy, surveillance and artificial intelligence; freedom of religion or belief; equality and non-discrimination under the ICCPR. Political rights and the quality of democracy. Article 25 ICCPR and the right to take part in public affairs; democratic backsliding and emergency powers; elections, deliberation and the digital public sphere; the political rights of migrants and non-citizens. Economic and social rights: from aspiration to enforcement. Progressive realisation and minimum core obligations; justiciability and the Optional Protocol to the ICESCR; rights to health, housing, education and work; austerity; universal versus targeted entitlements. Cultural rights, minorities and identity. Article 27 ICCPR and Article 15 ICESCR; Indigenous peoples; recognition and assimilation; tensions between group rights, individual autonomy and gender equality; language, religion and cultural heritage. Monitoring, compliance and the future of the treaty system. Treaty bodies, individual communications and state reporting; treaty body reform; the interaction between the UN system, regional human rights systems and domestic courts; the 2030 Agenda; new challenges such as climate change and migration. Format The conference will be held entirely online and is free of charge. Presentations will last approximately 15 minutes and will be followed by comments from the Discussant and an open debate. Sessions will follow Central European Time (UTC+1), taking participants’ time zones into account. Connection details will be sent to speakers and registered attendees before the event. Submission of abstracts Please send an abstract of up to 400 words in English, indicating your preferred panel, together with your name, institutional affiliation, email address and a biographical note of up to 100 words. Abstracts should be sent to humanrights@webphilosophia .com with the subject line “RC26 Interim Conference 2026”. Each participant may present only one paper as first author. Co-authored papers are welcome. We particularly encourage submissions from early-career researchers and doctoral students. Important dates Abstract submission deadline: 22 November 2026 Notification of acceptance: 29 November 2026 Publication of the program: 1 December 2026 Conference: 16 December 2026 Full paper submission for the special issue: 30 March 2027 Publication Selected papers may be considered for a special issue of the Journal of Global Human Rights devoted to the sixtieth anniversary of the Covenants. Full papers must be submitted through the journal’s online system and will undergo its ordinary double-anonymous peer review by at least two reviewers; presentation at the conference does not guarantee publication. The Journal of Global Human Rights is an international and interdisciplinary journal affiliated with IPSA RC26. It is fully open access under a Creative Commons licence, charges no submission fees or article processing charges, and allows authors to retain copyright. Articles receive Crossref DOIs, and the journal follows COPE guidelines, including a policy on the disclosure of generative AI use. Author guidelines and templates are available at https://journalglobalhumanrights.webphilosophia.com/index.php/OJS Contact and further information Email: humanrights@webphilosophia.com IPSA RC26: http://rc26.ipsa.org Human Rights Blog: https://humanrights.webphilosophia.com We look forward to receiving your proposals and to celebrating Human Rights Day together Текст сайта конференции (https://humanrights.webphilosophia.com/archivos/468): IPSA RESEARCH COMMITTEE 26 ON HUMAN RIGHTS Interim Conference 2026 · Online Sixty Years of the International Covenants on Human Rights Civil and Political Rights · Economic, Social and Cultural Rights (1966–2026) Online International Conference Human Rights Day 16 December 2026 CALL FOR PAPERS On 16 Decem"
+    },
+    {
+      "id": "2d1638a500b8",
+      "title": "3PR Conference on Avicenna, al-Ghazālī and Their Philosophical Legacy",
+      "organizer": "Princeton Project in Philosophy and Religion (3PR) and the PRÈCIS initiative",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-12",
+      "event_end": "2027-02-13",
+      "submission_deadline": "2026-11-30",
+      "location": "Princeton",
+      "format": "In person",
+      "official_url": null,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/153785",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "CFP: 3PR Conference on Avicenna, al-Ghazālī and Their Philosophical Legacy 3PR Annual Conference Submission deadline: November 30, 2026 Conference date(s): February 12, 2027 - February 13, 2027 Conference Venue: Philosophy Project in Philosophy and Religion, Princeton University Princeton, United States Topic areas Philosophical Traditions, Miscellaneous Details Call for Long Abstracts: Avicenna, al-Ghazālī and Their Philosophical Legacy Princeton University · February 12–13, 2027 Avicenna and al-Ghazālī are two of the most influential philosophers of the medieval Islamic world. Their works transformed debates concerning metaphysics, theology, epistemology, psychology, logic and ethics. Their influence also extended across the Islamic world and into Jewish, Christian, and Latin intellectual traditions. This conference seeks to celebrate and explore their rich philosophical legacy. The conference aims to bring together scholars working on Avicenna and al-Ghazālī across the history of philosophy, Islamic philosophy and theology, metaphysics, epistemology, philosophy of religion, logic, philosophy of mind, ethics, and other fields they have exerted influence over (It is a bonus if the paper engages with issues of contention between the two of them!). We also welcome papers that approach these figures from the perspective of contemporary analytic philosophy, provided that they engage substantively with their historical texts and arguments. Likewise, papers need not focus exclusively on Avicenna or al-Ghazālī: contributions concerning their predecessors, contemporaries, students, critics, or later interpreters are welcome where they illuminate their philosophical significance. Confirmed Speakers Lenn Goodman — Vanderbilt University Jon McGinnis — University of Toronto Taneli Kukkonen — NYU Abu Dhabi Mahrad Almotahari — University of Edinburgh Stephen Ogden — University of Notre Dame Hüseyin Güngör — Princeton University & University of Glasgow Submission We invite submissions of abstracts of 500–1,000 words for a conference at Princeton University devoted broadly to the philosophy, theology, and intellectual legacies of Avicenna and al-Ghazālī (Please attach the abstract as an attachment of a word or pdf file to the email body). Abstracts should clearly state the central question or thesis of the paper and provide sufficient detail about the argument and its significance. Submissions should be suitable for a 45-minute conference presentation with a 30 minute Q&A to follow. The travel and accommodation will be provided by Princeton Project in Philosophy and Religion (3PR) and the PRÈCIS initiative. Submission deadline: November 30, 2026 Submission email: [email protected] Please include in the abstract: Title of the paper Abstract (500–1,000 words) Please include in the e-mail subject line : The title of the paper only Please include in the e-mail body : Name and institutional affiliation Email address Organized by Princeton Project in Philosophy and Religion (3PR) and the PRÈCIS initiative. For any queries, please e-mail [email protected] or [email protected] . https://uchv.princeton.edu/events/conference-avicenna-and-al-ghaz%C4%81l%C4%AB-philosophy-theology-and-their-legacies Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Hüseyin Güngör Enter your message below. Your message has been sent. Close Report \"3PR Conference on Avicenna, al-Ghazālī and Their Philosophical Legacy\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://uchv.princeton.edu/events/conference-avicenna-and-al-ghazālī-philosophy-theology-and-their-legacies): A Conference on Avicenna and Al-Ghazālī: Philosophy, Theology, and Their Legacies Princeton Project in Philosophy and Religion (3PR) Annual Conference Date Feb 12, 2027 – Feb 13, 2027 Location TBA Audience Open to the Public Share on X Share on Facebook Share on LinkedIn Event Category Princeton Project in Philosophy and Religion (3PR)"
+    },
+    {
+      "id": "2449c4391a5c",
+      "title": "Southwestern Society of Mind 2027",
+      "organizer": "Southwestern Society of Mind",
+      "disciplines": [
+        "Psychology",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-19",
+      "event_end": "2027-02-20",
+      "submission_deadline": "2026-11-30",
+      "location": "Fort Davis",
+      "format": "In person",
+      "official_url": "https://sites.google.com/view/southwestern-society-of-mind",
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/153393",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "CFP: Southwestern Society of Mind 2027 Submission deadline: November 30, 2026 Conference date(s): February 19, 2027 - February 20, 2027 Conference Venue: Southwestern Society of Mind Fort Davis, United States Topic areas General Details https://sites.google.com/view/southwestern-society-of-mind About the Meeting: The meeting is intended to be a small gathering of minds. It will be a two-day event. The first day will consist of a social with light snacks, libations, and a keynote address. On the second day, presentations will run from 9:00 a.m. to 5:00 p.m. Food and drinks will be provided throughout the event. Expect a mix of presentations, conversations, and feasting. Location: The meeting will take place in the rustic charm and modern comfort of the Meeting Hall of Indian Lodge in beautiful Davis Mountains State Park in Fort Davis, Texas. With its white adobe walls, historic aura, and refreshing pool, Indian Lodge is a welcome oasis in the high desert of West Texas. Explore the natural beauty of the Davis Mountains by day, and retire to your room just steps away by night. Accommodations: Indian Lodge is a full-service hotel set in Davis Mountains State Park. You can also stay in nearby Fort Davis, Alpine or Marfa https://sites.google.com/view/southwestern-society-of-mind Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Brian Harding Enter your message below. Your message has been sent. Close Report \"Southwestern Society of Mind 2027\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://sites.google.com/view/southwestern-society-of-mind): Search this site Embedded Files Skip to main content Skip to navigation Southwestern Society of Mind About Us The Southwestern Society of Mind is a small outlaw organization that dispenses with many of the conventions and formalities of the typical academic conference. Instead, we promote relaxed, creative, and unrestrained conversation about the mind. By rejecting disciplinary territoriality and rigid intellectual traditions, we hope to encourage a free-wheeling multidisciplinary dialogue among scholars and thinkers from fields as varied as anthropology, biology, philosophy, physics, psychology, and the arts. Call for Ideas: What Is a Mind? How Does It Work? Come Tell Us What You Think. We welcome scholars from all disciplines, non-scholars with unique perspectives, and any drifters or passers-through who want to stop by, share their ideas, or just listen in at the 8th Annual Meeting of the Southwestern Society of Mind. About the Meeting: The meeting is intended to be a small gathering of minds. It will be a two-day event. The first day will consist of a social with light snacks, libations, and a keynote address. On the second day, presentations will run from 9:00 a.m. to 5:00 p.m. Food and drinks will be provided throughout the event. Expect a mix of presentations, conversations, and feasting. Location: The meeting will take place in the rustic charm and modern comfort of the Meeting Hall of Indian Lodge in beautiful Davis Mountains State Park in Fort Davis, Texas. With its white adobe walls, historic aura, and refreshing pool, Indian Lodge is a welcome oasis in the high desert of West Texas. Explore the natural beauty of the Davis Mountains by day, and retire to your room just steps away by night. Indian Lodge 16453 Park Rd 3 Fort Davis, TX 79734 Accommodations: Indian Lodge is a full-service hotel set in Davis Mountains State Park. You can also stay at one of the historic hotels in nearby Fort Davis. Things to Do: In addition to the meeting, the area offers plenty to explore: Hike the trails of Davis Mountains State Park Visit Fort Davis National Historic Site Tour McDonald Observatory Explore the Chihuahuan Desert Nature Center Visit the Davis Mountains Preserve Explore the Museum of the Big Bend in Alpine Enjoy the art, music, and dining scene in Marfa Presentations: Each presenter will have 15 minutes to share an idea, followed by 15 minutes of discussion. The format is wide open: talks may be empirical, theoretical, speculative, philosophical, artistic, or something we haven't thought of yet. Presenters should avoid discipline-specific jargon and speak to an educated general audience. A computer and projector will be available. Submission Process: Anyone is welcome to submit an abstract of approximately 250 words to the email address below. Briefly describe the idea you would like to share and what you hope to explore. Submissions will be reviewed within two weeks and accepted on a rolling basis. Deadline: November 30 th , 2026 Email: jterrizzijr@twu.edu Meeting Dates: February 19-20, 2027 Registration Fee: $50 Contact Us Google Sites Report abuse Page details Page updated Google Sites Report abuse This site uses cookies from Google to deliver its services and to analyze traffic. Information about your use of this site is shared with Google. By using this site, you agree to its use of cookies. Learn more Got it"
+    },
+    {
+      "id": "d38a9da15033",
+      "title": "Fragile and Magnificent. The Human Condition and the Culture of Care",
+      "organizer": "University of Messina",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-04-08",
+      "event_end": "2027-04-09",
+      "submission_deadline": "2026-11-30",
+      "location": "Messina",
+      "format": "In person",
+      "official_url": "https://www.pusc.it/research-project/care",
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/153681",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "CFP: “Fragile and Magnificent”. The Human Condition and the Culture of Care Submission deadline: November 30, 2026 Conference date(s): April 8, 2027 - April 9, 2027 Conference Venue: University of Messina, Sicily, Italy Messina, Italy Details In the middle of the twentieth century, Hannah Arendt published The Human Condition (1958), a work she had originally intended to title Amor Mundi, as she later recalled. The reference to Augustine, to whom she had devoted her early writings, is explicit and enabled her to delineate, from both an anthropological and political perspective, the place of the human being within the worlds of nature and history. Several decades later, the question of the human condition continues to challenge us, despite profound changes in cultural, scientific, and historical contexts. This conference forms part of the research project For a Culture of Care: A Response to the Anthropological Crisis (https://www.pusc.it/research-project/care) and seeks to further explore this perspective. The focus of our reflection concerns the dual condition of human existence, suspended between two poles: on the one hand, its greatness, expressed in freedom and in the pursuit of justice and the good; on the other, its fragility, rooted in its constitutive finitude. Against this background, alongside the need for a renewed culture of care, stands the universal experience of pain and suffering. Pain and suffering are, indeed, deeply personal experiences, seemingly impossible to communicate in their entirety and therefore often confined to the inner and private sphere. Yet they are continually spoken of, within the complex interplay between lived experience and language, between singularity and interpretation, thereby opening one’s wounded world to the gaze of others. The particular and the universal thus appear here in an exemplary way, making room for the many dimensions of language: from metaphor to broken speech, from the cry of despair to anguished silence, all in an attempt to overcome the abyss of loneliness that surrounds every existence tested by limit situations. Pain and suffering seem capable of becoming a trial and a judgment of the very meaning of existence. While rituals and religions, together with their symbols and myths, seek to provide a vocabulary of evil and suffering, aimed at understanding these experiences within a broader horizon of salvation, philosophy is called upon to overcome the asymmetry between experience and communication. It does so by exploring the relationship between personal experience and its interpretation, opening new spaces for human relations. The crucial question is therefore how to envision renewed forms of relationship marked by proximity and compassion, solidarity and shared vulnerability. At this point, a variety of scientific disciplines also come into play, including psychology, cognitive science, sociology, education, medicine, and law. Law, in particular, is an essential instrument for developing sound healthcare policies capable of alleviating the burden of both personal and social trauma. Against social and cultural dynamics that wound contemporary humanity and seek to shield individuals from any genuine confrontation with suffering, except in isolation, stands the commitment of philosophers and scientists who strive to develop new anthropological and ethical frameworks capable of fostering a renewed culture of care. Suggested Topics Anthropological and social forms of the contemporary human condition A genealogy of suffering in Western history Interpretations of pain in religious rites and myths The masks of suffering in contemporary societies Neuroscience and psychoanalysis in relation to the question of pain Physician and patient: the spectrum of human relationships The triumph of suffering: violence and war Ethical strategies for a culture of care Relations of proximity and mutual care The wound of the other and the utopia of immunitas Technological progress and utopias of perfection Submission Guidelines and Deadlines Scholars wishing to present a paper relevant to the themes of the conference are invited to submit an abstract, in both Italian and English, of no more than 400 words to the conference coordinators: [email protected] ; [email protected] The subject line should read: “Conference Paper Proposal, 8-9 April 2027” Abstracts must be submitted by 30 November 2026. Proposals will be evaluated by a scientific committee, and authors will be notified of the outcome by 7 January 2027. The final version of accepted papers, prepared for publication and not exceeding 20,000 characters (including spaces and footnotes), must be submitted to the Conference Secretariat by 15 April 2027. Submitted papers will undergo peer review for possible inclusion in the conference proceedings. The file should be named: “Surname Name” Each participant may submit only one paper. Oral presentations at the conference will be limited to 15 minutes. Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Luca Valera Enter your message below. Your message has been sent. Close Report \"“Fragile and Magnificent”. The Human Condition and the Culture of Care\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.pusc.it/research-project/care): Salta al contenuto principale ☰ ☰ Menu principale HOME L'Università Rapporti annuali Responsabile Protezione Dati Personali Agenda Prossime Attività Facoltà & Centri Teologia Istituto di Liturgia Dip. Teologia dogmatica Dip. Teologia morale Dip. Teologia spirituale Gruppo di ricerca J. B. Torelló Dip. Sacra Scrittura Dip. Storia della Chiesa Diritto Canonico Filosofia Comunicazione Soc"
+    },
+    {
+      "id": "14695b4f4bcd",
+      "title": "Philosophy and Rugby Tackling Emotions",
+      "organizer": "University of Évora",
+      "disciplines": [
+        "Other social sciences",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-05-25",
+      "event_end": "2027-05-26",
+      "submission_deadline": "2026-11-30",
+      "location": "Évora",
+      "format": "In person",
+      "official_url": "https://sites.google.com/uevora.pt/philosophy-rugby/p%C3%A1gina-inicial",
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/151393",
+          "published_date": null
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "CFP: Philosophy and Rugby Tackling Emotions Submission deadline: November 30, 2026 Conference date(s): May 25, 2027 - May 26, 2027 Conference Venue: Department of Philosophy, Praxis: Center of Philosophy, Politics and Culture, University of Évora Évora, Portugal Details “Philosophy and Rugby: Tackling Emotions Rugby is a close cousin of football (soccer), but it’s a far more “glocal” game. It’s played on every continent, yet it’s deeply rooted in some corners of the world while barely registering in the places right next door. Little wonder, then, that sociologists and anthropologists have taken an interest in it. Pierre Sansot and Anne Saouter, for instance, have explored rugby culture in Southwest France from an anthropological angle. Philosophy has been a bit slower to join the scrum, though thinkers like Michel Serres and Catherine Kintzler have long been fascinated by this collective combat sport. Serres even argued that watching rugby gives us a window onto the deep workings of human nature: the tectonic plates that shape how we live in society and relate to the world. And it’s easy to see why. Rugby, in all its beauty and complexity, raises real philosophical questions: how do the individual and the group fit together? How do justice and the law relate? It’s also a perfect illustration of Yves Vargas’s thesis that, in sport, the rule carries ontological value. That’s why work by former players who think about the oval ball game philosophically is especially valuable. Themes of the Conference The conference welcomes contributions from philosophy and from any discipline that can enrich the conversation. Proposals might explore, among others, the following themes. Values, ethics and aesthetics Rugby and values. Respect, solidarity, discipline and sacrifice are often presented as the soul of rugby. But are they genuinely distinctive of the game, or part of a flattering self-image? We invite reflections on how these values are built, transmitted and sometimes betrayed, on and off the pitch. Rugby and ethics. Rugby constantly poses moral dilemmas: fair play versus winning, loyalty to the team versus respect for the opponent, the limits of physical engagement, the professionalization of an amateur ethos. What does it mean to play well, and to play rightly? Rugby and aesthetics. A well-executed passing move, a perfectly timed support run, the collective collapse and rebirth of a maul: rugby has its own beauty. What makes a game beautiful, and how does that beauty relate to rules, risk and effort? Rugby in dialogue with other sports, disciplines and perspectives Rugby and other sports. What sets rugby apart from football, basketball, judo or other team and combat sports? Comparative approaches can illuminate the specificity of the oval ball game, from its relationship to space and contact to its distinctive way of balancing individual and collective play. Rugby and sociology. Rugby is rooted in particular classes, regions, institutions and communities, and it shapes them in return. Contributions might address social identity, class, professionalization, clubs and local belonging. Rugby and gender. Rugby has long been imagined as a masculine world, built around toughness, physical courage and brotherhood. Yet women’s rugby is among the fastest-growing areas of the sport, and it challenges many of those assumptions. We welcome reflections on masculinities and femininities, the history of women’s participation, inclusion and exclusion, the representation of gendered bodies in the media, and what the oval ball game reveals about how sport constructs and contests gender. Rugby and anthropology. Building on the tradition of Pierre Sansot and Anne Saouter, we welcome work on rugby as ritual, territory and shared culture: the third half, the haka and other pre-match rituals, and the rites of initiation and belonging that bind players and supporters. The body, mind, health and performance Rugby and psychology. Fear, courage, aggression, motivation, team cohesion and decision-making under pressure are central to the game. How do players experience and regulate their emotions, and how do these dynamics shape performance and identity? This question connects directly to the conference theme, “Tackling Emotions.” Rugby and performance. What does it mean to perform at the highest level? Performance in rugby involves training, physical preparation, tactics, data analysis and the pursuit of marginal gains, but also pressure, expectation and the constant measuring of the body. We welcome reflections on the limits of optimisation, the tension between performance and well-being, and the ethics of enhancement. The word also invites a broader reading: a match is a performance in front of an audience, in which players enact roles, rituals and identities. Rugby and medical sciences. Rugby is a sport of intense physical contact, which makes injury prevention, concussion management, player welfare and long-term health major concerns. We invite contributions on the ethical, epistemological and practical questions raised by medicine in and around the game. Rugby and mental health. Beyond the physical toll, what are the psychological costs and benefits of playing rugby? Topics might include stress, retirement from the game, depression, anxiety and the role of the team as a community of support. Rules, power and learning Rugby and refereeing. Referees are guardians of the rule and interpreters of the game’s spirit. How do they exercise judgment, authority and fairness in real time? Here rugby offers a vivid case study of the relationship between justice and law. Rugby and violence. Rugby is a combat sport in which controlled violence is part of the game. Where does legitimate force end and abuse begin? We welcome reflections on regulation, risk, consent, masculinity and the transformation of aggression into play. Rugby and education. Schools, universities and youth clubs use rugby to teach values and life skills. What "
+    },
+    {
+      "id": "01c301d2d1db",
+      "title": "Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present",
+      "organizer": "Extending New Narratives in the History of Philosophy (ENN)",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-10-07",
+      "event_end": "2027-10-09",
+      "submission_deadline": "2026-11-30",
+      "location": "Montréal",
+      "format": null,
+      "official_url": "https://www.newnarrativesinphilosophy.net/conferences.html",
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154525",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "CFP: Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present Submission deadline: November 30, 2026 Conference date(s): October 7, 2027 - October 9, 2027 Conference Venue: McGill University Montréal, Canada Details Extending New Narratives in the History of Philosophy (ENN) has been working to reconceive the history of philosophy with the idea that doing so can help to change the standards of practice in philosophy, making the discipline more inclusive and diverse. We have not been alone in this work. Our concluding conference, taking place 7–9 October 2027 in Montréal, Québec, Canada, aims to bring together scholars working across traditions, periods, and areas of philosophy to share the fruits of various efforts to transform the history of philosophy and to imagine together philosophy’s future. We invite participants to consider questions such as: How might we tell the stories of philosophy’s past in the future? How can these stories affect how we do philosophy now and in the future? Amid ongoing shifts in the discipline, the academic environment, and our broader cultural and political landscapes, are these still the right questions to be asking? Efforts to retrieve the work of neglected and marginalized philosophers and philosophical traditions of the past, and to sustain their presence in the discipline, have intensified in recent years. This conference seeks to bring into conversation scholars working on Africana and Black philosophy, women philosophers in European traditions, Indigenous philosophy, Latin American philosophy, and non-canonical figures and traditions more broadly, as well as scholars examining the historiographical and methodological assumptions that have shaped the philosophical canon. The conference will feature a number of panels that have already been accepted, including: ● Afrocentricité et traduction interculturelle en philosophie ● Approaching women philosophers in antiquity: methodological contributions ● Method and narrative in Africana philosophy ● Reflections on the history of the history of women’s moral and political thought ● Unveiling women philosophers in Indian philosophy: methodological exploration and the question of philosophical boundaries ● Writing philosophy beyond the canon: 19th-century Latin American women in the press We now invite faculty members and early-career researchers, including post-docs and graduate students, working on these and related issues to submit abstracts for individual papers. We particularly welcome contributions that recover neglected figures, texts, traditions, or philosophical practices; reconsider established narratives in the history of philosophy; or address the methodological questions raised by efforts to expand and transform the philosophical canon. Submissions may engage with any area of philosophy and are encouraged to connect with one or more of the four broad themes of the ENN project: ● Ethics, Social and Political Philosophy ● Metaphysics and Epistemology ● Philosophy of Mind and Philosophy of Education ● Methodology Submission Guidelines Please submit an abstract of 500–750 words, prepared for anonymous review, together with a separate document containing your name, institutional affiliation, career stage, paper title, and contact information. Papers should be suitable for a presentation of approximately 20–25 minutes, followed by discussion. The conference will be bilingual (English and French), and submissions and presentations are welcome in either language. Please send submissions to [email protected] by November 30, 2026. Notifications of acceptance will be sent by February 28, 2027. The conference will combine plenary sessions, including the panels listed above, and parallel sessions featuring papers selected through this call. We are also planning an exhibit of rare books from McGill’s collection. Time will also be set aside for informal conversations and mentoring opportunities for graduate students and early-career researchers. We expect to accept up to 16 papers. Speakers will not receive honoraria; some funding might be available to help defray some travel expenses. We especially encourage submissions from early-career researchers, members of historically underrepresented groups in philosophy, and scholars whose work crosses established geographical, chronological, or disciplinary boundaries. https://www.newnarrativesinphilosophy.net/conferences.html Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Aline Medeiros Ramos Enter your message below. Your message has been sent. Close Report \"Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.newnarrativesinphilosophy.net/conferences.html): EXTENDING NEW NARRATIVES Home About Project Description Team Postdoctoral Fellows > 2026-27 Post-Doc Ad Governance New Narratives PDG (2015-19) Building Resources ENN Collaborator Publications Digital > Project Vox Project Vox pre-college lesson plans Bibliography of Works by Early Modern Women Philosophers Digital Collections Multimedia > Podcast Youtube Channel Print Journal for New Narratives in the History of Philosophy (JNNHP) Developing Research Conferences Seminars Workshops Works-in-Progress Seminars Reading Groups ENN Blog Other Events News Announcements Media Mentions Publications Related projects Columbia Center for New Narratives in Philosophy In Parenthesis Project Querelle Archeology of the Female Intellectual Identity (AFII) Brazilian Network of Women in Philosophy Center for the History of Women Philosophers and Scientists His"
+    },
+    {
+      "id": "1202de30041a",
+      "title": "Margin Gatekeepers",
+      "organizer": "Catholic University of Eichstätt-Ingolstadt",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2026-11-30",
+      "event_end": "2026-11-30",
+      "submission_deadline": "2026-11-30",
+      "location": "Eichstätt",
+      "format": "In person",
+      "official_url": null,
+      "confidence": 0.917,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format"
+      ],
+      "first_seen": "2026-11-30",
+      "status": "past",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110476",
+          "published_date": "2026-11-18"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Catholic University of Eichstätt-Ingolstadt, Germany international conferences deadline for submissions: November 30, 2026 While academic works on Asian Francophone writing have expanded considerably, their focus has largely remained on the colonial memory of Indochina or the dynamics of exile and multi/translingualism. Currently, Asian Francophone production is evolving beyond these confines. Building upon these historiographical and biographical perspectives, our endeavour shifts the lens toward a systematic critique of World Literature. Rather than analysing how Asian authors integrate into or adapt to existing structures, we propose to reverse the perspective: this conference explores the Asian Margin not as a peripheral object of inquiry, but as an active site of resistance and a producer of new epistemologies capable of reshaping the global literary marketplace. While Francophone Studies have primarily focused on Africa, the Indian Ocean, or the Caribbean, Franco-Asian production remains unevenly integrated into global theoretical debates. Through their choice of French as a literary medium, Asian authors establish a foundational tension where poetics emerge to reappropriate language and global narrative structures. This dynamic aligns with Markus Messling's framework of Universality after Universalism (2023), which conceptualises Francophone literature as the locus of \"Minor Universality\": a narrative production of a World articulated from its own trajectories to reconstruct a shared human horizon. To comprehend this \"Minor universality\", it must be situated within World Literature. While Asian Anglophone literature occupies a central position with strong institutional legitimacy (Brouillette 2007), its Francophone counterparts remain little translated and scarcely integrated. As David Damrosch defines it, World Literature refers to \"works that circulate beyond their culture of origin\" (2003:4)—a process that grants hyper-centrality to specific spaces while relegating others, reinforcing Pascale Casanova's (1999) analysis of structural power imbalances in the global literary space. However, circulation cannot be reduced to fluid diffusion; we retain Emily Apter's caveat regarding textual resistance and \"untranslatability\" (2013). This dialectic is evident in Asian exophonic choices and \"Worlding\" (Moraru et al. 2020), which wrests literatures from metropolitan centres. Drawing on Anne Castaing, Lise Guilhamon, and Lætitia Zecchini (2009), we refuse to consider local modernity as a mere copy of Western paradigms, highlighting a sustained negotiation with colonial rupture alongside the reinvention of local traditions. Moving beyond market-oriented visions, Franco-Asian dynamics engage deeply with Pheng Cheah's What Is a World? (2016) and Gayatri Spivak's concept of \"Planetarity\" (2003), generating alternative temporalities and a \"differentiated political space\". This reconfiguration is visible in Ari Gautier and Ananya Jahanara Kabir's (2022) exploration of \"Creole India\", as well as Sheela Mahadevan's (2025, 2026) conceptualisation of multilingualism as writing in interstitial spaces where French becomes a \"resistance laboratory\". Within this context, translation and editorial gatekeeping play an ambivalent role between market entry and cultural domestication (Venuti 2018), where paratextual \"packaging\" manufactures exoticised identities for Western consumption (Watts 2005). Furthermore, while Franco Moretti's \"distant reading\" (2013) analyzes global literary systems, systemic comparison reveals profound asymmetries between global English and marginal French in Asia. Yet, as Jean-Marc Moura (2013) illustrates, French writing outside France produces a distinct aesthetic. Shuangyi Li (2021) demonstrates how Franco-Chinese literature constructs transnational, transmedia forms, while Xiaofan Amy Li (2026) highlights an \"Aesthetics of Risk\" deployed through formal subversion. Additionally, Cécile Sakai and Nao Sawada (2021) confirm that reciprocal translation flows challenge Anglo-American dominance. Grounded in these converging dynamics, this conference explores Asian Francophone texts as generative spaces capable of transforming theories of World Literature. Keynote Speaker We are pleased to announce that Dr. Sheela Mahadevan (University of Liverpool, UK) will open the conference as our keynote speaker. THEMATIC AXES Proposals may relate to the following themes, but are not limited to them: • Axis 1: Postcolonial materiality and packaging — Analyzes how editorial packaging, prefaces, and cover designs essentialise exotic identities to negotiate entry into global markets. • Axis 2: Translation politics and exophony — Explores writing in French as a site of political tension, “untranslatability”, and formal experimentations deploying the “Aesthetics of Risk” • Axis 3: Alternative Mapping and Decentralised Networks — Investigates horizontal, polycentric circuits across postcolonial Indian, post-Indochinese, and East Asian spaces beyond Anglo-American axes. • Axis 4: Translingualism, Transmediality, and Transnational circulations — Examines contemporary hybridisations, migration writing, and visual arts intersecting beyond purely colonial memory. • Axis 5: Comparative perspectives: Linguistic and Literary Hegemonies — Compares Asian Francophone corpora with Anglophone, vernacular (Hindi, Tamil, Vietnamese, Chinese), and global Francophone peripheries. Submission Guidelines & Conference Info Abstracts for presentations (max. 400 words) and a short biographical note (150 words) are requested by 30.11.2026 to Khadija.Benthami@ku.de and asiefrancophone@gmail.com Conference Languages: English and French. | Publication Note: The conference results will be published as a peer-reviewed edited volume. REFERENCES Apter, Emily. Against World Literature: On the Politics of Untranslatability. Verso, 2013. Mahadevan, Sheela. Writing between Languages. Bloomsbury Academic, 2025. Brouillette, Sarah. Post"
     }
   ]
 };

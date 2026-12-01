@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=898aadeab4">
+<link rel="stylesheet" href="style.css?v=5d0079f647">
 <meta name="description" content="A hub for academic calls across disciplines — collected automatically, updated daily">
 
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
@@ -285,7 +285,7 @@
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=dd0a9f0a9b"></script>
+<script src="data.js?v=1c623e2a47"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -467,10 +467,18 @@ function cardFacts(c) {
   return out;
 }
 // ⚑ — только по датам и дедлайну: расхождения в рубриках — ожидаемый шум (он в data.json)
+const NOT_IN_TEXT = "_not_in_text";  // extract.py: дата модели не найдена в тексте анонса
 function flagsText(c) {
-  const names = [...new Set((c.field_flags || []).filter(f => VISIBLE_FLAGS.has(f))
-                                                  .map(f => FIELD_NAMES[f] || f))];
-  return names.length ? `⚑ The models disagreed on the ${names.join(" and ")}` : null;
+  const fl = c.field_flags || [];
+  const names = [...new Set(fl.filter(f => VISIBLE_FLAGS.has(f)).map(f => FIELD_NAMES[f] || f))];
+  const unseen = [...new Set(fl.filter(f => f.endsWith(NOT_IN_TEXT))
+                               .map(f => f.slice(0, -NOT_IN_TEXT.length))
+                               .filter(f => VISIBLE_FLAGS.has(f)).map(f => FIELD_NAMES[f] || f))];
+  const out = [];
+  if (names.length) out.push(`⚑ The models disagreed on the ${names.join(" and ")}`);
+  if (unseen.length) out.push(`⚑ We left out the ${unseen.join(" and ")}: ` +
+                              "the models gave dates that are not in the announcement");
+  return out.join(". ") || null;
 }
 function cardDetails(c) {
   const d = el("details", "more");
@@ -479,6 +487,7 @@ function cardDetails(c) {
   row(box, "Organizer", c.organizer);
   row(box, "Submit", (c.submission_types || []).map(t => SUBMIT_LABEL[t] || t).join(", "));
   row(box, "Language", (c.languages || []).join(", "));
+  if (c.panel_deadline) row(box, "Panel proposals due", fmtDate(c.panel_deadline));
   if (c.travel_support === false) row(box, "Travel support", "not offered");
   if (box.childNodes.length) d.appendChild(box);
   // секции (sections.py) в карточке не показываем: у больших конгрессов их 15+, полный
