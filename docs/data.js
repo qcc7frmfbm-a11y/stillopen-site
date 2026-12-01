@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-01T20:46:28+00:00",
+  "generated_at": "2026-12-01T21:15:14+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-01",
   "license": {

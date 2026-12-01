@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open – deadlines: Medical and health sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-a199d2e25ef3@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: 52nd Meeting of the European Brain and Behaviour Society 
@@ -21,7 +21,7 @@ URL:https://ebbs2027.azuleon.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-1b34d97366f9@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Ovarian biology
@@ -33,7 +33,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -49,7 +49,7 @@ URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-fa1991c13e0d@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
@@ -62,7 +62,7 @@ URL:http://rtg2413.med.ovgu.de/isync2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b5dc4248d10e@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 3rd Global Summit on Neuroscience\, Neurology and Brain D
@@ -76,7 +76,7 @@ URL:https://neurology.researchconnects.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2fcffdb2222c@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Call for Symposia for K-Brain 2027
@@ -88,7 +88,7 @@ URL:https://www.ksbns.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8d55a7a5a077@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: FENS Regional Meeting 2027
@@ -100,7 +100,7 @@ URL:https://frm2027.org/abstracts
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9a958fbb2142@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Microglia in health and disease
@@ -113,7 +113,7 @@ URL:https://meetings.embo.org/event/27-microglia
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b863d0889bf1@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Lymphatic tissues and germinal centres in immune reaction
@@ -127,7 +127,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c1bde1f36811@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
@@ -141,7 +141,7 @@ URL:http://www.senc.es
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0350faa2025d@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Deadline: Euro Autism and Integrated Mental Healthcare Conference
@@ -156,7 +156,7 @@ URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-532df2e251ee@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Deadline: The Brain Conference on Decoding Somatosensory Ganglia: F
@@ -173,7 +173,7 @@ URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-17475b242989@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Deadline: e-INS 2027: The 5th Joint Congress of the INS European Ch
@@ -187,7 +187,7 @@ URL:https://go.evvnt.com/3686594-0?pid=5053
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0d064e414af9@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
@@ -203,7 +203,7 @@ URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4b0e5180f7ea@still-open
-DTSTAMP:20261201T204628Z
+DTSTAMP:20261201T211514Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function

@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=02cb84b83d">
+<link rel="stylesheet" href="style.css?v=3e7bc27052">
 <link rel="canonical" href="https://stillopen.org/guide">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -268,7 +268,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still) return;
-  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label";
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, .ck-btn, .ck-seg label";
   function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
   document.addEventListener("pointerdown", function (e) {
     var t = e.target.closest && e.target.closest(PRESS);
@@ -321,9 +321,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       or the page.</p>
     <form class="ck-form" id="ck-form" novalidate>
       <label class="sr-only" for="ck-url">Link to the call or the conference website</label>
-      <input id="ck-url" type="url" inputmode="url" autocomplete="off" autocapitalize="off"
-             spellcheck="false" placeholder="https://">
-      <button type="submit" id="ck-go">Check</button>
+      <div class="ck-field">
+        <svg class="ck-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        <input id="ck-url" type="url" inputmode="url" enterkeyhint="go" autocomplete="off"
+               autocapitalize="off" spellcheck="false" placeholder="Paste a link to the call">
+        <button type="button" class="ck-btn ck-paste" id="ck-paste" hidden>Paste</button>
+        <button type="submit" class="ck-btn" id="ck-go">Check</button>
+      </div>
     </form>
     <div id="ck-captcha" class="ck-captcha"></div>
     <div id="ck-out" class="ck-out" aria-live="polite"></div>
@@ -409,36 +413,51 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var box = document.getElementById("check");
   if (!box || !window.fetch || !window.Promise) return;
+  // старая копия style.css (из кэша) – блок не показываем, чтобы не было кнопок без оформления
+  if (getComputedStyle(box).getPropertyValue("--ck-css").trim() !== "2") return;
   box.hidden = false;
   var SITEKEY = "0x4AAAAAAGbnnr08ec2IY8r_";
   var form = document.getElementById("ck-form"), input = document.getElementById("ck-url");
   var btn = document.getElementById("ck-go"), out = document.getElementById("ck-out");
+  var pasteBtn = document.getElementById("ck-paste");
+  var coarse = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
   var qs = Array.prototype.slice.call(document.querySelectorAll(".checklist .q"));
-  var ANSWERS = [["ok", "Good sign"], ["flag", "Worth a closer look"], ["", "Not sure"]];
+  // ответ к каждому вопросу – три сегмента с линзой (как Yes/No в фильтрах):
+  // [значение, надпись, значок, полное название для экранного диктора]
+  var ANSWERS = [["ok", "Good sign", "✓", "Good sign"], ["", "Not sure", "", "Not sure"],
+                 ["flag", "Closer look", "⚑", "Worth a closer look"]];
 
   qs.forEach(function (q, i) {
     var n = i + 1;
     q.id = q.id || "q" + n;
-    var fs = document.createElement("fieldset");
-    fs.className = "ck-ans";
-    var lg = document.createElement("legend");
-    lg.className = "sr-only";
-    lg.textContent = "Your answer";
-    fs.appendChild(lg);
+    var h = q.querySelector("h3");
+    var seg = document.createElement("div");
+    seg.className = "ck-seg";
+    seg.setAttribute("role", "radiogroup");
+    seg.setAttribute("aria-label", "Your answer" + (h ? ": " + h.textContent : ""));
     ANSWERS.forEach(function (a) {
       var lab = document.createElement("label");
       lab.className = "v-" + (a[0] || "none");
       var inp = document.createElement("input");
       inp.type = "radio"; inp.name = "ck-q" + n; inp.value = a[0];
+      inp.setAttribute("aria-label", a[3]);
       if (!a[0]) inp.checked = true;
+      var face = document.createElement("span");
+      if (a[2]) {
+        var g = document.createElement("i");
+        g.setAttribute("aria-hidden", "true");
+        g.textContent = a[2];
+        face.appendChild(g);
+      }
+      face.appendChild(document.createTextNode(a[1]));
       lab.appendChild(inp);
-      lab.appendChild(document.createTextNode(a[1]));
-      fs.appendChild(lab);
+      lab.appendChild(face);
+      seg.appendChild(lab);
     });
     var found = document.createElement("p");
     found.className = "ck-found";
     found.hidden = true;
-    q.appendChild(fs);
+    q.appendChild(seg);
     q.appendChild(found);
   });
 
@@ -452,7 +471,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   sum.innerHTML = '<h2>Your answers</h2><p class="ck-count" aria-live="polite"></p>' +
     '<p class="muted">This is a checklist, not a verdict about the event: no single sign decides. ' +
     'If several questions are worth a closer look, ask your supervisor or your library before you ' +
-    'submit or pay anything.</p><button type="button" class="ck-reset">Clear answers</button>';
+    'submit or pay anything.</p><button type="button" class="pill ck-reset">Clear answers</button>';
   if (last) last.parentNode.insertBefore(sum, last.nextSibling);
   var countEl = sum.querySelector(".ck-count");
 
@@ -567,6 +586,37 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   }
   input.addEventListener("focus", loadTurnstile);
 
+  // телефон: пока поле пустое, на месте Check – Paste (ссылка из буфера одним касанием)
+  var canPaste = !!(pasteBtn && coarse && navigator.clipboard && navigator.clipboard.readText);
+  function syncButtons() {
+    var showPaste = canPaste && !input.value.trim();
+    if (pasteBtn) pasteBtn.hidden = !showPaste;
+    btn.hidden = showPaste;
+  }
+  function firstLink(t) {  // из скопированного текста – первая ссылка целиком
+    var i = t.search(/https?:/i), j;
+    if (i < 0) return t.trim();
+    for (j = i; j < t.length && t.charCodeAt(j) > 32; j++) {}
+    return t.slice(i, j);
+  }
+  if (pasteBtn) pasteBtn.addEventListener("click", function () {
+    loadTurnstile();
+    navigator.clipboard.readText().then(function (t) {
+      t = firstLink(t || "");
+      out.replaceChildren();
+      if (!t) { say("Nothing to paste yet: copy the link to the call first."); return; }
+      input.value = t;
+      syncButtons();
+    }).catch(function () {  // буфер не дали прочитать – дальше как обычно, через поле
+      canPaste = false;
+      syncButtons();
+      input.focus();
+    });
+  });
+  input.addEventListener("input", syncButtons);
+  window.addEventListener("pageshow", syncButtons);
+  syncButtons();
+
   var REASONS = {
     pdf: "This link is a PDF, and we read only web pages.",
     blocked: "The site did not let us read the page.",
@@ -609,18 +659,40 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     });
     update();
     var rest = qs.length - nFlag - nOk;
-    var p = say("");
-    p.appendChild(document.createTextNode("We read " + (res.host || "the page") + (res.title ? " (" : "")));
-    if (res.title) { var t = document.createElement("i"); t.textContent = res.title.slice(0, 120); p.appendChild(t); p.appendChild(document.createTextNode(")")); }
-    p.appendChild(document.createTextNode(nFlag + nOk === 0
-      ? ". It doesn’t answer any of the questions by itself, so they are all for you. "
-      : ". It answers " + plural(nFlag + nOk, "question", "questions") + ": " + nFlag +
-        " worth a closer look, " + plural(nOk, "good sign", "good signs") + ". The other " + rest +
-        (rest === 1 ? " is" : " are") + " for you. "));
+    var r = document.createElement("div");
+    r.className = "ck-res";
+    var hd = document.createElement("p");
+    hd.className = "ck-page";
+    var hb = document.createElement("b");
+    hb.textContent = res.host || "The page";
+    hd.appendChild(hb);
+    if (res.title) { var t = document.createElement("span"); t.textContent = res.title.slice(0, 160); hd.appendChild(t); }
+    r.appendChild(hd);
+    var p = document.createElement("p");
+    p.className = "ck-tally";
+    if (nFlag + nOk === 0) {
+      p.textContent = "The page doesn’t answer any of the questions by itself, so they are all for you.";
+    } else {
+      p.appendChild(document.createTextNode("It answers " + (nFlag + nOk) + " of the " + qs.length + " questions: "));
+      [[nFlag, "worth a closer look", "worth a closer look", "n-flag"],
+       [nOk, "good sign", "good signs", "n-ok"]].forEach(function (x, j) {
+        if (j) p.appendChild(document.createTextNode(", "));
+        var b = document.createElement("b");
+        b.className = x[3];
+        b.textContent = x[0];
+        p.appendChild(b);
+        p.appendChild(document.createTextNode(" " + (x[0] === 1 ? x[1] : x[2])));
+      });
+      p.appendChild(document.createTextNode(rest === 0 ? "." : rest === 1 ? ". One more is for you." :
+                                            ". The other " + rest + " are for you."));
+    }
+    r.appendChild(p);
     var a = document.createElement("a");
+    a.className = "pill";
     a.href = "#questions";
     a.textContent = "Go to the questions";
-    p.appendChild(a);
+    r.appendChild(a);
+    out.appendChild(r);
   }
 
   form.addEventListener("submit", function (ev) {
@@ -636,6 +708,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       say("That is a Still Open page. Paste the conference’s own website or the original call."); return;
     }
     btn.disabled = true;
+    if (coarse) input.blur();
     var wait = say("Reading the page…", "ck-wait");
     var idxP = loadIndex();
     var careP = idxP.then(function (idx) { return careFor(host, idx.care); });

@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=02cb84b83d">
+<link rel="stylesheet" href="style.css?v=3e7bc27052">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/archive">
@@ -270,7 +270,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still) return;
-  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label";
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, .ck-btn, .ck-seg label";
   function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
   document.addEventListener("pointerdown", function (e) {
     var t = e.target.closest && e.target.closest(PRESS);
@@ -536,7 +536,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=169675ab29"></script>
+<script src="data.js?v=d1364f754b"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

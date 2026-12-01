@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=02cb84b83d">
+<link rel="stylesheet" href="style.css?v=3e7bc27052">
 <link rel="canonical" href="https://stillopen.org/stats">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -268,7 +268,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still) return;
-  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label";
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, .ck-btn, .ck-seg label";
   function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
   document.addEventListener("pointerdown", function (e) {
     var t = e.target.closest && e.target.closest(PRESS);
@@ -391,7 +391,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   </div>
   <p class="fields-nav"><b>Calls by field</b>: <a href="calls-natural-sciences">Natural sciences</a> · <a href="calls-computer-and-information-sciences">Computer and information sciences</a> · <a href="calls-physical-sciences">Physical sciences</a> · <a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a> · <a href="calls-biological-sciences">Biological sciences</a> · <a href="calls-medical-and-health-sciences">Medical and health sciences</a> · <a href="calls-other-medical-sciences">Other medical sciences</a> · <a href="calls-social-sciences">Social sciences</a> · <a href="calls-psychology">Psychology</a> · <a href="calls-economics-and-business">Economics and business</a> · <a href="calls-educational-sciences">Educational sciences</a> · <a href="calls-sociology">Sociology</a> · <a href="calls-political-science">Political science</a> · <a href="calls-social-and-economic-geography">Social and economic geography</a> · <a href="calls-media-and-communications">Media and communications</a> · <a href="calls-other-social-sciences">Other social sciences</a> · <a href="calls-humanities-and-the-arts">Humanities and the arts</a> · <a href="calls-history-and-archaeology">History and archaeology</a> · <a href="calls-languages-and-literature">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a> · <a href="calls-other-humanities">Other humanities</a></p>
 </footer>
-<script src="data.js?v=169675ab29"></script>
+<script src="data.js?v=d1364f754b"></script>
 <script>
 (() => {
 "use strict";

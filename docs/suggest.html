@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=02cb84b83d">
+<link rel="stylesheet" href="style.css?v=3e7bc27052">
 <link rel="canonical" href="https://stillopen.org/suggest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -268,7 +268,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still) return;
-  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label";
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, .ck-btn, .ck-seg label";
   function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
   document.addEventListener("pointerdown", function (e) {
     var t = e.target.closest && e.target.closest(PRESS);
