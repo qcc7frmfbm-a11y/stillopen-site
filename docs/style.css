@@ -517,6 +517,8 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
   scroll-margin-top: 76px;  /* переход по ссылке #c-…: плитка не прячется под панелью */
 }
 .entry.hl { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* прошедшие (архив): видно сразу, что событие уже было; детали и закладка — как обычно */
+.entry.is-past .when, .entry.is-past .body > :not(.more) { opacity: .62; }
 .callpage { max-width: 900px; margin: 0 auto; }
 .call-back { margin: 0 0 12px; font-size: .92rem; }
 .call-back a { color: var(--accent); text-decoration: none; }

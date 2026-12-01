@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=8f73e163b4">
+<link rel="stylesheet" href="style.css?v=a4076544c9">
 <meta name="description" content="A hub for academic calls across disciplines — collected automatically, updated daily">
 
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
@@ -285,7 +285,7 @@
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=d7e4b1c066"></script>
+<script src="data.js?v=03f5192059"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -730,7 +730,7 @@ function render(items, help) {
   let rank = 0;  // место карточки в выдаче (для подписи подбора под доклад)
   for (const c of items) {
     rank++;
-    const card = el("article", "entry");
+    const card = el("article", "entry" + (PAGE === "archive" || c.status === "past" ? " is-past" : ""));
     card.id = "c-" + c.id;
     card.appendChild(dateBlock(c));
     const body = el("div", "body");
