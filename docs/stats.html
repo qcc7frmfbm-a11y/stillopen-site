@@ -344,7 +344,7 @@
   </div>
   <p class="fields-nav"><b>Calls by field</b>: <a href="calls-natural-sciences">Natural sciences</a> · <a href="calls-computer-and-information-sciences">Computer and information sciences</a> · <a href="calls-physical-sciences">Physical sciences</a> · <a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a> · <a href="calls-biological-sciences">Biological sciences</a> · <a href="calls-medical-and-health-sciences">Medical and health sciences</a> · <a href="calls-other-medical-sciences">Other medical sciences</a> · <a href="calls-social-sciences">Social sciences</a> · <a href="calls-psychology">Psychology</a> · <a href="calls-economics-and-business">Economics and business</a> · <a href="calls-educational-sciences">Educational sciences</a> · <a href="calls-sociology">Sociology</a> · <a href="calls-political-science">Political science</a> · <a href="calls-social-and-economic-geography">Social and economic geography</a> · <a href="calls-media-and-communications">Media and communications</a> · <a href="calls-other-social-sciences">Other social sciences</a> · <a href="calls-humanities-and-the-arts">Humanities and the arts</a> · <a href="calls-history-and-archaeology">History and archaeology</a> · <a href="calls-languages-and-literature">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a> · <a href="calls-other-humanities">Other humanities</a></p>
 </footer>
-<script src="data.js?v=c4c98b5700"></script>
+<script src="data.js?v=1a44f640c2"></script>
 <script>
 (() => {
 "use strict";
@@ -1080,20 +1080,34 @@ function gap() {
   }
   const med = median(vals);
   const medText = med === null ? "" : med < 45 ? `${fmt(Math.round(med))} days`
-    : `about ${fmt(Math.round(med / 30.44 * 2) / 2)} months`;
+    : `${fmt(Math.round(med / 30.44 * 10) / 10)} months`;
+  const counts = GAP_BINS.map(() => 0);
+  for (const v of vals) counts[GAP_BINS.findIndex(([hi]) => v < hi)]++;
+  // вывод – о том, что видно на графике: самый узкий ряд соседних столбиков, где не меньше
+  // половины призывов (одна медиана, «about 4 months» при пике 2–3 месяца, читалась как ошибка)
+  let best = null;
+  for (let len = 1; len <= GAP_BINS.length && !best; len++) {
+    for (let a = 0; a + len <= GAP_BINS.length; a++) {
+      const sum = counts.slice(a, a + len).reduce((x, y) => x + y, 0);
+      if (sum * 2 >= vals.length && (!best || sum > best.sum)) best = {a, b: a + len - 1, sum};
+    }
+  }
+  const months = k => `${k} ${k === 1 ? "month" : "months"}`;
+  const span = best.a === 0 ? `within ${months(best.b + 1)} of the deadline`
+    : best.b === GAP_BINS.length - 1 ? `more than ${months(best.a)} after the deadline`
+    : `${best.a} to ${months(best.b + 1)} after the deadline`;
   const sec = chartCard("viz-gap", "From deadline to conference",
     "Time between the submission deadline and the first day of the event: what you have " +
     "to find funding, book travel and apply for a visa." +
-    (vals.length >= 5 ? ` Median ${medText}, based on ${plural(vals.length, "call", "calls")}.` : ""));
+    (vals.length >= 5 ? ` Median ${medText}; ${fmt(best.sum)} of ${plural(vals.length, "call", "calls")}` +
+      ` (${pct(best.sum, vals.length)}) are in the highlighted bars.` : ""));
   if (vals.length < 5) {
     emptyNote(sec, "Not enough data yet: the chart fills in as daily collection runs.");
     return;
   }
-  takeaway(sec, `A typical conference starts ${medText} after the deadline`);
-  const counts = GAP_BINS.map(() => 0);
-  for (const v of vals) counts[GAP_BINS.findIndex(([hi]) => v < hi)]++;
-  const medBin = GAP_BINS.findIndex(([hi]) => med < hi);
-  const rows = trimZeros(GAP_BINS.map(([, label], i) => ({label, full: label, value: counts[i], hi: i === medBin})));
+  takeaway(sec, `${best.sum * 2 > vals.length ? "Most conferences" : "Half of the conferences"} start ${span}`);
+  const rows = trimZeros(GAP_BINS.map(([, label], i) =>
+    ({label, full: label, value: counts[i], hi: i >= best.a && i <= best.b})));
   plot(sec, W => drawBars(W, rows, "call", vals.length));
   tableView(sec, ["Deadline to first day", "Calls", "Share"],
     rows.map(r => [r.full, r.value, pct(r.value, vals.length)]));
