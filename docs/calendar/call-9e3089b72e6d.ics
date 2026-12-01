@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9e3089b72e6d@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Existential Freedom: The Quest for Freedom and Its Challe
+ nges in Life and Therapy — 7th European Conference for Existential Thera
+ py
+DESCRIPTION:Event: 28–29 May 2027\nCity: Bucharest\nFormat: In person\nht
+ tps://www.existentialfreedom.eu/\nAlways check the details on the organize
+ r's website.
+URL:https://www.existentialfreedom.eu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Existential Freedom: The Quest for Freedom 
+ and Its Challenges in Life and Therapy — 7th European Conference for Exi
+ stential Therapy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Existential Freedom: The Quest for Freedom 
+ and Its Challenges in Life and Therapy — 7th European Conference for Exi
+ stential Therapy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Existential Freedom: The Quest for Freedom a
+ nd Its Challenges in Life and Therapy — 7th European Conference for Exis
+ tential Therapy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

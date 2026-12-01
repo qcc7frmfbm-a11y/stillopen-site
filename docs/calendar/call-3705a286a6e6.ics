@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3705a286a6e6@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 1st Interpersonal Philosophy Network Workshop
+DESCRIPTION:Event: 2–3 April 2027\nCity: Lethbridge\nFormat: In person\nh
+ ttps://forms.gle/jXPRqdNE2dzSQnEW7\nAlways check the details on the organi
+ zer's website.
+URL:https://forms.gle/jXPRqdNE2dzSQnEW7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 1st Interpersonal Philosophy Network Worksh
+ op
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 1st Interpersonal Philosophy Network Worksh
+ op
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 1st Interpersonal Philosophy Network Worksho
+ p
+END:VALARM
+END:VEVENT
+END:VCALENDAR

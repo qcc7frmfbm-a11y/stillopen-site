@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-720cbf94728b@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Annual Graduate Workshop: Historical Study of States and 
+ Regimes
+DESCRIPTION:Event: 15 June 2027\nCity: Leiden\nFormat: In person\nhttps://d
+ ocs.google.com/forms/d/e/1FAIpQLScFiUY-pnrf4FZACZMc7X4TouXJwynT3XtQqKHqXvm
+ adC6X5w/viewform?usp=dialog\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://docs.google.com/forms/d/e/1FAIpQLScFiUY-pnrf4FZACZMc7X4TouXJwyn
+ T3XtQqKHqXvmadC6X5w/viewform?usp=dialog
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Annual Graduate Workshop: Historical Study 
+ of States and Regimes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Annual Graduate Workshop: Historical Study 
+ of States and Regimes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Annual Graduate Workshop: Historical Study o
+ f States and Regimes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f5d0c1ec686a@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: 2nd Southwestern Graduate Aesthetics Conference
+DESCRIPTION:Event: 29–30 January 2027\nCity: Tucson\nFormat: In person\nh
+ ttps://philevents.org/event/show/152585\nAlways check the details on the o
+ rganizer's website.
+URL:https://philevents.org/event/show/152585
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2nd Southwestern Graduate Aesthetics Confer
+ ence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2nd Southwestern Graduate Aesthetics Confer
+ ence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2nd Southwestern Graduate Aesthetics Confere
+ nce
+END:VALARM
+END:VEVENT
+END:VCALENDAR

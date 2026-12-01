@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a4ed96a2ee29@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Environmental Ethics: Justice\, Sustainability\, and Eco(
+ theo)logy
+DESCRIPTION:Event: 18–21 August 2027\nCity: University of Geneva\nFormat:
+  In person\nhttps://www.societasethica.info/2027-call-for-papers\nAlways c
+ heck the details on the organizer's website.
+URL:https://www.societasethica.info/2027-call-for-papers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Environmental Ethics: Justice\, Sustainabil
+ ity\, and Eco(theo)logy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Environmental Ethics: Justice\, Sustainabil
+ ity\, and Eco(theo)logy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Environmental Ethics: Justice\, Sustainabili
+ ty\, and Eco(theo)logy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

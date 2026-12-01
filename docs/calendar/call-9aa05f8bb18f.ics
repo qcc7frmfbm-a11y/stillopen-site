@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9aa05f8bb18f@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Poetics of Joy: The Emotion that Inhabits Words - 4th Int
+ ernational Seminar on Literature and Emotions
+DESCRIPTION:Event: 17–18 May 2027\nCity: Lisbon\nFormat: Hybrid\nhttps://
+ call-for-papers.sas.upenn.edu/node/110517\nAlways check the details on the
+  organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110517
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Poetics of Joy: The Emotion that Inhabits W
+ ords - 4th International Seminar on Literature and Emotions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Poetics of Joy: The Emotion that Inhabits W
+ ords - 4th International Seminar on Literature and Emotions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Poetics of Joy: The Emotion that Inhabits Wo
+ rds - 4th International Seminar on Literature and Emotions
+END:VALARM
+END:VEVENT
+END:VCALENDAR

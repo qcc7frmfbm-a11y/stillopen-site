@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-83fef3c27f61@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Philosophy of Freedom
+DESCRIPTION:Event: 16–17 April 2027\nCity: Villanova\nFormat: In person\n
+ https://docs.google.com/forms/d/e/1FAIpQLSeidmtpyLCfSrzgu4xv6WUZhsT7qX1iUg
+ JnmFo_qKaOEloV_A/viewform?usp=dialog\nAlways check the details on the orga
+ nizer's website.
+URL:https://docs.google.com/forms/d/e/1FAIpQLSeidmtpyLCfSrzgu4xv6WUZhsT7qX1
+ iUgJnmFo_qKaOEloV_A/viewform?usp=dialog
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Philosophy of Freedom
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Philosophy of Freedom
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Philosophy of Freedom
+END:VALARM
+END:VEVENT
+END:VCALENDAR

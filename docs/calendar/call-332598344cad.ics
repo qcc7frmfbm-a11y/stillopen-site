@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-332598344cad@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Doing the Sciences of the Democracies: Evidences\, Interl
+ ocutors\, and Standpoints
+DESCRIPTION:Event: 1–4 June 2027\nCity: Trieste\nFormat: In person\nhttps
+ ://ecpr.eu/Events/Event/WorkshopDetails/18128\nAlways check the details on
+  the organizer's website.
+URL:https://ecpr.eu/Events/Event/WorkshopDetails/18128
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Doing the Sciences of the Democracies: Evid
+ ences\, Interlocutors\, and Standpoints
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Doing the Sciences of the Democracies: Evid
+ ences\, Interlocutors\, and Standpoints
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Doing the Sciences of the Democracies: Evide
+ nces\, Interlocutors\, and Standpoints
+END:VALARM
+END:VEVENT
+END:VCALENDAR

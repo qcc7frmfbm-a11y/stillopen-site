@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a16c73f8f895@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Between Theology and Physiology: Religious\, Secular\, an
+ d Post-Secular Health Imaginaries in the Long Nineteenth Century
+DESCRIPTION:Event: 7–8 October 2027\nCity: Grenoble\nFormat: In person\nh
+ ttps://call-for-papers.sas.upenn.edu/node/110479\nAlways check the details
+  on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110479
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Between Theology and Physiology: Religious\
+ , Secular\, and Post-Secular Health Imaginaries in the Long Nineteenth Cen
+ tury
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Between Theology and Physiology: Religious\
+ , Secular\, and Post-Secular Health Imaginaries in the Long Nineteenth Cen
+ tury
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Between Theology and Physiology: Religious\,
+  Secular\, and Post-Secular Health Imaginaries in the Long Nineteenth Cent
+ ury
+END:VALARM
+END:VEVENT
+END:VCALENDAR

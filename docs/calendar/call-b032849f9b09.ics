@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b032849f9b09@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Workshop Liberalismus im Konflikt. Konstellationen der Li
+ beralismuskritik
+DESCRIPTION:Event: 17–18 June 2027\nCity: Halle (Saale)\nFormat: In perso
+ n\nhttps://www.hsozkult.de/event/id/event-165930\nAlways check the details
+  on the organizer's website.
+URL:https://www.hsozkult.de/event/id/event-165930
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop Liberalismus im Konflikt. Konstell
+ ationen der Liberalismuskritik
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop Liberalismus im Konflikt. Konstell
+ ationen der Liberalismuskritik
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop Liberalismus im Konflikt. Konstella
+ tionen der Liberalismuskritik
+END:VALARM
+END:VEVENT
+END:VCALENDAR

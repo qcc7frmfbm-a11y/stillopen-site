@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0cd6dd4d888f@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Deadline: Ethics Beyond Action
+DESCRIPTION:Event: 30 April – 1 May 2027\nCity: Notre Dame\nFormat: In pe
+ rson\nhttp://ethics.nd.edu/ends\nAlways check the details on the organizer
+ 's website.
+URL:http://ethics.nd.edu/ends
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ethics Beyond Action
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ethics Beyond Action
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ethics Beyond Action
+END:VALARM
+END:VEVENT
+END:VCALENDAR

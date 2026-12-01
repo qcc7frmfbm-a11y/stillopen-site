@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f50b475473f2@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Philosophy of Reading\; Reading Philosophy
+DESCRIPTION:Event: 18–20 March 2027\nCity: Newton\nFormat: In person\nhtt
+ ps://philevents.org/event/show/154017\nAlways check the details on the org
+ anizer's website.
+URL:https://philevents.org/event/show/154017
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Philosophy of Reading\; Reading Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Philosophy of Reading\; Reading Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Philosophy of Reading\; Reading Philosophy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

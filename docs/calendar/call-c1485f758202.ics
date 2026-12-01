@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c1485f758202@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Methods Matter! Methodological Perspectives on Postcoloni
+ al Provenance Research
+DESCRIPTION:Event: 26–28 April 2027\nCity: Berlin\nFormat: In person\nhtt
+ ps://www.hsozkult.de/event/id/event-165921\nAlways check the details on th
+ e organizer's website.
+URL:https://www.hsozkult.de/event/id/event-165921
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Methods Matter! Methodological Perspectives
+  on Postcolonial Provenance Research
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Methods Matter! Methodological Perspectives
+  on Postcolonial Provenance Research
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Methods Matter! Methodological Perspectives 
+ on Postcolonial Provenance Research
+END:VALARM
+END:VEVENT
+END:VCALENDAR

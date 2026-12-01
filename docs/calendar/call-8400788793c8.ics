@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8400788793c8@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: 1st Annual Conference on Serious Games for Language Learn
+ ing in Educational Contexts
+DESCRIPTION:Event: 9–10 July 2027\nCity: Seattle\nFormat: Hybrid\nhttps:/
+ /depts.washington.edu/nwallt/conference/\nAlways check the details on the 
+ organizer's website.
+URL:https://depts.washington.edu/nwallt/conference/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 1st Annual Conference on Serious Games for 
+ Language Learning in Educational Contexts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 1st Annual Conference on Serious Games for 
+ Language Learning in Educational Contexts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 1st Annual Conference on Serious Games for L
+ anguage Learning in Educational Contexts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

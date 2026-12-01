@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9b2186fbc7d3@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 2027 Uehiro Philosophy Graduate Student Conference: The S
+ elf & The Other
+DESCRIPTION:Event: 11–12 March 2027\nCity: Honolulu\nFormat: In person\nh
+ ttps://forms.gle/oSdapwaq24ytDB6bA\nAlways check the details on the organi
+ zer's website.
+URL:https://forms.gle/oSdapwaq24ytDB6bA
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Uehiro Philosophy Graduate Student Con
+ ference: The Self & The Other
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Uehiro Philosophy Graduate Student Con
+ ference: The Self & The Other
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Uehiro Philosophy Graduate Student Conf
+ erence: The Self & The Other
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9dd78b9854ec@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: 2027 Inter-Asian Perspectives Virtual Symposium Series
+DESCRIPTION:Event: 1 March – 31 May 2027\nFormat: Online\nhttps://network
+ s.h-net.org/group/announcements/20170543/2027-inter-asian-perspectives-vir
+ tual-symposium-series\nAlways check the details on the organizer's website
+ .
+URL:https://networks.h-net.org/group/announcements/20170543/2027-inter-asia
+ n-perspectives-virtual-symposium-series
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Inter-Asian Perspectives Virtual Sympo
+ sium Series
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Inter-Asian Perspectives Virtual Sympo
+ sium Series
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Inter-Asian Perspectives Virtual Sympos
+ ium Series
+END:VALARM
+END:VEVENT
+END:VCALENDAR

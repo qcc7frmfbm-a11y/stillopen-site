@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-71fe1894ca7f@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: 17th NYC Workshop in Early Modern Philosophy
+DESCRIPTION:Event: 3–4 April 2027\nCity: New York\nFormat: In person\nhtt
+ ps://nycearlymodern.weebly.com\nAlways check the details on the organizer'
+ s website.
+URL:https://nycearlymodern.weebly.com
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 17th NYC Workshop in Early Modern Philosoph
+ y
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 17th NYC Workshop in Early Modern Philosoph
+ y
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 17th NYC Workshop in Early Modern Philosophy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

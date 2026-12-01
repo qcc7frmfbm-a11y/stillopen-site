@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6b15f1b85798@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Last Seen: Visual Histories of Deportation Across Europe
+DESCRIPTION:Event: 30 August – 3 September 2027\nCity: Berlin\nFormat: In
+  person\nhttps://ushmmfellowships.smapply.io/prog/last_seen_visual_histori
+ es_of_deportation_across_europe/\nAlways check the details on the organize
+ r's website.
+URL:https://ushmmfellowships.smapply.io/prog/last_seen_visual_histories_of_
+ deportation_across_europe/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Last Seen: Visual Histories of Deportation 
+ Across Europe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Last Seen: Visual Histories of Deportation 
+ Across Europe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Last Seen: Visual Histories of Deportation A
+ cross Europe
+END:VALARM
+END:VEVENT
+END:VCALENDAR

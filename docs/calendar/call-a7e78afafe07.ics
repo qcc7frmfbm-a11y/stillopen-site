@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a7e78afafe07@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Vive la crise?! Autonomy and Heterodoxy in and of the Soc
+ ial Sciences
+DESCRIPTION:Event: 30 September – 2 October 2027\nCity: Berlin\nFormat: I
+ n person\nhttps://cmb.hu-berlin.de/meldungen/vive-la-crise-autonomy-and-he
+ terodoxy-in-and-of-the-social-sciences/\nAlways check the details on the o
+ rganizer's website.
+URL:https://cmb.hu-berlin.de/meldungen/vive-la-crise-autonomy-and-heterodox
+ y-in-and-of-the-social-sciences/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Vive la crise?! Autonomy and Heterodoxy in 
+ and of the Social Sciences
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Vive la crise?! Autonomy and Heterodoxy in 
+ and of the Social Sciences
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Vive la crise?! Autonomy and Heterodoxy in a
+ nd of the Social Sciences
+END:VALARM
+END:VEVENT
+END:VCALENDAR

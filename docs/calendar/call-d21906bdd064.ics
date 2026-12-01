@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d21906bdd064@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Deadline: 2027 University of Kentucky Graduate Philosophy Conferenc
+ e: Language and World
+DESCRIPTION:Event: 27 February 2027\nCity: Lexington\nFormat: In person\nht
+ tps://philevents.org/event/show/154081\nAlways check the details on the or
+ ganizer's website.
+URL:https://philevents.org/event/show/154081
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 University of Kentucky Graduate Philos
+ ophy Conference: Language and World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 University of Kentucky Graduate Philos
+ ophy Conference: Language and World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 University of Kentucky Graduate Philoso
+ phy Conference: Language and World
+END:VALARM
+END:VEVENT
+END:VCALENDAR

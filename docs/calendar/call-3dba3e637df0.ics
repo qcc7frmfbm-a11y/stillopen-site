@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3dba3e637df0@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: 8th International Conference on Public Policy
+DESCRIPTION:Event: 7–9 July 2027\nCity: Rennes\nFormat: In person\nhttps:
+ //www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29\nAlways check t
+ he details on the organizer's website.
+URL:https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 8th International Conference on Public Poli
+ cy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 8th International Conference on Public Poli
+ cy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 8th International Conference on Public Polic
+ y
+END:VALARM
+END:VEVENT
+END:VCALENDAR

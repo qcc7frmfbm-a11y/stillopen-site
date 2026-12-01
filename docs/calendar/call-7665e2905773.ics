@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7665e2905773@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Hannah Arendt Circle 2027
+DESCRIPTION:Event: 23–25 June 2027\nCity: Paderborn\nFormat: In person\nh
+ ttps://www.thearendtcircle.com/\nAlways check the details on the organizer
+ 's website.
+URL:https://www.thearendtcircle.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Hannah Arendt Circle 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Hannah Arendt Circle 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Hannah Arendt Circle 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

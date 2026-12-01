@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d55e9acbf6ac@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Future Workshop: Mind You! On Diversity\, Inclusion and J
+ ustice in Neuroethics
+DESCRIPTION:Event: 11–12 March 2027\nCity: Bonn\nFormat: In person\nhttps
+ ://www.research-hub-neuroethics.net/en/news-en-eintrag/zukunftswerkstatt-2
+ 027-call-for-abstracts\nAlways check the details on the organizer's websit
+ e.
+URL:https://www.research-hub-neuroethics.net/en/news-en-eintrag/zukunftswer
+ kstatt-2027-call-for-abstracts
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Future Workshop: Mind You! On Diversity\, I
+ nclusion and Justice in Neuroethics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Future Workshop: Mind You! On Diversity\, I
+ nclusion and Justice in Neuroethics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Future Workshop: Mind You! On Diversity\, In
+ clusion and Justice in Neuroethics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0082004846de@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: 13th Cambridge Conference on Language Endangerment
+DESCRIPTION:Event: 5 July 2027\nCity: Cambridge\nFormat: In person\nhttps:/
+ /www.mmll.cam.ac.uk/research/cambridge-endangered-languages-and-cultures-g
+ roup-celc/celc-conferences-and-workshops\nAlways check the details on the 
+ organizer's website.
+URL:https://www.mmll.cam.ac.uk/research/cambridge-endangered-languages-and-
+ cultures-group-celc/celc-conferences-and-workshops
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 13th Cambridge Conference on Language Endan
+ germent
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 13th Cambridge Conference on Language Endan
+ germent
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 13th Cambridge Conference on Language Endang
+ erment
+END:VALARM
+END:VEVENT
+END:VCALENDAR

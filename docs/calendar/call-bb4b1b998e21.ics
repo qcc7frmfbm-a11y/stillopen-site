@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bb4b1b998e21@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 50th Annual Ancient Philosophy Workshop
+DESCRIPTION:Event: 9–10 April 2027\nCity: Austin\nFormat: In person\nhttp
+ s://utexas.app.box.com/f/229fa0af9eb247608f2c59f53e981563\nAlways check th
+ e details on the organizer's website.
+URL:https://utexas.app.box.com/f/229fa0af9eb247608f2c59f53e981563
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 50th Annual Ancient Philosophy Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 50th Annual Ancient Philosophy Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 50th Annual Ancient Philosophy Workshop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

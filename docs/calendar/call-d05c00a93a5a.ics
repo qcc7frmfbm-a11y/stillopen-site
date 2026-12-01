@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d05c00a93a5a@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
+ formation
+DESCRIPTION:Event: 21–25 June 2027\nCity: Manhattan\nFormat: In person\nh
+ ttps://salogan.github.io/nasslli2027/\nAlways check the details on the org
+ anizer's website.
+URL:https://salogan.github.io/nasslli2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: North American Summer School in Logic\, Lan
+ guage\, and Information
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: North American Summer School in Logic\, Lan
+ guage\, and Information
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: North American Summer School in Logic\, Lang
+ uage\, and Information
+END:VALARM
+END:VEVENT
+END:VCALENDAR

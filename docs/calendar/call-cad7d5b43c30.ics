@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cad7d5b43c30@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Annual Meeting of The Canadian Philosophical Association
+DESCRIPTION:Event: 31 May – 3 June 2027\nCity: London\nFormat: In person\
+ nhttps://www.acpcpa.ca/cpages/current\nAlways check the details on the org
+ anizer's website.
+URL:https://www.acpcpa.ca/cpages/current
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Annual Meeting of The Canadian Philosophica
+ l Association
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Annual Meeting of The Canadian Philosophica
+ l Association
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Annual Meeting of The Canadian Philosophical
+  Association
+END:VALARM
+END:VEVENT
+END:VCALENDAR

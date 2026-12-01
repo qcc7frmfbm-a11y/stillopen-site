@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b8d7f2976224@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Synergien der Editorik
+DESCRIPTION:Event: 16–19 February 2028\nCity: Wien\nFormat: In person\nht
+ tps://www.ag-edition.org/?page_id=28\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.ag-edition.org/?page_id=28
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Synergien der Editorik
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Synergien der Editorik
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Synergien der Editorik
+END:VALARM
+END:VEVENT
+END:VCALENDAR

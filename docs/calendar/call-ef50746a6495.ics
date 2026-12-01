@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ef50746a6495@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: International Scientific Conference - Political Socializa
+ tion in the Contemporary World: Experiences and Challenges
+DESCRIPTION:Event: 22–23 April 2027\nCity: Lublin\nFormat: In person\nhtt
+ ps://www.ipsa.org/na/event/international-scientific-conference-political-s
+ ocialization-contemporary-world-experiences\nAlways check the details on t
+ he organizer's website.
+URL:https://www.ipsa.org/na/event/international-scientific-conference-polit
+ ical-socialization-contemporary-world-experiences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International Scientific Conference - Polit
+ ical Socialization in the Contemporary World: Experiences and Challenges
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International Scientific Conference - Polit
+ ical Socialization in the Contemporary World: Experiences and Challenges
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International Scientific Conference - Politi
+ cal Socialization in the Contemporary World: Experiences and Challenges
+END:VALARM
+END:VEVENT
+END:VCALENDAR

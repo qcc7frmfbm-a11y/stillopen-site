@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-edbde09d151e@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 7th Annual NYU Philosophical Bioethics Workshop
+DESCRIPTION:Event: 23–24 April 2027\nCity: New York\nFormat: In person\nh
+ ttps://forms.gle/iuVc697bzhqCSmQj8\nAlways check the details on the organi
+ zer's website.
+URL:https://forms.gle/iuVc697bzhqCSmQj8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 7th Annual NYU Philosophical Bioethics Work
+ shop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 7th Annual NYU Philosophical Bioethics Work
+ shop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 7th Annual NYU Philosophical Bioethics Works
+ hop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

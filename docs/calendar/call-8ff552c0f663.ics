@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8ff552c0f663@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: The Spirit and the Missio Dei: Continuities and Discontin
+ uities in Caribbean Pentecostalism
+DESCRIPTION:Event: 5–7 August 2027\nCity: In person in the Caribbean (ven
+ ue to be announced) and virtual (Zoom)\nFormat: Hybrid\nhttps://www.scpthe
+ ology.org/call-for-papers\nAlways check the details on the organizer's web
+ site.
+URL:https://www.scptheology.org/call-for-papers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Spirit and the Missio Dei: Continuities
+  and Discontinuities in Caribbean Pentecostalism
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Spirit and the Missio Dei: Continuities
+  and Discontinuities in Caribbean Pentecostalism
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Spirit and the Missio Dei: Continuities 
+ and Discontinuities in Caribbean Pentecostalism
+END:VALARM
+END:VEVENT
+END:VCALENDAR

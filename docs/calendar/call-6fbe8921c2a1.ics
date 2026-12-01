@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6fbe8921c2a1@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Nagoya Forum on the Philosophy of Engineering 2027: Engin
+ eering\, Science\, and the Forms of Knowledge: Historical and Contemporary
+  Perspectives
+DESCRIPTION:Event: 20–21 February 2027\nCity: Nagoya-shi\nFormat: Hybrid\
+ nhttps://x.gd/ryKdH\nAlways check the details on the organizer's website.
+URL:https://x.gd/ryKdH
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Nagoya Forum on the Philosophy of Engineeri
+ ng 2027: Engineering\, Science\, and the Forms of Knowledge: Historical an
+ d Contemporary Perspectives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Nagoya Forum on the Philosophy of Engineeri
+ ng 2027: Engineering\, Science\, and the Forms of Knowledge: Historical an
+ d Contemporary Perspectives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Nagoya Forum on the Philosophy of Engineerin
+ g 2027: Engineering\, Science\, and the Forms of Knowledge: Historical and
+  Contemporary Perspectives
+END:VALARM
+END:VEVENT
+END:VCALENDAR

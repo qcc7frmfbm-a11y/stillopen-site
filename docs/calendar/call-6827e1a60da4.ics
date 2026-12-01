@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6827e1a60da4@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: 2027 Philosophy of Social Science Roundtable
+DESCRIPTION:Event: 12–13 March 2027\nCity: Claremont\nFormat: In person\n
+ https://possrt.wordpress.com\nAlways check the details on the organizer's 
+ website.
+URL:https://possrt.wordpress.com
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Philosophy of Social Science Roundtabl
+ e
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Philosophy of Social Science Roundtabl
+ e
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Philosophy of Social Science Roundtable
+END:VALARM
+END:VEVENT
+END:VCALENDAR

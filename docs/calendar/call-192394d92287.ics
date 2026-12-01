@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-192394d92287@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: Rethinking the Global Order – JAGR Annual Conference 20
+ 27
+DESCRIPTION:Event: 10–12 September 2027\nCity: Kyoto\nFormat: In person\n
+ https://www.jagr.jp/2027-conference\nAlways check the details on the organ
+ izer's website.
+URL:https://www.jagr.jp/2027-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rethinking the Global Order – JAGR Annual
+  Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rethinking the Global Order – JAGR Annual
+  Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rethinking the Global Order – JAGR Annual 
+ Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

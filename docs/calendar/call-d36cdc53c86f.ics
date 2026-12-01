@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d36cdc53c86f@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: 45th West Coast Conference on Formal Linguistics
+DESCRIPTION:Event: 30 April – 2 May 2027\nCity: Salt Lake City\nFormat: I
+ n person\nhttps://wccfl45.github.io/index.html\nAlways check the details o
+ n the organizer's website.
+URL:https://wccfl45.github.io/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 45th West Coast Conference on Formal Lingui
+ stics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 45th West Coast Conference on Formal Lingui
+ stics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 45th West Coast Conference on Formal Linguis
+ tics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2588c4a873b9@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Love\, Actually? Eros and Intimacy in Arts-Based Research
+DESCRIPTION:Event: 8–9 February 2027\nCity: Online\nFormat: Online\nhttps
+ ://labrc.co.uk/2026/11/19/love-actually/\nAlways check the details on the 
+ organizer's website.
+URL:https://labrc.co.uk/2026/11/19/love-actually/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Love\, Actually? Eros and Intimacy in Arts-
+ Based Research
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Love\, Actually? Eros and Intimacy in Arts-
+ Based Research
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Love\, Actually? Eros and Intimacy in Arts-B
+ ased Research
+END:VALARM
+END:VEVENT
+END:VCALENDAR

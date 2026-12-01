@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-16d94b3479c0@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Graduate Workshop in the Political Philosophy of Work
+DESCRIPTION:Event: 12–13 April 2027\nCity: Barcelona\nFormat: In person\n
+ https://www.upf.edu/web/philwork/graduateworkshop\nAlways check the detail
+ s on the organizer's website.
+URL:https://www.upf.edu/web/philwork/graduateworkshop
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Graduate Workshop in the Political Philosop
+ hy of Work
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Graduate Workshop in the Political Philosop
+ hy of Work
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Graduate Workshop in the Political Philosoph
+ y of Work
+END:VALARM
+END:VEVENT
+END:VCALENDAR

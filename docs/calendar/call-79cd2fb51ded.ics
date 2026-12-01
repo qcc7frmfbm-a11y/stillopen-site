@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-79cd2fb51ded@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Children of the Nation
+DESCRIPTION:Event: 28 June – 2 July 2027\nCity: Ōtākou Whakaihu Waka Ao
+ tearoa\nhttps://call-for-papers.sas.upenn.edu/node/110567\nAlways check th
+ e details on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110567
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Children of the Nation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Children of the Nation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Children of the Nation
+END:VALARM
+END:VEVENT
+END:VCALENDAR

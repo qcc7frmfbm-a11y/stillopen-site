@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-98630d4cebeb@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: German Abroad 7
+DESCRIPTION:Event: 6–8 October 2027\nCity: Mannheim\nFormat: In person\nh
+ ttps://germanabroad.info/de/conferences/german-abroad-7/\nAlways check the
+  details on the organizer's website.
+URL:https://germanabroad.info/de/conferences/german-abroad-7/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: German Abroad 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: German Abroad 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: German Abroad 7
+END:VALARM
+END:VEVENT
+END:VCALENDAR

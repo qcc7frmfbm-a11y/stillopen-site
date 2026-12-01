@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1635af1cb634@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Deadline: Europe in the World
+DESCRIPTION:Event: 15–16 April 2027\nCity: Edinburgh\nFormat: In person\n
+ https://councilforeuropeanstudies.org/opportunities/call-for-papers-ecr-ph
+ d-workshop-hosted-by-the-university-of-edinburghs-europa-institute/\nAlway
+ s check the details on the organizer's website.
+URL:https://councilforeuropeanstudies.org/opportunities/call-for-papers-ecr
+ -phd-workshop-hosted-by-the-university-of-edinburghs-europa-institute/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Europe in the World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Europe in the World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Europe in the World
+END:VALARM
+END:VEVENT
+END:VCALENDAR

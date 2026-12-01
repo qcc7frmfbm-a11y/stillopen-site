@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-70cbf6c716fc@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Destination Management and Mobility Justice for Sustainab
+ le Human and More-than-human Futures: Approaching Florence (and Destinatio
+ ns Beyond) in Motion
+DESCRIPTION:Event: 11–12 March 2027\nCity: Florence\nFormat: In person\nh
+ ttps://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/dstm-
+ 2027-conference\nAlways check the details on the organizer's website.
+URL:https://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/d
+ stm-2027-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Destination Management and Mobility Justice
+  for Sustainable Human and More-than-human Futures: Approaching Florence (
+ and Destinations Beyond) in Motion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Destination Management and Mobility Justice
+  for Sustainable Human and More-than-human Futures: Approaching Florence (
+ and Destinations Beyond) in Motion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Destination Management and Mobility Justice 
+ for Sustainable Human and More-than-human Futures: Approaching Florence (a
+ nd Destinations Beyond) in Motion
+END:VALARM
+END:VEVENT
+END:VCALENDAR

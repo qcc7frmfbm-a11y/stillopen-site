@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6f809fbc8a55@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
+  Emerging Technologies
+DESCRIPTION:Event: 15–16 April 2027\nCity: College Station\nFormat: In pe
+ rson\nhttps://healthcare-access.tamu.edu/events/architecture-of-healthcare
+ -access-2027.html\nAlways check the details on the organizer's website.
+URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
+ cess-2027.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Architecture of Healthcare: Rights\, De
+ terminants and Emerging Technologies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Architecture of Healthcare: Rights\, De
+ terminants and Emerging Technologies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Architecture of Healthcare: Rights\, Det
+ erminants and Emerging Technologies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

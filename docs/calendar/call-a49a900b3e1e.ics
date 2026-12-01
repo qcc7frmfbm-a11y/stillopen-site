@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a49a900b3e1e@still-open
+DTSTAMP:20261201T020026Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: 32nd International Lexical-Functional Grammar Conference
+DESCRIPTION:Event: 16–18 June 2027\nCity: TBC\nFormat: In person\nhttps:/
+ /www.hf.uio.no/iln/english/research/news-and-events/events/conferences/202
+ 7/lfg27.html\nAlways check the details on the organizer's website.
+URL:https://www.hf.uio.no/iln/english/research/news-and-events/events/confe
+ rences/2027/lfg27.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 32nd International Lexical-Functional Gramm
+ ar Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 32nd International Lexical-Functional Gramm
+ ar Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 32nd International Lexical-Functional Gramma
+ r Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR
