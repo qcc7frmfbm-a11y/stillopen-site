@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=114bf19b0f">
+<link rel="stylesheet" href="style.css?v=e94e379793">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -437,7 +437,16 @@
     <input id="q" type="search" placeholder="Search by title or organizer…"
            autocomplete="off">
     <span id="counter" class="counter"></span>
+    <label class="sort" id="sort-wrap" hidden>Sort
+      <select id="sort">
+        <option value="deadline">Deadline</option>
+        <option value="added">Recently added</option>
+        <option value="event">Event date</option>
+        <option value="fee">Lowest fee</option>
+      </select>
+    </label>
   </div>
+  <div class="chips" id="chips" hidden></div>
   <div class="viewbar" id="viewbar" hidden></div>
   <noscript><p class="muted">Without JavaScript only the list below works
   (conferences open for submissions). For filters and search, open the file
@@ -473,7 +482,7 @@
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=929446e8c1"></script>
+<script src="data.js?v=362739271b"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -614,6 +623,22 @@ function leftText(c) {
   if (d === 0) return "last day";
   return `${d} day${d === 1 ? "" : "s"} left`;
 }
+// кольцо дедлайна: часы на 90 дней – нарисованная часть прошла, разрыв остался;
+// в последний день – как знак Still Open (83%), при 90+ днях – точка у 12
+function ringFraction(d) { return 0.04 + 0.79 * (1 - Math.min(Math.max(d, 0), 90) / 90); }
+function ringEl(d) {
+  const C = 100.53;
+  const r = el("span", "ring");
+  r.setAttribute("role", "img");
+  r.setAttribute("aria-label", d === 0 ? "Last day" : `${d} day${d === 1 ? "" : "s"} left`);
+  r.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/>' +
+    '<circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="' +
+    (ringFraction(d) * C).toFixed(2) + ' ' + C + '"/></svg>';
+  const n = el("span", "ring-n", String(d));
+  n.setAttribute("aria-hidden", "true");
+  r.appendChild(n);
+  return r;
+}
 function dateBlock(c) {
   if (PAGE === "archive") {  // в архиве дедлайн уже не важен – когда прошло
     const b = el("div", "when u-arch");
@@ -623,6 +648,15 @@ function dateBlock(c) {
     return b;
   }
   const b = el("div", "when u-" + urgency(c));
+  const dLeft = daysFromToday(c.submission_deadline);
+  if (status(c) === "open" && dLeft !== null && dLeft >= 0) {
+    // открытый призыв: кольцо с числом дней, дата; подпись – только в последний день
+    b.appendChild(ringEl(dLeft));
+    b.appendChild(el("span", "date", shortDate(c.submission_deadline,
+      c.submission_deadline.slice(0, 4) !== todayISO.slice(0, 4))));
+    if (dLeft === 0) b.appendChild(el("span", "left", "last day"));
+    return b;
+  }
   b.appendChild(el("span", "lbl", "Deadline"));
   if (c.submission_deadline)
     b.appendChild(el("span", "date", shortDate(c.submission_deadline,
@@ -868,6 +902,7 @@ function writeURL() {
   for (const k of URL_LISTS) for (const v of checked(k)) p.append(k, v);
   if (dlRange) p.set("deadline", dlRange.join(".."));
   if (evRange) p.set("dates", evRange.join(".."));
+  if (sortValue() !== "deadline") p.set("sort", sortValue());
   if (VIEW.shared) p.set("calls", [...VIEW.shared].join(","));
   const qs = p.toString();
   const url = location.pathname + (qs ? "?" + qs : "") + location.hash;
@@ -896,6 +931,8 @@ function readURL() {
   };
   range("deadline", "dl-slider");
   range("dates", "ev-slider");
+  const sortSel = document.getElementById("sort");
+  if (PAGE === "main" && sortSel && SORTS[p.get("sort")]) sortSel.value = p.get("sort");
   const ids = (p.get("calls") || "").split(",").filter(x => CALL_ID.test(x));
   if (ids.length) VIEW.shared = new Set(ids);
 }
@@ -913,6 +950,24 @@ function render(items, help) {
       p.appendChild(bt);
     }
     list.appendChild(p);
+    const chips = document.getElementById("chips");
+    if (!(help && help.button) && chips && chips.childElementCount && !MATCH.active) {
+      const bt = el("button", "mdisc", "Clear all filters");
+      bt.type = "button";
+      bt.addEventListener("click", () => document.getElementById("reset").click());
+      p.appendChild(document.createTextNode(" "));
+      p.appendChild(bt);
+    }
+    if (PAGE === "main" && !MATCH.active) {
+      // ссылка – как у кнопки «+» в шапке (в опубликованной копии без .html)
+      const plus = document.querySelector("a.add-call");
+      const s = el("p", "empty-suggest", "Know a call that should be here? ");
+      const a = el("a", null, "Suggest it");
+      a.href = plus ? plus.getAttribute("href") : "suggest.html";
+      s.appendChild(a);
+      s.appendChild(document.createTextNode("."));
+      list.appendChild(s);
+    }
     return;
   }
   let rank = 0;  // место карточки в выдаче (для подписи подбора под доклад)
@@ -1193,6 +1248,82 @@ function byDeadline(a, b) {
 function byEventDesc(a, b) {
   return ((b.event_end || b.event_start || "")
           .localeCompare(a.event_end || a.event_start || ""));
+}
+
+// сортировка на вкладке Current (список #sort). Взносы в разных валютах сравниваются
+// по примерному курсу к евро – только чтобы расставить по порядку, на карточке сумма своя.
+const FEE_EUR = {EUR: 1, USD: 0.86, GBP: 1.15, CHF: 1.07};
+function feeKey(c) {
+  if (c.fee_max === 0) return 0;
+  const v = c.fee_min != null ? c.fee_min : c.fee_max;
+  return v == null ? Infinity : v * (FEE_EUR[c.fee_currency] || 1);
+}
+const SORTS = {
+  deadline: byDeadline,
+  added: (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || byDeadline(a, b),
+  event: (a, b) => (a.event_start || "9999").localeCompare(b.event_start || "9999") || byDeadline(a, b),
+  fee: (a, b) => (feeKey(a) - feeKey(b)) || byDeadline(a, b),
+};
+function sortValue() {
+  const sel = document.getElementById("sort");
+  return PAGE === "main" && sel && SORTS[sel.value] ? sel.value : "deadline";
+}
+
+// включённые фильтры полосками над выдачей: видно, что сужает список; × снимает фильтр
+function chipLabel(input) {
+  const lab = input.closest("label");
+  if (!lab) return input.value;
+  return [...lab.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(" ").trim()
+    || input.value;
+}
+function renderChips(needle) {
+  const box = document.getElementById("chips");
+  if (!box) return;
+  box.replaceChildren();
+  const add = (text, off) => {
+    const b = el("button", "chip-x", text);
+    b.type = "button";
+    b.title = "Remove this filter";
+    b.setAttribute("aria-label", "Remove filter: " + text);
+    b.addEventListener("click", () => { off(); apply(); });
+    box.appendChild(b);
+  };
+  if (needle) add("“" + needle + "”", () => { document.getElementById("q").value = ""; });
+  if (PAGE === "main" && checked("open")[0] === "no")
+    add("Closed calls", () => {
+      const r = document.querySelector('input[name="open"][value="yes"]');
+      if (r) r.checked = true;
+    });
+  // область, отмеченная целиком, – одной полоской
+  const inGroup = new Set();
+  for (const gr of discGroups) {
+    const boxes = [...document.querySelectorAll('.sidebar input[name="disc"]')]
+      .filter(i => gr.fields.includes(i.value));
+    if (boxes.length > 1 && boxes.every(i => i.checked)) {
+      boxes.forEach(i => inGroup.add(i));
+      add(gr.name, () => boxes.forEach(i => { i.checked = false; }));
+    }
+  }
+  for (const name of URL_LISTS)
+    document.querySelectorAll('.sidebar input[name="' + name + '"]').forEach(i => {
+      if (i.checked && !inGroup.has(i)) add(chipLabel(i), () => { i.checked = false; });
+    });
+  const range = (r, id, what) => {
+    if (!r) return;
+    add(what + ": " + fmtDate(r[0]) + " – " + fmtDate(r[1]), () => {
+      const sl = document.getElementById(id);
+      if (sl && sl.noUiSlider) sl.noUiSlider.reset();
+    });
+  };
+  range(dlRange, "dl-slider", "Deadline");
+  range(evRange, "ev-slider", "Event dates");
+  if (box.childElementCount > 1) {
+    const all = el("button", "chip-clear", "Clear all");
+    all.type = "button";
+    all.addEventListener("click", () => document.getElementById("reset").click());
+    box.appendChild(all);
+  }
+  box.hidden = !box.childElementCount;
 }
 
 // --- подбор конференций под доклад (BM25 в браузере) ---
@@ -1801,7 +1932,7 @@ function apply() {
     passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) &&
     passDl(c) && passEv(c) && passRegion(c) && passMore(c) && passKind(c));
 
-  passing.sort(MATCH.active ? MATCH.byScore : (PAGE === "archive" ? byEventDesc : byDeadline));
+  passing.sort(MATCH.active ? MATCH.byScore : (PAGE === "archive" ? byEventDesc : SORTS[sortValue()]));
   // подбор под доклад: только достаточно близкие (порог от лучшей из видимых), до 40
   const items = MATCH.trim(passing);
 
@@ -1853,6 +1984,7 @@ function apply() {
     : `showing ${items.length} of ${VIEWALL.length}` +
       (VIEW.shared ? " shared calls" : VIEW.saved ? " bookmarked calls" : VIEW.fresh ? " new calls" : "");
   MATCH.hint(items);
+  renderChips(needle);
   writeURL(); updateViewBar();
   if (!items.length && (VIEW.saved || VIEW.fresh || VIEW.shared) && !MATCH.active) {
     render(items, {text: VIEW.saved && !VIEWALL.length
@@ -2027,7 +2159,14 @@ if (window.matchMedia && matchMedia("(max-width: 760px)").matches) {
   const f = document.querySelector(".sidebar .filters");
   if (f) f.open = false;
 }
+setTimeout(() => document.body.classList.add("rings-shown"), 1500);
 initSliders();
+if (PAGE === "main") {
+  const sw = document.getElementById("sort-wrap");
+  if (sw) sw.hidden = false;
+}
+const sortEl = document.getElementById("sort");
+if (sortEl) sortEl.addEventListener("change", apply);
 readURL();
 apply();
 focusHash();

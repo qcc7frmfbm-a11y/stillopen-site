@@ -526,6 +526,45 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
   background: var(--card); border: 1px solid var(--tile-edge); border-radius: 999px;
 }
 .counter { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+/* сортировка */
+.sort { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: .9rem; }
+.sort[hidden] { display: none; }
+.sort select {
+  font: inherit; font-size: .9rem; color: var(--text); background: var(--card);
+  border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; cursor: pointer;
+}
+.sort select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* включённые фильтры над выдачей */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: -6px 0 14px; }
+.chips[hidden] { display: none; }
+.chip-x, .chip-clear {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 12px;
+  border-radius: 999px; border: 1px solid transparent; font: inherit; font-size: .85rem;
+  line-height: 1.35; cursor: pointer;
+}
+.chip-x { background: var(--chip); color: var(--text); }
+.chip-x::after { content: "×"; color: var(--muted); font-size: 1rem; line-height: 1; }
+.chip-x:hover { border-color: var(--border); }
+.chip-clear { background: transparent; color: var(--accent); padding-left: 6px; }
+.chip-clear:hover { text-decoration: underline; }
+.chip-x:focus-visible, .chip-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.empty-suggest { color: var(--muted); }
+/* страница призыва: похожие открытые призывы */
+.similar {
+  margin: 18px 0 0; padding: 18px 20px; background: var(--card);
+  border: 1px solid var(--tile-edge); border-radius: 18px;
+}
+.similar h2 { font-size: 1.05rem; margin: 0 0 10px; }
+.similar ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.similar li a { font-weight: 600; color: var(--text); text-decoration: none; }
+.similar li a:hover { color: var(--accent); }
+.similar .sim-meta { display: block; color: var(--muted); font-size: .88rem; }
+.similar .sim-all { margin: 12px 0 0; font-size: .9rem; }
+.similar .sim-all a { color: var(--accent); text-decoration: none; }
+.similar .sim-all a:hover { text-decoration: underline; }
+/* компактная панель на телефоне: шрифт вкладок не крупнее обычного, иначе названия обрезались */
+@media (max-width: 480px) { body.bar-mini .glassbar nav.tabs a { font-size: .8rem; } }  /* nav – сильнее правила lg.css ниже */
+@media (max-width: 360px) { body.bar-mini .glassbar nav.tabs a { font-size: .76rem; } }
 
 /* --- плитка призыва: слева дедлайн, справа – что, когда и где; детали – по нажатию --- */
 .entry {
@@ -573,6 +612,21 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .when .date { font-size: 1.05rem; font-weight: 600; color: var(--text); white-space: nowrap; }
 .when .date.nodl { font-size: .85rem; font-weight: 400; color: var(--muted); }
 .u-open .left { color: var(--green-tx); }
+/* кольцо дедлайна (знак Still Open как часы на 90 дней) */
+.ring { position: relative; display: block; width: 46px; height: 46px; margin: -3px 0 2px -3px; flex: none; }
+.ring svg { display: block; width: 46px; height: 46px; }
+.ring-track { fill: none; stroke: var(--gray-bg); stroke-width: 5; }
+.ring-arc { fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; }
+.ring-n {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: .82rem; font-weight: 700; font-variant-numeric: tabular-nums; color: currentColor;
+}
+.u-open .ring { color: var(--green-tx); }
+.u-near .ring { color: var(--orange-tx); }
+.u-soon .ring { color: var(--red-tx); }
+@keyframes ring-draw { from { stroke-dasharray: 0 100.53; } }
+body:not(.rings-shown) .ring-arc { animation: ring-draw .9s cubic-bezier(.2, .8, .2, 1) both; }
+@media (prefers-reduced-motion: reduce) { .ring-arc { animation: none !important; } }
 .u-near .left { color: var(--orange-tx); }
 .u-soon .left { color: var(--red-tx); }
 .u-closed .date { text-decoration: line-through; color: var(--muted); font-weight: 400; }
