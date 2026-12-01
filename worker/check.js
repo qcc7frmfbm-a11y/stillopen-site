@@ -1,0 +1,343 @@
+// Still Open: проверка страницы конференции по красным флажкам (страница Red flags).
+//
+// Сайт – статические файлы из docs/. Этот Worker вызывается только для /api/*
+// (wrangler.jsonc: assets.run_worker_first). POST /api/check {url, token} скачивает
+// страницу и ищет на ней признаки к 10 вопросам со страницы Red flags. Отдаёт только
+// найденные признаки с короткими цитатами – не текст страницы, поэтому как «прокси»
+// для скачивания он бесполезен. Ничего не хранит.
+//
+// Защита от злоупотреблений:
+//   – только POST с нашего сайта (заголовок Origin);
+//   – капча Cloudflare Turnstile, если задан секрет TURNSTILE_SECRET
+//     (Cloudflare → Workers → stillopen-site → Settings → Variables and Secrets);
+//   – только http(s), без IP-адресов, логинов в адресе и нестандартных портов;
+//   – до 5 переадресаций, каждая проверяется; 8 секунд на всё; не больше 300 КБ страницы.
+//
+// Формулировки – только «что найдено на странице», без оценки события: решение за читателем.
+
+const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
+const MAX_BYTES = 300 * 1024;   // разбор 300 КБ – около 6 мс процессора (лимит Free – 10 мс)
+const TIMEOUT_MS = 8000;
+const MAX_REDIRECTS = 5;
+const UA = "Mozilla/5.0 (compatible; StillOpenCheck/1.0; +https://stillopen.org/guide)";
+
+export default {
+  async fetch(request, env) {
+    const { pathname } = new URL(request.url);
+    if (pathname === "/api/check") return handleCheck(request, env);
+    // прочие /api/* и всё, чему не нашлось файла, – как раньше (страница 404 статического сайта)
+    return env.ASSETS ? env.ASSETS.fetch(request) : new Response("Not found", { status: 404 });
+  },
+};
+
+function json(body, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store",
+               "x-robots-tag": "noindex" },
+  });
+}
+
+export async function handleCheck(request, env, fetchImpl = fetch) {
+  if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
+  const origin = request.headers.get("origin") || "";
+  const allowed = SITE_ORIGINS.concat(env && env.EXTRA_ORIGIN ? [env.EXTRA_ORIGIN] : []);
+  if (!allowed.includes(origin)) return json({ ok: false, error: "origin" }, 403);
+
+  let body;
+  try { body = await request.json(); } catch (e) { return json({ ok: false, error: "bad_request" }, 400); }
+  const raw = String((body && body.url) || "").trim();
+
+  if (env && env.TURNSTILE_SECRET) {
+    const token = String((body && body.token) || "");
+    if (!token) return json({ ok: false, error: "captcha" }, 403);
+    const ok = await verifyTurnstile(env.TURNSTILE_SECRET, token,
+      request.headers.get("cf-connecting-ip") || "", fetchImpl);
+    if (!ok) return json({ ok: false, error: "captcha" }, 403);
+  }
+
+  const target = checkUrl(raw);
+  if (!target) return json({ ok: false, error: "bad_url" }, 400);
+
+  let page;
+  try {
+    page = await fetchPage(target, fetchImpl);
+  } catch (e) {
+    return json({ ok: true, readable: false, reason: e && e.reason ? e.reason : "unreachable",
+                  url: target.href });
+  }
+  if (!page.readable) return json({ ok: true, readable: false, reason: page.reason, url: page.url });
+
+  const result = analyse(page.html, page.url);
+  return json({ ok: true, readable: result.readable, reason: result.reason || null, url: page.url,
+                host: new URL(page.url).hostname, title: result.title, signals: result.signals });
+}
+
+async function verifyTurnstile(secret, token, ip, fetchImpl) {
+  try {
+    const form = new URLSearchParams({ secret, response: token });
+    if (ip) form.set("remoteip", ip);
+    const r = await fetchImpl("https://challenges.cloudflare.com/turnstile/v0/siteverify",
+                              { method: "POST", body: form });
+    const d = await r.json();
+    return !!(d && d.success);
+  } catch (e) {
+    return false;
+  }
+}
+
+// адрес: только http(s), имя хоста (не IP), порт по умолчанию, без логина
+export function checkUrl(raw) {
+  if (!raw || raw.length > 2000) return null;
+  let s = raw;
+  if (!/^[a-z][a-z0-9+.-]*:/i.test(s)) s = "https://" + s;
+  let u;
+  try { u = new URL(s); } catch (e) { return null; }
+  if (u.protocol !== "https:" && u.protocol !== "http:") return null;
+  if (u.username || u.password) return null;
+  if (u.port && u.port !== "80" && u.port !== "443") return null;
+  const h = u.hostname.toLowerCase();
+  if (!h.includes(".") || h.endsWith(".")) return null;
+  if (/^[0-9.]+$/.test(h) || h.includes(":") || h.startsWith("[")) return null;   // IPv4 / IPv6
+  if (/(^|\.)(localhost|local|internal|intranet|lan|home|corp|arpa)$/.test(h)) return null;
+  if (h === "stillopen.org" || h.endsWith(".stillopen.org")) return null;
+  u.hash = "";
+  return u;
+}
+
+async function fetchPage(target, fetchImpl) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), TIMEOUT_MS);
+  try {
+    let url = target;
+    for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
+      let r;
+      try {
+        r = await fetchImpl(url.href, {
+          method: "GET", redirect: "manual", signal: ctl.signal,
+          headers: { "user-agent": UA, "accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5",
+                     "accept-language": "en;q=1, *;q=0.5" },
+        });
+      } catch (e) {
+        throw { reason: ctl.signal.aborted ? "timeout" : "unreachable" };
+      }
+      if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
+        let next;
+        try { next = new URL(r.headers.get("location"), url); } catch (e) { throw { reason: "unreachable" }; }
+        const ok = checkUrl(next.href);
+        if (!ok) return { readable: false, reason: "redirect", url: url.href };
+        url = ok;
+        continue;
+      }
+      if (r.status === 401 || r.status === 403 || r.status === 429)
+        return { readable: false, reason: "blocked", url: url.href };
+      if (r.status >= 400) return { readable: false, reason: "http_" + r.status, url: url.href };
+      const type = (r.headers.get("content-type") || "").toLowerCase();
+      if (type.includes("pdf")) return { readable: false, reason: "pdf", url: url.href };
+      if (type && !/text\/html|application\/xhtml|text\/plain/.test(type))
+        return { readable: false, reason: "not_html", url: url.href };
+      const html = await readLimited(r, type);
+      return { readable: true, html, url: url.href };
+    }
+    return { readable: false, reason: "redirect", url: target.href };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function readLimited(r, type) {
+  const m = /charset=([\w-]+)/.exec(type);
+  let dec;
+  try { dec = new TextDecoder(m ? m[1] : "utf-8"); } catch (e) { dec = new TextDecoder("utf-8"); }
+  if (!r.body || !r.body.getReader) return (await r.text()).slice(0, MAX_BYTES);
+  const reader = r.body.getReader();
+  let out = "", got = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    got += value.byteLength;
+    out += dec.decode(value, { stream: true });
+    if (got >= MAX_BYTES) { try { await reader.cancel(); } catch (e) {} break; }
+  }
+  return out;
+}
+
+// ---------- разбор страницы ----------
+
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—",
+              rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", hellip: "…", euro: "€", pound: "£",
+              eacute: "é", egrave: "è", uuml: "ü", ouml: "ö", auml: "ä", ccedil: "ç", szlig: "ß" };
+
+function decodeEntities(s) {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+    if (e[0] === "#") {
+      const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return n > 0 && n < 0x110000 ? String.fromCodePoint(n) : " ";
+    }
+    const v = ENT[e.toLowerCase()];
+    return v === undefined ? m : v;
+  });
+}
+
+export function htmlToText(html) {
+  let s = html
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<(script|style|noscript|svg|template|iframe)\b[\s\S]*?<\/\1\s*>/gi, " ")
+    .replace(/<br\s*\/?>|<\/(?:p|div|li|h[1-6]|tr|section|article|td|th|dd|dt|header|footer|ul|ol|table)\s*>/gi, "\n")
+    .replace(/<[^>]*>/g, " ");
+  s = decodeEntities(s);
+  return s.replace(/[ \t\f\v\r ]+/g, " ").replace(/ *\n[ \n]*/g, "\n").trim();
+}
+
+// короткая цитата вокруг найденного места: от начала фразы до её конца, не длиннее 170 знаков
+function quoteAt(text, index, length) {
+  let a = index, b = index + length;
+  const lim = 170;
+  while (a > 0 && index - a < 90 && !/[.!?\n]/.test(text[a - 1])) a--;
+  while (b < text.length && b - index < 120 && !/[.!?\n]/.test(text[b])) b++;
+  if (b < text.length && /[.!?]/.test(text[b])) b++;
+  let q = text.slice(a, b).replace(/\s+/g, " ").trim();
+  if (q.length > lim) q = q.slice(0, lim - 1).trimEnd() + "…";
+  if (a > 0 && !/[.!?\n]/.test(text[a - 1])) q = "…" + q;
+  return q;
+}
+
+function find(text, re) {
+  const m = re.exec(text);
+  return m ? { index: m.index, length: m[0].length, match: m[0] } : null;
+}
+
+const MONTH = "(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\\.?";
+
+const RULES = [
+  // 7. рецензирование
+  { q: 7, kind: "flag", note: "Promises a very fast decision",
+    re: /\b(?:acceptance|accepted|notification|decision|review(?:ed)?|response|reply)\b[^.\n]{0,60}?\bwithin\s+(?:24|48|72|one|two|three|1|2|3)\s*-?\s*(?:hours?|hrs?|(?:business|working)\s+days?|days?)\b/i },
+  { q: 7, kind: "flag", note: "Says every submission will be accepted",
+    re: /\b(?:all|every)\s+(?:submitted\s+|received\s+)?(?:abstracts?|papers?|submissions?|manuscripts?)\s+(?:will\s+be|are|get)\s+accepted\b|\b(?:guaranteed|100\s*%)\s+acceptance\b|\bacceptance\s+(?:is\s+)?guaranteed\b/i },
+  { q: 7, kind: "ok", note: "Says when decisions are sent",
+    re: new RegExp("\\b(?:notification|notifications|decisions?)\\s+(?:of\\s+(?:acceptance|decisions?|results)\\s*)?(?:will\\s+be\\s+(?:sent|made|communicated)\\s+)?(?:by|on|:|–|-)\\s*(?:\\d{1,2}(?:st|nd|rd|th)?\\s+" + MONTH + "|" + MONTH + "\\s+\\d{1,2}\\b|\\d{1,2}[./]\\d{1,2}[./]\\d{2,4})", "i") },
+  // 8. деньги
+  { q: 8, kind: "flag", note: "Asks to pay within hours or a few days",
+    re: /\bpay(?:ment)?\b[^.\n]{0,50}?\bwithin\s+(?:24|48|72|one|two|three|1|2|3)\s*-?\s*(?:hours?|hrs?|days?)\b/i },
+  { q: 8, kind: "flag", note: "Pushes you to register quickly",
+    re: /\b(?:limited|few)\s+(?:seats|slots|places|spots)\s+(?:left|remaining|available)\b|\bonly\s+\d+\s+(?:seats|slots|places|spots)\s+(?:left|remaining)\b|\b(?:register|pay)\s+(?:now|today|immediately)\s+to\s+(?:secure|guarantee|confirm)\b/i },
+  { q: 8, kind: "ok", note: "States fees, with different rates for students or members",
+    re: /\b(?:students?|phd|doctoral|early[- ]career|members?|non[- ]members?)\b[^.\n]{0,60}?(?:€|£|\$|\beur\b|\beuros?\b|\busd\b|\bgbp\b|\bchf\b)\s?\d|(?:€|£|\$)\s?\d[\d.,]*[^.\n]{0,50}?\b(?:students?|members?)\b/i },
+  // 9. публикация
+  { q: 9, kind: "flag", note: "Guarantees publication",
+    re: /\b(?:guaranteed|assured)\s+publication\b|\bpublication\s+(?:is\s+)?(?:guaranteed|assured)\b|\bpublication\s+guarantee\b/i },
+  { q: 9, kind: "flag", note: "Promises indexing (worth confirming in Scopus or Web of Science yourself)",
+    re: /\b(?:scopus|web\s+of\s+science|\bwos\b|\bisi\b|thomson\s+reuters|ei\s+compendex|google\s+scholar)\b[^.\n]{0,40}?\bindex(?:ed|ing)?\b|\bindex(?:ed|ing)\s+(?:in|by|on)\s+(?:scopus|web\s+of\s+science|wos|isi|ei\s+compendex|google\s+scholar)\b/i },
+  { q: 9, kind: "flag", note: "Talks up impact factors",
+    re: /\bhigh(?:ly)?[- ]impact(?:[- ]factor)?\s+journals?\b|\bimpact\s+factor\s+(?:of\s+)?\d/i },
+  { q: 9, kind: "ok", note: "Names a publisher you can look up",
+    re: /\b(?:Springer(?:\s+Nature)?|Routledge|Palgrave(?:\s+Macmillan)?|Cambridge\s+University\s+Press|Oxford\s+University\s+Press|Taylor\s*(?:&|and)\s*Francis|Wiley|Elsevier|De\s+Gruyter|Brill|Edward\s+Elgar|SAGE\s+Publications|Bloomsbury|(?:[A-Z][a-z]+\s+){1,3}University\s+Press|University\s+of\s+[A-Z][a-z]+\s+Press)\b/ },
+];
+
+const FIELDS = [
+  ["medicine", /\b(?:medicine|medical|clinical|nursing|pharmac[a-z]*|dentistry|health\s+sciences?)\b/i],
+  ["engineering", /\b(?:engineering|mechanical|electrical|civil\s+engineering)\b/i],
+  ["computing", /\b(?:computer\s+science|computing|artificial\s+intelligence|information\s+technology|software)\b/i],
+  ["business", /\b(?:business|management|marketing|finance|accounting)\b/i],
+  ["education", /\b(?:education|pedagogy)\b/i],
+  ["social sciences", /\b(?:social\s+sciences?|sociology|psychology|political\s+science)\b/i],
+  ["humanities", /\b(?:humanities|philosophy|literature|linguistics|history)\b/i],
+  ["natural sciences", /\b(?:physics|chemistry|biology|mathematics|geology)\b/i],
+  ["agriculture and environment", /\b(?:agricultur[a-z]*|environmental\s+science|ecology|forestry)\b/i],
+  ["law", /\b(?:law|legal\s+studies)\b/i],
+  ["tourism", /\b(?:tourism|hospitality)\b/i],
+];
+
+const GENERIC_LOCAL = /^(?:info|contact|office|admin|secretariat|secretary|conference|conferences|conf|registration|register|support|hello|enquiries|inquiries|submissions?|papers?|cfp|events?|mail|noreply|no-reply|webmaster|editor|editorial|program|programme)$/i;
+const FREEMAIL = /(?:^|\.)(?:gmail|googlemail|yahoo|hotmail|outlook|live|aol|icloud|163|126|qq|mail\.ru|yandex|proton(?:mail)?)\.[a-z.]+$|^(?:mail\.ru|yandex\.ru)$/i;
+const ACADEMIC = /(?:\.edu|\.ac\.[a-z]{2}|\.edu\.[a-z]{2}|\.gov|\.gouv\.fr)$|(?:^|[.-])(?:uni|univ|university|universit[a-z]*|hochschule|college|cnrs|inserm|mpg|csic|cnr)(?:[.-]|$)/i;
+
+const isLocalCh = c => (c >= 48 && c <= 57) || (c >= 65 && c <= 90) || (c >= 97 && c <= 122) ||
+  c === 46 || c === 95 || c === 37 || c === 43 || c === 45;              // 0-9 A-Z a-z . _ % + -
+const isHostCh = c => (c >= 48 && c <= 57) || (c >= 65 && c <= 90) || (c >= 97 && c <= 122) || c === 46 || c === 45;
+const MAIL_RE = /^[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
+
+function findEmails(src, out) {
+  let i = src.indexOf("@");
+  while (i !== -1 && out.size < 30) {
+    let a = i, b = i + 1;
+    while (a > 0 && i - a < 64 && isLocalCh(src.charCodeAt(a - 1))) a--;
+    while (b < src.length && b - i < 255 && isHostCh(src.charCodeAt(b))) b++;
+    const cand = src.slice(a, b).replace(/[.-]+$/, "");
+    if (MAIL_RE.test(cand)) out.add(cand.toLowerCase());
+    i = src.indexOf("@", i + 1);
+  }
+}
+
+export function analyse(html, pageUrl) {
+  const tm = /<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(html);
+  const title = tm ? decodeEntities(tm[1]).replace(/\s+/g, " ").trim() : "";
+  const text = htmlToText(html).slice(0, 100000);   // 100 тыс. знаков текста – до ~6 мс на разбор
+  if (text.length < 300) {
+    return { readable: false, reason: /<script\b/i.test(html) ? "script_only" : "little_text", title, signals: [] };
+  }
+  const signals = [];
+  // quote – слова со страницы (показываются в кавычках), detail – наше пояснение (без кавычек)
+  const add = (q, kind, note, hit, detail) =>
+    signals.push({ q, kind, note, quote: hit ? quoteAt(text, hit.index, hit.length) : "", detail: detail || "" });
+
+  for (const r of RULES) {
+    if (signals.some(s => s.q === r.q && s.note === r.note)) continue;
+    const hit = find(text, r.re);
+    if (hit) add(r.q, r.kind, r.note, hit);
+  }
+
+  // 5. тема: сколько далёких друг от друга областей названо на странице
+  const fields = FIELDS.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if (fields.length >= 7)
+    add(5, "flag", "Topics run across many unrelated fields", null,
+        "fields mentioned on the page: " + fields.join(", ") + ".");
+
+  // 10. одна страница – много разных «международных конференций»
+  const confs = new Set();
+  const reConf = /\bInternational\s+Conference\s+on\s+([A-Z][A-Za-z&'\- ]{3,80})/g;  // до запятой или точки
+  let m;
+  while ((m = reConf.exec(text)) && confs.size < 50)
+    confs.add(m[1].trim().split(/\s+/).slice(0, 4).join(" ").toLowerCase());
+  if (confs.size >= 5)
+    add(10, "flag", "The page lists many different conferences", null,
+        confs.size + " different “International Conference on …” titles, e.g. " +
+        [...confs].slice(0, 3).map(s => "“" + s + "”").join(", ") + ".");
+
+  // 2. можно ли написать человеку
+  // адреса ищем от каждого «@» (регулярное выражение по всей странице слишком медленное для
+  // лимита Cloudflare в 10 мс): в тексте и в ссылках mailto:
+  const emails = new Set();
+  findEmails(text, emails);
+  let k = html.indexOf("mailto:");
+  while (k !== -1 && emails.size < 30) { findEmails(html.slice(k + 7, k + 7 + 200), emails); k = html.indexOf("mailto:", k + 7); }
+  const host = (() => { try { return new URL(pageUrl).hostname.replace(/^www\./, ""); } catch (e) { return ""; } })();
+  const list = [...emails].filter(e => !/\.(?:png|jpe?g|gif|svg|webp)$/.test(e));
+  const named = list.find(e => {
+    const [local, domain] = e.split("@");
+    if (FREEMAIL.test(domain)) return false;
+    // адрес университета или института – и личный, и кафедры (так и в вопросе: «personal or
+    // department email»); на других доменах – только похожий на имя (anna.smith@…)
+    if (ACADEMIC.test(domain)) return true;
+    return !GENERIC_LOCAL.test(local) && /[a-z]{2,}[._-][a-z]{2,}/.test(local);
+  });
+  const hasForm = /<form\b/i.test(html) || /docs\.google\.com\/forms|forms\.gle|forms\.office\.com|forms\.cloud\.microsoft|jotform|typeform/i.test(html);
+  if (named) add(2, "ok", "Gives a contact email address", null, named);
+  else if (!list.length && hasForm) add(2, "flag", "No email address on the page – only a web form", null, "");
+
+  // на вопрос оставляем один признак: «стоит проверить» важнее «хорошего знака»
+  const byQ = new Map();
+  for (const s of signals) {
+    const prev = byQ.get(s.q);
+    if (!prev) byQ.set(s.q, [s]);
+    else prev.push(s);
+  }
+  const out = [];
+  for (const [q, arr] of byQ) {
+    const flags = arr.filter(s => s.kind === "flag");
+    out.push(...(flags.length ? flags.slice(0, 2) : arr.slice(0, 1)));
+  }
+  out.sort((a, b) => a.q - b.q);
+  return { readable: true, title, signals: out };
+}
