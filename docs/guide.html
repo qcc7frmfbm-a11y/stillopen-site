@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=3e7bc27052">
+<link rel="stylesheet" href="style.css?v=e5db9644f0">
 <link rel="canonical" href="https://stillopen.org/guide">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -152,12 +152,14 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   // телефон: панель уходит вниз вместе с прокруткой и гаснет (как панель Safari), а когда
   // прокрутка остановилась, доезжает до конца – спрятана или показана
   var barHide = 0, barSettle = 0;
-  function barFollows() { return !!(phone && phone.matches && !still); }
+  // и при «Уменьшении движения»: панель идёт за пальцем, как панель самого Safari
+  function barFollows() { return !!(phone && phone.matches); }
   function barSpan() { return bar.offsetHeight + 32; }
   function barPlace(px, animate) {
     var s = barSpan();
     barHide = px;
-    bar.style.transition = animate ? "transform .35s cubic-bezier(.2, .8, .2, 1), opacity .35s ease" : "none";
+    bar.style.transition = !animate ? "none" : still ? "transform .2s ease-out, opacity .2s ease-out"
+      : "transform .35s cubic-bezier(.2, .8, .2, 1), opacity .35s ease";
     bar.style.transform = px ? "translateY(" + px + "px)" : "";
     bar.style.opacity = px ? String(Math.min(1, Math.max(0, (s - px) / (s * .6)))) : "";  /* гаснет во второй половине пути */
     document.body.classList.toggle("bar-mini", px >= s - 1);
@@ -268,7 +270,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still) return;
-  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, .ck-btn, .ck-seg label";
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, .ck-btn, .ck-seg label, .map-btn";
   function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
   document.addEventListener("pointerdown", function (e) {
     var t = e.target.closest && e.target.closest(PRESS);
@@ -468,33 +470,75 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   var sum = document.createElement("section");
   sum.className = "chart ck-sum";
   sum.id = "answers";
-  sum.innerHTML = '<h2>Your answers</h2><p class="ck-count" aria-live="polite"></p>' +
-    '<p class="muted">This is a checklist, not a verdict about the event: no single sign decides. ' +
-    'If several questions are worth a closer look, ask your supervisor or your library before you ' +
-    'submit or pay anything.</p><button type="button" class="pill ck-reset">Clear answers</button>';
+  sum.innerHTML = '<h2>Your answers</h2><p class="ck-progress"></p>' +
+    '<div class="ck-result" tabindex="-1" hidden><div class="ck-stats">' +
+    '<p class="ck-stat s-flag"><b></b><span></span></p><p class="ck-stat s-ok"><b></b><span></span></p>' +
+    '<p class="ck-stat s-none"><b></b><span></span></p></div>' +
+    '<p class="ck-verdict" aria-live="polite"></p><p class="ck-flagged" hidden></p>' +
+    '<p class="muted">This is a checklist, not a verdict about the event: no single sign decides.</p></div>' +
+    '<div class="ck-actions"><button type="button" class="ck-btn ck-show">See the results</button>' +
+    '<button type="button" class="pill ck-reset">Clear answers</button></div>';
   if (last) last.parentNode.insertBefore(sum, last.nextSibling);
-  var countEl = sum.querySelector(".ck-count");
+  var progEl = sum.querySelector(".ck-progress"), resEl = sum.querySelector(".ck-result");
+  var showBtn = sum.querySelector(".ck-show"), shown = false;
 
   function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
+  // до кнопки «See the results» – только сколько отвечено; после – итог, и он меняется
+  // вместе с ответами
   function update() {
-    var flag = 0, ok = 0, none = 0;
+    var flag = 0, ok = 0, none = 0, flagged = [];
     qs.forEach(function (q, i) {
       var c = q.querySelector('input[name="ck-q' + (i + 1) + '"]:checked');
       var v = c ? c.value : "";
-      if (v === "flag") flag++; else if (v === "ok") ok++; else none++;
+      if (v === "flag") { flag++; flagged.push(q); } else if (v === "ok") ok++; else none++;
     });
-    countEl.replaceChildren();
-    [[flag, "question worth a closer look", "questions worth a closer look", "n-flag"],
-     [ok, "good sign", "good signs", "n-ok"],
-     [none, "not answered", "not answered", "n-none"]].forEach(function (x, j) {
-      if (j) countEl.appendChild(document.createTextNode(" · "));
-      var b = document.createElement("b");
-      b.className = x[3];
-      b.textContent = x[0];
-      countEl.appendChild(b);
-      countEl.appendChild(document.createTextNode(" " + (x[0] === 1 ? x[1] : x[2])));
+    var answered = qs.length - none;
+    progEl.textContent = answered === 0
+      ? "Mark each question above as a good sign, not sure or worth a closer look, then see what it adds up to."
+      : "You have answered " + answered + " of " + qs.length + " questions.";
+    progEl.hidden = shown;
+    showBtn.hidden = shown;
+    resEl.hidden = !shown;
+    if (!shown) return;
+    var st = resEl.querySelectorAll(".ck-stat");
+    [[flag, "worth a closer look", "worth a closer look"], [ok, "good sign", "good signs"],
+     [none, "not answered", "not answered"]].forEach(function (x, j) {
+      st[j].querySelector("b").textContent = x[0];
+      st[j].querySelector("span").textContent = x[0] === 1 ? x[1] : x[2];
     });
+    var verdict = answered === 0
+      ? "You haven’t marked any question yet: go through the questions above, each takes a minute."
+      : flag === 0
+      ? "Nothing you marked is a warning sign. No checklist is a guarantee, though: if something still feels off, ask your supervisor or your library."
+      : flag <= 2
+      ? "A few points are worth a closer look. One sign alone decides nothing, and many genuine events have one, so check these points before you submit or pay."
+      : "Several points are worth a closer look. Before you submit or pay anything, ask your supervisor or your university library about this event.";
+    if (answered && none) verdict += " " + (none === 1 ? "One question is" : none + " questions are") +
+      " still open: answering " + (none === 1 ? "it" : "them") + " makes the picture clearer.";
+    resEl.querySelector(".ck-verdict").textContent = verdict;
+    var fl = resEl.querySelector(".ck-flagged");
+    fl.replaceChildren();
+    fl.hidden = !flag;
+    if (flag) {
+      var fb = document.createElement("b");
+      fb.textContent = "Worth a closer look: ";
+      fl.appendChild(fb);
+      flagged.forEach(function (q, j) {
+        if (j) fl.appendChild(document.createTextNode(" · "));
+        var a = document.createElement("a"), h3 = q.querySelector("h3");
+        a.href = "#" + q.id;
+        a.textContent = h3 ? h3.textContent : "Question " + q.id.slice(1);
+        fl.appendChild(a);
+      });
+    }
   }
+  showBtn.addEventListener("click", function () {
+    shown = true;
+    update();
+    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    resEl.focus({preventScroll: true});  // кнопка спряталась – фокус на итог, а не в никуда
+    resEl.scrollIntoView({block: "nearest", behavior: calm ? "auto" : "smooth"});
+  });
   function clearAnswers() {
     qs.forEach(function (q, i) {
       var none = q.querySelector('input[name="ck-q' + (i + 1) + '"][value=""]');
@@ -510,7 +554,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     var t = e.target;
     if (t && t.name && t.name.indexOf("ck-q") === 0) { var q = t.closest(".q"); if (q) q.classList.remove("ck-auto"); update(); }
   });
-  sum.querySelector(".ck-reset").addEventListener("click", function () { clearAnswers(); out.replaceChildren(); });
+  sum.querySelector(".ck-reset").addEventListener("click", function () { shown = false; clearAnswers(); out.replaceChildren(); });
   update();
 
   function say(text, cls) {
@@ -550,7 +594,15 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   }
 
   // капча Cloudflare Turnstile – только если задан ключ сайта; грузится при первом касании поля
-  var tsWidget = null, tsLoading = null;
+  // окно видно, только если Cloudflare просит нажать; тогда над ним – пояснение
+  var tsWidget = null, tsLoading = null, tsUsed = false, tsAsk = false;
+  var capBox = document.getElementById("ck-captcha");
+  var capNote = document.createElement("p");
+  capNote.className = "ck-capnote";
+  capNote.hidden = true;
+  capNote.textContent = "Please confirm you’re not a robot: the check starts right after.";
+  capBox.parentNode.insertBefore(capNote, capBox);
+  function waitText(t) { var w = out.querySelector(".ck-wait"); if (w) w.textContent = t; }
   function loadTurnstile() {
     if (!SITEKEY) return Promise.resolve(null);
     if (tsLoading) return tsLoading;
@@ -558,7 +610,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       window.stillOpenTurnstile = function () {
         try {
           tsWidget = window.turnstile.render("#ck-captcha", {sitekey: SITEKEY, size: "flexible",
-                                                            appearance: "interaction-only"});
+            appearance: "interaction-only",
+            "before-interactive-callback": function () {
+              tsAsk = true; capNote.hidden = false; waitText("Waiting for the anti-robot check…");
+            },
+            "after-interactive-callback": function () {
+              tsAsk = false; capNote.hidden = true; waitText("Reading the page…");
+            }});
         } catch (e) { tsWidget = null; }
         res(tsWidget);
       };
@@ -574,12 +632,18 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     if (!SITEKEY) return Promise.resolve("");
     return loadTurnstile().then(function () {
       if (tsWidget === null || !window.turnstile) return "";
+      // токен одноразовый: прежний ушёл на прошлую проверку – новый просим сейчас, перед
+      // запросом (не сразу после итога: тогда окно капчи всплывало под готовым результатом)
+      if (tsUsed) { tsUsed = false; try { window.turnstile.reset(tsWidget); } catch (e) {} }
       return new Promise(function (res) {
-        var tries = 0;
+        var waited = 0;
         (function poll() {
           var t = "";
           try { t = window.turnstile.getResponse(tsWidget) || ""; } catch (e) {}
-          if (t || ++tries > 50) res(t); else setTimeout(poll, 200);
+          waited += 200;
+          // обычно токен готов за секунду-две; если просят нажать – ждём человека до 2 минут
+          if (t || waited > (tsAsk ? 120000 : 12000)) { if (t) tsUsed = true; res(t); }
+          else setTimeout(poll, 200);
         })();
       });
     });
@@ -632,33 +696,44 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     captcha: "The anti-robot check did not pass. Please try again."
   };
 
-  function showSignals(res) {
+  // признаки Worker и то, что Still Open знает о сайте (extra): flag и ok ставят ответ,
+  // info – только строка «To check yourself»
+  function showSignals(res, extra) {
     var byQ = {};
-    (res.signals || []).forEach(function (s) { (byQ[s.q] = byQ[s.q] || []).push(s); });
-    var nFlag = 0, nOk = 0;
+    (res.signals || []).concat(extra || []).forEach(function (s) { (byQ[s.q] = byQ[s.q] || []).push(s); });
+    var nFlag = 0, nOk = 0, nInfo = 0;
     Object.keys(byQ).forEach(function (k) {
       var q = qs[+k - 1];
       if (!q) return;
       var arr = byQ[k];
-      var kind = arr.some(function (s) { return s.kind === "flag"; }) ? "flag" : "ok";
-      var inp = q.querySelector('input[name="ck-q' + k + '"][value="' + kind + '"]');
-      if (inp) inp.checked = true;
+      var has = function (kd) { return arr.some(function (s) { return s.kind === kd; }); };
+      var kind = has("flag") ? "flag" : has("ok") ? "ok" : "info";
+      if (kind !== "info") {
+        var inp = q.querySelector('input[name="ck-q' + k + '"][value="' + kind + '"]');
+        if (inp) inp.checked = true;
+      }
       q.classList.add("ck-auto");
       var f = q.querySelector(".ck-found");
       f.replaceChildren();
-      var head = document.createElement("b");
-      head.textContent = "On the page: ";
-      f.appendChild(head);
-      arr.filter(function (s) { return s.kind === kind; }).forEach(function (s, j) {
-        f.appendChild(document.createTextNode((j ? " " : "") + s.note + (s.quote || s.detail ? " – " : ".")));
-        if (s.quote) { var qq = document.createElement("q"); qq.textContent = s.quote; f.appendChild(qq); }
-        else if (s.detail) f.appendChild(document.createTextNode(s.detail));
-      });
+      var line = function (label, list) {
+        if (!list.length) return;
+        if (f.firstChild) f.appendChild(document.createElement("br"));
+        var head = document.createElement("b");
+        head.textContent = label;
+        f.appendChild(head);
+        list.forEach(function (s, j) {
+          f.appendChild(document.createTextNode((j ? " " : "") + s.note + (s.quote || s.detail ? " – " : ".")));
+          if (s.quote) { var qq = document.createElement("q"); qq.textContent = s.quote; f.appendChild(qq); }
+          else if (s.detail) f.appendChild(document.createTextNode(s.detail));
+        });
+      };
+      if (kind !== "info") line("On the page: ", arr.filter(function (s) { return s.kind === kind; }));
+      line("To check yourself: ", arr.filter(function (s) { return s.kind === "info"; }));
       f.hidden = false;
-      if (kind === "flag") nFlag++; else nOk++;
+      if (kind === "flag") nFlag++; else if (kind === "ok") nOk++; else nInfo++;
     });
     update();
-    var rest = qs.length - nFlag - nOk;
+    var rest = qs.length - nFlag - nOk - nInfo;
     var r = document.createElement("div");
     r.className = "ck-res";
     var hd = document.createElement("p");
@@ -670,8 +745,12 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     r.appendChild(hd);
     var p = document.createElement("p");
     p.className = "ck-tally";
+    var more = nInfo === 1 ? "For one more it shows what to check." : "For " + nInfo + " more it shows what to check.";
     if (nFlag + nOk === 0) {
-      p.textContent = "The page doesn’t answer any of the questions by itself, so they are all for you.";
+      p.textContent = nInfo
+        ? "The page doesn’t answer any question by itself, but for " + nInfo + " of them it shows what to check. " +
+          "The rest are for you."
+        : "The page doesn’t answer any of the questions by itself, so they are all for you.";
     } else {
       p.appendChild(document.createTextNode("It answers " + (nFlag + nOk) + " of the " + qs.length + " questions: "));
       [[nFlag, "worth a closer look", "worth a closer look", "n-flag"],
@@ -683,8 +762,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         p.appendChild(b);
         p.appendChild(document.createTextNode(" " + (x[0] === 1 ? x[1] : x[2])));
       });
-      p.appendChild(document.createTextNode(rest === 0 ? "." : rest === 1 ? ". One more is for you." :
-                                            ". The other " + rest + " are for you."));
+      p.appendChild(document.createTextNode("." + (nInfo ? " " + more : "") +
+        (rest === 0 ? "" : rest === 1 ? " One more is for you." : " The other " + rest + " are for you.")));
     }
     r.appendChild(p);
     var a = document.createElement("a");
@@ -714,11 +793,11 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     var careP = idxP.then(function (idx) { return careFor(host, idx.care); });
     var apiP = captchaToken().then(function (token) {
       return fetch("/api/check", {method: "POST", headers: {"content-type": "application/json"},
-                                  body: JSON.stringify({url: raw, token: token})});
+                                  body: JSON.stringify({url: raw, token: token, v: 2})});
     }).then(function (r) { return r.json(); }).catch(function () { return {ok: false, error: "unavailable"}; });
     Promise.all([idxP, careP, apiP]).then(function (all) {
       var idx = all[0], care = all[1], res = all[2] || {ok: false, error: "unavailable"};
-      if (tsWidget !== null && window.turnstile) { try { window.turnstile.reset(tsWidget); } catch (e) {} }
+      capNote.hidden = true;
       btn.disabled = false;
       wait.remove();
       var hit = null;
@@ -732,6 +811,20 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         p.appendChild(document.createTextNode(hit[3] === "past" ? " (in the archive)." : "."));
         p.appendChild(document.createTextNode(" A listing is not an endorsement: the questions still apply."));
       }
+      // что Still Open знает о сайте (не для доменов «проверить особенно внимательно»)
+      var extra = [];
+      if (!care) {
+        var onSite = function (list) {
+          return (list || []).some(function (d) { return host === d || host.slice(-(d.length + 1)) === "." + d; });
+        };
+        var reads = onSite(idx.feeds), nHost = (idx.hosts && idx.hosts[host]) || 0;
+        if (!hit && (reads || nHost)) say(reads && nHost
+          ? "Still Open reads this website for new calls and lists " + plural(nHost, "call", "calls") + " from it."
+          : reads ? "Still Open reads this website for new calls."
+          : "Still Open lists " + plural(nHost, "call", "calls") + " from this website.", "ck-site");
+        if (onSite(idx.orgs)) extra.push({q: 1, kind: "ok", quote: "", detail: host,
+          note: "Listed on the website of a society or network that Still Open follows"});
+      }
       if (care) say("We suggest checking this one especially carefully: look up the organiser and the " +
                     "committee yourself before you submit or pay anything.", "ck-care");
       if (!res.ok) {
@@ -741,7 +834,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         say((REASONS[res.reason] || (/^http_404$/.test(res.reason || "") ? "The page was not found." :
              "The site answered with an error.")) + " You can still answer the questions below yourself.");
       } else {
-        showSignals(res);
+        showSignals(res, extra);
       }
     });
   });

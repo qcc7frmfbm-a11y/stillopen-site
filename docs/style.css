@@ -262,6 +262,39 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .map-legend { display: flex; align-items: center; gap: 14px; font-size: .88rem; color: var(--muted); margin: 0 0 8px; flex-wrap: wrap; }
 .map-legend span { display: inline-flex; align-items: center; gap: 6px; }
 .map-legend svg { overflow: visible; }
+/* приближение карты (01.12): кнопки из стекла в левом нижнем углу (там океан), карту
+   двигают перетаскиванием; пока не приближена – палец листает страницу */
+.map-stage { position: relative; -webkit-user-select: none; user-select: none; }
+.chart svg.map { touch-action: pan-y; }
+.chart svg.map.zoomed { overflow: hidden; touch-action: none; cursor: grab; }
+.chart svg.map.dragging { cursor: grabbing; }
+.map-ctl {
+  position: absolute; left: 6px; bottom: 6px; display: flex; gap: 2px; padding: 3px; border-radius: 999px;
+  background: var(--lg-tint);
+  -webkit-backdrop-filter: blur(14px) saturate(190%); backdrop-filter: blur(14px) saturate(190%);
+  box-shadow: var(--lg-inner), var(--lg-shadow);
+}
+.map-btn {
+  position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; padding: 0; color: var(--text); background: transparent; border: 0;
+  border-radius: 999px; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: transform .25s var(--lg-spring), opacity .2s, background-color .2s;
+}
+.map-btn[hidden] { display: none; }
+.chart .map-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2;
+                      stroke-linecap: round; stroke-linejoin: round; }
+.map-btn:hover:not(:disabled) { background: var(--lg-lens); }
+.map-btn:active:not(:disabled) { transform: scale(.9); }
+.map-btn:disabled { opacity: .35; cursor: default; }
+.map-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (pointer: coarse) { .map-btn { width: 36px; height: 36px; } }
+@media (prefers-reduced-transparency: reduce) {
+  .map-ctl { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-btn { transition: none; }
+  .map-btn:active:not(:disabled) { transform: none; }
+}
 .k2 { background: var(--viz-2); }
 .viz-tip {
   position: fixed; z-index: 20; pointer-events: none; max-width: 320px;
@@ -814,7 +847,7 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 .pill, .vb-toggle { position: relative; overflow: hidden; }
 .tabs a { overflow: hidden; }
 .tabs a::after, .theme-toggle::after, .pill::after, .vb-toggle::after, #g-open label::after,
-.ck-btn::after, .ck-seg label::after {
+.ck-btn::after, .ck-seg label::after, .map-btn::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
   background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), var(--lg-glow) 0, transparent 70%);
 }
@@ -966,7 +999,7 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
   border: 2px solid var(--border); border-top-color: var(--accent); animation: ck-spin .8s linear infinite;
 }
 @keyframes ck-spin { to { transform: rotate(360deg); } }
-.ck-out .ck-listed, .ck-out .ck-care, .ck-res {
+.ck-out .ck-listed, .ck-out .ck-care, .ck-out .ck-site, .ck-res {
   padding: 12px 16px; border-radius: 16px; background: var(--gray-bg); line-height: 1.5;
 }
 .ck-out .ck-care { background: color-mix(in srgb, var(--orange-tx) 13%, var(--card)); }
@@ -1015,7 +1048,22 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 .checklist .q .ck-found { grid-column: 2; margin: 8px 0 0; font-size: .9rem; color: var(--muted); line-height: 1.5; }
 .ck-found b { color: var(--text); font-weight: 600; }
 .ck-found q { color: var(--text); font-style: italic; }
-.ck-sum .ck-count { font-size: 1.05rem; margin: 6px 0 10px; }
+.ck-sum .ck-progress { margin: 6px 0 12px; color: var(--muted); }
+.ck-progress[hidden], .ck-result[hidden], .ck-flagged[hidden], .ck-capnote[hidden] { display: none; }
+.ck-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.ck-result { margin: 8px 0 14px; outline: none; }
+.ck-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 12px; }
+.ck-stat { margin: 0; padding: 10px 12px; border-radius: 14px; background: var(--gray-bg); min-width: 0; }
+.ck-stat b { display: block; font-size: 1.6rem; font-weight: 600; line-height: 1.15; }
+.ck-stat span { display: block; font-size: .86rem; color: var(--muted); line-height: 1.3; }
+.ck-stat.s-flag b { color: var(--orange-tx); }
+.ck-stat.s-ok b { color: var(--green-tx); }
+.ck-result .ck-verdict { margin: 0 0 8px; line-height: 1.5; }
+.ck-result .ck-flagged { margin: 0 0 8px; line-height: 1.6; }
+.ck-flagged a { color: var(--accent); text-decoration: none; }
+.ck-flagged a:hover { text-decoration: underline; }
+.ck-capnote { margin: 12px 0 0; font-weight: 600; }
+.checklist .q { scroll-margin-top: 84px; }
 .ck-sum .n-flag, .ck-res .n-flag { color: var(--orange-tx); }
 .ck-sum .n-ok, .ck-res .n-ok { color: var(--green-tx); }
 @media (max-width: 640px) {
