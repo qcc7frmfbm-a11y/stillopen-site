@@ -1063,6 +1063,22 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 .ck-flagged a { color: var(--accent); text-decoration: none; }
 .ck-flagged a:hover { text-decoration: underline; }
 .ck-capnote { margin: 12px 0 0; font-weight: 600; }
+/* цвет итога: оранжевый – есть что проверить (гуще – если много), зелёный – тревожного нет */
+.ck-res.tone-ok, .ck-result .ck-verdict.tone-ok { background: color-mix(in srgb, var(--green-tx) 13%, var(--card)); }
+.ck-res.tone-some, .ck-result .ck-verdict.tone-some { background: color-mix(in srgb, var(--orange-tx) 11%, var(--card)); }
+.ck-res.tone-many, .ck-result .ck-verdict.tone-many { background: color-mix(in srgb, var(--orange-tx) 22%, var(--card)); }
+.ck-result .ck-verdict.tone-ok, .ck-result .ck-verdict.tone-some, .ck-result .ck-verdict.tone-many {
+  padding: 12px 16px; border-radius: 16px;
+}
+.ck-res .ck-head { display: flex; align-items: baseline; gap: 8px; margin: 0 0 6px; font-size: 1.1rem; font-weight: 700; }
+.ck-res .ck-head i { font-style: normal; }
+.ck-res.tone-ok .ck-head i { color: var(--green-tx); }
+.ck-res.tone-some .ck-head i, .ck-res.tone-many .ck-head i { color: var(--orange-tx); }
+/* страница Red flags: флажки красные, а не оранжевые (Дан 21:47: «если вкладка называется
+   red flags, флаги должны быть красными»). На этой странице оранжевый используется только для
+   ⚑ и всего, что с ним связано, – поэтому он просто заменён красным; на карточках ⚑ «проверьте
+   это» (модели разошлись) остаётся оранжевым */
+body[data-page="guide"] { --orange-tx: var(--red-tx); }
 .checklist .q { scroll-margin-top: 84px; }
 .ck-sum .n-flag, .ck-res .n-flag { color: var(--orange-tx); }
 .ck-sum .n-ok, .ck-res .n-ok { color: var(--green-tx); }

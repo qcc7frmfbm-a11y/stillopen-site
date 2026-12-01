@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=e5db9644f0">
+<link rel="stylesheet" href="style.css?v=8d14787ceb">
 <link rel="canonical" href="https://stillopen.org/guide">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -510,12 +510,16 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       ? "You haven’t marked any question yet: go through the questions above, each takes a minute."
       : flag === 0
       ? "Nothing you marked is a warning sign. No checklist is a guarantee, though: if something still feels off, ask your supervisor or your library."
-      : flag <= 2
-      ? "A few points are worth a closer look. One sign alone decides nothing, and many genuine events have one, so check these points before you submit or pay."
+      : flag === 1
+      ? "One point is worth a closer look. One sign alone decides nothing, and many genuine events have one, so check it before you submit or pay."
+      : flag === 2
+      ? "Two points are worth a closer look. On their own they decide nothing, and many genuine events have one or two, so check them before you submit or pay."
       : "Several points are worth a closer look. Before you submit or pay anything, ask your supervisor or your university library about this event.";
     if (answered && none) verdict += " " + (none === 1 ? "One question is" : none + " questions are") +
       " still open: answering " + (none === 1 ? "it" : "them") + " makes the picture clearer.";
-    resEl.querySelector(".ck-verdict").textContent = verdict;
+    var vEl = resEl.querySelector(".ck-verdict");
+    vEl.textContent = verdict;
+    vEl.className = "ck-verdict" + (answered === 0 ? "" : flag >= 3 ? " tone-many" : flag ? " tone-some" : " tone-ok");
     var fl = resEl.querySelector(".ck-flagged");
     fl.replaceChildren();
     fl.hidden = !flag;
@@ -698,7 +702,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
   // признаки Worker и то, что Still Open знает о сайте (extra): flag и ok ставят ответ,
   // info – только строка «To check yourself»
-  function showSignals(res, extra) {
+  function showSignals(res, extra, care) {
     var byQ = {};
     (res.signals || []).concat(extra || []).forEach(function (s) { (byQ[s.q] = byQ[s.q] || []).push(s); });
     var nFlag = 0, nOk = 0, nInfo = 0;
@@ -735,7 +739,22 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     update();
     var rest = qs.length - nFlag - nOk - nInfo;
     var r = document.createElement("div");
-    r.className = "ck-res";
+    // цвет итога: много «стоит присмотреться» – оранжевый гуще, 1–2 – бледнее, ни одного при
+    // хороших знаках – зелёный (но не для доменов «проверить особенно внимательно»)
+    var tone = nFlag >= 3 ? "tone-many" : nFlag ? "tone-some" : nOk && !care ? "tone-ok" : "";
+    r.className = "ck-res" + (tone ? " " + tone : "");
+    if (tone) {
+      var headEl = document.createElement("p");
+      headEl.className = "ck-head";
+      var ic = document.createElement("i");
+      ic.setAttribute("aria-hidden", "true");
+      ic.textContent = nFlag ? "⚑" : "✓";
+      headEl.appendChild(ic);
+      headEl.appendChild(document.createTextNode(nFlag
+        ? plural(nFlag, "point", "points") + " worth a closer look"
+        : "No warning signs found on the page"));
+      r.appendChild(headEl);
+    }
     var hd = document.createElement("p");
     hd.className = "ck-page";
     var hb = document.createElement("b");
@@ -834,7 +853,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         say((REASONS[res.reason] || (/^http_404$/.test(res.reason || "") ? "The page was not found." :
              "The site answered with an error.")) + " You can still answer the questions below yourself.");
       } else {
-        showSignals(res, extra);
+        showSignals(res, extra, care);
       }
     });
   });
