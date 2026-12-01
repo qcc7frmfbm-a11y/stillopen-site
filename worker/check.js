@@ -299,6 +299,72 @@ function findEmails(src, out) {
   }
 }
 
+// ---------- одна серия чаще раза в год; много разных пронумерованных конференций ----------
+// «7th International Conference on Neonatology – Sep 24, 2026», «8th … – Feb 25, 2027»: две встречи
+// одной серии за пять месяцев. Смена города – не признак (IPSA каждый конгресс проводит в новом
+// городе), признак – частота: у ассоциаций встреча раз в год или реже.
+const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+const MON_RE = "(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[.]?";
+const DATE_RE = new RegExp("\\b" + MON_RE + "\\s+(\\d{1,2})(?:\\s*[-–]\\s*\\d{1,2})?,?\\s+(20\\d\\d)\\b|\\b(\\d{1,2})(?:\\s*[-–]\\s*\\d{1,2})?\\s+" + MON_RE + ",?\\s+(20\\d\\d)\\b", "gi");
+const NUMBERED = /\b(\d{1,3})\s?(st|nd|rd|th)\s+((?:[A-Z][A-Za-z&'’\-]*\s+){0,6}(?:Conference|Congress|Summit|Symposium|Meeting|Workshop|Forum|Colloquium)(?:\s+(?:on|of|for)\s+[A-Za-z&'’,\- ]{3,90})?)/g;
+const SERIES_STOP = /\b(international|world|global|annual|euro|european|asia|pacific|middle|east|africa|america|american|the|joint|biennial)\b/g;
+const BOUNDARY = new Set(["took", "upcoming", "when", "where", "register", "submit", "add", "share", "opens",
+  "call", "abstract", "abstracts", "registration", "venue", "date", "dates", "location", "read", "more", "view",
+  "details", "deadline", "program", "programme", "speakers", "home", "conference", "congress"]);
+// название без хвоста страницы («Took place», «When»…) и ключ серии (тема без «International», лет, номера)
+function seriesName(raw) {
+  const tt = raw.replace(/\s+/g, " ").trim();
+  const on = tt.match(/^(.*?\b(?:Conference|Congress|Summit|Symposium|Meeting|Workshop|Forum|Colloquium))\s+(on|of|for)\s+(.+)$/);
+  if (!on) return { name: tt, key: tt.toLowerCase().replace(/\b20\d\d\b/g, "").replace(SERIES_STOP, "").replace(/[^a-z& ]/g, " ").replace(/\s+/g, " ").trim() };
+  const keep = [];
+  for (const w of on[3].split(" ")) {
+    if (BOUNDARY.has(w.replace(/[^A-Za-z]/g, "").toLowerCase())) break;
+    if (/^[A-Z&]/.test(w) || /^(and|of|in|for|the|&|on)$/.test(w)) keep.push(w); else break;
+  }
+  while (keep.length && /^(and|of|in|for|the|&|on)$/.test(keep[keep.length - 1])) keep.pop();
+  const topic = keep.join(" ").replace(/,$/, "");
+  const key = topic.toLowerCase().replace(/\b20\d\d\b/g, "").replace(SERIES_STOP, "").replace(/[^a-z& ]/g, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 6).join(" ");
+  return { name: on[1] + " " + on[2] + " " + topic, key };
+}
+function dateNear(text, a, b) {   // ближайшая дата: до 40 знаков после названия или до 25 перед ним
+  const off = Math.max(0, a - 25), win = text.slice(off, Math.min(text.length, b + 40));
+  let best = null, m;
+  DATE_RE.lastIndex = 0;
+  while ((m = DATE_RE.exec(win))) {
+    const mon = MON[(m[1] || m[5]).slice(0, 3).toLowerCase()], day = +(m[2] || m[4]), yr = +(m[3] || m[6]);
+    const pos = off + m.index, dist = pos >= b ? pos - b : Math.abs(a - (pos + m[0].length));
+    if (!best || dist < best.dist) best = { t: Date.UTC(yr, mon, day), dist, s: m[0].replace(/\s+/g, " ") };
+  }
+  return best;
+}
+export function numberedSeries(text) {
+  const eds = new Map();
+  let m;
+  NUMBERED.lastIndex = 0;
+  while ((m = NUMBERED.exec(text)) && eds.size < 60) {
+    const n = +m[1];
+    if (n < 1 || n > 150) continue;
+    const { name, key } = seriesName(m[3]);
+    if (key.length < 4) continue;
+    const arr = eds.get(key) || [];
+    eds.set(key, arr);
+    if (arr.some(e => e.n === n)) continue;
+    const d = dateNear(text, m.index, m.index + m[0].length);
+    arr.push({ n, ord: m[1] + m[2], name, t: d ? d.t : null, date: d ? d.s : "" });
+  }
+  return eds;
+}
+export function tooOften(eds) {
+  for (const [, arr0] of eds) {
+    const arr = arr0.filter(e => e.t !== null).sort((x, y) => x.n - y.n);
+    for (let i = 0; i < arr.length; i++) for (let j = i + 1; j < arr.length; j++) {
+      const a = arr[i], b = arr[j], days = (b.t - a.t) / 864e5;
+      if (days > 0 && days / (b.n - a.n) < 300) return { a, b, days: Math.round(days) };   // чаще раза в 10 месяцев
+    }
+  }
+  return null;
+}
+
 export function analyse(html, pageUrl, opts = {}) {
   const tm = /<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(html);
   const title = tm ? decodeEntities(tm[1]).replace(/\s+/g, " ").trim() : "";
@@ -335,10 +401,23 @@ export function analyse(html, pageUrl, opts = {}) {
   let m;
   while ((m = reConf.exec(text)) && confs.size < 50)
     confs.add(m[1].trim().split(/\s+/).slice(0, 4).join(" ").toLowerCase());
+  const eds = numberedSeries(text);
   if (confs.size >= 5)
     add(10, "flag", "The page lists many different conferences", null,
         confs.size + " different “International Conference on …” titles, e.g. " +
         [...confs].slice(0, 3).map(s => "“" + s + "”").join(", ") + ".");
+  else if (eds.size >= 5)
+    add(10, "flag", "The page lists many different conferences", null,
+        eds.size + " different numbered conferences, e.g. " +
+        [...eds.values()].slice(0, 3).map(a => "“" + a[0].name + "”").join(", ") + ".");
+  // 10. одна и та же конференция чаще раза в год
+  const often = tooOften(eds);
+  if (often) {
+    const months = Math.max(1, Math.round(often.days / 30.4));
+    add(10, "flag", "Holds the same conference more than once a year", null,
+        often.a.ord + " “" + often.a.name + "” on " + often.a.date + ", " + often.b.ord + " on " + often.b.date +
+        (often.b.n - often.a.n === 1 ? " – " + months + (months === 1 ? " month" : " months") + " apart." : "."));
+  }
 
   const host = (() => { try { return new URL(pageUrl).hostname.replace(/^www\./, ""); } catch (e) { return ""; } })();
   // 1. страница на сайте университета или института
