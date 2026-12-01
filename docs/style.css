@@ -1063,6 +1063,12 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 .ck-flagged a { color: var(--accent); text-decoration: none; }
 .ck-flagged a:hover { text-decoration: underline; }
 .ck-capnote { margin: 12px 0 0; font-weight: 600; }
+/* как проверка работает на деле (проверка 01.12) */
+.ck-eval { margin: 16px 0 0; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+.ck-eval p { margin: 0 0 6px; }
+.ck-eval summary { cursor: pointer; color: var(--accent); width: max-content; max-width: 100%; }
+.ck-eval ul { margin: 6px 0 0; padding-left: 1.2rem; }
+.ck-eval li { margin: 0 0 6px; }
 /* цвет итога: оранжевый – есть что проверить (гуще – если много), зелёный – тревожного нет */
 .ck-res.tone-ok, .ck-result .ck-verdict.tone-ok { background: color-mix(in srgb, var(--green-tx) 13%, var(--card)); }
 .ck-res.tone-some, .ck-result .ck-verdict.tone-some { background: color-mix(in srgb, var(--orange-tx) 11%, var(--card)); }
