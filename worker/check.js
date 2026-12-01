@@ -14,6 +14,10 @@
 //   – до 5 переадресаций, каждая проверяется; 8 секунд на всё; не больше 300 КБ страницы.
 //
 // Формулировки – только «что найдено на странице», без оценки события: решение за читателем.
+//
+// Признак: {q, kind, note, quote, detail}. kind: flag – «стоит присмотреться», ok – «обычно
+// хороший знак», info (с 01.12, только если страница прислала v: 2) – не ответ, а что проверить
+// самому («назван комитет – найдите двух-трёх участников»).
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const MAX_BYTES = 300 * 1024;   // разбор 300 КБ – около 6 мс процессора (лимит Free – 10 мс)
@@ -68,7 +72,7 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   }
   if (!page.readable) return json({ ok: true, readable: false, reason: page.reason, url: page.url });
 
-  const result = analyse(page.html, page.url);
+  const result = analyse(page.html, page.url, { info: Number(body && body.v) >= 2 });
   return json({ ok: true, readable: result.readable, reason: result.reason || null, url: page.url,
                 host: new URL(page.url).hostname, title: result.title, signals: result.signals });
 }
@@ -179,6 +183,8 @@ function decodeEntities(s) {
   });
 }
 
+// пробелы: заменяются только серии и «странные» пробелы, одиночные – нет (замена каждого
+// пробела на пробел занимала треть времени разбора)
 export function htmlToText(html) {
   let s = html
     .replace(/<!--[\s\S]*?-->/g, " ")
@@ -186,7 +192,7 @@ export function htmlToText(html) {
     .replace(/<br\s*\/?>|<\/(?:p|div|li|h[1-6]|tr|section|article|td|th|dd|dt|header|footer|ul|ol|table)\s*>/gi, "\n")
     .replace(/<[^>]*>/g, " ");
   s = decodeEntities(s);
-  return s.replace(/[ \t\f\v\r ]+/g, " ").replace(/ *\n[ \n]*/g, "\n").trim();
+  return s.replace(/[ \t\f\v\r ]{2,}|[\t\f\v\r ]/g, " ").replace(/ +\n[ \n]*|\n[ \n]+/g, "\n").trim();
 }
 
 // короткая цитата вокруг найденного места: от начала фразы до её конца, не длиннее 170 знаков
@@ -196,8 +202,12 @@ function quoteAt(text, index, length) {
   while (a > 0 && index - a < 90 && !/[.!?\n]/.test(text[a - 1])) a--;
   while (b < text.length && b - index < 120 && !/[.!?\n]/.test(text[b])) b++;
   if (b < text.length && /[.!?]/.test(text[b])) b++;
+  // не начинать и не обрывать цитату посреди слова
+  if (a > 0 && !/[.!?\n]/.test(text[a - 1])) { const sp = text.indexOf(" ", a); if (sp !== -1 && sp < index) a = sp + 1; }
+  if (b < text.length && !/[.!?\n]/.test(text[b - 1])) { const sp = text.lastIndexOf(" ", b); if (sp > index + length) b = sp; }
   let q = text.slice(a, b).replace(/\s+/g, " ").trim();
   if (q.length > lim) q = q.slice(0, lim - 1).trimEnd() + "…";
+  else if (b < text.length && !/[.!?\n]/.test(text[b - 1]) && text[b] !== "\n") q += "…";
   if (a > 0 && !/[.!?\n]/.test(text[a - 1])) q = "…" + q;
   return q;
 }
@@ -220,17 +230,36 @@ const RULES = [
   // 8. деньги
   { q: 8, kind: "flag", note: "Asks to pay within hours or a few days",
     re: /\bpay(?:ment)?\b[^.\n]{0,50}?\bwithin\s+(?:24|48|72|one|two|three|1|2|3)\s*-?\s*(?:hours?|hrs?|days?)\b/i },
+  // «Register now to secure your place» пишут и настоящие конференции – не признак
   { q: 8, kind: "flag", note: "Pushes you to register quickly",
-    re: /\b(?:limited|few)\s+(?:seats|slots|places|spots)\s+(?:left|remaining|available)\b|\bonly\s+\d+\s+(?:seats|slots|places|spots)\s+(?:left|remaining)\b|\b(?:register|pay)\s+(?:now|today|immediately)\s+to\s+(?:secure|guarantee|confirm)\b/i },
+    re: /\b(?:limited|few)\s+(?:seats|slots|places|spots)\s+(?:left|remaining|available)\b|\bonly\s+\d+\s+(?:seats|slots|places|spots)\s+(?:left|remaining)\b|\b(?:register|pay)\s+(?:now|today|immediately)\s+to\s+(?:guarantee|confirm)\s+(?:your\s+)?(?:acceptance|publication|presentation)\b/i },
   { q: 8, kind: "ok", note: "States fees, with different rates for students or members",
     re: /\b(?:students?|phd|doctoral|early[- ]career|members?|non[- ]members?)\b[^.\n]{0,60}?(?:€|£|\$|\beur\b|\beuros?\b|\busd\b|\bgbp\b|\bchf\b)\s?\d|(?:€|£|\$)\s?\d[\d.,]*[^.\n]{0,50}?\b(?:students?|members?)\b/i },
+  { q: 8, kind: "ok", note: "States the fee up front",
+    re: /\b(?:registration|conference|participation|attendance|workshop|congress|delegate)\s+fees?\b[^.\n]{0,80}?(?:€|£|\$|\beur\b|\beuros?\b|\busd\b|\bgbp\b|\bchf\b|\bsek\b|\bnok\b|\bdkk\b|\bpln\b|\bczk\b)\s?\d|(?:€|£|\$)\s?\d[\d.,]*[^.\n]{0,40}?\bregistration\b/i },
+  { q: 8, kind: "ok", note: "Says there is no fee",
+    re: /\bno\s+(?:registration\s+|conference\s+|participation\s+|attendance\s+)?fees?\b|\b(?:registration|participation|attendance)\s+is\s+free\b|\bfree\s+of\s+charge\b|\bfree\s+(?:to\s+attend|registration|admission)\b/i },
   // 9. публикация
   { q: 9, kind: "flag", note: "Guarantees publication",
     re: /\b(?:guaranteed|assured)\s+publication\b|\bpublication\s+(?:is\s+)?(?:guaranteed|assured)\b|\bpublication\s+guarantee\b/i },
   { q: 9, kind: "flag", note: "Promises indexing (worth confirming in Scopus or Web of Science yourself)",
     re: /\b(?:scopus|web\s+of\s+science|\bwos\b|\bisi\b|thomson\s+reuters|ei\s+compendex|google\s+scholar)\b[^.\n]{0,40}?\bindex(?:ed|ing)?\b|\bindex(?:ed|ing)\s+(?:in|by|on)\s+(?:scopus|web\s+of\s+science|wos|isi|ei\s+compendex|google\s+scholar)\b/i },
+  // число «Impact Factor 1.2» у журнала – обычные сведения о журнале, а не обещание
   { q: 9, kind: "flag", note: "Talks up impact factors",
-    re: /\bhigh(?:ly)?[- ]impact(?:[- ]factor)?\s+journals?\b|\bimpact\s+factor\s+(?:of\s+)?\d/i },
+    re: /\bhigh(?:ly)?[- ]impact(?:[- ]factor)?\s+journals?\b|\bjournals?\s+with\s+(?:a\s+)?(?:high\s+|good\s+)?impact\s+factors?\b/i },
+  // 7. кто решает
+  { q: 7, kind: "ok", note: "Says who selects the submissions",
+    re: /\b(?:abstracts?|proposals?|papers?|submissions?|panels?|applications?)\s+(?:will\s+be\s+|are\s+|is\s+)?(?:peer[- ])?(?:reviewed|selected|evaluated|assessed|refereed|chosen)\s+by\s+(?:the\s+|a\s+|an\s+)?[^.\n]{0,60}?\b(?:committee|board|convenors?|conveners?|organi[sz]ers|chairs?|editors?|jury|reviewers|referees)\b|\b(?:programme|program|scientific|selection|review|organi[sz]ing)\s+committee\s+will\s+(?:review|select|evaluate|assess|decide)\b/i },
+  // 10. где
+  { q: 10, kind: "ok", note: "Names the venue",
+    re: /\b(?:[Vv]enue|[Ll]ocation|[Hh]eld\s+at|[Tt]akes?\s+place\s+(?:at|in)|[Hh]osted\s+(?:at|by))\b[^.\n]{0,80}?\b(?:Universit\S*|Institut\S*|College|Faculty|School|Campus|Centre|Center|Museum|Library|Academy|Hall)\b/ },
+  // подсказки: что проверить самому (на вопрос не отвечают)
+  { q: 1, kind: "info", note: "Names the organiser: check that their own website lists the event",
+    re: /\b(?:[Oo]rgani[sz]ed|[Cc]o-organi[sz]ed|[Hh]osted|[Cc]onvened)\s+(?:jointly\s+)?by\s+(?:the\s+)?[A-Z]/ },
+  { q: 3, kind: "info", note: "Lists a committee: look two or three members up and see whether they mention the event",
+    re: /\b(?:programme|program|scientific|organi[sz]ing|steering|advisory|academic|review|selection)\s+committee\b/i },
+  { q: 4, kind: "info", note: "Mentions earlier meetings: check that their programmes are online",
+    re: /\b(?:[2-9]|[1-9]\d{1,2})(?:st|nd|rd|th)\s+(?:annual\s+|biennial\s+|international\s+|world\s+|general\s+)*(?:congress|conference|meeting|workshop|symposium|convention|colloquium|summer\s+school)\b|\b(?:previous|past|earlier)\s+(?:conferences|congresses|meetings|editions|workshops|symposia)\b/i },
   { q: 9, kind: "ok", note: "Names a publisher you can look up",
     re: /\b(?:Springer(?:\s+Nature)?|Routledge|Palgrave(?:\s+Macmillan)?|Cambridge\s+University\s+Press|Oxford\s+University\s+Press|Taylor\s*(?:&|and)\s*Francis|Wiley|Elsevier|De\s+Gruyter|Brill|Edward\s+Elgar|SAGE\s+Publications|Bloomsbury|(?:[A-Z][a-z]+\s+){1,3}University\s+Press|University\s+of\s+[A-Z][a-z]+\s+Press)\b/ },
 ];
@@ -238,11 +267,11 @@ const RULES = [
 const FIELDS = [
   ["medicine", /\b(?:medicine|medical|clinical|nursing|pharmac[a-z]*|dentistry|health\s+sciences?)\b/i],
   ["engineering", /\b(?:engineering|mechanical|electrical|civil\s+engineering)\b/i],
-  ["computing", /\b(?:computer\s+science|computing|artificial\s+intelligence|information\s+technology|software)\b/i],
-  ["business", /\b(?:business|management|marketing|finance|accounting)\b/i],
-  ["education", /\b(?:education|pedagogy)\b/i],
+  ["computing", /\b(?:computer\s+science|computing|artificial\s+intelligence|information\s+technology|software\s+engineering)\b/i],
+  ["business", /\b(?:business\s+(?:administration|studies|management)|management\s+science|marketing|finance|accounting)\b/i],
+  ["education", /\b(?:educational\s+(?:sciences?|research|studies)|education\s+(?:sciences?|research|studies)|pedagogy)\b/i],
   ["social sciences", /\b(?:social\s+sciences?|sociology|psychology|political\s+science)\b/i],
-  ["humanities", /\b(?:humanities|philosophy|literature|linguistics|history)\b/i],
+  ["humanities", /\b(?:humanities|philosophy|literature|linguistics)\b/i],
   ["natural sciences", /\b(?:physics|chemistry|biology|mathematics|geology)\b/i],
   ["agriculture and environment", /\b(?:agricultur[a-z]*|environmental\s+science|ecology|forestry)\b/i],
   ["law", /\b(?:law|legal\s+studies)\b/i],
@@ -270,17 +299,20 @@ function findEmails(src, out) {
   }
 }
 
-export function analyse(html, pageUrl) {
+export function analyse(html, pageUrl, opts = {}) {
   const tm = /<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(html);
   const title = tm ? decodeEntities(tm[1]).replace(/\s+/g, " ").trim() : "";
-  const text = htmlToText(html).slice(0, 100000);   // 100 тыс. знаков текста – до ~6 мс на разбор
+  const text = htmlToText(html).slice(0, 60000);   // 60 тыс. знаков текста (страница призыва – обычно до 30 тыс.): разбор до ~6 мс
   if (text.length < 300) {
     return { readable: false, reason: /<script\b/i.test(html) ? "script_only" : "little_text", title, signals: [] };
   }
   const signals = [];
   // quote – слова со страницы (показываются в кавычках), detail – наше пояснение (без кавычек)
-  const add = (q, kind, note, hit, detail) =>
-    signals.push({ q, kind, note, quote: hit ? quoteAt(text, hit.index, hit.length) : "", detail: detail || "" });
+  const add = (q, kind, note, hit, detail) => {
+    let quote = hit ? quoteAt(text, hit.index, hit.length) : "";
+    if (quote && quote.replace(/…/g, "").trim().length <= hit.length + 12) quote = "";  // одно название, без фразы
+    signals.push({ q, kind, note, quote, detail: detail || "" });
+  };
 
   for (const r of RULES) {
     if (signals.some(s => s.q === r.q && s.note === r.note)) continue;
@@ -292,6 +324,9 @@ export function analyse(html, pageUrl) {
   const fields = FIELDS.filter(([, re]) => re.test(text)).map(([name]) => name);
   if (fields.length >= 7)
     add(5, "flag", "Topics run across many unrelated fields", null,
+        "fields mentioned on the page: " + fields.join(", ") + ".");
+  else if (fields.length && fields.length <= 2)
+    add(5, "ok", fields.length === 1 ? "Stays within one field" : "Stays within one or two fields", null,
         "fields mentioned on the page: " + fields.join(", ") + ".");
 
   // 10. одна страница – много разных «международных конференций»
@@ -305,6 +340,10 @@ export function analyse(html, pageUrl) {
         confs.size + " different “International Conference on …” titles, e.g. " +
         [...confs].slice(0, 3).map(s => "“" + s + "”").join(", ") + ".");
 
+  const host = (() => { try { return new URL(pageUrl).hostname.replace(/^www\./, ""); } catch (e) { return ""; } })();
+  // 1. страница на сайте университета или института
+  if (ACADEMIC.test(host)) add(1, "ok", "The page is on a university or research institute website", null, host);
+
   // 2. можно ли написать человеку
   // адреса ищем от каждого «@» (регулярное выражение по всей странице слишком медленное для
   // лимита Cloudflare в 10 мс): в тексте и в ссылках mailto:
@@ -312,7 +351,6 @@ export function analyse(html, pageUrl) {
   findEmails(text, emails);
   let k = html.indexOf("mailto:");
   while (k !== -1 && emails.size < 30) { findEmails(html.slice(k + 7, k + 7 + 200), emails); k = html.indexOf("mailto:", k + 7); }
-  const host = (() => { try { return new URL(pageUrl).hostname.replace(/^www\./, ""); } catch (e) { return ""; } })();
   const list = [...emails].filter(e => !/\.(?:png|jpe?g|gif|svg|webp)$/.test(e));
   const named = list.find(e => {
     const [local, domain] = e.split("@");
@@ -322,7 +360,9 @@ export function analyse(html, pageUrl) {
     if (ACADEMIC.test(domain)) return true;
     return !GENERIC_LOCAL.test(local) && /[a-z]{2,}[._-][a-z]{2,}/.test(local);
   });
-  const hasForm = /<form\b/i.test(html) || /docs\.google\.com\/forms|forms\.gle|forms\.office\.com|forms\.cloud\.microsoft|jotform|typeform/i.test(html);
+  // форма для сообщения: поле текста и форма «contact»/«message» (Contact Form 7 – wpcf7);
+  // ссылка на Google Forms – обычно форма заявки, поиск по сайту и комментарии – не способ связи
+  const hasForm = /<textarea\b/i.test(html) && /<form\b[^>]*(?:contact|enquir|inquir|wpcf7|message)[^>]*>/i.test(html);
   if (named) add(2, "ok", "Gives a contact email address", null, named);
   else if (!list.length && hasForm) add(2, "flag", "No email address on the page – only a web form", null, "");
 
@@ -335,8 +375,9 @@ export function analyse(html, pageUrl) {
   }
   const out = [];
   for (const [q, arr] of byQ) {
-    const flags = arr.filter(s => s.kind === "flag");
-    out.push(...(flags.length ? flags.slice(0, 2) : arr.slice(0, 1)));
+    const flags = arr.filter(s => s.kind === "flag"), oks = arr.filter(s => s.kind === "ok");
+    out.push(...(flags.length ? flags.slice(0, 2) : oks.slice(0, 1)));
+    if (opts.info) out.push(...arr.filter(s => s.kind === "info").slice(0, 1));
   }
   out.sort((a, b) => a.q - b.q);
   return { readable: true, title, signals: out };
