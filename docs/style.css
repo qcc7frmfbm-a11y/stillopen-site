@@ -145,6 +145,13 @@ header .theme-toggle { position: absolute; top: 0; right: 0; display: none; }
   header h1, header .site-name, header .subtitle { padding-right: 56px; }
 }
 @media (max-width: 360px) { .tabs a { padding: 6px 4px; font-size: .76rem; } }
+/* «+» (предложить призыв, suggest.html) – слева от кнопки темы */
+.glassbar .add-call { margin-left: auto; }
+header .add-call { right: 52px; }
+/* стекло (Liquid Glass) ставит кнопкам position: relative, и в шапке телефона кнопка темы
+   уезжала из правого угла влево над названием; здесь селектор сильнее */
+header .theme-toggle.glass { position: absolute; }
+@media (max-width: 480px) { header h1, header .site-name, header .subtitle { padding-right: 108px; } }
 .tabs.fade-r { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
                mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
 .tabs.fade-l { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 28px), transparent);
