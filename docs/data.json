@@ -1,6 +1,6 @@
 {
   "version": "0.24.0",
-  "generated_at": "2026-12-01T03:04:53+00:00",
+  "generated_at": "2026-12-01T03:16:46+00:00",
   "crawled_at": "2026-12-01T01:17:53+00:00",
   "today": "2026-12-01",
   "sources_info": [
@@ -348,12 +348,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 34
+      "n": 33
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 54
+      "n": 55
     }
   ],
   "feeds": [
@@ -392,6 +392,7 @@
       "location": "Tucson",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines"
@@ -438,6 +439,7 @@
       "location": "Edinburg",
       "format": "Hybrid",
       "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=preview",
+      "site_is_form": true,
       "confidence": 0.967,
       "field_flags": [
         "disciplines"
@@ -485,6 +487,7 @@
       "location": "Bristol",
       "format": "In person",
       "official_url": "https://epistemicinjusticeinhealthcare.org/",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -534,6 +537,7 @@
       "location": "Newton",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "title",
@@ -581,6 +585,7 @@
       "location": "New York",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -629,6 +634,7 @@
       "location": "Toronto",
       "format": "In person",
       "official_url": "https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines"
@@ -676,6 +682,7 @@
       "location": "Bucharest",
       "format": "In person",
       "official_url": "https://www.existentialfreedom.eu/",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "title",
@@ -724,6 +731,7 @@
       "location": "Amsterdam",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "organizer",
@@ -776,6 +784,7 @@
       "location": "Toronto",
       "format": "Hybrid",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -826,6 +835,7 @@
       "location": "New York",
       "format": "In person",
       "official_url": "https://sites.google.com/view/gscope-2027/home?authuser=5",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "organizer",
@@ -875,6 +885,7 @@
       "location": "Albuquerque",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.9,
       "field_flags": [
         "disciplines",
@@ -924,6 +935,7 @@
       "location": "Notre Dame",
       "format": "In person",
       "official_url": "http://ethics.nd.edu/ends",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -972,6 +984,7 @@
       "location": "Zagreb",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -1021,6 +1034,7 @@
       "location": "Sheffield",
       "format": "In person",
       "official_url": "https://www.bset.org.uk/",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1069,6 +1083,7 @@
       "location": "Bristol",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1118,6 +1133,7 @@
       "location": "New York",
       "format": "In person",
       "official_url": "https://nycearlymodern.weebly.com",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -1168,6 +1184,7 @@
       "location": "University of Geneva",
       "format": "In person",
       "official_url": "https://www.societasethica.info/2027-call-for-papers",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "location",
@@ -1219,6 +1236,7 @@
       "location": "Durham",
       "format": "In person",
       "official_url": "https://duke.qualtrics.com/jfe/form/SV_6LsgRFULsOnPVvE",
+      "site_is_form": true,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1267,6 +1285,7 @@
       "location": "Claremont",
       "format": "In person",
       "official_url": "https://possrt.wordpress.com",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1317,6 +1336,7 @@
       "location": "College Station",
       "format": "In person",
       "official_url": "https://healthcare-access.tamu.edu/events/architecture-of-healthcare-access-2027.html",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "disciplines"
@@ -1364,6 +1384,7 @@
       "location": "Paderborn",
       "format": "In person",
       "official_url": "https://www.thearendtcircle.com/",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -1412,6 +1433,7 @@
       "location": "London",
       "format": "In person",
       "official_url": "https://www.acpcpa.ca/cpages/current",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1463,6 +1485,7 @@
       "location": "Trieste",
       "format": "In person",
       "official_url": "https://ecpr.eu/Events/Event/WorkshopDetails/18128",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "organizer",
@@ -1513,6 +1536,7 @@
       "location": "Online",
       "format": "Online",
       "official_url": "https://labrc.co.uk/2026/11/19/love-actually/",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "location",
@@ -1563,6 +1587,7 @@
       "location": "Nagoya-shi",
       "format": "Hybrid",
       "official_url": "https://x.gd/ryKdH",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "organizer",
@@ -1613,6 +1638,7 @@
       "location": "Honolulu",
       "format": "In person",
       "official_url": "https://forms.gle/oSdapwaq24ytDB6bA",
+      "site_is_form": true,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -1663,6 +1689,7 @@
       "location": "Bonn",
       "format": "In person",
       "official_url": "https://www.research-hub-neuroethics.net/en/news-en-eintrag/zukunftswerkstatt-2027-call-for-abstracts",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "organizer",
@@ -1712,6 +1739,7 @@
       "location": "Lethbridge",
       "format": "In person",
       "official_url": "https://forms.gle/jXPRqdNE2dzSQnEW7",
+      "site_is_form": true,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -1762,6 +1790,7 @@
       "location": "Austin",
       "format": "In person",
       "official_url": "https://utexas.app.box.com/f/229fa0af9eb247608f2c59f53e981563",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines"
@@ -1807,6 +1836,7 @@
       "location": "Barcelona",
       "format": "In person",
       "official_url": "https://www.upf.edu/web/philwork/graduateworkshop",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1855,6 +1885,7 @@
       "location": "Villanova",
       "format": "In person",
       "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSeidmtpyLCfSrzgu4xv6WUZhsT7qX1iUgJnmFo_qKaOEloV_A/viewform?usp=dialog",
+      "site_is_form": true,
       "confidence": 0.95,
       "field_flags": [
         "disciplines"
@@ -1902,6 +1933,7 @@
       "location": "Vancouver",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -1950,6 +1982,7 @@
       "location": "New York",
       "format": "In person",
       "official_url": "https://forms.gle/iuVc697bzhqCSmQj8",
+      "site_is_form": true,
       "confidence": 1.0,
       "field_flags": [
         "disciplines"
@@ -1997,6 +2030,7 @@
       "location": "Leiden",
       "format": "In person",
       "official_url": "https://docs.google.com/forms/d/e/1FAIpQLScFiUY-pnrf4FZACZMc7X4TouXJwynT3XtQqKHqXvmadC6X5w/viewform?usp=dialog",
+      "site_is_form": true,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -2048,6 +2082,7 @@
       "location": "Durham",
       "format": "In person",
       "official_url": "https://davidfaraci.com/tomato2",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -2096,6 +2131,7 @@
       "location": "Ithaca",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -2143,6 +2179,7 @@
       "location": "Fort Collins",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -2191,6 +2228,7 @@
       "location": "Ann Arbor",
       "format": "In person",
       "official_url": "https://forms.gle/KYdzasuE8UhJNEsr6",
+      "site_is_form": true,
       "confidence": 0.967,
       "field_flags": [
         "disciplines",
@@ -2241,6 +2279,7 @@
       "location": "Manhattan",
       "format": "In person",
       "official_url": "https://salogan.github.io/nasslli2027/",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -2288,6 +2327,7 @@
       "location": "Lexington",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -2337,6 +2377,7 @@
       "location": "Florence",
       "format": "In person",
       "official_url": "https://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/dstm-2027-conference",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -2387,6 +2428,7 @@
       "location": "Boston",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -2435,6 +2477,7 @@
       "location": "Salt Lake City",
       "format": "In person",
       "official_url": "https://wccfl45.github.io/index.html",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "disciplines",
@@ -2485,6 +2528,7 @@
       "location": "New York",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer",
@@ -2536,6 +2580,7 @@
       "location": "Bochum",
       "format": "In person",
       "official_url": "https://icr.uni.lu/workshop.html",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -2585,6 +2630,7 @@
       "location": "Montréal",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [],
       "first_seen": "2026-11-30",
@@ -2630,6 +2676,7 @@
       "location": "Seattle",
       "format": "Hybrid",
       "official_url": "https://depts.washington.edu/nwallt/conference/",
+      "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "organizer",
@@ -2680,6 +2727,7 @@
       "location": "Berlin",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "disciplines",
@@ -2727,6 +2775,7 @@
       "location": "Hong Kong",
       "format": "In person",
       "official_url": "https://www.shanyafeng.com/obj27",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "disciplines",
@@ -2778,6 +2827,7 @@
       "location": "Berlin",
       "format": "In person",
       "official_url": "https://ushmmfellowships.smapply.io/prog/last_seen_visual_histories_of_deportation_across_europe/",
+      "site_is_form": true,
       "confidence": 1.0,
       "field_flags": [
         "disciplines"
@@ -2826,6 +2876,7 @@
       "location": "Lisbon",
       "format": "Hybrid",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "title",
@@ -2878,6 +2929,7 @@
       "location": null,
       "format": "Online",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "organizer",
@@ -2929,6 +2981,7 @@
       "location": "Edinburgh",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines"
@@ -2976,6 +3029,7 @@
       "location": "Rennes",
       "format": "In person",
       "official_url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "disciplines",
@@ -3025,6 +3079,7 @@
       "location": "Halle (Saale)",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -3074,6 +3129,7 @@
       "location": "Berlin",
       "format": "In person",
       "official_url": "https://cmb.hu-berlin.de/meldungen/vive-la-crise-autonomy-and-heterodoxy-in-and-of-the-social-sciences/",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -3120,6 +3176,7 @@
       "location": "Lublin",
       "format": "In person",
       "official_url": "https://www.ipsa.org/na/event/international-scientific-conference-political-socialization-contemporary-world-experiences",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "title",
@@ -3172,6 +3229,7 @@
       "location": "Tokyo",
       "format": "In person",
       "official_url": "https://forms.gle/VZtVprbGTt5vQR8Z7",
+      "site_is_form": true,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -3220,6 +3278,7 @@
       "location": "Oaxaca",
       "format": "Hybrid",
       "official_url": "https://guides.uflib.ufl.edu/lac-dh-symposium",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "location",
@@ -3274,6 +3333,7 @@
       "location": "Online",
       "format": "Online",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.917,
       "field_flags": [
         "location",
@@ -3323,6 +3383,7 @@
       "location": "TBC",
       "format": "In person",
       "official_url": "https://www.hf.uio.no/iln/english/research/news-and-events/events/conferences/2027/lfg27.html",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "location",
@@ -3371,6 +3432,7 @@
       "location": "Grenoble",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "organizer",
@@ -3420,6 +3482,7 @@
       "location": "Ōtākou Whakaihu Waka Aotearoa",
       "format": null,
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "title",
@@ -3471,6 +3534,7 @@
       "location": "Mannheim",
       "format": "In person",
       "official_url": "https://germanabroad.info/de/conferences/german-abroad-7/",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -3519,6 +3583,7 @@
       "location": "Wien",
       "format": "In person",
       "official_url": "https://www.ag-edition.org/?page_id=28",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -3567,6 +3632,7 @@
       "location": "Cambridge",
       "format": "In person",
       "official_url": "https://www.mmll.cam.ac.uk/research/cambridge-endangered-languages-and-cultures-group-celc/celc-conferences-and-workshops",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "organizer",
@@ -3616,6 +3682,7 @@
       "location": "Caribe",
       "format": "Hybrid",
       "official_url": "https://www.scptheology.org/es/call-for-papers",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "location",
@@ -3658,15 +3725,15 @@
       "title": "The Spirit and the Missio Dei: Continuities and Discontinuities in Caribbean Pentecostalism",
       "organizer": "Society for Caribbean Pentecostal Theology",
       "disciplines": [
-        "Economics and business",
-        "Political science (incl. international relations and public administration)"
+        "Philosophy, ethics and religion"
       ],
       "event_start": "2027-08-05",
       "event_end": "2027-08-07",
       "submission_deadline": "2027-03-15",
-      "location": "In person in the Caribbean (venue to be announced) and virtual (Zoom)",
+      "location": null,
       "format": "Hybrid",
       "official_url": "https://www.scptheology.org/call-for-papers",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "location",
@@ -3674,7 +3741,7 @@
         "official_url"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "status": "open",
       "sources": [
         {
@@ -3719,6 +3786,7 @@
       "location": "United Kingdom",
       "format": "Hybrid",
       "official_url": "https://glocal-consortium.link/theglocal2027/cfp/",
+      "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "location",
@@ -3767,6 +3835,7 @@
       "location": "Elvas",
       "format": "Hybrid",
       "official_url": "https://absworld2027.org/",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "location",
@@ -3821,6 +3890,7 @@
       "location": "Kyoto",
       "format": "In person",
       "official_url": "https://www.jagr.jp/2027-conference",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -3869,6 +3939,7 @@
       "location": "Esch-Belval",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -3915,6 +3986,7 @@
       "location": "Québec",
       "format": "In person",
       "official_url": "https://sqsp.uqam.ca/64%E1%B5%89-congres-sqsp-enap-4-6-mai-2027/",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "disciplines",
@@ -3965,6 +4037,7 @@
       "location": "Vancouver",
       "format": "In person",
       "official_url": "https://mycpsa-cpsa-acsp.ca/cfp/cfp_index",
+      "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
         "disciplines",
@@ -4015,6 +4088,7 @@
       "location": "Rome",
       "format": "In person",
       "official_url": "wc2027ipsa.org",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -4065,6 +4139,7 @@
       "location": "San Domenico di Fiesole",
       "format": "In person",
       "official_url": "https://migrationpolicycentre.eu/events/?id=590186",
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "title",
@@ -4115,6 +4190,7 @@
       "location": "Madrid",
       "format": "Online",
       "official_url": "https://humanrights.webphilosophia.com/archivos/468",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -4163,6 +4239,7 @@
       "location": "Princeton",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "disciplines",
@@ -4213,6 +4290,7 @@
       "location": "Fort Davis",
       "format": "In person",
       "official_url": "https://sites.google.com/view/southwestern-society-of-mind",
+      "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "disciplines",
@@ -4261,6 +4339,7 @@
       "location": "Messina",
       "format": "In person",
       "official_url": "https://www.pusc.it/research-project/care",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "disciplines",
@@ -4311,6 +4390,7 @@
       "location": "Évora",
       "format": "In person",
       "official_url": "https://sites.google.com/uevora.pt/philosophy-rugby/p%C3%A1gina-inicial",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
@@ -4361,6 +4441,7 @@
       "location": "Montréal",
       "format": null,
       "official_url": "https://www.newnarrativesinphilosophy.net/conferences.html",
+      "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "organizer",
@@ -4412,6 +4493,7 @@
       "location": "Eichstätt",
       "format": "In person",
       "official_url": null,
+      "site_is_form": false,
       "confidence": 0.917,
       "field_flags": [
         "location",

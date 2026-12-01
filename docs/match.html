@@ -25,11 +25,11 @@
 </header>
 <div class="glassbar">
   <nav class="tabs glass" aria-label="Sections">
-    <a href="index.html">Current</a>
-    <a href="match.html" class="active" aria-current="page">Match</a>
-    <a href="stats.html">Statistics</a>
-    <a href="guide.html">Spot predatory calls</a>
-    <a href="archive.html">Archive</a>
+    <a href="./">Current</a>
+    <a href="match" class="active" aria-current="page">Match</a>
+    <a href="stats">Statistics</a>
+    <a href="guide">Spot predatory calls</a>
+    <a href="archive">Archive</a>
   </nav>
   <button type="button" class="theme-toggle glass" id="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
     <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -115,7 +115,7 @@
       same hotel. Real calls for papers are scattered across association websites, mailing lists
       and research networks. This site collects them automatically every day from sources we trust
       and gives a short summary of each call (possibly with errors), across all disciplines.
-      How to check a call yourself before you submit: see <a href="guide.html">Spot predatory calls</a>.
+      How to check a call yourself before you submit: see <a href="guide">Spot predatory calls</a>.
     </p>
     <p>
       Looking for conferences in Russia? Our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> collects calls from Russian
@@ -174,7 +174,7 @@
       This catches gross errors, but <b>always check the details on the organizer's website</b>
       via the links under "Details and sources", and use <b>Report a problem with this card</b> there if something
       is wrong. The full list of sources and how consistent the models are: on the
-      <a href="stats.html#sources">Statistics</a> page.
+      <a href="stats#sources">Statistics</a> page.
     </p>
 
     <p>The database is updated automatically, about once a day.</p>
@@ -237,7 +237,7 @@
 </aside>
 
 <main>
-  <p class="match-link">Have a paper in mind? <a href="match.html">Find calls that fit it</a>
+  <p class="match-link">Have a paper in mind? <a href="match">Find calls that fit it</a>
     by its title, abstract or keywords.</p>
   <!-- подписка на календари дедлайнов: кнопка с меню, заполняет CAL; без JS не видна.
        RSS здесь нет (мало кто пользуется): ленты — строкой на Sources и в <head> страниц -->
@@ -286,11 +286,11 @@
     </p>
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
   </div>
-  <p class="fields-nav"><b>Calls by field</b>: <a href="calls-social-sciences.html">Social sciences</a> · <a href="calls-political-science.html">Political science</a> · <a href="calls-media-and-communications.html">Media and communications</a> · <a href="calls-other-social-sciences.html">Other social sciences</a> · <a href="calls-humanities-and-the-arts.html">Humanities and the arts</a> · <a href="calls-history-and-archaeology.html">History and archaeology</a> · <a href="calls-languages-and-literature.html">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion.html">Philosophy, ethics and religion</a> · <a href="calls-other-humanities.html">Other humanities</a></p>
+  <p class="fields-nav"><b>Calls by field</b>: <a href="calls-social-sciences">Social sciences</a> · <a href="calls-political-science">Political science</a> · <a href="calls-media-and-communications">Media and communications</a> · <a href="calls-other-social-sciences">Other social sciences</a> · <a href="calls-humanities-and-the-arts">Humanities and the arts</a> · <a href="calls-history-and-archaeology">History and archaeology</a> · <a href="calls-languages-and-literature">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a> · <a href="calls-other-humanities">Other humanities</a></p>
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=95dd8d7589"></script>
+<script src="data.js?v=d1724989cb"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -503,7 +503,7 @@ function cardDetails(c) {
   // выглядела так, будто проблемы есть везде
   const acts = el("div", "acts");
   if (c.official_url && /^https?:/i.test(c.official_url)) {
-    const a = el("a", "pill", "🌐 Conference website");
+    const a = el("a", "pill", c.site_is_form ? "📝 Submission form" : "🌐 Conference website");
     a.href = c.official_url; a.target = "_blank"; a.rel = "noopener";
     acts.appendChild(a);
   }
