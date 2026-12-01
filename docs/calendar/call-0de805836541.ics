@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0de805836541@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Social Policy in an Age of Uncertainty: European and Glob
+ al Perspectives
+DESCRIPTION:Event: 1–2 July 2027\nCity: Paris\nFormat: In person\nhttps:/
+ /socialpol2027.sciencesconf.org/resource/page/id/1\nAlways check the detai
+ ls on the organizer's website.
+URL:https://socialpol2027.sciencesconf.org/resource/page/id/1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Social Policy in an Age of Uncertainty: Eur
+ opean and Global Perspectives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Social Policy in an Age of Uncertainty: Eur
+ opean and Global Perspectives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Social Policy in an Age of Uncertainty: Euro
+ pean and Global Perspectives
+END:VALARM
+END:VEVENT
+END:VCALENDAR

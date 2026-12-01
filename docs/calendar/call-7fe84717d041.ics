@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7fe84717d041@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Evolving plant body plans: from cellular toolkits to terr
+ estrial architectures
+DESCRIPTION:Event: 1–3 November 2027\nCity: Taipei\nFormat: Hybrid\nhttp:
+ //events.embo.org/\nAlways check the details on the organizer's website.
+URL:http://events.embo.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Evolving plant body plans: from cellular to
+ olkits to terrestrial architectures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Evolving plant body plans: from cellular to
+ olkits to terrestrial architectures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Evolving plant body plans: from cellular too
+ lkits to terrestrial architectures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d3e7211484b0@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: 15th UECE Conference on Economic and Financial Adjustment
+ s
+DESCRIPTION:Event: 16 July 2027\nCity: Lisbon\nFormat: In person\nhttps://u
+ ece2.rc.iseg.ulisboa.pt/events/2027/efae/conf2027.html\nAlways check the d
+ etails on the organizer's website.
+URL:https://uece2.rc.iseg.ulisboa.pt/events/2027/efae/conf2027.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 15th UECE Conference on Economic and Financ
+ ial Adjustments
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 15th UECE Conference on Economic and Financ
+ ial Adjustments
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 15th UECE Conference on Economic and Financi
+ al Adjustments
+END:VALARM
+END:VEVENT
+END:VCALENDAR

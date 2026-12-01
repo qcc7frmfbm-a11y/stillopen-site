@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-952ee4342584@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
+DESCRIPTION:Event: 30 March – 2 April 2027\nCity: Ghent\nFormat: In perso
+ n\nhttps://creativetechnologieslab.xyz/workshops/human-centered-multimedia
+ -systems/\nAlways check the details on the organizer's website.
+URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
+ -systems/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ACM Multimedia Systems Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ACM Multimedia Systems Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ACM Multimedia Systems Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

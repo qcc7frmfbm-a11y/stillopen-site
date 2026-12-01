@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-58afc90c33f5@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Janus-Faced Science: Models\, Metaphors\, and (Mis)repres
+ entations
+DESCRIPTION:Event: 2–3 April 2027\nCity: Toronto\nFormat: Hybrid\nhttps:/
+ /www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-in-history
+ -and-philosophy-of-science-and-technology-at-the-university-of-toronto-jan
+ us-faced-science-models-metaphors-and-misrepresentations/\nAlways check th
+ e details on the organizer's website.
+URL:https://www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-
+ in-history-and-philosophy-of-science-and-technology-at-the-university-of-t
+ oronto-janus-faced-science-models-metaphors-and-misrepresentations/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Janus-Faced Science: Models\, Metaphors\, a
+ nd (Mis)representations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Janus-Faced Science: Models\, Metaphors\, a
+ nd (Mis)representations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Janus-Faced Science: Models\, Metaphors\, an
+ d (Mis)representations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,18 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Still Open — Engineering and technology</title>
+<title>Still Open – Engineering and technology</title>
 <link>https://stillopen.org/index.html</link>
-<description>New open academic calls (Engineering and technology) — A hub for academic calls across disciplines — collected automatically, updated daily</description>
+<description>New open academic calls (Engineering and technology) – Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 22:51:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 14:51:26 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/engineering-and-technology.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Knowledge and Innovation in the Context of Global Transformations: Canadian International Conference CIMEGS-IC 2027</title>
-<link>https://events.cimeg.ca/cimegs-ic2027/</link>
-<guid isPermaLink="false">still-open-2112f58a1f30</guid>
-<description>Submission deadline: 15 January 2027 · Event: 21–23 March 2027 · City: Hammamet · Format: Hybrid · Disciplines: Environmental biotechnology; Health sciences; Other social sciences; Other humanities · Organizer: Canadian Institute for Middle East &amp; Gulf Studies</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<title>ACM Multimedia Systems Conference 2027</title>
+<link>https://creativetechnologieslab.xyz/workshops/human-centered-multimedia-systems/</link>
+<guid isPermaLink="false">still-open-952ee4342584</guid>
+<description>Submission deadline: 11 January 2027 · Event: 30 March – 2 April 2027 · City: Ghent · Format: In person · Disciplines: Computer and information sciences; Electrical, electronic and information engineering; Media and communications · Organizer: ACM</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Rethink Church Space</title>
+<link>https://arthist.net/archive/58061</link>
+<guid isPermaLink="false">still-open-29605edc9a9d</guid>
+<description>Submission deadline: 23 December 2026 · Event: 21 January 2027 · City: Éveux · Format: In person · Disciplines: Other engineering and technologies; Other social sciences; Other humanities · Organizer: SACRES Chair</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

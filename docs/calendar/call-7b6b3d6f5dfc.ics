@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7b6b3d6f5dfc@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Workshop on High-Frequency Financial Econometrics
+DESCRIPTION:Event: 26–27 April 2027\nCity: Freiburg im Breisgau\nFormat: 
+ In person\nhttps://uni-freiburg.de/econ-econometrics/workshop-spring-27/\n
+ Always check the details on the organizer's website.
+URL:https://uni-freiburg.de/econ-econometrics/workshop-spring-27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on High-Frequency Financial Econom
+ etrics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on High-Frequency Financial Econom
+ etrics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on High-Frequency Financial Econome
+ trics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

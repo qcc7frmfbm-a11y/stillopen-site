@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7354a5f6ab15@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Economic Cosmologies and Ethics in Islamic Scholarship
+DESCRIPTION:Event: 14–16 September 2027\nCity: Doha\nFormat: In person\nh
+ ttps://www.cilecenter.org/public-outreach/announcements/call-papers-resear
+ ch-seminar-economic-cosmologies-and-ethics-islamic\nAlways check the detai
+ ls on the organizer's website.
+URL:https://www.cilecenter.org/public-outreach/announcements/call-papers-re
+ search-seminar-economic-cosmologies-and-ethics-islamic
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Economic Cosmologies and Ethics in Islamic 
+ Scholarship
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Economic Cosmologies and Ethics in Islamic 
+ Scholarship
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Economic Cosmologies and Ethics in Islamic S
+ cholarship
+END:VALARM
+END:VEVENT
+END:VCALENDAR

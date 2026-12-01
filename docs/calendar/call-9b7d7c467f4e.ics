@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9b7d7c467f4e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: ICon-MaSTEd 2027
+DESCRIPTION:Event: 12–14 May 2027\nCity: Kryvyi Rih\nFormat: Hybrid\nhttp
+ s://icon-masted.easyscience.education/2027/\nAlways check the details on t
+ he organizer's website.
+URL:https://icon-masted.easyscience.education/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ICon-MaSTEd 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ICon-MaSTEd 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ICon-MaSTEd 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

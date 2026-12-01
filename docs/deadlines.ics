@@ -6,8 +6,21 @@ METHOD:PUBLISH
 X-WR-CALNAME:Still Open – deadlines: All disciplines
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
+UID:deadline-0ca518de9a93@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Greek Stata Users Conference
+DESCRIPTION:Submission deadline: Greek Stata Users Conference\nEvent: 28–
+ 29 January 2027\nCity: Athens\nFormat: In person\nhttps://www.tstat.eu/for
+ mazione/gsc_stata_programming/\nAlways check the details on the organizer'
+ s website.
+TRANSP:TRANSPARENT
+URL:https://www.tstat.eu/formazione/gsc_stata_programming/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-f5d0c1ec686a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: 2nd Southwestern Graduate Aesthetics Conference
@@ -20,7 +33,7 @@ URL:https://philevents.org/event/show/152585
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2c3dac24b30a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Bioethics and the Border 2027: Contested Spaces
@@ -35,7 +48,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-950786e3edcd@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Ameliorating Epistemic Injustice in Healthcare
@@ -48,7 +61,7 @@ URL:https://epistemicinjusticeinhealthcare.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f50b475473f2@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Philosophy of Reading\; Reading Philosophy
@@ -61,7 +74,7 @@ URL:https://philevents.org/event/show/154017
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-504f3f3e7434@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Logic in Metaphysics: Classical and Non-Classical Approac
@@ -74,8 +87,20 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/154553
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-6b49704cc45b@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Forces across scales
+DESCRIPTION:Submission deadline: Forces across scales\nEvent: 27–30 April
+  2027\nCity: Porto\nhttp://events.embo.org/\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-5155c056fadb@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Spiritual Yearning and the Axiology of Theism and Other W
@@ -89,7 +114,7 @@ URL:https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9e3089b72e6d@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Existential Freedom: The Quest for Freedom and Its Challe
@@ -105,7 +130,7 @@ URL:https://www.existentialfreedom.eu/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7a9360bc4446@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Queer Forms
@@ -116,8 +141,22 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/155245
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-a199d2e25ef3@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: 52nd Meeting of the European Brain and Behaviour Society 
+ (EBBS)
+DESCRIPTION:Submission deadline: 52nd Meeting of the European Brain and Beh
+ aviour Society (EBBS)\nEvent: 29 June – 2 July 2027\nCity: Dublin\nForma
+ t: In person\nhttps://ebbs2027.azuleon.org/\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:https://ebbs2027.azuleon.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-1f679cf9435a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Deadline: Graduate Conference at the University of Toronto in Histo
@@ -130,8 +169,68 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/154185
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-7aca4f6076bf@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Graduate Conference in History and Philosophy of Science 
+ and Technology
+DESCRIPTION:Submission deadline: Graduate Conference in History and Philoso
+ phy of Science and Technology\nEvent: 2–3 April 2027\nCity: Toronto\nFor
+ mat: Hybrid\nhttp://mms.philsci.org/members/calendar/calendar_detail.php?e
+ id=283327711\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://mms.philsci.org/members/calendar/calendar_detail.php?eid=2833277
+ 11
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-58afc90c33f5@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Janus-Faced Science: Models\, Metaphors\, and (Mis)repres
+ entations
+DESCRIPTION:Submission deadline: Janus-Faced Science: Models\, Metaphors\, 
+ and (Mis)representations\nEvent: 2–3 April 2027\nCity: Toronto\nFormat: 
+ Hybrid\nhttps://www.historyoftechnology.org/2026/10/02/cfp-graduate-confer
+ ence-in-history-and-philosophy-of-science-and-technology-at-the-university
+ -of-toronto-janus-faced-science-models-metaphors-and-misrepresentations/\n
+ Always check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-
+ in-history-and-philosophy-of-science-and-technology-at-the-university-of-t
+ oronto-janus-faced-science-models-metaphors-and-misrepresentations/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-c25e6763f041@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Immunobiophysics: from fundamental physics to understandi
+ ng the immune response
+DESCRIPTION:Submission deadline: Immunobiophysics: from fundamental physics
+  to understanding the immune response\nEvent: 12–17 April 2027\nCity: Ox
+ ford\nFormat: Hybrid\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-338f474d361a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: 28th International Middleware Conference
+DESCRIPTION:Submission deadline: 28th International Middleware Conference\n
+ Event: 13–17 December 2027\nCity: Kyoto\nFormat: In person\nhttps://midd
+ leware-conf.github.io/2027/\nAlways check the details on the organizer's w
+ ebsite.
+TRANSP:TRANSPARENT
+URL:https://middleware-conf.github.io/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-bffaa938093b@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Deadline: 2027 GSCOPE (Graduate Student Conference on Philosophy an
@@ -145,7 +244,7 @@ URL:https://sites.google.com/view/gscope-2027/home?authuser=5
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-66859b06676a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Deadline: Insurgent Worlds\, Speculative Fiction\, Black Geographie
@@ -159,7 +258,7 @@ URL:https://call-for-papers.sas.upenn.edu/node/110555
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0cd6dd4d888f@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Deadline: Ethics Beyond Action
@@ -170,8 +269,21 @@ TRANSP:TRANSPARENT
 URL:http://ethics.nd.edu/ends
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-1ce19903ab75@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: 58th EBES Conference - Cairo
+DESCRIPTION:Submission deadline: 58th EBES Conference - Cairo\nEvent: 13–
+ 15 January 2027\nCity: Cairo\nFormat: Hybrid\nhttps://inomics.com/conferen
+ ce/58th-ebes-conference-cairo-1555572\nAlways check the details on the org
+ anizer's website.
+TRANSP:TRANSPARENT
+URL:https://inomics.com/conference/58th-ebes-conference-cairo-1555572
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-d93ac5436f7a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Slurring Terms Across Languages (STAL-2027)
@@ -183,8 +295,22 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/154621
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-b703acf11569@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Seventeenth ACM Conference on Data and Application Securi
+ ty and Privacy
+DESCRIPTION:Submission deadline: Seventeenth ACM Conference on Data and App
+ lication Security and Privacy\nEvent: 17 June 2027\nCity: Fort Collins\nht
+ tps://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0\nAlways 
+ check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-f8ca19caa9dc@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: British Society for Ethical Theory
@@ -195,8 +321,20 @@ TRANSP:TRANSPARENT
 URL:https://www.bset.org.uk/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-b3bb26ff7815@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: FEBS Young Scientists’ Forum 2027
+DESCRIPTION:Submission deadline: FEBS Young Scientists’ Forum 2027\nEvent
+ : 1–3 July 2027\nCity: Pärnu\nFormat: In person\nhttps://febscongress.o
+ rg/ysf-welcome/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://febscongress.org/ysf-welcome/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-9eb64d1b9c6e@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: King University's Undergraduate Conference in Philosophy 
@@ -210,7 +348,7 @@ URL:https://philevents.org/event/show/152701
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-71fe1894ca7f@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: 17th NYC Workshop in Early Modern Philosophy
@@ -223,7 +361,7 @@ URL:https://nycearlymodern.weebly.com
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a4ed96a2ee29@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Environmental Ethics: Justice\, Sustainability\, and Eco(
@@ -237,7 +375,7 @@ URL:https://www.societasethica.info/2027-call-for-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d0a0f4696ce4@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: 2027 Duke Graduate Conference in Political Theory
@@ -249,8 +387,20 @@ TRANSP:TRANSPARENT
 URL:https://duke.qualtrics.com/jfe/form/SV_6LsgRFULsOnPVvE
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-1b34d97366f9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Ovarian biology
+DESCRIPTION:Submission deadline: Ovarian biology\nEvent: 7–11 March 2027\
+ nCity: Lloret de Mar\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-6827e1a60da4@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: 2027 Philosophy of Social Science Roundtable
@@ -262,8 +412,34 @@ TRANSP:TRANSPARENT
 URL:https://possrt.wordpress.com
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-0ab535928fc4@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Philosophy of Social Science Roundtable
+DESCRIPTION:Submission deadline: Philosophy of Social Science Roundtable\nE
+ vent: 12–13 March 2027\nCity: Claremont\nFormat: In person\nhttp://mms.p
+ hilsci.org/members/calendar/calendar_detail.php?eid=276004265\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://mms.philsci.org/members/calendar/calendar_detail.php?eid=2760042
+ 65
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-bcc650510c82@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Comparative (neuro)science in insects
+DESCRIPTION:Submission deadline: Comparative (neuro)science in insects\nEve
+ nt: 13–16 April 2027\nCity: Engelberg\nhttp://events.embo.org/\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -278,8 +454,23 @@ URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
  cess-2027.html
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-641b0754c410@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Values\, Trust\, and Reliability in Science (Graduate Con
+ ference)
+DESCRIPTION:Submission deadline: Values\, Trust\, and Reliability in Scienc
+ e (Graduate Conference)\nEvent: 13–14 May 2027\nCity: Seattle\nhttp://mm
+ s.philsci.org/members/calendar/calendar_detail.php?eid=285363563\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://mms.philsci.org/members/calendar/calendar_detail.php?eid=2853635
+ 63
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-7665e2905773@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Hannah Arendt Circle 2027
@@ -290,8 +481,50 @@ TRANSP:TRANSPARENT
 URL:https://www.thearendtcircle.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-a8996819e15c@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: EuroSLA 36
+DESCRIPTION:Submission deadline: EuroSLA 36\nEvent: 30 June – 3 July 2027
+ \nCity: Ghent\nFormat: In person\nhttps://eurosla36.ugent.be/en/\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://eurosla36.ugent.be/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-1e37286099b5@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: 2027 FLS Annual Conference “Folklore and the Natural Wo
+ rld”
+DESCRIPTION:Submission deadline: 2027 FLS Annual Conference “Folklore and
+  the Natural World”\nEvent: 11–13 June 2027\nCity: Shrewsbury\nFormat:
+  In person\nhttps://americanfolkloresociety.org/cfp-2027-fls-annual-confer
+ ence-folklore-and-the-natural-world/\nAlways check the details on the orga
+ nizer's website.
+TRANSP:TRANSPARENT
+URL:https://americanfolkloresociety.org/cfp-2027-fls-annual-conference-folk
+ lore-and-the-natural-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-a2a01c2f7662@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Social Resilience in Times of Polycrisis and Ongoing Ineq
+ uities
+DESCRIPTION:Submission deadline: Social Resilience in Times of Polycrisis a
+ nd Ongoing Inequities\nEvent: 27 January 2027\nFormat: Online\nhttps://for
+ ms.cloud.microsoft/e/E6r7tBQHg8\nAlways check the details on the organizer
+ 's website.
+TRANSP:TRANSPARENT
+URL:https://forms.cloud.microsoft/e/E6r7tBQHg8
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-cad7d5b43c30@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Annual Meeting of The Canadian Philosophical Association
@@ -304,7 +537,7 @@ URL:https://www.acpcpa.ca/cpages/current
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-332598344cad@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Doing the Sciences of the Democracies: Evidences\, Interl
@@ -318,7 +551,7 @@ URL:https://ecpr.eu/Events/Event/WorkshopDetails/18128
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2588c4a873b9@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Love\, Actually? Eros and Intimacy in Arts-Based Research
@@ -331,7 +564,7 @@ URL:https://labrc.co.uk/2026/11/19/love-actually/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6fbe8921c2a1@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Nagoya Forum on the Philosophy of Engineering 2027: Engin
@@ -346,8 +579,47 @@ TRANSP:TRANSPARENT
 URL:https://x.gd/ryKdH
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-50edbcc6adad@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Activating Obsolete Technologies & Media Heritage
+DESCRIPTION:Submission deadline: Activating Obsolete Technologies & Media H
+ eritage\nEvent: 24–26 February 2027\nCity: Bern\nhttps://arthist.net/arc
+ hive/58051\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://arthist.net/archive/58051
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-5872f136dc14@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: EMBO Workshop Cilia
+DESCRIPTION:Submission deadline: EMBO Workshop Cilia\nEvent: 9–12 March 2
+ 027\nCity: Stresa\nhttps://secure.onlinecongress.it/SemWeb/V1/Achelois/010
+ 001_CILIA2027/Congress_/Public/en\nAlways check the details on the organiz
+ er's website.
+TRANSP:TRANSPARENT
+URL:https://secure.onlinecongress.it/SemWeb/V1/Achelois/010001_CILIA2027/Co
+ ngress_/Public/en
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-fa1991c13e0d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
+DESCRIPTION:Submission deadline: International SynAGE Conference on Healthy
+  Ageing\nEvent: 10–12 March 2027\nCity: Magdeburg\nFormat: In person\nht
+ tp://rtg2413.med.ovgu.de/isync2\nAlways check the details on the organizer
+ 's website.
+TRANSP:TRANSPARENT
+URL:http://rtg2413.med.ovgu.de/isync2
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-9b2186fbc7d3@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 2027 Uehiro Philosophy Graduate Student Conference: The S
@@ -361,7 +633,7 @@ URL:https://forms.gle/oSdapwaq24ytDB6bA
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d55e9acbf6ac@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Future Workshop: Mind You! On Diversity\, Inclusion and J
@@ -376,8 +648,22 @@ URL:https://www.research-hub-neuroethics.net/en/news-en-eintrag/zukunftswer
  kstatt-2027-call-for-abstracts
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-b5dc4248d10e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 3rd Global Summit on Neuroscience\, Neurology and Brain D
+ isorders
+DESCRIPTION:Submission deadline: 3rd Global Summit on Neuroscience\, Neurol
+ ogy and Brain Disorders\nEvent: 29–30 March 2027\nCity: Zürich\nFormat:
+  In person\nhttps://neurology.researchconnects.org/\nAlways check the deta
+ ils on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://neurology.researchconnects.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-3705a286a6e6@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 1st Interpersonal Philosophy Network Workshop
@@ -390,7 +676,7 @@ URL:https://forms.gle/jXPRqdNE2dzSQnEW7
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bb4b1b998e21@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 50th Annual Ancient Philosophy Workshop
@@ -403,7 +689,7 @@ URL:https://utexas.app.box.com/f/229fa0af9eb247608f2c59f53e981563
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-16d94b3479c0@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Graduate Workshop in the Political Philosophy of Work
@@ -416,7 +702,7 @@ URL:https://www.upf.edu/web/philwork/graduateworkshop
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-83fef3c27f61@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Philosophy of Freedom
@@ -430,7 +716,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSeidmtpyLCfSrzgu4xv6WUZhsT7qX1
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-77a6e263384e@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Moral Methodology Workshop
@@ -441,8 +727,22 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/155253
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-43ba30b6bf12@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Vienna Spring Symposium 2027
+DESCRIPTION:Submission deadline: Vienna Spring Symposium 2027\nEvent: 19–
+ 21 April 2027\nCity: Vienna\nFormat: In person\nhttps://militarysociety.or
+ g/news/call-for-papers-icmh-anda-vienna-spring-symposium-2027/\nAlways che
+ ck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://militarysociety.org/news/call-for-papers-icmh-anda-vienna-sprin
+ g-symposium-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-edbde09d151e@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 7th Annual NYU Philosophical Bioethics Workshop
@@ -454,8 +754,40 @@ TRANSP:TRANSPARENT
 URL:https://forms.gle/iuVc697bzhqCSmQj8
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-49ae1f1ac86d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 2027 VAF Annual Meeting "Built by the River: Cincinnati a
+ nd Northern Kentucky"
+DESCRIPTION:Submission deadline: 2027 VAF Annual Meeting "Built by the Rive
+ r: Cincinnati and Northern Kentucky"\nEvent: 19–22 May 2027\nCity: Cinci
+ nnati\nFormat: In person\nhttps://www.vafweb.org/Call-for-Papers\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.vafweb.org/Call-for-Papers
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-819d1b9520b7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Recentering the Margins of the World Economy in Past and 
+ Present: Natural Resources\, Commodity Frontiers and Political Ecology in 
+ Eurasia
+DESCRIPTION:Submission deadline: Recentering the Margins of the World Econo
+ my in Past and Present: Natural Resources\, Commodity Frontiers and Politi
+ cal Ecology in Eurasia\nEvent: 20–21 May 2027\nCity: Regensburg\nFormat:
+  In person\nhttps://leibniz-ios.de/wissen-vermitteln/aktuelles/newsdetail/
+ ios-jahrestagung-2027-recentering-the-margins-of-the-world-economy\nAlways
+  check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://leibniz-ios.de/wissen-vermitteln/aktuelles/newsdetail/ios-jahre
+ stagung-2027-recentering-the-margins-of-the-world-economy
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-720cbf94728b@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Annual Graduate Workshop: Historical Study of States and 
@@ -471,7 +803,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLScFiUY-pnrf4FZACZMc7X4TouXJwyn
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-41160db275a5@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: TOMATO²
@@ -483,7 +815,7 @@ URL:https://davidfaraci.com/tomato2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-1125ca911c2b@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Conference on Humor and Philosophy (CHaP)
@@ -495,8 +827,41 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/152613
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-a427b36e3058@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Machines à croire / Machines à créer: Pratiques créat
+ ives et enjeux culturels de l’intelligence artificielle
+DESCRIPTION:Submission deadline: Machines à croire / Machines à créer: P
+ ratiques créatives et enjeux culturels de l’intelligence artificielle\n
+ Event: 19 February – 19 March 2027\nCity: Montréal\nFormat: Hybrid\nhtt
+ ps://www.fabula.org/actualites/138134/machines-a-croire-machines-a-creer-p
+ ratiques-creatives-et.html\nAlways check the details on the organizer's we
+ bsite.
+TRANSP:TRANSPARENT
+URL:https://www.fabula.org/actualites/138134/machines-a-croire-machines-a-c
+ reer-pratiques-creatives-et.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-2e367bfd5468@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Active learning and foreign policy: Games\, pedagogy\, an
+ d practice
+DESCRIPTION:Submission deadline: Active learning and foreign policy: Games\
+ , pedagogy\, and practice\nEvent: 24 March 2027\nCity: Queen Mary Universi
+ ty of London\nFormat: In person\nhttps://www.bisa.ac.uk/news/call-workshop
+ -participants-active-learning-and-foreign-policy-games-pedagogy-and-practi
+ ce\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.bisa.ac.uk/news/call-workshop-participants-active-learning-
+ and-foreign-policy-games-pedagogy-and-practice
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-36a883d1e545@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Colorado State University Graduate Student Conference –
@@ -510,7 +875,7 @@ URL:https://philevents.org/event/show/151245
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0487f5263f56@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: AI/Technology for Democratic Information-Flows Workshop (
@@ -524,7 +889,7 @@ URL:https://forms.gle/KYdzasuE8UhJNEsr6
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d05c00a93a5a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
@@ -538,7 +903,7 @@ URL:https://salogan.github.io/nasslli2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d21906bdd064@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Deadline: 2027 University of Kentucky Graduate Philosophy Conferenc
@@ -552,7 +917,7 @@ URL:https://philevents.org/event/show/154081
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-70cbf6c716fc@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Destination Management and Mobility Justice for Sustainab
@@ -570,7 +935,7 @@ URL:https://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/d
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d624df923767@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Boston University 2027 Graduate Conference
@@ -583,7 +948,7 @@ URL:https://philevents.org/event/show/154277
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d36cdc53c86f@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: 45th West Coast Conference on Formal Linguistics
@@ -595,8 +960,24 @@ TRANSP:TRANSPARENT
 URL:https://wccfl45.github.io/index.html
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-3636f41268b9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: 4° International Conference Renaissance in Economics 202
+ 7
+DESCRIPTION:Submission deadline: 4° International Conference Renaissance i
+ n Economics 2027\nEvent: 10–11 June 2027\nCity: Naples\nFormat: In perso
+ n\nhttps://festivalnazionaleconomiacivile.it/renaissance-in-economics/home
+ -renaissance-in-economics/\nAlways check the details on the organizer's we
+ bsite.
+TRANSP:TRANSPARENT
+URL:https://festivalnazionaleconomiacivile.it/renaissance-in-economics/home
+ -renaissance-in-economics/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-9744279b8b2a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Fordham Philosophy Graduate Student Conference: The Human
@@ -609,8 +990,34 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/155505
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-364d8acceb04@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: ESPAnet 2027 – Celebrating 25 Years of Social Policy Re
+ search in Europe
+DESCRIPTION:Submission deadline: ESPAnet 2027 – Celebrating 25 Years of S
+ ocial Policy Research in Europe\nEvent: 15–17 September 2027\nCity: Antw
+ erp\nFormat: In person\nhttps://app.oxfordabstracts.com/stages/84219/submi
+ tter\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://app.oxfordabstracts.com/stages/84219/submitter
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-29605edc9a9d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Rethink Church Space
+DESCRIPTION:Submission deadline: Rethink Church Space\nEvent: 21 January 20
+ 27\nCity: Éveux\nFormat: In person\nhttps://arthist.net/archive/58061\nAl
+ ways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://arthist.net/archive/58061
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-5dc0ef6df8e8@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 6th Workshop on AI & Epistemology
@@ -622,7 +1029,7 @@ URL:https://icr.uni.lu/workshop.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-930f145833b7@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 2nd Annual McGill Graduate Philosophy Conference
@@ -634,8 +1041,21 @@ TRANSP:TRANSPARENT
 URL:https://philevents.org/event/show/156181
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-43f7103e8149@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: University of Iowa Graduate Philosophy Conference
+DESCRIPTION:Submission deadline: University of Iowa Graduate Philosophy Con
+ ference\nEvent: 9–10 April 2027\nCity: Iowa City\nFormat: In person\nhtt
+ ps://philevents.org/event/show/155789\nAlways check the details on the org
+ anizer's website.
+TRANSP:TRANSPARENT
+URL:https://philevents.org/event/show/155789
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-8400788793c8@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 1st Annual Conference on Serious Games for Language Learn
@@ -648,8 +1068,22 @@ TRANSP:TRANSPARENT
 URL:https://depts.washington.edu/nwallt/conference/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-78d3c06ee350@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: 8th International Young Finance Scholars Conference 2027
+DESCRIPTION:Submission deadline: 8th International Young Finance Scholars C
+ onference 2027\nEvent: 8–9 April 2027\nCity: Brighton\nFormat: Online\nh
+ ttps://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-paper\nA
+ lways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-pape
+ r
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-c1485f758202@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Methods Matter! Methodological Perspectives on Postcoloni
@@ -663,7 +1097,7 @@ URL:https://www.hsozkult.de/event/id/event-165921
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c1d11f8ea676@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Objectivity across the Sciences
@@ -674,8 +1108,80 @@ TRANSP:TRANSPARENT
 URL:https://www.shanyafeng.com/obj27
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-7354a5f6ab15@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Economic Cosmologies and Ethics in Islamic Scholarship
+DESCRIPTION:Submission deadline: Economic Cosmologies and Ethics in Islamic
+  Scholarship\nEvent: 14–16 September 2027\nCity: Doha\nFormat: In person
+ \nhttps://www.cilecenter.org/public-outreach/announcements/call-papers-res
+ earch-seminar-economic-cosmologies-and-ethics-islamic\nAlways check the de
+ tails on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.cilecenter.org/public-outreach/announcements/call-papers-re
+ search-seminar-economic-cosmologies-and-ethics-islamic
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-bc5e802bb714@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: 25th International Conference on African Economics and De
+ velopment
+DESCRIPTION:Submission deadline: 25th International Conference on African E
+ conomics and Development\nEvent: 4 February 2027\nCity: Toronto\nFormat: I
+ n person\nhttps://internationalconference.ca/conference/25th-international
+ -conference-african-economics-and-development/\nAlways check the details o
+ n the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://internationalconference.ca/conference/25th-international-confer
+ ence-african-economics-and-development/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-017a742b6c11@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: West Indies Economic Conference
+DESCRIPTION:Submission deadline: West Indies Economic Conference\nEvent: 11
+  March 2027\nCity: Kingston\nFormat: In person\nhttps://inomics.com/confer
+ ence/west-indies-economic-conference-1555399\nAlways check the details on 
+ the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://inomics.com/conference/west-indies-economic-conference-1555399
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-5b98feef6d82@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Welfare & Policy Conference #3
+DESCRIPTION:Submission deadline: Welfare & Policy Conference #3\nEvent: 10
+ –11 May 2027\nCity: Bordeaux\nFormat: In person\nhttps://wapsociety.org/
+ event/wap3\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://wapsociety.org/event/wap3
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-286ae8801f31@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: New Directions in Church History: How to Think about Conv
+ ersion?
+DESCRIPTION:Submission deadline: New Directions in Church History: How to T
+ hink about Conversion?\nEvent: 9 April 2027\nCity: Online only\nFormat: On
+ line\nhttps://www.churchhistory.org/ehs-post-graduate-online-symposium-cal
+ l-for-papers-new-directions-in-church-history-how-to-think-about-conversio
+ n\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.churchhistory.org/ehs-post-graduate-online-symposium-call-f
+ or-papers-new-directions-in-church-history-how-to-think-about-conversion
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-6b15f1b85798@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Last Seen: Visual Histories of Deportation Across Europe
@@ -689,8 +1195,36 @@ URL:https://ushmmfellowships.smapply.io/prog/last_seen_visual_histories_of_
  deportation_across_europe/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-9b95c496c86e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Bacterial and archaeal cell division: diverse mechanisms 
+ and models
+DESCRIPTION:Submission deadline: Bacterial and archaeal cell division: dive
+ rse mechanisms and models\nEvent: 20–23 April 2027\nCity: Barga (Lucca)\
+ nFormat: In person\nhttp://events.embo.org/\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-f917882c7ef3@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Workshop in Empirical Macroeconomics
+DESCRIPTION:Submission deadline: Workshop in Empirical Macroeconomics\nEven
+ t: 18–19 March 2027\nCity: Liechtenstein\nFormat: In person\nhttps://lie
+ chtenstein-institut.li/en/news/call-for-papers-workshop-empirical-macroeco
+ nomics-2027\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://liechtenstein-institut.li/en/news/call-for-papers-workshop-empi
+ rical-macroeconomics-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-9aa05f8bb18f@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Poetics of Joy: The Emotion that Inhabits Words - 4th Int
@@ -703,8 +1237,86 @@ TRANSP:TRANSPARENT
 URL:https://call-for-papers.sas.upenn.edu/node/110517
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-7e96fce65fc7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: 20th RGS Doctoral Conference 2027
+DESCRIPTION:Submission deadline: 20th RGS Doctoral Conference 2027\nEvent: 
+ 8–9 March 2027\nCity: Duisburg\nFormat: In person\nhttps://conference.rg
+ s-econ.org/program.html?edition=3\nAlways check the details on the organiz
+ er's website.
+TRANSP:TRANSPARENT
+URL:https://conference.rgs-econ.org/program.html?edition=3
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-9b7d7c467f4e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: ICon-MaSTEd 2027
+DESCRIPTION:Submission deadline: ICon-MaSTEd 2027\nEvent: 12–14 May 2027\
+ nCity: Kryvyi Rih\nFormat: Hybrid\nhttps://icon-masted.easyscience.educati
+ on/2027/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://icon-masted.easyscience.education/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-2fcffdb2222c@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Call for Symposia for K-Brain 2027
+DESCRIPTION:Submission deadline: Call for Symposia for K-Brain 2027\nEvent:
+  6–8 September 2027\nCity: Gyeongju\nhttps://www.ksbns.org/\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.ksbns.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-952ee4342584@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
+DESCRIPTION:Submission deadline: ACM Multimedia Systems Conference 2027\nEv
+ ent: 30 March – 2 April 2027\nCity: Ghent\nFormat: In person\nhttps://cr
+ eativetechnologieslab.xyz/workshops/human-centered-multimedia-systems/\nAl
+ ways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
+ -systems/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-a40df1c05b7d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: EGU General Assembly 2027
+DESCRIPTION:Submission deadline: EGU General Assembly 2027\nEvent: 4–9 Ap
+ ril 2027\nCity: Vienna\nFormat: Hybrid\nhttps://www.egu27.eu/\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.egu27.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-d77d8670ba15@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: ECREA OSC Conference 2027: From the Ground Up – How Com
+ munication Builds and Transforms Organisations
+DESCRIPTION:Submission deadline: ECREA OSC Conference 2027: From the Ground
+  Up – How Communication Builds and Transforms Organisations\nEvent: 21
+ –23 June 2027\nCity: Tarragona\nFormat: In person\nhttps://www.comunicac
+ io.urv.cat/en/research/ecrea-osc/\nAlways check the details on the organiz
+ er's website.
+TRANSP:TRANSPARENT
+URL:https://www.comunicacio.urv.cat/en/research/ecrea-osc/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-9dd78b9854ec@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: 2027 Inter-Asian Perspectives Virtual Symposium Series
@@ -718,8 +1330,173 @@ URL:https://networks.h-net.org/group/announcements/20170543/2027-inter-asia
  n-perspectives-virtual-symposium-series
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-5f5b598f7a46@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Cellular Matters: self-organization from molecules to fun
+ ctions
+DESCRIPTION:Submission deadline: Cellular Matters: self-organization from m
+ olecules to functions\nEvent: 2–5 May 2027\nCity: Ascona\nFormat: In per
+ son\nhttp://events.embo.org/\nAlways check the details on the organizer's 
+ website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-dd11adafcc7b@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: River Rhine Basin Conference 2027
+DESCRIPTION:Submission deadline: River Rhine Basin Conference 2027\nEvent: 
+ 24–26 May 2027\nCity: Koblenz\nFormat: In person\nhttps://rhineriverbasi
+ nconference.org/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://rhineriverbasinconference.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-42b135d7e61a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Biennial European Astrobiology Conference (BEACON)
+DESCRIPTION:Submission deadline: Biennial European Astrobiology Conference 
+ (BEACON)\nEvent: 25–30 May 2027\nCity: Tartu\nFormat: In person\nhttps:/
+ /europeanastrobiology.eu/beacon-27/\nAlways check the details on the organ
+ izer's website.
+TRANSP:TRANSPARENT
+URL:https://europeanastrobiology.eu/beacon-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-05eebd52bede@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: La guerre en archéologie\, l’archéologie en guerre : 
+ dialogue interdisciplinaire et « archéologie stratégique »
+DESCRIPTION:Submission deadline: La guerre en archéologie\, l’archéolog
+ ie en guerre : dialogue interdisciplinaire et « archéologie stratégique
+  »\nEvent: 28–30 June 2027\nCity: Lille\nFormat: In person\nhttps://www
+ .aeges.fr/congres-2027-lille/\nAlways check the details on the organizer's
+  website.
+TRANSP:TRANSPARENT
+URL:https://www.aeges.fr/congres-2027-lille/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0de805836541@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Social Policy in an Age of Uncertainty: European and Glob
+ al Perspectives
+DESCRIPTION:Submission deadline: Social Policy in an Age of Uncertainty: Eu
+ ropean and Global Perspectives\nEvent: 1–2 July 2027\nCity: Paris\nForma
+ t: In person\nhttps://socialpol2027.sciencesconf.org/resource/page/id/1\nA
+ lways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://socialpol2027.sciencesconf.org/resource/page/id/1
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-11d7dc873051@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: AAC – Congrès de Tours – 2027 – Surveillances et 
+ émancipations au prisme des corps et des techniques
+DESCRIPTION:Submission deadline: AAC – Congrès de Tours – 2027 – Sur
+ veillances et émancipations au prisme des corps et des techniques\nCity: 
+ Tours\nFormat: In person\nhttps://afs-socio.fr/aac-congres-de-tours-2027-s
+ urveillances-et-emancipations-au-prisme-des-corps-et-des-techniques/\nAlwa
+ ys check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://afs-socio.fr/aac-congres-de-tours-2027-surveillances-et-emancip
+ ations-au-prisme-des-corps-et-des-techniques/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-131108e87a65@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Deadline: 12th LEER Conference Education Economics
+DESCRIPTION:Submission deadline: 12th LEER Conference Education Economics\n
+ Event: 25–26 March 2027\nCity: Leuven\nFormat: In person\nhttps://feb.ku
+ leuven.be/drc/LEER/leer-conference-2027/abstract-submission-conference-lee
+ r-2027\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://feb.kuleuven.be/drc/LEER/leer-conference-2027/abstract-submissi
+ on-conference-leer-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-84d2a2947ba8@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: Workshop on Efficient NLP for Low-Resource Languages
+DESCRIPTION:Submission deadline: Workshop on Efficient NLP for Low-Resource
+  Languages\nEvent: 9–14 May 2027\nCity: Macau\nFormat: Hybrid\nhttps://f
+ lores-workshop.github.io/\nAlways check the details on the organizer's web
+ site.
+TRANSP:TRANSPARENT
+URL:https://flores-workshop.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-8d55a7a5a077@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: FENS Regional Meeting 2027
+DESCRIPTION:Submission deadline: FENS Regional Meeting 2027\nEvent: 26–29
+  May 2027\nCity: Istanbul\nFormat: In person\nhttps://frm2027.org/abstract
+ s\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://frm2027.org/abstracts
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-7dfc76477466@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Tote Tiere und (gestörte) Ordnung im Bild der Frühen Ne
+ uzeit
+DESCRIPTION:Submission deadline: Tote Tiere und (gestörte) Ordnung im Bild
+  der Frühen Neuzeit\nEvent: 12 March 2027\nCity: Augsburg\nFormat: Online
+ \nhttps://www.hsozkult.de/event/id/event-165985\nAlways check the details 
+ on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.hsozkult.de/event/id/event-165985
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-28ecdb1ba0dd@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Eleventh Annual Mergers and Acquisitions Research Centre 
+ Conference
+DESCRIPTION:Submission deadline: Eleventh Annual Mergers and Acquisitions R
+ esearch Centre Conference\nEvent: 14 June 2027\nCity: Bayes Business Schoo
+ l\nFormat: In person\nhttps://inomics.com/conference/eleventh-annual-merge
+ rs-and-acquisitions-research-centre-conference-1555867\nAlways check the d
+ etails on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://inomics.com/conference/eleventh-annual-mergers-and-acquisitions
+ -research-centre-conference-1555867
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-bcdf095186c0@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Protein quality control across compartments
+DESCRIPTION:Submission deadline: Protein quality control across compartment
+ s\nEvent: 18–23 April 2027\nCity: Lamandia (Bari)\nhttp://events.embo.or
+ g/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-1635af1cb634@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline: Europe in the World
@@ -733,8 +1510,22 @@ URL:https://councilforeuropeanstudies.org/opportunities/call-for-papers-ecr
  -phd-workshop-hosted-by-the-university-of-edinburghs-europa-institute/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-e22d6c0481e7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: 22nd International Conference on Pensions\, Insurance\, a
+ nd Savings
+DESCRIPTION:Submission deadline: 22nd International Conference on Pensions\
+ , Insurance\, and Savings\nEvent: 27–28 May 2027\nCity: Salerno\nFormat:
+  In person\nhttps://international-pension-conference.com/\nAlways check th
+ e details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://international-pension-conference.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-3dba3e637df0@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 8th International Conference on Public Policy
@@ -746,8 +1537,67 @@ TRANSP:TRANSPARENT
 URL:https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-1854d7dad9e2@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Les tentations artistiques dans les écrits du XIXe sièc
+ le : poésie et prose
+DESCRIPTION:Submission deadline: Les tentations artistiques dans les écrit
+ s du XIXe siècle : poésie et prose\nEvent: 17 April 2027\nCity: Nation\n
+ Format: In person\nhttps://www.fabula.org/actualites/138126/journee-d-etud
+ es-les-tentations-artistiques-dans-les-ecrits-du.html\nAlways check the de
+ tails on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fabula.org/actualites/138126/journee-d-etudes-les-tentation
+ s-artistiques-dans-les-ecrits-du.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-c109ab290712@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: ifo Dresden Workshop on Macroeconomics and International 
+ Finance 2027
+DESCRIPTION:Submission deadline: ifo Dresden Workshop on Macroeconomics and
+  International Finance 2027\nEvent: 22–23 April 2027\nCity: Dresden\nFor
+ mat: In person\nhttps://www.ifo.de/veranstaltung/2027-04-22/ifo-dresden-wo
+ rkshop-macroeconomics-international-finance-2027\nAlways check the details
+  on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.ifo.de/veranstaltung/2027-04-22/ifo-dresden-workshop-macroe
+ conomics-international-finance-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-9a958fbb2142@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Microglia in health and disease
+DESCRIPTION:Submission deadline: Microglia in health and disease\nEvent: 27
+ –30 April 2027\nCity: Genova\nFormat: In person\nhttps://meetings.embo.o
+ rg/event/27-microglia\nAlways check the details on the organizer's website
+ .
+TRANSP:TRANSPARENT
+URL:https://meetings.embo.org/event/27-microglia
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-842c372f8674@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 7th International Conference on the Entrepreneurial Ecosy
+ stem (ICEE 2027)
+DESCRIPTION:Submission deadline: 7th International Conference on the Entrep
+ reneurial Ecosystem (ICEE 2027)\nEvent: 5–8 May 2027\nCity: Kigali\nForm
+ at: In person\nhttps://calenda.org/1446591\nAlways check the details on th
+ e organizer's website.
+TRANSP:TRANSPARENT
+URL:https://calenda.org/1446591
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-b032849f9b09@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Workshop Liberalismus im Konflikt. Konstellationen der Li
@@ -760,8 +1610,47 @@ TRANSP:TRANSPARENT
 URL:https://www.hsozkult.de/event/id/event-165930
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-4e9b47fa0703@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 2nd Piraeus International Economics Conference (PIEC)
+DESCRIPTION:Submission deadline: 2nd Piraeus International Economics Confer
+ ence (PIEC)\nEvent: 22–24 June 2027\nCity: Spetses\nFormat: In person\nh
+ ttps://piec.gr/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://piec.gr/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-9344a5e92154@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Military Welfare History Network conference
+DESCRIPTION:Submission deadline: Military Welfare History Network conferenc
+ e\nEvent: 1–2 July 2027\nCity: Antwerp\nFormat: In person\nhttps://milit
+ arywelfarehistory.com/2027-conference/\nAlways check the details on the or
+ ganizer's website.
+TRANSP:TRANSPARENT
+URL:https://militarywelfarehistory.com/2027-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-4c0e295f2c7e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 2027 ESIL Annual Conference on "International Law and Fut
+ ure(s)"
+DESCRIPTION:Submission deadline: 2027 ESIL Annual Conference on "Internatio
+ nal Law and Future(s)"\nEvent: 9–11 September 2027\nCity: Lisbon\nFormat
+ : In person\nhttps://esil2027.com/\nAlways check the details on the organi
+ zer's website.
+TRANSP:TRANSPARENT
+URL:https://esil2027.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-a7e78afafe07@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Vive la crise?! Autonomy and Heterodoxy in and of the Soc
@@ -777,7 +1666,7 @@ URL:https://cmb.hu-berlin.de/meldungen/vive-la-crise-autonomy-and-heterodox
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ef50746a6495@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: International Scientific Conference - Political Socializa
@@ -793,8 +1682,46 @@ URL:https://www.ipsa.org/na/event/international-scientific-conference-polit
  ical-socialization-contemporary-world-experiences
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-7b6b3d6f5dfc@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Workshop on High-Frequency Financial Econometrics
+DESCRIPTION:Submission deadline: Workshop on High-Frequency Financial Econo
+ metrics\nEvent: 26–27 April 2027\nCity: Freiburg im Breisgau\nFormat: In
+  person\nhttps://uni-freiburg.de/econ-econometrics/workshop-spring-27/\nAl
+ ways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://uni-freiburg.de/econ-econometrics/workshop-spring-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0dbadf03670f@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Mechano-Genomics and AI
+DESCRIPTION:Submission deadline: Mechano-Genomics and AI\nEvent: 3–5 May 
+ 2027\nCity: Baden\nFormat: In person\nhttp://events.embo.org/\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-727758444b65@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Cycling towards fate: cell-cycle control in development
+DESCRIPTION:Submission deadline: Cycling towards fate: cell-cycle control i
+ n development\nEvent: 7–10 June 2027\nCity: Amsterdam\nFormat: In person
+ \nhttp://events.embo.org/\nAlways check the details on the organizer's web
+ site.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-d8f89e62f056@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Writing Scottish Japan
@@ -805,8 +1732,22 @@ TRANSP:TRANSPARENT
 URL:https://forms.gle/VZtVprbGTt5vQR8Z7
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-b863d0889bf1@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Lymphatic tissues and germinal centres in immune reaction
+ s
+DESCRIPTION:Submission deadline: Lymphatic tissues and germinal centres in 
+ immune reactions\nEvent: 15–18 June 2027\nCity: Figueira da Foz\nFormat:
+  In person\nhttp://events.embo.org/\nAlways check the details on the organ
+ izer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-be9b2681cda7@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: 2027 Latin American & Caribbean Digital Humanities Sympos
@@ -819,8 +1760,50 @@ TRANSP:TRANSPARENT
 URL:https://guides.uflib.ufl.edu/lac-dh-symposium
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-8cd4b1250e32@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: 11th Annual Conference on the History of Recent Social Sc
+ ience (HISRESS)
+DESCRIPTION:Submission deadline: 11th Annual Conference on the History of R
+ ecent Social Science (HISRESS)\nEvent: 17–18 June 2027\nCity: Wien\nForm
+ at: In person\nhttps://hisress.org/cfp\nAlways check the details on the or
+ ganizer's website.
+TRANSP:TRANSPARENT
+URL:https://hisress.org/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-f8957eac782c@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: The Twenty-Eighth ACM Conference on Economics and Computa
+ tion
+DESCRIPTION:Submission deadline: The Twenty-Eighth ACM Conference on Econom
+ ics and Computation\nEvent: 12–16 July 2027\nCity: Chicago\nFormat: In p
+ erson\nhttps://ec27.sigecom.org/\nAlways check the details on the organize
+ r's website.
+TRANSP:TRANSPARENT
+URL:https://ec27.sigecom.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0b892b5405a6@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Konstruktionen des Falschen. Fälschung und Fake im Mitte
+ lalter
+DESCRIPTION:Submission deadline: Konstruktionen des Falschen. Fälschung un
+ d Fake im Mittelalter\nEvent: 22–25 February 2027\nCity: Münster\nForma
+ t: In person\nhttps://www.uni-muenster.de/FalseMed27/\nAlways check the de
+ tails on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.uni-muenster.de/FalseMed27/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-f6102cf92727@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: 7th Benjamin V. Cohen Peace Conference
@@ -832,8 +1815,21 @@ TRANSP:TRANSPARENT
 URL:https://www.ipsa.org/na/event/7th-benjamin-v-cohen-peace-conference
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-683f31805b52@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Active Territories: Sport and Leisure Conference 2027
+DESCRIPTION:Submission deadline: Active Territories: Sport and Leisure Conf
+ erence 2027\nEvent: 14–15 April 2027\nCity: Fes\nFormat: In person\nhttp
+ s://atsl-eklore.sciencesconf.org/?lang=en\nAlways check the details on the
+  organizer's website.
+TRANSP:TRANSPARENT
+URL:https://atsl-eklore.sciencesconf.org/?lang=en
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-a49a900b3e1e@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: 32nd International Lexical-Functional Grammar Conference
@@ -847,7 +1843,7 @@ URL:https://www.hf.uio.no/iln/english/research/news-and-events/events/confe
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a16c73f8f895@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Between Theology and Physiology: Religious\, Secular\, an
@@ -861,8 +1857,90 @@ TRANSP:TRANSPARENT
 URL:https://call-for-papers.sas.upenn.edu/node/110479
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-538f455793c7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Deadline: Ireland Spring Conference 2027
+DESCRIPTION:Submission deadline: Ireland Spring Conference 2027\nEvent: 5
+ –6 March 2027\nCity: Limerick\nFormat: In person\nhttps://iopireland-isc
+ 2027.eventsairsite.com/\nAlways check the details on the organizer's websi
+ te.
+TRANSP:TRANSPARENT
+URL:https://iopireland-isc2027.eventsairsite.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-9fc1ffc790c4@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Deadline: Crypto Asset Lab Conference 2027 – Living in hybrid fin
+ ance
+DESCRIPTION:Submission deadline: Crypto Asset Lab Conference 2027 – Livin
+ g in hybrid finance\nEvent: 5–6 April 2027\nCity: Milan\nFormat: Hybrid\
+ nhttps://cryptoassetlab.unimib.it/cal-conference/\nAlways check the detail
+ s on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://cryptoassetlab.unimib.it/cal-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-252b2e6cb304@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Cell polarity and membrane dynamics
+DESCRIPTION:Submission deadline: Cell polarity and membrane dynamics\nEvent
+ : 16–21 May 2027\nCity: Sant Feliu de Guíxols (Girona)\nhttp://events.e
+ mbo.org/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-23902e0e82e4@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: When Firms Train: Workshop on Effects of Apprenticeship a
+ nd Continuous Training
+DESCRIPTION:Submission deadline: When Firms Train: Workshop on Effects of A
+ pprenticeship and Continuous Training\nEvent: 21–22 May 2027\nCity: Brat
+ islava\nFormat: In person\nhttps://www.business.uzh.ch/en/research/profess
+ orships/personneleconomics2/Workshop.html\nAlways check the details on the
+  organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.business.uzh.ch/en/research/professorships/personneleconomi
+ cs2/Workshop.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-375991066e6d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: 5. Doktorand:innentreffen der Mommsen-Gesellschaft
+DESCRIPTION:Submission deadline: 5. Doktorand:innentreffen der Mommsen-Gese
+ llschaft\nEvent: 3–4 June 2027\nCity: Göttingen\nFormat: In person\nhtt
+ ps://mommsen-gesellschaft.de/aktuelles-aus-der-mg/5-doktorandinnentreffen-
+ der-mommsen-gesellschaft-in-goettingen/\nAlways check the details on the o
+ rganizer's website.
+TRANSP:TRANSPARENT
+URL:https://mommsen-gesellschaft.de/aktuelles-aus-der-mg/5-doktorandinnentr
+ effen-der-mommsen-gesellschaft-in-goettingen/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0656b4a740b6@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Images at the Margins
+DESCRIPTION:Submission deadline: Images at the Margins\nEvent: 24–25 June
+  2027\nCity: Macerata\nFormat: In person\nhttps://arthist.net/archive/5805
+ 2\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://arthist.net/archive/58052
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-79cd2fb51ded@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Children of the Nation
@@ -875,7 +1953,7 @@ URL:https://call-for-papers.sas.upenn.edu/node/110567
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-98630d4cebeb@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: German Abroad 7
@@ -886,8 +1964,34 @@ TRANSP:TRANSPARENT
 URL:https://germanabroad.info/de/conferences/german-abroad-7/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-1097fccf869e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: RNA meets protein decay
+DESCRIPTION:Submission deadline: RNA meets protein decay\nEvent: 3–6 May 
+ 2027\nCity: Fürstenfeldbruck\nFormat: In person\nhttp://events.embo.org/\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-45bc10731698@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: 16th PhD Student Conference in Macroeconomics
+DESCRIPTION:Submission deadline: 16th PhD Student Conference in Macroeconom
+ ics\nEvent: 19 May 2027\nCity: Nanterre\nFormat: In person\nhttps://econom
+ ix.fr/fr/colloques-et-workshops/16th-phd-student-conference-in-macroeconom
+ ics\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://economix.fr/fr/colloques-et-workshops/16th-phd-student-conferen
+ ce-in-macroeconomics
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-b8d7f2976224@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Synergien der Editorik
@@ -898,8 +2002,37 @@ TRANSP:TRANSPARENT
 URL:https://www.ag-edition.org/?page_id=28
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-c1bde1f36811@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
+ )
+DESCRIPTION:Submission deadline: XXI Meeting of the Spanish Society for Neu
+ roscience (SENC)\nEvent: 1–3 September 2027\nCity: Zaragoza\nFormat: In 
+ person\nhttp://www.senc.es\nAlways check the details on the organizer's we
+ bsite.
+TRANSP:TRANSPARENT
+URL:http://www.senc.es
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0350faa2025d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Deadline: Euro Autism and Integrated Mental Healthcare Conference
+DESCRIPTION:Submission deadline: Euro Autism and Integrated Mental Healthca
+ re Conference\nEvent: 5–6 April 2027\nCity: Île-de-France\nFormat: Hybr
+ id\nhttps://www.fens.org/news-activities/fens-and-societies-calendar/meeti
+ ng-event/euro-autism-and-integrated-mental-healthcare-conference\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/euro-autism-and-integrated-mental-healthcare-conference
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-0082004846de@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: 13th Cambridge Conference on Language Endangerment
@@ -914,7 +2047,7 @@ URL:https://www.mmll.cam.ac.uk/research/cambridge-endangered-languages-and-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6510b05bc09f@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: El Espíritu y la Missio Dei: continuidades y discontinui
@@ -928,7 +2061,7 @@ URL:https://www.scptheology.org/es/call-for-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8ff552c0f663@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: The Spirit and the Missio Dei: Continuities and Discontin
@@ -942,7 +2075,7 @@ URL:https://www.scptheology.org/call-for-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-dd1952225299@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: GLOCAL 2027 Conference on Linguistic SocioCultural Anthro
@@ -956,8 +2089,51 @@ TRANSP:TRANSPARENT
 URL:https://glocal-consortium.link/theglocal2027/cfp/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-cfa76c16076a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Deadline: RC32 Essay Competition for New Scholars from the Economic
+  South
+DESCRIPTION:Submission deadline: RC32 Essay Competition for New Scholars fr
+ om the Economic South\nEvent: 21 March 2027\nCity: Online\nFormat: Online\
+ nhttps://www.isa-sociology.org/call-for-submissions-rc32-essay-competition
+ -for-new-scholars-from-the-economic-south\nAlways check the details on the
+  organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.isa-sociology.org/call-for-submissions-rc32-essay-competiti
+ on-for-new-scholars-from-the-economic-south
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-bcc8c418ef75@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Deadline: Antifeminismus als Demokratiehindernis. Antidemokratische
+  Narrative in Geschichte und Gegenwart
+DESCRIPTION:Submission deadline: Antifeminismus als Demokratiehindernis. An
+ tidemokratische Narrative in Geschichte und Gegenwart\nEvent: 30 April –
+  2 May 2027\nCity: Bad Urach\nFormat: In person\nhttps://frauen-und-geschi
+ chte.de/website.php\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://frauen-und-geschichte.de/website.php
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-2cc2741dd9cd@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Deadline: Condensed Matter and Quantum Materials (CMQM) 2027
+DESCRIPTION:Submission deadline: Condensed Matter and Quantum Materials (CM
+ QM) 2027\nEvent: 28–30 June 2027\nCity: Cambridge\nFormat: In person\nht
+ tps://iop-cmqm2027.eventsairsite.com/\nAlways check the details on the org
+ anizer's website.
+TRANSP:TRANSPARENT
+URL:https://iop-cmqm2027.eventsairsite.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-7c52be0535b8@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline: 4th ABS World Conference
@@ -968,8 +2144,91 @@ TRANSP:TRANSPARENT
 URL:https://absworld2027.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-183e2e9b4471@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Physiology in Focus 2027
+DESCRIPTION:Submission deadline: Physiology in Focus 2027\nEvent: 1–4 Jul
+ y 2027\nCity: Stockholm\nFormat: In person\nhttps://www.physiologyinfocus2
+ 027.com/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.physiologyinfocus2027.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-f78286aeb055@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Coulisses rédactionnelles et éditoriales. Fabriquer\, f
+ aire vivre un périodique (1920-1980)
+DESCRIPTION:Submission deadline: Coulisses rédactionnelles et éditoriales
+ . Fabriquer\, faire vivre un périodique (1920-1980)\nEvent: 10–11 Decem
+ ber 2027\nCity: Paris\nFormat: In person\nhttps://www.fabula.org/actualite
+ s/138201/coulisses-redactionnelles-et-editoriales-fabriquer-faire-vivre-un
+ -periodique-1920-1980.html\nAlways check the details on the organizer's we
+ bsite.
+TRANSP:TRANSPARENT
+URL:https://www.fabula.org/actualites/138201/coulisses-redactionnelles-et-e
+ ditoriales-fabriquer-faire-vivre-un-periodique-1920-1980.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-aa1f3a8eb954@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Global Flood Partnership annual meeting 2027
+DESCRIPTION:Submission deadline: Global Flood Partnership annual meeting 20
+ 27\nEvent: 14–16 June 2027\nCity: Luxembourg\nFormat: In person\nhttps:/
+ /www.globalfloo\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.globalfloo
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-926471633099@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: Charles le Temeraire\, duc de Bourgogne et de Lorraine 14
+ 77-2027: 550° anniversaire de la bataille de Nancy
+DESCRIPTION:Submission deadline: Charles le Temeraire\, duc de Bourgogne et
+  de Lorraine 1477-2027: 550° anniversaire de la bataille de Nancy\nEvent:
+  17–19 November 2027\nCity: Nancy\nFormat: In person\nhttps://www.hsozku
+ lt.de/event/id/event-165966\nAlways check the details on the organizer's w
+ ebsite.
+TRANSP:TRANSPARENT
+URL:https://www.hsozkult.de/event/id/event-165966
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b5e39db77a9f@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Deadline: ACM SIGPLAN International Conference on Functional Progra
+ mming
+DESCRIPTION:Submission deadline: ACM SIGPLAN International Conference on Fu
+ nctional Programming\nEvent: 26 September – 1 October 2027\nCity: Nijmeg
+ en\nFormat: In person\nhttps://icfp27.sigplan.org/\nAlways check the detai
+ ls on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://icfp27.sigplan.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-d0a8ad76332a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: Endocytosis: from mechanisms and functions to evolution
+DESCRIPTION:Submission deadline: Endocytosis: from mechanisms and functions
+  to evolution\nEvent: 5–10 September 2027\nCity: Ischia\nFormat: In pers
+ on\nhttps://meetings.embo.org/event/27-endocytosis\nAlways check the detai
+ ls on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://meetings.embo.org/event/27-endocytosis
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-192394d92287@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline: Rethinking the Global Order – JAGR Annual Conference 20
@@ -980,5 +2239,133 @@ DESCRIPTION:Submission deadline: Rethinking the Global Order – JAGR Annua
  he organizer's website.
 TRANSP:TRANSPARENT
 URL:https://www.jagr.jp/2027-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-532df2e251ee@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: The Brain Conference on Decoding Somatosensory Ganglia: F
+ unction\, Hyperexcitability\, and Pain Therapeutics
+DESCRIPTION:Submission deadline: The Brain Conference on Decoding Somatosen
+ sory Ganglia: Function\, Hyperexcitability\, and Pain Therapeutics\nEvent:
+  28 June – 2 July 2027\nCity: Rungstedgaard\nFormat: In person\nhttps://
+ www.fens.org/news-activities/fens-and-societies-calendar/meeting-event/the
+ -brain-conference-on-decoding-somatosensory-ganglia\nAlways check the deta
+ ils on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/the-brain-conference-on-decoding-somatosensory-ganglia
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-17475b242989@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Deadline: e-INS 2027: The 5th Joint Congress of the INS European Ch
+ apters
+DESCRIPTION:Submission deadline: e-INS 2027: The 5th Joint Congress of the 
+ INS European Chapters\nEvent: 26–29 May 2027\nCity: Brussels\nFormat: In
+  person\nhttps://go.evvnt.com/3686594-0?pid=5053\nAlways check the details
+  on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://go.evvnt.com/3686594-0?pid=5053
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-d3e7211484b0@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: 15th UECE Conference on Economic and Financial Adjustment
+ s
+DESCRIPTION:Submission deadline: 15th UECE Conference on Economic and Finan
+ cial Adjustments\nEvent: 16 July 2027\nCity: Lisbon\nFormat: In person\nht
+ tps://uece2.rc.iseg.ulisboa.pt/events/2027/efae/conf2027.html\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://uece2.rc.iseg.ulisboa.pt/events/2027/efae/conf2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-7fe84717d041@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Evolving plant body plans: from cellular toolkits to terr
+ estrial architectures
+DESCRIPTION:Submission deadline: Evolving plant body plans: from cellular t
+ oolkits to terrestrial architectures\nEvent: 1–3 November 2027\nCity: Ta
+ ipei\nFormat: Hybrid\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-259c68834505@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Deadline: Lipid droplets and metabolism: from cell physiology to di
+ sease
+DESCRIPTION:Submission deadline: Lipid droplets and metabolism: from cell p
+ hysiology to disease\nEvent: 26 September – 1 October 2027\nCity: Sant F
+ eliu de Guixols\nFormat: In person\nhttp://events.embo.org/\nAlways check 
+ the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-ad33b5bf5550@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Deadline: Chromatin evolution from molecules to genomes
+DESCRIPTION:Submission deadline: Chromatin evolution from molecules to geno
+ mes\nEvent: 4–7 October 2027\nCity: Sant Feliu de Guíxols\nhttp://event
+ s.embo.org/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-4e266e9b38af@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Deadline: 2nd Asia Economics and Policy Forum (AEPF2027)
+DESCRIPTION:Submission deadline: 2nd Asia Economics and Policy Forum (AEPF2
+ 027)\nEvent: 20–21 July 2027\nCity: Singapore\nFormat: Hybrid\nhttps://a
+ epf.ear.com.sg/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://aepf.ear.com.sg/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0d064e414af9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
+ orders Conference
+DESCRIPTION:Submission deadline: Mitochondria & Brain Energetics in Neurode
+ velopment & Disorders Conference\nEvent: 24–27 September 2027\nCity: Dur
+ res\nFormat: In person\nhttps://fusion-conferences.com/conference/221?tab=
+ synopsis&utm_source=FENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&u
+ tm_id=MitoNeuro\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
+ ENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&utm_id=MitoNeuro
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-4b0e5180f7ea@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function
+DESCRIPTION:Submission deadline: The Making of Brain Circuits: From Cell Ty
+ pes to Function\nEvent: 25–29 October 2027\nCity: Rungstedgaard\nFormat:
+  In person\nhttps://www.fens.org/news-activities/fens-and-societies-calend
+ ar/meeting-event/the-making-of-brain-circuits-from-cell-types-to-function\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/the-making-of-brain-circuits-from-cell-types-to-function
 END:VEVENT
 END:VCALENDAR

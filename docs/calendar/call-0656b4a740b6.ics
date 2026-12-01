@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0656b4a740b6@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Images at the Margins
+DESCRIPTION:Event: 24–25 June 2027\nCity: Macerata\nFormat: In person\nht
+ tps://arthist.net/archive/58052\nAlways check the details on the organizer
+ 's website.
+URL:https://arthist.net/archive/58052
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Images at the Margins
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Images at the Margins
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Images at the Margins
+END:VALARM
+END:VEVENT
+END:VCALENDAR

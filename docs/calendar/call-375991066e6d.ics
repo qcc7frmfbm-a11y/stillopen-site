@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-375991066e6d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: 5. Doktorand:innentreffen der Mommsen-Gesellschaft
+DESCRIPTION:Event: 3–4 June 2027\nCity: Göttingen\nFormat: In person\nht
+ tps://mommsen-gesellschaft.de/aktuelles-aus-der-mg/5-doktorandinnentreffen
+ -der-mommsen-gesellschaft-in-goettingen/\nAlways check the details on the 
+ organizer's website.
+URL:https://mommsen-gesellschaft.de/aktuelles-aus-der-mg/5-doktorandinnentr
+ effen-der-mommsen-gesellschaft-in-goettingen/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 5. Doktorand:innentreffen der Mommsen-Gesel
+ lschaft
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 5. Doktorand:innentreffen der Mommsen-Gesel
+ lschaft
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 5. Doktorand:innentreffen der Mommsen-Gesell
+ schaft
+END:VALARM
+END:VEVENT
+END:VCALENDAR

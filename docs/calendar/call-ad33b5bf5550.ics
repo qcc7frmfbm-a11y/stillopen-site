@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ad33b5bf5550@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Deadline: Chromatin evolution from molecules to genomes
+DESCRIPTION:Event: 4–7 October 2027\nCity: Sant Feliu de Guíxols\nhttp:/
+ /events.embo.org/\nAlways check the details on the organizer's website.
+URL:http://events.embo.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Chromatin evolution from molecules to genom
+ es
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Chromatin evolution from molecules to genom
+ es
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Chromatin evolution from molecules to genome
+ s
+END:VALARM
+END:VEVENT
+END:VCALENDAR

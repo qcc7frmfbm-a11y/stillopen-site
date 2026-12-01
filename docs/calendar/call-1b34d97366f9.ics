@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1b34d97366f9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Ovarian biology
+DESCRIPTION:Event: 7–11 March 2027\nCity: Lloret de Mar\nhttp://events.em
+ bo.org/\nAlways check the details on the organizer's website.
+URL:http://events.embo.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ovarian biology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ovarian biology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ovarian biology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

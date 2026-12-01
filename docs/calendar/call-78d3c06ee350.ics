@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-78d3c06ee350@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: 8th International Young Finance Scholars Conference 2027
+DESCRIPTION:Event: 8–9 April 2027\nCity: Brighton\nFormat: Online\nhttps:
+ //www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-paper\nAlways
+  check the details on the organizer's website.
+URL:https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-pape
+ r
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 8th International Young Finance Scholars Co
+ nference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 8th International Young Finance Scholars Co
+ nference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 8th International Young Finance Scholars Con
+ ference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

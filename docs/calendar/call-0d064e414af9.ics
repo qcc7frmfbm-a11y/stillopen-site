@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0d064e414af9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
+ orders Conference
+DESCRIPTION:Event: 24–27 September 2027\nCity: Durres\nFormat: In person\
+ nhttps://fusion-conferences.com/conference/221?tab=synopsis&utm_source=FEN
+ S&utm_medium=Event+Listing&utm_campaign=MitoNeuro&utm_id=MitoNeuro\nAlways
+  check the details on the organizer's website.
+URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
+ ENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&utm_id=MitoNeuro
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mitochondria & Brain Energetics in Neurodev
+ elopment & Disorders Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mitochondria & Brain Energetics in Neurodev
+ elopment & Disorders Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mitochondria & Brain Energetics in Neurodeve
+ lopment & Disorders Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

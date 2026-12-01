@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-641b0754c410@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Values\, Trust\, and Reliability in Science (Graduate Con
+ ference)
+DESCRIPTION:Event: 13–14 May 2027\nCity: Seattle\nhttp://mms.philsci.org/
+ members/calendar/calendar_detail.php?eid=285363563\nAlways check the detai
+ ls on the organizer's website.
+URL:http://mms.philsci.org/members/calendar/calendar_detail.php?eid=2853635
+ 63
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Values\, Trust\, and Reliability in Science
+  (Graduate Conference)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Values\, Trust\, and Reliability in Science
+  (Graduate Conference)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Values\, Trust\, and Reliability in Science 
+ (Graduate Conference)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

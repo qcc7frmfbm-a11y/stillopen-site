@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7aca4f6076bf@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Graduate Conference in History and Philosophy of Science 
+ and Technology
+DESCRIPTION:Event: 2–3 April 2027\nCity: Toronto\nFormat: Hybrid\nhttp://
+ mms.philsci.org/members/calendar/calendar_detail.php?eid=283327711\nAlways
+  check the details on the organizer's website.
+URL:http://mms.philsci.org/members/calendar/calendar_detail.php?eid=2833277
+ 11
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Graduate Conference in History and Philosop
+ hy of Science and Technology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Graduate Conference in History and Philosop
+ hy of Science and Technology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Graduate Conference in History and Philosoph
+ y of Science and Technology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

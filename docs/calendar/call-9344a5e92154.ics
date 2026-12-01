@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9344a5e92154@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Military Welfare History Network conference
+DESCRIPTION:Event: 1–2 July 2027\nCity: Antwerp\nFormat: In person\nhttps
+ ://militarywelfarehistory.com/2027-conference/\nAlways check the details o
+ n the organizer's website.
+URL:https://militarywelfarehistory.com/2027-conference/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Military Welfare History Network conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Military Welfare History Network conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Military Welfare History Network conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

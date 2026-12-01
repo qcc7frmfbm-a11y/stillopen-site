@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f917882c7ef3@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Workshop in Empirical Macroeconomics
+DESCRIPTION:Event: 18–19 March 2027\nCity: Liechtenstein\nFormat: In pers
+ on\nhttps://liechtenstein-institut.li/en/news/call-for-papers-workshop-emp
+ irical-macroeconomics-2027\nAlways check the details on the organizer's we
+ bsite.
+URL:https://liechtenstein-institut.li/en/news/call-for-papers-workshop-empi
+ rical-macroeconomics-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop in Empirical Macroeconomics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop in Empirical Macroeconomics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop in Empirical Macroeconomics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

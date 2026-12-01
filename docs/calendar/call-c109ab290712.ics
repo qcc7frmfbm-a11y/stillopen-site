@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c109ab290712@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: ifo Dresden Workshop on Macroeconomics and International 
+ Finance 2027
+DESCRIPTION:Event: 22–23 April 2027\nCity: Dresden\nFormat: In person\nht
+ tps://www.ifo.de/veranstaltung/2027-04-22/ifo-dresden-workshop-macroeconom
+ ics-international-finance-2027\nAlways check the details on the organizer'
+ s website.
+URL:https://www.ifo.de/veranstaltung/2027-04-22/ifo-dresden-workshop-macroe
+ conomics-international-finance-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ifo Dresden Workshop on Macroeconomics and 
+ International Finance 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ifo Dresden Workshop on Macroeconomics and 
+ International Finance 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ifo Dresden Workshop on Macroeconomics and I
+ nternational Finance 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

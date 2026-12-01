@@ -6,8 +6,34 @@ METHOD:PUBLISH
 X-WR-CALNAME:Still Open – deadlines: Medical and health sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
+UID:deadline-a199d2e25ef3@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: 52nd Meeting of the European Brain and Behaviour Society 
+ (EBBS)
+DESCRIPTION:Submission deadline: 52nd Meeting of the European Brain and Beh
+ aviour Society (EBBS)\nEvent: 29 June – 2 July 2027\nCity: Dublin\nForma
+ t: In person\nhttps://ebbs2027.azuleon.org/\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:https://ebbs2027.azuleon.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-1b34d97366f9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Ovarian biology
+DESCRIPTION:Submission deadline: Ovarian biology\nEvent: 7–11 March 2027\
+ nCity: Lloret de Mar\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -20,5 +46,174 @@ DESCRIPTION:Submission deadline: The Architecture of Healthcare: Rights\, D
 TRANSP:TRANSPARENT
 URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
  cess-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-fa1991c13e0d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
+DESCRIPTION:Submission deadline: International SynAGE Conference on Healthy
+  Ageing\nEvent: 10–12 March 2027\nCity: Magdeburg\nFormat: In person\nht
+ tp://rtg2413.med.ovgu.de/isync2\nAlways check the details on the organizer
+ 's website.
+TRANSP:TRANSPARENT
+URL:http://rtg2413.med.ovgu.de/isync2
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b5dc4248d10e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 3rd Global Summit on Neuroscience\, Neurology and Brain D
+ isorders
+DESCRIPTION:Submission deadline: 3rd Global Summit on Neuroscience\, Neurol
+ ogy and Brain Disorders\nEvent: 29–30 March 2027\nCity: Zürich\nFormat:
+  In person\nhttps://neurology.researchconnects.org/\nAlways check the deta
+ ils on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://neurology.researchconnects.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-2fcffdb2222c@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Call for Symposia for K-Brain 2027
+DESCRIPTION:Submission deadline: Call for Symposia for K-Brain 2027\nEvent:
+  6–8 September 2027\nCity: Gyeongju\nhttps://www.ksbns.org/\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.ksbns.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-8d55a7a5a077@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: FENS Regional Meeting 2027
+DESCRIPTION:Submission deadline: FENS Regional Meeting 2027\nEvent: 26–29
+  May 2027\nCity: Istanbul\nFormat: In person\nhttps://frm2027.org/abstract
+ s\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://frm2027.org/abstracts
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-9a958fbb2142@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Microglia in health and disease
+DESCRIPTION:Submission deadline: Microglia in health and disease\nEvent: 27
+ –30 April 2027\nCity: Genova\nFormat: In person\nhttps://meetings.embo.o
+ rg/event/27-microglia\nAlways check the details on the organizer's website
+ .
+TRANSP:TRANSPARENT
+URL:https://meetings.embo.org/event/27-microglia
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b863d0889bf1@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Lymphatic tissues and germinal centres in immune reaction
+ s
+DESCRIPTION:Submission deadline: Lymphatic tissues and germinal centres in 
+ immune reactions\nEvent: 15–18 June 2027\nCity: Figueira da Foz\nFormat:
+  In person\nhttp://events.embo.org/\nAlways check the details on the organ
+ izer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-c1bde1f36811@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
+ )
+DESCRIPTION:Submission deadline: XXI Meeting of the Spanish Society for Neu
+ roscience (SENC)\nEvent: 1–3 September 2027\nCity: Zaragoza\nFormat: In 
+ person\nhttp://www.senc.es\nAlways check the details on the organizer's we
+ bsite.
+TRANSP:TRANSPARENT
+URL:http://www.senc.es
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0350faa2025d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Deadline: Euro Autism and Integrated Mental Healthcare Conference
+DESCRIPTION:Submission deadline: Euro Autism and Integrated Mental Healthca
+ re Conference\nEvent: 5–6 April 2027\nCity: Île-de-France\nFormat: Hybr
+ id\nhttps://www.fens.org/news-activities/fens-and-societies-calendar/meeti
+ ng-event/euro-autism-and-integrated-mental-healthcare-conference\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/euro-autism-and-integrated-mental-healthcare-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-532df2e251ee@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: The Brain Conference on Decoding Somatosensory Ganglia: F
+ unction\, Hyperexcitability\, and Pain Therapeutics
+DESCRIPTION:Submission deadline: The Brain Conference on Decoding Somatosen
+ sory Ganglia: Function\, Hyperexcitability\, and Pain Therapeutics\nEvent:
+  28 June – 2 July 2027\nCity: Rungstedgaard\nFormat: In person\nhttps://
+ www.fens.org/news-activities/fens-and-societies-calendar/meeting-event/the
+ -brain-conference-on-decoding-somatosensory-ganglia\nAlways check the deta
+ ils on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/the-brain-conference-on-decoding-somatosensory-ganglia
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-17475b242989@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Deadline: e-INS 2027: The 5th Joint Congress of the INS European Ch
+ apters
+DESCRIPTION:Submission deadline: e-INS 2027: The 5th Joint Congress of the 
+ INS European Chapters\nEvent: 26–29 May 2027\nCity: Brussels\nFormat: In
+  person\nhttps://go.evvnt.com/3686594-0?pid=5053\nAlways check the details
+  on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://go.evvnt.com/3686594-0?pid=5053
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0d064e414af9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
+ orders Conference
+DESCRIPTION:Submission deadline: Mitochondria & Brain Energetics in Neurode
+ velopment & Disorders Conference\nEvent: 24–27 September 2027\nCity: Dur
+ res\nFormat: In person\nhttps://fusion-conferences.com/conference/221?tab=
+ synopsis&utm_source=FENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&u
+ tm_id=MitoNeuro\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
+ ENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&utm_id=MitoNeuro
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-4b0e5180f7ea@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function
+DESCRIPTION:Submission deadline: The Making of Brain Circuits: From Cell Ty
+ pes to Function\nEvent: 25–29 October 2027\nCity: Rungstedgaard\nFormat:
+  In person\nhttps://www.fens.org/news-activities/fens-and-societies-calend
+ ar/meeting-event/the-making-of-brain-circuits-from-cell-types-to-function\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/the-making-of-brain-circuits-from-cell-types-to-function
 END:VEVENT
 END:VCALENDAR

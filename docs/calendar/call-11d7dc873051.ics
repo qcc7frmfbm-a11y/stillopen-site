@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-11d7dc873051@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: AAC – Congrès de Tours – 2027 – Surveillances et 
+ émancipations au prisme des corps et des techniques
+DESCRIPTION:City: Tours\nFormat: In person\nhttps://afs-socio.fr/aac-congre
+ s-de-tours-2027-surveillances-et-emancipations-au-prisme-des-corps-et-des-
+ techniques/\nAlways check the details on the organizer's website.
+URL:https://afs-socio.fr/aac-congres-de-tours-2027-surveillances-et-emancip
+ ations-au-prisme-des-corps-et-des-techniques/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: AAC – Congrès de Tours – 2027 – Surv
+ eillances et émancipations au prisme des corps et des techniques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: AAC – Congrès de Tours – 2027 – Surv
+ eillances et émancipations au prisme des corps et des techniques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: AAC – Congrès de Tours – 2027 – Surve
+ illances et émancipations au prisme des corps et des techniques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

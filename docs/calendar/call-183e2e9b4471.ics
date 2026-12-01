@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-183e2e9b4471@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Physiology in Focus 2027
+DESCRIPTION:Event: 1–4 July 2027\nCity: Stockholm\nFormat: In person\nhtt
+ ps://www.physiologyinfocus2027.com/\nAlways check the details on the organ
+ izer's website.
+URL:https://www.physiologyinfocus2027.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Physiology in Focus 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Physiology in Focus 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Physiology in Focus 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

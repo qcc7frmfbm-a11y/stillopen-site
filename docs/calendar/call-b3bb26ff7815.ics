@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b3bb26ff7815@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: FEBS Young Scientists’ Forum 2027
+DESCRIPTION:Event: 1–3 July 2027\nCity: Pärnu\nFormat: In person\nhttps:
+ //febscongress.org/ysf-welcome/\nAlways check the details on the organizer
+ 's website.
+URL:https://febscongress.org/ysf-welcome/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: FEBS Young Scientists’ Forum 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: FEBS Young Scientists’ Forum 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: FEBS Young Scientists’ Forum 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

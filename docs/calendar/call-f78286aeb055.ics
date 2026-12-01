@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f78286aeb055@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Coulisses rédactionnelles et éditoriales. Fabriquer\, f
+ aire vivre un périodique (1920-1980)
+DESCRIPTION:Event: 10–11 December 2027\nCity: Paris\nFormat: In person\nh
+ ttps://www.fabula.org/actualites/138201/coulisses-redactionnelles-et-edito
+ riales-fabriquer-faire-vivre-un-periodique-1920-1980.html\nAlways check th
+ e details on the organizer's website.
+URL:https://www.fabula.org/actualites/138201/coulisses-redactionnelles-et-e
+ ditoriales-fabriquer-faire-vivre-un-periodique-1920-1980.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Coulisses rédactionnelles et éditoriales.
+  Fabriquer\, faire vivre un périodique (1920-1980)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Coulisses rédactionnelles et éditoriales.
+  Fabriquer\, faire vivre un périodique (1920-1980)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Coulisses rédactionnelles et éditoriales. 
+ Fabriquer\, faire vivre un périodique (1920-1980)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

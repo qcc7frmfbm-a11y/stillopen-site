@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d0a8ad76332a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: Endocytosis: from mechanisms and functions to evolution
+DESCRIPTION:Event: 5–10 September 2027\nCity: Ischia\nFormat: In person\n
+ https://meetings.embo.org/event/27-endocytosis\nAlways check the details o
+ n the organizer's website.
+URL:https://meetings.embo.org/event/27-endocytosis
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Endocytosis: from mechanisms and functions 
+ to evolution
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Endocytosis: from mechanisms and functions 
+ to evolution
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Endocytosis: from mechanisms and functions t
+ o evolution
+END:VALARM
+END:VEVENT
+END:VCALENDAR

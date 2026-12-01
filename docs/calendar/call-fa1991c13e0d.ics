@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-fa1991c13e0d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
+DESCRIPTION:Event: 10–12 March 2027\nCity: Magdeburg\nFormat: In person\n
+ http://rtg2413.med.ovgu.de/isync2\nAlways check the details on the organiz
+ er's website.
+URL:http://rtg2413.med.ovgu.de/isync2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International SynAGE Conference on Healthy 
+ Ageing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International SynAGE Conference on Healthy 
+ Ageing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International SynAGE Conference on Healthy A
+ geing
+END:VALARM
+END:VEVENT
+END:VCALENDAR

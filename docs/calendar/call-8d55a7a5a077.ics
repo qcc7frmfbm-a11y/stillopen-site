@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8d55a7a5a077@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: FENS Regional Meeting 2027
+DESCRIPTION:Event: 26–29 May 2027\nCity: Istanbul\nFormat: In person\nhtt
+ ps://frm2027.org/abstracts\nAlways check the details on the organizer's we
+ bsite.
+URL:https://frm2027.org/abstracts
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: FENS Regional Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: FENS Regional Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: FENS Regional Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

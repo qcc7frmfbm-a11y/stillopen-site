@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e22d6c0481e7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: 22nd International Conference on Pensions\, Insurance\, a
+ nd Savings
+DESCRIPTION:Event: 27–28 May 2027\nCity: Salerno\nFormat: In person\nhttp
+ s://international-pension-conference.com/\nAlways check the details on the
+  organizer's website.
+URL:https://international-pension-conference.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 22nd International Conference on Pensions\,
+  Insurance\, and Savings
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 22nd International Conference on Pensions\,
+  Insurance\, and Savings
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 22nd International Conference on Pensions\, 
+ Insurance\, and Savings
+END:VALARM
+END:VEVENT
+END:VCALENDAR

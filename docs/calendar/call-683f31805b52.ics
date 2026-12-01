@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-683f31805b52@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Active Territories: Sport and Leisure Conference 2027
+DESCRIPTION:Event: 14–15 April 2027\nCity: Fes\nFormat: In person\nhttps:
+ //atsl-eklore.sciencesconf.org/?lang=en\nAlways check the details on the o
+ rganizer's website.
+URL:https://atsl-eklore.sciencesconf.org/?lang=en
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Active Territories: Sport and Leisure Confe
+ rence 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Active Territories: Sport and Leisure Confe
+ rence 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Active Territories: Sport and Leisure Confer
+ ence 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dd11adafcc7b@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: River Rhine Basin Conference 2027
+DESCRIPTION:Event: 24–26 May 2027\nCity: Koblenz\nFormat: In person\nhttp
+ s://rhineriverbasinconference.org/\nAlways check the details on the organi
+ zer's website.
+URL:https://rhineriverbasinconference.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: River Rhine Basin Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: River Rhine Basin Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: River Rhine Basin Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

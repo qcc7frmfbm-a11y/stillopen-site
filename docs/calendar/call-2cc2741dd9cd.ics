@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2cc2741dd9cd@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Deadline: Condensed Matter and Quantum Materials (CMQM) 2027
+DESCRIPTION:Event: 28–30 June 2027\nCity: Cambridge\nFormat: In person\nh
+ ttps://iop-cmqm2027.eventsairsite.com/\nAlways check the details on the or
+ ganizer's website.
+URL:https://iop-cmqm2027.eventsairsite.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Condensed Matter and Quantum Materials (CMQ
+ M) 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Condensed Matter and Quantum Materials (CMQ
+ M) 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Condensed Matter and Quantum Materials (CMQM
+ ) 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

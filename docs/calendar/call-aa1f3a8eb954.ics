@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-aa1f3a8eb954@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Global Flood Partnership annual meeting 2027
+DESCRIPTION:Event: 14–16 June 2027\nCity: Luxembourg\nFormat: In person\n
+ https://www.globalfloo\nAlways check the details on the organizer's websit
+ e.
+URL:https://www.globalfloo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Global Flood Partnership annual meeting 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Global Flood Partnership annual meeting 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Global Flood Partnership annual meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

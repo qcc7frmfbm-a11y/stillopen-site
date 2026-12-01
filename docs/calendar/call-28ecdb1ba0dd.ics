@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-28ecdb1ba0dd@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Eleventh Annual Mergers and Acquisitions Research Centre 
+ Conference
+DESCRIPTION:Event: 14 June 2027\nCity: Bayes Business School\nFormat: In pe
+ rson\nhttps://inomics.com/conference/eleventh-annual-mergers-and-acquisiti
+ ons-research-centre-conference-1555867\nAlways check the details on the or
+ ganizer's website.
+URL:https://inomics.com/conference/eleventh-annual-mergers-and-acquisitions
+ -research-centre-conference-1555867
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Eleventh Annual Mergers and Acquisitions Re
+ search Centre Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Eleventh Annual Mergers and Acquisitions Re
+ search Centre Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Eleventh Annual Mergers and Acquisitions Res
+ earch Centre Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

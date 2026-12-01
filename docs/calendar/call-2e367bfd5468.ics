@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2e367bfd5468@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Active learning and foreign policy: Games\, pedagogy\, an
+ d practice
+DESCRIPTION:Event: 24 March 2027\nCity: Queen Mary University of London\nFo
+ rmat: In person\nhttps://www.bisa.ac.uk/news/call-workshop-participants-ac
+ tive-learning-and-foreign-policy-games-pedagogy-and-practice\nAlways check
+  the details on the organizer's website.
+URL:https://www.bisa.ac.uk/news/call-workshop-participants-active-learning-
+ and-foreign-policy-games-pedagogy-and-practice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Active learning and foreign policy: Games\,
+  pedagogy\, and practice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Active learning and foreign policy: Games\,
+  pedagogy\, and practice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Active learning and foreign policy: Games\, 
+ pedagogy\, and practice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

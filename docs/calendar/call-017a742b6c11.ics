@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-017a742b6c11@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: West Indies Economic Conference
+DESCRIPTION:Event: 11 March 2027\nCity: Kingston\nFormat: In person\nhttps:
+ //inomics.com/conference/west-indies-economic-conference-1555399\nAlways c
+ heck the details on the organizer's website.
+URL:https://inomics.com/conference/west-indies-economic-conference-1555399
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: West Indies Economic Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: West Indies Economic Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: West Indies Economic Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

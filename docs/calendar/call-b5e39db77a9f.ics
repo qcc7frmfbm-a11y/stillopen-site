@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b5e39db77a9f@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Deadline: ACM SIGPLAN International Conference on Functional Progra
+ mming
+DESCRIPTION:Event: 26 September – 1 October 2027\nCity: Nijmegen\nFormat:
+  In person\nhttps://icfp27.sigplan.org/\nAlways check the details on the o
+ rganizer's website.
+URL:https://icfp27.sigplan.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ACM SIGPLAN International Conference on Fun
+ ctional Programming
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ACM SIGPLAN International Conference on Fun
+ ctional Programming
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ACM SIGPLAN International Conference on Func
+ tional Programming
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f8957eac782c@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: The Twenty-Eighth ACM Conference on Economics and Computa
+ tion
+DESCRIPTION:Event: 12–16 July 2027\nCity: Chicago\nFormat: In person\nhtt
+ ps://ec27.sigecom.org/\nAlways check the details on the organizer's websit
+ e.
+URL:https://ec27.sigecom.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Twenty-Eighth ACM Conference on Economi
+ cs and Computation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Twenty-Eighth ACM Conference on Economi
+ cs and Computation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Twenty-Eighth ACM Conference on Economic
+ s and Computation
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-84d2a2947ba8@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: Workshop on Efficient NLP for Low-Resource Languages
+DESCRIPTION:Event: 9–14 May 2027\nCity: Macau\nFormat: Hybrid\nhttps://fl
+ ores-workshop.github.io/\nAlways check the details on the organizer's webs
+ ite.
+URL:https://flores-workshop.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Efficient NLP for Low-Resource 
+ Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Efficient NLP for Low-Resource 
+ Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Efficient NLP for Low-Resource L
+ anguages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

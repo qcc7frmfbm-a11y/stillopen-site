@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d77d8670ba15@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: ECREA OSC Conference 2027: From the Ground Up – How Com
+ munication Builds and Transforms Organisations
+DESCRIPTION:Event: 21–23 June 2027\nCity: Tarragona\nFormat: In person\nh
+ ttps://www.comunicacio.urv.cat/en/research/ecrea-osc/\nAlways check the de
+ tails on the organizer's website.
+URL:https://www.comunicacio.urv.cat/en/research/ecrea-osc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ECREA OSC Conference 2027: From the Ground 
+ Up – How Communication Builds and Transforms Organisations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ECREA OSC Conference 2027: From the Ground 
+ Up – How Communication Builds and Transforms Organisations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ECREA OSC Conference 2027: From the Ground U
+ p – How Communication Builds and Transforms Organisations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

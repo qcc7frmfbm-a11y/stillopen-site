@@ -3,21 +3,32 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Still Open — deadlines: Engineering and technology
+X-WR-CALNAME:Still Open – deadlines: Engineering and technology
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-UID:deadline-2112f58a1f30@still-open
-DTSTAMP:20261130T225142Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Deadline: Knowledge and Innovation in the Context of Global Transfo
- rmations: Canadian International Conference CIMEGS-IC 2027
-DESCRIPTION:Submission deadline: Knowledge and Innovation in the Context of
-  Global Transformations: Canadian International Conference CIMEGS-IC 2027\
- nEvent: 21–23 March 2027\nCity: Hammamet\nFormat: Hybrid\nhttps://events
- .cimeg.ca/cimegs-ic2027/\nAlways check the details on the organizer's webs
- ite.
+UID:deadline-29605edc9a9d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Rethink Church Space
+DESCRIPTION:Submission deadline: Rethink Church Space\nEvent: 21 January 20
+ 27\nCity: Éveux\nFormat: In person\nhttps://arthist.net/archive/58061\nAl
+ ways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://events.cimeg.ca/cimegs-ic2027/
+URL:https://arthist.net/archive/58061
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-952ee4342584@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
+DESCRIPTION:Submission deadline: ACM Multimedia Systems Conference 2027\nEv
+ ent: 30 March – 2 April 2027\nCity: Ghent\nFormat: In person\nhttps://cr
+ eativetechnologieslab.xyz/workshops/human-centered-multimedia-systems/\nAl
+ ways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
+ -systems/
 END:VEVENT
 END:VCALENDAR

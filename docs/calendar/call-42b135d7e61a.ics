@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-42b135d7e61a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Biennial European Astrobiology Conference (BEACON)
+DESCRIPTION:Event: 25–30 May 2027\nCity: Tartu\nFormat: In person\nhttps:
+ //europeanastrobiology.eu/beacon-27/\nAlways check the details on the orga
+ nizer's website.
+URL:https://europeanastrobiology.eu/beacon-27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Biennial European Astrobiology Conference (
+ BEACON)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Biennial European Astrobiology Conference (
+ BEACON)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Biennial European Astrobiology Conference (B
+ EACON)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

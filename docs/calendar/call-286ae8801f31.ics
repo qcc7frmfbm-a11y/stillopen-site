@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-286ae8801f31@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: New Directions in Church History: How to Think about Conv
+ ersion?
+DESCRIPTION:Event: 9 April 2027\nCity: Online only\nFormat: Online\nhttps:/
+ /www.churchhistory.org/ehs-post-graduate-online-symposium-call-for-papers-
+ new-directions-in-church-history-how-to-think-about-conversion\nAlways che
+ ck the details on the organizer's website.
+URL:https://www.churchhistory.org/ehs-post-graduate-online-symposium-call-f
+ or-papers-new-directions-in-church-history-how-to-think-about-conversion
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: New Directions in Church History: How to Th
+ ink about Conversion?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: New Directions in Church History: How to Th
+ ink about Conversion?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: New Directions in Church History: How to Thi
+ nk about Conversion?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

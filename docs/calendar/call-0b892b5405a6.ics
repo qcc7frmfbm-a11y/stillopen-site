@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0b892b5405a6@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Konstruktionen des Falschen. Fälschung und Fake im Mitte
+ lalter
+DESCRIPTION:Event: 22–25 February 2027\nCity: Münster\nFormat: In person
+ \nhttps://www.uni-muenster.de/FalseMed27/\nAlways check the details on the
+  organizer's website.
+URL:https://www.uni-muenster.de/FalseMed27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Konstruktionen des Falschen. Fälschung und
+  Fake im Mittelalter
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Konstruktionen des Falschen. Fälschung und
+  Fake im Mittelalter
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Konstruktionen des Falschen. Fälschung und 
+ Fake im Mittelalter
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-538f455793c7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Deadline: Ireland Spring Conference 2027
+DESCRIPTION:Event: 5–6 March 2027\nCity: Limerick\nFormat: In person\nhtt
+ ps://iopireland-isc2027.eventsairsite.com/\nAlways check the details on th
+ e organizer's website.
+URL:https://iopireland-isc2027.eventsairsite.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ireland Spring Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ireland Spring Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ireland Spring Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

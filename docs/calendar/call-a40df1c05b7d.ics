@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a40df1c05b7d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: EGU General Assembly 2027
+DESCRIPTION:Event: 4–9 April 2027\nCity: Vienna\nFormat: Hybrid\nhttps://
+ www.egu27.eu/\nAlways check the details on the organizer's website.
+URL:https://www.egu27.eu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: EGU General Assembly 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: EGU General Assembly 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: EGU General Assembly 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

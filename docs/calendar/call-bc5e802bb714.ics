@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bc5e802bb714@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: 25th International Conference on African Economics and De
+ velopment
+DESCRIPTION:Event: 4 February 2027\nCity: Toronto\nFormat: In person\nhttps
+ ://internationalconference.ca/conference/25th-international-conference-afr
+ ican-economics-and-development/\nAlways check the details on the organizer
+ 's website.
+URL:https://internationalconference.ca/conference/25th-international-confer
+ ence-african-economics-and-development/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 25th International Conference on African Ec
+ onomics and Development
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 25th International Conference on African Ec
+ onomics and Development
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 25th International Conference on African Eco
+ nomics and Development
+END:VALARM
+END:VEVENT
+END:VCALENDAR

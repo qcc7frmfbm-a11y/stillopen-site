@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1854d7dad9e2@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Les tentations artistiques dans les écrits du XIXe sièc
+ le : poésie et prose
+DESCRIPTION:Event: 17 April 2027\nCity: Nation\nFormat: In person\nhttps://
+ www.fabula.org/actualites/138126/journee-d-etudes-les-tentations-artistiqu
+ es-dans-les-ecrits-du.html\nAlways check the details on the organizer's we
+ bsite.
+URL:https://www.fabula.org/actualites/138126/journee-d-etudes-les-tentation
+ s-artistiques-dans-les-ecrits-du.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les tentations artistiques dans les écrits
+  du XIXe siècle : poésie et prose
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les tentations artistiques dans les écrits
+  du XIXe siècle : poésie et prose
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les tentations artistiques dans les écrits 
+ du XIXe siècle : poésie et prose
+END:VALARM
+END:VEVENT
+END:VCALENDAR

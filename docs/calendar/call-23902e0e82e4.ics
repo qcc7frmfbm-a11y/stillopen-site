@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-23902e0e82e4@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: When Firms Train: Workshop on Effects of Apprenticeship a
+ nd Continuous Training
+DESCRIPTION:Event: 21–22 May 2027\nCity: Bratislava\nFormat: In person\nh
+ ttps://www.business.uzh.ch/en/research/professorships/personneleconomics2/
+ Workshop.html\nAlways check the details on the organizer's website.
+URL:https://www.business.uzh.ch/en/research/professorships/personneleconomi
+ cs2/Workshop.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: When Firms Train: Workshop on Effects of Ap
+ prenticeship and Continuous Training
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: When Firms Train: Workshop on Effects of Ap
+ prenticeship and Continuous Training
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: When Firms Train: Workshop on Effects of App
+ renticeship and Continuous Training
+END:VALARM
+END:VEVENT
+END:VCALENDAR

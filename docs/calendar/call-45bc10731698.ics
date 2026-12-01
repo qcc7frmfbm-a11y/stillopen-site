@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-45bc10731698@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: 16th PhD Student Conference in Macroeconomics
+DESCRIPTION:Event: 19 May 2027\nCity: Nanterre\nFormat: In person\nhttps://
+ economix.fr/fr/colloques-et-workshops/16th-phd-student-conference-in-macro
+ economics\nAlways check the details on the organizer's website.
+URL:https://economix.fr/fr/colloques-et-workshops/16th-phd-student-conferen
+ ce-in-macroeconomics
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 16th PhD Student Conference in Macroeconomi
+ cs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 16th PhD Student Conference in Macroeconomi
+ cs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 16th PhD Student Conference in Macroeconomic
+ s
+END:VALARM
+END:VEVENT
+END:VCALENDAR

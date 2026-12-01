@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-364d8acceb04@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: ESPAnet 2027 – Celebrating 25 Years of Social Policy Re
+ search in Europe
+DESCRIPTION:Event: 15–17 September 2027\nCity: Antwerp\nFormat: In person
+ \nhttps://app.oxfordabstracts.com/stages/84219/submitter\nAlways check the
+  details on the organizer's website.
+URL:https://app.oxfordabstracts.com/stages/84219/submitter
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ESPAnet 2027 – Celebrating 25 Years of So
+ cial Policy Research in Europe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ESPAnet 2027 – Celebrating 25 Years of So
+ cial Policy Research in Europe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ESPAnet 2027 – Celebrating 25 Years of Soc
+ ial Policy Research in Europe
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1e37286099b5@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: 2027 FLS Annual Conference “Folklore and the Natural Wo
+ rld”
+DESCRIPTION:Event: 11–13 June 2027\nCity: Shrewsbury\nFormat: In person\n
+ https://americanfolkloresociety.org/cfp-2027-fls-annual-conference-folklor
+ e-and-the-natural-world/\nAlways check the details on the organizer's webs
+ ite.
+URL:https://americanfolkloresociety.org/cfp-2027-fls-annual-conference-folk
+ lore-and-the-natural-world/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 FLS Annual Conference “Folklore and 
+ the Natural World”
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 FLS Annual Conference “Folklore and 
+ the Natural World”
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 FLS Annual Conference “Folklore and t
+ he Natural World”
+END:VALARM
+END:VEVENT
+END:VCALENDAR

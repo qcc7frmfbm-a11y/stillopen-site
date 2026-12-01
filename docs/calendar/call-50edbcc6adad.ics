@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-50edbcc6adad@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Activating Obsolete Technologies & Media Heritage
+DESCRIPTION:Event: 24–26 February 2027\nCity: Bern\nhttps://arthist.net/a
+ rchive/58051\nAlways check the details on the organizer's website.
+URL:https://arthist.net/archive/58051
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Activating Obsolete Technologies & Media He
+ ritage
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Activating Obsolete Technologies & Media He
+ ritage
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Activating Obsolete Technologies & Media Her
+ itage
+END:VALARM
+END:VEVENT
+END:VCALENDAR

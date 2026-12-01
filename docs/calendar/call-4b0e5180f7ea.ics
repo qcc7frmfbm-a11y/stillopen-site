@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4b0e5180f7ea@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function
+DESCRIPTION:Event: 25–29 October 2027\nCity: Rungstedgaard\nFormat: In pe
+ rson\nhttps://www.fens.org/news-activities/fens-and-societies-calendar/mee
+ ting-event/the-making-of-brain-circuits-from-cell-types-to-function\nAlway
+ s check the details on the organizer's website.
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/the-making-of-brain-circuits-from-cell-types-to-function
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Making of Brain Circuits: From Cell Typ
+ es to Function
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Making of Brain Circuits: From Cell Typ
+ es to Function
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Making of Brain Circuits: From Cell Type
+ s to Function
+END:VALARM
+END:VEVENT
+END:VCALENDAR

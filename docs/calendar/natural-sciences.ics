@@ -6,8 +6,138 @@ METHOD:PUBLISH
 X-WR-CALNAME:Still Open – deadlines: Natural sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
+UID:deadline-6b49704cc45b@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Forces across scales
+DESCRIPTION:Submission deadline: Forces across scales\nEvent: 27–30 April
+  2027\nCity: Porto\nhttp://events.embo.org/\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-c25e6763f041@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Immunobiophysics: from fundamental physics to understandi
+ ng the immune response
+DESCRIPTION:Submission deadline: Immunobiophysics: from fundamental physics
+  to understanding the immune response\nEvent: 12–17 April 2027\nCity: Ox
+ ford\nFormat: Hybrid\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-338f474d361a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: 28th International Middleware Conference
+DESCRIPTION:Submission deadline: 28th International Middleware Conference\n
+ Event: 13–17 December 2027\nCity: Kyoto\nFormat: In person\nhttps://midd
+ leware-conf.github.io/2027/\nAlways check the details on the organizer's w
+ ebsite.
+TRANSP:TRANSPARENT
+URL:https://middleware-conf.github.io/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b703acf11569@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Seventeenth ACM Conference on Data and Application Securi
+ ty and Privacy
+DESCRIPTION:Submission deadline: Seventeenth ACM Conference on Data and App
+ lication Security and Privacy\nEvent: 17 June 2027\nCity: Fort Collins\nht
+ tps://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0\nAlways 
+ check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b3bb26ff7815@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: FEBS Young Scientists’ Forum 2027
+DESCRIPTION:Submission deadline: FEBS Young Scientists’ Forum 2027\nEvent
+ : 1–3 July 2027\nCity: Pärnu\nFormat: In person\nhttps://febscongress.o
+ rg/ysf-welcome/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://febscongress.org/ysf-welcome/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-1b34d97366f9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Ovarian biology
+DESCRIPTION:Submission deadline: Ovarian biology\nEvent: 7–11 March 2027\
+ nCity: Lloret de Mar\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-bcc650510c82@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Comparative (neuro)science in insects
+DESCRIPTION:Submission deadline: Comparative (neuro)science in insects\nEve
+ nt: 13–16 April 2027\nCity: Engelberg\nhttp://events.embo.org/\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-5872f136dc14@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: EMBO Workshop Cilia
+DESCRIPTION:Submission deadline: EMBO Workshop Cilia\nEvent: 9–12 March 2
+ 027\nCity: Stresa\nhttps://secure.onlinecongress.it/SemWeb/V1/Achelois/010
+ 001_CILIA2027/Congress_/Public/en\nAlways check the details on the organiz
+ er's website.
+TRANSP:TRANSPARENT
+URL:https://secure.onlinecongress.it/SemWeb/V1/Achelois/010001_CILIA2027/Co
+ ngress_/Public/en
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-fa1991c13e0d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
+DESCRIPTION:Submission deadline: International SynAGE Conference on Healthy
+  Ageing\nEvent: 10–12 March 2027\nCity: Magdeburg\nFormat: In person\nht
+ tp://rtg2413.med.ovgu.de/isync2\nAlways check the details on the organizer
+ 's website.
+TRANSP:TRANSPARENT
+URL:http://rtg2413.med.ovgu.de/isync2
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b5dc4248d10e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 3rd Global Summit on Neuroscience\, Neurology and Brain D
+ isorders
+DESCRIPTION:Submission deadline: 3rd Global Summit on Neuroscience\, Neurol
+ ogy and Brain Disorders\nEvent: 29–30 March 2027\nCity: Zürich\nFormat:
+  In person\nhttps://neurology.researchconnects.org/\nAlways check the deta
+ ils on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://neurology.researchconnects.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-d05c00a93a5a@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
@@ -21,7 +151,7 @@ URL:https://salogan.github.io/nasslli2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5dc0ef6df8e8@still-open
-DTSTAMP:20261201T035757Z
+DTSTAMP:20261201T145126Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 6th Workshop on AI & Epistemology
@@ -30,5 +160,320 @@ DESCRIPTION:Submission deadline: 6th Workshop on AI & Epistemology\nEvent:
  shop.html\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
 URL:https://icr.uni.lu/workshop.html
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-9b95c496c86e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Bacterial and archaeal cell division: diverse mechanisms 
+ and models
+DESCRIPTION:Submission deadline: Bacterial and archaeal cell division: dive
+ rse mechanisms and models\nEvent: 20–23 April 2027\nCity: Barga (Lucca)\
+ nFormat: In person\nhttp://events.embo.org/\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-952ee4342584@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
+DESCRIPTION:Submission deadline: ACM Multimedia Systems Conference 2027\nEv
+ ent: 30 March – 2 April 2027\nCity: Ghent\nFormat: In person\nhttps://cr
+ eativetechnologieslab.xyz/workshops/human-centered-multimedia-systems/\nAl
+ ways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
+ -systems/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-a40df1c05b7d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: EGU General Assembly 2027
+DESCRIPTION:Submission deadline: EGU General Assembly 2027\nEvent: 4–9 Ap
+ ril 2027\nCity: Vienna\nFormat: Hybrid\nhttps://www.egu27.eu/\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.egu27.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-5f5b598f7a46@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Cellular Matters: self-organization from molecules to fun
+ ctions
+DESCRIPTION:Submission deadline: Cellular Matters: self-organization from m
+ olecules to functions\nEvent: 2–5 May 2027\nCity: Ascona\nFormat: In per
+ son\nhttp://events.embo.org/\nAlways check the details on the organizer's 
+ website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-dd11adafcc7b@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: River Rhine Basin Conference 2027
+DESCRIPTION:Submission deadline: River Rhine Basin Conference 2027\nEvent: 
+ 24–26 May 2027\nCity: Koblenz\nFormat: In person\nhttps://rhineriverbasi
+ nconference.org/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://rhineriverbasinconference.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-42b135d7e61a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Biennial European Astrobiology Conference (BEACON)
+DESCRIPTION:Submission deadline: Biennial European Astrobiology Conference 
+ (BEACON)\nEvent: 25–30 May 2027\nCity: Tartu\nFormat: In person\nhttps:/
+ /europeanastrobiology.eu/beacon-27/\nAlways check the details on the organ
+ izer's website.
+TRANSP:TRANSPARENT
+URL:https://europeanastrobiology.eu/beacon-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-84d2a2947ba8@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: Workshop on Efficient NLP for Low-Resource Languages
+DESCRIPTION:Submission deadline: Workshop on Efficient NLP for Low-Resource
+  Languages\nEvent: 9–14 May 2027\nCity: Macau\nFormat: Hybrid\nhttps://f
+ lores-workshop.github.io/\nAlways check the details on the organizer's web
+ site.
+TRANSP:TRANSPARENT
+URL:https://flores-workshop.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-bcdf095186c0@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Protein quality control across compartments
+DESCRIPTION:Submission deadline: Protein quality control across compartment
+ s\nEvent: 18–23 April 2027\nCity: Lamandia (Bari)\nhttp://events.embo.or
+ g/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0dbadf03670f@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Mechano-Genomics and AI
+DESCRIPTION:Submission deadline: Mechano-Genomics and AI\nEvent: 3–5 May 
+ 2027\nCity: Baden\nFormat: In person\nhttp://events.embo.org/\nAlways chec
+ k the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-727758444b65@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Cycling towards fate: cell-cycle control in development
+DESCRIPTION:Submission deadline: Cycling towards fate: cell-cycle control i
+ n development\nEvent: 7–10 June 2027\nCity: Amsterdam\nFormat: In person
+ \nhttp://events.embo.org/\nAlways check the details on the organizer's web
+ site.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-538f455793c7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Deadline: Ireland Spring Conference 2027
+DESCRIPTION:Submission deadline: Ireland Spring Conference 2027\nEvent: 5
+ –6 March 2027\nCity: Limerick\nFormat: In person\nhttps://iopireland-isc
+ 2027.eventsairsite.com/\nAlways check the details on the organizer's websi
+ te.
+TRANSP:TRANSPARENT
+URL:https://iopireland-isc2027.eventsairsite.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-252b2e6cb304@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Cell polarity and membrane dynamics
+DESCRIPTION:Submission deadline: Cell polarity and membrane dynamics\nEvent
+ : 16–21 May 2027\nCity: Sant Feliu de Guíxols (Girona)\nhttp://events.e
+ mbo.org/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-1097fccf869e@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: RNA meets protein decay
+DESCRIPTION:Submission deadline: RNA meets protein decay\nEvent: 3–6 May 
+ 2027\nCity: Fürstenfeldbruck\nFormat: In person\nhttp://events.embo.org/\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-c1bde1f36811@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
+ )
+DESCRIPTION:Submission deadline: XXI Meeting of the Spanish Society for Neu
+ roscience (SENC)\nEvent: 1–3 September 2027\nCity: Zaragoza\nFormat: In 
+ person\nhttp://www.senc.es\nAlways check the details on the organizer's we
+ bsite.
+TRANSP:TRANSPARENT
+URL:http://www.senc.es
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-2cc2741dd9cd@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Deadline: Condensed Matter and Quantum Materials (CMQM) 2027
+DESCRIPTION:Submission deadline: Condensed Matter and Quantum Materials (CM
+ QM) 2027\nEvent: 28–30 June 2027\nCity: Cambridge\nFormat: In person\nht
+ tps://iop-cmqm2027.eventsairsite.com/\nAlways check the details on the org
+ anizer's website.
+TRANSP:TRANSPARENT
+URL:https://iop-cmqm2027.eventsairsite.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-183e2e9b4471@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Physiology in Focus 2027
+DESCRIPTION:Submission deadline: Physiology in Focus 2027\nEvent: 1–4 Jul
+ y 2027\nCity: Stockholm\nFormat: In person\nhttps://www.physiologyinfocus2
+ 027.com/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.physiologyinfocus2027.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-aa1f3a8eb954@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Global Flood Partnership annual meeting 2027
+DESCRIPTION:Submission deadline: Global Flood Partnership annual meeting 20
+ 27\nEvent: 14–16 June 2027\nCity: Luxembourg\nFormat: In person\nhttps:/
+ /www.globalfloo\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.globalfloo
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-b5e39db77a9f@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Deadline: ACM SIGPLAN International Conference on Functional Progra
+ mming
+DESCRIPTION:Submission deadline: ACM SIGPLAN International Conference on Fu
+ nctional Programming\nEvent: 26 September – 1 October 2027\nCity: Nijmeg
+ en\nFormat: In person\nhttps://icfp27.sigplan.org/\nAlways check the detai
+ ls on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://icfp27.sigplan.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-d0a8ad76332a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: Endocytosis: from mechanisms and functions to evolution
+DESCRIPTION:Submission deadline: Endocytosis: from mechanisms and functions
+  to evolution\nEvent: 5–10 September 2027\nCity: Ischia\nFormat: In pers
+ on\nhttps://meetings.embo.org/event/27-endocytosis\nAlways check the detai
+ ls on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://meetings.embo.org/event/27-endocytosis
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-7fe84717d041@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Evolving plant body plans: from cellular toolkits to terr
+ estrial architectures
+DESCRIPTION:Submission deadline: Evolving plant body plans: from cellular t
+ oolkits to terrestrial architectures\nEvent: 1–3 November 2027\nCity: Ta
+ ipei\nFormat: Hybrid\nhttp://events.embo.org/\nAlways check the details on
+  the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-259c68834505@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Deadline: Lipid droplets and metabolism: from cell physiology to di
+ sease
+DESCRIPTION:Submission deadline: Lipid droplets and metabolism: from cell p
+ hysiology to disease\nEvent: 26 September – 1 October 2027\nCity: Sant F
+ eliu de Guixols\nFormat: In person\nhttp://events.embo.org/\nAlways check 
+ the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-ad33b5bf5550@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Deadline: Chromatin evolution from molecules to genomes
+DESCRIPTION:Submission deadline: Chromatin evolution from molecules to geno
+ mes\nEvent: 4–7 October 2027\nCity: Sant Feliu de Guíxols\nhttp://event
+ s.embo.org/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:http://events.embo.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-0d064e414af9@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
+ orders Conference
+DESCRIPTION:Submission deadline: Mitochondria & Brain Energetics in Neurode
+ velopment & Disorders Conference\nEvent: 24–27 September 2027\nCity: Dur
+ res\nFormat: In person\nhttps://fusion-conferences.com/conference/221?tab=
+ synopsis&utm_source=FENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&u
+ tm_id=MitoNeuro\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
+ ENS&utm_medium=Event+Listing&utm_campaign=MitoNeuro&utm_id=MitoNeuro
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-4b0e5180f7ea@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function
+DESCRIPTION:Submission deadline: The Making of Brain Circuits: From Cell Ty
+ pes to Function\nEvent: 25–29 October 2027\nCity: Rungstedgaard\nFormat:
+  In person\nhttps://www.fens.org/news-activities/fens-and-societies-calend
+ ar/meeting-event/the-making-of-brain-circuits-from-cell-types-to-function\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
+ g-event/the-making-of-brain-circuits-from-cell-types-to-function
 END:VEVENT
 END:VCALENDAR

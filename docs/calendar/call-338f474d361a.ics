@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-338f474d361a@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: 28th International Middleware Conference
+DESCRIPTION:Event: 13–17 December 2027\nCity: Kyoto\nFormat: In person\nh
+ ttps://middleware-conf.github.io/2027/\nAlways check the details on the or
+ ganizer's website.
+URL:https://middleware-conf.github.io/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 28th International Middleware Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 28th International Middleware Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 28th International Middleware Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-43ba30b6bf12@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Vienna Spring Symposium 2027
+DESCRIPTION:Event: 19–21 April 2027\nCity: Vienna\nFormat: In person\nhtt
+ ps://militarysociety.org/news/call-for-papers-icmh-anda-vienna-spring-symp
+ osium-2027/\nAlways check the details on the organizer's website.
+URL:https://militarysociety.org/news/call-for-papers-icmh-anda-vienna-sprin
+ g-symposium-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Vienna Spring Symposium 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Vienna Spring Symposium 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Vienna Spring Symposium 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

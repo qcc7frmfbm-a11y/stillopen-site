@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a427b36e3058@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Machines à croire / Machines à créer: Pratiques créat
+ ives et enjeux culturels de l’intelligence artificielle
+DESCRIPTION:Event: 19 February – 19 March 2027\nCity: Montréal\nFormat: 
+ Hybrid\nhttps://www.fabula.org/actualites/138134/machines-a-croire-machine
+ s-a-creer-pratiques-creatives-et.html\nAlways check the details on the org
+ anizer's website.
+URL:https://www.fabula.org/actualites/138134/machines-a-croire-machines-a-c
+ reer-pratiques-creatives-et.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Machines à croire / Machines à créer: Pr
+ atiques créatives et enjeux culturels de l’intelligence artificielle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Machines à croire / Machines à créer: Pr
+ atiques créatives et enjeux culturels de l’intelligence artificielle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Machines à croire / Machines à créer: Pra
+ tiques créatives et enjeux culturels de l’intelligence artificielle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

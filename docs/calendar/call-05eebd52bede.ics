@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-05eebd52bede@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: La guerre en archéologie\, l’archéologie en guerre : 
+ dialogue interdisciplinaire et « archéologie stratégique »
+DESCRIPTION:Event: 28–30 June 2027\nCity: Lille\nFormat: In person\nhttps
+ ://www.aeges.fr/congres-2027-lille/\nAlways check the details on the organ
+ izer's website.
+URL:https://www.aeges.fr/congres-2027-lille/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La guerre en archéologie\, l’archéologi
+ e en guerre : dialogue interdisciplinaire et « archéologie stratégique 
+ »
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La guerre en archéologie\, l’archéologi
+ e en guerre : dialogue interdisciplinaire et « archéologie stratégique 
+ »
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La guerre en archéologie\, l’archéologie
+  en guerre : dialogue interdisciplinaire et « archéologie stratégique 
+ »
+END:VALARM
+END:VEVENT
+END:VCALENDAR

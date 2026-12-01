@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-926471633099@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: Charles le Temeraire\, duc de Bourgogne et de Lorraine 14
+ 77-2027: 550° anniversaire de la bataille de Nancy
+DESCRIPTION:Event: 17–19 November 2027\nCity: Nancy\nFormat: In person\nh
+ ttps://www.hsozkult.de/event/id/event-165966\nAlways check the details on 
+ the organizer's website.
+URL:https://www.hsozkult.de/event/id/event-165966
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Charles le Temeraire\, duc de Bourgogne et 
+ de Lorraine 1477-2027: 550° anniversaire de la bataille de Nancy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Charles le Temeraire\, duc de Bourgogne et 
+ de Lorraine 1477-2027: 550° anniversaire de la bataille de Nancy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Charles le Temeraire\, duc de Bourgogne et d
+ e Lorraine 1477-2027: 550° anniversaire de la bataille de Nancy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-819d1b9520b7@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Recentering the Margins of the World Economy in Past and 
+ Present: Natural Resources\, Commodity Frontiers and Political Ecology in 
+ Eurasia
+DESCRIPTION:Event: 20–21 May 2027\nCity: Regensburg\nFormat: In person\nh
+ ttps://leibniz-ios.de/wissen-vermitteln/aktuelles/newsdetail/ios-jahrestag
+ ung-2027-recentering-the-margins-of-the-world-economy\nAlways check the de
+ tails on the organizer's website.
+URL:https://leibniz-ios.de/wissen-vermitteln/aktuelles/newsdetail/ios-jahre
+ stagung-2027-recentering-the-margins-of-the-world-economy
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Recentering the Margins of the World Econom
+ y in Past and Present: Natural Resources\, Commodity Frontiers and Politic
+ al Ecology in Eurasia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Recentering the Margins of the World Econom
+ y in Past and Present: Natural Resources\, Commodity Frontiers and Politic
+ al Ecology in Eurasia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Recentering the Margins of the World Economy
+  in Past and Present: Natural Resources\, Commodity Frontiers and Politica
+ l Ecology in Eurasia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

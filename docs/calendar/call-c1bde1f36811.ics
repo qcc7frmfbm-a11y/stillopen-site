@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c1bde1f36811@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
+ )
+DESCRIPTION:Event: 1–3 September 2027\nCity: Zaragoza\nFormat: In person\
+ nhttp://www.senc.es\nAlways check the details on the organizer's website.
+URL:http://www.senc.es
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: XXI Meeting of the Spanish Society for Neur
+ oscience (SENC)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: XXI Meeting of the Spanish Society for Neur
+ oscience (SENC)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: XXI Meeting of the Spanish Society for Neuro
+ science (SENC)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

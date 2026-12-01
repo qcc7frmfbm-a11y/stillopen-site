@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9a958fbb2142@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Microglia in health and disease
+DESCRIPTION:Event: 27–30 April 2027\nCity: Genova\nFormat: In person\nhtt
+ ps://meetings.embo.org/event/27-microglia\nAlways check the details on the
+  organizer's website.
+URL:https://meetings.embo.org/event/27-microglia
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Microglia in health and disease
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Microglia in health and disease
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Microglia in health and disease
+END:VALARM
+END:VEVENT
+END:VCALENDAR

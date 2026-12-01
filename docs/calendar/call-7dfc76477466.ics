@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7dfc76477466@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Tote Tiere und (gestörte) Ordnung im Bild der Frühen Ne
+ uzeit
+DESCRIPTION:Event: 12 March 2027\nCity: Augsburg\nFormat: Online\nhttps://w
+ ww.hsozkult.de/event/id/event-165985\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.hsozkult.de/event/id/event-165985
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Tote Tiere und (gestörte) Ordnung im Bild 
+ der Frühen Neuzeit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Tote Tiere und (gestörte) Ordnung im Bild 
+ der Frühen Neuzeit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Tote Tiere und (gestörte) Ordnung im Bild d
+ er Frühen Neuzeit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

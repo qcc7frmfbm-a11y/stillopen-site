@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-29605edc9a9d@still-open
+DTSTAMP:20261201T145126Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Rethink Church Space
+DESCRIPTION:Event: 21 January 2027\nCity: Éveux\nFormat: In person\nhttps:
+ //arthist.net/archive/58061\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://arthist.net/archive/58061
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rethink Church Space
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rethink Church Space
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rethink Church Space
+END:VALARM
+END:VEVENT
+END:VCALENDAR
