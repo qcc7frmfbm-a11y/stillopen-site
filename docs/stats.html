@@ -8,7 +8,7 @@
 <meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=e8456e5bcd">
+<link rel="stylesheet" href="style.css?v=61586ed0d9">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="stats">
@@ -157,7 +157,7 @@
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
   </div>
 </footer>
-<script src="data.js?v=af8b0dd1ee"></script>
+<script src="data.js?v=29b1b3bdf8"></script>
 <script>
 (() => {
 "use strict";
@@ -522,7 +522,8 @@ function whoHow() {
 function where() {
   const total = ALL.length;
   const sec = chartCard("viz-where", "Where the conferences take place",
-    "Country of the venue. Events held only online have no country.");
+    "Country of the venue: the larger the circle, the more calls. Each circle sits in the " +
+    "middle of its country. Events held only online have no country.");
   if (!total) { emptyNote(sec, "No calls yet."); return; }
   const m = new Map();
   let online = 0, none = 0;
@@ -534,19 +535,26 @@ function where() {
   const rows = topRows(m, 10, x => x);
   if (online) rows.push({label: "Online only", full: "Held only online", value: online});
   if (none) rows.push({label: "Not stated", full: "Country not stated", value: none});
-  // карта, а пока контуры грузятся или если не загрузились — столбики
+  // карта, а если контур суши не загрузился — столбики
   const holder = h("div", "map-holder");
   sec.appendChild(holder);
-  const bars = () => { holder.replaceChildren(); plot(holder, W => drawBars(W, rows, "call", total)); };
-  loadMap().then(topo => {
-    const out = drawMap(topo, m, total);
-    holder.replaceChildren(mapLegend(), out.svg);
-    const notes = [];
-    if (out.missing.length) notes.push(`Not on the map: ${out.missing.join(", ")}.`);
-    if (online) notes.push(`${plural(online, "event is", "events are")} held only online.`);
-    if (none) notes.push(`${plural(none, "call does", "calls do")} not name a country.`);
-    if (notes.length) holder.appendChild(h("p", "viz-note", notes.join(" ")));
-  }).catch(bars);
+  loadLand().then(world => {
+    const box = h("div");
+    const maxN = Math.max(...m.values());
+    holder.replaceChildren(box);
+    plot(box, W => {
+      const out = drawMap(world, m, total, W);
+      const wrap = h("div");
+      wrap.appendChild(mapLegend(maxN, out.rpx));
+      wrap.appendChild(out.svg);
+      const notes = [];
+      if (out.missing.length) notes.push(`Not on the map: ${out.missing.join(", ")}.`);
+      if (online) notes.push(`${plural(online, "event is", "events are")} held only online.`);
+      if (none) notes.push(`${plural(none, "call does", "calls do")} not name a country.`);
+      if (notes.length) wrap.appendChild(h("p", "viz-note", notes.join(" ")));
+      return wrap;
+    });
+  }).catch(() => { holder.replaceChildren(); plot(holder, W => drawBars(W, rows, "call", total)); });
   const all = [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .map(([k, v]) => [k, v, pct(v, total)]);
   if (online) all.push(["Held only online", online, pct(online, total)]);
@@ -554,8 +562,8 @@ function where() {
   tableView(sec, ["Country", "Calls", "Share"], all);
 }
 
-// --- карта мира: TopoJSON world-atlas 2.0.2 (Natural Earth 1:110 млн), проекция
-// Natural Earth I (формула d3-geo naturalEarth1Raw); без библиотек ---
+// --- карта без границ: суша одним контуром + кружок на страну (world-land.json,
+// собирается из world-atlas 2.0.2 в build_site.py), проекция Natural Earth I ---
 // наше название страны -> название в Natural Earth, где они расходятся
 const MAP_NAME = {
   "United States": "United States of America", "Bosnia and Herzegovina": "Bosnia and Herz.",
@@ -564,7 +572,7 @@ const MAP_NAME = {
   "Equatorial Guinea": "Eq. Guinea", "South Sudan": "S. Sudan", "Eswatini": "eSwatini",
   "Solomon Islands": "Solomon Is.", "North Macedonia": "Macedonia",
 };
-// маленьких стран нет в контурах 1:110 млн — для них точка: [долгота, широта]
+// маленьких стран нет в контурах 1:110 млн — их центр: [долгота, широта]
 const MAP_DOTS = {
   "Hong Kong": [114.17, 22.32], "Macau": [113.54, 22.2], "Singapore": [103.82, 1.35],
   "Malta": [14.45, 35.9], "Bahrain": [50.56, 26.07], "Andorra": [1.52, 42.51],
@@ -572,37 +580,39 @@ const MAP_DOTS = {
   "Vatican City": [12.45, 41.9], "Barbados": [-59.54, 13.19], "Mauritius": [57.55, -20.35],
   "Maldives": [73.51, 4.17], "Samoa": [-172.1, -13.76], "Tonga": [-175.2, -21.18],
 };
-// ступени цвета по числу призывов (верхняя граница включительно)
-const MAP_STEPS = [[1, "1 call"], [4, "2–4"], [9, "5–9"], [Infinity, "10 or more"]];
-const mapStep = n => MAP_STEPS.findIndex(([hi]) => n <= hi) + 1;
-let MAP_TOPO = null;
-function loadMap() {
-  return MAP_TOPO || (MAP_TOPO = fetch("countries-110m.json").then(r => {
-    if (!r.ok) throw new Error("countries-110m.json: " + r.status);
-    return r.json();
-  }));
+let MAP_LAND = null;
+// кружки, на которые нажали: подсказка остаётся, пока не нажмут туда же ещё раз, в
+// другое место или не прокрутят страницу (на телефоне наведения нет — только нажатие).
+// MAP_PIN = {gs: [g…], show()}: на телефоне кружки Европы лежат друг на друге, и
+// нажатие показывает все страны под пальцем
+let MAP_PIN = null, MAP_PIN_Y = 0;
+function mapPin(pin) {
+  if (MAP_PIN) for (const g of MAP_PIN.gs) { g.classList.remove("on"); g.setAttribute("aria-pressed", "false"); }
+  MAP_PIN = pin;
+  MAP_PIN_Y = scrollY;
+  if (pin) {
+    for (const g of pin.gs) { g.classList.add("on"); g.setAttribute("aria-pressed", "true"); }
+    pin.show();
+  } else hideTip();
 }
-// TopoJSON -> [{name, polys: [[[lon, lat], …] кольца] многоугольники]}
-function topoFeatures(topo, key) {
-  const tf = topo.transform;
-  const arcs = topo.arcs.map(a => {
-    if (!tf) return a;
-    let x = 0, y = 0;
-    return a.map(([dx, dy]) => { x += dx; y += dy;
-      return [x * tf.scale[0] + tf.translate[0], y * tf.scale[1] + tf.translate[1]]; });
-  });
-  const ring = idx => {
-    const pts = [];
-    for (const i of idx) {
-      const a = i < 0 ? arcs[~i].slice().reverse() : arcs[i];
-      for (let j = pts.length ? 1 : 0; j < a.length; j++) pts.push(a[j]);
-    }
-    return pts;
-  };
-  return topo.objects[key].geometries.map(g => ({
-    name: (g.properties || {}).name || "",
-    polys: g.type === "Polygon" ? [g.arcs.map(ring)]
-         : g.type === "MultiPolygon" ? g.arcs.map(p => p.map(ring)) : [],
+const samePin = gs => !!MAP_PIN && MAP_PIN.gs.length === gs.length && gs.every(g => MAP_PIN.gs.includes(g));
+function countryRow(country, n) {
+  const r = h("div", "tip-row");
+  r.appendChild(h("b", null, country));
+  r.appendChild(h("span", null, " " + plural(n, "call", "calls")));
+  return r;
+}
+document.addEventListener("pointerdown", e => {
+  if (MAP_PIN && !(e.target.closest && e.target.closest("#viz-where svg.map"))) mapPin(null);
+});
+// прокрутка снимает подсказку (она закреплена на экране, а не на карте); мелкий сдвиг —
+// браузер подкручивает к кружку при нажатии — не считается
+addEventListener("scroll", () => { if (MAP_PIN && Math.abs(scrollY - MAP_PIN_Y) > 40) mapPin(null); },
+                 {passive: true});
+function loadLand() {
+  return MAP_LAND || (MAP_LAND = fetch("world-land.json").then(r => {
+    if (!r.ok) throw new Error("world-land.json: " + r.status);
+    return r.json();
   }));
 }
 function natEarth([lon, lat]) {
@@ -610,71 +620,88 @@ function natEarth([lon, lat]) {
   return [100 * l * (0.8707 - 0.131979 * p2 + p4 * (-0.013791 + p4 * (0.003971 * p2 - 0.001529 * p4))),
           -100 * p * (1.007226 + p2 * (0.015085 + p4 * (-0.044475 + 0.028874 * p2 - 0.005916 * p4)))];
 }
-function drawMap(topo, counts, total) {
-  const feats = topoFeatures(topo, "countries").filter(f => f.name !== "Antarctica");
-  const want = new Map();
-  for (const [country, n] of counts) want.set(MAP_NAME[country] || country, {country, n});
+// радиус в пикселях экрана: площадь кружка пропорциональна числу призывов
+const mapRadius = (n, W) => Math.max(4, (W < 520 ? 3 : 5) * Math.sqrt(n));
+function drawMap(world, counts, total, W) {
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
-  // кольцо, которое пересекает линию перемены дат (Чукотка, Фиджи), в контурах прыгает
-  // с +180 на −180 и рисовало бы черту через всю карту: точки меньшинства переносим на
-  // ту же сторону (±360) и прижимаем к краю карты
-  const unwrap = rg => {
-    if (!rg.some((p, i) => i && Math.abs(p[0] - rg[i - 1][0]) > 180)) return rg;
-    const east = rg.filter(p => p[0] > 0).length * 2 >= rg.length;
-    return rg.map(([lon, lat]) => east ? [Math.min(180, lon < 0 ? lon + 360 : lon), lat]
-                                       : [Math.max(-180, lon > 0 ? lon - 360 : lon), lat]);
-  };
-  const pathOf = polys => polys.map(poly => poly.map(unwrap).map(rg => "M" + rg.map(pt => {
+  const d = world.land.map(rg => "M" + rg.map(pt => {
     const [x, y] = natEarth(pt);
     if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
     return x.toFixed(1) + "," + y.toFixed(1);
-  }).join("L") + "Z").join("")).join("");
-  const shapes = feats.map(f => ({f, d: pathOf(f.polys)}));
-  const pad = 2;
+  }).join("L") + "Z").join("");
+  const pad = 2, vw = x1 - x0 + 2 * pad, k = W / vw;   // k — пикселей на единицу карты
   const s = svg("svg", {viewBox: `${(x0 - pad).toFixed(1)} ${(y0 - pad).toFixed(1)} ` +
-    `${(x1 - x0 + 2 * pad).toFixed(1)} ${(y1 - y0 + 2 * pad).toFixed(1)}`, class: "map",
-    role: "group", "aria-label": `World map of venues: ${plural(counts.size, "country", "countries")} with calls`});
-  const found = new Set();
-  const tipFor = (country, n) => (cx, cy) => showTip([h("div", "tip-title", country),
-    tipRow(fmt(n), `${n === 1 ? "call" : "calls"} · ${pct(n, total)} of all`)], cx, cy);
-  const hook = (g, country, n) => {
-    const show = tipFor(country, n);
-    g.addEventListener("pointermove", e => show(e.clientX, e.clientY));
-    g.addEventListener("pointerleave", hideTip);
-    g.addEventListener("focus", () => { const b = g.getBoundingClientRect(); show(b.right, b.top); });
-    g.addEventListener("blur", hideTip);
-  };
-  // сначала страны без призывов, потом с призывами — их обводка не прячется под соседями
-  for (const {f, d} of shapes) if (!want.has(f.name)) svg("path", {d, class: "map-c m0"}, s);
-  for (const {f, d} of shapes) {
-    const w = want.get(f.name);
-    if (!w) continue;
-    found.add(w.country);
-    const g = svg("g", {class: "map-g", tabindex: 0, role: "img",
-      "aria-label": `${w.country}: ${plural(w.n, "call", "calls")}`}, s);
-    svg("path", {d, class: "map-c m" + mapStep(w.n)}, g);
-    hook(g, w.country, w.n);
-  }
-  const missing = [];
+    `${vw.toFixed(1)} ${(y1 - y0 + 2 * pad).toFixed(1)}`, class: "map", role: "group",
+    "aria-label": `World map of venues: ${plural(counts.size, "country", "countries")} with calls`});
+  svg("path", {d, class: "map-land"}, s);
+  const dots = [], missing = [];
   for (const [country, n] of counts) {
-    if (found.has(country)) continue;
-    const at = MAP_DOTS[country];
+    const at = world.centers[MAP_NAME[country] || country] || MAP_DOTS[country];
     if (!at) { missing.push(country); continue; }
-    const [x, y] = natEarth(at);
-    const g = svg("g", {class: "map-g", tabindex: 0, role: "img",
-      "aria-label": `${country}: ${plural(n, "call", "calls")}`}, s);
-    svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: 9, class: "hit"}, g);
-    svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: 3.5, class: "map-c map-dot m" + mapStep(n)}, g);
-    hook(g, country, n);
+    dots.push({country, n, at: natEarth(at)});
   }
-  return {svg: s, missing};
+  // крупные снизу, мелкие сверху — мелкие не прячутся под соседями
+  dots.sort((a, b) => b.n - a.n);
+  MAP_PIN = null;   // карта перерисована (смена ширины) — прежний кружок уже не на странице
+  const items = [];
+  for (const {country, n, at: [x, y]} of dots) {
+    const g = svg("g", {class: "map-g", tabindex: 0, role: "button", "aria-pressed": "false",
+      "aria-label": `${country}: ${plural(n, "call", "calls")}`}, s);
+    const rpx = mapRadius(n, W);
+    const dot = svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: (rpx / k).toFixed(2),
+      class: "map-dot", "vector-effect": "non-scaling-stroke"}, g);
+    items.push({g, dot, country, n});
+    const show = (cx, cy) => showTip([h("div", "tip-title", country),
+      tipRow(fmt(n), `${n === 1 ? "call" : "calls"} · ${pct(n, total)} of all`)], cx, cy);
+    g._showAt = () => { const b = dot.getBoundingClientRect(); show(b.right, b.top); };
+    // мышь: подсказка у курсора; ушла — снова подсказка закреплённого кружка (если есть)
+    g.addEventListener("pointermove", e => { if (e.pointerType === "mouse") show(e.clientX, e.clientY); });
+    g.addEventListener("pointerleave", e => {
+      if (e.pointerType !== "mouse") return;
+      if (MAP_PIN) MAP_PIN.show(); else hideTip();
+    });
+    // Enter/пробел: закрепить или снять (нажатие мышью и пальцем — ниже, на всей карте)
+    g.addEventListener("keydown", e => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      e.preventDefault();
+      mapPin(samePin([g]) ? null : {gs: [g], show: g._showAt});
+    });
+    g.addEventListener("focus", () => { if (!MAP_PIN) g._showAt(); });
+    g.addEventListener("blur", () => { if (!MAP_PIN) hideTip(); });
+  }
+  // нажатие: все кружки, в которые попала точка нажатия (в плотной Европе их несколько —
+  // подсказка перечисляет все, по убыванию). Мимо всех — ближайший, если до его края не
+  // больше 12 px: маленький кружок на телефоне иначе пальцем не попасть
+  s.addEventListener("click", e => {
+    const geo = items.map(it => {
+      const b = it.dot.getBoundingClientRect(), r = b.width / 2;
+      return {...it, r, dist: Math.hypot(e.clientX - (b.left + r), e.clientY - (b.top + r))};
+    });
+    let hit = geo.filter(x => x.dist <= x.r);
+    if (!hit.length) hit = geo.filter(x => x.dist - x.r <= 12)
+      .sort((a, b) => (a.dist - a.r) - (b.dist - b.r)).slice(0, 1);
+    // мимо всех — снять; тот же одиночный кружок ещё раз — снять; группа под пальцем
+    // остаётся (соседний кружок той же группы — это та же подсказка, а не «закрыть»)
+    if (!hit.length || (hit.length === 1 && samePin([hit[0].g]))) { mapPin(null); return; }
+    hit.sort((a, b) => b.n - a.n || a.country.localeCompare(b.country));
+    const x0 = e.clientX, y0 = e.clientY;
+    mapPin({gs: hit.map(x => x.g), show: hit.length === 1 ? hit[0].g._showAt
+      : () => showTip(hit.map(x => countryRow(x.country, x.n)), x0, y0)});
+  });
+  return {svg: s, missing, rpx: n => mapRadius(n, W)};
 }
-function mapLegend() {
-  const lg = h("div", "legend");
-  for (const [cls, name] of [...MAP_STEPS.map(([, name], i) => ["m" + (i + 1), name]), ["m0", "No calls"]]) {
-    const it = h("span", "legend-item");
-    it.appendChild(h("span", "map-k " + cls));
-    it.appendChild(document.createTextNode(name));
+// легенда размеров: 1, середина и максимум (круглые числа)
+function mapLegend(maxN, rpx) {
+  const nice = [1, 2, 5, 10, 20, 50, 100, 200, 500];
+  const top = nice.filter(v => v <= maxN).pop() || 1;
+  const mid = nice.filter(v => v > 1 && v <= top / 3).pop();
+  const lg = h("div", "map-legend");
+  for (const v of [...new Set([1, mid, top].filter(Boolean))]) {
+    const r = rpx(v), it = h("span");
+    const sv = svg("svg", {width: 2 * r + 2, height: 2 * r + 2, "aria-hidden": "true"});
+    svg("circle", {cx: r + 1, cy: r + 1, r, class: "map-dot"}, sv);
+    it.appendChild(sv);
+    it.appendChild(document.createTextNode(plural(v, "call", "calls")));
     lg.appendChild(it);
   }
   return lg;
