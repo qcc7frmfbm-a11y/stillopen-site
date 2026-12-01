@@ -22,8 +22,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=e8e69a4747">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Colorado State University Graduate Student Conference – Understudied and Underrepresented Philosophies", "startDate": "2027-04-03", "endDate": "2027-04-03", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "url": "https://stillopen.org/call-36a883d1e545", "location": {"@type": "Place", "name": "Fort Collins, United States", "address": {"@type": "PostalAddress", "addressLocality": "Fort Collins", "addressCountry": "United States"}}, "organizer": {"@type": "Organization", "name": "Colorado State University"}}</script>
+<link rel="stylesheet" href="style.css?v=5515618eda">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Colorado State University Graduate Student Conference – Understudied and Underrepresented Philosophies", "startDate": "2027-04-03", "endDate": "2027-04-03", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Fort Collins", "addressCountry": "United States"}}, "description": "Deadline 18 Dec 2026. 3 April 2027 in Fort Collins, United States, in person. Organizer: Colorado State University.", "url": "https://stillopen.org/call-36a883d1e545", "organizer": {"@type": "Organization", "name": "Colorado State University"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="call">
@@ -149,6 +149,44 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   // направление меняется, только когда прокрутили в ту же сторону 24 px подряд
   var lastY = window.scrollY, run = 0, queued = false;
   var phone = window.matchMedia ? matchMedia("(max-width: 480px)") : null;
+
+  // телефон: панель уходит вниз вместе с прокруткой и гаснет (как панель Safari), а когда
+  // прокрутка остановилась, доезжает до конца – спрятана или показана
+  var barHide = 0, barSettle = 0;
+  function barFollows() { return !!(phone && phone.matches && !still); }
+  function barSpan() { return bar.offsetHeight + 32; }
+  function barPlace(px, animate) {
+    var s = barSpan();
+    barHide = px;
+    bar.style.transition = animate ? "transform .35s cubic-bezier(.2, .8, .2, 1), opacity .35s ease" : "none";
+    bar.style.transform = px ? "translateY(" + px + "px)" : "";
+    bar.style.opacity = px ? String(Math.min(1, Math.max(0, (s - px) / (s * .6)))) : "";  /* гаснет во второй половине пути */
+    document.body.classList.toggle("bar-mini", px >= s - 1);
+  }
+  function barReset() {
+    clearTimeout(barSettle); barHide = 0;
+    bar.style.transition = bar.style.transform = bar.style.opacity = "";
+    document.body.classList.remove("bar-mini");
+  }
+  function barSlide(y, dy) {
+    var s = barSpan();
+    clearTimeout(barSettle);
+    if (y < 160 || innerHeight + y >= document.documentElement.scrollHeight - 60) {
+      if (barHide) barPlace(0, true);  /* верх и конец страницы: вкладки видны */
+      return;
+    }
+    barPlace(Math.min(s, Math.max(0, barHide + dy)), false);
+    barSettle = setTimeout(function () {
+      if (run < -12) barPlace(0, true);
+      else if (run > 0 && barHide > s / 3) barPlace(s, true);
+      else barPlace(barHide > s / 2 ? s : 0, true);
+    }, 140);
+  }
+  bar.addEventListener("focusin", function () { if (barHide) barPlace(0, true); });
+  if (phone) {
+    if (phone.addEventListener) phone.addEventListener("change", barReset);
+    else if (phone.addListener) phone.addListener(barReset);
+  }
   window.addEventListener("scroll", function () {
     if (queued) return; queued = true;
     requestAnimationFrame(function () {
@@ -156,6 +194,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       var y = window.scrollY, dy = y - lastY; lastY = y;
       if (!dy) return;
       run = (run > 0) === (dy > 0) ? run + dy : dy;
+      if (barFollows()) { barSlide(y, dy); return; }
       if (y < 160) document.body.classList.remove("bar-mini");
       else if (phone && phone.matches && innerHeight + y >= document.documentElement.scrollHeight - 60)
         document.body.classList.remove("bar-mini");  /* конец страницы: вкладки снова видны */
