@@ -1,8 +1,14 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-01T14:51:26+00:00",
+  "generated_at": "2026-12-01T17:01:48+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-01",
+  "license": {
+    "data": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Still Open (stillopen.org), Daniil Goncharenko and Vadim Ustyuzhanin",
+    "excluded": "call titles and announcement texts belong to their organizers"
+  },
   "sources_info": [
     {
       "name": "UPenn CFP (international conferences)",

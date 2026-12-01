@@ -313,6 +313,7 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .people p { margin: 0; }
 .people a { color: var(--accent); text-decoration: none; }
 .people a:hover { text-decoration: underline; }
+.people .license { margin-top: 6px; }
 
 /* --- о проекте --- */
 /* группа-аккордеон: три раздела выглядят одной карточкой с разделителями */
@@ -590,4 +591,199 @@ footer { margin-top: 28px; color: var(--muted); font-size: .85rem; }
   .when { gap: 4px; }
   .when .date { font-size: 1rem; white-space: normal; }
   .when .lbl, .when .left { font-size: .8rem; }
+}
+/* --- Liquid Glass (01.12): прозрачнее материал, блик по кромке, линза выбранной
+   вкладки, пружинящие переходы. Контент (карточки) остаётся сплошным; стекло – только
+   у того, что управляет страницей. --- */
+:root {
+  --lg-tint: rgba(255, 255, 255, .6); --lg-tint-panel: rgba(255, 255, 255, .72);
+  --lg-rim-a: rgba(255, 255, 255, .95); --lg-rim-b: rgba(255, 255, 255, .18); --lg-rim-c: rgba(255, 255, 255, .7);
+  --lg-inner: inset 0 1px 1px rgba(255, 255, 255, .75), inset 0 -1px 1px rgba(0, 0, 0, .035),
+              inset 0 0 16px rgba(255, 255, 255, .3);
+  --lg-shadow: 0 10px 28px rgba(0, 0, 0, .09), 0 2px 6px rgba(0, 0, 0, .05), 0 0 0 .5px rgba(0, 0, 0, .07);
+  --lg-lens: rgba(118, 118, 128, .13);
+  --lg-lens-shadow: inset 0 1px 1px rgba(255, 255, 255, .85), inset 0 -1px 1px rgba(0, 0, 0, .05),
+                    0 1px 4px rgba(0, 0, 0, .06);
+  --lg-spring: cubic-bezier(.3, 1.35, .5, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --lg-tint: rgba(38, 38, 42, .6); --lg-tint-panel: rgba(38, 38, 42, .74);
+    --lg-rim-a: rgba(255, 255, 255, .38); --lg-rim-b: rgba(255, 255, 255, .05); --lg-rim-c: rgba(255, 255, 255, .2);
+    --lg-inner: inset 0 1px 1px rgba(255, 255, 255, .16), inset 0 0 16px rgba(255, 255, 255, .04);
+    --lg-shadow: 0 12px 32px rgba(0, 0, 0, .55), 0 0 0 .5px rgba(255, 255, 255, .06);
+    --lg-lens: rgba(255, 255, 255, .16);
+    --lg-lens-shadow: 0 2px 10px rgba(0, 0, 0, .35), inset 0 1px 1px rgba(255, 255, 255, .28),
+                      inset 0 0 0 .5px rgba(255, 255, 255, .08);
+  }
+}
+:root[data-theme="dark"] {
+  --lg-tint: rgba(38, 38, 42, .6); --lg-tint-panel: rgba(38, 38, 42, .74);
+  --lg-rim-a: rgba(255, 255, 255, .38); --lg-rim-b: rgba(255, 255, 255, .05); --lg-rim-c: rgba(255, 255, 255, .2);
+  --lg-inner: inset 0 1px 1px rgba(255, 255, 255, .16), inset 0 0 16px rgba(255, 255, 255, .04);
+  --lg-shadow: 0 12px 32px rgba(0, 0, 0, .55), 0 0 0 .5px rgba(255, 255, 255, .06);
+  --lg-lens: rgba(255, 255, 255, .16);
+  --lg-lens-shadow: 0 2px 10px rgba(0, 0, 0, .35), inset 0 1px 1px rgba(255, 255, 255, .28),
+                    inset 0 0 0 .5px rgba(255, 255, 255, .08);
+}
+.glassbar .glass, .theme-toggle.glass, .sidebar .filters.glass {
+  border: 0;
+  -webkit-backdrop-filter: blur(14px) saturate(190%) brightness(1.04);
+  backdrop-filter: blur(14px) saturate(190%) brightness(1.04);
+  box-shadow: var(--lg-inner), var(--lg-shadow);
+}
+.glassbar .glass, .theme-toggle.glass { position: relative; background: var(--lg-tint); }
+.sidebar .filters.glass { background: var(--lg-tint-panel); }
+/* блик по кромке: светлее сверху слева и снизу справа, как у Apple */
+.glassbar .glass::before, .theme-toggle.glass::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(135deg, var(--lg-rim-a), var(--lg-rim-b) 38%, var(--lg-rim-b) 62%, var(--lg-rim-c));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+/* линза выбранной вкладки (элемент .lens ставит скрипт; без скрипта – прежняя подложка) */
+.tabs { position: relative; isolation: isolate; }
+.tabs a { position: relative; z-index: 1; transition: color .2s, transform .25s var(--lg-spring); }
+.tabs.has-lens a.active { background: none; box-shadow: none; }
+.tabs .lens {
+  position: absolute; z-index: 0; top: 4px; bottom: 4px; left: 0; width: 0; border-radius: 999px;
+  background: var(--lg-lens); box-shadow: var(--lg-lens-shadow); pointer-events: none;
+  transition: transform .5s var(--lg-spring), width .5s var(--lg-spring);
+}
+/* нажатие: стекло слегка «проминается» */
+.tabs a:active, .theme-toggle:active { transform: scale(.94); }
+.theme-toggle { transition: transform .25s var(--lg-spring), color .2s; }
+/* край прокрутки: уезжающий под панель текст размывается и гаснет, а не обрезается полосой */
+body::before {
+  height: 60px;  /* до нижнего края панели (top 10px + высота 48px): ниже текст не трогаем */
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 88%, transparent) 0, transparent 100%);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent);
+  mask-image: linear-gradient(to bottom, #000 50%, transparent);
+}
+/* «уменьшить прозрачность» в настройках системы: сплошные панели */
+@media (prefers-reduced-transparency: reduce) {
+  .glassbar .glass, .theme-toggle.glass, .sidebar .filters.glass {
+    background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  body::before { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tabs .lens, .tabs a, .theme-toggle { transition: none; }
+  .tabs a:active, .theme-toggle:active { transform: none; }
+}
+/* переходы между страницами (Safari 18.2+, Chrome 126+): панель вкладок стоит на месте,
+   линза перетекает на новую вкладку, содержимое мягко сменяется; остальные браузеры
+   просто открывают страницу */
+@view-transition { navigation: auto; }
+.glassbar { view-transition-name: so-bar; }
+.tabs .lens { view-transition-name: so-lens; }
+::view-transition-group(so-lens) { animation-duration: .5s; animation-timing-function: var(--lg-spring); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
+/* при прокрутке вниз панель становится компактнее, при прокрутке вверх – прежней
+   (класс bar-mini ставит скрипт) */
+.tabs a { transition: color .2s, transform .25s var(--lg-spring), padding .35s var(--lg-spring), font-size .35s var(--lg-spring); }
+.theme-toggle { transition: transform .25s var(--lg-spring), color .2s, width .35s var(--lg-spring), height .35s var(--lg-spring); }
+/* высота самой панели постоянная: сжимается только капсула внутри, поэтому страница под
+   панелью не сдвигается (иначе браузер подкручивает прокрутку и панель «дрожит») */
+.glassbar { height: 46px; }
+body.bar-mini .glassbar .tabs a { padding-top: 4px; padding-bottom: 4px; font-size: .9rem; }
+body.bar-mini .glassbar .theme-toggle { width: 40px; height: 40px; }
+@media (min-width: 481px) { body.bar-mini .glassbar .tabs a { padding-left: 13px; padding-right: 13px; } }
+@media (prefers-reduced-motion: reduce) { .tabs a, .theme-toggle { transition: none; } }
+/* --- Liquid Glass, часть 2: ползунки, переключатель Yes/No, всплывающие окна, свет
+   при нажатии, закладка, блик за курсором --- */
+:root { --lg-seg-on: #ffffff; --lg-glow: rgba(90, 130, 200, .28); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --lg-seg-on: rgba(255, 255, 255, .18); --lg-glow: rgba(255, 255, 255, .24); }
+}
+:root[data-theme="dark"] { --lg-seg-on: rgba(255, 255, 255, .18); --lg-glow: rgba(255, 255, 255, .24); }
+@property --lx { syntax: "<percentage>"; inherits: true; initial-value: 20%; }
+@property --ly { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+
+/* 1. ручка ползунка: белая капля; пока её тянут – прозрачная линза побольше */
+.range-slider .noUi-handle {
+  background: #ffffff; border: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .2), 0 0 0 .5px rgba(0, 0, 0, .08), inset 0 1px 1px rgba(255, 255, 255, .9);
+  transition: transform .35s var(--lg-spring), background-color .25s, box-shadow .25s;
+}
+.range-slider .noUi-handle.noUi-active {
+  transform: scale(1.6); cursor: grabbing; background: rgba(255, 255, 255, .2);
+  -webkit-backdrop-filter: blur(1px) saturate(170%); backdrop-filter: blur(1px) saturate(170%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .18), inset 0 0 0 .5px rgba(255, 255, 255, .9),
+              inset 0 1px 2px rgba(255, 255, 255, .95), inset 0 -1px 2px rgba(0, 0, 0, .08);
+}
+
+/* 2. «Open for submissions?» – сегменты с линзой, как у вкладок */
+#g-open { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+#g-open h3 { grid-column: 1 / -1; }
+#g-open::before {
+  content: ""; grid-row: 2; grid-column: 1 / -1; height: 34px; border-radius: 999px;
+  background: var(--gray-bg); box-shadow: inset 0 0 0 .5px var(--tile-edge);
+}
+#g-open::after {
+  content: ""; grid-row: 2; grid-column: 1; height: 28px; margin: 0 3px; border-radius: 999px;
+  background: var(--lg-seg-on); box-shadow: var(--lg-lens-shadow); transition: transform .45s var(--lg-spring);
+}
+#g-open:has(input[value="no"]:checked)::after { transform: translateX(calc(100% + 6px)); }
+#g-open label {
+  grid-row: 2; position: relative; z-index: 1; height: 34px; padding: 0; border-radius: 999px; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: .92rem;
+  color: var(--muted); transition: color .2s;
+}
+#g-open label:nth-of-type(1) { grid-column: 1; }
+#g-open label:nth-of-type(2) { grid-column: 2; }
+#g-open label:has(input:checked) { color: var(--text); }
+#g-open input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+#g-open label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+/* 3. всплывающие окна из стекла: меню календаря и подсказки графиков вырастают с пружинкой */
+.calchoices, .viz-tip {
+  background: var(--lg-tint-panel); border: 0;
+  -webkit-backdrop-filter: blur(18px) saturate(180%); backdrop-filter: blur(18px) saturate(180%);
+  box-shadow: var(--lg-inner), var(--lg-shadow);
+}
+details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) both; transform-origin: 18px 0; }
+.viz-tip:not([hidden]) { animation: lg-pop .3s var(--lg-spring) both; transform-origin: 0 0; }
+@keyframes lg-pop { from { opacity: 0; transform: scale(.88) translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* 4. свет в точке нажатия (координаты --gx/--gy ставит скрипт) */
+.pill, .vb-toggle { position: relative; overflow: hidden; }
+.tabs a { overflow: hidden; }
+.tabs a::after, .theme-toggle::after, .pill::after, .vb-toggle::after, #g-open label::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), var(--lg-glow) 0, transparent 70%);
+}
+.lg-glow::after { animation: lg-glow .6s ease-out; }
+@keyframes lg-glow { from { opacity: 1; } to { opacity: 0; } }
+
+/* 5. закладка подпрыгивает, «Link copied» появляется плавно */
+.bm.pop svg { animation: lg-bounce .5s ease-out; }
+@keyframes lg-bounce { 0% { transform: scale(1); } 30% { transform: scale(1.3); } 60% { transform: scale(.9); } 100% { transform: scale(1); } }
+.copied { display: inline-block; animation: lg-fade .35s ease-out both; }
+@keyframes lg-fade { from { opacity: 0; transform: translateX(-4px); } to { opacity: 1; transform: none; } }
+
+/* 8. блик за курсором: светлая кромка и мягкий отсвет смещаются вслед за курсором */
+.glassbar .glass::before, .theme-toggle.glass::before {
+  background: radial-gradient(90px circle at var(--lx) var(--ly), var(--lg-rim-a), transparent 75%),
+              linear-gradient(135deg, var(--lg-rim-a), var(--lg-rim-b) 38%, var(--lg-rim-b) 62%, var(--lg-rim-c));
+  transition: --lx .3s, --ly .3s;
+}
+.glassbar .tabs::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: radial-gradient(180px 70px at var(--lx) var(--ly), rgba(255, 255, 255, .32), transparent 70%);
+  transition: opacity .3s, --lx .3s, --ly .3s;
+}
+.glassbar .tabs.lg-lit::after { opacity: 1; }
+
+@media (prefers-reduced-transparency: reduce) {
+  .calchoices, .viz-tip { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .range-slider .noUi-handle.noUi-active { background: #ffffff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .range-slider .noUi-handle, #g-open::after, #g-open label { transition: none; }
+  .range-slider .noUi-handle.noUi-active { transform: none; }
+  details.calmenu[open] > .calchoices, .viz-tip:not([hidden]), .lg-glow::after, .bm.pop svg, .copied { animation: none; }
 }

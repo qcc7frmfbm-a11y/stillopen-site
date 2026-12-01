@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-9eb64d1b9c6e@still-open
-DTSTAMP:20261201T145126Z
+DTSTAMP:20261201T170148Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: King University's Undergraduate Conference in Philosophy 

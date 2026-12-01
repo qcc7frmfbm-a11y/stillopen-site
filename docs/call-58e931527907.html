@@ -20,7 +20,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=9e9b0dc293">
+<link rel="stylesheet" href="style.css?v=801e93ab6c">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "NEMC 2026", "startDate": "2026-12-14", "endDate": "2026-12-14", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "url": "https://stillopen.org/call-58e931527907", "location": {"@type": "Place", "name": "Birmingham, United Kingdom", "address": {"@type": "PostalAddress", "addressLocality": "Birmingham", "addressCountry": "United Kingdom"}}, "organizer": {"@type": "Organization", "name": "UKCEH , UKEOF and the BES"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -94,6 +94,167 @@
   window.addEventListener("resize", edges);
   edges();
 })();
+// Liquid Glass: линза выбранной вкладки, компактная панель при прокрутке вниз и (только
+// Chrome/Edge – Safari и Firefox не применяют SVG-фильтры в backdrop-filter) преломление
+// по краю стекла.
+(function () {
+  var bar = document.querySelector(".glassbar");
+  var tabs = bar && bar.querySelector(".tabs");
+  if (!tabs) return;
+  var act = tabs.querySelector("a.active");
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // --- линза ---
+  var lens = null;
+  function set(x, w, animate) {
+    if (!animate) lens.style.transition = "none";
+    lens.style.width = w + "px";
+    lens.style.transform = "translateX(" + x + "px)";
+    if (!animate) { void lens.offsetWidth; lens.style.transition = ""; }
+  }
+  function to(a, animate) { if (lens && a) set(a.offsetLeft, a.offsetWidth, animate); }
+  if (act) {
+    lens = document.createElement("span");
+    lens.className = "lens"; lens.setAttribute("aria-hidden", "true");
+    tabs.insertBefore(lens, tabs.firstChild);
+    tabs.classList.add("has-lens");
+    var prev = null;
+    try { prev = JSON.parse(sessionStorage.getItem("so-lens") || "null"); sessionStorage.removeItem("so-lens"); } catch (e) {}
+    to(act, false);
+    // браузер без переходов между страницами: линза сама едет со старой вкладки
+    var slide = function () {
+      if (!prev || typeof prev.x !== "number" || still) return;
+      set(prev.x, prev.w, false);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { to(act, true); }); });
+    };
+    if ("onpagereveal" in window) {
+      window.addEventListener("pagereveal", function (e) { if (!e.viewTransition) slide(); }, { once: true });
+    } else {
+      slide();
+    }
+    tabs.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (!a || a === act || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      try { sessionStorage.setItem("so-lens", JSON.stringify({ x: act.offsetLeft, w: act.offsetWidth })); } catch (e) {}
+    });
+    if (window.ResizeObserver) new ResizeObserver(function () { to(act, false); }).observe(act);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { to(act, false); });
+  }
+
+  // --- компактная панель: вниз – меньше, вверх – как была ---
+  // направление меняется, только когда прокрутили в ту же сторону 24 px подряд
+  var lastY = window.scrollY, run = 0, queued = false;
+  window.addEventListener("scroll", function () {
+    if (queued) return; queued = true;
+    requestAnimationFrame(function () {
+      queued = false;
+      var y = window.scrollY, dy = y - lastY; lastY = y;
+      if (!dy) return;
+      run = (run > 0) === (dy > 0) ? run + dy : dy;
+      if (y < 160) document.body.classList.remove("bar-mini");
+      else if (run > 24) document.body.classList.add("bar-mini");
+      else if (run < -24) document.body.classList.remove("bar-mini");
+    });
+  }, { passive: true });
+
+  // --- преломление по краю стекла (только Chromium) ---
+  // пока включается только по адресу с ?glass=refract: в тестовом Chrome эффект проверить
+  // не удалось, сначала смотрим в настоящем браузере
+  var chromium = !!(navigator.userAgentData && navigator.userAgentData.brands &&
+    navigator.userAgentData.brands.some(function (b) { return /Chromium/.test(b.brand); })) &&
+    /(^|[?&])glass=refract(&|$)/.test(location.search);
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-transparency: reduce)").matches;
+  if (!chromium || reduce) return;
+  var NS = "http://www.w3.org/2000/svg";
+  var svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("width", "0"); svg.setAttribute("height", "0"); svg.setAttribute("aria-hidden", "true");
+  svg.style.position = "absolute";
+  document.body.appendChild(svg);
+  // карта смещений: у края капсулы (полоса band px) фон берётся ближе к центру –
+  // как у линзы; R и G = смещение по x и y (128 – без смещения)
+  function map(w, h, band) {
+    var c = document.createElement("canvas"); c.width = w; c.height = h;
+    var ctx = c.getContext("2d"), img = ctx.createImageData(w, h), d = img.data;
+    var r = Math.min(h, w) / 2;
+    for (var y = 0; y < h; y++) for (var x = 0; x < w; x++) {
+      var cx = Math.min(Math.max(x + .5, r), w - r), cy = h / 2;
+      var vx = cx - (x + .5), vy = cy - (y + .5), dist = Math.sqrt(vx * vx + vy * vy);
+      var inset = r - dist, k = 0;
+      if (inset < band && dist > 0) { var t = 1 - Math.max(inset, 0) / band; k = t * t; vx /= dist; vy /= dist; }
+      var i = (y * w + x) * 4;
+      d[i] = 128 + Math.round(vx * k * 127); d[i + 1] = 128 + Math.round(vy * k * 127); d[i + 2] = 128; d[i + 3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+    return c.toDataURL();
+  }
+  var n = 0;
+  function refract(el) {
+    var id = "so-lg-" + (++n), f = document.createElementNS(NS, "filter");
+    f.setAttribute("id", id); f.setAttribute("filterUnits", "userSpaceOnUse");
+    f.setAttribute("color-interpolation-filters", "sRGB");
+    var im = document.createElementNS(NS, "feImage"), dm = document.createElementNS(NS, "feDisplacementMap");
+    im.setAttribute("result", "map"); im.setAttribute("preserveAspectRatio", "none");
+    dm.setAttribute("in", "SourceGraphic"); dm.setAttribute("in2", "map");
+    dm.setAttribute("xChannelSelector", "R"); dm.setAttribute("yChannelSelector", "G");
+    f.appendChild(im); f.appendChild(dm); svg.appendChild(f);
+    var timer = 0;
+    function build() {
+      var w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
+      if (!w || !h) return;
+      [f, im].forEach(function (node) {
+        node.setAttribute("x", "0"); node.setAttribute("y", "0");
+        node.setAttribute("width", w); node.setAttribute("height", h);
+      });
+      im.setAttribute("href", map(w, h, Math.min(14, h / 2)));
+      dm.setAttribute("scale", Math.round(Math.min(26, h * .5)));
+      var bf = "url(#" + id + ") blur(9px) saturate(190%) brightness(1.04)";
+      el.style.webkitBackdropFilter = bf; el.style.backdropFilter = bf;
+    }
+    build();
+    if (window.ResizeObserver) new ResizeObserver(function () { clearTimeout(timer); timer = setTimeout(build, 120); }).observe(el);
+  }
+  if (CSS.supports("backdrop-filter", "url(#a) blur(1px)")) {
+    refract(tabs);
+    document.querySelectorAll(".theme-toggle.glass").forEach(refract);
+    document.documentElement.classList.add("lg-refract");
+  }
+})();
+// Liquid Glass, часть 2: свет в точке нажатия, «прыжок» закладки, блик за курсором
+(function () {
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still) return;
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label";
+  function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+  document.addEventListener("pointerdown", function (e) {
+    var t = e.target.closest && e.target.closest(PRESS);
+    if (!t) return;
+    var r = t.getBoundingClientRect();
+    t.style.setProperty("--gx", (e.clientX - r.left) + "px");
+    t.style.setProperty("--gy", (e.clientY - r.top) + "px");
+    restart(t, "lg-glow");
+  }, { passive: true });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".bm");
+    if (b) restart(b, "pop");
+  });
+  document.addEventListener("animationend", function (e) {
+    if (e.animationName === "lg-glow") e.target.classList.remove("lg-glow");
+    if (e.animationName === "lg-bounce") { var b = e.target.closest && e.target.closest(".bm"); if (b) b.classList.remove("pop"); }
+  });
+  // блик за курсором – только мышь или трекпад
+  if (!(window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches)) return;
+  document.querySelectorAll(".glassbar .glass, .theme-toggle.glass").forEach(function (g) {
+    g.addEventListener("pointermove", function (e) {
+      var r = g.getBoundingClientRect();
+      g.style.setProperty("--lx", Math.round((e.clientX - r.left) / r.width * 100) + "%");
+      g.style.setProperty("--ly", Math.round((e.clientY - r.top) / r.height * 100) + "%");
+      g.classList.add("lg-lit");
+    });
+    g.addEventListener("pointerleave", function () {
+      g.style.removeProperty("--lx"); g.style.removeProperty("--ly"); g.classList.remove("lg-lit");
+    });
+  });
+})();
 </script>
 
 <main class="callpage">
@@ -116,6 +277,12 @@
       <a href="https://vadvu.github.io" target="_blank" rel="noopener noreferrer">website</a>)
     </p>
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
+    <p class="license"><b>License</b>: © 2026 Daniil Goncharenko and Vadim Ustyuzhanin.
+      The data (<a href="stats#dataset">dataset.csv</a> and the fields of each card) is available under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>: you can reuse and adapt it for non-commercial purposes with a link to
+      Still Open, sharing adapted data under the same license; commercial use needs our permission.
+      The site's texts, design and code: all rights reserved.
+      Call titles and announcement texts belong to their organizers.</p>
   </div>
   <p class="fields-nav"><b>Calls by field</b>: <a href="calls-natural-sciences">Natural sciences</a> · <a href="calls-computer-and-information-sciences">Computer and information sciences</a> · <a href="calls-physical-sciences">Physical sciences</a> · <a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a> · <a href="calls-biological-sciences">Biological sciences</a> · <a href="calls-medical-and-health-sciences">Medical and health sciences</a> · <a href="calls-other-medical-sciences">Other medical sciences</a> · <a href="calls-social-sciences">Social sciences</a> · <a href="calls-psychology">Psychology</a> · <a href="calls-economics-and-business">Economics and business</a> · <a href="calls-educational-sciences">Educational sciences</a> · <a href="calls-sociology">Sociology</a> · <a href="calls-political-science">Political science</a> · <a href="calls-social-and-economic-geography">Social and economic geography</a> · <a href="calls-media-and-communications">Media and communications</a> · <a href="calls-other-social-sciences">Other social sciences</a> · <a href="calls-humanities-and-the-arts">Humanities and the arts</a> · <a href="calls-history-and-archaeology">History and archaeology</a> · <a href="calls-languages-and-literature">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a> · <a href="calls-other-humanities">Other humanities</a></p>
 </footer>
