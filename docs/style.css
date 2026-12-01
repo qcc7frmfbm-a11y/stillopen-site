@@ -461,6 +461,8 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 }
 .pill:hover { border-color: var(--border); background: var(--btn-hover); }
 .pill:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pill[hidden] { display: none; }  /* иначе display:inline-flex класса сильнее атрибута hidden */
+.suggest a.pill { color: var(--text); }  /* как кнопка рядом, а не как ссылка в тексте */
 /* закладка в правом верхнем углу плитки; «New» – появился после прошлого визита;
    строка вида над списком */
 .entry { position: relative; }
