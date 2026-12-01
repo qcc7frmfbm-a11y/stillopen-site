@@ -157,7 +157,7 @@
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
   </div>
 </footer>
-<script src="data.js?v=29b1b3bdf8"></script>
+<script src="data.js?v=535b15a0ea"></script>
 <script>
 (() => {
 "use strict";
@@ -420,15 +420,18 @@ function drawLines(W, ms, series) {
 }
 
 // --- горизонтальные столбики (дисциплины, источники) ---
-function drawBars(W, rows, unit, total) {
+// peers — все ряды графиков одного блока: ширина подписей, место под число и шкала
+// считаются по ним, чтобы столбики соседних графиков начинались с одной линии и
+// сравнивались по длине (без peers — только свои ряды)
+function drawBars(W, rows, unit, total, peers) {
   // на узком экране подпись над столбиком: иначе длинные названия режутся до «Social and econo…»
-  const stacked = W < 520, size = 13;
+  const stacked = W < 520, size = 13, all = peers || rows;
   const rowH = stacked ? 42 : 30, barH = stacked ? 14 : 18;
   const H = rows.length * rowH + 6;
-  const valW = Math.max(...rows.map(r => textW(fmt(r.value), 12))) + 12;
-  const labelW = stacked ? 0 : Math.min(W * 0.42, Math.max(...rows.map(r => textW(r.label, size))) + 14);
+  const valW = Math.max(...all.map(r => textW(fmt(r.value), 12))) + 12;
+  const labelW = stacked ? 0 : Math.min(W * 0.42, Math.max(...all.map(r => textW(r.label, size))) + 14);
   const x0 = labelW, pw = Math.max(20, W - x0 - valW);
-  const maxV = Math.max(...rows.map(r => r.value), 1);
+  const maxV = Math.max(...all.map(r => r.value), 1);
   const s = svg("svg", {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: "group",
     "aria-label": `Bar chart, ${rows.length} rows`});
   svg("line", {x1: x0, x2: x0, y1: stacked ? 20 : 0, y2: H - 4, class: "axis"}, s);
@@ -514,9 +517,10 @@ function whoHow() {
   const fmts = rowsInOrder(countBy(c => c.format || "Not stated"),
                            ["In person", "Hybrid", "Online", "Not stated"]);
   sec.appendChild(h("h3", "viz-sub", "Who can apply"));
-  plot(sec, W => drawBars(W, aud, "call", total));
+  const both = [...aud, ...fmts];
+  plot(sec, W => drawBars(W, aud, "call", total, both));
   sec.appendChild(h("h3", "viz-sub", "Format"));
-  plot(sec, W => drawBars(W, fmts, "call", total));
+  plot(sec, W => drawBars(W, fmts, "call", total, both));
   tableView(sec, ["", "Calls", "Share"], [...aud, ...fmts].map(r => [r.full, r.value, pct(r.value, total)]));
 }
 function where() {
