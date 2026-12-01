@@ -33,7 +33,7 @@
     --gray-bg: #333336; --gray-tx: #a1a1a6; --btn-hover: #3c3c3f;
     --primary-bg: #0071e3; --primary-hover: #0068d1; --primary-tx: #ffffff;
     --viz-1: #338ced; --viz-2: #e76624; --viz-grid: #333336; --viz-axis: #4a4a4d;
-  --map-0: #3a3a3d; --map-1: #2b5687; --map-2: #3b7fcc; --map-3: #69a8ef; --map-4: #b4d6fb;
+  --map-0: #3a3a3d; --map-1: #b4d6fb; --map-2: #6fa9ec; --map-3: #3a7fd0; --map-4: #1d56a3;
     --tile-edge: rgba(255, 255, 255, .07);
     --glass-bg: rgba(44, 44, 47, .76); --glass-edge: rgba(255, 255, 255, .13);
     --glass-hi: rgba(255, 255, 255, .17);
@@ -51,7 +51,7 @@
   --gray-bg: #333336; --gray-tx: #a1a1a6; --btn-hover: #3c3c3f;
   --primary-bg: #0071e3; --primary-hover: #0068d1; --primary-tx: #ffffff;
   --viz-1: #338ced; --viz-2: #e76624; --viz-grid: #333336; --viz-axis: #4a4a4d;
-  --map-0: #3a3a3d; --map-1: #2b5687; --map-2: #3b7fcc; --map-3: #69a8ef; --map-4: #b4d6fb;
+  --map-0: #3a3a3d; --map-1: #b4d6fb; --map-2: #6fa9ec; --map-3: #3a7fd0; --map-4: #1d56a3;
   --tile-edge: rgba(255, 255, 255, .07);
   --glass-bg: rgba(44, 44, 47, .76); --glass-edge: rgba(255, 255, 255, .13);
   --glass-hi: rgba(255, 255, 255, .17);

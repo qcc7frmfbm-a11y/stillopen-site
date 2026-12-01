@@ -8,7 +8,7 @@
 <meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=5d0079f647">
+<link rel="stylesheet" href="style.css?v=e8456e5bcd">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="stats">
@@ -157,7 +157,7 @@
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
   </div>
 </footer>
-<script src="data.js?v=1c623e2a47"></script>
+<script src="data.js?v=af8b0dd1ee"></script>
 <script>
 (() => {
 "use strict";
@@ -664,7 +664,7 @@ function drawMap(topo, counts, total) {
     const g = svg("g", {class: "map-g", tabindex: 0, role: "img",
       "aria-label": `${country}: ${plural(n, "call", "calls")}`}, s);
     svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: 9, class: "hit"}, g);
-    svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: 4.5, class: "map-c map-dot m" + mapStep(n)}, g);
+    svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: 3.5, class: "map-c map-dot m" + mapStep(n)}, g);
     hook(g, country, n);
   }
   return {svg: s, missing};
