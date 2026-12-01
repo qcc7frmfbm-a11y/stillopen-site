@@ -8,7 +8,7 @@
 <meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=61586ed0d9">
+<link rel="stylesheet" href="style.css?v=8f73e163b4">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="stats">
@@ -100,12 +100,15 @@
   </div>
 
   <section class="tiles" id="viz-tiles" aria-label="Key numbers"></section>
+  <h2 class="stats-group">When</h2>
   <section class="chart" id="viz-months"></section>
-  <section class="chart" id="viz-disc"></section>
   <section class="chart" id="viz-lead"></section>
   <section class="chart" id="viz-gap"></section>
   <section class="chart" id="viz-len"></section>
+  <h2 class="stats-group">What and who</h2>
+  <section class="chart" id="viz-disc"></section>
   <section class="chart" id="viz-who"></section>
+  <h2 class="stats-group">Where and how much</h2>
   <section class="chart" id="viz-where"></section>
   <section class="chart" id="viz-fees"></section>
   <section class="chart" id="viz-src"></section>
@@ -157,7 +160,7 @@
     <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
   </div>
 </footer>
-<script src="data.js?v=535b15a0ea"></script>
+<script src="data.js?v=d7e4b1c066"></script>
 <script>
 (() => {
 "use strict";
@@ -292,6 +295,13 @@ function plot(sec, draw) {
   else addEventListener("resize", redraw);
 }
 function emptyNote(sec, text) { sec.appendChild(h("p", "muted", text)); }
+// заголовок-вывод: крупно — что показывает график, мелко над ним — его название
+function takeaway(sec, text) {
+  const h2 = sec.querySelector("h2");
+  if (!text || !h2) return;
+  sec.insertBefore(h("div", "viz-kicker", h2.textContent), h2);
+  h2.textContent = text;
+}
 
 // --- 0. плитки ---
 function tiles() {
@@ -352,6 +362,13 @@ function months() {
     {name: "Submission deadlines", key: "k1", cls: "s1", vals: ms.map(k => dl.get(k) || 0)},
     {name: "Conference start dates", key: "k2", cls: "s2", vals: ms.map(k => ev.get(k) || 0)},
   ];
+  // пик — самый ранний месяц с наибольшим числом
+  const peak = m => [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+  const longMonth = k => new Date(Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, 1))
+    .toLocaleString("en-GB", {month: "long", year: "numeric", timeZone: "UTC"});
+  const pd = peak(dl), pe = peak(ev);
+  takeaway(sec, pd && pe ? `Deadlines peak in ${longMonth(pd[0])}, conferences in ${longMonth(pe[0])}`
+                : pd ? `Deadlines peak in ${longMonth(pd[0])}` : "");
   legend(sec, series);
   plot(sec, W => drawLines(W, ms, series));
   tableView(sec, ["Month", ...series.map(s => s.name)],
@@ -426,8 +443,10 @@ function drawLines(W, ms, series) {
 function drawBars(W, rows, unit, total, peers) {
   // на узком экране подпись над столбиком: иначе длинные названия режутся до «Social and econo…»
   const stacked = W < 520, size = 13, all = peers || rows;
-  const rowH = stacked ? 42 : 30, barH = stacked ? 14 : 18;
+  const rowH = stacked ? 42 : 30, barH = stacked ? 12 : 14;
   const H = rows.length * rowH + 6;
+  const ownMax = Math.max(...rows.map(r => r.value));
+  const explicit = rows.some(r => r.hi);   // ряд, выбранный графиком (медиана), — вместо максимума
   const valW = Math.max(...all.map(r => textW(fmt(r.value), 12))) + 12;
   const labelW = stacked ? 0 : Math.min(W * 0.42, Math.max(...all.map(r => textW(r.label, size))) + 14);
   const x0 = labelW, pw = Math.max(20, W - x0 - valW);
@@ -446,9 +465,10 @@ function drawBars(W, rows, unit, total, peers) {
              {"text-anchor": "end", class: "bar-label"});
     // столбик: скругление 4px только у конца с данными, у оси — прямой угол
     const bw = Math.max(2, r.value / maxV * pw), xe = x0 + bw, rr = Math.min(4, bw, barH / 2);
+    const hi = rows.length > 1 && (explicit ? !!r.hi : r.value === ownMax);
     svg("path", {d: `M${x0},${yt}H${xe - rr}Q${xe},${yt} ${xe},${yt + rr}V${yb - rr}Q${xe},${yb} ${xe - rr},${yb}H${x0}Z`,
-      class: "bar s1f"}, g);
-    txt(g, xe + 6, (yt + yb) / 2 + 4, fmt(r.value), {class: "bar-value"});
+      class: "bar s1f" + (hi ? " hi" : "")}, g);
+    txt(g, xe + 6, (yt + yb) / 2 + 4, fmt(r.value), {class: "bar-value" + (hi ? " hi" : "")});
     const showRow = (cx, cy) => showTip([h("div", "tip-title", r.full),
       tipRow(fmt(r.value), `${r.value === 1 ? unit : unit + "s"} · ${pct(r.value, total)} of all`)], cx, cy);
     g.addEventListener("pointermove", e => showRow(e.clientX, e.clientY));
@@ -477,6 +497,7 @@ function disciplines() {
     "OECD fields of science. A call listed under two fields counts in both.");
   if (!counts.size) { emptyNote(sec, "No disciplines yet."); return; }
   const rows = topRows(counts, 12, short);
+  takeaway(sec, `${rows[0].label} leads: ${fmt(rows[0].value)} of ${fmt(ALL.length)} calls`);
   plot(sec, W => drawBars(W, rows, "call", total));
   tableView(sec, ["Field", "Calls", "Share"], rows.map(r => [r.full, r.value, pct(r.value, total)]));
 }
@@ -492,6 +513,7 @@ function sources() {
     "Sources by number of calls. A call found in two sources counts in both.");
   if (!counts.size) { emptyNote(sec, "No sources yet."); return; }
   const rows = topRows(counts, 10, x => x);
+  takeaway(sec, `${plural(counts.size, "source", "sources")}; ${rows[0].label} brings the most calls (${fmt(rows[0].value)})`);
   plot(sec, W => drawBars(W, rows, "call", total));
   tableView(sec, ["Source", "Calls", "Share of calls"], rows.map(r => [r.full, r.value, pct(r.value, total)]));
 }
@@ -518,6 +540,9 @@ function whoHow() {
                            ["In person", "Hybrid", "Online", "Not stated"]);
   sec.appendChild(h("h3", "viz-sub", "Who can apply"));
   const both = [...aud, ...fmts];
+  const openN = ALL.filter(c => (c.audience || "open") === "open").length;
+  const inPerson = ALL.filter(c => c.format === "In person").length;
+  takeaway(sec, `${fmt(openN)} of ${fmt(total)} calls are open to everyone, ${fmt(inPerson)} are in person`);
   plot(sec, W => drawBars(W, aud, "call", total, both));
   sec.appendChild(h("h3", "viz-sub", "Format"));
   plot(sec, W => drawBars(W, fmts, "call", total, both));
@@ -539,6 +564,10 @@ function where() {
   const rows = topRows(m, 10, x => x);
   if (online) rows.push({label: "Online only", full: "Held only online", value: online});
   if (none) rows.push({label: "Not stated", full: "Country not stated", value: none});
+  const topC = [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+  // «The United States», «the Netherlands» — с артиклем
+  const theName = n => /^(United |Netherlands|Philippines|Czech Republic|Dominican Republic|Gambia|Bahamas|Maldives|Central African|Democratic Republic|Republic of)/.test(n) ? "The " + n : n;
+  if (topC) takeaway(sec, `${theName(topC[0])} leads with ${fmt(topC[1])} of ${fmt(total)} calls`);
   // карта, а если контур суши не загрузился — столбики
   const holder = h("div", "map-holder");
   sec.appendChild(holder);
@@ -730,6 +759,10 @@ function fees() {
     {label: "Free to attend", full: "Free to attend (no fee)", value: free},
     {label: "Not published yet", full: "Fee not published yet", value: total - stated.length},
   ].filter(r => r.value);
+  const unpublished = total - stated.length;
+  takeaway(sec, unpublished * 2 > total
+    ? `${fmt(unpublished)} of ${fmt(total)} calls do not name a fee yet`
+    : `${fmt(paid.length)} of ${fmt(total)} calls name a fee`);
   plot(sec, W => drawBars(W, rows, "call", total));
   const byCur = new Map();
   for (const c of paid) {
@@ -788,6 +821,7 @@ function lead() {
                    "The chart fills in as daily collection runs.");
     return;
   }
+  takeaway(sec, `A typical call stays open ${fmt(Math.round(median))} days`);
   const BIN = 15, nb = Math.floor(vals[vals.length - 1] / BIN) + 1;
   const counts = new Array(nb).fill(0);
   for (const v of vals) counts[Math.floor(v / BIN)]++;
@@ -823,7 +857,7 @@ function drawHist(W, counts, BIN, median) {
     if (n) {
       const yt = y(n), yb = padT + ph, rr = Math.min(4, w / 2, yb - yt);
       svg("path", {d: `M${x1},${yb}V${yt + rr}Q${x1},${yt} ${x1 + rr},${yt}H${x1 + w - rr}Q${x1 + w},${yt} ${x1 + w},${yt + rr}V${yb}Z`,
-        class: "bar s1f"}, g);
+        class: "bar s1f" + (i === Math.min(nb - 1, Math.floor(median / BIN)) ? " hi" : "")}, g);
     }
     const showBin = (cx, cy) => showTip([h("div", "tip-title", `${i * BIN}–${i * BIN + BIN - 1} days`),
       tipRow(fmt(n), n === 1 ? "call" : "calls")], cx, cy);
@@ -871,9 +905,11 @@ function gap() {
     emptyNote(sec, "Not enough data yet: the chart fills in as daily collection runs.");
     return;
   }
+  takeaway(sec, `A typical conference starts ${medText} after the deadline`);
   const counts = GAP_BINS.map(() => 0);
   for (const v of vals) counts[GAP_BINS.findIndex(([hi]) => v < hi)]++;
-  const rows = trimZeros(GAP_BINS.map(([, label], i) => ({label, full: label, value: counts[i]})));
+  const medBin = GAP_BINS.findIndex(([hi]) => med < hi);
+  const rows = trimZeros(GAP_BINS.map(([, label], i) => ({label, full: label, value: counts[i], hi: i === medBin})));
   plot(sec, W => drawBars(W, rows, "call", vals.length));
   tableView(sec, ["Deadline to first day", "Calls", "Share"],
     rows.map(r => [r.full, r.value, pct(r.value, vals.length)]));
@@ -899,6 +935,8 @@ function duration() {
   const counts = LEN_BINS.map(() => 0);
   for (const v of vals) counts[LEN_BINS.findIndex(([hi]) => v <= hi)]++;
   const rows = trimZeros(LEN_BINS.map(([, label], i) => ({label, full: label, value: counts[i]})));
+  const mode = rows.reduce((a, b) => (b.value > a.value ? b : a));
+  takeaway(sec, `${mode.label} is the most common length: ${fmt(mode.value)} of ${fmt(vals.length)} events`);
   plot(sec, W => drawBars(W, rows, "event", vals.length));
   tableView(sec, ["Length", "Events", "Share"],
     rows.map(r => [r.full, r.value, pct(r.value, vals.length)]));
