@@ -68,6 +68,9 @@ body {
   font: 16px/1.55 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 header h1 { margin: 0 0 6px; font-size: 1.7rem; }
+/* подстраницы (призыв, дисциплина): название сайта — не h1, но выглядит так же */
+header .site-name { margin: 0 0 6px; font-size: 1.7rem; font-weight: 700; line-height: 1.2; }
+header .site-name a { color: inherit; text-decoration: none; }
 .subtitle { margin: 0 0 12px; color: var(--muted); }
 
 /* --- «стекло» (по мотивам Apple Liquid Glass). Контент — сплошные плитки; то, что
@@ -134,7 +137,7 @@ header .theme-toggle { position: absolute; top: 0; right: 0; display: none; }
   .theme-toggle { width: 44px; height: 44px; }
   header .theme-toggle { display: inline-flex; }
   .glassbar .theme-toggle { display: none; }
-  header h1, header .subtitle { padding-right: 56px; }
+  header h1, header .site-name, header .subtitle { padding-right: 56px; }
 }
 @media (max-width: 360px) { .tabs a { padding: 6px 4px; font-size: .76rem; } }
 .tabs.fade-r { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
@@ -523,7 +526,16 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .call-back { margin: 0 0 12px; font-size: .92rem; }
 .call-back a { color: var(--accent); text-decoration: none; }
 .call-back a:hover { text-decoration: underline; }
-.entry h2 { margin: 0; font-size: 1.12rem; line-height: 1.35; font-weight: 650; }
+.entry h2, .entry h1 { margin: 0; font-size: 1.12rem; line-height: 1.35; font-weight: 650; }
+.entry h1 { padding-right: 34px; }
+.fieldpage .field-h1 { font-size: 1.5rem; line-height: 1.25; margin: 4px 0 8px; }
+.fieldpage .field-intro { color: var(--muted); margin: 0 0 18px; max-width: 72ch; }
+.fieldpage .field-intro a, .field-links a, .fields-nav a { color: var(--accent); text-decoration: none; }
+.fieldpage .field-intro a:hover, .field-links a:hover, .fields-nav a:hover { text-decoration: underline; }
+.field-links { margin: 26px 0 8px; font-size: .92rem; }
+.field-links h2 { font-size: 1rem; margin: 0 0 6px; }
+.field-links p { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.fields-nav { margin: 10px 0 0; line-height: 1.6; }
 .entry .ww { margin: 4px 0 0; }
 .entry .facts { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; }
 .entry .fields { margin: 4px 0 0; font-size: .88rem; color: var(--muted); }
