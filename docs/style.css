@@ -853,37 +853,47 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 @media (max-width: 480px) {
   header .subtitle { padding-right: 0; }
   .subtitle .sub-rest { display: none; }
-  body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
   .glassbar {
-    position: fixed; top: auto; bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    position: fixed; top: auto; bottom: calc(6px + env(safe-area-inset-bottom, 0px));
     left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
     height: auto; margin: 0; z-index: 30; justify-content: center;
   }
-  .glassbar nav.tabs { flex: 1 1 auto; justify-content: space-between; gap: 0; padding: 4px; border-radius: 30px; }
+  .glassbar nav.tabs {
+    flex: 1 1 auto; justify-content: space-between; gap: 0; padding: 3px; border-radius: 28px;
+    overflow: visible; background: color-mix(in srgb, var(--card) 86%, transparent);
+  }
   .glassbar nav.tabs a {
     flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px;
-    padding: 7px 2px 6px; border-radius: 26px; font-size: .68rem; line-height: 1.15; font-weight: 600;
+    padding: 6px 2px 5px; border-radius: 25px; font-size: .68rem; line-height: 1.15; font-weight: 600;
     transition: padding .35s var(--lg-spring), color .2s, transform .25s var(--lg-spring);
   }
-  .tabs .tab-ico { display: block; width: 23px; height: 23px; flex: none; }
+  .tabs .tab-ico { display: block; width: 22px; height: 22px; flex: none; }
   .tabs .tab-full { display: none; }
   .tabs .tab-short { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
   .tabs a.active { color: var(--accent); }
-  .tabs .lens { top: 4px; bottom: 4px; border-radius: 26px; }
+  .tabs .lens { top: 3px; bottom: 3px; border-radius: 25px; }
   /* прокрутка вниз: панель чуть ниже, подписи остаются (решение Дана: кнопки с текстом) */
-  body.bar-mini .glassbar nav.tabs a { padding: 4px 2px 3px; font-size: .68rem; }
+  body.bar-mini .glassbar nav.tabs a { padding: 3px 2px 2px; font-size: .68rem; }
   /* край прокрутки сверху не нужен (панели наверху нет); снизу текст гаснет под панелью */
   body::before { display: none; }
   body::after {
     content: ""; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; pointer-events: none;
-    height: calc(84px + env(safe-area-inset-bottom, 0px));
+    height: calc(76px + env(safe-area-inset-bottom, 0px));
     background: linear-gradient(to top, color-mix(in srgb, var(--bg) 85%, transparent), transparent);
     -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
     -webkit-mask-image: linear-gradient(to top, #000 45%, transparent);
     mask-image: linear-gradient(to top, #000 45%, transparent);
   }
 }
+/* iPhone (все браузеры там на WebKit): Safari 26 сам оставляет поле над своей нижней
+   панелью, а ниже её верхнего края закреплённое не рисует (так задумано в WebKit), поэтому
+   свой отступ не нужен – иначе между панелями лишняя полоса */
+@supports (-webkit-touch-callout: none) {
+  @media (max-width: 480px) { .glassbar { bottom: env(safe-area-inset-bottom, 0px); } }
+}
 @media (max-width: 480px) and (prefers-reduced-transparency: reduce) {
+  .glassbar nav.tabs { background: var(--card); }
   body::after { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg);
                 -webkit-mask-image: none; mask-image: none; height: calc(70px + env(safe-area-inset-bottom, 0px)); }
 }
