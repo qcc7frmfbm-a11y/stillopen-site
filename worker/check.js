@@ -366,6 +366,31 @@ const ALERT_SITES = /\b(?:conference\s*alerts?|10\s?times|all\s*conference\s*ale
 // начало фразы – в любом регистре («Organised by…» в начале предложения), «University» – с заглавной
 const UNI_PARTNER = /\b(?:[Ii]n\s+(?:collaboration|partnership|cooperation)\s+with|[Cc]o-?organi[sz]ed\s+(?:by|with)|[Hh]osted\s+by|[Oo]rgani[sz]ed\s+by|[Ss]upported\s+by|[Pp]artner(?:ed)?\s+(?:with|university))\b[^.\n]{0,80}?\b(?:Universit\S*|Institute|College|Academy|School)\b/;
 
+// 8. помощь для участия: travel grants, bursaries, освобождение от взноса, деньги на присмотр за
+// детьми – только как предложение с условиями (сумма, заявка, срок, «available», «up to»); не в
+// биографии («recipient of … travel awards») и не с отказом («no travel grants are available»).
+// На выборках 01.12: у хищнических 0 из 315 страниц, у настоящих – около каждой шестой
+const SUPPORT = /\b(?:travel\s+(?:grants?|awards?|bursar(?:y|ies)|fellowships?|stipends?|subsid(?:y|ies)|scholarships?|support|funding)|burs(?:ary|aries)|(?:fee|registration)\s+waivers?|childcare\s+(?:grants?|support|funding|bursar(?:y|ies))|carers?['’]?\s+(?:grants?|bursar(?:y|ies))|presenter['’]?s?\s+fellowships?|stipends?|scholarships?)\b/gi;
+const SUPPORT_IF = /(?:€|£|\$|\b(?:eur|euros?|usd|gbp|chf)\b)\s?\d|\d\s?(?:€|\b(?:eur|euros?|usd|gbp|chf)\b)|\bappl(?:y|ication|ications|icants?)\b|\bavailable\b|\boffer(?:s|ed)?\b|\bwill\s+be\s+(?:awarded|provided|offered|given|granted)\b|\bcover(?:s|ing)?\b|\bup\s+to\b|\bdeadline\b|\bwaive[sd]?\b/i;
+// не предложение: биография, отказ, предупреждение о мошенниках («external companies attempting to
+// offer accommodation and travel support» – UACES)
+const SUPPORT_NOT = /\b(?:recipient|received|receiving|awarded|won|winner|holder|no|not|cannot|unable|unfortunately|attempt(?:s|ing)?|scams?|fraud\w*|beware|bogus|unsolicited|third[- ]party)\b[^.!?\n]{0,60}$/i;
+function supportOffer(text) {
+  SUPPORT.lastIndex = 0;
+  let m, n = 0;
+  while ((m = SUPPORT.exec(text)) && n++ < 40) {
+    const before = text.slice(Math.max(0, m.index - 70), m.index);
+    if (SUPPORT_NOT.test(before)) continue;
+    // условие – в той же фразе: до 60 знаков перед и до 120 после
+    let a = m.index, b = m.index + m[0].length;
+    while (a > 0 && m.index - a < 60 && !/[.!?\n]/.test(text[a - 1])) a--;
+    while (b < text.length && b - m.index < 120 && !/[.!?\n]/.test(text[b])) b++;
+    const phrase = text.slice(a, b);
+    if (SUPPORT_IF.test(phrase.replace(m[0], " "))) return { index: m.index, length: m[0].length, match: m[0] };
+  }
+  return null;
+}
+
 export function numberedSeries(text) {
   const eds = new Map();
   let m;
@@ -488,6 +513,10 @@ export function analyse(html, pageUrl, opts = {}) {
   const uni = find(text, UNI_PARTNER);
   if (uni) { add(1, "ok", "Names a university or institute as host or partner", uni); signals[signals.length - 1].weak = true; }
 
+  // 8. помощь для участия (на вопрос 8 показываются до двух хороших знаков: взнос и помощь)
+  const sup = supportOffer(text);
+  if (sup) add(8, "ok", "Offers travel grants, bursaries or fee waivers", sup);
+
   // 2. можно ли написать человеку
   // адреса ищем от каждого «@» (регулярное выражение по всей странице слишком медленное для
   // лимита Cloudflare в 10 мс): в тексте и в ссылках mailto:
@@ -520,7 +549,7 @@ export function analyse(html, pageUrl, opts = {}) {
   const out = [];
   for (const [q, arr] of byQ) {
     const flags = arr.filter(s => s.kind === "flag"), oks = arr.filter(s => s.kind === "ok");
-    out.push(...(flags.length ? flags.slice(0, 2) : oks.slice(0, 1)));
+    out.push(...(flags.length ? flags.slice(0, 2) : oks.slice(0, q === 8 ? 2 : 1)));
     if (opts.info) out.push(...arr.filter(s => s.kind === "info").slice(0, 1));
   }
   out.sort((a, b) => a.q - b.q);
