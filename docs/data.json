@@ -1,6 +1,6 @@
 {
   "version": "0.24.0",
-  "generated_at": "2026-12-02T03:25:14+00:00",
+  "generated_at": "2026-12-02T03:34:42+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-02",
   "license": {
@@ -343,7 +343,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 154
+      "n": 152
     },
     {
       "name": "Natural sciences",
@@ -358,12 +358,12 @@
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 13
+      "n": 12
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 73
+      "n": 71
     },
     {
       "name": "Humanities and the arts",
@@ -5498,94 +5498,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "bc5e802bb714",
-      "title": "25th International Conference on African Economics and Development",
-      "organizer": "MS International Conferences Inc.",
-      "disciplines": [
-        "Economics and business",
-        "Social and economic geography (incl. urban studies)"
-      ],
-      "event_start": "2027-02-04",
-      "event_end": "2027-02-04",
-      "submission_deadline": "2027-01-04",
-      "location": "Toronto",
-      "format": "In person",
-      "official_url": "https://internationalconference.ca/conference/25th-international-conference-african-economics-and-development/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "inomics_cfp",
-          "source_name": "INOMICS (calls for papers)",
-          "url": "https://inomics.com/conference/25th-international-conference-on-african-economics-and-development-1555964",
-          "published_date": null
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": 499.0,
-      "fee_max": 599.0,
-      "fee_currency": "USD",
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract",
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Industrialization and structural economic change",
-        "African Continental Free Trade Area (AfCFTA)",
-        "Agricultural economics and rural development",
-        "Financial inclusion and mobile banking",
-        "Climate change and economic development",
-        "Diaspora investment and remittances",
-        "Public debt and economic stability",
-        "Informal employment and labor markets",
-        "Natural resource management",
-        "Urban development and infrastructure financing",
-        "Women's economic empowerment",
-        "Digital economies and financial technology",
-        "Macroeconomic trends",
-        "Fiscal policies",
-        "Growth patterns",
-        "Poverty reduction",
-        "Inequality",
-        "Structural transformation",
-        "South-South and North-South research partnerships",
-        "Actionable development policy"
-      ],
-      "keywords": [
-        "economics",
-        "development",
-        "africa",
-        "trade",
-        "finance",
-        "policy",
-        "growth",
-        "investment",
-        "poverty",
-        "agriculture",
-        "climate change",
-        "digital economy",
-        "regional integration",
-        "sustainable development",
-        "political science"
-      ],
-      "text": "Из ленты анонсов: Conference, Call for Papers for a Conference × 25th International Conference on African Economics and Development MS International Conferences Inc. Type Conferences, conference cfp Attendance On-Site Posted on 26 November 2026 Conference Start Date 04 February 2027 End Date 04 February 2027 Deadline for paper submissions 04 January 2027 Show Contact Information Name MS International Conferences Inc. Email Y29udGFjdEBpbnRlcm5hdGlvbmFsY29uZmVyZW5jZS5jYQ== Phone KzEgNTA2IDQwNyAwNTA2 The 25th International Conference on African Economics and Development will take place on February 4, 2027, in Toronto, Canada. Organized by MS International Conferences Inc., this in-person event brings together economists, researchers, academics, policymakers, development professionals, and industry experts to discuss African economic growth, international trade, financial inclusion, industrialization, and sustainable development. Participants can present original research, attend expert-led sessions, and build international professional connections. Author and listener registrations are available, with invitation letter support for eligible registered participants. 25th International Conference on African Economics and Development Date: February 4, 2027 Time: 9:00 AM – 6:00 PM Location: Toronto, Ontario, Canada Format: In-person conference Organizer: MS International Conferences Inc. About the Conference The 25th International Conference on African Economics and Development provides a platform for academic discussion, research presentations, and professional collaboration on Africa's economic and development challenges. The conference connects economic research with practical policy decisions, encouraging discussions on poverty reduction, regional integration, financial development, industrial growth, and sustainable economic progress. Conference Topics Industrialization and structural economic change African Continental Free Trade Area (AfCFTA) Agricultural economics and rural development Financial inclusion and mobile banking Climate change and economic development Diaspora investment and remittances Public debt and economic stability Informal employment and labor markets Natural resource management Urban development and infrastructure financing Women's economic empowerment Digital economies and financial technology Who Should Attend? The conference welcomes economists, university faculty, academic researchers, doctoral students, development finance professionals, government officials, policy advisors, international trade specialists, NGO representatives, and think-tank researchers. Call for Papers Authors are invited to submit original abstracts, research papers, case studies, literature reviews, and professional presentations related to the conference topics. Submissions must be in English, relevant to the conference theme, and previously unpublished. Full papers should generally contain 4–12 pages. Submissions undergo expert peer review, and accepted authors must complete their registration. Paper submission: https://internationalconference.ca/author-paper-submission/ Important Dates Paper submission deadline: January 4, 2027 Registration deadline: January 28, 2027 Conference date: February 4, 2027 Registration Fees Regular Author: US$599 Listener: US$499 Registration fees include applicable taxes. Conference Highlights Keynote presentations Academic research presentations Panel discussions and Q&A sessions International professional networking Presentation or attendance certificates Conference materials Best Paper Award Publication consideration for accepted research Invitation Letter Support Official invitation letter support is available for eligible participants following registration and payment verification. An invitation letter does not guarantee Canadian visa approval. Registration and Further Information https://internationalconference.ca/conference/25th-international-conference-african-economics-and-development/ Contact Information MS International Conferences Inc. 3 Massey Square, East York, Ontario M4C 5L5, Canada Email: contact@internationalconference.ca Phone: +1 506 407 0506 More Information Visit Website Type Conferences, Conference CfP Attendance On-Site Posted on 26 November 2026 Conference Start Date 04 February 2027 End Date 04 February 2027 Deadline for paper submissions 04 January 2027 Show Contact Information Name MS International Conferences Inc. Email Y29udGFjdEBpbnRlcm5hdGlvbmFsY29uZmVyZW5jZS5jYQ== Phone KzEgNTA2IDQwNyAwNTA2 Turn On Deadline Reminders Follow 6167865%2C%20Canada 6167865 , Canada International Trade Public Policy Development Economics Sustainable Development Economic Development Financial Inclusion African Studies Economics Conference African Economics Canada Conferences Also Interesting Call for Papers: 20th RGS Doctoral Conference 2027 2nd Piraeus International Economics Conference (PIEC) 2nd Asia Economics and Policy Forum (AEPF2027) ‘LIVE’ Текст сайта конференции (https://internationalconference.ca/conference/25th-international-conference-african-economics-and-development): The 25th International Conference on African Economics and Development brings together a distinguished global community committed to advancing scholarly understanding of Africa’s economic trajectories and development challenges. Convening in Toronto, Canada in 2027, this milestone edition reflects a quarter-century of rigorous academic exchange and policy-relevant inquiry. Participants will engage with cutting-edge research, forge cross-continental collaborations, and contribute to evidence-based frameworks shaping Africa’s economic future. February 4, 2027 | Toronto, Canada | In-Person Conference Select Tickets Type: Save $100 Author (Early Bird) The same author benefits at a reduced rate. Available until the early-bird deadline. Including all taxes $499 $599 Per Person Paper presentation slot Publication in conference proceedings Access to all sessions and keynotes Confe",
-      "event_kind": "Conference"
-    },
-    {
       "id": "017a742b6c11",
       "title": "West Indies Economic Conference",
       "organizer": "University of the West Indies",
@@ -10573,100 +10485,6 @@
       "event_kind": null
     },
     {
-      "id": "0350faa2025d",
-      "title": "Euro Autism and Integrated Mental Healthcare Conference",
-      "organizer": "Other",
-      "disciplines": [
-        "Other medical sciences",
-        "Other social sciences"
-      ],
-      "event_start": "2027-04-05",
-      "event_end": "2027-04-06",
-      "submission_deadline": "2027-03-09",
-      "location": "Île-de-France",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "submission_deadline",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "fens_calendar",
-          "source_name": "FENS (neuroscience meetings calendar)",
-          "url": "https://www.fens.org/news-activities/fens-and-societies-calendar/meeting-event/euro-autism-and-integrated-mental-healthcare-conference",
-          "published_date": null
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Autism & Co-Occurring Mental Health Disorders",
-        "Depression and Anxiety in Autism",
-        "Trauma, PTSD and Autism",
-        "Brain–Gut Axis in Autism",
-        "CBT, DBT and Adapted Psychotherapies",
-        "Emotional Regulation and Behavioral Challenges",
-        "Suicide Prevention and Crisis Support",
-        "Epilepsy and Seizure Disorders in Autism",
-        "Sleep Disorders and Circadian Rhythm in Autism",
-        "Medication and Psychiatric Care in Autism",
-        "Family, Caregiver and Community Support Models",
-        "School, Workplace and Social Inclusion",
-        "Digital Mental Health and Telehealth in Autism Care",
-        "Autism Spectrum Disorders: Research & Clinical Advances",
-        "Neurodevelopmental Disorders & Brain Health",
-        "Child and Adolescent Psychiatry",
-        "Mental Health Across the Lifespan",
-        "Behavioral Neuroscience & Neuroplasticity",
-        "Early Detection, Screening & Developmental Outcomes",
-        "Cognitive, Language & Social Development",
-        "Co-Occurring Psychiatric Conditions in Autism",
-        "Evidence-Based Interventions & Therapies",
-        "Psychology, Psychotherapy & Behavioural Interventions",
-        "ADHD, Learning & Developmental Disorders",
-        "Psychiatric, Mental Health and Autism Nursing"
-      ],
-      "keywords": [
-        "autism",
-        "mental health",
-        "neurodevelopmental",
-        "asd",
-        "psychiatry",
-        "behavioral therapy",
-        "trauma",
-        "anxiety",
-        "depression",
-        "sleep disorders",
-        "family support",
-        "digital health",
-        "early intervention",
-        "lifespan care",
-        "integrated care"
-      ],
-      "text": "Euro Autism and Integrated Mental Healthcare Conference Île-de-France, France Organiser: Other Website Attendance type(s): Hybrid FENS members will benefit from preferential rates Event Dates: 05—6 Apr 2027 05/04/2027 from 9:00 am to 3:00 pm 06/04/2027 from 9:00 am to 3:00 pm Registration Deadline: 9 Mar 2027 Euro Autism and Integrated Mental Healthcare Conference 2027 is a premier international forum focused on advancing evidence-based care for Autism Spectrum Disorder (ASD) and strengthening integrated mental healthcare across clinical, community, and population settings. The conference brings together psychiatrists, psychologists, developmental pediatricians, neuroscientists, behavioral therapists, public health professionals, policymakers, researchers, and healthcare leaders to address the growing global burden of neurodevelopmental and co-occurring mental health conditions. Awards & Recognition: To honor excellence, innovation, and meaningful contributions in the field, the Euro Autism and Mental Health Conference will present distinguished awards, including the Best Presenter Award, Women in Research Excellence Award, Best Poster Award, and Best Young Researcher Award . These recognitions celebrate outstanding scientific achievements, promote impactful research in autism and mental health, and inspire emerging professionals to advance clinical practice, advocacy, and interdisciplinary collaboration. Conference Central Topics: Autism & Co-Occurring Mental Health Disorders Depression and Anxiety in Autism Trauma, PTSD and Autism Brain–Gut Axis in Autism CBT, DBT and Adapted Psychotherapies Emotional Regulation and Behavioral Challenges Suicide Prevention and Crisis Support Epilepsy and Seizure Disorders in Autism Sleep Disorders and Circadian Rhythm in Autism Medication and Psychiatric Care in Autism Family, Caregiver and Community Support Models School, Workplace and Social Inclusion Digital Mental Health and Telehealth in Autism Care Contact Details Name: Lexy Jackson Phone: 13023966954 Email: contact@plenareno.net URL: https://plenarneo.com Location Golden Tulip Roissy - Aéroport CDG, Allée du Verger, Roissy-en-France, France FENS News Alert Subscribe to our monthly News Alert, with information about our latest calls and activities. Leave this field empty if you're human: Текст сайта конференции (https://mentalhealth.plenareno.com/): SESSION TOPICS Autism Spectrum Disorders: Research & Clinical Advances Neurodevelopmental Disorders & Brain Health Child and Adolescent Psychiatry Mental Health Across the Lifespan Behavioral Neuroscience & Neuroplasticity Early Detection, Screening & Developmental Outcomes Cognitive, Language & Social Development Co-Occurring Psychiatric Conditions in Autism Evidence-Based Interventions & Therapies Psychology, Psychotherapy & Behavioural Interventions ADHD, Learning & Developmental Disorders Psychiatric, Mental Health and Autism Nursing Digital Mental Health & Emerging Technologies Family, Community & Integrated Care Future Directions in Autism & Mental Healthcare TARGET AUDIENCE Autism Specialists and Researchers Developmental Pediatricians Child and Adolescent Psychiatrists Psychologists and Mental Health Professionals Neurologists and Neurodevelopmental Specialists Behavioral Therapists and Applied Behavior Analysts Occupational and Rehabilitation Therapists Speech and Language Pathologists Researchers and Early-Career Scientists Special Education Professionals and Academicians Nurses and Allied Healthcare Professionals Medical Students, Residents and Fellows DEADLINES Early Bird Registration: Nov 09, 2026 Abstract Submission Deadline: Nov 27, 2026 Participation Confirmation Deadline: Feb 27, 2027 II Mental Health Program I Mental Health Program III Euro Autism, Neurodevelopment and Mental Health Conference Euro Autism, Neurodevelopment and Mental Health Conference (EuroAutism 2027) is a premier international forum focused on advancing evidence-based care for Autism Spectrum Disorder (ASD) and strengthening integrated mental healthcare across clinical, community, and population settings. The conference brings together psychiatrists, psychologists, developmental pediatricians, neuroscientists, behavioral therapists, public health professionals, policymakers, researchers, and healthcare leaders to address the growing global burden of neurodevelopmental and co-occurring mental health conditions. EuroAutism 2027 provides a platform to present and exchange cutting-edge research, clinical innovations, and multidisciplinary care models across key areas such as autism diagnosis, early intervention, developmental delay , sensory processing, social communication, anxiety, depression, ADHD, trauma-related disorders , and behavioral health comorbidities . The scientific program emphasizes early screening, neurodevelopmental assessment, family-centered care, community-based services, mental health equity, lifespan autism care, and health system integration. Awards & Recognition: To honor excellence, innovation, and meaningful contributions in the field, the Euro Autism, Mental Healthcare and Nursing Conference will present distinguished awards, including the Best Presenter Award, Women in Research Excellence Award, Best Poster Award, and Best Young Researcher Award . These recognitions celebrate outstanding scientific achievements, promote impactful research in autism and mental health, and inspire emerging professionals to advance clinical practice, advocacy, and interdisciplinary collaboration. A strong focus is placed on students, early-career researchers, clinicians, and young investigators, offering opportunities for knowledge exchange, mentorship, professional development, and international networking. This inclusive environment supports emerging voices and fosters meaningful global research collaborations. Join us at Paris to engage with leading experts, share impactful research, and contribute to shaping inclusive, integrated, and evidence-driven autis",
-      "event_kind": "Conference"
-    },
-    {
       "id": "0082004846de",
       "title": "13th Cambridge Conference on Language Endangerment",
       "organizer": "French Section, Faculty of Modern & Medieval Languages & Linguistics / Peterhouse, University of Cambridge",
@@ -13760,86 +13578,6 @@
         "identity"
       ],
       "text": "Deadline: November 12, 2026 Full link to apply: https://migrationpolicycentre.eu/events/?id=590186 The call for papers is open for this conference, which will bring together scholars from across disciplines to exchange research and perspectives on the challenges and changes shaping migration in Europe and beyond. Across Europe and beyond, migration governance is being reshaped by large-scale displacement, geopolitical instability, demographic change, climate crisis, evolving public attitudes, and ongoing efforts to reform asylum and migration systems. Recent developments, including the implementation of the EU Pact on Migration and Asylum, have brought renewed attention to questions of responsibility-sharing, border management, protection, and international cooperation. At the same time, these developments raise broader questions about how states, international organisations, political parties, social movements, cities, civil society actors and migrants themselves shape, contest and negotiate increasingly complex patterns of mobility and displacement. The 2027 MPC Annual Conference, ‘Governing migration, contesting borders: Power, mobility and protection in Europe and beyond’, will bring together scholars from migration studies, political science, economics, sociology, geography, anthropology, law, international relations and related fields to examine contemporary transformations in migration governance. While focusing on Europe, the conference situates European developments within wider comparative and global perspectives, encouraging reflection on how migration governance is shaped by transnational dynamics, geopolitical change, political contestation, and struggles over mobility, protection, rights and belonging. We are currently welcoming theoretical, empirical and methodological contributions from scholars wishing to participate in the conference by presenting a paper. The deadline for submission of applications is Thursday 12 November 2026. To support broad and globally inclusive participation, a very limited number of travel and accommodation grants may be made available, on an exceptional basis, to scholars based in low-income and lower-middle-income countries. Given the primarily academic nature of the conference, applicants are expected to be at least at PhD level (doctoral candidates, postdoctoral researchers or more senior scholars). Financial support will be considered only in exceptional circumstances, and applicants must provide a clear and compelling justification of their financial need, as well as demonstrate the academic relevance and potential contribution of their participation in the conference. Please note that these grants provide only a limited contribution towards travel and accommodation expenses and are not intended to cover the full costs of attending the conference. Applicants should therefore be prepared to secure additional funding to cover any remaining expenses. Текст сайта конференции (https://migrationpolicycentre.eu/events/?id=590186): When 17 May 2027 09:00 CET 18 May 2027 18:00 CET View all dates 17 May 09.00 - 18.00 18 May 09.00 - 18.00 Where Theatre, Badia Fiesolana Via dei Roccettini 9, San Domenico di Fiesole The call for papers is open for this conference, which will bring together scholars from across disciplines to exchange research and perspectives on the challenges and changes shaping migration in Europe and beyond. Across Europe and beyond, migration governance is being reshaped by large-scale displacement, geopolitical instability, demographic change, climate crisis, evolving public attitudes, and ongoing efforts to reform asylum and migration systems. Recent developments, including the implementation of the EU Pact on Migration and Asylum, have brought renewed attention to questions of responsibility-sharing, border management, protection, and international cooperation. At the same time, these developments raise broader questions about how states, international organisations, political parties, social movements, cities, civil society actors and migrants themselves shape, contest and negotiate increasingly complex patterns of mobility and displacement. The 2027 MPC Annual Conference, ‘Governing migration, contesting borders: Power, mobility and protection in Europe and beyond’, will bring together scholars from migration studies, political science, economics, sociology, geography, anthropology, law, international relations and related fields to examine contemporary transformations in migration governance. While focusing on Europe, the conference situates European developments within wider comparative and global perspectives, encouraging reflection on how migration governance is shaped by transnational dynamics, geopolitical change, political contestation, and struggles over mobility, protection, rights and belonging. We are currently welcoming theoretical, empirical and methodological contributions from scholars wishing to participate in the conference by presenting a paper. The deadline for submission of applications is Thursday 12 November 2026. To support broad and globally inclusive participation, a very limited number of travel and accommodation grants may be made available, on an exceptional basis, to scholars based in low-income and lower-middle-income countries. Given the primarily academic nature of the conference, applicants are expected to be at least at PhD level (doctoral candidates, postdoctoral researchers or more senior scholars). Financial support will be considered only in exceptional circumstances, and applicants must provide a clear and compelling justification of their financial need, as well as demonstrate the academic relevance and potential contribution of their participation in the conference. Please note that these grants provide only a limited contribution towards travel and accommodation expenses and are not intended to cover the full costs of attending the conference. Applicants should therefore be prepared to",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "4b412c2ceae2",
-      "title": "SWS Vienna ART 2026",
-      "organizer": "SWS Scholarly Society / Secretariat Bureau",
-      "disciplines": [
-        "Other social sciences",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2026-12-02",
-      "event_end": "2026-12-05",
-      "submission_deadline": "2026-11-16",
-      "location": "Vienna",
-      "format": "In person",
-      "official_url": "https://sgemvienna.org/",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "disciplines",
-        "submission_deadline",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "philsci_calendar_rss",
-          "source_name": "Philosophy of Science Association: calendar RSS",
-          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=285254805",
-          "published_date": "2026-10-26"
-        }
-      ],
-      "country": "Austria",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract",
-        "poster",
-        "full_paper",
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Philosophy of Science",
-        "Epistemology and Knowledge Theory",
-        "Philosophy of Technology",
-        "Ethics",
-        "Logic and Critical Thinking",
-        "Oral & Poster Scientific Sessions",
-        "Traditional Viennese Heuriger show",
-        "special tour to top Viennese museums"
-      ],
-      "keywords": [
-        "science",
-        "art",
-        "philosophy",
-        "epistemology",
-        "ethics",
-        "technology",
-        "social sciences",
-        "humanities",
-        "knowledge",
-        "logic",
-        "critical thinking",
-        "viennese culture",
-        "museums",
-        "interdisciplinarity",
-        "scopus"
-      ],
-      "text": "SWS Vienna ART 2026: interdisciplinary conference including philosophy of science, epistemology, ethics and philosophy of technology, 2–5 December, Schönbrunn Palace, Vienna. SWS Vienna ART 2026 — When Science Meets Art: Social Sciences, Arts and Humanities. 2–5 December 2026, Schönbrunn Palace, Vienna, Austria. Organized by SWS Scholarly Society / Secretariat Bureau. This is an external interdisciplinary scientific conference; its official Philosophy research section includes Philosophy of Science, Epistemology and Knowledge Theory, Philosophy of Technology, Ethics, Logic and Critical Thinking, and other philosophical topics. Abstract submission: 26 October 2026. Workshop/panel proposals: 9 November 2026. Full papers and early registration: 16 November 2026. Poster/video submissions: 23 November 2026. Participation is subject to the organizer's published registration fees; this is not a free-attendance event. The preliminary programme schedules scientific sessions on 2–4 December and a conditional cultural/museum programme on 5 December. Detailed daily hours will be announced. Official sources: https://sgemvienna.org/ ; https://sgemvienna.org/philosophy.php ; https://sgemvienna.org/deadlines-programme.php . Contact: scienceart@sgemvienna.org, +43 1 412 0158. Текст сайта конференции (https://sgemvienna.org/deadlines-programme.php): SWS Vienna ART 2026 Dates & Submission Deadlines Photo: Dennis Jarvis · CC BY-SA 2.0 Dates & Deadlines SWS Vienna ART Scientific Sessions “When Science meets Art” - Extended Scientific Sessions will be a four-day event, held in Schönbrunn Palace, Vienna, 02 - 05 December, 2026. Programme-at-a-glance ⇒ 02 December, 2026 /morning): Registration, afternoon - Official opening with Welcome Reception ⇒ 02 - 04 December, 2026 : Oral & Poster Scientific Sessions ⇒ 03 December, 2026 /evening): Traditional Viennese Heuriger show (subject to change) ⇒ 05 December, 2026 : \"Where Science meets Art\" - special tour to top Viennese museums (subject to change) Abstracts/Papers and Proposal Submissions Deadlines November 16 2026 | ABSTRACT Submission 15 September 2026 → Extended: 16 November 2026 November 16 2026 | WORKSHOP/PANEL Proposal Submission 13 October 2026 → Extended: 16 November 2026 November 16 2026 | FULL PAPER Submission 20 October 2026 → Extended: 16 November 2026 November 23 2026 | POSTER Material Submission/PDF (if printing requested) 20 November 2026 → Extended: 23 November 2026 November 16 2026 | VIRTUAL Pre-recorded Material Submission Payments Deadlines The Early Bird period has ended. Standard registration fees apply. November 16 2026 | Payment for Lecturers, Students/PhD., Virtual Lecturer 20 October 2026 → Extended: 16 November 2026 November 16 2026 | Payment for DELEGATES, ACC. PERSONS & other participants 20 October 2026 → Extended: 16 November 2026 N.B. Making the payment in regard to the mentioned dates will assure your paper's publication and inclusion into the conference programme! Dear participants, we encourage you to keep the above-mentioned deadlines for paper submissions and registration payments. This will be of extreme help to further conference organization. Thank you! WANT to PARTICIPATE? Choose your type of participation and register now ONLINE or DOWNLOAD & fill in this REGISTRATION FORM and SEND it BACK via email - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - ONLINE REGISTRATION [PDF с сайта: REG_Form_2026.docx] SWS VIENNA ART 2026 “When Science meets Art” Extended Scientific Sessions of the International Scientific Conference on Social Science (ISCSS) 02 – 05 December 2026 / Schönbrunn Palace, Vienna, Austria Schönbrunn Palace Phone: +43 (1) 412 0158 E-mails: scienceart@sgemvienna.org URL: https://www.sgemvienna.org R E G I S T R A T I O N F O R M PROFILE DATA: PhD Assist. Prof. Assoc. Prof. Assoc. Prof. DSc. Prof. Prof. DSc. Mr. Mrs. Miss Name: your name, surname and family name here . Organization/Company/University: name of your company here . VAT / Tax Number: your company VAT Number here Passport N: if you need an invitation letter Address: your mailing address here ; City: city ; State: state; Country: country here; ZIP (Post) code: ZIP code here; Phone: your phone number; Fax: your fax number ; E-mail: your e-mail ; URL: your web site address . REGISTRATION DATA: Registration Conference Fee / without VAT 20%/ Lecturer /BONUS second paper * 349 EURO / € 401 after 15th Sept, 2026 CoLecturer** 329 EURO / € 378 after 15th Sept, 2026 PhD Student /BONUS second paper * 319 EURO / € 367 after 15th Sept, 2026 Virtual Presenter /1 paper * 249 EURO / € 287 after 15th Sept, 2026 Delegate 329 EURO / € 378 after 15th Sept, 2026 Accompanying person 79 EURO / € 91 after 15th Sept, 2026 Conference Dinner Austrian National Dinner & Heurigen Show 79 EURO Every author may submit up to 2 papers in total. * 2nd article: for Lecturer/PhD: FREE; for Virtual Presence: 249 euro/Early Bird, after 287 euro ** I am a co-author of participant: Name Family registered for participation at the conference as a LECTURER with SGEM ID: please insert here the ID of the main LECTURER/co-author. I want to receive conference proceedings: HARD Copy Book/1 vol (+ 79 euro postal fee) No, I am Green; Day of arrival : day / Dec /2025 Day of departure: day / Dec /2025 PAPER SUBMISSION DATA: I know that papers must be written in English language /min 6 - max 8 pages typewritten text/; Remark: Kindly prepare your paper in accordance to the SWS paper template /Download template here/ and submit it in due time /See deadlines here/. I will participate with: number of articles here ; PAPER 1: Paper Title: please write down the paper title here ; Section /list of topics/: specify the scientific section here ; Paper Keywords: please insert paper's keywords here ; The paper will be presented as: Oral presentation; Poster presentation; ZOOM session; I need the SWS Team to print my POSTER material (+ ",
       "event_kind": "Conference"
     },
     {
