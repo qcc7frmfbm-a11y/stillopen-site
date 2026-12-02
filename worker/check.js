@@ -15,9 +15,14 @@
 //
 // Формулировки – только «что найдено на странице», без оценки события: решение за читателем.
 //
+// С 02.12 тот же Worker отвечает и на /api/digest/* (worker/digest.js): рассылка «Email digest»
+// и календарь дедлайнов с фильтрами.
+//
 // Признак: {q, kind, note, quote, detail}. kind: flag – «стоит присмотреться», ok – «обычно
 // хороший знак», info (с 01.12, только если страница прислала v: 2) – не ответ, а что проверить
 // самому («назван комитет – найдите двух-трёх участников»).
+
+import { handleDigest, runDigestCron } from "./digest.js";  // рассылка и календарь с фильтрами (02.12)
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const MAX_BYTES = 300 * 1024;   // разбор 300 КБ – около 6 мс процессора (лимит Free – 10 мс)
@@ -35,8 +40,13 @@ export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/check") return handleCheck(request, env);
+    if (pathname.startsWith("/api/digest/")) return handleDigest(request, env);
     // прочие /api/* и всё, чему не нашлось файла, – как раньше (страница 404 статического сайта)
     return env.ASSETS ? env.ASSETS.fetch(request) : new Response("Not found", { status: 404 });
+  },
+  // сводки по расписанию (wrangler.jsonc: triggers.crons); без базы и ключа Resend – ничего не делает
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(runDigestCron(env));
   },
 };
 

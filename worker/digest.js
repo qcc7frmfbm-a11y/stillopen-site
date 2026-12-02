@@ -1,0 +1,622 @@
+// Still Open: рассылка «Email digest» – раз в две недели письмо с открытыми призывами под выбор
+// подписчика (темы, ключевые слова, формат, тип, регион).
+//
+// Где что:
+//   – страница alerts.html (build_site.py) – выбор, живой подсчёт, капча, изменение и отписка;
+//     там же календарь дедлайнов с теми же фильтрами (/api/digest/calendar.ics – выбор в адресе,
+//     ничего не хранится; работает и без базы и Resend);
+//   – digest-index.json (build_site.py) – открытые призывы с готовыми основами слов (поле w);
+//   – этот модуль – /api/digest/* и сводки по расписанию (cron, wrangler.jsonc);
+//   – подписки – в базе Cloudflare D1 (привязка DB), таблицы создаются сами;
+//   – письма – через Resend (секрет RESEND_API_KEY).
+// Без базы или ключа всё отвечает «not_configured» и ничего не отправляет – так модуль можно
+// выкладывать заранее.
+//
+// Хранится только: адрес, выбор (ключевые слова, не аннотация – аннотацию страница разбирает у
+// человека в браузере), даты и какие призывы уже были в письмах. Отписка удаляет запись целиком.
+//
+// Двойное согласие: письмо со ссылкой на страницу подтверждения; страница сама отправляет POST.
+// Так подписку не подтверждают программы, которые заранее открывают ссылки из писем (то же для
+// отписки по ссылке в тексте письма). Почтовые программы отписывают по заголовку
+// List-Unsubscribe-Post одним нажатием (RFC 8058).
+//
+// Лимит бесплатного Cloudflare – 10 мс процессора на запуск: подбор для одного подписчика по
+// готовому индексу – 1,5–2 мс (замер 02.12 на 154 призывах), поэтому за запуск – один
+// подписчик (DIGEST_BATCH), запуск раз в 5 минут. Лимит бесплатного Resend – 100 писем в день:
+// DIGEST_DAILY_LIMIT (90, включая письма подтверждения).
+
+const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
+const DAY_MS = 86400000;
+const CONFIRM_TTL_DAYS = 7;          // неподтверждённая подписка и ссылка подтверждения живут неделю
+const RESEND_GAP_MS = 5 * 60000;     // письмо подтверждения на тот же адрес – не чаще раза в 5 минут
+const FIRST_DELAY_MS = 10 * 60000;   // первая сводка – через 10 минут после подтверждения
+const RETRY_MS = 3600000;            // не отправилось – повтор через час
+const MAX_SENT_IDS = 800;
+const FMT = ["In person", "Hybrid", "Online"];
+const KINDS = ["Conference", "Workshop", "Symposium"];
+const MORE = { travel: "Travel support offered", free: "No registration fee",
+               junior: "Only for students / early-career" };
+
+function config(env) {
+  const num = (v, d) => { const n = parseInt(v, 10); return Number.isFinite(n) && n > 0 ? n : d; };
+  return {
+    site: String((env && env.SITE_URL) || "https://stillopen.org").replace(/\/+$/, ""),
+    from: (env && env.DIGEST_FROM) || "Still Open <digest@stillopen.org>",
+    replyTo: (env && env.DIGEST_REPLY_TO) || "conferences.hub.com+feedback@gmail.com",
+    days: num(env && env.DIGEST_DAYS, 14),
+    batch: num(env && env.DIGEST_BATCH, 1),
+    dailyLimit: num(env && env.DIGEST_DAILY_LIMIT, 90),
+    maxNew: 25, maxSoon: 15,
+  };
+}
+export function digestReady(env) { return !!(env && env.DB && env.RESEND_API_KEY); }
+
+// <digest-match> одинаковый код здесь и в build_site.py (DIGEST_MATCH_JS): страница подписки
+// показывает ровно то, что потом придёт письмом. Словарь основ слов призывов (vocab, post в индексе)
+// заранее считает build_site.py (dg_terms) тем же способом. Без обратной косой: блок вставляется в
+// строку-шаблон Python.
+var DG_STOP = new Set(("a an and are as at be by for from in into is it of on or the to with without " +
+  "about between within across their its our your this that these those new").split(" "));
+var DG_SUFFIX = ["isations", "isation", "ations", "ation", "ising", "ised", "ises", "ings", "ing", "ness",
+  "ments", "ment", "ists", "ist", "ism", "ies", "ied", "ers", "ed", "es", "s"];
+var DG_KIND_NONE = "Not stated";
+function dgFold(s) {
+  var t = String(s || "").normalize("NFD").toLowerCase(), out = "";
+  for (var i = 0; i < t.length; i++) {
+    var c = t.charCodeAt(i);
+    if (c >= 768 && c <= 879) continue;  // диакритика (U+0300 – U+036F)
+    out += (c >= 97 && c <= 122) || (c >= 48 && c <= 57) ? t[i] : " ";
+  }
+  return out.split(" ").filter(Boolean).join(" ");
+}
+function dgStem(w) {
+  w = w.split("z").join("s");  // -ize / -ise
+  for (var i = 0; i < DG_SUFFIX.length; i++) {
+    var x = DG_SUFFIX[i];
+    if (w.length - x.length >= 4 && w.slice(w.length - x.length) === x) return w.slice(0, w.length - x.length);
+  }
+  return w;
+}
+function dgTerms(text) {
+  return dgFold(text).split(" ").filter(function (w) { return w && !DG_STOP.has(w); }).map(dgStem);
+}
+// словарь основ (index.vocab, по алфавиту) и при каждой основе – номера призывов (index.post):
+// ключ ищется делением пополам, призывы не перебираются (лимит 10 мс у Worker)
+function dgFind(A, k) {  // первый номер, где A[i] >= k
+  var lo = 0, hi = A.length;
+  while (lo < hi) { var mid = (lo + hi) >> 1; if (A[mid] < k) lo = mid + 1; else hi = mid; }
+  return lo;
+}
+// номера призывов со словом w: та же основа или одна из основ – начало другой (от 4 букв и не короче
+// половины другой: «migr» – «migrant» да, «demo» – «democracy» нет)
+function dgWordCalls(index, w) {
+  var V = index.vocab || [], P = index.post || [], hit = new Set(), j, add = function (n) { hit.add(n); };
+  for (j = dgFind(V, w); j < V.length && V[j].slice(0, w.length) === w; j++)
+    if (V[j].length === w.length || (w.length >= 4 && w.length * 2 >= V[j].length)) P[j].forEach(add);
+  for (var L = Math.max(4, Math.ceil(w.length / 2)); L < w.length; L++) {
+    var p = w.slice(0, L);
+    j = dgFind(V, p);
+    if (j < V.length && V[j] === p) P[j].forEach(add);
+  }
+  return hit;
+}
+// номера призывов, у которых есть все слова хотя бы одного ключа
+function dgKwCalls(index, kw) {
+  var out = new Set();
+  kw.forEach(function (k) {
+    var acc = null;
+    for (var x = 0; x < k.length && (acc === null || acc.size); x++) {
+      var hit = dgWordCalls(index, k[x]);
+      acc = acc === null ? hit : new Set(Array.from(acc).filter(function (n) { return hit.has(n); }));
+    }
+    if (acc) acc.forEach(function (n) { out.add(n); });
+  });
+  return out;
+}
+// выбор подписчика -> то, что нужно для проверки (один раз на подписчика)
+function dgCompile(p, index) {
+  p = p || {};
+  var area = {};  // область OECD -> её поля
+  (index.groups || []).forEach(function (g) { if (g.name) area[g.name] = g.fields || []; });
+  var kw = (p.kw || []).map(dgTerms).filter(function (k) { return k.length; });
+  // отмечена целая область (её название) – подходят все её поля
+  var disc = new Set();
+  (p.disc || []).forEach(function (d) { disc.add(d); (area[d] || []).forEach(function (f) { disc.add(f); }); });
+  return { fmt: p.fmt || [], kind: p.kind || [], region: p.region || [], more: p.more || [],
+           disc: disc, area: area, kw: kw.length ? dgKwCalls(index, kw) : null };
+}
+// открыт ли приём (как status() на страницах сайта)
+function dgOpen(c, today) {
+  var end = c.ee || c.es;
+  if (end && end < today) return false;
+  if (c.dl) return c.dl >= today;
+  return !(c.es && c.es < today);
+}
+// призыв (номер i в index.calls) подходит: в каждой группе – любой из отмеченных пунктов (пустая
+// группа не ограничивает), «More» – все отмеченные; ключевые слова – хотя бы одно, все его слова
+function dgPass(c, q, i) {
+  if (q.fmt.length && c.f && q.fmt.indexOf(c.f) < 0) return false;  // без формата – проходит, как на сайте
+  if (q.kind.length && q.kind.indexOf(c.k || DG_KIND_NONE) < 0) return false;
+  if (q.region.length && q.region.indexOf(c.r) < 0) return false;
+  for (var x = 0; x < q.more.length; x++) if ((c.m || []).indexOf(q.more[x]) < 0) return false;
+  if (q.disc.size) {
+    var ok = (c.d || []).some(function (d) {
+      if (q.disc.has(d)) return true;
+      // у призыва целая область – подходит, если отмечено хоть одно её поле
+      return (q.area[d] || []).some(function (f) { return q.disc.has(f); });
+    });
+    if (!ok) return false;
+  }
+  if (q.kw && !q.kw.has(i)) return false;
+  return true;
+}
+function dgSelect(index, prefs, today) {
+  var q = dgCompile(prefs, index);
+  return (index.calls || []).filter(function (c, i) { return dgOpen(c, today) && dgPass(c, q, i); });
+}
+// </digest-match>
+
+export { dgFold, dgStem, dgTerms, dgFind, dgWordCalls, dgKwCalls, dgCompile, dgOpen, dgPass, dgSelect };
+
+// ---------- ответы ----------
+function json(body, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store",
+               "x-robots-tag": "noindex" },
+  });
+}
+function originOk(request, env) {
+  const origin = request.headers.get("origin") || "";
+  return SITE_ORIGINS.concat(env && env.EXTRA_ORIGIN ? [env.EXTRA_ORIGIN] : []).includes(origin);
+}
+async function readJson(request) {
+  try {
+    const t = await request.text();
+    if (t.length > 12000) return null;
+    const v = JSON.parse(t);
+    return v && typeof v === "object" ? v : null;
+  } catch (e) { return null; }
+}
+const TOKEN_RE = /^[A-Za-z0-9_-]{20,64}$/;
+function newToken() {
+  const b = new Uint8Array(24);
+  crypto.getRandomValues(b);
+  let s = "";
+  for (const x of b) s += String.fromCharCode(x);
+  return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);  // без localeCompare – см. buildDigest
+const nowIso = deps => (deps && deps.now ? deps.now() : new Date()).toISOString();
+const plusMs = (iso, ms) => new Date(Date.parse(iso) + ms).toISOString();
+const dayOf = iso => iso.slice(0, 10);
+
+// ---------- проверка входных данных ----------
+export function cleanEmail(s) {
+  s = String(s || "").trim().toLowerCase();
+  if (s.length > 254 || !/^[^\s@<>,;:"()[\]]+@[^\s@<>,;:"()[\]]+\.[a-z0-9-]{2,}$/.test(s)) return null;
+  return s;
+}
+function strList(v, max, maxLen) {
+  const out = [];
+  if (!Array.isArray(v)) return out;
+  for (const x of v) {
+    if (typeof x !== "string") continue;
+    const s = x.replace(/\s+/g, " ").trim().slice(0, maxLen);
+    if (s && !out.includes(s)) out.push(s);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+export function cleanPrefs(p) {
+  p = p && typeof p === "object" ? p : {};
+  return {
+    disc: strList(p.disc, 80, 80),
+    fmt: strList(p.fmt, 3, 20).filter(x => FMT.includes(x)),
+    kind: strList(p.kind, 3, 20).filter(x => KINDS.includes(x)),
+    region: strList(p.region, 10, 40),
+    more: strList(p.more, 3, 10).filter(x => x in MORE),
+    kw: strList(p.kw, 20, 60),
+  };
+}
+function maskEmail(e) {
+  const [u, d] = String(e).split("@");
+  return (u.length <= 2 ? u[0] + "*" : u[0] + "*".repeat(Math.min(u.length - 2, 6)) + u[u.length - 1]) + "@" + d;
+}
+
+async function verifyTurnstile(secret, token, ip, fetchImpl) {
+  try {
+    const form = new URLSearchParams({ secret, response: String(token || "") });
+    if (ip) form.set("remoteip", ip);
+    const r = await fetchImpl("https://challenges.cloudflare.com/turnstile/v0/siteverify",
+                              { method: "POST", body: form });
+    const d = await r.json();
+    return !!(d && d.success);
+  } catch (e) { return false; }
+}
+
+// ---------- база ----------
+const schemaDone = new WeakSet();
+async function schema(db) {
+  if (schemaDone.has(db)) return;
+  await db.batch([
+    db.prepare(`CREATE TABLE IF NOT EXISTS digest_subs (
+      token TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, prefs TEXT NOT NULL, pending_prefs TEXT,
+      status TEXT NOT NULL, confirm TEXT, confirm_sent TEXT, created TEXT NOT NULL, confirmed TEXT,
+      last_sent TEXT, next_send TEXT, sent_ids TEXT)`),
+    db.prepare("CREATE INDEX IF NOT EXISTS digest_due ON digest_subs(status, next_send)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS digest_confirm ON digest_subs(confirm)"),
+    db.prepare("CREATE TABLE IF NOT EXISTS digest_sendlog (day TEXT PRIMARY KEY, n INTEGER NOT NULL)"),
+  ]);
+  schemaDone.add(db);
+}
+async function canSend(db, now, cfg) {
+  const r = await db.prepare("SELECT n FROM digest_sendlog WHERE day = ?").bind(dayOf(now)).first();
+  return !r || r.n < cfg.dailyLimit;
+}
+async function countSent(db, now) {
+  await db.prepare("INSERT INTO digest_sendlog (day, n) VALUES (?, 1) " +
+                   "ON CONFLICT(day) DO UPDATE SET n = n + 1").bind(dayOf(now)).run();
+}
+
+// ---------- письма ----------
+async function sendMail(env, cfg, msg, deps) {
+  const f = (deps && deps.fetchImpl) || fetch;
+  try {
+    const r = await f("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
+      body: JSON.stringify({ from: cfg.from, to: [msg.to], reply_to: cfg.replyTo, subject: msg.subject,
+                             html: msg.html, text: msg.text, headers: msg.headers || {} }),
+    });
+    return r.ok;
+  } catch (e) { return false; }
+}
+const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function shortDate(iso) {
+  const [y, m, d] = String(iso).split("-").map(Number);
+  return y && m && d ? `${d} ${MON[m - 1]} ${y}` : String(iso || "");
+}
+function prefsLines(p) {
+  const out = [];
+  if (p.disc.length) out.push(["Topics", p.disc.map(x => x.split(" (")[0]).join(", ")]);
+  if (p.kw.length) out.push(["Keywords", p.kw.join(", ")]);
+  if (p.fmt.length) out.push(["Format", p.fmt.join(", ")]);
+  if (p.kind.length) out.push(["Type", p.kind.join(", ")]);
+  if (p.region.length) out.push(["Region", p.region.join(", ")]);
+  if (p.more.length) out.push(["Also", p.more.map(k => MORE[k]).join(", ")]);
+  return out.length ? out : [["Choices", "all open calls"]];
+}
+const WRAP = body => `<!doctype html><html><body style="margin:0;padding:0;background:#f5f5f7">
+<div style="max-width:620px;margin:0 auto;padding:24px 20px;font:15px/1.5 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1d1d1f">
+<p style="margin:0 0 18px;font-weight:700;font-size:17px;color:#0066cc">Still Open</p>${body}</div></body></html>`;
+const BTN = (href, label) => `<p style="margin:22px 0"><a href="${esc(href)}" style="display:inline-block;padding:11px 20px;border-radius:999px;background:#0066cc;color:#fff;text-decoration:none;font-weight:600">${esc(label)}</a></p>`;
+
+export function confirmEmail(cfg, to, prefs, code, change) {
+  const link = `${cfg.site}/alerts?confirm=${code}`;
+  const lines = prefsLines(prefs);
+  const intro = change
+    ? "Someone, hopefully you, asked to change the choices for your Still Open email digest to these:"
+    : `Someone, hopefully you, asked to get new calls for papers from Still Open by email every ${cfg.days === 14 ? "two weeks" : cfg.days + " days"}, with these choices:`;
+  const ignore = change
+    ? "If it wasn’t you, ignore this email: your digest stays as it was."
+    : "If it wasn’t you, ignore this email: without confirmation we delete the address within a week.";
+  const label = change ? "Confirm the changes" : "Confirm my subscription";
+  return {
+    to,
+    subject: change ? "Confirm the changes to your Still Open digest" : "Confirm your Still Open email digest",
+    html: WRAP(`<p>${esc(intro)}</p><table style="border-collapse:collapse">${lines.map(([k, v]) =>
+      `<tr><td style="padding:2px 14px 2px 0;color:#6e6e73;vertical-align:top">${esc(k)}</td><td style="padding:2px 0">${esc(v)}</td></tr>`).join("")}</table>
+${BTN(link, label)}<p style="color:#6e6e73;font-size:13px">${esc(ignore)}</p>`),
+    text: `${intro}\n\n${lines.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\n${label}: ${link}\n\n${ignore}\n`,
+  };
+}
+
+function siteFilterUrl(cfg, p) {
+  const q = new URLSearchParams();
+  for (const [k, list] of [["kind", p.kind], ["fmt", p.fmt], ["disc", p.disc], ["region", p.region], ["more", p.more]])
+    for (const v of list) q.append(k, v);
+  const s = q.toString();
+  return `${cfg.site}/${s ? "?" + s : ""}`;
+}
+function googleCal(cfg, c) {
+  const d = c.dl.replace(/-/g, "");
+  const next = new Date(Date.parse(c.dl + "T00:00:00Z") + DAY_MS).toISOString().slice(0, 10).replace(/-/g, "");
+  return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+    `&text=${encodeURIComponent("Deadline: " + c.t)}&dates=${d}/${next}` +
+    `&details=${encodeURIComponent(`${cfg.site}/call-${c.id}`)}`;
+}
+function itemHtml(cfg, c) {
+  const meta = [c.dl ? `Deadline ${shortDate(c.dl)}` : "Deadline not given", c.ww].filter(Boolean).join(" · ");
+  const cal = c.dl ? `<br><span style="font-size:13px;color:#6e6e73">Add the deadline to your calendar: ` +
+    `<a href="${esc(`${cfg.site}/calendar/call-${c.id}.ics`)}" style="color:#0066cc">Apple / Outlook</a> · ` +
+    `<a href="${esc(googleCal(cfg, c))}" style="color:#0066cc">Google</a></span>` : "";
+  return `<li style="margin:0 0 14px"><a href="${esc(`${cfg.site}/call-${c.id}`)}" style="color:#0066cc;font-weight:600;text-decoration:none">${esc(c.t)}</a><br>` +
+    `<span style="color:#3a3a3c">${esc(meta)}</span>${cal}</li>`;
+}
+const itemText = (cfg, c) => `- ${c.t}\n  ${[c.dl ? `Deadline ${shortDate(c.dl)}` : "Deadline not given", c.ww].filter(Boolean).join(" · ")}\n  ${cfg.site}/call-${c.id}`;
+
+export function buildDigest(index, prefs, sentIds, today, cfg) {
+  const sel = dgSelect(index, prefs, today);
+  const seen = new Set(sentIds || []);
+  const horizon = new Date(Date.parse(today + "T00:00:00Z") + cfg.days * DAY_MS).toISOString().slice(0, 10);
+  // обычное сравнение строк: первый localeCompare в новом процессе – около 8 мс (правила сортировки),
+  // а лимит бесплатного Cloudflare – 10 мс на запуск
+  const byDl = (a, b) => cmp(a.dl || "9999", b.dl || "9999") || cmp(a.t, b.t);
+  const fresh = sel.filter(c => !seen.has(c.id)).sort(byDl);
+  const soon = sel.filter(c => seen.has(c.id) && c.dl && c.dl <= horizon).sort(byDl);
+  return { fresh, soon, total: sel.length };
+}
+export function digestEmail(cfg, row, prefs, d) {
+  const manage = `${cfg.site}/alerts?t=${row.token}`;
+  const unsub = `${cfg.site}/alerts?unsub=${row.token}`;
+  const nf = d.fresh.length, ns = d.soon.length;
+  const subject = nf
+    ? `Still Open: ${nf} new call${nf === 1 ? "" : "s"} for you`
+    : `Still Open: ${ns} deadline${ns === 1 ? "" : "s"} coming up`;
+  const since = row.last_sent ? `since ${shortDate(row.last_sent.slice(0, 10))}` : "that match your choices";
+  const fresh = d.fresh.slice(0, cfg.maxNew), soon = d.soon.slice(0, cfg.maxSoon);
+  const more = nf - fresh.length;
+  const all = siteFilterUrl(cfg, prefs);
+  const head = (t) => `<h2 style="font-size:17px;margin:26px 0 12px">${esc(t)}</h2>`;
+  let html = "", text = "";
+  if (nf) {
+    html += head(`New calls ${since}`) + `<ul style="padding-left:18px;margin:0">${fresh.map(c => itemHtml(cfg, c)).join("")}</ul>`;
+    text += `NEW CALLS ${since.toUpperCase()}\n\n${fresh.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
+    if (more > 0) {
+      html += `<p>And ${more} more: <a href="${esc(all)}" style="color:#0066cc">see them on Still Open</a>.</p>`;
+      text += `And ${more} more: ${all}\n\n`;
+    }
+  }
+  if (ns) {
+    html += head("Deadlines before your next email") + `<ul style="padding-left:18px;margin:0">${soon.map(c => itemHtml(cfg, c)).join("")}</ul>`;
+    text += `DEADLINES BEFORE YOUR NEXT EMAIL\n\n${soon.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
+  }
+  const foot = `Calls on Still Open are collected automatically and screened for predatory conferences. ` +
+    `Always check the details on the organizer’s website.`;
+  html += `<p style="margin-top:28px;color:#6e6e73;font-size:13px">${esc(foot)}<br>` +
+    `You get this email every two weeks from stillopen.org. ` +
+    `<a href="${esc(manage)}" style="color:#6e6e73">Change your choices</a> · ` +
+    `<a href="${esc(unsub)}" style="color:#6e6e73">Unsubscribe</a></p>`;
+  text += `${foot}\nChange your choices: ${manage}\nUnsubscribe: ${unsub}\n`;
+  return {
+    to: row.email, subject, html: WRAP(html), text,
+    headers: { "List-Unsubscribe": `<${cfg.site}/api/digest/unsubscribe?t=${row.token}>`,
+               "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
+  };
+}
+
+// ---------- индекс призывов (digest-index.json со статического сайта) ----------
+let indexCache = null;
+async function loadIndex(env, cfg, deps) {
+  const now = Date.now();
+  if (indexCache && now - indexCache.at < 10 * 60000 && indexCache.env === env) return indexCache.data;
+  try {
+    const r = await env.ASSETS.fetch(new Request(`${cfg.site}/digest-index.json`));
+    if (!r.ok) return null;
+    const data = await r.json();
+    if (!data || !Array.isArray(data.calls)) return null;
+    indexCache = { at: now, data, env };
+    return data;
+  } catch (e) { return null; }
+}
+
+// ---------- календарь дедлайнов с фильтрами (подписка webcal://…/api/digest/calendar.ics?…) ----------
+export function prefsFromQuery(sp) {
+  const g = k => sp.getAll(k);
+  return cleanPrefs({ disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"),
+                      more: g("more"), kw: g("kw") });
+}
+function icsText(s) {
+  return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,")
+    .replace(/\r?\n/g, "\\n");
+}
+function icsFold(line) {  // строки длиннее 75 байт – перенос с пробелом (RFC 5545)
+  const enc = new TextEncoder();
+  if (enc.encode(line).length <= 75) return line;
+  const out = [];
+  let cur = "", n = 0;
+  for (const ch of line) {
+    const b = enc.encode(ch).length;
+    if (n + b > (out.length ? 74 : 75)) { out.push(cur); cur = ""; n = 0; }
+    cur += ch; n += b;
+  }
+  out.push(cur);
+  return out.join("\r\n ");
+}
+export function calendarIcs(cfg, calls, now) {
+  const stamp = now.replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+  const ymd = iso => iso.replace(/-/g, "");
+  const next = iso => new Date(Date.parse(iso + "T00:00:00Z") + DAY_MS).toISOString().slice(0, 10);
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Still Open//Deadlines with filters//EN",
+                 "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Still Open – deadlines",
+                 "X-WR-CALDESC:" + icsText("Deadlines of open calls that match your filters on stillopen.org"),
+                 "X-WR-TIMEZONE:UTC", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"];
+  for (const c of calls) {
+    if (!c.dl) continue;
+    const link = `${cfg.site}/call-${c.id}`;
+    const desc = [`Submission deadline: ${c.t}`, c.ww, link, "Always check the details on the organizer's website."]
+      .filter(Boolean).join("\n");
+    lines.push("BEGIN:VEVENT", `UID:deadline-${c.id}@still-open`, `DTSTAMP:${stamp}`,
+               `DTSTART;VALUE=DATE:${ymd(c.dl)}`, `DTEND;VALUE=DATE:${ymd(next(c.dl))}`,
+               "SUMMARY:" + icsText("Deadline: " + c.t), "DESCRIPTION:" + icsText(desc),
+               "URL:" + link, "TRANSP:TRANSPARENT", "END:VEVENT");
+  }
+  lines.push("END:VCALENDAR");
+  return lines.map(icsFold).join("\r\n") + "\r\n";
+}
+async function calendar(request, env, cfg, deps) {
+  if (request.method !== "GET" && request.method !== "HEAD") return json({ ok: false, error: "method" }, 405);
+  const index = await loadIndex(env, cfg, deps);
+  if (!index) return new Response("Calendar is not available right now", { status: 503 });
+  const now = nowIso(deps);
+  const calls = dgSelect(index, prefsFromQuery(new URL(request.url).searchParams), dayOf(now))
+    .filter(c => c.dl).sort((a, b) => cmp(a.dl, b.dl));
+  return new Response(calendarIcs(cfg, calls, now), {
+    headers: { "content-type": "text/calendar; charset=utf-8", "cache-control": "public, max-age=3600",
+               "content-disposition": 'inline; filename="still-open-deadlines.ics"', "x-robots-tag": "noindex" },
+  });
+}
+
+// ---------- обработчики /api/digest/* ----------
+export async function handleDigest(request, env, deps = {}) {
+  const url = new URL(request.url);
+  const path = url.pathname.replace(/\/+$/, "");
+  const cfg = config(env);
+  const f = deps.fetchImpl || fetch;
+  if (path === "/api/digest/status") return json({ ok: true, ready: digestReady(env), days: cfg.days });
+  if (path === "/api/digest/calendar.ics") return calendar(request, env, cfg, deps);
+  if (!digestReady(env)) return json({ ok: false, error: "not_configured" }, 503);
+  const db = env.DB;
+  await schema(db);
+  const now = nowIso(deps);
+
+  if (path === "/api/digest/subscribe") {
+    if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
+    if (!originOk(request, env)) return json({ ok: false, error: "origin" }, 403);
+    const body = await readJson(request);
+    if (!body) return json({ ok: false, error: "bad_request" }, 400);
+    const email = cleanEmail(body.email);
+    if (!email) return json({ ok: false, error: "email" }, 400);
+    const prefs = cleanPrefs(body.prefs);
+    if (env.TURNSTILE_SECRET) {
+      const ok = await verifyTurnstile(env.TURNSTILE_SECRET, body.token,
+                                       request.headers.get("cf-connecting-ip"), f);
+      if (!ok) return json({ ok: false, error: "captcha" }, 403);
+    }
+    const row = await db.prepare("SELECT * FROM digest_subs WHERE email = ?").bind(email).first();
+    const recent = !!(row && row.confirm && row.confirm_sent &&
+                      Date.parse(now) - Date.parse(row.confirm_sent) < RESEND_GAP_MS);
+    const change = !!(row && row.status === "active");
+    const code = recent ? row.confirm : newToken();
+    if (!row) {
+      await db.prepare("INSERT INTO digest_subs (token, email, prefs, status, confirm, created) " +
+                       "VALUES (?, ?, ?, 'pending', ?, ?)")
+        .bind(newToken(), email, JSON.stringify(prefs), code, now).run();
+    } else if (change) {
+      await db.prepare("UPDATE digest_subs SET pending_prefs = ?, confirm = ? WHERE email = ?")
+        .bind(JSON.stringify(prefs), code, email).run();
+    } else {
+      await db.prepare("UPDATE digest_subs SET prefs = ?, confirm = ? WHERE email = ?")
+        .bind(JSON.stringify(prefs), code, email).run();
+    }
+    // письмо подтверждения уже ушло только что – новое не шлём: ссылка из него применит новый выбор
+    if (recent) return json({ ok: true });
+    if (!(await canSend(db, now, cfg))) return json({ ok: false, error: "busy" }, 429);
+    const sent = await sendMail(env, cfg, confirmEmail(cfg, email, prefs, code, change), deps);
+    if (!sent) return json({ ok: false, error: "send" }, 502);
+    await countSent(db, now);
+    await db.prepare("UPDATE digest_subs SET confirm_sent = ? WHERE email = ?").bind(now, email).run();
+    return json({ ok: true });
+  }
+
+  if (path === "/api/digest/confirm") {
+    if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
+    if (!originOk(request, env)) return json({ ok: false, error: "origin" }, 403);
+    const body = await readJson(request);
+    const code = body && String(body.c || "");
+    if (!code || !TOKEN_RE.test(code)) return json({ ok: false, error: "invalid" }, 400);
+    const row = await db.prepare("SELECT * FROM digest_subs WHERE confirm = ?").bind(code).first();
+    if (!row || !row.confirm_sent ||
+        Date.parse(now) - Date.parse(row.confirm_sent) > CONFIRM_TTL_DAYS * DAY_MS)
+      return json({ ok: false, error: "invalid" }, 404);
+    if (row.status === "pending") {
+      await db.prepare("UPDATE digest_subs SET status = 'active', confirm = NULL, confirmed = ?, " +
+                       "next_send = ?, sent_ids = '[]' WHERE token = ?")
+        .bind(now, plusMs(now, FIRST_DELAY_MS), row.token).run();
+      return json({ ok: true, state: "confirmed", t: row.token });
+    }
+    await db.prepare("UPDATE digest_subs SET prefs = COALESCE(pending_prefs, prefs), pending_prefs = NULL, " +
+                     "confirm = NULL WHERE token = ?").bind(row.token).run();
+    return json({ ok: true, state: "updated", t: row.token });
+  }
+
+  if (path === "/api/digest/prefs") {
+    if (request.method === "GET") {
+      const t = url.searchParams.get("t") || "";
+      if (!TOKEN_RE.test(t)) return json({ ok: false, error: "invalid" }, 400);
+      const row = await db.prepare("SELECT * FROM digest_subs WHERE token = ? AND status = 'active'").bind(t).first();
+      if (!row) return json({ ok: false, error: "invalid" }, 404);
+      return json({ ok: true, email: maskEmail(row.email), prefs: JSON.parse(row.prefs),
+                    next: row.next_send, days: cfg.days });
+    }
+    if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
+    if (!originOk(request, env)) return json({ ok: false, error: "origin" }, 403);
+    const body = await readJson(request);
+    const t = body && String(body.t || "");
+    if (!t || !TOKEN_RE.test(t)) return json({ ok: false, error: "invalid" }, 400);
+    const r = await db.prepare("UPDATE digest_subs SET prefs = ? WHERE token = ? AND status = 'active'")
+      .bind(JSON.stringify(cleanPrefs(body.prefs)), t).run();
+    if (!(r && r.meta && r.meta.changes)) return json({ ok: false, error: "invalid" }, 404);
+    return json({ ok: true });
+  }
+
+  if (path === "/api/digest/unsubscribe") {
+    // ссылка из текста письма (GET) – на страницу, она отпишет сама (POST); программы, которые
+    // заранее открывают ссылки, так никого не отпишут
+    const qt = url.searchParams.get("t") || "";
+    if (request.method === "GET")
+      return Response.redirect(`${cfg.site}/alerts?unsub=${TOKEN_RE.test(qt) ? qt : ""}`, 303);
+    if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
+    let t = qt;
+    const type = request.headers.get("content-type") || "";
+    if (type.includes("application/json")) {
+      if (!originOk(request, env)) return json({ ok: false, error: "origin" }, 403);
+      const body = await readJson(request);
+      t = body && String(body.t || "");
+    } else {
+      // одно нажатие в почтовой программе (RFC 8058): POST на адрес из List-Unsubscribe
+      const form = await request.text().catch(() => "");
+      if (!/List-Unsubscribe=One-Click/i.test(form)) return json({ ok: false, error: "bad_request" }, 400);
+    }
+    if (!t || !TOKEN_RE.test(t)) return json({ ok: false, error: "invalid" }, 400);
+    await db.prepare("DELETE FROM digest_subs WHERE token = ?").bind(t).run();
+    return json({ ok: true });  // и если записи уже не было – отписан
+  }
+  return json({ ok: false, error: "not_found" }, 404);
+}
+
+// ---------- сводки по расписанию ----------
+export async function runDigestCron(env, deps = {}) {
+  if (!digestReady(env)) return { skipped: "not_configured" };
+  const cfg = config(env), db = env.DB;
+  await schema(db);
+  const now = nowIso(deps), today = dayOf(now);
+  await db.prepare("DELETE FROM digest_subs WHERE status = 'pending' AND created < ?")
+    .bind(plusMs(now, -CONFIRM_TTL_DAYS * DAY_MS)).run();
+  await db.prepare("DELETE FROM digest_sendlog WHERE day < ?").bind(dayOf(plusMs(now, -30 * DAY_MS))).run();
+  const due = await db.prepare("SELECT * FROM digest_subs WHERE status = 'active' AND next_send <= ? " +
+                               "ORDER BY next_send LIMIT ?").bind(now, cfg.batch).all();
+  const rows = (due && due.results) || [];
+  if (!rows.length) return { sent: 0, due: 0 };
+  const index = await loadIndex(env, cfg, deps);
+  if (!index) return { error: "index" };
+  let sent = 0, skipped = 0, failed = 0;
+  for (const row of rows) {
+    if (!(await canSend(db, now, cfg))) break;
+    let prefs, ids;
+    try { prefs = cleanPrefs(JSON.parse(row.prefs)); } catch (e) { prefs = cleanPrefs({}); }
+    try { ids = JSON.parse(row.sent_ids || "[]"); } catch (e) { ids = []; }
+    const d = buildDigest(index, prefs, ids, today, cfg);
+    const next = plusMs(now, cfg.days * DAY_MS);
+    if (!d.fresh.length && !d.soon.length) {  // ничего нового и сроков нет – письма не будет
+      await db.prepare("UPDATE digest_subs SET next_send = ? WHERE token = ?").bind(next, row.token).run();
+      skipped++;
+      continue;
+    }
+    const ok = await sendMail(env, cfg, digestEmail(cfg, row, prefs, d), deps);
+    if (!ok) {
+      await db.prepare("UPDATE digest_subs SET next_send = ? WHERE token = ?").bind(plusMs(now, RETRY_MS), row.token).run();
+      failed++;
+      continue;
+    }
+    await countSent(db, now);
+    const merged = ids.concat(d.fresh.map(c => c.id).filter(id => !ids.includes(id))).slice(-MAX_SENT_IDS);
+    await db.prepare("UPDATE digest_subs SET last_sent = ?, next_send = ?, sent_ids = ? WHERE token = ?")
+      .bind(now, next, JSON.stringify(merged), row.token).run();
+    sent++;
+  }
+  return { sent, skipped, failed, due: rows.length };
+}
