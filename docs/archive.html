@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=903e89c861">
+<link rel="stylesheet" href="style.css?v=a476666b8a">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/archive">
@@ -313,9 +313,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <div class="about-group">
 
-<details class="about">
-  <summary>Why this site exists</summary>
+<details class="about" id="about">
+  <summary>Where these calls come from</summary>
   <div class="about-body">
+  <h3 class="about-h">Why this site exists</h3>
 
     <div class="letter">
       <div class="letter-label">[MASS MAILING] International Conference on Social Sciences, Humanities, Engineering and Medicine – all disciplines welcome</div>
@@ -347,12 +348,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       universities and research institutes in the same way (the site is in Russian).
     </p>
 
-  </div>
-</details>
-
-<details class="about">
-  <summary>How the site works</summary>
-  <div class="about-body">
+  <h3 class="about-h">How the site works</h3>
     <p>
       Every day the site collects news, events and calls for papers from academic associations,
       CFP aggregators, research networks and mailing lists. Only texts that invite researchers
@@ -412,15 +408,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     versions of the topics of calls in other languages; they are used only for matching. It runs
     entirely in your browser: your text is never sent anywhere.</p>
 
-    <p>Sources: <a href="stats#sources">66 so far, listed on the Statistics page</a>.
+    <p>Sources: <a href="stats#sources">74 so far, listed on the Statistics page</a>.
     The list keeps growing.</p>
-  <p id="about-generated" class="muted">201 conferences in the database. Data updated 1 December 2026, 04:22 UTC.</p>
-  </div>
-</details>
-
-<details class="about">
-  <summary>Feedback</summary>
-  <div class="about-body">
+  <p id="about-generated" class="muted">200 conferences in the database. Data updated 1 December 2026, 04:22 UTC.</p>
+  <h3 class="about-h">Feedback</h3>
     <p>
       Found an error? Know a source worth adding? Write to <ins>conferences.hub.com+feedback [at] gmail.com</ins>.
       Know an open call we haven't listed? <a href="suggest">Suggest a call</a>.
@@ -543,7 +534,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=3b39c04d91"></script>
+<script src="data.js?v=088e88bdbc"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -700,7 +691,31 @@ function ringEl(d) {
   r.appendChild(n);
   return r;
 }
+// помощь для участия: значок под датой; нажатие – отбор «Travel support offered»
+function aidEl() {
+  const a = el("a", "aid");
+  a.href = "?more=travel";
+  a.title = "Travel grants available. Show all calls that offer them";
+  a.setAttribute("aria-label", a.title);
+  a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>';
+  return a;
+}
+document.addEventListener("click", ev => {
+  const a = ev.target.closest && ev.target.closest("a.aid");
+  if (!a || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+  const cb = document.querySelector('.sidebar input[name="more"][value="travel"]');
+  if (!cb) return;  // на этой странице такого отбора нет – обычная ссылка
+  ev.preventDefault();
+  if (!cb.checked) { cb.checked = true; cb.dispatchEvent(new Event("change", {bubbles: true})); }
+  const top = document.querySelector(".topbar") || document.getElementById("list");
+  if (top) top.scrollIntoView({block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+});
 function dateBlock(c) {
+  const b = dateBlock0(c);
+  if (c.travel_support === true && PAGE !== "archive" && status(c) !== "past") b.appendChild(aidEl());
+  return b;
+}
+function dateBlock0(c) {
   if (PAGE === "archive") {  // в архиве дедлайн уже не важен – когда прошло
     const b = el("div", "when u-arch");
     b.appendChild(el("span", "lbl", "Took place"));

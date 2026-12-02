@@ -249,6 +249,10 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 /* подсказку даёт только слой под курсором; линии и подписи поверх его не перекрывают */
 .chart .median, .chart .cross, .chart svg text.median-label, .chart svg text.tick { pointer-events: none; }
 .chart svg text.median-label { fill: var(--text); }
+/* взносы по регионам: линия – от самой низкой ставки до полного взноса одного призыва */
+.chart .fee-range { stroke: var(--viz-1); stroke-width: 2.5; stroke-linecap: round; opacity: .55; }
+.chart .fee-dot { fill: var(--viz-1); opacity: .55; }
+.chart .fee-one:hover .fee-range, .chart .fee-one:hover .fee-dot { opacity: 1; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .88rem; color: var(--muted); margin: 0 0 6px; }
 .legend-item { display: inline-flex; align-items: center; gap: 7px; }
 .legend-key, .tip-key { display: inline-block; width: 16px; height: 2px; border-radius: 1px; }
@@ -376,6 +380,9 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .about summary::after { content: " ▸"; color: var(--muted); }
 .about[open] summary::after { content: " ▾"; }
 .about-body { padding: 0 0 10px; }
+/* части одного раздела «Where these calls come from» */
+.about-body .about-h { font-size: 1rem; margin: 18px 0 2px; }
+.about-body .about-h:first-child { margin-top: 6px; }
 .about-body p { margin: 8px 0; }
 .about-body a { color: var(--accent); text-decoration: none; }
 .about-body a:hover { text-decoration: underline; }
@@ -750,6 +757,17 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   font-size: .82rem; font-weight: 700; font-variant-numeric: tabular-nums; color: currentColor;
 }
 .u-open .ring { color: var(--green-tx); }
+/* значок помощи для участия под датой */
+.when .aid {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; margin-top: 2px; border-radius: 50%;
+  background: var(--chip); color: var(--accent); text-decoration: none; flex: none;
+  transition: transform .2s ease, background-color .2s ease;
+}
+.when .aid svg { width: 16px; height: 16px; }
+.when .aid:hover { background: color-mix(in srgb, var(--accent) 16%, var(--chip)); }
+.when .aid:active { transform: scale(.92); }
+.when .aid:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .when .aid { transition: none; } }
 .u-near .ring { color: var(--orange-tx); }
 .u-soon .ring { color: var(--red-tx); }
 @keyframes ring-draw { from { stroke-dasharray: 0 100.53; } }
