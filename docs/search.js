@@ -1,4 +1,7 @@
 // Поиск по сайту: лупа слева от «+». Индекс search-index.json – при первом открытии.
+// Ищет по началу слов; опечатки прощает (одна ошибка в слове из 4–6 букв, две – в длинном;
+// короткие сокращения вроде «cls» – по буквам слова); если какое-то слово не нашлось нигде,
+// показывает ближайшее по остальным словам.
 (function () {
   var opens = document.querySelectorAll("a.search-btn");
   if (!opens.length || !window.fetch || document.body.dataset.matcher === "inline") return;
@@ -34,6 +37,48 @@
     }
     return withMap ? { t: out, map: map } : out;
   }
+  function words(str) { return fold(str).split(" ").filter(Boolean); }
+  // расстояние с перестановкой соседних букв (OSA), не дальше lim
+  function dist(a, b, lim) {
+    if (Math.abs(a.length - b.length) > lim) return lim + 1;
+    var prev2 = null, prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev.push(j);
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      var best = i;
+      for (j = 1; j <= b.length; j++) {
+        var c = a[i - 1] === b[j - 1] ? 0 : 1;
+        var v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + c);
+        if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+        cur.push(v);
+        if (v < best) best = v;
+      }
+      if (best > lim) return lim + 1;
+      prev2 = prev; prev = cur;
+    }
+    return prev[b.length];
+  }
+  function subseq(t, w) {
+    var k = 0;
+    for (var i = 0; i < w.length && k < t.length; i++) if (w[i] === t[k]) k++;
+    return k === t.length;
+  }
+  // насколько слово набранного (t) подходит к слову страницы (w): 1 – целиком, 0,9 – начало
+  // слова, 0,6 – с опечаткой, 0,5 – сокращение; 0 – не подходит
+  function quality(t, w) {
+    if (w === t) return 1;
+    if (w.lastIndexOf(t, 0) === 0) return 0.9;
+    if (/[0-9]/.test(t) || t.length < 3) return 0;
+    if (t.length <= 4 && t[0] === w[0] && w.length <= t.length + 3 && subseq(t, w)) return 0.5;
+    var lim = t.length >= 7 ? 2 : t.length >= 4 ? 1 : 0;
+    if (!lim || t[0] !== w[0] && t[1] !== w[1]) return 0;
+    for (var L = t.length - 1; L <= t.length + 1; L++) {
+      if (L > w.length || L < 3) continue;
+      if (dist(t, w.slice(0, L), lim) <= lim) return 0.6;
+    }
+    if (w.length < t.length - 1 && dist(t, w, lim) <= lim) return 0.6;
+    return 0;
+  }
   var data = null, loading = null, sheet, input, list, status, opener = null, items = [];
   function load() {
     if (loading) return loading;
@@ -42,12 +87,11 @@
       return r.json();
     }).then(function (d) {
       d.calls.forEach(function (c) {
-        c._t = " " + fold(c.t) + " ";
-        c._f = [[c._t, 10], [" " + fold(c.o) + " ", 6], [" " + fold(c.d.join(" | ")) + " ", 4],
-                [" " + fold(c.k.join(" | ")) + " ", 3], [" " + fold(c.l + " | " + c.c) + " ", 3]];
+        c._f = [[words(c.t), 10], [words(c.o), 6], [words(c.d.join(" ")), 4],
+                [words(c.k.join(" ")), 3], [words(c.l + " " + c.c), 3]];
       });
-      d.fields.forEach(function (f) { f._t = " " + fold(f.l) + " "; });
-      PAGES.forEach(function (p) { p._t = " " + fold(p[0] + " " + p[2]) + " "; });
+      d.fields.forEach(function (f) { f._f = [[words(f.l), 1]]; });
+      PAGES.forEach(function (p) { p._f = [[words(p[0] + " " + p[2]), 1]]; });
       data = d;
       return d;
     });
@@ -104,15 +148,21 @@
     input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(run, 60); });
     sheet.addEventListener("keydown", keys);
   }
-  // подсветка: начала слов, совпавшие с набранным
+  // подсветка: слова названия, которые подошли к набранному (начало слова – только начало)
   function marked(text, toks) {
-    var f = fold(text, true), on = [], i, k;
-    for (k = 0; k < toks.length; k++) {
-      var at = (" " + f.t).indexOf(" " + toks[k]);
-      while (at !== -1) {
-        for (i = at; i < at + toks[k].length && i < f.map.length; i++) on[f.map[i]] = true;
-        at = (" " + f.t).indexOf(" " + toks[k], at + 1);
+    var f = fold(text, true), on = [], i = 0;
+    while (i < f.t.length) {
+      if (f.t[i] === " ") { i++; continue; }
+      var j = i;
+      while (j < f.t.length && f.t[j] !== " ") j++;
+      var w = f.t.slice(i, j), len = 0;
+      for (var k = 0; k < toks.length; k++) {
+        var q = quality(toks[k], w);
+        if (!q) continue;
+        len = Math.max(len, q === 0.9 ? toks[k].length : w.length);
       }
+      for (var m = i; m < i + len; m++) on[f.map[m]] = true;
+      i = j;
     }
     var out = document.createDocumentFragment(), buf = "", cur = false;
     function flush() {
@@ -121,27 +171,28 @@
       buf = "";
     }
     for (i = 0; i < text.length; i++) {
-      var m = !!on[i];
-      if (m !== cur) { flush(); cur = m; }
+      var mk = !!on[i];
+      if (mk !== cur) { flush(); cur = mk; }
       buf += text[i];
     }
     flush();
     return out;
   }
+  // [сколько слов набранного нашлось, очки, худшее совпадение из найденных]
   function score(fields, toks) {
-    var total = 0;
+    var found = 0, total = 0, worst = 1;
     for (var k = 0; k < toks.length; k++) {
-      var best = 0, t = " " + toks[k];
+      var best = 0, bestQ = 0;
       for (var j = 0; j < fields.length; j++) {
-        var at = fields[j][0].indexOf(t);
-        if (at === -1) continue;
-        var w = fields[j][1] + (fields[j][0].charAt(at + t.length) === " " ? 1 : 0);
-        if (w > best) best = w;
+        var ws = fields[j][0], w8 = fields[j][1];
+        for (var n = 0; n < ws.length; n++) {
+          var q = quality(toks[k], ws[n]);
+          if (q && q * w8 > best) { best = q * w8; bestQ = q; }
+        }
       }
-      if (!best) return 0;
-      total += best;
+      if (best) { found++; total += best; worst = Math.min(worst, bestQ >= 0.9 ? 1 : 0.6); }
     }
-    return total;
+    return [found, total, worst];
   }
   function item(href, title, meta, toks, cls) {
     var a = el("a", "sr-item" + (cls ? " " + cls : ""));
@@ -152,25 +203,42 @@
     if (meta) a.appendChild(el("span", "sr-m", meta));
     return a;
   }
+  function rankList(arr, getF, toks, need) {
+    return arr.map(function (x) { return [score(getF(x), toks), x]; })
+      .filter(function (r) { return r[0][0] >= need; });
+  }
   function run() {
-    var q = input.value, toks = fold(q).split(" ").filter(Boolean);
+    var q = input.value, toks = words(q);
     list.replaceChildren();
     items = [];
     if (!data) { status.textContent = "Loading…"; return; }
-    var nCalls = data.calls.length;
     if (!toks.length || (toks.join("").length < 2 && !/[0-9]/.test(toks.join("")))) {
-      status.textContent = "Search " + nCalls + " calls, open and past, by title, organiser, place, field or keyword.";
+      status.textContent = "Search " + data.calls.length + " calls, open and past, by title, organiser, place, field or keyword.";
       return;
     }
-    var pages = PAGES.filter(function (p) { return score([[p._t, 1]], toks); }).slice(0, 3);
-    var fields = data.fields.filter(function (f) { return score([[f._t, 1]], toks); }).slice(0, 4);
-    var rank = { open: 0, closed: 1, past: 2 };
-    var calls = data.calls.map(function (c) { return [score(c._f, toks), c]; })
-      .filter(function (x) { return x[0] > 0; })
-      .sort(function (a, b) {
-        return b[0] - a[0] || (rank[a[1].s] || 0) - (rank[b[1].s] || 0) ||
-          (a[1].dl || "9999").localeCompare(b[1].dl || "9999");
-      }).slice(0, 50).map(function (x) { return x[1]; });
+    // сначала – где нашлись все слова; если таких нет, где нашлись все, кроме одного
+    var need = toks.length, rank = { open: 0, closed: 1, past: 2 };
+    var calls, fields, pages;
+    for (;;) {
+      pages = rankList(PAGES, function (p) { return p._f; }, toks, need);
+      fields = rankList(data.fields, function (f) { return f._f; }, toks, need);
+      calls = rankList(data.calls, function (c) { return c._f; }, toks, need);
+      if (pages.length + fields.length + calls.length || need <= 1 || need < toks.length) break;
+      need--;
+    }
+    // разделы и дисциплины с опечаткой («stata» – Statistics) – только если призывов без
+    // опечатки не нашлось
+    if (calls.some(function (r) { return r[0][2] === 1; })) {
+      pages = pages.filter(function (r) { return r[0][2] === 1; });
+      fields = fields.filter(function (r) { return r[0][2] === 1; });
+    }
+    var byScore = function (a, b) { return b[0][1] - a[0][1]; };
+    pages = pages.sort(byScore).slice(0, 3).map(function (r) { return r[1]; });
+    fields = fields.sort(byScore).slice(0, 4).map(function (r) { return r[1]; });
+    calls = calls.sort(function (a, b) {
+      return b[0][1] - a[0][1] || (rank[a[1].s] || 0) - (rank[b[1].s] || 0) ||
+        (a[1].dl || "9999").localeCompare(b[1].dl || "9999");
+    }).slice(0, 50).map(function (r) { return r[1]; });
     function group(name, nodes) {
       if (!nodes.length) return;
       var g = el("div", "sr-group");
@@ -202,8 +270,10 @@
       hint.appendChild(s);
       hint.appendChild(document.createTextNode("."));
       list.appendChild(hint);
+    } else if (need < toks.length) {
+      status.textContent = "Nothing matches all of “" + q.trim() + "”. Closest results:";
     } else {
-      status.textContent = calls.length === 50 ? "First 50 calls" :
+      status.textContent = !calls.length ? "No calls match “" + q.trim() + "”." : calls.length === 50 ? "First 50 calls" :
         calls.length === 1 ? "1 call" : calls.length + " calls";
     }
   }

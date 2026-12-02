@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-05eebd52bede@still-open
-DTSTAMP:20261202T031455Z
+DTSTAMP:20261202T032506Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: La guerre en archéologie\, l’archéologie en guerre : 

@@ -1,6 +1,6 @@
 {
   "version": "0.24.0",
-  "generated_at": "2026-12-02T03:14:55+00:00",
+  "generated_at": "2026-12-02T03:25:06+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-02",
   "license": {
@@ -143,14 +143,6 @@
       "url": "https://www.dvpw.de/call-papers"
     },
     {
-      "name": "Center for Intercultural Dialogue (conferences)",
-      "url": "https://centerforinterculturaldialogue.org/"
-    },
-    {
-      "name": "ESSE (calls for papers)",
-      "url": "https://essenglish.org/"
-    },
-    {
       "name": "Philosophy of Science Association: calendar RSS",
       "url": "https://www.philsci.org/"
     },
@@ -253,14 +245,6 @@
     {
       "name": "British Ecological Society (events)",
       "url": "https://www.britishecologicalsociety.org/content-type/events/"
-    },
-    {
-      "name": "CS Theory Events",
-      "url": "https://cstheory-events.org/"
-    },
-    {
-      "name": "EAAP (events)",
-      "url": "https://eaap.org/"
     },
     {
       "name": "EMBO (workshops and symposia)",

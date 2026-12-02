@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-a4ed96a2ee29@still-open
-DTSTAMP:20261202T031455Z
+DTSTAMP:20261202T032506Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Environmental Ethics: Justice\, Sustainability\, and Eco(
