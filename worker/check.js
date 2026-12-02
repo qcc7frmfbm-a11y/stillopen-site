@@ -24,6 +24,12 @@ const MAX_BYTES = 300 * 1024;   // разбор 300 КБ – около 6 мс �
 const TIMEOUT_MS = 8000;
 const MAX_REDIRECTS = 5;
 const UA = "Mozilla/5.0 (compatible; StillOpenCheck/1.0; +https://stillopen.org/guide)";
+// главная страница сайта (признак вопроса 10): отдельный запрос параллельно со страницей
+// призыва, своё время и меньший объём – разбор главной 0,5–2 мс процессора
+const HOME_TIMEOUT_MS = 4000;
+const HOME_MAX_BYTES = 150 * 1024;
+// главная этих сайтов – не организатор: конструкторы, соцсети, системы подачи, платформы событий
+const PLATFORM = /(?:^|\.)(?:google\.com|wordpress\.com|blogspot\.com|wixsite\.com|github\.io|medium\.com|substack\.com|eventbrite\.[a-z.]+|meetup\.com|linkedin\.com|facebook\.com|x\.com|twitter\.com|instagram\.com|youtube\.com|easychair\.org|conftool\.(?:net|org|pro)|openreview\.net|softconf\.com|indico\.[a-z.]+|sciencesconf\.org|researchgate\.net|academia\.edu|forms\.gle|jotform\.com|typeform\.com|zoom\.us|dropbox\.com|notion\.site|canva\.site|weebly\.com|squarespace\.com|h-net\.org|calenda\.org|philevents\.org|inomics\.com|conference-service\.com)$/i;
 
 export default {
   async fetch(request, env) {
@@ -63,6 +69,10 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   const target = checkUrl(raw);
   if (!target) return json({ ok: false, error: "bad_url" }, 400);
 
+  // главная того же сайта – сразу, параллельно (если страница не сама главная)
+  const homeOf = u => new URL("/", u);
+  const wantHome = u => u.pathname.replace(/[/]+$/, "") !== "" && !ACADEMIC.test(u.hostname) && !PLATFORM.test(u.hostname);
+  let homeP = wantHome(target) ? fetchPage(homeOf(target), fetchImpl, HOME_TIMEOUT_MS, HOME_MAX_BYTES).catch(() => null) : null;
   let page;
   try {
     page = await fetchPage(target, fetchImpl);
@@ -73,6 +83,16 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   if (!page.readable) return json({ ok: true, readable: false, reason: page.reason, url: page.url });
 
   const result = analyse(page.html, page.url, { info: Number(body && body.v) >= 2 });
+  // 10. главная сайта – каталог конференций по многим далёким областям (WASET, OMICS-бренды);
+  // только если страница прочиталась, на ней самой вопрос 10 ещё не отмечен и это не главная
+  const final = new URL(page.url);
+  if (result.readable && wantHome(final) && !result.signals.some(s => s.q === 10 && s.kind === "flag")) {
+    if (final.hostname !== target.hostname)   // переадресация на другой сайт – главная того сайта
+      homeP = fetchPage(homeOf(final), fetchImpl, HOME_TIMEOUT_MS, HOME_MAX_BYTES).catch(() => null);
+    const home = homeP ? await homeP : null;
+    const sig = home && home.readable && new URL(home.url).hostname === final.hostname ? homeSignal(home.html, final.hostname) : null;
+    if (sig) { result.signals.push(sig); result.signals.sort((a, b) => a.q - b.q); }
+  }
   return json({ ok: true, readable: result.readable, reason: result.reason || null, url: page.url,
                 host: new URL(page.url).hostname, title: result.title, signals: result.signals });
 }
@@ -109,9 +129,9 @@ export function checkUrl(raw) {
   return u;
 }
 
-async function fetchPage(target, fetchImpl) {
+async function fetchPage(target, fetchImpl, timeoutMs = TIMEOUT_MS, maxBytes = MAX_BYTES) {
   const ctl = new AbortController();
-  const timer = setTimeout(() => ctl.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => ctl.abort(), timeoutMs);
   try {
     let url = target;
     for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
@@ -140,7 +160,7 @@ async function fetchPage(target, fetchImpl) {
       if (type.includes("pdf")) return { readable: false, reason: "pdf", url: url.href };
       if (type && !/text\/html|application\/xhtml|text\/plain/.test(type))
         return { readable: false, reason: "not_html", url: url.href };
-      const html = await readLimited(r, type);
+      const html = await readLimited(r, type, maxBytes);
       return { readable: true, html, url: url.href };
     }
     return { readable: false, reason: "redirect", url: target.href };
@@ -149,11 +169,11 @@ async function fetchPage(target, fetchImpl) {
   }
 }
 
-async function readLimited(r, type) {
+async function readLimited(r, type, maxBytes = MAX_BYTES) {
   const m = /charset=([\w-]+)/.exec(type);
   let dec;
   try { dec = new TextDecoder(m ? m[1] : "utf-8"); } catch (e) { dec = new TextDecoder("utf-8"); }
-  if (!r.body || !r.body.getReader) return (await r.text()).slice(0, MAX_BYTES);
+  if (!r.body || !r.body.getReader) return (await r.text()).slice(0, maxBytes);
   const reader = r.body.getReader();
   let out = "", got = 0;
   for (;;) {
@@ -161,7 +181,7 @@ async function readLimited(r, type) {
     if (done) break;
     got += value.byteLength;
     out += dec.decode(value, { stream: true });
-    if (got >= MAX_BYTES) { try { await reader.cancel(); } catch (e) {} break; }
+    if (got >= maxBytes) { try { await reader.cancel(); } catch (e) {} break; }
   }
   return out;
 }
@@ -337,6 +357,15 @@ function dateNear(text, a, b) {   // ближайшая дата: до 40 зна
   }
   return best;
 }
+const SELL = [["listener", /\blisteners?\b/i], ["speaker registration", /\bspeakers?\s+registration\b/i],
+  ["delegate registration", /\bdelegates?\s+registration\b/i], ["Young Research Forum", /\byoung\s+research(?:ers?)?\s+forum\b/i],
+  ["virtual presentation", /\bvirtual\s+presentation\b|\be-?poster\b/i], ["poster registration", /\bposter\s+(?:registration|presenter)\b/i]];
+// только «до начала конференции»: у журналов «no deadline, we read submissions year-round» – норма
+const NO_DEADLINE = /\bany\s*time\s+before\s+the\s+(?:start|beginning)\s+of\s+the\s+(?:conference|event|congress|meeting)\b|\bany\s*time\s+before\s+the\s+(?:conference|event|congress)\s+(?:starts|begins)\b/i;
+const ALERT_SITES = /\b(?:conference\s*alerts?|10\s?times|all\s*conference\s*alerts?|international\s+conference\s+alerts|researchbib|events?\s*notification|kind\s*congress|conference\s*index|conferencealerts|allconferencealert|conference\s+in\s+europe|clocate|conference\s*lists?)\b/gi;
+// начало фразы – в любом регистре («Organised by…» в начале предложения), «University» – с заглавной
+const UNI_PARTNER = /\b(?:[Ii]n\s+(?:collaboration|partnership|cooperation)\s+with|[Cc]o-?organi[sz]ed\s+(?:by|with)|[Hh]osted\s+by|[Oo]rgani[sz]ed\s+by|[Ss]upported\s+by|[Pp]artner(?:ed)?\s+(?:with|university))\b[^.\n]{0,80}?\b(?:Universit\S*|Institute|College|Academy|School)\b/;
+
 export function numberedSeries(text) {
   const eds = new Map();
   let m;
@@ -363,6 +392,20 @@ export function tooOften(eds) {
     }
   }
   return null;
+}
+
+// главная: семь и больше далёких областей и меню каталога конференций («Upcoming conferences»,
+// «Conferences by city»). На выборке 01.12: 4 из 4 главных хищнических сайтов, 0 из 123 настоящих
+// (у Springer семь областей, но меню конференций нет)
+const CATALOG = /\b(?:upcoming|browse|all|past|future)\s+(?:conferences|congresses)\b|\bconferences\s+by\s+(?:category|city|country|subject|month|location|topic)\b/i;
+export function homeSignal(html, host) {
+  const text = htmlToText(html).slice(0, 30000);
+  const menu = CATALOG.exec(text);
+  if (!menu) return null;
+  const fields = FIELDS.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if (fields.length < 7) return null;
+  return { q: 10, kind: "flag", note: "The website’s home page is a catalogue of conferences across many unrelated fields",
+           quote: "", detail: host + ": “" + menu[0].replace(/\s+/g, " ") + "”; fields mentioned: " + fields.join(", ") + "." };
 }
 
 export function analyse(html, pageUrl, opts = {}) {
@@ -422,6 +465,28 @@ export function analyse(html, pageUrl, opts = {}) {
   const host = (() => { try { return new URL(pageUrl).hostname.replace(/^www\./, ""); } catch (e) { return ""; } })();
   // 1. страница на сайте университета или института
   if (ACADEMIC.test(host)) add(1, "ok", "The page is on a university or research institute website", null, host);
+
+  // 8. продают места: «регистрация спикера», «слушателя», Young Research Forum… (каталоги OMICS,
+  // WASET). Одно «Speaker registration» бывает и у настоящих (срок регистрации докладчиков),
+  // поэтому нужны минимум два вида таких регистраций, один из них – спикер или слушатель
+  const cats = SELL.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if ((cats.includes("listener") || cats.includes("speaker registration")) && cats.length >= 2)
+    add(8, "flag", "Sells places to speak or to listen", null, "registration types on the page: " + cats.join(", ") + ".");
+  // 7. приём заявок до самого начала, без срока
+  const noDl = find(text, NO_DEADLINE);
+  if (noDl) add(7, "flag", "Takes submissions until the event starts, with no deadline", noDl);
+  // 6. реклама через сайты-рассылки объявлений («Media Partners»: Conference Alerts, 10times…)
+  const mp = text.search(/\bmedia\s+partners?\b/i);
+  if (mp >= 0) {
+    const own = host.split(".")[0].replace(/-/g, "");
+    const names = [...new Set((text.slice(mp, mp + 700).match(ALERT_SITES) || []).map(x => x.replace(/\s+/g, " ").trim()))]
+      .filter(x => !x.toLowerCase().replace(/\s/g, "").includes(own));
+    if (names.length) add(6, "flag", "Lists conference-alert websites as its media partners", null, names.slice(0, 4).join(", ") + ".");
+  }
+  // 1. университет или институт – хозяин или партнёр (с их слов: на сайте университета это стоит
+  // проверить, поэтому знак «слабый» – зелёный итог он один не даёт)
+  const uni = find(text, UNI_PARTNER);
+  if (uni) { add(1, "ok", "Names a university or institute as host or partner", uni); signals[signals.length - 1].weak = true; }
 
   // 2. можно ли написать человеку
   // адреса ищем от каждого «@» (регулярное выражение по всей странице слишком медленное для
