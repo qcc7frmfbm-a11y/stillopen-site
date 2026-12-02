@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-02T03:34:42+00:00",
+  "generated_at": "2026-12-02T03:41:49+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-02",
   "license": {
@@ -141,6 +141,26 @@ window.CONF_DATA = {
     {
       "name": "DVPW (Call for Papers)",
       "url": "https://www.dvpw.de/call-papers"
+    },
+    {
+      "name": "CREEES, UT Austin (calls for papers)",
+      "url": "https://sites.utexas.edu/creees/"
+    },
+    {
+      "name": "German Historical Institute Washington (calls for papers)",
+      "url": "https://www.ghi-dc.org/events/calls-for-papers"
+    },
+    {
+      "name": "German Historical Institute London (calls for papers)",
+      "url": "https://www.ghil.ac.uk/events/conferences-and-workshops/call-for-papers"
+    },
+    {
+      "name": "USHMM Mandel Center (conferences and workshops)",
+      "url": "https://www.ushmm.org/research/opportunities-for-academics/conferences-and-workshops"
+    },
+    {
+      "name": "Wellcome Connecting Science (conferences)",
+      "url": "https://coursesandconferences.wellcomeconnectingscience.org/our-events/conferences/"
     },
     {
       "name": "Philosophy of Science Association: calendar RSS",

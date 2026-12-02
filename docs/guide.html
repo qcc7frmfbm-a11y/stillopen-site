@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=a0bcb4ae0b">
+<link rel="stylesheet" href="style.css?v=903e89c861">
 <link rel="canonical" href="https://stillopen.org/guide">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -449,6 +449,14 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   // старая копия style.css (из кэша) – блок не показываем, чтобы не было кнопок без оформления
   if (getComputedStyle(box).getPropertyValue("--ck-css").trim() !== "2") return;
   box.hidden = false;
+  // пока проверку не начали – страница как раньше: вопросы и строки ✓ / ⚑, без кнопок ответов
+  // и без «Your answers»; кнопки появляются, когда в поле ссылки есть текст
+  document.body.classList.add("ck-idle");
+  function wake() {
+    if (!document.body.classList.contains("ck-idle")) return;
+    document.body.classList.remove("ck-idle");
+    document.body.classList.add("ck-awake");
+  }
   var SITEKEY = "0x4AAAAAAGbnnr08ec2IY8r_";
   var form = document.getElementById("ck-form"), input = document.getElementById("ck-url");
   var btn = document.getElementById("ck-go"), out = document.getElementById("ck-out");
@@ -688,6 +696,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   // телефон: пока поле пустое, на месте Check – Paste (ссылка из буфера одним касанием)
   var canPaste = !!(pasteBtn && coarse && navigator.clipboard && navigator.clipboard.readText);
   function syncButtons() {
+    if (input.value.trim()) wake();
     var showPaste = canPaste && !input.value.trim();
     if (pasteBtn) pasteBtn.hidden = !showPaste;
     btn.hidden = showPaste;

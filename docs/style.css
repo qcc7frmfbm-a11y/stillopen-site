@@ -1151,6 +1151,14 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 .ck-found b { color: var(--text); font-weight: 600; }
 .ck-found q { color: var(--text); font-style: italic; }
 .ck-sum .ck-progress { margin: 6px 0 12px; color: var(--muted); }
+/* до начала проверки – прежний вид: без кнопок ответов и без «Your answers» */
+body.ck-idle .ck-seg, body.ck-idle .ck-sum { display: none; }
+body.ck-awake .ck-seg, body.ck-awake .ck-sum { animation: ck-wake .35s ease both; }
+@keyframes ck-wake { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  body.ck-awake .ck-seg, body.ck-awake .ck-sum { animation: ck-wake-fade .2s ease both; }
+}
+@keyframes ck-wake-fade { from { opacity: 0; } to { opacity: 1; } }
 .ck-progress[hidden], .ck-result[hidden], .ck-flagged[hidden], .ck-capnote[hidden] { display: none; }
 .ck-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .ck-result { margin: 8px 0 14px; outline: none; }
