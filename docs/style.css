@@ -380,9 +380,6 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .about summary::after { content: " ▸"; color: var(--muted); }
 .about[open] summary::after { content: " ▾"; }
 .about-body { padding: 0 0 10px; }
-/* части одного раздела «Where these calls come from» */
-.about-body .about-h { font-size: 1rem; margin: 18px 0 2px; }
-.about-body .about-h:first-child { margin-top: 6px; }
 .about-body p { margin: 8px 0; }
 .about-body a { color: var(--accent); text-decoration: none; }
 .about-body a:hover { text-decoration: underline; }
@@ -763,6 +760,12 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17'/%3E%3Cpath d='m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9'/%3E%3Cpath d='m2 16 6 6'/%3E%3Ccircle cx='16' cy='9' r='2.9'/%3E%3Ccircle cx='6' cy='5' r='3'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17'/%3E%3Cpath d='m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9'/%3E%3Cpath d='m2 16 6 6'/%3E%3Ccircle cx='16' cy='9' r='2.9'/%3E%3Ccircle cx='6' cy='5' r='3'/%3E%3C/svg%3E") center / contain no-repeat; }
 .row.fin.yes .fin-ico { background: var(--green-tx); }
 .row.fin .aid { color: var(--accent); text-decoration: none; white-space: nowrap; }
+.row.fin a.fin-l { display: inline-flex; align-items: flex-start; gap: 6px; color: inherit; border-radius: 6px; }
+.row.fin a.fin-l:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.row.fin a.fin-l:hover .fin-ico { transform: scale(1.12); }
+.row.fin .fin-ico { transition: transform .15s ease; }
+.row.fin a.fin-l:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .row.fin .fin-ico { transition: none; } }
 .row.fin .aid:hover { text-decoration: underline; }
 .u-near .ring { color: var(--orange-tx); }
 .u-soon .ring { color: var(--red-tx); }
@@ -949,6 +952,32 @@ body.bar-mini .glassbar .theme-toggle { width: 40px; height: 40px; }
 #g-open input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
 #g-open label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
 
+/* архив: две части – «Calls closed» и «Took place», такие же сегменты с линзой */
+#arch-parts { display: grid; grid-template-columns: 1fr 1fr; align-items: center; max-width: 440px; margin: 0 0 16px; }
+#arch-parts[hidden] { display: none; }
+#arch-parts::before {
+  content: ""; grid-row: 1; grid-column: 1 / -1; height: 40px; border-radius: 999px;
+  background: var(--gray-bg); box-shadow: inset 0 0 0 .5px var(--tile-edge);
+}
+#arch-parts::after {
+  content: ""; grid-row: 1; grid-column: 1; height: 34px; margin: 0 3px; border-radius: 999px;
+  background: var(--lg-seg-on); box-shadow: var(--lg-lens-shadow); transition: transform .45s var(--lg-spring);
+}
+#arch-parts:has(input[value="past"]:checked)::after { transform: translateX(calc(100% + 6px)); }
+#arch-parts label {
+  grid-row: 1; position: relative; z-index: 1; height: 40px; border-radius: 999px; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; cursor: pointer;
+  font-weight: 600; font-size: .95rem; color: var(--muted); transition: color .2s;
+}
+#arch-parts label:nth-of-type(1) { grid-column: 1; }
+#arch-parts label:nth-of-type(2) { grid-column: 2; }
+#arch-parts label:has(input:checked) { color: var(--text); }
+#arch-parts input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+#arch-parts label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
+#arch-parts .n { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.arch-h { margin: 22px 0 12px; font-size: 1.15rem; }
+.arch-h:first-child { margin-top: 0; }
+
 /* 3. всплывающие окна из стекла: меню календаря и подсказки графиков вырастают с пружинкой */
 .calchoices, .viz-tip {
   background: var(--lg-tint-panel); border: 0;
@@ -962,7 +991,7 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
 /* 4. свет в точке нажатия (координаты --gx/--gy ставит скрипт) */
 .pill, .vb-toggle { position: relative; overflow: hidden; }
 .tabs a { overflow: hidden; }
-.tabs a::after, .theme-toggle::after, .pill::after, .vb-toggle::after, #g-open label::after,
+.tabs a::after, .theme-toggle::after, .pill::after, .vb-toggle::after, #g-open label::after, #arch-parts label::after,
 .ck-btn::after, .ck-seg label::after, .map-btn::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
   background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), var(--lg-glow) 0, transparent 70%);
@@ -994,7 +1023,7 @@ details.calmenu[open] > .calchoices { animation: lg-pop .4s var(--lg-spring) bot
   .range-slider .noUi-handle.noUi-active { background: #ffffff; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .range-slider .noUi-handle, #g-open::after, #g-open label { transition: none; }
+  .range-slider .noUi-handle, #g-open::after, #g-open label, #arch-parts::after, #arch-parts label { transition: none; }
   .range-slider .noUi-handle.noUi-active { transform: none; }
   details.calmenu[open] > .calchoices, .viz-tip:not([hidden]), .lg-glow::after, .bm.pop svg, .copied { animation: none; }
 }

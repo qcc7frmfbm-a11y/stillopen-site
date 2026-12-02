@@ -1,6 +1,6 @@
 {
   "version": "0.24.0",
-  "generated_at": "2026-12-02T04:08:25+00:00",
+  "generated_at": "2026-12-02T04:34:14+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-02",
   "license": {
@@ -193,6 +193,26 @@
     {
       "name": "Cornell Events (conferences, workshops, symposia)",
       "url": "https://events.cornell.edu/"
+    },
+    {
+      "name": "HKU Institute for the Humanities and Social Sciences (calls for papers)",
+      "url": "https://ihss.hku.hk/"
+    },
+    {
+      "name": "Fudan Development Institute (notices)",
+      "url": "https://fddi.fudan.edu.cn/fddien/19509/list.htm"
+    },
+    {
+      "name": "CHCSC, UVSQ / Paris-Saclay (appels à communications)",
+      "url": "https://www.chcsc.uvsq.fr/appels-a-communications"
+    },
+    {
+      "name": "Warwick Humanities Research Centre (conferences)",
+      "url": "https://warwick.ac.uk/fac/arts/hrc/confs/"
+    },
+    {
+      "name": "Becker Friedman Institute, UChicago (events)",
+      "url": "https://bfi.uchicago.edu/events/upcoming-events/"
     },
     {
       "name": "Philosophy of Science Association: calendar RSS",

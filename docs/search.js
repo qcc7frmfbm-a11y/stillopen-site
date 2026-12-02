@@ -18,7 +18,8 @@
     ["Spot predatory calls", "guide" + ext, "predatory red flags fake scam warning signs guide"],
     ["Check a call", "guide" + ext + "#check", "check a call link predatory test website"],
     ["Archive", "archive" + ext, "archive past closed old calls"],
-    ["Suggest a call", "suggest" + ext, "suggest submit add call missing send"]
+    ["Suggest a call or a source", "suggest" + ext,
+     "suggest submit add call missing send source society centre center aggregator listing network"]
   ];
   // строка для поиска: нижний регистр, без диакритики, всё кроме букв и цифр – пробел;
   // map – номер исходного знака для каждого знака результата (для подсветки)
