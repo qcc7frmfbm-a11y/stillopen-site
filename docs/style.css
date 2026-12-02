@@ -434,6 +434,90 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .filters > summary::after { content: " ▸"; color: var(--muted); }
 .filters[open] > summary::after { content: " ▾"; }
 .sidebar .filters:not([open]) { padding-bottom: 4px; }
+/* --- поиск по сайту (лупа слева от «+») --- */
+.glassbar .search-btn { margin-left: auto; }
+.glassbar .search-btn + .add-call { margin-left: 0; }
+header .search-btn { right: 104px; }
+@media (max-width: 480px) { header h1, header .site-name { padding-right: 160px; } }
+@media (max-width: 374px) {
+  header .theme-toggle { width: 40px; height: 40px; }
+  header .add-call { right: 46px; }
+  header .search-btn { right: 92px; }
+  header h1, header .site-name { padding-right: 136px; font-size: 1.45rem; }
+}
+body[data-matcher="inline"] .search-btn { display: none; }
+/* окно 481–760 px: три круглые кнопки справа – вкладкам места меньше; значки вкладок прячутся
+   (подписи остаются), кнопки чуть меньше. Вкладки целиком видны от 560 px (раньше – от 700) */
+@media (min-width: 481px) and (max-width: 760px) {
+  .glassbar .tabs .tab-ico { display: none; }
+  .glassbar .tabs a, body.bar-mini .glassbar .tabs a { padding-left: 10px; padding-right: 10px; }
+  .glassbar { gap: 6px; }
+  .glassbar .theme-toggle { width: 42px; height: 42px; }
+}
+html.sr-lock, html.sr-lock body { overflow: hidden; }
+.sr-sheet { position: fixed; inset: 0; z-index: 100; }
+.sr-sheet[hidden] { display: none; }
+.sr-back {
+  position: absolute; inset: 0; background: color-mix(in srgb, var(--bg) 55%, transparent);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.sr-box {
+  position: relative; margin: max(12px, env(safe-area-inset-top, 0px)) auto 0; width: min(640px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px - env(safe-area-inset-top, 0px)); display: flex; flex-direction: column;
+  background: var(--card); color: var(--text); border: 1px solid var(--tile-edge); border-radius: 26px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .22), 0 2px 8px rgba(0, 0, 0, .08); overflow: hidden;
+}
+@media (min-width: 481px) { .sr-box { margin-top: 10vh; max-height: 76vh; } }
+.sr-row { display: flex; align-items: center; gap: 8px; padding: 10px 10px 6px; }
+.sr-field {
+  flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; height: 50px; padding: 0 16px;
+  background: var(--bg); border: 1px solid var(--tile-edge); border-radius: 999px; color: var(--muted);
+}
+.sr-field:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.sr-field svg { width: 18px; height: 18px; flex: none; }
+.sr-field input {
+  flex: 1 1 auto; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text);
+  font: inherit; font-size: 17px; padding: 0; -webkit-appearance: none; appearance: none;
+}
+.sr-field input::-webkit-search-cancel-button { -webkit-appearance: none; }
+.sr-close {
+  flex: none; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600;
+  padding: 10px 8px; border-radius: 12px; cursor: pointer;
+}
+.sr-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; }
+.sr-status { margin: 4px 22px 8px; color: var(--muted); font-size: .88rem; }
+.sr-list { overflow-y: auto; overscroll-behavior: contain; padding: 0 8px 10px; }
+.sr-list::-webkit-scrollbar { width: 11px; }
+.sr-list::-webkit-scrollbar-track { background: transparent; margin: 6px 0 18px; }
+.sr-list::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 45%, transparent); background-clip: padding-box;
+  border: 3px solid transparent; border-radius: 999px;
+}
+.sr-h { margin: 8px 14px 4px; color: var(--muted); font-size: .78rem; font-weight: 600; letter-spacing: .02em; }
+.sr-item {
+  display: block; padding: 9px 14px; border-radius: 16px; color: var(--text); text-decoration: none;
+}
+.sr-item:hover, .sr-item:focus-visible { background: var(--chip); outline: none; }
+.sr-t { display: block; font-weight: 600; line-height: 1.35; }
+.sr-page .sr-t { font-weight: 500; }
+.sr-m { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2;
+        overflow: hidden; color: var(--muted); font-size: .86rem; line-height: 1.4; margin-top: 2px; }
+.sr-t mark { background: color-mix(in srgb, var(--accent) 18%, transparent); color: inherit; border-radius: 3px; }
+.sr-empty { margin: 4px 14px 12px; color: var(--muted); }
+@media (prefers-reduced-transparency: reduce) { .sr-back { -webkit-backdrop-filter: none; backdrop-filter: none; background: color-mix(in srgb, var(--bg) 85%, transparent); } }
+
+/* полоса прокрутки фильтров не заходит за скругление: своя тонкая полоса с отступом сверху и
+   снизу (Safari, Chrome); Firefox своих полос не рисует – тонкая системная */
+.sidebar .filters::-webkit-scrollbar { width: 11px; }
+.sidebar .filters::-webkit-scrollbar-track { background: transparent; margin: 18px 0; }
+.sidebar .filters::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 45%, transparent); background-clip: padding-box;
+  border: 3px solid transparent; border-radius: 999px;
+}
+.sidebar .filters::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--muted) 70%, transparent); }
+@supports not selector(::-webkit-scrollbar) {
+  .sidebar .filters { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--muted) 45%, transparent) transparent; }
+}
 .fgroup { margin: 0 0 14px; padding-top: 10px; border-top: 1px solid var(--border); }
 .fgroup h3 { margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--text); }
 .fgroup label { display: block; padding: 3px 0; cursor: pointer; }
@@ -566,6 +650,19 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
   font: inherit; font-size: .9rem; color: var(--text); background: var(--card);
   border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; cursor: pointer;
 }
+/* Safari рисовал системную кнопку с квадратными углами: своя капсула и стрелка */
+.sort { position: relative; }
+.sort select {
+  -webkit-appearance: none; appearance: none; line-height: 1.35;
+  padding: 6px 32px 6px 14px; border-color: var(--tile-edge);
+}
+.sort::after {
+  content: ""; position: absolute; right: 12px; top: 50%; width: 10px; height: 10px; margin-top: -5px;
+  background: var(--muted); pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.sort select:hover { border-color: var(--border); }
 .sort select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* включённые фильтры над выдачей */
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: -6px 0 14px; }
@@ -772,6 +869,11 @@ body::before {
 .glassbar { view-transition-name: so-bar; }
 .tabs .lens { view-transition-name: so-lens; }
 ::view-transition-group(so-lens) { animation-duration: .5s; animation-timing-function: var(--lg-spring); }
+/* панель при переходе не растворяется: Safari снимал старую с нажатой (уменьшенной) вкладкой,
+   и подписи двух размеров накладывались – вкладка «тряслась» (замечание Дана 03:01) */
+::view-transition-old(so-bar) { animation: none; opacity: 0; }
+::view-transition-new(so-bar) { animation: none; }
+.tabs.going a, .tabs.going a:active { transform: none; transition: none; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }

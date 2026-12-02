@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-01T22:22:44+00:00",
+  "generated_at": "2026-12-02T03:14:55+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
-  "today": "2026-12-01",
+  "today": "2026-12-02",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -143,6 +143,14 @@ window.CONF_DATA = {
       "url": "https://www.dvpw.de/call-papers"
     },
     {
+      "name": "Center for Intercultural Dialogue (conferences)",
+      "url": "https://centerforinterculturaldialogue.org/"
+    },
+    {
+      "name": "ESSE (calls for papers)",
+      "url": "https://essenglish.org/"
+    },
+    {
       "name": "Philosophy of Science Association: calendar RSS",
       "url": "https://www.philsci.org/"
     },
@@ -247,6 +255,14 @@ window.CONF_DATA = {
       "url": "https://www.britishecologicalsociety.org/content-type/events/"
     },
     {
+      "name": "CS Theory Events",
+      "url": "https://cstheory-events.org/"
+    },
+    {
+      "name": "EAAP (events)",
+      "url": "https://eaap.org/"
+    },
+    {
       "name": "EMBO (workshops and symposia)",
       "url": "https://www.embo.org/conferences-training/"
     },
@@ -343,12 +359,12 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 165
+      "n": 154
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 35
+      "n": 34
     },
     {
       "name": "Engineering and technology",
@@ -358,17 +374,17 @@ window.CONF_DATA = {
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 14
+      "n": 13
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 75
+      "n": 73
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 74
+      "n": 66
     }
   ],
   "feeds": [
@@ -398,845 +414,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "0ca518de9a93",
-      "title": "Greek Stata Users Conference",
-      "organizer": "Athens University of Economics and Business (AUEB)",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-01-28",
-      "event_end": "2027-01-29",
-      "submission_deadline": "2026-12-01",
-      "location": "Athens",
-      "format": "In person",
-      "official_url": "https://www.tstat.eu/formazione/gsc_stata_programming/",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "inomics_cfp",
-          "source_name": "INOMICS (calls for papers)",
-          "url": "https://inomics.com/conference/greek-stata-users-conference-1555733",
-          "published_date": null
-        }
-      ],
-      "country": "Greece",
-      "region": "Europe",
-      "fee_min": 34.0,
-      "fee_max": 350.0,
-      "fee_currency": "EUR",
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract",
-        "poster",
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Invited Speaker session",
-        "user and StataCorp presentations",
-        "New user COMMANDS / ROUTINES",
-        "User written routines",
-        "Tips and Tricks",
-        "Stata’s connectivity to external applications",
-        "Reporting tools",
-        "Data visualization",
-        "APPLIED STUDIES",
-        "poster session",
-        "PROGRAM SESSION I: WORKING WITH MULTIPLE DATASETS AND DATA MANAGEMENT IN A DO-FILE",
-        "PROGRAM SESSION II: STATA CONSTRUCTS FOR WORKFLOW PROGRAMMING",
-        "PROGRAM SESSION III: AUTOMATION, DO-FILE PROGRAMMING IN PRACTICE",
-        "PROGRAM SESSION IV: ELEVATING YOUR STATA PROGRAMMING CAPABILITIES WITH AI TOOLS",
-        "PROGRAM SESSION V: INTEGRATING STATA AND PYTHON"
-      ],
-      "keywords": [
-        "stata",
-        "econometrics",
-        "data analysis",
-        "programming",
-        "automation",
-        "macros",
-        "loops",
-        "python",
-        "visualization",
-        "causal inference",
-        "mediation analysis",
-        "do-files",
-        "reproducibility",
-        "statistical software",
-        "applied research"
-      ],
-      "text": "Из ленты анонсов: Conference, Call for Papers for a Conference × Greek Stata Users Conference TStat Training Attendance On-Site Type Conferences, conference cfp Posted on 06 November 2026 Conference Start Date 28 January 2027 End Date 29 January 2027 Deadline for paper submissions 01 December 2026 Show Contact Information Email Y29uZmVyZW5jZUB0c3RhdC5pdA== We are delighted to announce that the first Greek Stata Users Conference will be held on the 28th and 29th of January 2027 at the Athens University of Economics and Business (AUEB). The meeting will open with an “Invited Speaker” session held by Demetris Christodoulou (University of Sydney) and will be followed by a series of user and StataCorp presentations, offering participants a unique forum for interdisciplinary exchange through both the presentation of new community user written commands and applied work developed in Stata. The conference provides researchers working in Stata with an opportunity to: EXCHANGE both new community written routines and Tips and Tricks developed for Stata ; DISCOVER new applications highlighting Stata 19 ’s potential capabilities for applied research; MEET Stata users working in different disciplinary areas; INTERACT directly with statisticians from StataCorp . This year’s meeting will be attended by Jeff Pitblado , Executive Director, Statistical Software, StataCorp and Kristin MacDonald , Executive Director of Statistical Services, StataCorp . Jeff Pitblado will be taking us “From data to tables using Stata “ Abstract: This presentation is about building tables in Stata , featuring updates made to the collect suite of commands since the release of Stata 19 . The basic collect workflow is build, style, publish. Commands btable , etable , table , and tabulate provide a simple syntax for building most tables of interest. More sophisticated situations call for the collect: prefix and arranging the collected results into a table via collect layout . New command collect fromframe provides a direct method for getting numeric and string values from a dataset into a collection. Command collect style row split has a new option titles() which allows you to stack dimension titles and factor-variable titles above their levels. New style dimension header_cell_contents , for use in command collect style cell , provides better targeting of dimension titles, factor-variable titles, and their levels in row headers and column headers. Finally, publish your table to a supported document type: MS Word, MS, Excel, PDF, LaTeX, SMCL, plain text, or Markdown Kristin MacDonald will be throwing light on Stata 19’s causal mediation analysis command mediate : Abstract : Causal inference aims to identify and quantify a causal effect. With traditional causal inference methods, we can estimate the overall effect of a treatment on an outcome. When we want to better understand a causal effect, we can use causal mediation analysis to decompose the effect into a direct effect of the treatment on the outcome and an indirect effect through another variable, the mediator. Causal mediation analysis can be performed in many situations—the outcome and mediator variables may be continuous, binary, or count, and the treatment variable may be binary, multivalued, or continuous. This talk introduces the framework for causal mediation analysis and demonstrate how to perform this analysis with the mediate command. Examples will include various combinations of outcome, mediator, and treatment types. SUBMISSIONS: For this first edition of the Greek Stata Users Conference , the Scientific Committee is particularly looking for: New user COMMANDS / ROUTINES focusing on: New estimation methods; User written routines both short and long, developed simply to make life easier in Stata for our “ Tips and Tricks ” session; Stata’s connectivity to external applications, such as Python, R or Java; Reporting tools for the creation of dynamic dashboards or automatic internet publishing; Data visualization; APPLIED STUDIES exploiting the latest methodologies introduced in Stata 19 are also welcome. POSTERS: the conference will feature a dedicated poster session aimed at Ph.D. students and early – career researchers. This session provides an opportunity to present ongoing work, preliminary results, or innovative applications of Stata in a more informal and interactive setting. Participants will have the chance to engage directly with conference attendees, receive feedback, and foster new collaborations. We especially encourage submissions that showcase novel methodologies, creative uses of data, or work in progress. Ph.D Students/Researchers new to the concept of conference poster creation may find the NYU and Yale Universities guides particulary useful. Stata related (licences, training, and Stata Press texts) will be awarded at the end of the conference to the three best posters. Abstracts and Posters are welcome in both Greek and English. DAY TWO OPTIONAL WORKSHOP The second day of the conference will be dedicated to the following training course: Automating Your Research in Stata: “A Little Bit of Programming Goes An Awfully Long Way!” led by Giovanni Cerulli – National Research Council of Italy – IRCrES . SUBMISSION OF ABSTRACTS Stata users interested in participating in the conference are required to submit their proposals via email to the Scientific Committee at conference@tstat.it by the 1st December 2026 . The accompanying e-mail should include the following information: the name of the author(s), affiliation, together with a current telephone contact, should we need to contact you. Abstracts and presentations are welcome in both Greek and English. Please note that presentations are “normally” 20 minutes long, followed by 10 minutes of discussion. Longer presentations are also welcome, in such cases however, we ask that authors indicate the additional time required. Presentations for the Tips and Tricks session on the other hand can range from 5 to 25 min",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "f5d0c1ec686a",
-      "title": "2nd Southwestern Graduate Aesthetics Conference",
-      "organizer": "Department of Philosophy, University of Arizona",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-30",
-      "submission_deadline": "2026-12-01",
-      "location": "Tucson",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/152585",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [],
-      "sections": [
-        "Aesthetics",
-        "Philosophy of art"
-      ],
-      "keywords": [
-        "aesthetics",
-        "philosophy of art",
-        "southwest",
-        "underrepresented groups",
-        "art theory",
-        "critical theory",
-        "visual culture",
-        "contemporary art",
-        "phenomenology",
-        "metaphysics",
-        "epistemology",
-        "ethics",
-        "american philosophy",
-        "cultural studies",
-        "political philosophy"
-      ],
-      "text": "CFP: 2nd Southwestern Graduate Aesthetics Conference Submission deadline: December 1, 2026 Conference date(s): January 29, 2027 - January 30, 2027 Conference Venue: Department of Philosophy, University of Arizona Tucson, United States Topic areas Aesthetics Details The graduate students of the Department of Philosophy at The University of Arizona are excited to announce the 2nd Southwestern Graduate Aesthetics Conference (SWGAC II), to be held in person in Tucson, Arizona on January 29th–30th, 2027. SWGAC II aims to promote the study of aesthetics at both the undergraduate and graduate levels and to provide a collaborative platform to showcase upcoming work in aesthetics. We are seeking submissions in aesthetics and the philosophy of art, broadly construed. The organizers especially welcome submissions that explore issues of special concern to the Southwest. Members of traditionally underrepresented groups in philosophy are strongly encouraged to apply. All submissions will be considered for the SWGAC Essay Prize, which includes a modest monetary award. Each session will include 20 minutes for presentation, 10 minutes for commentary, (optional) 5 minutes for the speaker’s response, and 25 minutes for audience questions. There is no registration fee. We are excited to announce Elizabeth Scarbrough (Florida International University) and Erich Hatala Matthes (Wellesley College) as our keynote speakers. Submission Guidelines: Address submissions to [email protected] . Please provide your preferred name and current student affiliation in the body of the email. Please attach a ≤1,000-word (footnotes included, references excluded) extended abstract prepared for anonymous review. Co-authored papers are ineligible for submission. Important Dates: Deadline for submissions: December 1st, 2026 Notification of acceptance: December 13th, 2026 Papers (≤3,500 words) due to commentators: January 4th, 2027 Conference dates: January 29th-30th, 2027 For all correspondence, including inclusivity or accessibility concerns, please contact the organizers at [email protected] . Supporting material SWGAC II. Call for Abstracts Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Lenin Vazquez-Toledo Enter your message below. Your message has been sent. Close Report \"2nd Southwestern Graduate Aesthetics Conference\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "2c3dac24b30a",
-      "title": "Bioethics and the Border 2027: Contested Spaces",
-      "organizer": "University of Texas, Rio Grande Valley",
-      "disciplines": [
-        "Other social sciences",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-02-05",
-      "event_end": "2027-02-06",
-      "submission_deadline": "2026-12-01",
-      "location": "Edinburg",
-      "format": "Hybrid",
-      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=preview",
-      "site_is_form": true,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154437",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Applied Ethics",
-        "Philosophy of Law",
-        "Social and Political Philosophy",
-        "geographical borders",
-        "legal borders",
-        "political borders",
-        "healthcare settings",
-        "research environments",
-        "public health systems",
-        "digital spaces",
-        "communities experiencing social and political marginalization"
-      ],
-      "keywords": [
-        "bioethics",
-        "border studies",
-        "ethics",
-        "marginalization",
-        "healthcare",
-        "public health",
-        "social justice",
-        "political philosophy",
-        "law",
-        "technology",
-        "identity",
-        "values",
-        "medicine",
-        "anthropology"
-      ],
-      "text": "CFP: Bioethics and the Border 2027: Contested Spaces Submission deadline: December 1, 2026 Conference date(s): February 5, 2027 - February 6, 2027 This event is available both online and in-person Conference Venue: University of Texas Rio Grande Valley Edinburg, United States Topic areas Applied Ethics Philosophy of Law Social and Political Philosophy Details Call for Abstracts Bioethics and the Border 2027 The University of Texas, Rio Grande Valley February 5-6, 2027 | Edinburg, Texas (and online) Theme: Contested Spaces The Bioethics MS and Department of Philosophy at the University of Texas, Rio Grande Valley invites submissions for the 2027 Bioethics and the Border Graduate Conference, to be held February 5-6, 2027. This first annual conference explores the ethical challenges and opportunities that emerge in border contexts, broadly construed to include geographic, legal, political, cultural, social, technological, and conceptual spaces. Each year the conference will examine a different aspect of bioethics and the border. The 2027 theme, “Contested Spaces,” invites participants to consider places, practices, identities and institutions where competing values, interests and claims create ethical tensions. These include but are not limited to geographical, legal, and political borders, healthcare settings, research environments, public health systems, digital spaces, and communities experiencing social and political marginalization. We welcome submissions for both in-person and online presentationsfrom graduate students across disciplines such as bioethics, philosophy, medicine, nursing, public health, law, anthropology, sociology, the life sciences and related fields. Submission Guidelines Authors should submit an abstract of 300-500 words describing the work they wish to present at the conference, including original research andworks in progress. Please include: Title of presentation Author(s) names and institutional affiliation(s) Abstract (300-500 words) Preferred presentation format: Short talk of 20 minutes (in person); Short talk of 20 minutes (online); Poster presentation (in person only) The conference is committed to increasing accessibility and welcomes both in-person and online presentation. All talks will take place in Central Time (USA). Submission Information: Via google forms: https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=preview Important Dates: Abstract submission deadline: December 1, 2026 Notification of Acceptance: December18,2026 Conference Dates: February 5-6, 2027 For questions please contact: [email protected] https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=dialog Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Custom tags #bioethics Contacting: Hannah Allen Enter your message below. Your message has been sent. Close Report \"Bioethics and the Border 2027: Contested Spaces\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "950786e3edcd",
-      "title": "Ameliorating Epistemic Injustice in Healthcare",
-      "organizer": "Epistemic Injustice in Healthcare (EPIC) project",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-03-04",
-      "event_end": "2027-03-05",
-      "submission_deadline": "2026-12-01",
-      "location": "Bristol",
-      "format": "In person",
-      "official_url": "https://epistemicinjusticeinhealthcare.org/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154257",
-          "published_date": null
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Metaphysics and Epistemology",
-        "Science, Logic, and Mathematics",
-        "Value Theory",
-        "How to understand and enact epistemic justice in healthcare contexts",
-        "New approaches to ameliorating epistemic injustice across different illnesses and healthcare contexts",
-        "Developments and critical assessments of extant approaches to amelioration",
-        "How to tackle the specific drivers of epistemic injustice in healthcare",
-        "Sanism and pathophobic prejudices",
-        "Hermeneutical lacunae around illness and recovery"
-      ],
-      "keywords": [
-        "epistemic injustice",
-        "healthcare",
-        "illness",
-        "epistemology",
-        "ethics",
-        "medicine",
-        "patient",
-        "discrimination",
-        "racism",
-        "ableism",
-        "sanism",
-        "pathophobia",
-        "hermeneutics",
-        "social justice",
-        "health equity"
-      ],
-      "text": "CFP: Ameliorating Epistemic Injustice in Healthcare EPIC Epistemic Injustice in Healthcare events Submission deadline: December 1, 2026 Conference date(s): March 4, 2027 - March 5, 2027 Conference Venue: Department of Philosophy, University of Bristol Bristol, United Kingdom Topic areas Metaphysics and Epistemology Science, Logic, and Mathematics Value Theory Details CFA Ameliorating epistemic injustice in healthcare: An EPIC conference The Orangery, Royal Fort Gardens University of Bristol, UK 4-5 March 2027 Abstract deadline: 1 December 2026 This conference – hosted by the Epistemic Injustice in Healthcare ( EPIC ) project – will explore and assess approaches to ameliorating epistemic injustice in healthcare. Epistemic injustice in healthcare has become a large and vibrant interdisciplinary area of research over the past decade. Scholars have identified different types of epistemic injustice across a range of medical domains, institutions and healthcare interactions. These injustices have been linked to numerous factors, including but not limited to: racism, sexism, ableism, homophobia, pathophobia, sanism, and neuro-chauvinism. Further factors include the health professional-patient relationship; naturalistic diagnostic and therapeutic paradigms; and the complexity of healthcare institutions, including their own internal hierarchies. These efforts have produced a comprehensive – though still incomplete – picture of the scope and shape of the problem. Comparatively little, however, has been written about how we might address it, or how to promote epistemic justice in healthcare. This conference invites theoretical and empirical work on amelioration of epistemic injustice in healthcare and illness, welcoming submissions from researchers across disciplines, healthcare professionals, and experts by experience. Possible topics include: How to understand and enact epistemic justice in healthcare contexts New approaches to ameliorating epistemic injustice across different illnesses and healthcare contexts Developments and critical assessments of extant approaches to amelioration How to tackle the specific drivers of epistemic injustice in healthcare (e.g. sanism and pathophobic prejudices, hermeneutical lacunae around illness and recovery) Confirmed speakers: Lisa Bortolotti (Philosophy, Birmingham) Amandine Catala (Philosophy, Montreal) Gene Feder (Primary Care, Bristol) Anke Jahn (fmr Bueter) (Philosophy, Aarhus) Aidan McGlynn (Philosophy, Edinburgh) Rachel Power (UK Patients’ Association) Lucy Series (Policy Studies, Bristol) Submission guidelines We are looking for short, focused contributions (15 minutes + 5 minutes Q&A) specifically on ameliorating epistemic injustice in healthcare. No exposition of basic concepts in the epistemic injustice literature is needed. Please expect attendees to know what epistemic injustice is and tailor your abstract submission accordingly. Please submit an abstract of 250-300 words to [email protected] by 1 December 2026 .In your submission email, please attach a PDF with your abstract, name, affiliation, and a short bio – for you and, if applicable, any co-authors. We prefer speakers to present in person, but will consider requests to present online on a case-by-case basis. We particularly welcome submissions from groups traditionally under-represented in academia. If you are a non-academic speaker, and would like to discuss submitting your application in a format different from the one outlined above, please feel free to email Dan (email above) to discuss how this might be done. We will provide refreshments and lunch for all attendees, and all are welcome. Travel bursaries We will offer a small number of bursaries of £100 each toward travel costs for speakers who are unwaged, PhD students, or early career researchers who are not funded. If you are interested in applying for one of these bursaries, please mention this in your submission email. Registration Registration is free. Information about how to register will be circulated in January. Important dates Abstract submission deadline : 1 December 2026 Notification of acceptance : mid-December 2026 Conference dates : 4-5 March 2027 Project EPIC is generously funded by Wellcome. For more information about the EPIC project, please visit our website: https://epistemicinjusticeinhealthcare.org/ Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Dan Degerman Enter your message below. Your message has been sent. Close Report \"Ameliorating Epistemic Injustice in Healthcare\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://epistemicinjusticeinhealthcare.org/): Epistemic injustice in healthcare Epistemic injustice in healthcare Epistemic injustice in healthcare Epistemic injustice in healthcare The Universities of Bristol, Nottingham and Birmingham have been awarded a major £2.6 million Wellcome Discovery Award. Get involved About Us The concept The Project The Project The concept of epistemic injustice (EI) in healthcare identifies epistemically unjust ways of conceiving of illness, treating ill persons, and allocating healthcare. This application to healthcare, initiated by Carel and Kidd, has inaugurated a new research area, with it's own significant and growing literature. However, much work remains Show More The concept of epistemic injustice (EI) in healthcare identifies epistemically unjust ways of conceiving of illness, treating ill persons, and allocating healthcare. This application to healthcare, initiated by Carel and Kidd, has inaugurated a new research area, with it's own significant and growing literature. However, much work remains to be done. There are unde",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "f50b475473f2",
-      "title": "Philosophy of Reading; Reading Philosophy",
-      "organizer": "Boston College Graduate Student Association",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-03-18",
-      "event_end": "2027-03-20",
-      "submission_deadline": "2026-12-01",
-      "location": "Newton",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "title",
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154017",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [],
-      "sections": [
-        "Hermeneutics",
-        "Phenomenologies of reading",
-        "Citational practices",
-        "Canon formalization",
-        "History of philosophy",
-        "Histories of reading philosophy",
-        "Commentary traditions",
-        "Cross-cultural comparisons",
-        "Reception studies",
-        "Boundaries between philosophy, criticism, literature, and theology"
-      ],
-      "keywords": [
-        "reading",
-        "philosophy",
-        "hermeneutics",
-        "phenomenology",
-        "citation",
-        "canon",
-        "history",
-        "literature",
-        "theology",
-        "western philosophy",
-        "critical theory",
-        "analytic philosophy",
-        "continental philosophy",
-        "reception studies",
-        "textual interpretation"
-      ],
-      "text": "CFP: 2027 Boston College Grad Conference: \"Philosophy of Reading; Reading Philosophy\" Submission deadline: December 1, 2026 Conference date(s): March 18, 2027 - March 20, 2027 Conference Venue: Department of Philosophy, Boston College Newton, United States Topic areas History of Western Philosophy Philosophical Traditions Value Theory Details Philosophy of Reading; Reading Philosophy The Boston College Graduate Student Association warmly invites abstract proposal submissions for our 2027 graduate conference, “Philosophy of Reading; Reading Philosophy.” This in-person conference will take place at Boston College’s Chestnut Hill campus March 18 - 20, 2027. All Applicants must be enrolled as graduate students at the time of the conference. Please see below for a description of the conference theme: As early as the Phaedrus, philosophy’s self-examination demanded critical attention to practices of reading and writing. This concern has remained throughout the discipline’s history, as philosophers engage in commentaries upon each other’s work and practices. Questions of readership and literary style have been approached from all angles: by black radicals, critical theorists, existentialists, feminists, phenomenologists, theologians, hermeneuticists, and others. Methods of reading remain debated across analytic and continental circles, as scholars argue the necessity of original language reading (as opposed to translation), principles of charity, close versus surface reading, and esoteric versus exoteric interpretation. And in almost all schools of thought, philosophers are reckoning with the question of whom to read, as long-overdue canon expansion finally takes place. This conference seeks to explore how we read philosophy deliberately, and what a philosophy of reading entails. This is one concern which unites philosophers across schools and traditions, but often goes unaddressed and undertreated in the discourse of the profession. By bringing philosophers from multiple traditions together to discuss reading and its philosophical implications, consequences, and limitations, we seek to not only address “reading” as such but reading as formative of philosophy and its boundaries. We are open to papers on (but not limited to) the following topics: ● Hermeneutics (philosophical, scriptural, critical, historical) ● Phenomenologies of reading ● Citational practices, canon formalization, and the construction of “history of philosophy” ● Histories of reading philosophy: commentary traditions, cross-cultural comparisons, and reception studies ● The boundaries between philosophy, criticism, literature, and theology Please submit 500-750 word abstracts to Stephen Gaunt and Jesse Goodman at [email protected] and [email protected] by December 1st , 2026. All abstracts must be prepared for blind review. One panel will be sponsored by our university chapter of Minorities and Philosophy. If you wish for your paper to receive special consideration for the MAP panel, please additionally cc [email protected] . In the body of the email, please include the following identifying information: ● Name ● Email Address ● Institutional Affiliation &amp; Program ● Paper Title Initial acceptances will be communicated before January 17th , 2027. Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Jesse Goodman Enter your message below. Your message has been sent. Close Report \"2027 Boston College Grad Conference: \"Philosophy of Reading; Reading Philosophy\"\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "504f3f3e7434",
-      "title": "Logic in Metaphysics: Classical and Non-Classical Approaches",
-      "organizer": "Saul Kripke Center, CUNY Graduate Center",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-04-08",
-      "event_end": "2027-04-09",
-      "submission_deadline": "2026-12-01",
-      "location": "New York",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154553",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Metaphilosophy",
-        "Metaphysics",
-        "Logic and Philosophy of Logic",
-        "Realism and antirealism",
-        "Indeterminacy and vagueness",
-        "Impossible worlds and counterpossibles",
-        "Dialetheism",
-        "Future contingents",
-        "Logical atomism",
-        "Verificationism"
-      ],
-      "keywords": [
-        "metaphysics",
-        "logic",
-        "philosophy of logic",
-        "realism",
-        "antirealism",
-        "vagueness",
-        "modal logic",
-        "dialetheism",
-        "classical logic",
-        "non-classical logic",
-        "impossible worlds",
-        "counterpossibles",
-        "logical atomism",
-        "verificationism",
-        "metaphilosophy"
-      ],
-      "text": "CFP: Logic in Metaphysics: Classical and Non-Classical Approaches Submission deadline: December 1, 2026 Conference date(s): April 8, 2027 - April 9, 2027 Conference Venue: Saul Kripke Center, CUNY Graduate Center New York, United States Topic areas Metaphilosophy Metaphysics Logic and Philosophy of Logic Details The Saul Kripke Center invites submissions for Logic in Metaphysics: Classical and Non-Classical Approaches , a two-day conference on the role of logic in contemporary metaphysics. This conference will showcase work that uses, develops, or critically examines both classical and non-classical logical frameworks in addressing metaphysical questions. We welcome papers addressing the general question of what logic can or should contribute to metaphysical inquiry as well as particular cases in which metaphysical theorizing appears to support, require, or resist departures from classical logic. Topics may include, but are not limited to, realism and antirealism, indeterminacy and vagueness, impossible worlds and counterpossibles, dialetheism, future contingents, and non-classical reconstructions of classical metaphysical views (e.g., logical atomism or verificationism). Papers defending classical approaches are welcome. Invited speakers: Cian Dorr (NYU) Kit Fine (NYU) Achille Varzi (Columbia) Jessica Wilson (Toronto) We invite submissions for up to six contributed talks (preference may be given to current graduate students or early-career philosophers). Please submit a non-anonymized abstract of 500–1,000 words , suitable for a 40- to 45-minute presentation, as a PDF to [email protected] . Submission deadline: Dec 1, 2026 Notification: Dec 20, 2026 We have limited funds to defray some of the costs of participants' attendance to the conference. The conference is fully in-person. Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Eno Agolli Enter your message below. Your message has been sent. Close Report \"Logic in Metaphysics: Classical and Non-Classical Approaches\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "6b49704cc45b",
-      "title": "Forces across scales",
-      "organizer": "EMBO",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-04-27",
-      "event_end": "2027-04-30",
-      "submission_deadline": "2026-12-01",
-      "location": "Porto",
-      "format": null,
-      "official_url": "http://events.embo.org/",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_events",
-          "source_name": "EMBO (workshops and symposia)",
-          "url": "https://meetings.embo.org/event/27-forces-scales",
-          "published_date": null
-        }
-      ],
-      "country": "Portugal",
-      "region": "Europe",
-      "fee_min": 335.0,
-      "fee_max": 770.0,
-      "fee_currency": "EUR",
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Molecular motors and cytoskeletal dynamics",
-        "Physical principles underlying biological systems",
-        "Cell shape and movement",
-        "Mechanosensing and signal transduction",
-        "Cell fate and morphogenesis",
-        "Cell tissue mechanics in development and disease",
-        "Quantitative live imaging",
-        "Force measurement",
-        "Genome engineering",
-        "Computational modeling"
-      ],
-      "keywords": [
-        "mechanobiology",
-        "forces",
-        "scales",
-        "cytoskeleton",
-        "mechanotransduction",
-        "cell fate",
-        "tissue morphogenesis",
-        "molecular motors",
-        "live imaging",
-        "computational modeling",
-        "disease",
-        "development",
-        "cell mechanics",
-        "molecular biology",
-        "systems biology"
-      ],
-      "text": "Из ленты анонсов: event_type: EMBO Workshop; date_label: 27–30 April 2027; city: Porto; country: Portugal; deadline_date: 2026-12-01; registration_status: closing soon Your browser does not support or is disabling JavaScript. MENU About Speakers Programme Registration Contact Location EMBO Workshop Forces across scales 27 – 30 April 2027 | Porto, Portugal Childcare grants Travel grants Accessibility grants Sustainable meeting Registration Deadline 1 December 2026 Abstract Submission Deadline 1 December 2026 Chosen Participants Will Be Notified By 21 December 2026 Payment Deadline 15 January 2027 Apply now! Use #EMBOforces Download calendar invitation Download poster ▼ About the Workshop This EMBO Workshop on Forces Across Scales will provide an integrative perspective on mechanobiology, a rapidly advancing field that examines how mechanical forces shape biological systems across molecular, cellular, tissue, and organismal levels. Recent advances in quantitative live imaging, force measurement, genome engineering, and computational modeling have enabled direct investigation of how mechanical forces regulate intracellular organization, cell fate decisions, tissue morphogenesis, and physiological function. Emerging concepts highlight how mechanical feedback operates across scales, linking molecular force generation to tissue-level mechanics and organismal outcomes, and how dysregulation of these processes contributes to disease. To foster cross-scale understanding, this workshop will bring together researchers studying molecular motors and cytoskeletal dynamics, the physical principles underlying biological systems, cell shape and movement, mechanosensing and signal transduction, cell fate and morphogenesis, as well as cell tissue mechanics in development and disease. Image credits: Rose Bulteau, Terret-Verlhac lab, CIRB, Collège de France About EMBO Courses and Workshops EMBO Courses and Workshops are selected for their excellent scientific quality and timelines, provision of good networking activities for all participants and speaker gender diversity (at least 40% of speakers must be from the underrepresented gender). Organisers are encouraged to implement measures to make the meeting environmentally more sustainable. Programme Registration Registration Deadline 1 December 2026 Abstract Submission Deadline 1 December 2026 Chosen Participants Will Be Notified By 21 December 2026 Payment Deadline 15 January 2027 STUDENTS/POSTDOCS EUR 335 ACADEMIC EUR 450 INDUSTRY EUR 770 Online application Apply now! Registration includes: Attendance of the EMBO Workshop and all materials Lunch on the 28th, 29th and 30th of April and coffee breaks Social activities (guided tour on the 29th of April, and conference dinner) Excluding accommodation Payment If selected, participants will be notified via email and sent detailed instructions on how to pay the registration fee. The fees should be paid directly to the organizing institution's bank account by bank transfer. Cancellation policy All cancellation requests must be submitted by 1 March 2027. Requests will be reviewed on a case-by-case basis; however, refunds cannot be guaranteed. Please note that no refunds will be issued for cancellations received after the 1 March 2027. Selection criteria Participants are expected to submit an abstract for poster or oral presentation at the time of registration. Selection will take into account the scientific excellence of the participant, relevance to the theme and objectives of the workshop, and novelty of the work. Priority will be given to unpublished data or recent discoveries. Selection will ensure a balance of gender, career stage and geographical distribution. Portuguese participants will be limited to 22 (~20% of maximum capacity). Abstract guidelines Abstracts should include title, all authors, affiliations, and research summary. The research summary should be limited to 250 words. Poster specifications Poster should be prepared in portrait format: 90 cm width x 120 cm height. Sixteen participants will be selected for a flash talk to be presented at the beginning of the poster sessions. Presenters selected for a flash talk should prepare a 3 minute presentation (1 slide only). Travel grants and registration fee waivers Travel grants and registration fee waivers are available for participants. Selection of awardees is handled directly by the organizers. EMBO travel grants and registration fee waivers are allocated on the basis of the quality of the submitted abstract. Applicants do not need to apply separately for these but should indicate on the registration form if they wish to be considered. Additional travel grants are available for EMBC Associate Member States Chile, India, Singapore and Taiwan. Child care grants EMBO Courses and Workshops offers grants to offset additional childcare costs incurred by participants or speakers when participating at any EMBO Courses and Workshop funded meeting. Eligible costs include fees for a caregiver or child-care facility, travel costs for a caregiver, or travel costs for taking the child to the meeting etc. Please indicate on the registration form whether you would like to be considered for the grant. Please also describe how you intend to use the childcare grant and specify the sum that you will need. Accessibility grants EMBO offers accessibility grants to support participants at EMBO Courses & Workshops with any access needs. These grants cover up to 500 Euros for any additional costs e.g. to adapt the conference environment, or to be accompanied by someone to assist them where necessary. Participants with access needs may apply for a grant via the registration system of the related EMBO event, or by emailing the organizers of the related EMBO event directly. Code of conduct Anti-harassment and non-discrimination policy At EMBO, we believe that harassment and discriminatory behaviour are unacceptable in any setting. Media and communications policy Recording or comm",
-      "event_kind": "Workshop"
-    },
-    {
-      "id": "5155c056fadb",
-      "title": "Spiritual Yearning and the Axiology of Theism and Other Worldviews",
-      "organizer": "Toronto Metropolitan University",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-05-04",
-      "event_end": "2027-05-06",
-      "submission_deadline": "2026-12-01",
-      "location": "Toronto",
-      "format": "In person",
-      "official_url": "https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/153569",
-          "published_date": null
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Philosophy of Religion",
-        "Value Theory",
-        "Axiology of Theism",
-        "Spiritual Yearning",
-        "Virtues and Vices",
-        "Pantheism",
-        "Panentheism",
-        "Polytheism",
-        "Buddhism",
-        "Traditional African Religions",
-        "Non-theistic worldviews",
-        "Non-dominant religious/spiritual worldviews",
-        "Narrative Meaning"
-      ],
-      "keywords": [
-        "theism",
-        "anti-theism",
-        "spiritual yearning",
-        "axiology",
-        "virtue",
-        "vice",
-        "worldviews",
-        "monotheism",
-        "pantheism",
-        "buddhism",
-        "africa",
-        "morality",
-        "meaning",
-        "dignity",
-        "suffering"
-      ],
-      "text": "CFP: Spiritual Yearning and the Axiology of Theism and Other Worldviews Submission deadline: December 1, 2026 Conference date(s): May 4, 2027 - May 6, 2027 Conference Venue: Toronto Metropolitan University Toronto, Canada Topic areas Philosophy of Religion Value Theory, Miscellaneous Details The conference will bring together 15 scholars -- 12 invited, and 3 more chosen through this competitive process -- to present work-in-progress that connects discussions of the axiology of theism and other worldviews with the virtues and vices of spiritual yearning. Papers from the conference will subsequently be published in an anthology or special issue of a journal. Chosen participants will be given $1,000 USD to defray travel and accommodation costs for attending the conference, plus a $2,000 USD honorarium upon submission of their essay for publication. Preference will be given to submissions that focus on non-theistic or non-dominant religious/spiritual worldviews. Abstracts must make clear how the proposed papers will explore connections between the axiology of a particular worldview and the virtues or vices of spiritual yearning. Applicants are encouraged to review the axiology of theism and other worldviews bibliography, and the abstracts by invited presenters, both included in the website below. Abstracts should be 500 words or fewer, and anonymized -- for although the organizers seek to have a balanced program both in terms of topics and presenters, the initial stage of review will be done anonymously. They should be submitted through the link on the website, by the deadline. Decisions will be communicated in January 2027. Questions can be directed to Leigh Vicens [email protected] and Klaas Kraay [email protected] https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/ Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Leigh Vicens Enter your message below. Your message has been sent. Close Report \"Spiritual Yearning and the Axiology of Theism and Other Worldviews\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/): Spiritual Yearning Spiritual Yearning and the Axiology of Theism and Other Worldviews Project Overview: Philosophers of religion have long examined arguments about whether God exists. Recently, however, they have begun to consider a different question: what difference would (or does) God’s existence make? Pro-theism is the view that we are better off if God exists; anti-theism is the view that we are worse off if God exists. These rival views have been defended in various ways. For example, pro-theists have argued that God would anchor morality, bring about ultimate justice, and ensure that no evil or suffering is ultimately pointless. Meanwhile, anti-theists have argued that God’s existence would compromise our freedom and privacy, and make our lives less dignified and meaningful. This topic has come to be called the axiology of theism because it concerns the value (or disvalue) that God’s existence would bring to the world and our lives. This project will broaden and deepen this discussion by stimulating new research in three specific areas: (1) There are underexplored connections between the axiology of theism and spiritual yearning. Pro-theism can be understood as an expression of spiritual yearning, but in what ways? Could anti-theism also express a form of yearning (e.g. for meaning or dignity) that could rightly be called ‘spiritual’? If so, why – and if not, why not? (2) So far, there has been little discussion of how virtues and vices relate to the axiology of theism. But there is much fruitful work to be done here. For example: under what conditions can pro-theism and anti-theism (or the spiritual yearning they express) be morally or intellectually virtuous – or vicious – and why? (3) There have been notable early efforts to diversify work in this area by expanding the scope of axiological analysis to views other than traditional monotheism, including pantheism, panentheism, polytheism, Buddhism, and traditional African religions. But there is more to be done, particularly to connect these (and other) worldviews to accounts of spiritual yearning, and to explore how such yearning might manifest virtue or vice. Documents (PDF file) Axiology of Theism and Other Worldviews Bibliography (opens in new window) (PDF file) Axiology of Theism and Other Worldviews Bibliography - with Abstracts (opens in new window) (PDF file) Team Members' Abstracts (opens in new window) Project Leaders: Leigh Vicens (external link) , Augustana University Klaas J. Kraay , Toronto Metropolitan University Team Members: Charity Anderson (external link) (Baylor University) Brian Ballard (external link) (Loyola Marymount University) Brian Burkhart (external link) (University of Oklahoma) Scott Davison (external link) (Morehead State University, Emeritus) Peter Furlong (external link) (Valencia College) Liz Jackson (external link) (St. Louis University) Guy Kahane (external link) (Oxford University) Kirk Lougheed (external link) (University of Pretoria) Daniel Rubio (external link) (Toronto Metropolitan University) Sameer Yadav (external link) (Baylor University) Research Assistant: Sebastian Quiquinta Call for Abstracts Submission Deadline: December 1, 2026 Conference Dates: May 4-6, 2027 Conference Venue: Toronto Metropolitan University (in person) The conference will bring together 15 scholars -- 12 invited, and 3 more chosen through this competitive process -- to present work-in-progress that connects discussions of the axiology of theism and other worldviews with the virtues and vices of spiritual ",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "9e3089b72e6d",
-      "title": "Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy",
-      "organizer": "Federation for Existential Therapy in Europe (FETE) and the Faculty of Philosophy, University of Bucharest",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-05-28",
-      "event_end": "2027-05-29",
-      "submission_deadline": "2026-12-01",
-      "location": "Bucharest",
-      "format": "In person",
-      "official_url": "https://www.existentialfreedom.eu/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154773",
-          "published_date": null
-        }
-      ],
-      "country": "Romania",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "oral presentations",
-        "workshops",
-        "panels",
-        "roundtables",
-        "posters"
-      ],
-      "keywords": [
-        "existential philosophy",
-        "phenomenology",
-        "ethics",
-        "freedom",
-        "choice",
-        "responsibility",
-        "embodiment",
-        "identity",
-        "constraint",
-        "therapeutic encounter",
-        "cognitive science",
-        "psychiatry",
-        "clinical practice",
-        "continental philosophy",
-        "philosophy of mind"
-      ],
-      "text": "CFP: Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy Submission deadline: December 1, 2026 Conference date(s): May 28, 2027 - May 29, 2027 Conference Venue: Faculty of Philosophy, University of Bucharest Bucharest, Romania Topic areas Philosophy of Mind Continental Philosophy Philosophy of Cognitive Science Details CALL FOR CONTRIBUTIONS Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy 7th European Conference for Existential Therapy 28–29 May 2027, Bucharest, Romania The Federation for Existential Therapy in Europe (FETE) and the Faculty of Philosophy, University of Bucharest invite proposals for oral presentations, workshops, panels and roundtables, and posters. We welcome philosophical, theoretical, clinical, empirical, and practice-based contributions exploring freedom, choice, responsibility, embodiment, identity, constraint, and the therapeutic encounter. Submissions engaging existential philosophy, phenomenology, ethics, philosophy of psychology, and philosophy of psychiatry are particularly relevant to the conference’s interdisciplinary scope. Abstract submission deadline: 1 December 2026 Notification of acceptance: 1 January 2027 Submission information and conference updates: https://www.existentialfreedom.eu/ Enquiries: [email protected] https://www.existentialfreedom.eu/ Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Daniela Nica Enter your message below. Your message has been sent. Close Report \"Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "7a9360bc4446",
-      "title": "Queer Forms",
-      "organizer": "ASCA",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-05-31",
-      "event_end": "2027-06-02",
-      "submission_deadline": "2026-12-01",
-      "location": "Amsterdam",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/155245",
-          "published_date": null
-        }
-      ],
-      "country": "Netherlands",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": false,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract",
-        "poster",
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "new formalisms in literary studies",
-        "film studies",
-        "media studies",
-        "art history",
-        "old formalisms",
-        "structuralisms",
-        "queer theory",
-        "queer formalism",
-        "aesthetics",
-        "negativity",
-        "desire",
-        "form",
-        "rigidity",
-        "kinship",
-        "geometry",
-        "Black studies",
-        "critique of form",
-        "ontology",
-        "design",
-        "nonbeing",
-        "trans studies",
-        "(trans)formalism",
-        "(re)presentation",
-        "(de)transition, attachments, gender-as-form, artistry”,"
-      ],
-      "keywords": [
-        "queer theory",
-        "formalism",
-        "structuralism",
-        "queer formalism",
-        "value form",
-        "abstraction",
-        "kinship",
-        "infrastructure",
-        "political form",
-        "urban form",
-        "architecture",
-        "ecology",
-        "assemblages",
-        "literature",
-        "film"
-      ],
-      "text": "CFP: Queer Forms ASCA Workshop Submission deadline: December 1, 2026 Conference date(s): May 31, 2027 - June 2, 2027 Conference Venue: ASCA, University of Amsterdam Amsterdam, Netherlands Details Queer Forms The 2027 ASCA Workshop Keynotes: Eugenie Brinkema, Lee Edelman, Robyn Wiegman Dates: Monday, May 31—Wednesday, June 2 Location: University of Amsterdam, The Netherlands (in-person only) Organisation: Samuel-Ludmilla Feline-Constatin, Imogen Grigorovich, Jakob Henselmans, Jacinta van de Ven ( Queer Formalism ) & Lars Klute We live in a time of formal failure. Fossil-capitalism, genocidal violence, and anti-trans mobilisation supply our decade with the steady hum of what Lauren Berlant called crisis ordinariness: the fraying reproduction of life-worlds at different scales, from the planetary, political, and academic, to the intimate scales of subjectivity. The rise of populism marks the failure of democratic form all over the world. Legal formations such as the United Nations and the International Court of Justice fail to prevent famine and genocide. The university form is constantly in crisis, and hitherto robust knowledge formations (in the natural sciences and philosophy alike) have never received more scepticism and attack. All the while, the modern paradigms of the theoretical humanities, with their insistence on fluidity (gender studies), ambivalence (queer theory), destruction (trans studies), negation (Black studies), and amorphousness (ecocriticism), have fallen short in delivering the tools proper to the invention of new formations to help us hold and think things differently. These disciplines, in their approach to all form/ation as normative and straight, have not taken form seriously as a lens of social and cultural analysis. Yet the past decade has also offered glimpses of an academic (re)turn to the question of form, in work by a burgeoning movement of scholars across the humanities. In queer theory, this turn is marked by Berlant’s work on infrastructure and Lee Edelman’s ‘structural’ concept of queerness, as well as by Ramzi Fawaz’s attention to aesthetic form in Queer Forms , and the focus on kinship forms in the scholarship of Teagan Bradway. In literary studies, authors such as Caroline Levine argue for the political necessity of formalist method, as the key to a more activist study of the social and the textual. In film and media studies, formalism is undergoing major revisions by scholars like Rizvana Bradley and Eugenie Brinkema, who both insist on the theoretical importance of a critique of form. In art history, scholars such as David Getsy and William J. Simmons push for ‘queer formalism’ as a new artistic category. In Marxist criticism, value-form theory, and its relation to queer and feminist critique, is on the rise, and Anna Kornbluh has mounted a defence of abstraction and mediation (read: form) to argue for theoretical frameworks that support actual political organisation. In work as different as Kornbluh’s and Brinkema’s, a defence of form and formalism equals a claim for the endurance of theory and critical thinking as such. Queer Forms , the 2027 ASCA workshop, aims to offer a central forum to these divergent debates about form and formalism in the humanities today. Our workshop stages two concomitant lines of inquiry. We ask, on the one hand: How to conceptualise form alternatively–more capaciously, speculatively, queerly–against an over-eager negative conceptualisation of form as solely restrictive, violent, obstructive? What social, political, and disciplinary affordances does a rethinking of form offer in our moment of historical crisis and direly needed intellectual and political reinvention? On the other hand: How to read, and read better, alternative forms of life, world-building, (infra)structure, and community, that are already employed and at work–tactically, subterraneously, poetically? What, if anything, can a formalist methodological practice contribute to the task of critically engaging the forms that life just takes and needs? Heeding Kornbluh’s warning against the retreat into the “beautific fantasy of formless life,” we invite academics, writers, and artists alike to present critical and artistic reflection on the social, political, aesthetic, and theoretical work of form. Topics of engagement could include: new formalisms in literary studies, film studies, media studies, and art history, old formalisms, structuralisms, and their contemporary purchase: Russian formalism, New Criticism, method wars, etc., queer theory and ‘queer formalism’: sex, aesthetics, negativity; desire, form, rigidity; kinship, geometry, Black studies and the critique of form: ontology, design, nonbeing, negation, fugitivity, pessimism, trans studies and (trans)formalism: (re)presentation, (de)transition, attachments, gender-as-form, artistry Marxism and form: social poetics, value form, capitalist form, the dialectic, abstraction, and activist formalisms, disciplinary formation, field formation, knowledge formation, critical rhetoric, institutional grammar, urban form and city planning, architecture, maps, grids, everyday life forms, landscape, ecological forms, assemblages, nature. … And forms? From an infinite list: line, fold, seam, cut, edge, suture, dehiscence, sequence, series, set, list, knot, rhythm, rhyme, repetition, diagram, scheme, graph, catalogue, column, threshold, void, gap, hole, rim, ring, mark, trace, curve, convexity, concavity, inversion, reversion, assemblage, montage, ABCs—etc.! Submission guidelines The ASCA workshop is open to everybody, and we encourage submissions from graduate students, early-career academics, and artists. Please include a 100-word bio with every submission, and for every contributor. Academic papers : Please submit a 300-to-400-word abstract with 3-5 provisional bibliography entries. Academic papers can be up to 20 minutes in length. Pre-constituted panels and roundtables : For panels, please submit a panel title and",
-      "event_kind": "Workshop"
-    },
-    {
-      "id": "a199d2e25ef3",
-      "title": "52nd Meeting of the European Brain and Behaviour Society (EBBS)",
-      "organizer": "Other",
-      "disciplines": [
-        "Other medical sciences"
-      ],
-      "event_start": "2027-06-29",
-      "event_end": "2027-07-02",
-      "submission_deadline": "2026-12-01",
-      "location": "Dublin",
-      "format": "In person",
-      "official_url": "https://ebbs2027.azuleon.org/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "fens_calendar",
-          "source_name": "FENS (neuroscience meetings calendar)",
-          "url": "https://www.fens.org/news-activities/fens-and-societies-calendar/meeting-event/52nd-meeting-of-the-european-brain-and-behaviour-society-ebbs",
-          "published_date": null
-        }
-      ],
-      "country": "Ireland",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Symposium Proposals"
-      ],
-      "keywords": [
-        "brain",
-        "behavior",
-        "health",
-        "disease",
-        "neuroscience",
-        "symposia",
-        "diversity",
-        "psychiatry",
-        "cognition",
-        "neural",
-        "computational",
-        "molecular",
-        "clinical",
-        "genetics",
-        "political science"
-      ],
-      "text": "52nd Meeting of the European Brain and Behaviour Society (EBBS) County Dublin, Ireland Organiser: Other Website Attendance type(s): In Person Event Dates: 29 Jun—2 Jul 2027 29/06/2027 30/06/2027 01/07/2027 02/07/2027 We are assembling scientists interested in bridging brain and behavior, in health and disease, and using the most innovative theoretical and technical approaches in the neuroscience field. We have a wonderful line up of Plenary speakers and invite you to enrich the programme with excellent Parallel Symposia. EBBS will provide travel awards to attend the meeting on a competitive basis, and there will be an exciting social programme. Please visit this website and check back regularly for updates on this exciting meeting. Contact Details Name: Trinity College Dublin Email: EBBS.2027@azuleon.org URL: https://ebbs-science.org/ Location Trinity College Dublin, Dublin, Ireland FENS News Alert Subscribe to our monthly News Alert, with information about our latest calls and activities. Leave this field empty if you're human: Текст сайта конференции (https://ebbs2027.azuleon.org/): EBBS 2027 Proposals Programme Awards myEBBS2027 Proposals Programme Awards myEBBS2027 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland Submit your proposal »» Symposium Proposals The European Brain and Behaviour Society (EBBS) invites symposium proposals for the 52nd EBBS Meeting that will take place in Dublin, 29 June - 2 July 2027. Proposals can be submitted from 1 September . Symposia Guidelines The EBBS Programme Committee welcomes excellent symposia that advance our knowledge of the brain and behaviour, in health and disease, using all research approaches. Excellent proposals covering either a hot topic in the field or a novel topic not represented in previous EBBS meetings will be favoured. A symposium may be proposed by any established researcher who did not have a symposium proposal accepted at the EBBS 2025 meeting. Members of the Programme Committee can neither propose a symposium nor be speakers in a symposium. Proposers of successful symposia would be expected to be or become full members of the EBBS * . Each symposium will require one (or two) chairperson(s) and four speakers (the chair may be one of the speakers). Preference will be given to proposals that represent diversity (across age, gender, and origin). Symposia will be two hours long, allowing four talks of approximately 20-25 minutes each, plus time for questions. The selection of symposia will take place in December, handled by members of the EBBS Board and Committee, with results announced to the proposers at the beginning of January 2027. Please note that EBBS cannot cover any travel or registration costs for chairs or speakers of a symposium. Please complete the EBBS symposium proposal form by following this link by 1 December 2026 . For any questions, please contact the EBBS Secretary at secretary@ebbs-science.org . * Being a member of EBBS comes with many advantages, including full FENS membership, at a low fee of 60 EUR per year. Apply for membership at: https://ebbs-science.org/become-a-member Plenary Speakers Ray Dolan UCL / Max Planck Centre for Computational Psychiatry, UK Catherine Dulac Harvard / HHMI Cambridge, MA, USA Liisa Galea CAMH Toronto, Canada Nadine Gogolla Max Planck Institute of Psychiatry Munich, Germany Johannes Gräff EPFL Lausanne, Switzerland Christian Keysers Netherlands Institute for Neuroscience Amsterdam, Netherlands Local Organising Committee Tomás Ryan Trinity College Dublin Áine Kelly Trinity College Dublin Emma Cahill University of Bristol Paul Kenny Mount Sinai School of Medicine, New York Shane O’Mara Trinity College Dublin David Finn University of Galway Dorothy Tse Edge Hill University Thomas McWilliams University of Helsinki Róisín McMackin Trinity College Dublin Save the date to your calendar! Google Calendar Outlook Calendar Apple Calendar With the support of Need more INFORMATION? CONTACT our web support service ©2026 • Powered by Azuleon Meeting Management Systems Privacy Policy",
-      "event_kind": null
-    },
     {
       "id": "1f679cf9435a",
       "title": "Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027",
@@ -15390,6 +14567,845 @@ window.CONF_DATA = {
       ],
       "text": "CFP: Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present Submission deadline: November 30, 2026 Conference date(s): October 7, 2027 - October 9, 2027 Conference Venue: McGill University Montréal, Canada Details Extending New Narratives in the History of Philosophy (ENN) has been working to reconceive the history of philosophy with the idea that doing so can help to change the standards of practice in philosophy, making the discipline more inclusive and diverse. We have not been alone in this work. Our concluding conference, taking place 7–9 October 2027 in Montréal, Québec, Canada, aims to bring together scholars working across traditions, periods, and areas of philosophy to share the fruits of various efforts to transform the history of philosophy and to imagine together philosophy’s future. We invite participants to consider questions such as: How might we tell the stories of philosophy’s past in the future? How can these stories affect how we do philosophy now and in the future? Amid ongoing shifts in the discipline, the academic environment, and our broader cultural and political landscapes, are these still the right questions to be asking? Efforts to retrieve the work of neglected and marginalized philosophers and philosophical traditions of the past, and to sustain their presence in the discipline, have intensified in recent years. This conference seeks to bring into conversation scholars working on Africana and Black philosophy, women philosophers in European traditions, Indigenous philosophy, Latin American philosophy, and non-canonical figures and traditions more broadly, as well as scholars examining the historiographical and methodological assumptions that have shaped the philosophical canon. The conference will feature a number of panels that have already been accepted, including: ● Afrocentricité et traduction interculturelle en philosophie ● Approaching women philosophers in antiquity: methodological contributions ● Method and narrative in Africana philosophy ● Reflections on the history of the history of women’s moral and political thought ● Unveiling women philosophers in Indian philosophy: methodological exploration and the question of philosophical boundaries ● Writing philosophy beyond the canon: 19th-century Latin American women in the press We now invite faculty members and early-career researchers, including post-docs and graduate students, working on these and related issues to submit abstracts for individual papers. We particularly welcome contributions that recover neglected figures, texts, traditions, or philosophical practices; reconsider established narratives in the history of philosophy; or address the methodological questions raised by efforts to expand and transform the philosophical canon. Submissions may engage with any area of philosophy and are encouraged to connect with one or more of the four broad themes of the ENN project: ● Ethics, Social and Political Philosophy ● Metaphysics and Epistemology ● Philosophy of Mind and Philosophy of Education ● Methodology Submission Guidelines Please submit an abstract of 500–750 words, prepared for anonymous review, together with a separate document containing your name, institutional affiliation, career stage, paper title, and contact information. Papers should be suitable for a presentation of approximately 20–25 minutes, followed by discussion. The conference will be bilingual (English and French), and submissions and presentations are welcome in either language. Please send submissions to [email protected] by November 30, 2026. Notifications of acceptance will be sent by February 28, 2027. The conference will combine plenary sessions, including the panels listed above, and parallel sessions featuring papers selected through this call. We are also planning an exhibit of rare books from McGill’s collection. Time will also be set aside for informal conversations and mentoring opportunities for graduate students and early-career researchers. We expect to accept up to 16 papers. Speakers will not receive honoraria; some funding might be available to help defray some travel expenses. We especially encourage submissions from early-career researchers, members of historically underrepresented groups in philosophy, and scholars whose work crosses established geographical, chronological, or disciplinary boundaries. https://www.newnarrativesinphilosophy.net/conferences.html Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Aline Medeiros Ramos Enter your message below. Your message has been sent. Close Report \"Extending New Narratives in the History of Philosophy: Philosophy's Future, Past and Present\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.newnarrativesinphilosophy.net/conferences.html): EXTENDING NEW NARRATIVES Home About Project Description Team Postdoctoral Fellows > 2026-27 Post-Doc Ad Governance New Narratives PDG (2015-19) Building Resources ENN Collaborator Publications Digital > Project Vox Project Vox pre-college lesson plans Bibliography of Works by Early Modern Women Philosophers Digital Collections Multimedia > Podcast Youtube Channel Print Journal for New Narratives in the History of Philosophy (JNNHP) Developing Research Conferences Seminars Workshops Works-in-Progress Seminars Reading Groups ENN Blog Other Events News Announcements Media Mentions Publications Related projects Columbia Center for New Narratives in Philosophy In Parenthesis Project Querelle Archeology of the Female Intellectual Identity (AFII) Brazilian Network of Women in Philosophy Center for the History of Women Philosophers and Scientists His",
       "event_kind": "Conference"
+    },
+    {
+      "id": "0ca518de9a93",
+      "title": "Greek Stata Users Conference",
+      "organizer": "Athens University of Economics and Business (AUEB)",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-01-28",
+      "event_end": "2027-01-29",
+      "submission_deadline": "2026-12-01",
+      "location": "Athens",
+      "format": "In person",
+      "official_url": "https://www.tstat.eu/formazione/gsc_stata_programming/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "inomics_cfp",
+          "source_name": "INOMICS (calls for papers)",
+          "url": "https://inomics.com/conference/greek-stata-users-conference-1555733",
+          "published_date": null
+        }
+      ],
+      "country": "Greece",
+      "region": "Europe",
+      "fee_min": 34.0,
+      "fee_max": 350.0,
+      "fee_currency": "EUR",
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract",
+        "poster",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Invited Speaker session",
+        "user and StataCorp presentations",
+        "New user COMMANDS / ROUTINES",
+        "User written routines",
+        "Tips and Tricks",
+        "Stata’s connectivity to external applications",
+        "Reporting tools",
+        "Data visualization",
+        "APPLIED STUDIES",
+        "poster session",
+        "PROGRAM SESSION I: WORKING WITH MULTIPLE DATASETS AND DATA MANAGEMENT IN A DO-FILE",
+        "PROGRAM SESSION II: STATA CONSTRUCTS FOR WORKFLOW PROGRAMMING",
+        "PROGRAM SESSION III: AUTOMATION, DO-FILE PROGRAMMING IN PRACTICE",
+        "PROGRAM SESSION IV: ELEVATING YOUR STATA PROGRAMMING CAPABILITIES WITH AI TOOLS",
+        "PROGRAM SESSION V: INTEGRATING STATA AND PYTHON"
+      ],
+      "keywords": [
+        "stata",
+        "econometrics",
+        "data analysis",
+        "programming",
+        "automation",
+        "macros",
+        "loops",
+        "python",
+        "visualization",
+        "causal inference",
+        "mediation analysis",
+        "do-files",
+        "reproducibility",
+        "statistical software",
+        "applied research"
+      ],
+      "text": "Из ленты анонсов: Conference, Call for Papers for a Conference × Greek Stata Users Conference TStat Training Attendance On-Site Type Conferences, conference cfp Posted on 06 November 2026 Conference Start Date 28 January 2027 End Date 29 January 2027 Deadline for paper submissions 01 December 2026 Show Contact Information Email Y29uZmVyZW5jZUB0c3RhdC5pdA== We are delighted to announce that the first Greek Stata Users Conference will be held on the 28th and 29th of January 2027 at the Athens University of Economics and Business (AUEB). The meeting will open with an “Invited Speaker” session held by Demetris Christodoulou (University of Sydney) and will be followed by a series of user and StataCorp presentations, offering participants a unique forum for interdisciplinary exchange through both the presentation of new community user written commands and applied work developed in Stata. The conference provides researchers working in Stata with an opportunity to: EXCHANGE both new community written routines and Tips and Tricks developed for Stata ; DISCOVER new applications highlighting Stata 19 ’s potential capabilities for applied research; MEET Stata users working in different disciplinary areas; INTERACT directly with statisticians from StataCorp . This year’s meeting will be attended by Jeff Pitblado , Executive Director, Statistical Software, StataCorp and Kristin MacDonald , Executive Director of Statistical Services, StataCorp . Jeff Pitblado will be taking us “From data to tables using Stata “ Abstract: This presentation is about building tables in Stata , featuring updates made to the collect suite of commands since the release of Stata 19 . The basic collect workflow is build, style, publish. Commands btable , etable , table , and tabulate provide a simple syntax for building most tables of interest. More sophisticated situations call for the collect: prefix and arranging the collected results into a table via collect layout . New command collect fromframe provides a direct method for getting numeric and string values from a dataset into a collection. Command collect style row split has a new option titles() which allows you to stack dimension titles and factor-variable titles above their levels. New style dimension header_cell_contents , for use in command collect style cell , provides better targeting of dimension titles, factor-variable titles, and their levels in row headers and column headers. Finally, publish your table to a supported document type: MS Word, MS, Excel, PDF, LaTeX, SMCL, plain text, or Markdown Kristin MacDonald will be throwing light on Stata 19’s causal mediation analysis command mediate : Abstract : Causal inference aims to identify and quantify a causal effect. With traditional causal inference methods, we can estimate the overall effect of a treatment on an outcome. When we want to better understand a causal effect, we can use causal mediation analysis to decompose the effect into a direct effect of the treatment on the outcome and an indirect effect through another variable, the mediator. Causal mediation analysis can be performed in many situations—the outcome and mediator variables may be continuous, binary, or count, and the treatment variable may be binary, multivalued, or continuous. This talk introduces the framework for causal mediation analysis and demonstrate how to perform this analysis with the mediate command. Examples will include various combinations of outcome, mediator, and treatment types. SUBMISSIONS: For this first edition of the Greek Stata Users Conference , the Scientific Committee is particularly looking for: New user COMMANDS / ROUTINES focusing on: New estimation methods; User written routines both short and long, developed simply to make life easier in Stata for our “ Tips and Tricks ” session; Stata’s connectivity to external applications, such as Python, R or Java; Reporting tools for the creation of dynamic dashboards or automatic internet publishing; Data visualization; APPLIED STUDIES exploiting the latest methodologies introduced in Stata 19 are also welcome. POSTERS: the conference will feature a dedicated poster session aimed at Ph.D. students and early – career researchers. This session provides an opportunity to present ongoing work, preliminary results, or innovative applications of Stata in a more informal and interactive setting. Participants will have the chance to engage directly with conference attendees, receive feedback, and foster new collaborations. We especially encourage submissions that showcase novel methodologies, creative uses of data, or work in progress. Ph.D Students/Researchers new to the concept of conference poster creation may find the NYU and Yale Universities guides particulary useful. Stata related (licences, training, and Stata Press texts) will be awarded at the end of the conference to the three best posters. Abstracts and Posters are welcome in both Greek and English. DAY TWO OPTIONAL WORKSHOP The second day of the conference will be dedicated to the following training course: Automating Your Research in Stata: “A Little Bit of Programming Goes An Awfully Long Way!” led by Giovanni Cerulli – National Research Council of Italy – IRCrES . SUBMISSION OF ABSTRACTS Stata users interested in participating in the conference are required to submit their proposals via email to the Scientific Committee at conference@tstat.it by the 1st December 2026 . The accompanying e-mail should include the following information: the name of the author(s), affiliation, together with a current telephone contact, should we need to contact you. Abstracts and presentations are welcome in both Greek and English. Please note that presentations are “normally” 20 minutes long, followed by 10 minutes of discussion. Longer presentations are also welcome, in such cases however, we ask that authors indicate the additional time required. Presentations for the Tips and Tricks session on the other hand can range from 5 to 25 min",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "f5d0c1ec686a",
+      "title": "2nd Southwestern Graduate Aesthetics Conference",
+      "organizer": "Department of Philosophy, University of Arizona",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-30",
+      "submission_deadline": "2026-12-01",
+      "location": "Tucson",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/152585",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [
+        "Aesthetics",
+        "Philosophy of art"
+      ],
+      "keywords": [
+        "aesthetics",
+        "philosophy of art",
+        "southwest",
+        "underrepresented groups",
+        "art theory",
+        "critical theory",
+        "visual culture",
+        "contemporary art",
+        "phenomenology",
+        "metaphysics",
+        "epistemology",
+        "ethics",
+        "american philosophy",
+        "cultural studies",
+        "political philosophy"
+      ],
+      "text": "CFP: 2nd Southwestern Graduate Aesthetics Conference Submission deadline: December 1, 2026 Conference date(s): January 29, 2027 - January 30, 2027 Conference Venue: Department of Philosophy, University of Arizona Tucson, United States Topic areas Aesthetics Details The graduate students of the Department of Philosophy at The University of Arizona are excited to announce the 2nd Southwestern Graduate Aesthetics Conference (SWGAC II), to be held in person in Tucson, Arizona on January 29th–30th, 2027. SWGAC II aims to promote the study of aesthetics at both the undergraduate and graduate levels and to provide a collaborative platform to showcase upcoming work in aesthetics. We are seeking submissions in aesthetics and the philosophy of art, broadly construed. The organizers especially welcome submissions that explore issues of special concern to the Southwest. Members of traditionally underrepresented groups in philosophy are strongly encouraged to apply. All submissions will be considered for the SWGAC Essay Prize, which includes a modest monetary award. Each session will include 20 minutes for presentation, 10 minutes for commentary, (optional) 5 minutes for the speaker’s response, and 25 minutes for audience questions. There is no registration fee. We are excited to announce Elizabeth Scarbrough (Florida International University) and Erich Hatala Matthes (Wellesley College) as our keynote speakers. Submission Guidelines: Address submissions to [email protected] . Please provide your preferred name and current student affiliation in the body of the email. Please attach a ≤1,000-word (footnotes included, references excluded) extended abstract prepared for anonymous review. Co-authored papers are ineligible for submission. Important Dates: Deadline for submissions: December 1st, 2026 Notification of acceptance: December 13th, 2026 Papers (≤3,500 words) due to commentators: January 4th, 2027 Conference dates: January 29th-30th, 2027 For all correspondence, including inclusivity or accessibility concerns, please contact the organizers at [email protected] . Supporting material SWGAC II. Call for Abstracts Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Lenin Vazquez-Toledo Enter your message below. Your message has been sent. Close Report \"2nd Southwestern Graduate Aesthetics Conference\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "2c3dac24b30a",
+      "title": "Bioethics and the Border 2027: Contested Spaces",
+      "organizer": "University of Texas, Rio Grande Valley",
+      "disciplines": [
+        "Other social sciences",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-05",
+      "event_end": "2027-02-06",
+      "submission_deadline": "2026-12-01",
+      "location": "Edinburg",
+      "format": "Hybrid",
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=preview",
+      "site_is_form": true,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154437",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Applied Ethics",
+        "Philosophy of Law",
+        "Social and Political Philosophy",
+        "geographical borders",
+        "legal borders",
+        "political borders",
+        "healthcare settings",
+        "research environments",
+        "public health systems",
+        "digital spaces",
+        "communities experiencing social and political marginalization"
+      ],
+      "keywords": [
+        "bioethics",
+        "border studies",
+        "ethics",
+        "marginalization",
+        "healthcare",
+        "public health",
+        "social justice",
+        "political philosophy",
+        "law",
+        "technology",
+        "identity",
+        "values",
+        "medicine",
+        "anthropology"
+      ],
+      "text": "CFP: Bioethics and the Border 2027: Contested Spaces Submission deadline: December 1, 2026 Conference date(s): February 5, 2027 - February 6, 2027 This event is available both online and in-person Conference Venue: University of Texas Rio Grande Valley Edinburg, United States Topic areas Applied Ethics Philosophy of Law Social and Political Philosophy Details Call for Abstracts Bioethics and the Border 2027 The University of Texas, Rio Grande Valley February 5-6, 2027 | Edinburg, Texas (and online) Theme: Contested Spaces The Bioethics MS and Department of Philosophy at the University of Texas, Rio Grande Valley invites submissions for the 2027 Bioethics and the Border Graduate Conference, to be held February 5-6, 2027. This first annual conference explores the ethical challenges and opportunities that emerge in border contexts, broadly construed to include geographic, legal, political, cultural, social, technological, and conceptual spaces. Each year the conference will examine a different aspect of bioethics and the border. The 2027 theme, “Contested Spaces,” invites participants to consider places, practices, identities and institutions where competing values, interests and claims create ethical tensions. These include but are not limited to geographical, legal, and political borders, healthcare settings, research environments, public health systems, digital spaces, and communities experiencing social and political marginalization. We welcome submissions for both in-person and online presentationsfrom graduate students across disciplines such as bioethics, philosophy, medicine, nursing, public health, law, anthropology, sociology, the life sciences and related fields. Submission Guidelines Authors should submit an abstract of 300-500 words describing the work they wish to present at the conference, including original research andworks in progress. Please include: Title of presentation Author(s) names and institutional affiliation(s) Abstract (300-500 words) Preferred presentation format: Short talk of 20 minutes (in person); Short talk of 20 minutes (online); Poster presentation (in person only) The conference is committed to increasing accessibility and welcomes both in-person and online presentation. All talks will take place in Central Time (USA). Submission Information: Via google forms: https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=preview Important Dates: Abstract submission deadline: December 1, 2026 Notification of Acceptance: December18,2026 Conference Dates: February 5-6, 2027 For questions please contact: [email protected] https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojencJrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=dialog Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Custom tags #bioethics Contacting: Hannah Allen Enter your message below. Your message has been sent. Close Report \"Bioethics and the Border 2027: Contested Spaces\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "950786e3edcd",
+      "title": "Ameliorating Epistemic Injustice in Healthcare",
+      "organizer": "Epistemic Injustice in Healthcare (EPIC) project",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-03-04",
+      "event_end": "2027-03-05",
+      "submission_deadline": "2026-12-01",
+      "location": "Bristol",
+      "format": "In person",
+      "official_url": "https://epistemicinjusticeinhealthcare.org/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154257",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Metaphysics and Epistemology",
+        "Science, Logic, and Mathematics",
+        "Value Theory",
+        "How to understand and enact epistemic justice in healthcare contexts",
+        "New approaches to ameliorating epistemic injustice across different illnesses and healthcare contexts",
+        "Developments and critical assessments of extant approaches to amelioration",
+        "How to tackle the specific drivers of epistemic injustice in healthcare",
+        "Sanism and pathophobic prejudices",
+        "Hermeneutical lacunae around illness and recovery"
+      ],
+      "keywords": [
+        "epistemic injustice",
+        "healthcare",
+        "illness",
+        "epistemology",
+        "ethics",
+        "medicine",
+        "patient",
+        "discrimination",
+        "racism",
+        "ableism",
+        "sanism",
+        "pathophobia",
+        "hermeneutics",
+        "social justice",
+        "health equity"
+      ],
+      "text": "CFP: Ameliorating Epistemic Injustice in Healthcare EPIC Epistemic Injustice in Healthcare events Submission deadline: December 1, 2026 Conference date(s): March 4, 2027 - March 5, 2027 Conference Venue: Department of Philosophy, University of Bristol Bristol, United Kingdom Topic areas Metaphysics and Epistemology Science, Logic, and Mathematics Value Theory Details CFA Ameliorating epistemic injustice in healthcare: An EPIC conference The Orangery, Royal Fort Gardens University of Bristol, UK 4-5 March 2027 Abstract deadline: 1 December 2026 This conference – hosted by the Epistemic Injustice in Healthcare ( EPIC ) project – will explore and assess approaches to ameliorating epistemic injustice in healthcare. Epistemic injustice in healthcare has become a large and vibrant interdisciplinary area of research over the past decade. Scholars have identified different types of epistemic injustice across a range of medical domains, institutions and healthcare interactions. These injustices have been linked to numerous factors, including but not limited to: racism, sexism, ableism, homophobia, pathophobia, sanism, and neuro-chauvinism. Further factors include the health professional-patient relationship; naturalistic diagnostic and therapeutic paradigms; and the complexity of healthcare institutions, including their own internal hierarchies. These efforts have produced a comprehensive – though still incomplete – picture of the scope and shape of the problem. Comparatively little, however, has been written about how we might address it, or how to promote epistemic justice in healthcare. This conference invites theoretical and empirical work on amelioration of epistemic injustice in healthcare and illness, welcoming submissions from researchers across disciplines, healthcare professionals, and experts by experience. Possible topics include: How to understand and enact epistemic justice in healthcare contexts New approaches to ameliorating epistemic injustice across different illnesses and healthcare contexts Developments and critical assessments of extant approaches to amelioration How to tackle the specific drivers of epistemic injustice in healthcare (e.g. sanism and pathophobic prejudices, hermeneutical lacunae around illness and recovery) Confirmed speakers: Lisa Bortolotti (Philosophy, Birmingham) Amandine Catala (Philosophy, Montreal) Gene Feder (Primary Care, Bristol) Anke Jahn (fmr Bueter) (Philosophy, Aarhus) Aidan McGlynn (Philosophy, Edinburgh) Rachel Power (UK Patients’ Association) Lucy Series (Policy Studies, Bristol) Submission guidelines We are looking for short, focused contributions (15 minutes + 5 minutes Q&A) specifically on ameliorating epistemic injustice in healthcare. No exposition of basic concepts in the epistemic injustice literature is needed. Please expect attendees to know what epistemic injustice is and tailor your abstract submission accordingly. Please submit an abstract of 250-300 words to [email protected] by 1 December 2026 .In your submission email, please attach a PDF with your abstract, name, affiliation, and a short bio – for you and, if applicable, any co-authors. We prefer speakers to present in person, but will consider requests to present online on a case-by-case basis. We particularly welcome submissions from groups traditionally under-represented in academia. If you are a non-academic speaker, and would like to discuss submitting your application in a format different from the one outlined above, please feel free to email Dan (email above) to discuss how this might be done. We will provide refreshments and lunch for all attendees, and all are welcome. Travel bursaries We will offer a small number of bursaries of £100 each toward travel costs for speakers who are unwaged, PhD students, or early career researchers who are not funded. If you are interested in applying for one of these bursaries, please mention this in your submission email. Registration Registration is free. Information about how to register will be circulated in January. Important dates Abstract submission deadline : 1 December 2026 Notification of acceptance : mid-December 2026 Conference dates : 4-5 March 2027 Project EPIC is generously funded by Wellcome. For more information about the EPIC project, please visit our website: https://epistemicinjusticeinhealthcare.org/ Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Dan Degerman Enter your message below. Your message has been sent. Close Report \"Ameliorating Epistemic Injustice in Healthcare\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://epistemicinjusticeinhealthcare.org/): Epistemic injustice in healthcare Epistemic injustice in healthcare Epistemic injustice in healthcare Epistemic injustice in healthcare The Universities of Bristol, Nottingham and Birmingham have been awarded a major £2.6 million Wellcome Discovery Award. Get involved About Us The concept The Project The Project The concept of epistemic injustice (EI) in healthcare identifies epistemically unjust ways of conceiving of illness, treating ill persons, and allocating healthcare. This application to healthcare, initiated by Carel and Kidd, has inaugurated a new research area, with it's own significant and growing literature. However, much work remains Show More The concept of epistemic injustice (EI) in healthcare identifies epistemically unjust ways of conceiving of illness, treating ill persons, and allocating healthcare. This application to healthcare, initiated by Carel and Kidd, has inaugurated a new research area, with it's own significant and growing literature. However, much work remains to be done. There are unde",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "f50b475473f2",
+      "title": "Philosophy of Reading; Reading Philosophy",
+      "organizer": "Boston College Graduate Student Association",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-03-18",
+      "event_end": "2027-03-20",
+      "submission_deadline": "2026-12-01",
+      "location": "Newton",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154017",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [
+        "Hermeneutics",
+        "Phenomenologies of reading",
+        "Citational practices",
+        "Canon formalization",
+        "History of philosophy",
+        "Histories of reading philosophy",
+        "Commentary traditions",
+        "Cross-cultural comparisons",
+        "Reception studies",
+        "Boundaries between philosophy, criticism, literature, and theology"
+      ],
+      "keywords": [
+        "reading",
+        "philosophy",
+        "hermeneutics",
+        "phenomenology",
+        "citation",
+        "canon",
+        "history",
+        "literature",
+        "theology",
+        "western philosophy",
+        "critical theory",
+        "analytic philosophy",
+        "continental philosophy",
+        "reception studies",
+        "textual interpretation"
+      ],
+      "text": "CFP: 2027 Boston College Grad Conference: \"Philosophy of Reading; Reading Philosophy\" Submission deadline: December 1, 2026 Conference date(s): March 18, 2027 - March 20, 2027 Conference Venue: Department of Philosophy, Boston College Newton, United States Topic areas History of Western Philosophy Philosophical Traditions Value Theory Details Philosophy of Reading; Reading Philosophy The Boston College Graduate Student Association warmly invites abstract proposal submissions for our 2027 graduate conference, “Philosophy of Reading; Reading Philosophy.” This in-person conference will take place at Boston College’s Chestnut Hill campus March 18 - 20, 2027. All Applicants must be enrolled as graduate students at the time of the conference. Please see below for a description of the conference theme: As early as the Phaedrus, philosophy’s self-examination demanded critical attention to practices of reading and writing. This concern has remained throughout the discipline’s history, as philosophers engage in commentaries upon each other’s work and practices. Questions of readership and literary style have been approached from all angles: by black radicals, critical theorists, existentialists, feminists, phenomenologists, theologians, hermeneuticists, and others. Methods of reading remain debated across analytic and continental circles, as scholars argue the necessity of original language reading (as opposed to translation), principles of charity, close versus surface reading, and esoteric versus exoteric interpretation. And in almost all schools of thought, philosophers are reckoning with the question of whom to read, as long-overdue canon expansion finally takes place. This conference seeks to explore how we read philosophy deliberately, and what a philosophy of reading entails. This is one concern which unites philosophers across schools and traditions, but often goes unaddressed and undertreated in the discourse of the profession. By bringing philosophers from multiple traditions together to discuss reading and its philosophical implications, consequences, and limitations, we seek to not only address “reading” as such but reading as formative of philosophy and its boundaries. We are open to papers on (but not limited to) the following topics: ● Hermeneutics (philosophical, scriptural, critical, historical) ● Phenomenologies of reading ● Citational practices, canon formalization, and the construction of “history of philosophy” ● Histories of reading philosophy: commentary traditions, cross-cultural comparisons, and reception studies ● The boundaries between philosophy, criticism, literature, and theology Please submit 500-750 word abstracts to Stephen Gaunt and Jesse Goodman at [email protected] and [email protected] by December 1st , 2026. All abstracts must be prepared for blind review. One panel will be sponsored by our university chapter of Minorities and Philosophy. If you wish for your paper to receive special consideration for the MAP panel, please additionally cc [email protected] . In the body of the email, please include the following identifying information: ● Name ● Email Address ● Institutional Affiliation &amp; Program ● Paper Title Initial acceptances will be communicated before January 17th , 2027. Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Jesse Goodman Enter your message below. Your message has been sent. Close Report \"2027 Boston College Grad Conference: \"Philosophy of Reading; Reading Philosophy\"\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "504f3f3e7434",
+      "title": "Logic in Metaphysics: Classical and Non-Classical Approaches",
+      "organizer": "Saul Kripke Center, CUNY Graduate Center",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-08",
+      "event_end": "2027-04-09",
+      "submission_deadline": "2026-12-01",
+      "location": "New York",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154553",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Metaphilosophy",
+        "Metaphysics",
+        "Logic and Philosophy of Logic",
+        "Realism and antirealism",
+        "Indeterminacy and vagueness",
+        "Impossible worlds and counterpossibles",
+        "Dialetheism",
+        "Future contingents",
+        "Logical atomism",
+        "Verificationism"
+      ],
+      "keywords": [
+        "metaphysics",
+        "logic",
+        "philosophy of logic",
+        "realism",
+        "antirealism",
+        "vagueness",
+        "modal logic",
+        "dialetheism",
+        "classical logic",
+        "non-classical logic",
+        "impossible worlds",
+        "counterpossibles",
+        "logical atomism",
+        "verificationism",
+        "metaphilosophy"
+      ],
+      "text": "CFP: Logic in Metaphysics: Classical and Non-Classical Approaches Submission deadline: December 1, 2026 Conference date(s): April 8, 2027 - April 9, 2027 Conference Venue: Saul Kripke Center, CUNY Graduate Center New York, United States Topic areas Metaphilosophy Metaphysics Logic and Philosophy of Logic Details The Saul Kripke Center invites submissions for Logic in Metaphysics: Classical and Non-Classical Approaches , a two-day conference on the role of logic in contemporary metaphysics. This conference will showcase work that uses, develops, or critically examines both classical and non-classical logical frameworks in addressing metaphysical questions. We welcome papers addressing the general question of what logic can or should contribute to metaphysical inquiry as well as particular cases in which metaphysical theorizing appears to support, require, or resist departures from classical logic. Topics may include, but are not limited to, realism and antirealism, indeterminacy and vagueness, impossible worlds and counterpossibles, dialetheism, future contingents, and non-classical reconstructions of classical metaphysical views (e.g., logical atomism or verificationism). Papers defending classical approaches are welcome. Invited speakers: Cian Dorr (NYU) Kit Fine (NYU) Achille Varzi (Columbia) Jessica Wilson (Toronto) We invite submissions for up to six contributed talks (preference may be given to current graduate students or early-career philosophers). Please submit a non-anonymized abstract of 500–1,000 words , suitable for a 40- to 45-minute presentation, as a PDF to [email protected] . Submission deadline: Dec 1, 2026 Notification: Dec 20, 2026 We have limited funds to defray some of the costs of participants' attendance to the conference. The conference is fully in-person. Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Eno Agolli Enter your message below. Your message has been sent. Close Report \"Logic in Metaphysics: Classical and Non-Classical Approaches\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "6b49704cc45b",
+      "title": "Forces across scales",
+      "organizer": "EMBO",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-27",
+      "event_end": "2027-04-30",
+      "submission_deadline": "2026-12-01",
+      "location": "Porto",
+      "format": null,
+      "official_url": "http://events.embo.org/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "embo_events",
+          "source_name": "EMBO (workshops and symposia)",
+          "url": "https://meetings.embo.org/event/27-forces-scales",
+          "published_date": null
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": 335.0,
+      "fee_max": 770.0,
+      "fee_currency": "EUR",
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Molecular motors and cytoskeletal dynamics",
+        "Physical principles underlying biological systems",
+        "Cell shape and movement",
+        "Mechanosensing and signal transduction",
+        "Cell fate and morphogenesis",
+        "Cell tissue mechanics in development and disease",
+        "Quantitative live imaging",
+        "Force measurement",
+        "Genome engineering",
+        "Computational modeling"
+      ],
+      "keywords": [
+        "mechanobiology",
+        "forces",
+        "scales",
+        "cytoskeleton",
+        "mechanotransduction",
+        "cell fate",
+        "tissue morphogenesis",
+        "molecular motors",
+        "live imaging",
+        "computational modeling",
+        "disease",
+        "development",
+        "cell mechanics",
+        "molecular biology",
+        "systems biology"
+      ],
+      "text": "Из ленты анонсов: event_type: EMBO Workshop; date_label: 27–30 April 2027; city: Porto; country: Portugal; deadline_date: 2026-12-01; registration_status: closing soon Your browser does not support or is disabling JavaScript. MENU About Speakers Programme Registration Contact Location EMBO Workshop Forces across scales 27 – 30 April 2027 | Porto, Portugal Childcare grants Travel grants Accessibility grants Sustainable meeting Registration Deadline 1 December 2026 Abstract Submission Deadline 1 December 2026 Chosen Participants Will Be Notified By 21 December 2026 Payment Deadline 15 January 2027 Apply now! Use #EMBOforces Download calendar invitation Download poster ▼ About the Workshop This EMBO Workshop on Forces Across Scales will provide an integrative perspective on mechanobiology, a rapidly advancing field that examines how mechanical forces shape biological systems across molecular, cellular, tissue, and organismal levels. Recent advances in quantitative live imaging, force measurement, genome engineering, and computational modeling have enabled direct investigation of how mechanical forces regulate intracellular organization, cell fate decisions, tissue morphogenesis, and physiological function. Emerging concepts highlight how mechanical feedback operates across scales, linking molecular force generation to tissue-level mechanics and organismal outcomes, and how dysregulation of these processes contributes to disease. To foster cross-scale understanding, this workshop will bring together researchers studying molecular motors and cytoskeletal dynamics, the physical principles underlying biological systems, cell shape and movement, mechanosensing and signal transduction, cell fate and morphogenesis, as well as cell tissue mechanics in development and disease. Image credits: Rose Bulteau, Terret-Verlhac lab, CIRB, Collège de France About EMBO Courses and Workshops EMBO Courses and Workshops are selected for their excellent scientific quality and timelines, provision of good networking activities for all participants and speaker gender diversity (at least 40% of speakers must be from the underrepresented gender). Organisers are encouraged to implement measures to make the meeting environmentally more sustainable. Programme Registration Registration Deadline 1 December 2026 Abstract Submission Deadline 1 December 2026 Chosen Participants Will Be Notified By 21 December 2026 Payment Deadline 15 January 2027 STUDENTS/POSTDOCS EUR 335 ACADEMIC EUR 450 INDUSTRY EUR 770 Online application Apply now! Registration includes: Attendance of the EMBO Workshop and all materials Lunch on the 28th, 29th and 30th of April and coffee breaks Social activities (guided tour on the 29th of April, and conference dinner) Excluding accommodation Payment If selected, participants will be notified via email and sent detailed instructions on how to pay the registration fee. The fees should be paid directly to the organizing institution's bank account by bank transfer. Cancellation policy All cancellation requests must be submitted by 1 March 2027. Requests will be reviewed on a case-by-case basis; however, refunds cannot be guaranteed. Please note that no refunds will be issued for cancellations received after the 1 March 2027. Selection criteria Participants are expected to submit an abstract for poster or oral presentation at the time of registration. Selection will take into account the scientific excellence of the participant, relevance to the theme and objectives of the workshop, and novelty of the work. Priority will be given to unpublished data or recent discoveries. Selection will ensure a balance of gender, career stage and geographical distribution. Portuguese participants will be limited to 22 (~20% of maximum capacity). Abstract guidelines Abstracts should include title, all authors, affiliations, and research summary. The research summary should be limited to 250 words. Poster specifications Poster should be prepared in portrait format: 90 cm width x 120 cm height. Sixteen participants will be selected for a flash talk to be presented at the beginning of the poster sessions. Presenters selected for a flash talk should prepare a 3 minute presentation (1 slide only). Travel grants and registration fee waivers Travel grants and registration fee waivers are available for participants. Selection of awardees is handled directly by the organizers. EMBO travel grants and registration fee waivers are allocated on the basis of the quality of the submitted abstract. Applicants do not need to apply separately for these but should indicate on the registration form if they wish to be considered. Additional travel grants are available for EMBC Associate Member States Chile, India, Singapore and Taiwan. Child care grants EMBO Courses and Workshops offers grants to offset additional childcare costs incurred by participants or speakers when participating at any EMBO Courses and Workshop funded meeting. Eligible costs include fees for a caregiver or child-care facility, travel costs for a caregiver, or travel costs for taking the child to the meeting etc. Please indicate on the registration form whether you would like to be considered for the grant. Please also describe how you intend to use the childcare grant and specify the sum that you will need. Accessibility grants EMBO offers accessibility grants to support participants at EMBO Courses & Workshops with any access needs. These grants cover up to 500 Euros for any additional costs e.g. to adapt the conference environment, or to be accompanied by someone to assist them where necessary. Participants with access needs may apply for a grant via the registration system of the related EMBO event, or by emailing the organizers of the related EMBO event directly. Code of conduct Anti-harassment and non-discrimination policy At EMBO, we believe that harassment and discriminatory behaviour are unacceptable in any setting. Media and communications policy Recording or comm",
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "5155c056fadb",
+      "title": "Spiritual Yearning and the Axiology of Theism and Other Worldviews",
+      "organizer": "Toronto Metropolitan University",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-05-04",
+      "event_end": "2027-05-06",
+      "submission_deadline": "2026-12-01",
+      "location": "Toronto",
+      "format": "In person",
+      "official_url": "https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/153569",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Philosophy of Religion",
+        "Value Theory",
+        "Axiology of Theism",
+        "Spiritual Yearning",
+        "Virtues and Vices",
+        "Pantheism",
+        "Panentheism",
+        "Polytheism",
+        "Buddhism",
+        "Traditional African Religions",
+        "Non-theistic worldviews",
+        "Non-dominant religious/spiritual worldviews",
+        "Narrative Meaning"
+      ],
+      "keywords": [
+        "theism",
+        "anti-theism",
+        "spiritual yearning",
+        "axiology",
+        "virtue",
+        "vice",
+        "worldviews",
+        "monotheism",
+        "pantheism",
+        "buddhism",
+        "africa",
+        "morality",
+        "meaning",
+        "dignity",
+        "suffering"
+      ],
+      "text": "CFP: Spiritual Yearning and the Axiology of Theism and Other Worldviews Submission deadline: December 1, 2026 Conference date(s): May 4, 2027 - May 6, 2027 Conference Venue: Toronto Metropolitan University Toronto, Canada Topic areas Philosophy of Religion Value Theory, Miscellaneous Details The conference will bring together 15 scholars -- 12 invited, and 3 more chosen through this competitive process -- to present work-in-progress that connects discussions of the axiology of theism and other worldviews with the virtues and vices of spiritual yearning. Papers from the conference will subsequently be published in an anthology or special issue of a journal. Chosen participants will be given $1,000 USD to defray travel and accommodation costs for attending the conference, plus a $2,000 USD honorarium upon submission of their essay for publication. Preference will be given to submissions that focus on non-theistic or non-dominant religious/spiritual worldviews. Abstracts must make clear how the proposed papers will explore connections between the axiology of a particular worldview and the virtues or vices of spiritual yearning. Applicants are encouraged to review the axiology of theism and other worldviews bibliography, and the abstracts by invited presenters, both included in the website below. Abstracts should be 500 words or fewer, and anonymized -- for although the organizers seek to have a balanced program both in terms of topics and presenters, the initial stage of review will be done anonymously. They should be submitted through the link on the website, by the deadline. Decisions will be communicated in January 2027. Questions can be directed to Leigh Vicens [email protected] and Klaas Kraay [email protected] https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/ Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Leigh Vicens Enter your message below. Your message has been sent. Close Report \"Spiritual Yearning and the Axiology of Theism and Other Worldviews\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://www.torontomu.ca/philosophy/kraay/spiritual-yearning/): Spiritual Yearning Spiritual Yearning and the Axiology of Theism and Other Worldviews Project Overview: Philosophers of religion have long examined arguments about whether God exists. Recently, however, they have begun to consider a different question: what difference would (or does) God’s existence make? Pro-theism is the view that we are better off if God exists; anti-theism is the view that we are worse off if God exists. These rival views have been defended in various ways. For example, pro-theists have argued that God would anchor morality, bring about ultimate justice, and ensure that no evil or suffering is ultimately pointless. Meanwhile, anti-theists have argued that God’s existence would compromise our freedom and privacy, and make our lives less dignified and meaningful. This topic has come to be called the axiology of theism because it concerns the value (or disvalue) that God’s existence would bring to the world and our lives. This project will broaden and deepen this discussion by stimulating new research in three specific areas: (1) There are underexplored connections between the axiology of theism and spiritual yearning. Pro-theism can be understood as an expression of spiritual yearning, but in what ways? Could anti-theism also express a form of yearning (e.g. for meaning or dignity) that could rightly be called ‘spiritual’? If so, why – and if not, why not? (2) So far, there has been little discussion of how virtues and vices relate to the axiology of theism. But there is much fruitful work to be done here. For example: under what conditions can pro-theism and anti-theism (or the spiritual yearning they express) be morally or intellectually virtuous – or vicious – and why? (3) There have been notable early efforts to diversify work in this area by expanding the scope of axiological analysis to views other than traditional monotheism, including pantheism, panentheism, polytheism, Buddhism, and traditional African religions. But there is more to be done, particularly to connect these (and other) worldviews to accounts of spiritual yearning, and to explore how such yearning might manifest virtue or vice. Documents (PDF file) Axiology of Theism and Other Worldviews Bibliography (opens in new window) (PDF file) Axiology of Theism and Other Worldviews Bibliography - with Abstracts (opens in new window) (PDF file) Team Members' Abstracts (opens in new window) Project Leaders: Leigh Vicens (external link) , Augustana University Klaas J. Kraay , Toronto Metropolitan University Team Members: Charity Anderson (external link) (Baylor University) Brian Ballard (external link) (Loyola Marymount University) Brian Burkhart (external link) (University of Oklahoma) Scott Davison (external link) (Morehead State University, Emeritus) Peter Furlong (external link) (Valencia College) Liz Jackson (external link) (St. Louis University) Guy Kahane (external link) (Oxford University) Kirk Lougheed (external link) (University of Pretoria) Daniel Rubio (external link) (Toronto Metropolitan University) Sameer Yadav (external link) (Baylor University) Research Assistant: Sebastian Quiquinta Call for Abstracts Submission Deadline: December 1, 2026 Conference Dates: May 4-6, 2027 Conference Venue: Toronto Metropolitan University (in person) The conference will bring together 15 scholars -- 12 invited, and 3 more chosen through this competitive process -- to present work-in-progress that connects discussions of the axiology of theism and other worldviews with the virtues and vices of spiritual ",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "9e3089b72e6d",
+      "title": "Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy",
+      "organizer": "Federation for Existential Therapy in Europe (FETE) and the Faculty of Philosophy, University of Bucharest",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-05-28",
+      "event_end": "2027-05-29",
+      "submission_deadline": "2026-12-01",
+      "location": "Bucharest",
+      "format": "In person",
+      "official_url": "https://www.existentialfreedom.eu/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154773",
+          "published_date": null
+        }
+      ],
+      "country": "Romania",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "oral presentations",
+        "workshops",
+        "panels",
+        "roundtables",
+        "posters"
+      ],
+      "keywords": [
+        "existential philosophy",
+        "phenomenology",
+        "ethics",
+        "freedom",
+        "choice",
+        "responsibility",
+        "embodiment",
+        "identity",
+        "constraint",
+        "therapeutic encounter",
+        "cognitive science",
+        "psychiatry",
+        "clinical practice",
+        "continental philosophy",
+        "philosophy of mind"
+      ],
+      "text": "CFP: Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy Submission deadline: December 1, 2026 Conference date(s): May 28, 2027 - May 29, 2027 Conference Venue: Faculty of Philosophy, University of Bucharest Bucharest, Romania Topic areas Philosophy of Mind Continental Philosophy Philosophy of Cognitive Science Details CALL FOR CONTRIBUTIONS Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy 7th European Conference for Existential Therapy 28–29 May 2027, Bucharest, Romania The Federation for Existential Therapy in Europe (FETE) and the Faculty of Philosophy, University of Bucharest invite proposals for oral presentations, workshops, panels and roundtables, and posters. We welcome philosophical, theoretical, clinical, empirical, and practice-based contributions exploring freedom, choice, responsibility, embodiment, identity, constraint, and the therapeutic encounter. Submissions engaging existential philosophy, phenomenology, ethics, philosophy of psychology, and philosophy of psychiatry are particularly relevant to the conference’s interdisciplinary scope. Abstract submission deadline: 1 December 2026 Notification of acceptance: 1 January 2027 Submission information and conference updates: https://www.existentialfreedom.eu/ Enquiries: [email protected] https://www.existentialfreedom.eu/ Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Daniela Nica Enter your message below. Your message has been sent. Close Report \"Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "7a9360bc4446",
+      "title": "Queer Forms",
+      "organizer": "ASCA",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-05-31",
+      "event_end": "2027-06-02",
+      "submission_deadline": "2026-12-01",
+      "location": "Amsterdam",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/155245",
+          "published_date": null
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": false,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract",
+        "poster",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "new formalisms in literary studies",
+        "film studies",
+        "media studies",
+        "art history",
+        "old formalisms",
+        "structuralisms",
+        "queer theory",
+        "queer formalism",
+        "aesthetics",
+        "negativity",
+        "desire",
+        "form",
+        "rigidity",
+        "kinship",
+        "geometry",
+        "Black studies",
+        "critique of form",
+        "ontology",
+        "design",
+        "nonbeing",
+        "trans studies",
+        "(trans)formalism",
+        "(re)presentation",
+        "(de)transition, attachments, gender-as-form, artistry”,"
+      ],
+      "keywords": [
+        "queer theory",
+        "formalism",
+        "structuralism",
+        "queer formalism",
+        "value form",
+        "abstraction",
+        "kinship",
+        "infrastructure",
+        "political form",
+        "urban form",
+        "architecture",
+        "ecology",
+        "assemblages",
+        "literature",
+        "film"
+      ],
+      "text": "CFP: Queer Forms ASCA Workshop Submission deadline: December 1, 2026 Conference date(s): May 31, 2027 - June 2, 2027 Conference Venue: ASCA, University of Amsterdam Amsterdam, Netherlands Details Queer Forms The 2027 ASCA Workshop Keynotes: Eugenie Brinkema, Lee Edelman, Robyn Wiegman Dates: Monday, May 31—Wednesday, June 2 Location: University of Amsterdam, The Netherlands (in-person only) Organisation: Samuel-Ludmilla Feline-Constatin, Imogen Grigorovich, Jakob Henselmans, Jacinta van de Ven ( Queer Formalism ) & Lars Klute We live in a time of formal failure. Fossil-capitalism, genocidal violence, and anti-trans mobilisation supply our decade with the steady hum of what Lauren Berlant called crisis ordinariness: the fraying reproduction of life-worlds at different scales, from the planetary, political, and academic, to the intimate scales of subjectivity. The rise of populism marks the failure of democratic form all over the world. Legal formations such as the United Nations and the International Court of Justice fail to prevent famine and genocide. The university form is constantly in crisis, and hitherto robust knowledge formations (in the natural sciences and philosophy alike) have never received more scepticism and attack. All the while, the modern paradigms of the theoretical humanities, with their insistence on fluidity (gender studies), ambivalence (queer theory), destruction (trans studies), negation (Black studies), and amorphousness (ecocriticism), have fallen short in delivering the tools proper to the invention of new formations to help us hold and think things differently. These disciplines, in their approach to all form/ation as normative and straight, have not taken form seriously as a lens of social and cultural analysis. Yet the past decade has also offered glimpses of an academic (re)turn to the question of form, in work by a burgeoning movement of scholars across the humanities. In queer theory, this turn is marked by Berlant’s work on infrastructure and Lee Edelman’s ‘structural’ concept of queerness, as well as by Ramzi Fawaz’s attention to aesthetic form in Queer Forms , and the focus on kinship forms in the scholarship of Teagan Bradway. In literary studies, authors such as Caroline Levine argue for the political necessity of formalist method, as the key to a more activist study of the social and the textual. In film and media studies, formalism is undergoing major revisions by scholars like Rizvana Bradley and Eugenie Brinkema, who both insist on the theoretical importance of a critique of form. In art history, scholars such as David Getsy and William J. Simmons push for ‘queer formalism’ as a new artistic category. In Marxist criticism, value-form theory, and its relation to queer and feminist critique, is on the rise, and Anna Kornbluh has mounted a defence of abstraction and mediation (read: form) to argue for theoretical frameworks that support actual political organisation. In work as different as Kornbluh’s and Brinkema’s, a defence of form and formalism equals a claim for the endurance of theory and critical thinking as such. Queer Forms , the 2027 ASCA workshop, aims to offer a central forum to these divergent debates about form and formalism in the humanities today. Our workshop stages two concomitant lines of inquiry. We ask, on the one hand: How to conceptualise form alternatively–more capaciously, speculatively, queerly–against an over-eager negative conceptualisation of form as solely restrictive, violent, obstructive? What social, political, and disciplinary affordances does a rethinking of form offer in our moment of historical crisis and direly needed intellectual and political reinvention? On the other hand: How to read, and read better, alternative forms of life, world-building, (infra)structure, and community, that are already employed and at work–tactically, subterraneously, poetically? What, if anything, can a formalist methodological practice contribute to the task of critically engaging the forms that life just takes and needs? Heeding Kornbluh’s warning against the retreat into the “beautific fantasy of formless life,” we invite academics, writers, and artists alike to present critical and artistic reflection on the social, political, aesthetic, and theoretical work of form. Topics of engagement could include: new formalisms in literary studies, film studies, media studies, and art history, old formalisms, structuralisms, and their contemporary purchase: Russian formalism, New Criticism, method wars, etc., queer theory and ‘queer formalism’: sex, aesthetics, negativity; desire, form, rigidity; kinship, geometry, Black studies and the critique of form: ontology, design, nonbeing, negation, fugitivity, pessimism, trans studies and (trans)formalism: (re)presentation, (de)transition, attachments, gender-as-form, artistry Marxism and form: social poetics, value form, capitalist form, the dialectic, abstraction, and activist formalisms, disciplinary formation, field formation, knowledge formation, critical rhetoric, institutional grammar, urban form and city planning, architecture, maps, grids, everyday life forms, landscape, ecological forms, assemblages, nature. … And forms? From an infinite list: line, fold, seam, cut, edge, suture, dehiscence, sequence, series, set, list, knot, rhythm, rhyme, repetition, diagram, scheme, graph, catalogue, column, threshold, void, gap, hole, rim, ring, mark, trace, curve, convexity, concavity, inversion, reversion, assemblage, montage, ABCs—etc.! Submission guidelines The ASCA workshop is open to everybody, and we encourage submissions from graduate students, early-career academics, and artists. Please include a 100-word bio with every submission, and for every contributor. Academic papers : Please submit a 300-to-400-word abstract with 3-5 provisional bibliography entries. Academic papers can be up to 20 minutes in length. Pre-constituted panels and roundtables : For panels, please submit a panel title and",
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "a199d2e25ef3",
+      "title": "52nd Meeting of the European Brain and Behaviour Society (EBBS)",
+      "organizer": "Other",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-06-29",
+      "event_end": "2027-07-02",
+      "submission_deadline": "2026-12-01",
+      "location": "Dublin",
+      "format": "In person",
+      "official_url": "https://ebbs2027.azuleon.org/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "fens_calendar",
+          "source_name": "FENS (neuroscience meetings calendar)",
+          "url": "https://www.fens.org/news-activities/fens-and-societies-calendar/meeting-event/52nd-meeting-of-the-european-brain-and-behaviour-society-ebbs",
+          "published_date": null
+        }
+      ],
+      "country": "Ireland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Symposium Proposals"
+      ],
+      "keywords": [
+        "brain",
+        "behavior",
+        "health",
+        "disease",
+        "neuroscience",
+        "symposia",
+        "diversity",
+        "psychiatry",
+        "cognition",
+        "neural",
+        "computational",
+        "molecular",
+        "clinical",
+        "genetics",
+        "political science"
+      ],
+      "text": "52nd Meeting of the European Brain and Behaviour Society (EBBS) County Dublin, Ireland Organiser: Other Website Attendance type(s): In Person Event Dates: 29 Jun—2 Jul 2027 29/06/2027 30/06/2027 01/07/2027 02/07/2027 We are assembling scientists interested in bridging brain and behavior, in health and disease, and using the most innovative theoretical and technical approaches in the neuroscience field. We have a wonderful line up of Plenary speakers and invite you to enrich the programme with excellent Parallel Symposia. EBBS will provide travel awards to attend the meeting on a competitive basis, and there will be an exciting social programme. Please visit this website and check back regularly for updates on this exciting meeting. Contact Details Name: Trinity College Dublin Email: EBBS.2027@azuleon.org URL: https://ebbs-science.org/ Location Trinity College Dublin, Dublin, Ireland FENS News Alert Subscribe to our monthly News Alert, with information about our latest calls and activities. Leave this field empty if you're human: Текст сайта конференции (https://ebbs2027.azuleon.org/): EBBS 2027 Proposals Programme Awards myEBBS2027 Proposals Programme Awards myEBBS2027 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland Submit your proposal »» Symposium Proposals The European Brain and Behaviour Society (EBBS) invites symposium proposals for the 52nd EBBS Meeting that will take place in Dublin, 29 June - 2 July 2027. Proposals can be submitted from 1 September . Symposia Guidelines The EBBS Programme Committee welcomes excellent symposia that advance our knowledge of the brain and behaviour, in health and disease, using all research approaches. Excellent proposals covering either a hot topic in the field or a novel topic not represented in previous EBBS meetings will be favoured. A symposium may be proposed by any established researcher who did not have a symposium proposal accepted at the EBBS 2025 meeting. Members of the Programme Committee can neither propose a symposium nor be speakers in a symposium. Proposers of successful symposia would be expected to be or become full members of the EBBS * . Each symposium will require one (or two) chairperson(s) and four speakers (the chair may be one of the speakers). Preference will be given to proposals that represent diversity (across age, gender, and origin). Symposia will be two hours long, allowing four talks of approximately 20-25 minutes each, plus time for questions. The selection of symposia will take place in December, handled by members of the EBBS Board and Committee, with results announced to the proposers at the beginning of January 2027. Please note that EBBS cannot cover any travel or registration costs for chairs or speakers of a symposium. Please complete the EBBS symposium proposal form by following this link by 1 December 2026 . For any questions, please contact the EBBS Secretary at secretary@ebbs-science.org . * Being a member of EBBS comes with many advantages, including full FENS membership, at a low fee of 60 EUR per year. Apply for membership at: https://ebbs-science.org/become-a-member Plenary Speakers Ray Dolan UCL / Max Planck Centre for Computational Psychiatry, UK Catherine Dulac Harvard / HHMI Cambridge, MA, USA Liisa Galea CAMH Toronto, Canada Nadine Gogolla Max Planck Institute of Psychiatry Munich, Germany Johannes Gräff EPFL Lausanne, Switzerland Christian Keysers Netherlands Institute for Neuroscience Amsterdam, Netherlands Local Organising Committee Tomás Ryan Trinity College Dublin Áine Kelly Trinity College Dublin Emma Cahill University of Bristol Paul Kenny Mount Sinai School of Medicine, New York Shane O’Mara Trinity College Dublin David Finn University of Galway Dorothy Tse Edge Hill University Thomas McWilliams University of Helsinki Róisín McMackin Trinity College Dublin Save the date to your calendar! Google Calendar Outlook Calendar Apple Calendar With the support of Need more INFORMATION? CONTACT our web support service ©2026 • Powered by Azuleon Meeting Management Systems Privacy Policy",
+      "event_kind": null
     },
     {
       "id": "9adba7073672",
