@@ -1,6 +1,6 @@
 {
   "version": "0.24.0",
-  "generated_at": "2026-12-02T04:34:14+00:00",
+  "generated_at": "2026-12-02T05:26:35+00:00",
   "crawled_at": "2026-12-01T04:22:26+00:00",
   "today": "2026-12-02",
   "license": {
@@ -179,10 +179,6 @@
       "url": "https://medieval.ox.ac.uk/"
     },
     {
-      "name": "Asia Research Institute, NUS (events)",
-      "url": "https://ari.nus.edu.sg/events/"
-    },
-    {
       "name": "LSE Economic History (workshops)",
       "url": "https://www.lse.ac.uk/economic-history/seminars/workshops"
     },
@@ -213,6 +209,142 @@
     {
       "name": "Becker Friedman Institute, UChicago (events)",
       "url": "https://bfi.uchicago.edu/events/upcoming-events/"
+    },
+    {
+      "name": "TORCH, University of Oxford (calls for papers)",
+      "url": "https://www.torch.ox.ac.uk/call-for-papers-0"
+    },
+    {
+      "name": "ILLC, University of Amsterdam (conferences and calls)",
+      "url": "https://www.illc.uva.nl/NewsandEvents/Events/Conferences/"
+    },
+    {
+      "name": "LOGIC List mailing archive (DLMPS / ILLC)",
+      "url": "https://resources.illc.uva.nl/LogicList/"
+    },
+    {
+      "name": "VALE, Sorbonne Université (calls for papers)",
+      "url": "https://vale.sorbonne-universite.fr/category/cfp/"
+    },
+    {
+      "name": "4TU.Centre for Ethics and Technology (news and calls)",
+      "url": "https://www.4tu.nl/ethics/news/"
+    },
+    {
+      "name": "CSDE, University of Washington (news and calls)",
+      "url": "https://csde.washington.edu/news-events/"
+    },
+    {
+      "name": "Tsinghua PBC School of Finance (other events)",
+      "url": "https://eng.pbcsf.tsinghua.edu.cn/Seminars___Conferences/Other_Events.htm"
+    },
+    {
+      "name": "University of Copenhagen, Faculty of Humanities (calendar)",
+      "url": "https://humanities.ku.dk/calendar/"
+    },
+    {
+      "name": "University of Michigan events (conferences and symposia)",
+      "url": "https://events.umich.edu/"
+    },
+    {
+      "name": "LSE European Institute (news)",
+      "url": "https://www.lse.ac.uk/european-institute/news"
+    },
+    {
+      "name": "ASCA, University of Amsterdam (news)",
+      "url": "https://asca.uva.nl/news-and-events/news"
+    },
+    {
+      "name": "UBC Centre for Migration Studies (news)",
+      "url": "https://migration.ubc.ca/news/"
+    },
+    {
+      "name": "CREST, Institut Polytechnique de Paris (news)",
+      "url": "https://crest.science/"
+    },
+    {
+      "name": "ANU Centre for Early Modern Studies (news)",
+      "url": "https://cems.anu.edu.au/"
+    },
+    {
+      "name": "Instituto Gino Germani, UBA (novedades)",
+      "url": "https://iigg.sociales.uba.ar/"
+    },
+    {
+      "name": "University of Leeds, Faculty of Social Sciences (events)",
+      "url": "https://essl.leeds.ac.uk/events"
+    },
+    {
+      "name": "Urban Institute, University of Sheffield (news)",
+      "url": "https://www.sheffield.ac.uk/urban-institute/news"
+    },
+    {
+      "name": "Trinity Long Room Hub, TCD (events)",
+      "url": "https://www.tcd.ie/trinitylongroomhub/events-calendar/"
+    },
+    {
+      "name": "Trinity College Dublin, Faculty of AHSS (events)",
+      "url": "https://www.tcd.ie/ahss/news-and-events/events/"
+    },
+    {
+      "name": "PolyU School of Accounting and Finance (news)",
+      "url": "https://www.polyu.edu.hk/af/news-and-events/news/"
+    },
+    {
+      "name": "Berkeley Population Sciences (conferences)",
+      "url": "https://populationsciences.berkeley.edu/conferences/"
+    },
+    {
+      "name": "FU Berlin, Geschichts- und Kulturwissenschaften (news)",
+      "url": "https://www.geschkult.fu-berlin.de/news/"
+    },
+    {
+      "name": "AWARE, Politecnico di Milano (news)",
+      "url": "https://www.aware.polimi.it/"
+    },
+    {
+      "name": "CLEA, Sorbonne Université (appels à communication)",
+      "url": "https://clea.sorbonne-universite.fr/congres-colloques-et-journees-detude/les-appels-communication/contribution-cfp"
+    },
+    {
+      "name": "TUM events (Converia, current conferences)",
+      "url": "https://www.events.tum.de/frontend/index.php?page_id=441"
+    },
+    {
+      "name": "Tsung-Dao Lee Institute, SJTU (Indico: conferences)",
+      "url": "https://indico-tdli.sjtu.edu.cn/category/6/"
+    },
+    {
+      "name": "Tsung-Dao Lee Institute, SJTU (Indico: workshops)",
+      "url": "https://indico-tdli.sjtu.edu.cn/category/8/"
+    },
+    {
+      "name": "Paul Scherrer Institut (Indico: conferences)",
+      "url": "https://indico.psi.ch/category/2/"
+    },
+    {
+      "name": "Heinz Maier-Leibnitz Zentrum, TUM (Indico: conferences)",
+      "url": "https://indico.frm2.tum.de/category/1/"
+    },
+    {
+      "name": "Yukawa Institute, Kyoto University (Indico: workshops)",
+      "url": "https://indico.yukawa.kyoto-u.ac.jp/category/3/"
+    },
+    {
+      "name": "Niels Bohr Institute, Copenhagen (Indico: conferences and workshops)",
+      "url": "https://indico.nbi.ku.dk/category/5/"
+    },
+    {
+      "name": "Royal Historical Society (calendar)",
+      "url": "https://royalhistsoc.org/calendar/"
+    },
+    {
+      "name": "IUPAC (events)",
+      "url": "https://iupac.org/events/"
+    },
+    {
+      "name": "European Physical Society (events)",
+      "url": "https://www.eps.org/events/"
     },
     {
       "name": "Philosophy of Science Association: calendar RSS",
@@ -1822,7 +1954,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -3525,7 +3658,8 @@
       "audience": "open",
       "submission_types": [
         "abstract",
-        "poster"
+        "poster",
+        "panel"
       ],
       "languages": [
         "English"
@@ -6212,7 +6346,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -8345,7 +8480,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -8812,7 +8948,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -9525,7 +9662,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -10088,7 +10226,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -10451,7 +10590,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -10713,7 +10853,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -12803,7 +12944,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"
@@ -13625,9 +13767,7 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "submission_types": [
-        "panel"
-      ],
+      "submission_types": [],
       "languages": [
         "English"
       ],
@@ -14941,7 +15081,8 @@
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract"
+        "abstract",
+        "panel"
       ],
       "languages": [
         "English"

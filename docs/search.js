@@ -18,6 +18,8 @@
     ["Spot predatory calls", "guide" + ext, "predatory red flags fake scam warning signs guide"],
     ["Check a call", "guide" + ext + "#check", "check a call link predatory test website"],
     ["Archive", "archive" + ext, "archive past closed old calls"],
+    ["Alerts: a calendar with your filters", "alerts" + ext,
+     "alerts calendar deadlines filters subscribe email digest newsletter mailing list notify"],
     ["Suggest a call or a source", "suggest" + ext,
      "suggest submit add call missing send source society centre center aggregator listing network"]
   ];
