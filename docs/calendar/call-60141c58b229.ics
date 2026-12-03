@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-60141c58b229@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: For a Global Intellectual History of Education
+DESCRIPTION:Event: 28–29 May 2027\nCity: Austria\nFormat: In person\nhttp
+ s://www.geschkult.fu-berlin.de/e/fmi/bereiche/global_history/news/2026---C
+ fP_-For-a-Global-Intellectual-History-of-Education.html\nAlways check the 
+ details on the organizer's website.
+URL:https://www.geschkult.fu-berlin.de/e/fmi/bereiche/global_history/news/2
+ 026---CfP_-For-a-Global-Intellectual-History-of-Education.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: For a Global Intellectual History of Educat
+ ion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: For a Global Intellectual History of Educat
+ ion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: For a Global Intellectual History of Educati
+ on
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0f2208bea26d@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Wooden O Symposium
+DESCRIPTION:Event: 21–23 July 2027\nCity: Cedar City\nFormat: In person\n
+ https://docs.google.com/forms/d/e/1FAIpQLSdu3wtts9MbhLx23mvxbfAEnd-4KM0Pi3
+ Ae_HBzVr5IHBZYrg/viewform\nAlways check the details on the organizer's web
+ site.
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdu3wtts9MbhLx23mvxbfAEnd-4KM0
+ Pi3Ae_HBzVr5IHBZYrg/viewform
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Wooden O Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Wooden O Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Wooden O Symposium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

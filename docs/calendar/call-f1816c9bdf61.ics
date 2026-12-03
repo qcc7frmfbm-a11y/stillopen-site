@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f1816c9bdf61@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Music and Style in the Age of AI: A Symposium
+DESCRIPTION:Event: 9–11 April 2027\nCity: Ithaca\nFormat: In person\nhttp
+ s://events.cornell.edu/event/call-for-papers-music-and-style-in-theage-of-
+ ai-a-symposium-cu-music\nAlways check the details on the organizer's websi
+ te.
+URL:https://events.cornell.edu/event/call-for-papers-music-and-style-in-the
+ age-of-ai-a-symposium-cu-music
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Music and Style in the Age of AI: A Symposi
+ um
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Music and Style in the Age of AI: A Symposi
+ um
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Music and Style in the Age of AI: A Symposiu
+ m
+END:VALARM
+END:VEVENT
+END:VCALENDAR

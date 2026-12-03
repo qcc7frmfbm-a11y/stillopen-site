@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-105bbdfd654e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Media of Memory and the Pre-Modern Economy
+DESCRIPTION:Event: 5–7 May 2027\nCity: GHIL\nFormat: In person\nhttps://w
+ ww.ghil.ac.uk/events/conferences-and-workshops/media-of-memory-and-the-pre
+ -modern-economy\nAlways check the details on the organizer's website.
+URL:https://www.ghil.ac.uk/events/conferences-and-workshops/media-of-memory
+ -and-the-pre-modern-economy
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Media of Memory and the Pre-Modern Economy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Media of Memory and the Pre-Modern Economy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Media of Memory and the Pre-Modern Economy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

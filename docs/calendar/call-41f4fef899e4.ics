@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-41f4fef899e4@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: 26th Annual Czech and Slovak Studies Workshop
+DESCRIPTION:Event: 16–17 April 2027\nCity: New York\nFormat: In person\nh
+ ttps://sites.utexas.edu/creees/2026/09/30/cfp-26th-annual-czech-and-slovak
+ -studies-workshop-columbia-university/\nAlways check the details on the or
+ ganizer's website.
+URL:https://sites.utexas.edu/creees/2026/09/30/cfp-26th-annual-czech-and-sl
+ ovak-studies-workshop-columbia-university/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 26th Annual Czech and Slovak Studies Worksh
+ op
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 26th Annual Czech and Slovak Studies Worksh
+ op
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 26th Annual Czech and Slovak Studies Worksho
+ p
+END:VALARM
+END:VEVENT
+END:VCALENDAR

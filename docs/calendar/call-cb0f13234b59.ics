@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cb0f13234b59@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Teaching and taking action in rural areas
+DESCRIPTION:Event: 7–11 July 2027\nCity: Ambazac\nFormat: In person\nhttp
+ s://symposium-rural.sciencesconf.org/?lang=en\nAlways check the details on
+  the organizer's website.
+URL:https://symposium-rural.sciencesconf.org/?lang=en
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Teaching and taking action in rural areas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Teaching and taking action in rural areas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Teaching and taking action in rural areas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

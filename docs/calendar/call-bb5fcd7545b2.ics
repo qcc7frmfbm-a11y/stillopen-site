@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bb5fcd7545b2@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Difficult Dialogues National Resource Center Biennial Con
+ ference
+DESCRIPTION:Event: 25–26 May 2027\nCity: Ann Arbor\nFormat: In person\nht
+ tps://www.difficultdialogues.org/2027-biennial-conference\nAlways check th
+ e details on the organizer's website.
+URL:https://www.difficultdialogues.org/2027-biennial-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Difficult Dialogues National Resource Cente
+ r Biennial Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Difficult Dialogues National Resource Cente
+ r Biennial Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Difficult Dialogues National Resource Center
+  Biennial Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5b79bc6197e3@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Vital Frontiers: Political Myth and Apocalyptic Imaginari
+ es in Silicon Valley
+DESCRIPTION:Event: 3–5 March 2027\nCity: Nijmegen\nFormat: In person\nhtt
+ ps://www.ru.nl/en/about-us/events/vital-frontiers-political-myth-and-apoca
+ lyptic-imaginaries-in-silicon-valley\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.ru.nl/en/about-us/events/vital-frontiers-political-myth-and
+ -apocalyptic-imaginaries-in-silicon-valley
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Vital Frontiers: Political Myth and Apocaly
+ ptic Imaginaries in Silicon Valley
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Vital Frontiers: Political Myth and Apocaly
+ ptic Imaginaries in Silicon Valley
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Vital Frontiers: Political Myth and Apocalyp
+ tic Imaginaries in Silicon Valley
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1839bb204b64@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: RAMiCS 2027: Relational and Algebraic Methods in Computer
+  Science
+DESCRIPTION:Event: 16–20 August 2027\nCity: Hoedspruit\nFormat: In person
+ \nhttps://ramics-conf.github.io/2027\nAlways check the details on the orga
+ nizer's website.
+URL:https://ramics-conf.github.io/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: RAMiCS 2027: Relational and Algebraic Metho
+ ds in Computer Science
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: RAMiCS 2027: Relational and Algebraic Metho
+ ds in Computer Science
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: RAMiCS 2027: Relational and Algebraic Method
+ s in Computer Science
+END:VALARM
+END:VEVENT
+END:VCALENDAR

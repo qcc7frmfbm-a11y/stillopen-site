@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6b141722bee8@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: (Re)Making the (Art) World: Contemporary Fiction and Cult
+ ural Creativity in Spanish\, Portuguese and Beyond
+DESCRIPTION:Event: 2–4 June 2027\nCity: University College Cork\nFormat: 
+ In person\nhttps://call-for-papers.sas.upenn.edu/node/110625\nAlways check
+  the details on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110625
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: (Re)Making the (Art) World: Contemporary Fi
+ ction and Cultural Creativity in Spanish\, Portuguese and Beyond
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: (Re)Making the (Art) World: Contemporary Fi
+ ction and Cultural Creativity in Spanish\, Portuguese and Beyond
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: (Re)Making the (Art) World: Contemporary Fic
+ tion and Cultural Creativity in Spanish\, Portuguese and Beyond
+END:VALARM
+END:VEVENT
+END:VCALENDAR

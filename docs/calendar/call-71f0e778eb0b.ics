@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-71f0e778eb0b@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Digital BAAS 2027 Conference Call for Papers
+DESCRIPTION:Event: 31 March – 2 April 2027\nCity: United Kingdom\nFormat:
+  Online\nhttps://networks.h-net.org/group/announcements/20171039/digital-b
+ aas-2027-conference-call-papers\nAlways check the details on the organizer
+ 's website.
+URL:https://networks.h-net.org/group/announcements/20171039/digital-baas-20
+ 27-conference-call-papers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Digital BAAS 2027 Conference Call for Paper
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Digital BAAS 2027 Conference Call for Paper
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Digital BAAS 2027 Conference Call for Papers
+END:VALARM
+END:VEVENT
+END:VCALENDAR

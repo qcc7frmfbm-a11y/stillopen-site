@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-db53979e2d86@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Transatlantic Slavery and the Archive Conference
+DESCRIPTION:Event: 21–22 June 2027\nCity: Kew\nFormat: In person\nhttps:/
+ /royalhistsoc.org/calendar/transatlantic-slavery-and-the-archive-conferenc
+ e-call-for-papers/\nAlways check the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/transatlantic-slavery-and-the-archive
+ -conference-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Transatlantic Slavery and the Archive Confe
+ rence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Transatlantic Slavery and the Archive Confe
+ rence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Transatlantic Slavery and the Archive Confer
+ ence
+END:VALARM
+END:VEVENT
+END:VCALENDAR

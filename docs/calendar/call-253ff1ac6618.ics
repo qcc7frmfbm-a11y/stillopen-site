@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-253ff1ac6618@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Boundaries\, Barriers\, Lines and Limits
+DESCRIPTION:Event: 16 April 2027\nCity: Leeds\nFormat: In person\nhttps://r
+ oyalhistsoc.org/calendar/asmcf-ssfh-postgraduate-study-day-boundaries-barr
+ iers-lines-and-limits-call-for-papers/\nAlways check the details on the or
+ ganizer's website.
+URL:https://royalhistsoc.org/calendar/asmcf-ssfh-postgraduate-study-day-bou
+ ndaries-barriers-lines-and-limits-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Boundaries\, Barriers\, Lines and Limits
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Boundaries\, Barriers\, Lines and Limits
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Boundaries\, Barriers\, Lines and Limits
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3cdb9ab222b0@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Transitions – Class and its Changing Impacts
+DESCRIPTION:Event: 1 April 2027\nCity: Peel Park Campus\, University of Sal
+ ford\nFormat: In person\nhttps://royalhistsoc.org/calendar/transitions-cla
+ ss-and-its-changing-impacts-call-for-papers/\nAlways check the details on 
+ the organizer's website.
+URL:https://royalhistsoc.org/calendar/transitions-class-and-its-changing-im
+ pacts-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Transitions – Class and its Changing Impa
+ cts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Transitions – Class and its Changing Impa
+ cts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Transitions – Class and its Changing Impac
+ ts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

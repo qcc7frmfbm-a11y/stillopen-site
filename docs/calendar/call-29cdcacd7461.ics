@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-29cdcacd7461@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: 1. Internationale Nutzerkonferenz der GLEN Studie
+DESCRIPTION:Event: 10–11 June 2027\nCity: Heidelberg\nFormat: In person\n
+ http://www.glen-studie.de/events\nAlways check the details on the organize
+ r's website.
+URL:http://www.glen-studie.de/events
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 1. Internationale Nutzerkonferenz der GLEN 
+ Studie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 1. Internationale Nutzerkonferenz der GLEN 
+ Studie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 1. Internationale Nutzerkonferenz der GLEN S
+ tudie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b2ae418f8c6c@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: 2027 Druze Conference: “Druze in the Levant and the Dia
+ spora – Challenges\, Opportunities\, and Global Connections”
+DESCRIPTION:Event: 21–22 October 2027\nCity: Lawrence\, Kansas\nFormat: H
+ ybrid\nhttps://druze.ku.edu/2027druzeconference\nAlways check the details 
+ on the organizer's website.
+URL:https://druze.ku.edu/2027druzeconference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Druze Conference: “Druze in the Leva
+ nt and the Diaspora – Challenges\, Opportunities\, and Global Connection
+ s”
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Druze Conference: “Druze in the Leva
+ nt and the Diaspora – Challenges\, Opportunities\, and Global Connection
+ s”
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Druze Conference: “Druze in the Levan
+ t and the Diaspora – Challenges\, Opportunities\, and Global Connections
+ ”
+END:VALARM
+END:VEVENT
+END:VCALENDAR

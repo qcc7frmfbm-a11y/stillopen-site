@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2248367ca678@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: 2027 on-line CHORD seminars on ‘Retailing and Distribut
+ ion History’
+DESCRIPTION:Event: 23 February – 22 June 2027\nFormat: Online\nhttps://re
+ tailhistory.wordpress.com/2026/10/07/cfp2027/\nAlways check the details on
+  the organizer's website.
+URL:https://retailhistory.wordpress.com/2026/10/07/cfp2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 on-line CHORD seminars on ‘Retailing
+  and Distribution History’
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 on-line CHORD seminars on ‘Retailing
+  and Distribution History’
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 on-line CHORD seminars on ‘Retailing 
+ and Distribution History’
+END:VALARM
+END:VEVENT
+END:VCALENDAR

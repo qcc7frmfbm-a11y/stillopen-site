@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-29ee030a8c89@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: UC Irvine DOP-LPS Graduate Philosophy Conference
+DESCRIPTION:Event: 2 April 2027\nCity: Irvine\nFormat: In person\nhttps://p
+ hilevents.org/event/show/156005\nAlways check the details on the organizer
+ 's website.
+URL:https://philevents.org/event/show/156005
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: UC Irvine DOP-LPS Graduate Philosophy Confe
+ rence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: UC Irvine DOP-LPS Graduate Philosophy Confe
+ rence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: UC Irvine DOP-LPS Graduate Philosophy Confer
+ ence
+END:VALARM
+END:VEVENT
+END:VCALENDAR

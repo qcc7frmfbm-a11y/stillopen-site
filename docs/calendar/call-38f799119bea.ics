@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-38f799119bea@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: ARCE 2027 Annual Meeting
+DESCRIPTION:Event: 16–18 April 2027\nCity: Baltimore\nFormat: In person\n
+ https://sites.brown.edu/archaeologynews/2026/09/28/cfp-arce-2027-annual-me
+ eting/\nAlways check the details on the organizer's website.
+URL:https://sites.brown.edu/archaeologynews/2026/09/28/cfp-arce-2027-annual
+ -meeting/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ARCE 2027 Annual Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ARCE 2027 Annual Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ARCE 2027 Annual Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

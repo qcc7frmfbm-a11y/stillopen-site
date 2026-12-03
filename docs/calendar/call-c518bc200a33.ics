@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c518bc200a33@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Fair Share? Intergenerational Justice in Transnational Pe
+ rspective
+DESCRIPTION:Event: 15–16 November 2027\nCity: Berkeley\nFormat: In person
+ \nhttps://www.ghi-dc.org/events/event/date/fair-share-intergenerational-ju
+ stice-in-transnational-perspective\nAlways check the details on the organi
+ zer's website.
+URL:https://www.ghi-dc.org/events/event/date/fair-share-intergenerational-j
+ ustice-in-transnational-perspective
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Fair Share? Intergenerational Justice in Tr
+ ansnational Perspective
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Fair Share? Intergenerational Justice in Tr
+ ansnational Perspective
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Fair Share? Intergenerational Justice in Tra
+ nsnational Perspective
+END:VALARM
+END:VEVENT
+END:VCALENDAR

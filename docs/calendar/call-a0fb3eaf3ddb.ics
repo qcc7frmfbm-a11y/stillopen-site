@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a0fb3eaf3ddb@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Property\, Capital\, and the Making of Class in African A
+ merican History
+DESCRIPTION:Event: 17–18 June 2027\nCity: Erfurt\nFormat: In person\nhttp
+ s://www.uni-erfurt.de/en/philosophische-fakultaet/seminare-professuren/his
+ torisches-seminar/professuren-des-historischen-seminars/north-american-his
+ tory/team/lara-roessig\nAlways check the details on the organizer's websit
+ e.
+URL:https://www.uni-erfurt.de/en/philosophische-fakultaet/seminare-professu
+ ren/historisches-seminar/professuren-des-historischen-seminars/north-ameri
+ can-history/team/lara-roessig
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Property\, Capital\, and the Making of Clas
+ s in African American History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Property\, Capital\, and the Making of Clas
+ s in African American History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Property\, Capital\, and the Making of Class
+  in African American History
+END:VALARM
+END:VEVENT
+END:VCALENDAR

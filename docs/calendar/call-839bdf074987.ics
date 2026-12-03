@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-839bdf074987@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: IUPAC World Chemistry Congress 2027
+DESCRIPTION:Event: 9–16 July 2027\nCity: Montréal\nFormat: In person\nht
+ tps://iupac2027.org/\nAlways check the details on the organizer's website.
+URL:https://iupac2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: IUPAC World Chemistry Congress 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: IUPAC World Chemistry Congress 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: IUPAC World Chemistry Congress 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

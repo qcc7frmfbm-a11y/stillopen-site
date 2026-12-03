@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d194144cefcd@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Scientific Theories\, Equivalence\, and Quantum Gravity
+DESCRIPTION:Event: 31 May – 4 June 2027\nCity: Amsterdam\nFormat: In pers
+ on\nhttps://www.uva.nl/en/profile/s.deharoolle#Job-Openings-and-Calls\nAlw
+ ays check the details on the organizer's website.
+URL:https://www.uva.nl/en/profile/s.deharoolle#Job-Openings-and-Calls
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Scientific Theories\, Equivalence\, and Qua
+ ntum Gravity
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Scientific Theories\, Equivalence\, and Qua
+ ntum Gravity
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Scientific Theories\, Equivalence\, and Quan
+ tum Gravity
+END:VALARM
+END:VEVENT
+END:VCALENDAR

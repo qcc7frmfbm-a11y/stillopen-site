@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2d7d6385b317@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: Revolution and Empire in the 1830s: The Adriatic\, the Me
+ diterranean\, and the World
+DESCRIPTION:Event: 1–2 October 2027\nCity: Konstanz\nFormat: In person\nh
+ ttps://royalhistsoc.org/calendar/cfp-revolution-and-empire-in-the-1830s-th
+ e-adriatic-the-mediterranean-and-the-world-call-for-papers/\nAlways check 
+ the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/cfp-revolution-and-empire-in-the-1830
+ s-the-adriatic-the-mediterranean-and-the-world-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Revolution and Empire in the 1830s: The Adr
+ iatic\, the Mediterranean\, and the World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Revolution and Empire in the 1830s: The Adr
+ iatic\, the Mediterranean\, and the World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Revolution and Empire in the 1830s: The Adri
+ atic\, the Mediterranean\, and the World
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9a86ed4876c7@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Slavic Studies Reconsidered: Scholarly Practices and Mani
+ festos
+DESCRIPTION:Event: 1–2 May 2027\nCity: Princeton\nFormat: In person\nhttp
+ s://sites.utexas.edu/creees/2026/10/15/cfp-slavic-studies-reconsidred-scho
+ larly-practices-and-manifestos/\nAlways check the details on the organizer
+ 's website.
+URL:https://sites.utexas.edu/creees/2026/10/15/cfp-slavic-studies-reconsidr
+ ed-scholarly-practices-and-manifestos/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Slavic Studies Reconsidered: Scholarly Prac
+ tices and Manifestos
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Slavic Studies Reconsidered: Scholarly Prac
+ tices and Manifestos
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Slavic Studies Reconsidered: Scholarly Pract
+ ices and Manifestos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

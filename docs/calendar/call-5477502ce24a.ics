@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5477502ce24a@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Gender\, Corporeality & Disembodiment in the Online Lingu
+ istic Landscape
+DESCRIPTION:City: Nancy\nFormat: In person\nhttps://sites.google.com/v\nAlw
+ ays check the details on the organizer's website.
+URL:https://sites.google.com/v
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Gender\, Corporeality & Disembodiment in th
+ e Online Linguistic Landscape
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Gender\, Corporeality & Disembodiment in th
+ e Online Linguistic Landscape
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Gender\, Corporeality & Disembodiment in the
+  Online Linguistic Landscape
+END:VALARM
+END:VEVENT
+END:VCALENDAR

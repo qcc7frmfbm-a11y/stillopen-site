@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ae5caa5a1f44@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: The Biennial Conference of the Asian Network for the Phil
+ osophy of the Social Sciences 2027 (ANPOSS 2027)
+DESCRIPTION:Event: 8–9 July 2027\nCity: Seoul\nFormat: In person\nhttps:/
+ /app.oxfordabstracts.com/stages/83237/submitter\nAlways check the details 
+ on the organizer's website.
+URL:https://app.oxfordabstracts.com/stages/83237/submitter
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Biennial Conference of the Asian Networ
+ k for the Philosophy of the Social Sciences 2027 (ANPOSS 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Biennial Conference of the Asian Networ
+ k for the Philosophy of the Social Sciences 2027 (ANPOSS 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Biennial Conference of the Asian Network
+  for the Philosophy of the Social Sciences 2027 (ANPOSS 2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

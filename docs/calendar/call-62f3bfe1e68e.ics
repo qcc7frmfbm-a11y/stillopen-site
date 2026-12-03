@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-62f3bfe1e68e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: Artistic Research Exhibition (ARE 2027) — OFF GRID
+DESCRIPTION:Event: 20 April – 5 May 2027\nCity: Bratislava\nFormat: Hybri
+ d\nhttps://are.filmeu.eu\nAlways check the details on the organizer's webs
+ ite.
+URL:https://are.filmeu.eu
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Artistic Research Exhibition (ARE 2027) —
+  OFF GRID
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Artistic Research Exhibition (ARE 2027) —
+  OFF GRID
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Artistic Research Exhibition (ARE 2027) — 
+ OFF GRID
+END:VALARM
+END:VEVENT
+END:VCALENDAR

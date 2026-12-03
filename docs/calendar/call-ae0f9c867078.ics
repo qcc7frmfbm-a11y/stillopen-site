@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ae0f9c867078@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Language Assessment Research Conference 2027
+DESCRIPTION:City: Hawaiʻi\nFormat: In person\nhttps://sites.google.com/haw
+ aii.edu/larc2027/call-for-proposals\nAlways check the details on the organ
+ izer's website.
+URL:https://sites.google.com/hawaii.edu/larc2027/call-for-proposals
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Language Assessment Research Conference 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Language Assessment Research Conference 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Language Assessment Research Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

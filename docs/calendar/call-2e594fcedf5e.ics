@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2e594fcedf5e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Deadline: COORDINATION 2027: 28th International Conference on Coord
+ ination Models and Languages
+DESCRIPTION:Event: 14–18 June 2027\nCity: Augsburg\nFormat: In person\nht
+ tps://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16461/14--
+ -18-June-2027-COORDINATION-2027-28th-International-Conference-on-Coordinat
+ ion-Models-and-Languages-Augsburg-DE-\nAlways check the details on the org
+ anizer's website.
+URL:https://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16461
+ /14---18-June-2027-COORDINATION-2027-28th-International-Conference-on-Coor
+ dination-Models-and-Languages-Augsburg-DE-
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: COORDINATION 2027: 28th International Confe
+ rence on Coordination Models and Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: COORDINATION 2027: 28th International Confe
+ rence on Coordination Models and Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: COORDINATION 2027: 28th International Confer
+ ence on Coordination Models and Languages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

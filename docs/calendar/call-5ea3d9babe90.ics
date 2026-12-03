@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5ea3d9babe90@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Abstract Deadline
+DESCRIPTION:Event: 6–9 June 2027\nCity: Toronto\nFormat: In person\nhttps
+ ://smdm.org/civicrm/event/info/?reset=1&id=184\nAlways check the details o
+ n the organizer's website.
+URL:https://smdm.org/civicrm/event/info/?reset=1&id=184
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Abstract Deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Abstract Deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Abstract Deadline
+END:VALARM
+END:VEVENT
+END:VCALENDAR

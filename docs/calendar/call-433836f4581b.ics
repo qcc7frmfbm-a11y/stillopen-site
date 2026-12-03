@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-433836f4581b@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Name Studies 2027
+DESCRIPTION:Event: 27–29 March 2027\nCity: United Kingdom\nFormat: In per
+ son\nhttps://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/\
+ nAlways check the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Name Studies 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Name Studies 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Name Studies 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

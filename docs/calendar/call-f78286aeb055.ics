@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-f78286aeb055@still-open
-DTSTAMP:20261202T052640Z
+DTSTAMP:20261203T214944Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Coulisses rédactionnelles et éditoriales. Fabriquer\, f

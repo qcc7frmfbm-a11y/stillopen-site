@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c14ce8312667@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: 4th Inquiry Network Workshop
+DESCRIPTION:Event: 2–3 April 2027\nCity: Memphis\nFormat: In person\nhttp
+ s://inquirynetwork.weebly.com/\nAlways check the details on the organizer'
+ s website.
+URL:https://inquirynetwork.weebly.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 4th Inquiry Network Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 4th Inquiry Network Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 4th Inquiry Network Workshop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

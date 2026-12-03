@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8a60f2fb8810@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Mediating New Worlds: The Transformative Power of Theory 
+ and Practice
+DESCRIPTION:Event: 2 April 2027\nCity: Ottawa\nFormat: In person\nhttps://f
+ orms.gle/qfkr7NLc2RGZhTqG6\nAlways check the details on the organizer's we
+ bsite.
+URL:https://forms.gle/qfkr7NLc2RGZhTqG6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mediating New Worlds: The Transformative Po
+ wer of Theory and Practice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mediating New Worlds: The Transformative Po
+ wer of Theory and Practice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mediating New Worlds: The Transformative Pow
+ er of Theory and Practice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

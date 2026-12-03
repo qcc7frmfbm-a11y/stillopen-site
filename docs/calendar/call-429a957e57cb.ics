@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-429a957e57cb@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Étudier et traduire la variation linguistique : approche
+ s\, enjeux et pratiques
+DESCRIPTION:Event: 25 March 2027\nCity: Paris\nFormat: In person\nhttps://c
+ lea.sorbonne-universite.fr/actualites/colloque-relir-etudier-et-traduire-l
+ a-variation-linguistique-approches-enjeux-et\nAlways check the details on 
+ the organizer's website.
+URL:https://clea.sorbonne-universite.fr/actualites/colloque-relir-etudier-e
+ t-traduire-la-variation-linguistique-approches-enjeux-et
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Étudier et traduire la variation linguisti
+ que : approches\, enjeux et pratiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Étudier et traduire la variation linguisti
+ que : approches\, enjeux et pratiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Étudier et traduire la variation linguistiq
+ ue : approches\, enjeux et pratiques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

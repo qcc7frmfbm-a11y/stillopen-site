@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-eb2202ada1aa@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Insect hormones
+DESCRIPTION:Event: 18–22 April 2027\nCity: Valparaiso\nFormat: In person\
+ nhttp://events.embo.org/\nAlways check the details on the organizer's webs
+ ite.
+URL:http://events.embo.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Insect hormones
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Insect hormones
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Insect hormones
+END:VALARM
+END:VEVENT
+END:VCALENDAR

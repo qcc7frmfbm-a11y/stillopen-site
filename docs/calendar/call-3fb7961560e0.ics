@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3fb7961560e0@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Theoretical Aspects of Rationality & Knowledge (TARK 2027
+ )
+DESCRIPTION:Event: 27–30 July 2027\nCity: Prague\nFormat: In person\nhttp
+ s://www.cs.cas.cz/tark2027/\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://www.cs.cas.cz/tark2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Theoretical Aspects of Rationality & Knowle
+ dge (TARK 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Theoretical Aspects of Rationality & Knowle
+ dge (TARK 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Theoretical Aspects of Rationality & Knowled
+ ge (TARK 2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

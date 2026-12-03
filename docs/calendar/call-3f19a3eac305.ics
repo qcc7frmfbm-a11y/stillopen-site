@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3f19a3eac305@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: 2027 Conference on the Economics of Crime and Justice
+DESCRIPTION:Event: 20–21 May 2027\nCity: Chicago\nFormat: In person\nhttp
+ s://bfi.uchicago.edu/events/event/2027-conference-on-the-economics-of-crim
+ e-and-justice/?occurrence_id=809\nAlways check the details on the organize
+ r's website.
+URL:https://bfi.uchicago.edu/events/event/2027-conference-on-the-economics-
+ of-crime-and-justice/?occurrence_id=809
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Conference on the Economics of Crime a
+ nd Justice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Conference on the Economics of Crime a
+ nd Justice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Conference on the Economics of Crime an
+ d Justice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

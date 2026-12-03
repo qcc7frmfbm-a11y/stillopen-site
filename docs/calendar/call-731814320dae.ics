@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-731814320dae@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Social Norms Conference 2027
+DESCRIPTION:Event: 20–25 June 2027\nCity: Ascona\nFormat: In person\nhttp
+ s://www.suz.uzh.ch/en/SocialNorms_MonteVerita.html\nAlways check the detai
+ ls on the organizer's website.
+URL:https://www.suz.uzh.ch/en/SocialNorms_MonteVerita.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Social Norms Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Social Norms Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Social Norms Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7a80016a7600@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: ‘Watchful’ Women: Transnational Right-Wing and Social
+ ly Conservative Women’s Activism in the Twentieth Century
+DESCRIPTION:Event: 12 May 2027\nCity: Glasgow\nFormat: In person\nhttps://r
+ oyalhistsoc.org/calendar/call-for-papers-watchful-women-transnational-righ
+ t-wing-and-socially-conservative-womens-activism-in-the-twentieth-century-
+ call-for-papers/\nAlways check the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/call-for-papers-watchful-women-transn
+ ational-right-wing-and-socially-conservative-womens-activism-in-the-twenti
+ eth-century-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ‘Watchful’ Women: Transnational Right-W
+ ing and Socially Conservative Women’s Activism in the Twentieth Century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ‘Watchful’ Women: Transnational Right-W
+ ing and Socially Conservative Women’s Activism in the Twentieth Century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ‘Watchful’ Women: Transnational Right-Wi
+ ng and Socially Conservative Women’s Activism in the Twentieth Century
+END:VALARM
+END:VEVENT
+END:VCALENDAR

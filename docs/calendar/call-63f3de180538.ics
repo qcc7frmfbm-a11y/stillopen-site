@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-63f3de180538@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Polizei\, Terrorismus\, Staatsterror: Interdisziplinäre 
+ Perspektiven auf Täter\, Opfer und „Dritte“ seit dem 18. Jahrhundert
+DESCRIPTION:Event: 7–9 July 2027\nCity: Meiningen\nFormat: In person\nhtt
+ ps://polizei.thueringen.de/bildungseinrichtungen/kolloquium_zur_polizeiges
+ chichte\nAlways check the details on the organizer's website.
+URL:https://polizei.thueringen.de/bildungseinrichtungen/kolloquium_zur_poli
+ zeigeschichte
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Polizei\, Terrorismus\, Staatsterror: Inter
+ disziplinäre Perspektiven auf Täter\, Opfer und „Dritte“ seit dem 18
+ . Jahrhundert
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Polizei\, Terrorismus\, Staatsterror: Inter
+ disziplinäre Perspektiven auf Täter\, Opfer und „Dritte“ seit dem 18
+ . Jahrhundert
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Polizei\, Terrorismus\, Staatsterror: Interd
+ isziplinäre Perspektiven auf Täter\, Opfer und „Dritte“ seit dem 18.
+  Jahrhundert
+END:VALARM
+END:VEVENT
+END:VCALENDAR

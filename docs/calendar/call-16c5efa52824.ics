@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-16c5efa52824@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: CiE 2027 – Computability in Europe
+DESCRIPTION:Event: 7–11 June 2027\nCity: Timișoara\nFormat: In person\nh
+ ttps://www.acie.eu/cie-conference-series/\nAlways check the details on the
+  organizer's website.
+URL:https://www.acie.eu/cie-conference-series/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CiE 2027 – Computability in Europe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CiE 2027 – Computability in Europe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CiE 2027 – Computability in Europe
+END:VALARM
+END:VEVENT
+END:VCALENDAR

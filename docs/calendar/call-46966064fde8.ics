@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-46966064fde8@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: University:Future Festivals 2027
+DESCRIPTION:Event: 8–10 June 2027\nCity: Berlin\nFormat: Hybrid\nhttps://
+ festival.hfd.digital/de/universityfuture-festival-2027_call-for-participat
+ ion-2027/\nAlways check the details on the organizer's website.
+URL:https://festival.hfd.digital/de/universityfuture-festival-2027_call-for
+ -participation-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: University:Future Festivals 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: University:Future Festivals 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: University:Future Festivals 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

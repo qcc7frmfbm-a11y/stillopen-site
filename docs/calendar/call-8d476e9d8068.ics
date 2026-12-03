@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8d476e9d8068@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Navigating Systemic Chaos: Hegemony\, Crises and the Tran
+ sformation of the World System | First International Giovanni Arrighi Conf
+ erence
+DESCRIPTION:Event: 16–18 June 2027\nCity: Torino\nFormat: In person\nhttp
+ s://forms.gle/jzTe9MTKLeK59cr58\nAlways check the details on the organizer
+ 's website.
+URL:https://forms.gle/jzTe9MTKLeK59cr58
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Navigating Systemic Chaos: Hegemony\, Crise
+ s and the Transformation of the World System | First International Giovann
+ i Arrighi Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Navigating Systemic Chaos: Hegemony\, Crise
+ s and the Transformation of the World System | First International Giovann
+ i Arrighi Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Navigating Systemic Chaos: Hegemony\, Crises
+  and the Transformation of the World System | First International Giovanni
+  Arrighi Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

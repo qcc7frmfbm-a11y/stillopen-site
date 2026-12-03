@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0140b3b36f19@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Deadline: The 9th Nordic Interdisciplinary Conference on Discourse 
+ and Interaction
+DESCRIPTION:Event: 1–3 December 2027\nCity: South Campus\nFormat: In pers
+ on\nhttps://nors.ku.dk/english/calendar/2026/nordisco/\nAlways check the d
+ etails on the organizer's website.
+URL:https://nors.ku.dk/english/calendar/2026/nordisco/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The 9th Nordic Interdisciplinary Conference
+  on Discourse and Interaction
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The 9th Nordic Interdisciplinary Conference
+  on Discourse and Interaction
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The 9th Nordic Interdisciplinary Conference 
+ on Discourse and Interaction
+END:VALARM
+END:VEVENT
+END:VCALENDAR

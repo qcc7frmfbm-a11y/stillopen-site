@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-96aaf97e4d4a@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: The 69th Annual Conference of the World Social Science As
+ sociation Asian Studies Section
+DESCRIPTION:Event: 31 March – 3 April 2027\nCity: Denver\nFormat: Hybrid\
+ nhttps://www.wssaconference.com/\nAlways check the details on the organize
+ r's website.
+URL:https://www.wssaconference.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The 69th Annual Conference of the World Soc
+ ial Science Association Asian Studies Section
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The 69th Annual Conference of the World Soc
+ ial Science Association Asian Studies Section
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The 69th Annual Conference of the World Soci
+ al Science Association Asian Studies Section
+END:VALARM
+END:VEVENT
+END:VCALENDAR

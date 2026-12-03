@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-63fbf11b1f91@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Global Histories of Working Women. Gender\, Labor and the
+  Boundaries of Work in the Long 20th Century
+DESCRIPTION:Event: 4 November 2027\nCity: Potsdam\nFormat: In person\nhttps
+ ://www.hsozkult.de/event/id/event-165989\nAlways check the details on the 
+ organizer's website.
+URL:https://www.hsozkult.de/event/id/event-165989
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Global Histories of Working Women. Gender\,
+  Labor and the Boundaries of Work in the Long 20th Century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Global Histories of Working Women. Gender\,
+  Labor and the Boundaries of Work in the Long 20th Century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Global Histories of Working Women. Gender\, 
+ Labor and the Boundaries of Work in the Long 20th Century
+END:VALARM
+END:VEVENT
+END:VCALENDAR

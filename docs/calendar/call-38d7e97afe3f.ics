@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-38d7e97afe3f@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Gossip: A Multidisciplinary Conference
+DESCRIPTION:Event: 16–18 June 2027\nCity: Newcastle\nFormat: In person\nh
+ ttps://royalhistsoc.org/calendar/gossip-a-multidisciplinary-conference-new
+ castle-university-uk-call-for-papers/\nAlways check the details on the org
+ anizer's website.
+URL:https://royalhistsoc.org/calendar/gossip-a-multidisciplinary-conference
+ -newcastle-university-uk-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Gossip: A Multidisciplinary Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Gossip: A Multidisciplinary Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Gossip: A Multidisciplinary Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

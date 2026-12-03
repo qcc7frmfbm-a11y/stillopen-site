@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e895798dee7e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: The European Union and the development of international l
+ aw: What influence in a changing world ?
+DESCRIPTION:Event: 31 March 2027\nCity: Paris\nFormat: In person\nhttps://c
+ edin.parisnanterre.fr/index.php/2026/11/26/septieme-journee-dactualite-en-
+ memoire-du-professeur-patrick-daillier/\nAlways check the details on the o
+ rganizer's website.
+URL:https://cedin.parisnanterre.fr/index.php/2026/11/26/septieme-journee-da
+ ctualite-en-memoire-du-professeur-patrick-daillier/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The European Union and the development of i
+ nternational law: What influence in a changing world ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The European Union and the development of i
+ nternational law: What influence in a changing world ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The European Union and the development of in
+ ternational law: What influence in a changing world ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

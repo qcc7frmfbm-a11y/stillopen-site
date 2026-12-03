@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3691f852e473@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Decolonizing Curiosity. Globalität\, Materialität\, Aff
+ ekte
+DESCRIPTION:Event: 23–24 September 2027\nCity: Berlin\nFormat: In person\
+ nhttps://www.hsozkult.de/event/id/event-165955\nAlways check the details o
+ n the organizer's website.
+URL:https://www.hsozkult.de/event/id/event-165955
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Decolonizing Curiosity. Globalität\, Mater
+ ialität\, Affekte
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Decolonizing Curiosity. Globalität\, Mater
+ ialität\, Affekte
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Decolonizing Curiosity. Globalität\, Materi
+ alität\, Affekte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

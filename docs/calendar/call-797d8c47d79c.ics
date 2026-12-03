@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-797d8c47d79c@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: 'Gay Paree' in Print: The Transnational Production and Ci
+ rculation of a Cultural Myth (1860-1960)
+DESCRIPTION:Event: 15 October 2027\nCity: Champs-sur-Marne\nFormat: In pers
+ on\nhttps://corpus.u-picardie.fr/actualites-corpus/cfp-vie-parisienne-mond
+ iale\nAlways check the details on the organizer's website.
+URL:https://corpus.u-picardie.fr/actualites-corpus/cfp-vie-parisienne-mondi
+ ale
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 'Gay Paree' in Print: The Transnational Pro
+ duction and Circulation of a Cultural Myth (1860-1960)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 'Gay Paree' in Print: The Transnational Pro
+ duction and Circulation of a Cultural Myth (1860-1960)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 'Gay Paree' in Print: The Transnational Prod
+ uction and Circulation of a Cultural Myth (1860-1960)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

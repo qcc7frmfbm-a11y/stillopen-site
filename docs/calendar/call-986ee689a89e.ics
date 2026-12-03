@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-986ee689a89e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: 15th Conference of the International Society for First Wo
+ rld War Studies
+DESCRIPTION:Event: 29 September – 1 October 2027\nCity: Kyoto\nFormat: In
+  person\nhttps://royalhistsoc.org/calendar/15th-conference-of-the-internat
+ ional-society-for-first-world-war-studies-29-september-1-october-2027-kyot
+ o-japan-call-for-papers/\nAlways check the details on the organizer's webs
+ ite.
+URL:https://royalhistsoc.org/calendar/15th-conference-of-the-international-
+ society-for-first-world-war-studies-29-september-1-october-2027-kyoto-japa
+ n-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 15th Conference of the International Societ
+ y for First World War Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 15th Conference of the International Societ
+ y for First World War Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 15th Conference of the International Society
+  for First World War Studies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

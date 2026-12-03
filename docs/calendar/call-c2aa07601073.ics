@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c2aa07601073@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Deadline: The Problem of Piracy V: An Interdisciplinary Conference 
+ on Plunder by Sea across the World from the Ancient to the Modern
+DESCRIPTION:Event: 24–25 June 2027\nCity: Glasgow\nFormat: In person\nhtt
+ ps://www.problemofpiracy.com\nAlways check the details on the organizer's 
+ website.
+URL:https://www.problemofpiracy.com
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Problem of Piracy V: An Interdisciplina
+ ry Conference on Plunder by Sea across the World from the Ancient to the M
+ odern
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Problem of Piracy V: An Interdisciplina
+ ry Conference on Plunder by Sea across the World from the Ancient to the M
+ odern
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Problem of Piracy V: An Interdisciplinar
+ y Conference on Plunder by Sea across the World from the Ancient to the Mo
+ dern
+END:VALARM
+END:VEVENT
+END:VCALENDAR

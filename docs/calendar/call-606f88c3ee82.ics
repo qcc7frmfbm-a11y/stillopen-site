@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-606f88c3ee82@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Zagreb Logic Conference 2027
+DESCRIPTION:Event: 26 February – 1 March 2027\nCity: Zagreb\nFormat: In p
+ erson\nhttps://zlc.math.hr/zlc2027\nAlways check the details on the organi
+ zer's website.
+URL:https://zlc.math.hr/zlc2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Zagreb Logic Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Zagreb Logic Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Zagreb Logic Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

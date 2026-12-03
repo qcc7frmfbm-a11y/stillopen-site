@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d0b6bfc53413@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: 2027 Symposium of the Applied Rhetoric Collaborative
+DESCRIPTION:Event: 23–24 April 2027\nFormat: Online\nhttps://call-for-pap
+ ers.sas.upenn.edu/node/110662\nAlways check the details on the organizer's
+  website.
+URL:https://call-for-papers.sas.upenn.edu/node/110662
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Symposium of the Applied Rhetoric Coll
+ aborative
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Symposium of the Applied Rhetoric Coll
+ aborative
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Symposium of the Applied Rhetoric Colla
+ borative
+END:VALARM
+END:VEVENT
+END:VCALENDAR

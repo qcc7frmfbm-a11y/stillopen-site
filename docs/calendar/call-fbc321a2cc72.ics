@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-fbc321a2cc72@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Representations of Female Experience in Pre-Modern Societ
+ ies: A Global Perspective
+DESCRIPTION:Event: 17 March 2027\nhttps://forms.cloud.microsoft/Pages/Respo
+ nsePage.aspx?id=xcLLiu3Ix0KBabpDig2-L7pMTQFiF-pJk1rZ1HZb-dVUQzFUSEs4N08yNU
+ FOMjMzREVLNDZOWVlHQi4u\nAlways check the details on the organizer's websit
+ e.
+URL:https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xcLLiu3Ix0KBab
+ pDig2-L7pMTQFiF-pJk1rZ1HZb-dVUQzFUSEs4N08yNUFOMjMzREVLNDZOWVlHQi4u
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Representations of Female Experience in Pre
+ -Modern Societies: A Global Perspective
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Representations of Female Experience in Pre
+ -Modern Societies: A Global Perspective
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Representations of Female Experience in Pre-
+ Modern Societies: A Global Perspective
+END:VALARM
+END:VEVENT
+END:VCALENDAR

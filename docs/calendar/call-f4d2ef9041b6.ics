@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f4d2ef9041b6@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Deadline: ISCSS + ISCAH 2027: International Scientific Conferences 
+ on Social Sciences and on Arts & Humanities
+DESCRIPTION:Event: 25–30 August 2027\nCity: Albena\nFormat: In person\nht
+ tps://www.sgemsocial.org/\nAlways check the details on the organizer's web
+ site.
+URL:https://www.sgemsocial.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ISCSS + ISCAH 2027: International Scientifi
+ c Conferences on Social Sciences and on Arts & Humanities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ISCSS + ISCAH 2027: International Scientifi
+ c Conferences on Social Sciences and on Arts & Humanities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ISCSS + ISCAH 2027: International Scientific
+  Conferences on Social Sciences and on Arts & Humanities
+END:VALARM
+END:VEVENT
+END:VCALENDAR

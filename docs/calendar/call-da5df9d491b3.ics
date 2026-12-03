@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-da5df9d491b3@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: ASPHS Annual Conference\, Oxford 2027
+DESCRIPTION:Event: 22–25 June 2027\nCity: Oxford\nFormat: In person\nhttp
+ s://royalhistsoc.org/calendar/asphs-annual-conference-oxford-2027-call-for
+ -papers/\nAlways check the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/asphs-annual-conference-oxford-2027-c
+ all-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ASPHS Annual Conference\, Oxford 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ASPHS Annual Conference\, Oxford 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ASPHS Annual Conference\, Oxford 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

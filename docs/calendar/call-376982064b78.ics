@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-376982064b78@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Travels & Intercultural Encounters Throughout the Ages
+DESCRIPTION:Event: 15–17 April 2027\nCity: Kraków\nFormat: In person\nht
+ tps://historia.uj.edu.pl/pl_PL/dla-studentow2/komunikaty-ogloszenia/-/jour
+ nal_content/56_INSTANCE_jbMwtzSiGvnd/11050764/161789759\nAlways check the 
+ details on the organizer's website.
+URL:https://historia.uj.edu.pl/pl_PL/dla-studentow2/komunikaty-ogloszenia/-
+ /journal_content/56_INSTANCE_jbMwtzSiGvnd/11050764/161789759
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Travels & Intercultural Encounters Througho
+ ut the Ages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Travels & Intercultural Encounters Througho
+ ut the Ages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Travels & Intercultural Encounters Throughou
+ t the Ages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

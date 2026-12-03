@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ce4681da83a6@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Voices and Silences in the Lives and Histories of Women R
+ eligious
+DESCRIPTION:Event: 17–18 June 2027\nCity: KADOC KU Leuven\nFormat: In per
+ son\nhttps://historyofwomenreligious.org/call-for-papers-2025/\nAlways che
+ ck the details on the organizer's website.
+URL:https://historyofwomenreligious.org/call-for-papers-2025/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Voices and Silences in the Lives and Histor
+ ies of Women Religious
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Voices and Silences in the Lives and Histor
+ ies of Women Religious
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Voices and Silences in the Lives and Histori
+ es of Women Religious
+END:VALARM
+END:VEVENT
+END:VCALENDAR

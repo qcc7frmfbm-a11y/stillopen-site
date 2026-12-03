@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5e2a5969d11b@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Deadline: 52nd IUPAC World Polymer Congress (MACRO 2028)
+DESCRIPTION:Event: 28–31 August 2028\nCity: Strasbourg\nFormat: In person
+ \nhttps://www.macro2028.org\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://www.macro2028.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 52nd IUPAC World Polymer Congress (MACRO 20
+ 28)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 52nd IUPAC World Polymer Congress (MACRO 20
+ 28)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 52nd IUPAC World Polymer Congress (MACRO 202
+ 8)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

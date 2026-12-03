@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c4afb57facf9@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: CLMPST 2027: The 18th edition of the International Congre
+ ss of Logic\, Methodology and Philosophy of Science and Technology
+DESCRIPTION:Event: 23–28 August 2027\nCity: Kōbe\nFormat: In person\nhtt
+ ps://clmpst2027.org/\nAlways check the details on the organizer's website.
+URL:https://clmpst2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CLMPST 2027: The 18th edition of the Intern
+ ational Congress of Logic\, Methodology and Philosophy of Science and Tech
+ nology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CLMPST 2027: The 18th edition of the Intern
+ ational Congress of Logic\, Methodology and Philosophy of Science and Tech
+ nology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CLMPST 2027: The 18th edition of the Interna
+ tional Congress of Logic\, Methodology and Philosophy of Science and Techn
+ ology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

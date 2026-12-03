@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-664ad6aea80f@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: 18th European Graduate Network Conference
+DESCRIPTION:Event: 22–23 April 2027\nCity: London\nFormat: In person\nhtt
+ ps://www.lse.ac.uk/european-institute/news/2026-27/the-european-institute-
+ to-host-18th-european-graduate-network-conference\nAlways check the detail
+ s on the organizer's website.
+URL:https://www.lse.ac.uk/european-institute/news/2026-27/the-european-inst
+ itute-to-host-18th-european-graduate-network-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 18th European Graduate Network Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 18th European Graduate Network Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 18th European Graduate Network Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

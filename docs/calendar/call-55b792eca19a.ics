@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-55b792eca19a@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Biennial International Conference of the Society for Phil
+ osophy and Technology 2027
+DESCRIPTION:Event: 16–19 June 2027\nCity: Beijing\nFormat: In person\nhtt
+ ps://www.4tu.nl/ethics/news/biennial-international-conference-of-the-socie
+ ty-for-philosophy-and-technology-2027/\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.4tu.nl/ethics/news/biennial-international-conference-of-the
+ -society-for-philosophy-and-technology-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Biennial International Conference of the So
+ ciety for Philosophy and Technology 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Biennial International Conference of the So
+ ciety for Philosophy and Technology 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Biennial International Conference of the Soc
+ iety for Philosophy and Technology 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

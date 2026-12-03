@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2ee187208a7e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Geschichte der Luftrüstung in Deutschland von 1920 bis 1
+ 970
+DESCRIPTION:Event: 15–16 July 2027\nCity: München\nFormat: In person\nht
+ tps://www.hsozkult.de/event/id/event-166020\nAlways check the details on t
+ he organizer's website.
+URL:https://www.hsozkult.de/event/id/event-166020
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Geschichte der Luftrüstung in Deutschland 
+ von 1920 bis 1970
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Geschichte der Luftrüstung in Deutschland 
+ von 1920 bis 1970
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Geschichte der Luftrüstung in Deutschland v
+ on 1920 bis 1970
+END:VALARM
+END:VEVENT
+END:VCALENDAR

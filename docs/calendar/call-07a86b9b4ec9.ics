@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-07a86b9b4ec9@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: 40th International Workshop on Description Logics
+DESCRIPTION:Event: 8–11 July 2027\nCity: Amsterdam\nFormat: In person\nht
+ tps://dl-2027.github.io\nAlways check the details on the organizer's websi
+ te.
+URL:https://dl-2027.github.io
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 40th International Workshop on Description 
+ Logics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 40th International Workshop on Description 
+ Logics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 40th International Workshop on Description L
+ ogics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

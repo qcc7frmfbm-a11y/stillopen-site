@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f608745b6b48@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Shared Society in the Post-Ottoman World
+DESCRIPTION:Event: 19–21 July 2027\nCity: Jerusalem\nFormat: In person\nh
+ ttps://networks.h-net.org/group/announcements/20171181/call-presentations-
+ shared-society-post-ottoman-world\nAlways check the details on the organiz
+ er's website.
+URL:https://networks.h-net.org/group/announcements/20171181/call-presentati
+ ons-shared-society-post-ottoman-world
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Shared Society in the Post-Ottoman World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Shared Society in the Post-Ottoman World
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Shared Society in the Post-Ottoman World
+END:VALARM
+END:VEVENT
+END:VCALENDAR

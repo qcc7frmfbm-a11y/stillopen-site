@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2297538a6195@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: Horizons of Uncertainty: Early Modern Storms and Obscured
+  Vision
+DESCRIPTION:Event: 28 January 2028\nCity: Los Angeles\nFormat: In person\nh
+ ttps://networks.h-net.org/group/announcements/20171186/cfp-horizons-uncert
+ ainty-early-modern-storms-and-obscured-vision\nAlways check the details on
+  the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20171186/cfp-horizons-un
+ certainty-early-modern-storms-and-obscured-vision
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Horizons of Uncertainty: Early Modern Storm
+ s and Obscured Vision
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Horizons of Uncertainty: Early Modern Storm
+ s and Obscured Vision
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Horizons of Uncertainty: Early Modern Storms
+  and Obscured Vision
+END:VALARM
+END:VEVENT
+END:VCALENDAR

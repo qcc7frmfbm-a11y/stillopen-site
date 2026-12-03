@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-29f966b983d2@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Das Spiel/Spielen (Play/Playing)
+DESCRIPTION:Event: 24–26 November 2027\nCity: Western Australia\nFormat: 
+ In person\nhttps://networks.h-net.org/group/announcements/20171010/cfp-das
+ -spielspielen-playplaying-2027-conference-german-studies\nAlways check the
+  details on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20171010/cfp-das-spielsp
+ ielen-playplaying-2027-conference-german-studies
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Das Spiel/Spielen (Play/Playing)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Das Spiel/Spielen (Play/Playing)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Das Spiel/Spielen (Play/Playing)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

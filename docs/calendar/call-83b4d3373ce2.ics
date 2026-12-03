@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-83b4d3373ce2@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: Growth\, Innovation and Geopolitics in Competition Law
+DESCRIPTION:Event: 28 April 2027\nCity: Liberty Building\nFormat: In person
+ \nhttps://www.tickettailor.com/events/schooloflawuniversityofleeds/2534904
+ \nAlways check the details on the organizer's website.
+URL:https://www.tickettailor.com/events/schooloflawuniversityofleeds/253490
+ 4
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Growth\, Innovation and Geopolitics in Comp
+ etition Law
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Growth\, Innovation and Geopolitics in Comp
+ etition Law
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Growth\, Innovation and Geopolitics in Compe
+ tition Law
+END:VALARM
+END:VEVENT
+END:VCALENDAR

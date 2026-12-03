@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3b6df5f0d33c@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Economic Warfare\, Sanctions\, Blockades\, and Enemy Prop
+ erty in Modern History (1790s–2020s)
+DESCRIPTION:Event: 23–24 September 2027\nCity: Napoli\nFormat: In person\
+ nhttps://networks.h-net.org/group/announcements/20170986/economic-warfare-
+ sanctions-blockades-and-enemy-property-modern-history\nAlways check the de
+ tails on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20170986/economic-warfar
+ e-sanctions-blockades-and-enemy-property-modern-history
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Economic Warfare\, Sanctions\, Blockades\, 
+ and Enemy Property in Modern History (1790s–2020s)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Economic Warfare\, Sanctions\, Blockades\, 
+ and Enemy Property in Modern History (1790s–2020s)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Economic Warfare\, Sanctions\, Blockades\, a
+ nd Enemy Property in Modern History (1790s–2020s)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bbd8bdfc1676@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Second World War Studies Showcase
+DESCRIPTION:Event: 20 March 2027\nCity: Edinburgh\nFormat: In person\nhttps
+ ://royalhistsoc.org/calendar/second-world-war-studies-showcase/\nAlways ch
+ eck the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/second-world-war-studies-showcase/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Second World War Studies Showcase
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Second World War Studies Showcase
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Second World War Studies Showcase
+END:VALARM
+END:VEVENT
+END:VCALENDAR

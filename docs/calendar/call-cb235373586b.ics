@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cb235373586b@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Conversations 2027
+DESCRIPTION:Event: 11–12 March 2027\nCity: Nova Scotia\nFormat: Online\nh
+ ttps://www.dal.ca/faculty/health/socialwork/news-events/conversations-an-i
+ nternational-conference.html\nAlways check the details on the organizer's 
+ website.
+URL:https://www.dal.ca/faculty/health/socialwork/news-events/conversations-
+ an-international-conference.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Conversations 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Conversations 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Conversations 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

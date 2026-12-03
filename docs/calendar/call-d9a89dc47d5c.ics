@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d9a89dc47d5c@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Borders and Borderlands
+DESCRIPTION:Event: 20 March 2027\nCity: Halifax\nFormat: In person\nhttps:/
+ /sites.brown.edu/archaeologynews/2026/11/30/call-for-abstracts-borders-and
+ -borderlands-dalhousie-graduate-history-society-conference-2027/\nAlways c
+ heck the details on the organizer's website.
+URL:https://sites.brown.edu/archaeologynews/2026/11/30/call-for-abstracts-b
+ orders-and-borderlands-dalhousie-graduate-history-society-conference-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Borders and Borderlands
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Borders and Borderlands
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Borders and Borderlands
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d5a39d5f896a@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Tableaux 2027
+DESCRIPTION:Event: 27 September – 1 October 2027\nCity: Marseille\nFormat
+ : In person\nhttps://tableaux-frocos27.lis-lab.fr/index.html\nAlways check
+  the details on the organizer's website.
+URL:https://tableaux-frocos27.lis-lab.fr/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Tableaux 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Tableaux 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Tableaux 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

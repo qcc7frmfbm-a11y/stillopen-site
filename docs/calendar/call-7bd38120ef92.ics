@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7bd38120ef92@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Future of Journalism Conference 2027
+DESCRIPTION:Event: 9–10 September 2027\nCity: Cardiff\nFormat: In person\
+ nhttps://lnkd.in/eXQXHpsj\nAlways check the details on the organizer's web
+ site.
+URL:https://lnkd.in/eXQXHpsj
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Future of Journalism Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Future of Journalism Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Future of Journalism Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

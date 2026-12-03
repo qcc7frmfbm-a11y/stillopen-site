@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-52a77b29223e@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Targeting proteolysis at the membrane: mechanisms\, funct
+ ion and therapeutic harnessing
+DESCRIPTION:Event: 19–22 April 2027\nCity: Spa\nFormat: In person\nhttp:/
+ /events.embo.org/\nAlways check the details on the organizer's website.
+URL:http://events.embo.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Targeting proteolysis at the membrane: mech
+ anisms\, function and therapeutic harnessing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Targeting proteolysis at the membrane: mech
+ anisms\, function and therapeutic harnessing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Targeting proteolysis at the membrane: mecha
+ nisms\, function and therapeutic harnessing
+END:VALARM
+END:VEVENT
+END:VCALENDAR

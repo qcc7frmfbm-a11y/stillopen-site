@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cb4117d08cc3@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Deadline: The Human Measure – Art\, Memory and the Spaces We Shar
+ e
+DESCRIPTION:Event: 12–15 May 2027\nCity: Bologna\nFormat: Hybrid\nhttps:/
+ /sgemitaly.org\nAlways check the details on the organizer's website.
+URL:https://sgemitaly.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Human Measure – Art\, Memory and the 
+ Spaces We Share
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Human Measure – Art\, Memory and the 
+ Spaces We Share
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Human Measure – Art\, Memory and the S
+ paces We Share
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a6c69ce4f277@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Männlichkeit und Vaterschaft: Aktuelle Forschungsperspek
+ tiven
+DESCRIPTION:Event: 23–24 September 2027\nCity: Duisburg-Essen\nFormat: In
+  person\nhttps://soziologie.de/call-for-papers/news/article/default-be886a
+ 49ffba8de1bd8ed4e94b234de3\nAlways check the details on the organizer's we
+ bsite.
+URL:https://soziologie.de/call-for-papers/news/article/default-be886a49ffba
+ 8de1bd8ed4e94b234de3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Männlichkeit und Vaterschaft: Aktuelle For
+ schungsperspektiven
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Männlichkeit und Vaterschaft: Aktuelle For
+ schungsperspektiven
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Männlichkeit und Vaterschaft: Aktuelle Fors
+ chungsperspektiven
+END:VALARM
+END:VEVENT
+END:VCALENDAR

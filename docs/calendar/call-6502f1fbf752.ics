@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6502f1fbf752@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: 2027 Cambridge Graduate Conference in Political Thought a
+ nd Intellectual History
+DESCRIPTION:Event: 18 June 2027\nCity: Winstanley Lecture Theatre\, Trinity
+  College\, Cambridge\nFormat: In person\nhttps://docs.google.com/forms/d/e
+ /1FAIpQLScUtei3mGpuPpMFELiOPZYSutdl4CwH3wbU2EHwPnnYElCUYw/viewform\nAlways
+  check the details on the organizer's website.
+URL:https://docs.google.com/forms/d/e/1FAIpQLScUtei3mGpuPpMFELiOPZYSutdl4Cw
+ H3wbU2EHwPnnYElCUYw/viewform
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Cambridge Graduate Conference in Polit
+ ical Thought and Intellectual History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Cambridge Graduate Conference in Polit
+ ical Thought and Intellectual History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Cambridge Graduate Conference in Politi
+ cal Thought and Intellectual History
+END:VALARM
+END:VEVENT
+END:VCALENDAR

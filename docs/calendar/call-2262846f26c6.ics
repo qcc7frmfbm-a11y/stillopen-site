@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2262846f26c6@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Lust auf Zerstörung? Wurzeln menschlicher Destruktivitä
+ t und biophile Antworten
+DESCRIPTION:Event: 23–25 April 2027\nCity: Ev. Akademie Hofgeismar\nForma
+ t: In person\nhttps://soziologie.de/call-for-papers/news/article/default-0
+ 6186eeea2d957e68943c2f4951ea92a\nAlways check the details on the organizer
+ 's website.
+URL:https://soziologie.de/call-for-papers/news/article/default-06186eeea2d9
+ 57e68943c2f4951ea92a
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Lust auf Zerstörung? Wurzeln menschlicher 
+ Destruktivität und biophile Antworten
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Lust auf Zerstörung? Wurzeln menschlicher 
+ Destruktivität und biophile Antworten
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Lust auf Zerstörung? Wurzeln menschlicher D
+ estruktivität und biophile Antworten
+END:VALARM
+END:VEVENT
+END:VCALENDAR

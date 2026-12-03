@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4113cad88755@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: Centering the Human in Networked Activism: Care\, Vulnera
+ bility\, and Lived Experience
+DESCRIPTION:Event: 2 June 2027\nCity: James McCune Smith Building\, Univers
+ ity of Glasgow\nFormat: In person\nhttps://cts.ku.dk/projects/to-use-or-no
+ t-to-use/events/ica-2027-preconference/\nAlways check the details on the o
+ rganizer's website.
+URL:https://cts.ku.dk/projects/to-use-or-not-to-use/events/ica-2027-preconf
+ erence/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Centering the Human in Networked Activism: 
+ Care\, Vulnerability\, and Lived Experience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Centering the Human in Networked Activism: 
+ Care\, Vulnerability\, and Lived Experience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Centering the Human in Networked Activism: C
+ are\, Vulnerability\, and Lived Experience
+END:VALARM
+END:VEVENT
+END:VCALENDAR

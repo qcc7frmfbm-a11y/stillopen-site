@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e1fa30d11256@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Mit Widersprüchen forschen. Potentiale der Dialektik fü
+ r die qualitative Sozialforschung
+DESCRIPTION:Event: 17 March 2027\nCity: Frankfurt am Main\nFormat: In perso
+ n\nhttps://soziologie.de/call-for-papers/news/article/mit-widerspruechen-f
+ orschen-potentiale-der-dialektik-fuer-die-qualitative-sozialforschung\nAlw
+ ays check the details on the organizer's website.
+URL:https://soziologie.de/call-for-papers/news/article/mit-widerspruechen-f
+ orschen-potentiale-der-dialektik-fuer-die-qualitative-sozialforschung
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mit Widersprüchen forschen. Potentiale der
+  Dialektik für die qualitative Sozialforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mit Widersprüchen forschen. Potentiale der
+  Dialektik für die qualitative Sozialforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mit Widersprüchen forschen. Potentiale der 
+ Dialektik für die qualitative Sozialforschung
+END:VALARM
+END:VEVENT
+END:VCALENDAR

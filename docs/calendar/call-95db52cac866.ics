@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-95db52cac866@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: The Function of Humour: A Transdisciplinary Conference
+DESCRIPTION:Event: 20–21 January 2027\nFormat: Online\nhttps://forms.gle/
+ 6maWcUFRybavEZYb7\nAlways check the details on the organizer's website.
+URL:https://forms.gle/6maWcUFRybavEZYb7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Function of Humour: A Transdisciplinary
+  Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Function of Humour: A Transdisciplinary
+  Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Function of Humour: A Transdisciplinary 
+ Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

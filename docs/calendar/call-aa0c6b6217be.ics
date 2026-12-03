@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-aa0c6b6217be@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Deadline: Ozarks Studies Association Annual Meeting
+DESCRIPTION:Event: 9 April 2027\nCity: West Plains\nFormat: In person\nhttp
+ s://networks.h-net.org/group/announcements/20171296/ozarks-studies-associa
+ tion-annual-meeting\nAlways check the details on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20171296/ozarks-studies-
+ association-annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ozarks Studies Association Annual Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ozarks Studies Association Annual Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ozarks Studies Association Annual Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

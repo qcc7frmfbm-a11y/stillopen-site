@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-568e1e295df5@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Düsseldorfer Forum für Politische Kommunikation
+DESCRIPTION:Event: 19 March 2027\nCity: Düsseldorf\nFormat: In person\nhtt
+ ps://soziologie.de/call-for-papers/news/article/duesseldorfer-forum-fuer-p
+ olitische-kommunikation\nAlways check the details on the organizer's websi
+ te.
+URL:https://soziologie.de/call-for-papers/news/article/duesseldorfer-forum-
+ fuer-politische-kommunikation
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Düsseldorfer Forum für Politische Kommuni
+ kation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Düsseldorfer Forum für Politische Kommuni
+ kation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Düsseldorfer Forum für Politische Kommunik
+ ation
+END:VALARM
+END:VEVENT
+END:VCALENDAR

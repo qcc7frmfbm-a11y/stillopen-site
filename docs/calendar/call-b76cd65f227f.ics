@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b76cd65f227f@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: 32nd Transatlantic Doctoral Seminar: German History from 
+ the 18th Century to the Present
+DESCRIPTION:Event: 1–2 July 2027\nCity: Magdalen College\nFormat: In pers
+ on\nhttps://www.ghi-dc.org/events/event/date/32nd-transatlantic-doctoral-s
+ eminar-german-history-from-the-18th-century-to-the-present\nAlways check t
+ he details on the organizer's website.
+URL:https://www.ghi-dc.org/events/event/date/32nd-transatlantic-doctoral-se
+ minar-german-history-from-the-18th-century-to-the-present
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 32nd Transatlantic Doctoral Seminar: German
+  History from the 18th Century to the Present
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 32nd Transatlantic Doctoral Seminar: German
+  History from the 18th Century to the Present
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 32nd Transatlantic Doctoral Seminar: German 
+ History from the 18th Century to the Present
+END:VALARM
+END:VEVENT
+END:VCALENDAR

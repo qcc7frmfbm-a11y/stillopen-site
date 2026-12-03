@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dfa311fda226@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Lutheranism and the British Isles
+DESCRIPTION:Event: 15–16 June 2027\nCity: Fife\nFormat: In person\nhttps:
+ //royalhistsoc.org/calendar/call-for-papers-lutheranism-and-the-british-is
+ les-university-of-st-andrews-15-16-june-2027-call-for-papers/\nAlways chec
+ k the details on the organizer's website.
+URL:https://royalhistsoc.org/calendar/call-for-papers-lutheranism-and-the-b
+ ritish-isles-university-of-st-andrews-15-16-june-2027-call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Lutheranism and the British Isles
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Lutheranism and the British Isles
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Lutheranism and the British Isles
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f0921ddbf85a@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: ECPR Joint Sessions of Workshops 2027
+DESCRIPTION:Event: 1–4 June 2027\nCity: Trieste\nFormat: In person\nhttps
+ ://ecpr.eu/JointSessions\nAlways check the details on the organizer's webs
+ ite.
+URL:https://ecpr.eu/JointSessions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ECPR Joint Sessions of Workshops 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ECPR Joint Sessions of Workshops 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ECPR Joint Sessions of Workshops 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

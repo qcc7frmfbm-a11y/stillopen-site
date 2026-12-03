@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2ae285032f34@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Deadline: BUILT ENVIRONMENT PEDAGOGY - Embedding Conservation Value
+ s
+DESCRIPTION:Event: 28–30 June 2027\nCity: Dublin\nFormat: Hybrid\nhttps:/
+ /amps-research.com/dublin-design-education/\nAlways check the details on t
+ he organizer's website.
+URL:https://amps-research.com/dublin-design-education/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: BUILT ENVIRONMENT PEDAGOGY - Embedding Cons
+ ervation Values
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: BUILT ENVIRONMENT PEDAGOGY - Embedding Cons
+ ervation Values
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: BUILT ENVIRONMENT PEDAGOGY - Embedding Conse
+ rvation Values
+END:VALARM
+END:VEVENT
+END:VCALENDAR

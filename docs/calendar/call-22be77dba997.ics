@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-22be77dba997@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Rotman Graduate Student Conference
+DESCRIPTION:Event: 29–30 May 2027\nCity: London\nFormat: In person\nhttps
+ ://www.4tu.nl/ethics/news/Rotman%20Graduate%20Student%20Conference/\nAlway
+ s check the details on the organizer's website.
+URL:https://www.4tu.nl/ethics/news/Rotman%20Graduate%20Student%20Conference
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rotman Graduate Student Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rotman Graduate Student Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rotman Graduate Student Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

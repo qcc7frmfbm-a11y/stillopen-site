@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-650411283869@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Postcolonial\, decolonial\, authentic? (Re-)imagining tou
+ rism in the 21st century
+DESCRIPTION:Event: 4–5 March 2027\nCity: Potsdam\nFormat: In person\nhttp
+ s://www.uni-potsdam.de/en/romanistik-uth/1/projekte/language-and-tourism/t
+ ourism-conference-2027\nAlways check the details on the organizer's websit
+ e.
+URL:https://www.uni-potsdam.de/en/romanistik-uth/1/projekte/language-and-to
+ urism/tourism-conference-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Postcolonial\, decolonial\, authentic? (Re-
+ )imagining tourism in the 21st century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Postcolonial\, decolonial\, authentic? (Re-
+ )imagining tourism in the 21st century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Postcolonial\, decolonial\, authentic? (Re-)
+ imagining tourism in the 21st century
+END:VALARM
+END:VEVENT
+END:VCALENDAR

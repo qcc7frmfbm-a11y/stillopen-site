@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6f3804584e72@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Deadline: The Art of Storytelling: Archetypes in Focus
+DESCRIPTION:Event: 29–30 May 2027\nCity: Oxford\nFormat: Hybrid\nhttps://
+ call-for-papers.sas.upenn.edu/node/110694\nAlways check the details on the
+  organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110694
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Art of Storytelling: Archetypes in Focu
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Art of Storytelling: Archetypes in Focu
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Art of Storytelling: Archetypes in Focus
+END:VALARM
+END:VEVENT
+END:VCALENDAR

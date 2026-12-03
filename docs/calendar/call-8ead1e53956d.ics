@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8ead1e53956d@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Florida State University's Minorities and Philosophy Annu
+ al Graduate Philosophy Conference
+DESCRIPTION:Event: 2–3 April 2027\nCity: Tallahassee\nFormat: In person\n
+ https://fsu.qualtrics.com/jfe/form/SV_dd0zXHYpBX0VFL8\nAlways check the de
+ tails on the organizer's website.
+URL:https://fsu.qualtrics.com/jfe/form/SV_dd0zXHYpBX0VFL8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Florida State University's Minorities and P
+ hilosophy Annual Graduate Philosophy Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Florida State University's Minorities and P
+ hilosophy Annual Graduate Philosophy Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Florida State University's Minorities and Ph
+ ilosophy Annual Graduate Philosophy Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

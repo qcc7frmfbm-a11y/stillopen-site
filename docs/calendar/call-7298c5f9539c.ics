@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7298c5f9539c@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Materialities of the Photographic Image
+DESCRIPTION:Event: 26–27 May 2027\nCity: Toulouse\nFormat: In person\nhtt
+ ps://arthist.net/archive/58083\nAlways check the details on the organizer'
+ s website.
+URL:https://arthist.net/archive/58083
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Materialities of the Photographic Image
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Materialities of the Photographic Image
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Materialities of the Photographic Image
+END:VALARM
+END:VEVENT
+END:VCALENDAR

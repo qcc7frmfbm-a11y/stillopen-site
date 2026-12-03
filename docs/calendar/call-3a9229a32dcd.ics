@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3a9229a32dcd@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deadline: Design History Society Annual Conference
+DESCRIPTION:Event: 2–4 September 2027\nCity: London\nFormat: In person\nh
+ ttps://www.arts.ac.uk/colleges/chelsea-college-of-arts/research-at-chelsea
+ /veiling-unveiling-design-conference\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.arts.ac.uk/colleges/chelsea-college-of-arts/research-at-che
+ lsea/veiling-unveiling-design-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Design History Society Annual Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Design History Society Annual Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Design History Society Annual Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

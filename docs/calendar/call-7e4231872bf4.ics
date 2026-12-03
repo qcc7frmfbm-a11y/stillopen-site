@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7e4231872bf4@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 2027 Nordic Association for American Studies
+DESCRIPTION:Event: 19–21 May 2027\nCity: Aalborg\nFormat: In person\nhttp
+ s://sites.google.com/view/daasdk/events/upcoming-events?authuser=0\nAlways
+  check the details on the organizer's website.
+URL:https://sites.google.com/view/daasdk/events/upcoming-events?authuser=0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 Nordic Association for American Studie
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 Nordic Association for American Studie
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 Nordic Association for American Studies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

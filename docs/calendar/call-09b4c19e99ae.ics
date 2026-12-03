@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-09b4c19e99ae@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: International Conference DICAS 2027
+DESCRIPTION:Event: 25–27 February 2027\nCity: Porto\nFormat: In person\nh
+ ttps://id.letras.up.pt/dicas/\nAlways check the details on the organizer's
+  website.
+URL:https://id.letras.up.pt/dicas/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International Conference DICAS 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International Conference DICAS 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International Conference DICAS 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

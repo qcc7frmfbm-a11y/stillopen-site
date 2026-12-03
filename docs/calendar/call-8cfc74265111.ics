@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8cfc74265111@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Medieval History Seminar 2027
+DESCRIPTION:Event: 6–8 October 2027\nCity: London\nFormat: In person\nhtt
+ ps://www.ghil.ac.uk/events/conferences-and-workshops/medieval-history-semi
+ nar-2027\nAlways check the details on the organizer's website.
+URL:https://www.ghil.ac.uk/events/conferences-and-workshops/medieval-histor
+ y-seminar-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Medieval History Seminar 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Medieval History Seminar 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Medieval History Seminar 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

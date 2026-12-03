@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f82e0b87cfae@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: 29. Internationale Konferenz für Pflegephilosophie
+DESCRIPTION:Event: 28–30 July 2027\nCity: Berlin\nFormat: Hybrid\nhttps:/
+ /ipons2027.com/de/\nAlways check the details on the organizer's website.
+URL:https://ipons2027.com/de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 29. Internationale Konferenz für Pflegephi
+ losophie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 29. Internationale Konferenz für Pflegephi
+ losophie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 29. Internationale Konferenz für Pflegephil
+ osophie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-979207dde009@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Translation\, Interpreting & Culture 2027 – Diversity\,
+  Inclusion and Language Justice
+DESCRIPTION:Event: 22–24 September 2027\nCity: Nitra\nFormat: In person\n
+ https://www.tic-conference.eu/en/aims-and-purpose/\nAlways check the detai
+ ls on the organizer's website.
+URL:https://www.tic-conference.eu/en/aims-and-purpose/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Translation\, Interpreting & Culture 2027 
+ – Diversity\, Inclusion and Language Justice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Translation\, Interpreting & Culture 2027 
+ – Diversity\, Inclusion and Language Justice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Translation\, Interpreting & Culture 2027 
+ – Diversity\, Inclusion and Language Justice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

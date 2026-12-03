@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ce32a144ac3f@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Comprendre l’ironie : entre psycholinguistique et didac
+ tique
+DESCRIPTION:Event: 5 May 2027\nCity: Brest\nFormat: Hybrid\nhttps://calenda
+ .org/1447731\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1447731
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Comprendre l’ironie : entre psycholinguis
+ tique et didactique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Comprendre l’ironie : entre psycholinguis
+ tique et didactique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Comprendre l’ironie : entre psycholinguist
+ ique et didactique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

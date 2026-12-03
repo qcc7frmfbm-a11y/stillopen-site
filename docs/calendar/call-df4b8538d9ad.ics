@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-df4b8538d9ad@still-open
+DTSTAMP:20261203T214944Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Social Norms: Ontology\, Applications and Critique
+DESCRIPTION:Event: 11–12 March 2027\nCity: Torino\nFormat: In person\nhtt
+ ps://philevents.org/event/show/155445\nAlways check the details on the org
+ anizer's website.
+URL:https://philevents.org/event/show/155445
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Social Norms: Ontology\, Applications and C
+ ritique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Social Norms: Ontology\, Applications and C
+ ritique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Social Norms: Ontology\, Applications and Cr
+ itique
+END:VALARM
+END:VEVENT
+END:VCALENDAR
