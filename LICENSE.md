@@ -16,7 +16,9 @@ Commercial use of the data requires written permission from the authors.
 
 ## Not covered by CC BY-NC-SA 4.0
 
-- Call titles and announcement texts, including the excerpts used for matching, belong to the
-  organizers of each call and to the sites that published them.
+- Call titles, the names of panels, sessions and themes taken from calls (`sections`) and
+  announcement texts belong to the organizers of each call and to the sites that published them.
+  Announcement texts are not published here: for matching, `docs/data.json` holds only the words
+  of each text, without their order (`tw`, `sw`).
 - The site's own texts, visual design, logo and code (HTML, CSS, JavaScript and the scripts that
   build the site): all rights reserved.
