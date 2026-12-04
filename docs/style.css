@@ -76,6 +76,8 @@ header h1 { margin: 0 0 6px; font-size: 1.7rem; }
    ширина и высота плитки считались по-разному, и плитка обрезалась справа (04.12) */
 .brand { display: flex; align-items: center; gap: .3em; }
 a.brand { display: inline-flex; }
+.brand-home { display: inline-flex; align-items: center; gap: .3em; color: inherit; text-decoration: none; border-radius: 8px; }
+.brand-home:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .brand .logo { flex: none; width: .94em; height: .94em; }
 /* подстраницы (призыв, дисциплина): название сайта – не h1, но выглядит так же */
 header .site-name { margin: 0 0 6px; font-size: 1.7rem; font-weight: 700; line-height: 1.2; }
@@ -421,6 +423,10 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
   font: inherit; font-weight: 600; color: var(--text); cursor: pointer;
 }
 .about-toggle::after { content: " ▸"; color: var(--muted); font-weight: 400; }
+.about-sep {
+  display: inline-block; width: 1px; height: .95em; margin: 0 12px; vertical-align: -.12em;
+  background: color-mix(in srgb, var(--muted) 45%, transparent);
+}
 .about-toggle[aria-expanded="true"]::after { content: " ▾"; }
 .about-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 18px; }
 .about-group.closed > details { display: none; }
@@ -631,12 +637,9 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .mtry-b:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .mdisc { padding: 2px 10px; margin: 2px 0; color: var(--accent); }
 /* почему подобрано: без цветной полосы слева и подложки (типичный приём
-   сгенерированных интерфейсов) – просто цитата приглушённым цветом,
-   совпавшие слова – основным цветом */
+   сгенерированных интерфейсов) – просто строка приглушённым цветом */
 .match { margin: 2px 0 12px; }
 .mwhy { margin: 0 0 2px; font-size: .82rem; color: var(--muted); }
-.msnip { margin: 0; font-size: .92rem; color: var(--muted); }
-.msnip mark { background: none; color: var(--text); font-weight: 600; }
 
 /* --- календарь и подписки --- */
 /* действия в деталях карточки – кнопки-капсулы; календарь открывает маленькое меню */
@@ -1121,44 +1124,45 @@ body.bar-mini .glassbar .theme-toggle { width: 40px; height: 40px; }
 #g-open label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 /* архив: две части – «Calls closed» и «Took place», такие же сегменты с линзой */
-#arch-parts { display: grid; grid-template-columns: 1fr 1fr; align-items: center; max-width: 440px; margin: 0 0 16px; }
+#arch-parts { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
 #arch-parts[hidden] { display: none; }
+#arch-parts h3 { grid-column: 1 / -1; }
 #arch-parts::before {
-  content: ""; grid-row: 1; grid-column: 1 / -1; height: 40px; border-radius: 999px;
+  content: ""; grid-row: 2; grid-column: 1 / -1; height: 34px; border-radius: 999px;
   background: var(--gray-bg); box-shadow: inset 0 0 0 .5px var(--tile-edge);
 }
 #arch-parts::after {
-  content: ""; grid-row: 1; grid-column: 1; height: 34px; margin: 0 3px; border-radius: 999px;
+  content: ""; grid-row: 2; grid-column: 1; height: 28px; margin: 0 3px; border-radius: 999px;
   background: var(--lg-seg-on); box-shadow: var(--lg-lens-shadow); transition: transform .45s var(--lg-spring);
 }
 #arch-parts:has(input[value="past"]:checked)::after { transform: translateX(calc(100% + 6px)); }
 #arch-parts label {
-  grid-row: 1; position: relative; z-index: 1; height: 40px; border-radius: 999px; overflow: hidden;
-  display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; cursor: pointer;
-  font-weight: 600; font-size: .95rem; color: var(--muted); transition: color .2s;
+  grid-row: 2; position: relative; z-index: 1; height: 34px; border-radius: 999px; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; cursor: pointer;
+  font-weight: 600; font-size: .85rem; color: var(--muted); transition: color .2s;
 }
 #arch-parts label:nth-of-type(1) { grid-column: 1; }
 #arch-parts label:nth-of-type(2) { grid-column: 2; }
 #arch-parts label:has(input:checked) { color: var(--text); }
 #arch-parts input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
 #arch-parts label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
-#arch-parts .n { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+#arch-parts .n { font-weight: 500; font-size: .9em; color: var(--muted); font-variant-numeric: tabular-nums; }
 .arch-h { margin: 22px 0 12px; font-size: 1.15rem; }
 .arch-h:first-child { margin-top: 0; }
 
 /* переключатель раздела Statistics: Overview · Archive · Dataset (три страницы, текущая – с линзой) */
 .sect-nav {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 480px; margin: 0 0 18px;
+  display: grid; grid-template-columns: repeat(3, auto); width: max-content; max-width: 100%; margin: 0 0 18px;
   padding: 3px; border-radius: 999px; background: var(--gray-bg); box-shadow: inset 0 0 0 .5px var(--tile-edge);
 }
 .sect-nav a {
-  height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 999px;
+  height: 34px; padding: 0 20px; display: flex; align-items: center; justify-content: center; border-radius: 999px;
   font-weight: 600; font-size: .95rem; color: var(--muted); text-decoration: none; transition: color .2s;
 }
 .sect-nav a:hover { color: var(--text); }
 .sect-nav a[aria-current="page"] { color: var(--text); background: var(--lg-seg-on); box-shadow: var(--lg-lens-shadow); }
 .sect-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-@media (max-width: 480px) { .sect-nav { max-width: none; } }
+@media (max-width: 480px) { .sect-nav { width: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); } .sect-nav a { padding: 0; } }
 /* архив – страница раздела Statistics: без блока «о проекте», как Match */
 body[data-page="archive"] .about-group { display: none; }
 /* страница датасета */
