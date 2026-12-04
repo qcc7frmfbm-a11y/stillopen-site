@@ -414,21 +414,16 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .about-body a { color: var(--accent); text-decoration: none; }
 .about-body a:hover { text-decoration: underline; }
 .about-body ul.features { margin: 8px 0; padding-left: 1.2em; }
-.about-h { font-size: 1rem; margin: 16px 0 4px; }
-/* одна строка «About | How it works | Feedback» (класс about-row ставит скрипт); открытый раздел –
-   карточкой под строкой */
-.about-group.about-row { background: none; border: 0; border-radius: 0; overflow: visible; margin: -8px 0 16px; }
-.about-row .about > summary { display: none; }
-.about-row .about { border-top: 0; }
-.about-row .about[open] {
-  background: var(--card); border: 1px solid var(--tile-edge); border-radius: 18px; padding: 4px 16px; margin-top: 8px;
+/* одна плашка «About | How it works | Feedback» (кнопку ставит скрипт): нажатие показывает прежние
+   четыре раздела, они идут строками под ней в той же карточке */
+.about-toggle {
+  display: block; width: 100%; padding: 12px 16px; border: 0; background: none; text-align: left;
+  font: inherit; font-weight: 600; color: var(--text); cursor: pointer;
 }
-.about-links { display: flex; flex-wrap: wrap; align-items: center; font-size: .92rem; }
-.about-links button { font: inherit; background: none; border: 0; padding: 2px 0; color: var(--muted); cursor: pointer; }
-.about-links button:hover, .about-links button[aria-expanded="true"] { color: var(--text); }
-.about-links button[aria-expanded="true"] { font-weight: 600; }
-.about-links button + button::before { content: "|"; color: var(--border); font-weight: 400; margin: 0 10px; }
-.about-links button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.about-toggle::after { content: " ▸"; color: var(--muted); font-weight: 400; }
+.about-toggle[aria-expanded="true"]::after { content: " ▾"; }
+.about-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 18px; }
+.about-group.closed > details { display: none; }
 .about-body ul.features li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: .9rem; }
 
