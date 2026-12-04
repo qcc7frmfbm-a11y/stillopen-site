@@ -840,6 +840,26 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .entry .ww { margin: 4px 0 0; }
 .entry .facts { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; }
 .entry .fields { margin: 4px 0 0; font-size: .88rem; color: var(--muted); }
+/* цвет области знаний: точка у дисциплины на карточке и у области в фильтре */
+.ar-natural { --ac: #13a08f; } .ar-engineering { --ac: #e8820c; } .ar-medical { --ac: #e0486e; }
+.ar-agricultural { --ac: #4f9d2d; } .ar-social { --ac: #5b62e0; } .ar-humanities { --ac: #a356d1; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    .ar-natural { --ac: #22b8a6; } .ar-engineering { --ac: #f0952a; } .ar-medical { --ac: #ef6488; }
+    .ar-agricultural { --ac: #67b545; } .ar-social { --ac: #8389f2; } .ar-humanities { --ac: #bf7ae6; }
+  }
+}
+:root[data-theme="dark"] {
+  .ar-natural { --ac: #22b8a6; } .ar-engineering { --ac: #f0952a; } .ar-medical { --ac: #ef6488; }
+  .ar-agricultural { --ac: #67b545; } .ar-social { --ac: #8389f2; } .ar-humanities { --ac: #bf7ae6; }
+}
+.entry .fields { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.dfield { display: inline-flex; align-items: center; gap: 6px; }
+.dfield::before, .adot {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; flex: none;
+  background: var(--ac, color-mix(in srgb, var(--muted) 55%, transparent));
+}
+.adot { display: inline-block; margin-right: 7px; vertical-align: .08em; }
 .entry .flags { margin: 6px 0 0; }
 .entry .match { margin: 8px 0 0; }
 .entry .more { margin: 8px 0 0; }
@@ -868,6 +888,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   position: absolute; inset: 0; display: grid; place-items: center;
   font-size: .82rem; font-weight: 700; font-variant-numeric: tabular-nums; color: currentColor;
 }
+.ring-n.n3 { font-size: .66rem; letter-spacing: -.02em; }  /* 100+ дней: три цифры внутри кольца */
 .u-open .ring { color: var(--green-tx); }
 /* финансовая помощь в «Details and sources»: значок «рука с монетами» у подписи */
 .row.fin .label { display: inline-flex; align-items: flex-start; gap: 6px; }

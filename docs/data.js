@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-04T23:01:24+00:00",
+  "generated_at": "2026-12-04T23:13:39+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
   "today": "2026-12-04",
   "license": {
@@ -457,6 +457,30 @@ window.CONF_DATA = {
     {
       "name": "FENS (neuroscience meetings calendar)",
       "url": "https://www.fens.org/news-activities/fens-and-societies-calendar"
+    },
+    {
+      "name": "International Studies Association (conferences)",
+      "url": "https://www.isanet.org/"
+    },
+    {
+      "name": "Cold Spring Harbor Laboratory (meetings)",
+      "url": "https://meetings.cshl.edu/meetingshome.aspx"
+    },
+    {
+      "name": "IFAC (control conferences)",
+      "url": "https://ifac-control.org/conferences/"
+    },
+    {
+      "name": "EUROMECH (colloquia)",
+      "url": "https://euromech.org/colloquia/all-events/"
+    },
+    {
+      "name": "European Mathematical Society (events)",
+      "url": "https://euromathsoc.org/events"
+    },
+    {
+      "name": "EuChemS (events calendar)",
+      "url": "https://www.euchems.eu/events-overview/euchems-events-calendar/"
     }
   ],
   "discipline_groups": [
