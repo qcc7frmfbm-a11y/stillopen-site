@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=9a6ef2884d">
+<link rel="stylesheet" href="style.css?v=69847919ab">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Trump/Brexit, dix ans après : les théâtres politiques US/UK à l’épreuve de l’instabilité contemporaine", "startDate": "2026-11-06", "endDate": "2026-11-06", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Sorbonne", "addressCountry": "France"}}, "description": "Took place 6 November 2026 in Sorbonne, France, in person.", "url": "https://stillopen.org/call-206d8b325d23", "organizer": {"@type": "Organization", "name": "Lisa Bertucco (Sorbonne Université), Agathe Faucourt (Sorbonne Université) et Xavier Lemoine (Université Gustave Eiffel)"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -382,13 +382,16 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
   // --- линза-стекло вкладки, все браузеры (путь Aave): внутри капсулы копия подписей через
   // обычный filter: url(); пока капсула едет, подписи под ней увеличиваются и гнутся у края,
-  // в покое капсула как прежде. Пока по флагу: ?glass=lens – до конца сеанса вкладки,
-  // ?glass=nolens – выключить ---
-  var lensOn = false;
+  // в покое капсула как прежде. Пока по флагу: ?glass=lens – запоминается в этом браузере,
+  // ?glass=nolens – выключить; ?glass=clear / ?glass=frosted – прозрачное стекло панели (ниже) ---
+  var lensOn = false, clearOn = false;
   try {
-    if (/(^|[?&])glass=lens(&|$)/.test(q)) sessionStorage.setItem("so-glass-lens", "1");
-    if (/(^|[?&])glass=nolens(&|$)/.test(q)) sessionStorage.removeItem("so-glass-lens");
-    lensOn = sessionStorage.getItem("so-glass-lens") === "1";
+    if (/(^|[?&])glass=lens(&|$)/.test(q)) localStorage.setItem("so-glass-lens", "1");
+    if (/(^|[?&])glass=nolens(&|$)/.test(q)) localStorage.removeItem("so-glass-lens");
+    if (/(^|[?&])glass=clear(&|$)/.test(q)) localStorage.setItem("so-glass-clear", "1");
+    if (/(^|[?&])glass=frosted(&|$)/.test(q)) localStorage.removeItem("so-glass-clear");
+    lensOn = localStorage.getItem("so-glass-lens") === "1";
+    clearOn = localStorage.getItem("so-glass-clear") === "1";
   } catch (e) {}
   if (lens && lensOn && !reduce) (function () {
     var copy = document.createElement("div"), lf = null, lastW = -1, lastX = -1, lastMag = -1, running = false, t0 = 0;
@@ -454,9 +457,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     function build() {
       var w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
       if (!w || !h) return;
-      var nf = makeFilter(0, 0, makeMap(w, h, Math.min(18, h / 2), 22, 0, 48), 0), old = f;
+      // прозрачное стекло (?glass=clear): почти без размытия и с более толстой кромкой – изгиб виден
+      var nf = makeFilter(0, 0, makeMap(w, h, Math.min(clearOn ? 22 : 18, h / 2), clearOn ? 40 : 22, 0, 48), 0), old = f;
       f = nf;
-      var bf = "url(#" + nf.id + ") blur(3px) saturate(170%) brightness(1.03)";
+      var bf = "url(#" + nf.id + ") blur(" + (clearOn ? "0.6px" : "3px") + ") saturate(170%) brightness(1.03)";
       el.style.webkitBackdropFilter = bf; el.style.backdropFilter = bf;
       if (old && old.parentNode) old.parentNode.removeChild(old);
     }
@@ -466,6 +470,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   refract(tabs);
   document.querySelectorAll(".theme-toggle.glass").forEach(refract);
   document.documentElement.classList.add("lg-refract");
+  if (clearOn) document.documentElement.classList.add("lg-clear");
 })();
 // Liquid Glass, часть 2: свет в точке нажатия, «прыжок» закладки, блик за курсором
 (function () {
@@ -518,29 +523,43 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </main>
 
 <footer>
-  <p id="generated">Still Open · v0.24.0 · data updated 4 December 2026, 04:12 UTC</p>
-
-  <div class="people">
-    <p><b>Authors</b>:
-      Daniil Goncharenko
-      (<a href="https://orcid.org/0009-0006-3893-3756" target="_blank" rel="noopener noreferrer">orcid</a>,
-      <a href="https://www.daniilgoncharenko.com" target="_blank" rel="noopener noreferrer">website</a>),
-      Vadim Ustyuzhanin
-      (<a href="https://orcid.org/0000-0003-3800-1108" target="_blank" rel="noopener noreferrer">orcid</a>,
-      <a href="https://vadvu.github.io" target="_blank" rel="noopener noreferrer">website</a>)
-    </p>
-    <p><b>Archive</b>: <a href="archive">closed calls and past conferences</a>.</p>
-    <p><b>Conferences in Russia</b>: our sister project <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian).</p>
-    <p><b>Suggest a call or a source</b>: know an open call that isn't listed here, or a centre, society or
-      conference listing that announces calls? <a href="suggest">Send it to us</a>.</p>
-    <p class="license"><b>License</b>: © 2026 Daniil Goncharenko and Vadim Ustyuzhanin.
-      The data (<a href="dataset">dataset.csv</a> and the fields of each card) is available under
-      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>: you can reuse and adapt it for non-commercial purposes with a link to
-      Still Open, sharing adapted data under the same license; commercial use needs our permission.
-      The site's texts, design and code: all rights reserved.
-      Call titles and announcement texts belong to their organizers.</p>
+  <div class="foot-top">
+    <div class="foot-brand">
+      <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
+      <p>Open calls for papers across disciplines, collected daily from scholarly associations and academic
+        listings and screened for predatory conferences.</p>
+      <p id="generated">Still Open · v0.24.0 · data updated 4 December 2026, 04:12 UTC</p>
+    </div>
+    <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
+      <li><a href="./">Open calls</a></li>
+      <li><a href="match">Match my paper</a></li>
+      <li><a href="archive">Archive: closed and past</a></li>
+      <li><a href="alerts">Alerts and calendars</a></li>
+      <li><a href="guide">Spot predatory calls</a></li>
+    </ul></nav>
+    <nav class="foot-col" aria-labelledby="foot-data"><h2 id="foot-data">Data</h2><ul>
+      <li><a href="stats">Statistics</a></li>
+      <li><a href="dataset">Dataset (CSV)</a></li>
+      <li><a href="stats#sources">Sources we read</a></li>
+      <li><a href="suggest">Suggest a call or a source</a></li>
+    </ul></nav>
+    <div class="foot-col"><h2>People</h2><ul>
+      <li>Daniil Goncharenko<br>
+        <a href="https://orcid.org/0009-0006-3893-3756" target="_blank" rel="noopener noreferrer">ORCID</a> ·
+        <a href="https://www.daniilgoncharenko.com" target="_blank" rel="noopener noreferrer">website</a></li>
+      <li>Vadim Ustyuzhanin<br>
+        <a href="https://orcid.org/0000-0003-3800-1108" target="_blank" rel="noopener noreferrer">ORCID</a> ·
+        <a href="https://vadvu.github.io" target="_blank" rel="noopener noreferrer">website</a></li>
+      <li>Calls in Russia: <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian)</li>
+    </ul></div>
   </div>
-  <p class="fields-nav"><b>Calls by field</b>: <a href="calls-natural-sciences">Natural sciences</a> · <a href="calls-mathematics">Mathematics</a> · <a href="calls-computer-and-information-sciences">Computer and information sciences</a> · <a href="calls-physical-sciences">Physical sciences</a> · <a href="calls-chemical-sciences">Chemical sciences</a> · <a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a> · <a href="calls-biological-sciences">Biological sciences</a> · <a href="calls-engineering-and-technology">Engineering and technology</a> · <a href="calls-other-engineering-and-technologies">Other engineering and technologies</a> · <a href="calls-medical-and-health-sciences">Medical and health sciences</a> · <a href="calls-other-medical-sciences">Other medical sciences</a> · <a href="calls-social-sciences">Social sciences</a> · <a href="calls-psychology">Psychology</a> · <a href="calls-economics-and-business">Economics and business</a> · <a href="calls-educational-sciences">Educational sciences</a> · <a href="calls-sociology">Sociology</a> · <a href="calls-law">Law</a> · <a href="calls-political-science">Political science</a> · <a href="calls-social-and-economic-geography">Social and economic geography</a> · <a href="calls-media-and-communications">Media and communications</a> · <a href="calls-other-social-sciences">Other social sciences</a> · <a href="calls-humanities-and-the-arts">Humanities and the arts</a> · <a href="calls-history-and-archaeology">History and archaeology</a> · <a href="calls-languages-and-literature">Languages and literature</a> · <a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a> · <a href="calls-arts">Arts</a> · <a href="calls-other-humanities">Other humanities</a></p>
+  <nav class="fields-nav" aria-labelledby="foot-fields"><h2 id="foot-fields">Calls by field</h2><div class="foot-areas"><div class="foot-area"><h3><i class="adot ar-natural"></i><a href="calls-natural-sciences">Natural sciences</a></h3><ul><li><a href="calls-mathematics">Mathematics</a></li><li><a href="calls-computer-and-information-sciences">Computer and information sciences</a></li><li><a href="calls-physical-sciences">Physical sciences</a></li><li><a href="calls-chemical-sciences">Chemical sciences</a></li><li><a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a></li><li><a href="calls-biological-sciences">Biological sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-engineering"></i><a href="calls-engineering-and-technology">Engineering and technology</a></h3><ul><li><a href="calls-other-engineering-and-technologies">Other engineering and technologies</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-medical"></i><a href="calls-medical-and-health-sciences">Medical and health sciences</a></h3><ul><li><a href="calls-other-medical-sciences">Other medical sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-social"></i><a href="calls-social-sciences">Social sciences</a></h3><ul><li><a href="calls-psychology">Psychology</a></li><li><a href="calls-economics-and-business">Economics and business</a></li><li><a href="calls-educational-sciences">Educational sciences</a></li><li><a href="calls-sociology">Sociology</a></li><li><a href="calls-law">Law</a></li><li><a href="calls-political-science">Political science</a></li><li><a href="calls-social-and-economic-geography">Social and economic geography</a></li><li><a href="calls-media-and-communications">Media and communications</a></li><li><a href="calls-other-social-sciences">Other social sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-humanities"></i><a href="calls-humanities-and-the-arts">Humanities and the arts</a></h3><ul><li><a href="calls-history-and-archaeology">History and archaeology</a></li><li><a href="calls-languages-and-literature">Languages and literature</a></li><li><a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a></li><li><a href="calls-arts">Arts</a></li><li><a href="calls-other-humanities">Other humanities</a></li></ul></div></div></nav>
+  <p class="license"><b>License</b>: © 2026 Daniil Goncharenko and Vadim Ustyuzhanin.
+    The data (<a href="dataset">dataset.csv</a> and the fields of each card) is available under
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>: you can reuse and adapt it for non-commercial purposes with a link to
+    Still Open, sharing adapted data under the same license; commercial use needs our permission.
+    The site's texts, design and code: all rights reserved.
+    Call titles and announcement texts belong to their organizers.</p>
 </footer>
 <script>
 (function () {

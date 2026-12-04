@@ -937,7 +937,33 @@ body:not(.rings-shown) .ring-arc { animation: ring-draw .9s cubic-bezier(.2, .8,
 .flags { margin: 10px 0 0; font-size: .85rem; color: var(--orange-tx); }
 .check { margin: 10px 0 0; font-size: .85rem; color: var(--muted); }
 .empty { color: var(--muted); text-align: center; padding: 40px 0; }
-footer { margin-top: 28px; color: var(--muted); font-size: .85rem; }
+/* подвал на всю ширину окна (тень-заливка за пределы body), лёгкий синий оттенок */
+footer {
+  --foot-bg: color-mix(in srgb, var(--accent) 6%, var(--card));
+  margin-top: 48px; padding: 36px 0 28px; color: var(--muted); font-size: .88rem; line-height: 1.55;
+  background: var(--foot-bg); box-shadow: 0 0 0 100vmax var(--foot-bg); clip-path: inset(0 -100vmax -100vmax);
+}
+footer a { color: var(--accent); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+footer h2 { margin: 0 0 10px; font-size: .92rem; font-weight: 700; color: var(--text); }
+footer ul { list-style: none; margin: 0; padding: 0; }
+footer li { margin: 0 0 7px; }
+.foot-top { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 24px 36px; }
+.foot-name { display: flex; align-items: center; gap: .35em; margin: 0 0 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); }
+.foot-name .logo { width: 1.05em; height: 1.05em; flex: none; }
+.foot-brand p { margin: 0 0 10px; }
+footer #generated { font-size: .8rem; }
+footer .fields-nav { margin: 30px 0 0; padding-top: 24px; border-top: 1px solid var(--border); line-height: 1.45; }
+.foot-areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 18px 28px; }
+.foot-area h3 { margin: 0 0 8px; font-size: .88rem; font-weight: 600; color: var(--text); }
+.foot-area h3 a { color: var(--text); }
+.foot-area li { margin: 0 0 5px; }
+footer .license { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--border); font-size: .8rem; }
+@media (max-width: 760px) {
+  .foot-top { grid-template-columns: 1fr 1fr; }
+  .foot-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 340px) { .foot-top { grid-template-columns: 1fr; } }
 
 @media (max-width: 760px) {
   .layout { grid-template-columns: 1fr; }
@@ -1077,6 +1103,10 @@ body.bar-stuck .glassbar .glass, body.bar-stuck .glassbar .theme-toggle.glass {
   box-shadow: var(--lg-inner), var(--lg-shadow-over);
 }
 .tabs .lens.lg-lens { z-index: 2; overflow: hidden; background: var(--lg-lens-solid); }
+/* прозрачное стекло (?glass=clear, только где есть преломление): подложка прозрачнее, видно изгиб */
+html.lg-refract.lg-clear .glassbar .glass, html.lg-refract.lg-clear .theme-toggle.glass {
+  background: color-mix(in srgb, var(--bg) 22%, transparent);
+}
 .lens-copy {
   position: absolute; left: 0; display: flex; box-sizing: border-box; pointer-events: none;
   transition: transform .5s var(--lg-spring);
