@@ -243,6 +243,7 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .chart .dot.s2 { fill: var(--viz-2); }
 .chart .s1f { fill: var(--viz-bar); }
 .chart .s1f.hi { fill: var(--viz-1); }
+.chart .s1f.dar, .chart .s1f.dar.hi { fill: var(--ac); }  /* дисциплины: цвет области */
 .chart svg text.bar-value.hi { fill: var(--text); font-weight: 600; }
 .chart .viz-kicker { font-size: .86rem; color: var(--muted); margin: 0 0 2px; }
 .stats-group { font-size: 1.15rem; font-weight: 600; color: var(--muted); margin: 30px 4px 12px; }
@@ -860,6 +861,12 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   background: var(--ac, color-mix(in srgb, var(--muted) 55%, transparent));
 }
 .adot { display: inline-block; margin-right: 7px; vertical-align: .08em; }
+/* флаг страны: в начале строки «когда и где» и у стран в фильтре Region (не .flag: это «⚑» на Red flags) */
+.cflag {
+  display: inline-block; width: 1em; height: .75em; margin-right: .4em; vertical-align: -.04em;
+  border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 .5px color-mix(in srgb, var(--text) 28%, transparent);
+}
+.dgroup-fields label .cflag { width: 16px; height: 12px; margin: 0 2px 0 0; align-self: center; }
 .entry .flags { margin: 6px 0 0; }
 .entry .match { margin: 8px 0 0; }
 .entry .more { margin: 8px 0 0; }

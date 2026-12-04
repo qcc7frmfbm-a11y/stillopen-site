@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=46a9d2df17">
+<link rel="stylesheet" href="style.css?v=25456981d9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "International Conference on Formal Structures for Computation and Deduction", "startDate": "2027-08-23", "endDate": "2027-08-26", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Nijmegen", "addressCountry": "Netherlands"}}, "description": "Deadline 26 Apr 2027. 23–26 August 2027 in Nijmegen, Netherlands, in person. Organizer: Radboud University Nijmegen.", "url": "https://stillopen.org/call-92c178831374", "organizer": {"@type": "Organization", "name": "Radboud University Nijmegen"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -291,6 +291,94 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     defs().appendChild(f);
     return f;
   }
+  // --- для цветного края линзы (демо v5): карта с запасом M вокруг капсулы, чтобы сдвинутые каналы
+  // не брали пиксели из-за края, и в разрешении экрана R: feDisplacementMap не сглаживает,
+  // грубая карта даёт «ступеньки» на цветном крае ---
+  function makeMapM(w, h, bezel, T, mag, M, R) {
+    var tb = table(bezel, T), r = Math.min(w, h) / 2, W = Math.round((w + 2 * M) * R), H = Math.round((h + 2 * M) * R);
+    var dx = new Float32Array(W * H), dy = new Float32Array(W * H), max = 0.01, px, py, j;
+    for (py = 0; py < H; py++) for (px = 0; px < W; px++) {
+      var x = (px + .5) / R - M, y = (py + .5) / R - M;
+      if (x < 0 || y < 0 || x > w || y > h) continue;
+      var cx = Math.min(Math.max(x, r), w - r), vx = cx - x, vy = h / 2 - y;
+      var dist = Math.sqrt(vx * vx + vy * vy), edge = r - dist, k = 0;
+      if (edge >= 0 && edge < bezel && dist > 0) { k = tb[Math.min(128, Math.round(edge / bezel * 128))]; vx /= dist; vy /= dist; }
+      j = py * W + px;
+      dx[j] = vx * k + (w / 2 - x) * mag; dy[j] = vy * k + (h / 2 - y) * mag;
+      max = Math.max(max, Math.abs(dx[j]), Math.abs(dy[j]));
+    }
+    var c = document.createElement("canvas"); c.width = W; c.height = H;
+    var ctx = c.getContext("2d"), img = ctx.createImageData(W, H), d = img.data;
+    for (j = 0; j < W * H; j++) {
+      d[j * 4] = 128 + Math.round(dx[j] / max * 127); d[j * 4 + 1] = 128 + Math.round(dy[j] / max * 127);
+      d[j * 4 + 2] = 128; d[j * 4 + 3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+    return { url: c.toDataURL(), scale: 2 * max, w: w + 2 * M, h: h + 2 * M };
+  }
+  // скруглённый прямоугольник через arcTo (ctx.roundRect есть не во всех браузерах)
+  function rrect(ctx, x, y, w, h, r) {
+    r = Math.max(0, Math.min(r, w / 2, h / 2));
+    ctx.beginPath(); ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function canvasFor(w, h, M, R) {
+    var c = document.createElement("canvas");
+    c.width = Math.round((w + 2 * M) * R); c.height = Math.round((h + 2 * M) * R);
+    var ctx = c.getContext("2d"); ctx.scale(R, R);
+    return { c: c, ctx: ctx };
+  }
+  // блик по кромке капсулы: у Apple в цвет расходится прежде всего он
+  function makeRimLight(w, h, M, alpha, R) {
+    var k = canvasFor(w, h, M, R);
+    rrect(k.ctx, M + 1.5, M + 1.5, w - 3, h - 3, (Math.min(w, h) - 3) / 2);
+    k.ctx.lineWidth = 2.5; k.ctx.strokeStyle = "rgba(255,255,255," + alpha.toFixed(2) + ")"; k.ctx.stroke();
+    return k.c.toDataURL();
+  }
+  // маска полосы кромки шириной band: белое – кромка, прозрачное – середина
+  function makeRimMask(w, h, M, band, R) {
+    var k = canvasFor(w, h, M, R);
+    k.ctx.filter = "blur(1.5px)";  // мягкий край маски; где ctx.filter нет (Safari), край просто резче
+    k.ctx.fillStyle = "#fff"; k.ctx.fillRect(0, 0, w + 2 * M, h + 2 * M);
+    k.ctx.globalCompositeOperation = "destination-out";
+    rrect(k.ctx, M + band, M + band, w - 2 * band, h - 2 * band, Math.min(w, h) / 2 - band); k.ctx.fill();
+    return k.c.toDataURL();
+  }
+  // фильтр линзы с цветным краем: m – карта со сдвигом и увеличением, rim – карта кромки (без увеличения),
+  // ca – сила расхождения каналов, hl – блик, mask – полоса кромки для сглаживания
+  function makeLensFilter(x, y, m, ca, rim, hl, mask) {
+    var f = document.createElementNS(NS, "filter");
+    function add(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); f.appendChild(e); }
+    function img(href, result) { add("feImage", { "href": href, "x": x, "y": y, "width": m.w, "height": m.h, "preserveAspectRatio": "none", "result": result }); }
+    f.setAttribute("id", "so-lg-" + (++fid)); f.setAttribute("filterUnits", "userSpaceOnUse");
+    f.setAttribute("color-interpolation-filters", "sRGB");
+    f.setAttribute("x", x); f.setAttribute("y", y); f.setAttribute("width", m.w); f.setAttribute("height", m.h);
+    img(m.url, "raw");
+    add("feGaussianBlur", { "in": "raw", "stdDeviation": "0.7", "result": "map" });
+    img(rim.url, "rimraw");
+    add("feGaussianBlur", { "in": "rimraw", "stdDeviation": "0.7", "result": "rim" });
+    img(hl, "hl");
+    add("feComposite", { "in": "hl", "in2": "SourceGraphic", "operator": "over", "result": "src" });
+    add("feDisplacementMap", { "in": "src", "in2": "map", "scale": m.scale.toFixed(2), "xChannelSelector": "R", "yChannelSelector": "G", "result": "d" });
+    // синий свет преломляется сильнее красного: у кромки каналы расходятся, зелёный на месте
+    [["r", -ca, "1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"], ["g", 0, "0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0"],
+     ["b", ca, "0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0"]].forEach(function (c) {
+      var src = "d";
+      if (c[1]) { add("feDisplacementMap", { "in": "d", "in2": "rim", "scale": (rim.scale * c[1]).toFixed(2), "xChannelSelector": "R", "yChannelSelector": "G", "result": "e" + c[0] }); src = "e" + c[0]; }
+      add("feColorMatrix", { "in": src, "type": "matrix", "values": c[2], "result": "c" + c[0] });
+    });
+    add("feBlend", { "in": "cr", "in2": "cg", "mode": "screen", "result": "rg" });
+    add("feBlend", { "in": "rg", "in2": "cb", "mode": "screen", "result": "mix" });
+    // сглаживание только в полосе кромки: размытое – по маске, резкое – вне её, сумма
+    add("feGaussianBlur", { "in": "mix", "stdDeviation": "0.55", "result": "mixb" });
+    img(mask, "mask");
+    add("feComposite", { "in": "mixb", "in2": "mask", "operator": "in", "result": "edgeb" });
+    add("feComposite", { "in": "mix", "in2": "mask", "operator": "out", "result": "centr" });
+    add("feComposite", { "in": "edgeb", "in2": "centr", "operator": "arithmetic", "k1": 0, "k2": 1, "k3": 1, "k4": 0 });
+    defs().appendChild(f);
+    return f;
+  }
 
   // --- линза-стекло вкладки, все браузеры (путь Aave): внутри капсулы копия подписей через
   // обычный filter: url(); пока капсула едет, подписи под ней увеличиваются и гнутся у края,
@@ -320,20 +408,25 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       copy.style.gap = cs.columnGap; copy.style.justifyContent = cs.justifyContent;
       copy.style.top = -lens.offsetTop + "px";
     }
-    function build(mag) {
+    // kk – доля движения (0 в покое, 1 в середине пути): с ней растут увеличение (до 10%), цветной край и блик
+    function build(kk) {
       var lr = lens.getBoundingClientRect(), cr = copy.getBoundingClientRect();
       var w = Math.round(lr.width), h = Math.round(lr.height), x = Math.round(lr.left - cr.left), y = Math.round(lr.top - cr.top);
       if (!w || !h) return;
-      if (lf && w === lastW && x === lastX && Math.abs(mag - lastMag) < 0.004) return;
-      lastW = w; lastX = x; lastMag = mag;
-      var f = makeFilter(x, y, makeMap(w, h, Math.min(12, h / 2), 8, mag, 0), 0.7), old = lf;
+      if (lf && w === lastW && x === lastX && Math.abs(kk - lastMag) < 0.04) return;
+      lastW = w; lastX = x; lastMag = kk;
+      var M = 8, R = Math.min(2, Math.max(1, window.devicePixelRatio || 1)), bez = Math.min(12, h / 2);
+      var f = kk > 0.01
+        ? makeLensFilter(x - M, y - M, makeMapM(w, h, bez, 8, 0.1 * kk, M, R), 0.9 * kk,
+            makeMapM(w, h, bez, 8, 0, M, R), makeRimLight(w, h, M, 0.95 * kk, R), makeRimMask(w, h, M, 7, R))
+        : makeFilter(x, y, makeMap(w, h, bez, 8, 0, 0), 0.7), old = lf;
       copy.style.filter = "url(#" + f.id + ")"; lf = f;
       if (old) requestAnimationFrame(function () { if (old.parentNode) old.parentNode.removeChild(old); });
     }
-    // увеличение растёт и спадает по синусу за время движения капсулы (0.5 с)
+    // увеличение, цветной край и блик растут и спадают по синусу за время движения капсулы (0.5 с)
     function tick() {
       var p = Math.min(1, (performance.now() - t0) / 500);
-      build(0.1 * Math.sin(Math.PI * p));
+      build(Math.sin(Math.PI * p));
       if (p < 1 && running) requestAnimationFrame(tick);
       else { running = false; lastW = -1; build(0); }
     }
@@ -415,7 +508,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <main class="callpage">
   <p class="call-back"><a href="./">All open calls</a></p>
   <div id="list">
-<article class="entry" id="c-92c178831374"><div class="when u-open"><span class="ring" role="img" aria-label="143 days left"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/><circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="4.02 100.53"/></svg><span class="ring-n n3" aria-hidden="true">143</span></span><span class="date">26 Apr 2027</span></div><div class="body"><h1>International Conference on Formal Structures for Computation and Deduction <a class="permalink" href="https://stillopen.org/call-92c178831374" title="Link to this call" aria-label="Link to this call">🔗</a></h1><p class="ww">23–26 August 2027 in Nijmegen, Netherlands, in person</p><p class="fields" title="Mathematics; Computer and information sciences; Other social sciences"><span class="dfield ar-natural">Mathematics</span><span class="dfield ar-natural">Computer and information sciences</span><span class="dfield ar-social">Other social sciences</span></p><details class="more" open><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Organizer</span><span class="value">Radboud University Nijmegen</span></div><div class="row"><span class="label">Submit</span><span class="value">Abstract, full paper</span></div><div class="row"><span class="label">Language</span><span class="value">English</span></div><div class="row fin"><span class="label"><span class="fin-ico" aria-hidden="true"></span>Financial support</span><span class="value">Not stated in the call</span></div></div><div class="acts"><a class="pill" href="https://easychair.org/conferences/?conf=fscd2027" target="_blank" rel="noopener">📝 Submission form</a><details class="calmenu"><summary class="pill" title="Add the submission deadline to your calendar">📅 Add to calendar</summary><p class="calchoices"><a href="calendar/call-92c178831374.ics" download="deadline-92c178831374.ics" title="Download an .ics file with the deadline and reminders 7, 3 and 1 day before">Apple Calendar / Outlook</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Deadline%3A%20International%20Conference%20on%20Formal%20Structures%20for%20Computation%20and%20Deduction&amp;dates=20270426/20270427&amp;details=Event%3A%2023%E2%80%9326%20August%202027%0ACity%3A%20Nijmegen%0AFormat%3A%20In%20person%0Ahttps%3A//easychair.org/conferences/%3Fconf%3Dfscd2027%0AAlways%20check%20the%20details%20on%20the%20organizer%27s%20website." target="_blank" rel="noopener">Google Calendar</a></p><p class="calnote">The file for Apple Calendar and Outlook reminds you 7, 3 and 1 day before the deadline. Google Calendar uses your usual reminder.</p></details></div><p class="src-line">Source: <a href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12671" target="_blank" rel="noopener">LOGIC List mailing archive (DLMPS / ILLC)</a>. Always check the details on the organizer’s website. <a class="report" href="#" data-report="1">Report a problem with this card</a></p></details></div></article>
+<article class="entry" id="c-92c178831374"><div class="when u-open"><span class="ring" role="img" aria-label="143 days left"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/><circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="4.02 100.53"/></svg><span class="ring-n n3" aria-hidden="true">143</span></span><span class="date">26 Apr 2027</span></div><div class="body"><h1>International Conference on Formal Structures for Computation and Deduction <a class="permalink" href="https://stillopen.org/call-92c178831374" title="Link to this call" aria-label="Link to this call">🔗</a></h1><p class="ww"><img class="cflag" src="flags/nl.png" alt="" width="16" height="12" loading="lazy">23–26 August 2027 in Nijmegen, Netherlands, in person</p><p class="fields" title="Mathematics; Computer and information sciences; Other social sciences"><span class="dfield ar-natural">Mathematics</span><span class="dfield ar-natural">Computer and information sciences</span><span class="dfield ar-social">Other social sciences</span></p><details class="more" open><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Organizer</span><span class="value">Radboud University Nijmegen</span></div><div class="row"><span class="label">Submit</span><span class="value">Abstract, full paper</span></div><div class="row"><span class="label">Language</span><span class="value">English</span></div><div class="row fin"><span class="label"><span class="fin-ico" aria-hidden="true"></span>Financial support</span><span class="value">Not stated in the call</span></div></div><div class="acts"><a class="pill" href="https://easychair.org/conferences/?conf=fscd2027" target="_blank" rel="noopener">📝 Submission form</a><details class="calmenu"><summary class="pill" title="Add the submission deadline to your calendar">📅 Add to calendar</summary><p class="calchoices"><a href="calendar/call-92c178831374.ics" download="deadline-92c178831374.ics" title="Download an .ics file with the deadline and reminders 7, 3 and 1 day before">Apple Calendar / Outlook</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Deadline%3A%20International%20Conference%20on%20Formal%20Structures%20for%20Computation%20and%20Deduction&amp;dates=20270426/20270427&amp;details=Event%3A%2023%E2%80%9326%20August%202027%0ACity%3A%20Nijmegen%0AFormat%3A%20In%20person%0Ahttps%3A//easychair.org/conferences/%3Fconf%3Dfscd2027%0AAlways%20check%20the%20details%20on%20the%20organizer%27s%20website." target="_blank" rel="noopener">Google Calendar</a></p><p class="calnote">The file for Apple Calendar and Outlook reminds you 7, 3 and 1 day before the deadline. Google Calendar uses your usual reminder.</p></details></div><p class="src-line">Source: <a href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12671" target="_blank" rel="noopener">LOGIC List mailing archive (DLMPS / ILLC)</a>. Always check the details on the organizer’s website. <a class="report" href="#" data-report="1">Report a problem with this card</a></p></details></div></article>
   </div>
 <section class="similar" aria-labelledby="sim-h">
   <h2 id="sim-h">Similar open calls</h2>
