@@ -71,11 +71,13 @@ body {
   font: 16px/1.55 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 header h1 { margin: 0 0 6px; font-size: 1.7rem; }
-/* знак: кольцо перед названием; размер – от кегля названия, цвет – акцент темы */
-.brand { display: flex; align-items: center; gap: .32em; }
+/* знак: плитка с кольцом перед названием, 1.3 высоты прописных букв (единица cap; браузер без
+   неё берёт .94em) и по центру прописных: низ на базовой линии, сдвиг вниз на .15cap; цвета – в
+   самом SVG, как у favicon */
+.brand { display: flex; align-items: baseline; gap: .3em; }
 a.brand { display: inline-flex; }
-.brand .logo { width: 1.1em; height: 1.1em; flex: none; fill: none; stroke: var(--accent);
-               stroke-width: 7; stroke-linecap: round; }
+.brand .logo { position: relative; flex: none;
+               width: .94em; height: .94em; top: .11em; width: 1.3cap; height: 1.3cap; top: .15cap; }
 /* подстраницы (призыв, дисциплина): название сайта – не h1, но выглядит так же */
 header .site-name { margin: 0 0 6px; font-size: 1.7rem; font-weight: 700; line-height: 1.2; }
 header .site-name a { color: inherit; text-decoration: none; }
@@ -555,6 +557,14 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 }
 .fgroup { margin: 0 0 14px; padding-top: 10px; border-top: 1px solid var(--border); }
 .fgroup h3 { margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--text); }
+.open-note { margin: -4px 0 12px; font-size: .85rem; line-height: 1.4; color: var(--muted); }
+.open-note[hidden] { display: none; }
+.open-note a { color: var(--accent); text-decoration: none; }
+.open-note a:hover { text-decoration: underline; }
+.arch-title { font-size: 1.35rem; line-height: 1.25; margin: 2px 0 4px; }
+.arch-lead { margin: 0 0 14px; font-size: .92rem; line-height: 1.45; color: var(--muted); }
+.arch-lead a { color: var(--accent); text-decoration: none; }
+.arch-lead a:hover { text-decoration: underline; }
 .fgroup label { display: block; padding: 3px 0; cursor: pointer; }
 .fcount { color: var(--muted); font-size: .85em; }
 .fgroup input { margin-right: 6px; accent-color: var(--accent-strong); }
@@ -966,9 +976,65 @@ body::before {
    линза перетекает на новую вкладку, содержимое мягко сменяется; остальные браузеры
    просто открывают страницу */
 @view-transition { navigation: auto; }
-.glassbar { view-transition-name: so-bar; }
-.tabs .lens { view-transition-name: so-lens; }
-::view-transition-group(so-lens) { animation-duration: .5s; animation-timing-function: var(--lg-spring); }
+/* имя – только на время перехода (класс vt ставит скрипт шапки): постоянное имя делает панель
+   «корнем фона», и стекло вкладок не размывало страницу под собой (найдено 04.12). Линзу
+   при переходе двигает скрипт, своего имени у неё нет. На телефоне панель, как и раньше,
+   без имени. */
+@media (min-width: 481px) { html.vt .glassbar { view-transition-name: so-bar; } }
+
+/* --- стекло по разбору Liquid Glass 04.12: тоньше размытие, прозрачнее подложка там, где есть
+   преломление (Chrome, Edge – класс lg-refract), глубже тень, пока под панелью контент,
+   повышенная контрастность, линза-стекло вкладки (по флагу ?glass=lens) --- */
+:root {
+  --lg-tint-refract: rgba(255, 255, 255, .42);
+  --lg-shadow-over: 0 14px 34px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .07), 0 0 0 .5px rgba(0, 0, 0, .08);
+  --lg-lens-solid: #ececee;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --lg-tint-refract: rgba(38, 38, 42, .45);
+    --lg-shadow-over: 0 16px 38px rgba(0, 0, 0, .7), 0 0 0 .5px rgba(255, 255, 255, .08);
+    --lg-lens-solid: #47474b;
+  }
+}
+:root[data-theme="dark"] {
+  --lg-tint-refract: rgba(38, 38, 42, .45);
+  --lg-shadow-over: 0 16px 38px rgba(0, 0, 0, .7), 0 0 0 .5px rgba(255, 255, 255, .08);
+  --lg-lens-solid: #47474b;
+}
+/* Safari и Firefox (без преломления): размытие тоньше, чем у боковой панели фильтров */
+.glassbar .glass, .theme-toggle.glass {
+  -webkit-backdrop-filter: blur(10px) saturate(180%) brightness(1.03);
+  backdrop-filter: blur(10px) saturate(180%) brightness(1.03);
+}
+@media (min-width: 481px) {
+  html.lg-refract .glassbar .glass, html.lg-refract .theme-toggle.glass { background: var(--lg-tint-refract); }
+  html.lg-refract body::before {
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 60%, transparent) 0, transparent 100%);
+    -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  }
+}
+body.bar-stuck .glassbar .glass, body.bar-stuck .glassbar .theme-toggle.glass {
+  box-shadow: var(--lg-inner), var(--lg-shadow-over);
+}
+.tabs .lens.lg-lens { z-index: 2; overflow: hidden; background: var(--lg-lens-solid); }
+.lens-copy {
+  position: absolute; left: 0; display: flex; box-sizing: border-box; pointer-events: none;
+  transition: transform .5s var(--lg-spring);
+}
+@media (prefers-reduced-motion: reduce) { .lens-copy { transition: none; } }
+@media (prefers-reduced-transparency: reduce) {
+  .glassbar .glass, .theme-toggle.glass { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-contrast: more) {
+  .glassbar .glass, .glassbar nav.tabs, .theme-toggle.glass, .sidebar .filters.glass {
+    background: var(--card) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    box-shadow: 0 0 0 1.5px var(--text) !important;
+  }
+  .glassbar .glass::before, .theme-toggle.glass::before { display: none; }
+  body::before { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg); }
+  .tabs .lens { box-shadow: inset 0 0 0 1.5px var(--text); }
+}
 /* панель при переходе не растворяется: Safari снимал старую с нажатой (уменьшенной) вкладкой,
    и подписи двух размеров накладывались – вкладка «тряслась» (замечание Дана 03:01) */
 ::view-transition-old(so-bar) { animation: none; opacity: 0; }
