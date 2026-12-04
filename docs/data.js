@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-04T21:45:46+00:00",
+  "generated_at": "2026-12-04T22:11:18+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
   "today": "2026-12-04",
   "license": {
@@ -547,7 +547,7 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 402
+      "n": 400
     },
     {
       "name": "Natural sciences",
@@ -567,12 +567,12 @@ window.CONF_DATA = {
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 202
+      "n": 200
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 215
+      "n": 213
     }
   ],
   "feeds": [
@@ -15293,76 +15293,6 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
-      "id": "d11dc4177a68",
-      "title": "Name Studies 2027",
-      "organizer": "SNSBI",
-      "disciplines": [
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-04-16",
-      "event_end": "2027-04-18",
-      "submission_deadline": "2027-01-15",
-      "location": "Somerset",
-      "format": "In person",
-      "official_url": "https://www.snsbi.org.uk/meeting/snsbi-2027-spring-conference-bath/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mail",
-          "source_name": "Mailing lists",
-          "url": "https://networks.h-net.org/group/announcements/20171169/name-studies-2027",
-          "published_date": "2026-12-02"
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": 70.0,
-      "fee_currency": "GBP",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "any aspect of name-studies in Britain and Ireland",
-        "Names in the west of England"
-      ],
-      "keywords": [
-        "onomastics",
-        "name studies",
-        "linguistics",
-        "britain",
-        "ireland",
-        "toponymy",
-        "anthroponymy",
-        "historical linguistics",
-        "place names",
-        "personal names",
-        "regional studies",
-        "british history",
-        "language",
-        "etymology",
-        "cultural history"
-      ],
-      "text": "Письмо рассылки. От: H-Net Notifications . Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. Name Studies 2027 [Announcement] Jeremy Harte Location Somerset United Kingdom Call for papers Proposals are invited for twenty-minute papers on any aspect of name-studies in Britain and Ireland. Please send abstracts (of no more than 200 words) to the conference organisers at by 15 January 2027. Informal enquiries are also welcomed. Conference programme On Friday afternoon you may make your way to the Institution to register your arrival and meet informally with the other delegates. Dinner is at 1800. The conference formally starts after dinner on Friday evening with a lecture on Names in the west of England by Richard Coates, Professor Emeritus of Onomastics, University of the West of England. There will be a full programme of papers on Saturday and Sunday, with an optional coach excursion on Sunday afternoon. The conference will close after the evening session on Sunday. Conference fees (includes lunch but not dinner or accommodation) SNSBI and other onomastic societies/Non-members Full conference Friday night to Sunday evening (excluding the coach trip) £55/£70 Day delegate day Friday 27th March £5/£10 Day delegate day Saturday 28th March £35/£45 Day delegate day Sunday 29th March £25/£30 Coach Trip Sunday £20 Contact Information Jeremy Harte Contact Email URL https://www.snsbi.org.uk/meeting/s … Name Studies 2027 Call for Papers Date April 16, 2027 - April 18, 2027 Location Somerset, United Kingdom Subject Fields Linguistics Call for papers Proposals are invited for twenty-minute papers on any aspect of name-studies in Britain and Ireland. Please send abstracts (of no more than 200 words) to the conference organisers at by 15 January 2027. Informal enquiries are also welcomed. Conference programme On Friday afternoon you may make your way to the Institution to register your arrival and meet informally with the other delegates. Dinner is at 1800. The conference formally starts after dinner on Friday evening with a lecture on Names in the west of England by Richard Coates, Professor Emeritus of Onomastics, University of the West of England. There will be a full programme of papers on Saturday and Sunday, with an optional coach excursion on Sunday afternoon. The conference will close after the evening session on Sunday. Conference fees (includes lunch but not dinner or accommodation) SNSBI and other onomastic societies/Non-members Full conference Friday night to Sunday evening (excluding the coach trip) £55/£70 Day delegate day Friday 27th March £5/£10 Day delegate day Saturday 28th March £35/£45 Day delegate day Sunday 29th March £25/£30 Coach Trip Sunday £20 Contact Information Jeremy Harte Contact Email URL https://www.snsbi.org.uk/meeting/snsbi-2027-spring-conference-bath/ Текст сайта конференции (https://www.snsbi.org.uk/meeting/snsbi-2027-spring-conference-bath/): Home » Meetings » SNSBI 2027 spring conference – Bath Back to Meeting List SNSBI Spring Conference 16-18 April 2027 The SNSBI 2027 spring conference will be held at the Bath Royal Literary and Scientific Institution (6 Queens Square, Bath BA1 2HN) . Please book here. Call for papers Proposals are invited for twenty-minute papers on any aspect of name-studies in Britain and Ireland. Please send abstracts (of no more than 200 words) to the conference organisers at by 15 January 2027. Informal enquiries are also welcomed. Conference programme On Friday afternoon you may make your way to the Institution to register your arrival and meet informally with the other delegates. Dinner is at 1800. The conference formally starts after dinner on Friday evening with a lecture on Names in the west of England by Richard Coates, Professor Emeritus of Onomastics, University of the West of England. There will be a full programme of papers on Saturday and Sunday, with an optional coach excursion on Sunday afternoon. The conference will close after the evening session on Sunday. Conference fees (includes lunch but not dinner or accommodation) SNSBI and other onomastic societies/Non-members Full conference Friday night to Sunday evening (excluding the coach trip) £55/£70 Day delegate day Friday 27th March £5/£10 Day delegate day Saturday 28th March £35/£45 Day delegate day Sunday 29th March £25/£30 Coach Trip Sunday £20 Delegates will need to book their own accommodation and pay for evening meals. Evening meals will be taken together at a local pub or restaurant (details will be provided nearer the time). Recommended hotels 1. Travelodge Bath Waterside (15 mins walk, or bus 20) 2. Travelodge Bath City Centre ( 5 mins walk but no breakfast option) 3. Travelodge Bath Central (5 mins walk but no breakfast option) 4. Double Tree by Hilton Travel to the conference Bath has direct trains to many places, including London, Reading, Bristol, Oxford, south Wales, and the south coast.",
-      "event_kind": "Conference"
-    },
-    {
       "id": "eb2202ada1aa",
       "title": "Insect hormones",
       "organizer": "EMBO",
@@ -17406,82 +17336,6 @@ window.CONF_DATA = {
       ],
       "text": "Planning team: Rohan McWilliam (organiser), Gavin Budge, Eilidh Innes Keynote Speakers include Professor Kate Newey The History department at Anglia Ruskin University invites you to Cambridge for the annual British Association for Victorian Studies (BAVS) conference in 2027. Founded in 2000, BAVS promotes research on Britain’s long nineteenth century. It is proudly interdisciplinary and seeks to create dialogue between different academic subjects. As part of its long history, Cambridge has strong Victorian associations which the conference will exploit. Anglia Ruskin University emerged out of the Cambridge School of Art founded in 1858. The inaugural address was delivered by John Ruskin who provides the modern university with its name and inspiration. There will be no specific theme for the conference. Papers on any aspect of long-nineteenth-century studies from across Art History, Music, Theatre History, the History of Science, Literature and History, to name a few, are welcome. The ARU Planning Team welcome proposals for 20 minute papers, but proposals for creative, non-traditional, craft approaches to presentation will be welcome. We would particularly like to attract proposals for Roundtable sessions on areas like Pedagogy, Research Methods, Theatre and Music History. We also would welcome papers and events around public engagement—taking Victorian Studies outside the academy. If people would like to organise shorter lightning papers and panels then please contact Rohan McWilliam to discuss this. In the spirit of our commitment to interdisciplinarity, we would particularly like to see panels that include more than one academic discipline represented, although we do not insist on this. Please submit proposals to: no later than 15 January 2027 . This post has been re-published by permission from the BAVS Postgraduates Blog . Please see the original post at: https://victorianist.wordpress.com/2026/11/30/bavs-2027-anglia-ruskin-university-cambridge-25-27-august-2027/ Текст сайта конференции (https://victorianist.wordpress.com/2026/11/30/bavs-2027-anglia-ruskin-university-cambridge-25-27-august-2027/): Planning team: Rohan McWilliam (organiser), Gavin Budge, Eilidh Innes Keynote Speakers include Professor Kate Newey The History department at Anglia Ruskin University invites you to Cambridge for the annual British Association for Victorian Studies (BAVS) conference in 2027. Founded in 2000, BAVS promotes research on Britain’s long nineteenth century. It is proudly interdisciplinary and seeks to create dialogue between different academic subjects. As part of its long history, Cambridge has strong Victorian associations which the conference will exploit. Anglia Ruskin University emerged out of the Cambridge School of Art founded in 1858. The inaugural address was delivered by John Ruskin who provides the modern university with its name and inspiration. There will be no specific theme for the conference. Papers on any aspect of long-nineteenth-century studies from across Art History, Music, Theatre History, the History of Science, Literature and History, to name a few, are welcome. The ARU Planning Team welcome proposals for 20 minute papers, but proposals for creative, non-traditional, craft approaches to presentation will be welcome. We would particularly like to attract proposals for Roundtable sessions on areas like Pedagogy, Research Methods, Theatre and Music History. We also would welcome papers and events around public engagement—taking Victorian Studies outside the academy. If people would like to organise shorter lightning papers and panels then please contact Rohan McWilliam to discuss this. In the spirit of our commitment to interdisciplinarity, we would particularly like to see panels that include more than one academic discipline represented, although we do not insist on this. Please submit proposals to: no later than 15 January 2027 . Share this: Share on Facebook (Opens in new window) Facebook Email a link to a friend (Opens in new window) Email Share on X (Opens in new window) X Like Loading...",
       "event_kind": "Conference"
-    },
-    {
-      "id": "e0ac20839bbe",
-      "title": "Global Histories of Working Women. Gender, Labor and the Boundaries of Work in the Long 20th Century",
-      "organizer": "H-Net Commons",
-      "disciplines": [
-        "Other social sciences",
-        "History and archaeology"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2027-01-15",
-      "location": "Potsdam",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "event_start",
-        "official_url",
-        "event_start_not_in_text",
-        "event_end_not_in_text"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mail",
-          "source_name": "Mailing lists",
-          "url": "https://networks.h-net.org/group/announcements/20171393/call-papers-global-histories-working-women-gender-labor-and-boundaries",
-          "published_date": "2026-12-03"
-        }
-      ],
-      "country": "Germany",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Drawing the boundaries of work",
-        "Work on the move",
-        "Categories and archives"
-      ],
-      "keywords": [
-        "gender history",
-        "labor history",
-        "global history",
-        "colonialism",
-        "migration",
-        "archives",
-        "women's history",
-        "empire",
-        "domestic work",
-        "informal labor",
-        "professional identity",
-        "political science",
-        "comparative politics",
-        "social history",
-        "economic history"
-      ],
-      "text": "Письмо рассылки. От: H-Net Notifications . Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-03. Call for Papers: Global Histories of Working Women. Gender, Labor and the Boundaries of Work in the Long 20th Century [Announcement] Jayn Vasylenko Announcement Type Call for Papers Location Germany The question A midwife in colonial Accra, a typist at the League of Nations, a domestic worker in famine-era Calcutta: their work was rarely counted, often stigmatized, and central to the economies around them. What counts as work, and who decides? During the long 20th century, empires, states, international organizations, employers and households all answered that question, and women's lives were shaped by the answers. This workshop examines how those answers were made, enforced and resisted, and what global, labor and gender history can see together that none sees alone. Three questions guide the discussion: 1. How did categories of work (paid and unpaid, skilled and unskilled, professional and informal, legal and illegal) travel between empires, international organizations and local economies? 2. How did women use, resist or redefine these categories in their working lives? 3. What do the available sources (colonial, institutional, missionary, oral) allow us to see, and what do they hide? Why three fields? Dominic Sachsenmaier, in Rethinking Global History (2024), notes that global, labor and gender history share a common adversary: Eurocentric normativity and hegemonic perspectives. In each, centering women, ordinary people and perspectives from the Global South is a way of working against centrism. Each field took shape at a particular moment. In the 1960s, E. P. Thompson set out to rescue the working poor from \"the enormous condescension of posterity\" (1963). In the 1980s, women's and gender historians made gender a fundamental category of historical analysis (Scott, 1986; Bock, 1989). In the 1990s, global historians sought narratives that escaped both the nation-state as container and Europe as reference point. Read together, the three fields sharpen each other. Gender history asks what counts as work, who decides, and how paid and unpaid work constitute each other. Labor history keeps material conditions, coercion and collective action in view. Global history, a field grown \"varied, multifarious, and at points cacophonic\", tests whether categories formed in Europe hold elsewhere, including where gender functions otherwise (Ammermann et al., 2021; Mohanty, 1984; Oyěwùmí, 1997; Lugones, 2008). We seek global histories that are plural and in motion, as interested in a single life read in global context as in large-scale comparison. Our own moment gives these questions urgency. Verónica Gago (2025) observes that \"we are experiencing an intensification in the concrete, material conditions of impoverishment\" around the globe, deepening and widening historically entrenched inequalities. Judith Butler (2024) argues that powerful institutions and actors blame such economic precarity on gender itself, as \"one way of collecting and escalating multitudes of modern panics\". Meanwhile, Gender history faces institutional and political challenge in many places. Further, as university budgets shrink, studying histories outside the (European) nation-state runs the danger of becoming a “luxury” fewer and fewer higher education institutions are able to offer precisely when the insights such work generates contextualize the multiple crises with which we are confronted. Sessions The workshop is organized in three sessions. Papers may speak to more than one. 1. Drawing the boundaries of work. Paid and unpaid labor, informal and popular urban trades, agricultural and domestic work, and precarious and illegalized professions, from secretaries, lawyers and scientists to midwives, beauticians, singers, prostitutes and market traders. How were professional identity, status and stigma negotiated? When and why did women strike, protest or stop working? 2. Work on the move. Migration, empire and international organizations. This includes domestic and care work across borders; women as politicians, officials, experts and economic thinkers in international institutions; and how war, famine and the legacies of empire shaped women's access to work. Papers connecting these histories to present-day forms, such as migrant women's digital labor, are welcome. 3. Categories and archives. \"Women,\" \"work\" and \"the global\" as analytical categories, and the sources behind them. What do colonial, institutional and missionary archives make visible or silence? How can oral history, the vernacular press, photographs and life writing read with, against or beyond them? Papers on periods outside the long 20th century are welcome if they speak directly to the workshop's questions. Methods The workshop is held together by method rather than by one region or period. We ask every paper to say what its sources and approach reveal about the central questions. We particularly welcome: • collective and/or connected biography • microhistory and life history in global contexts • oral history and women's own accounts of work • critical archival practice, including reading colonial, institutional and missionary records against the grain • combining photographs, the vernacular press, ego-documents, and literary and visual material • artistic representations speaking to the central research questions Participants We invite proposals from scholars at every career stage, including doctoral researchers, early-career and independent scholars, and those working outside universities. We especially encourage scholars based in, or working on, Africa, Asia, Latin America, the Middle East, and Central and Eastern Europe. Format • Discussion of up to 15 papers over two and a half days at Universität Potsdam in November 2027. • Papers are pre-circulated as drafts of about 5,000 words, due one month prior. • Papers are not read aloud. An assigned discu",
-      "event_kind": "Workshop"
     },
     {
       "id": "65f34af4e6ae",
@@ -23550,6 +23404,58 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
+      "id": "6c31ec90e04c",
+      "title": "Edinburgh Linguistics and English Language Postgraduate Conference 2027",
+      "organizer": "School of Philosophy, Psychology and Language Sciences, University of Edinburgh",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-06-02",
+      "event_end": "2027-06-04",
+      "submission_deadline": "2027-02-02",
+      "location": "Edinburgh",
+      "format": "In person",
+      "official_url": "https://pgc.lel.ed.ac.uk/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline_not_in_text"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4050/",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "The Linguistics and English Language Postgraduate Conference is an annual event hosted by the School of Philosophy, Psychology and Language Sciences at the University of Edinburgh, and is open to students and recent graduates from all over the world. With over 30 years of experience, the conference offers an established opportunity to refine thoughts on existing work, share concerns, and receive constructive criticism in a supportive and convivial environment. All talks, workshops and social ev LINGUIST List 37.4050 Thu Dec. 03 2026 Confs: Edinburgh Linguistics and English Language Postgraduate Conference 2027 (United Kingdom) Editor for this issue: Valeriia Vyshnevetska <valeriia linguistlist.org> Date: 01-dec-2026 From: Thomas Wood <lel-pgc ed.ac.uk> Subject: Edinburgh Linguistics and English Language Postgraduate Conference 2027 E-mail this message to a friend Edinburgh Linguistics and English Language Postgraduate Conference 2027 Short Title: LELPGC27 Date: 02-Jun-2027 - 04-Jun-2027 Location: Edinburgh, United Kingdom Meeting URL: https://pgc.lel.ed.ac.uk/ Linguistic Field(s): General Linguistics Submission Deadline: 02-Feb-2027 The Linguistics and English Language Postgraduate Conference is an annual event hosted by the School of Philosophy, Psychology and Language Sciences at the University of Edinburgh, and is open to students and recent graduates from all over the world. With over 30 years of experience, the conference offers an established opportunity to refine thoughts on existing work, share concerns, and receive constructive criticism in a supportive and convivial environment. All talks, workshops and social events are in person. No online/hybrid options available. Current postgraduates and recent PG grads are invited to submit abstracts in any subfield of linguistics, philosophy of language, and linguistic anthropology (except language pedagogy) for both oral and poster presentations. Please ensure that your presentation is accessible to a general linguistics audience. Talks will be 20 minutes + 10 minutes for questions. Abstracts should be max. 500 words, excluding tables, references, and examples. Page Updated: 03-dec-2026 LINGUIST List is supported by the following publishers: Australian Linguistics Society Bloomsbury Publishing Cambridge University Press Cascadilla Press De Gruyter Brill Edinburgh University Press European Language Resources Association (ELRA) John Benjamins Language Science Press Lincom GmbH MDPI Languages MIT Press Multilingual Matters Narr Francke Attempto Verlag GmbH + Co. KG Netherlands Graduate School of Linguistics / Landelijke (LOT) Peter Lang AG SIL International Publications University of Toronto Press Wiley Текст сайта конференции (https://pgc.lel.ed.ac.uk/): LEL PGC 2027 Conference details Call for papers Plenary speakers Previous conferences Contact Logistics Registration Venue Committee ☰ Home Committee Register Previous conferences Linguistics and English Language Postgraduate Conference 2027 2–4 June 2027, University of Edinburgh The Linguistics and English Language Postgraduate Conference is an annual event hosted by the School of Philosophy, Psychology and Language Sciences at the University of Edinburgh, and is open to students and recent graduates from all over the world. With over 30 years of experience, the conference offers an established opportunity to refine thoughts, share concerns, and receive constructive criticism in a supportive and convivial environment. All talks, workshops and social events are in person. No online/hybrid options available. All presentations are scheduled for 20 minutes, followed by 10-minute period for questions. For any inquiries or questions, please contact us at . Call for papers Submissions are now open for LELPGC27! Please submit via our EasyAbs page if you would like to give a talk or a poster. Current postgraduates and recent PG grads are invited to submit abstracts in any subfield of linguistics, philosophy of language, and linguistic anthropology (except language pedagogy) for both oral and poster presentations. Please ensure that your presentation is accessible to a general linguistics audience. Talks will be 20 minutes + 10 minutes for questions. Abstracts should be max. 500 words, excluding tables, references, and examples. Plenaries Plenary speakers soon to be announced! Registration Registration is not yet open for LELPGC27 Please see our call for papers if you plan on attending to give a talk or a poster! Contact Us University of Edinburgh Edinburgh, Scotland, UK Our Committee Meet the team: Brittany Bryant PhD Linguistics and English Language Ahmad Ayyoub PhD Linguistics and English Language Giorgia Zantei PhD Linguistics and English Language Katelynne Shimkus PhD Linguistics and English Language Steven Cargill PhD Linguistics and English Language Yantong Xiang PhD Linguistics and English Language Yutong Wang PhD Linguistics and English Language Thomas Wood MScR Linguistics",
+      "event_kind": "Conference"
+    },
+    {
       "id": "8cd4b1250e32",
       "title": "11th Annual Conference on the History of Recent Social Science (HISRESS)",
       "organizer": "Institut für Geschichte, Universität Wien",
@@ -28924,96 +28830,6 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
-      "id": "5a8f1f77ec9e",
-      "title": "Singing History: Interdisciplinary Approaches to Ballads and the Past",
-      "organizer": "Centre for Early Modern Studies (CEMS) at the Australian National University",
-      "disciplines": [
-        "Political science (incl. international relations and public administration)",
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-08-17",
-      "event_end": null,
-      "submission_deadline": "2027-03-30",
-      "location": "Canberra",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "event_end",
-        "format",
-        "official_url",
-        "event_end_not_in_text"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "rhs_calendar",
-          "source_name": "Royal Historical Society (calendar)",
-          "url": "https://royalhistsoc.org/calendar/singing-history-interdisciplinary-approaches-to-ballads-and-the-past-call-for-papers/",
-          "published_date": null
-        }
-      ],
-      "country": "Australia",
-      "region": "Oceania",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "ballads, songs, and balladry",
-        "how popular song figures in musicology",
-        "folklore and folk song studies",
-        "singers, songwriters, and the songwriting process",
-        "the history of news, news media, and ‘fake news’",
-        "political history, military history, colonial history",
-        "convict history, convict ballads",
-        "Australian history, Indigenous history, diasporic histories",
-        "music and nation-building, national and sporting anthems",
-        "protest songs",
-        "maritime and shipwreck history, sea shanties",
-        "history of sports and sports songs",
-        "digital history, digital humanities, digital cultural heritage",
-        "archives, Trove, libraries",
-        "print media, print culture",
-        "visual material culture, broadsides"
-      ],
-      "keywords": [
-        "ballads",
-        "songs",
-        "news",
-        "colonialism",
-        "convict history",
-        "australian history",
-        "indigenous culture",
-        "maritime history",
-        "digital humanities",
-        "musicology",
-        "folk studies",
-        "print culture",
-        "broadsides",
-        "political history",
-        "comparative literature"
-      ],
-      "text": "Дата в календаре источника (начало события или срок подачи): 2026-08-16. 17 August - 30 March - 12:00 am Singing History: Interdisciplinary Approaches to Ballads and the Past – CALL FOR PAPERS Date / time: 17 August - 30 March, 12:00 am Calls for Papers External events For centuries, the news was sung. As soon as a newsworthy event occurred, ballads were composed, set to familiar tunes, and passed on orally. Printed ballads were sold on busy streets and marketplaces by street singers, who would sing the song as a way of advertising their wares. Ballads combined news, entertainment, and moral lessons in a format designed for maximum dissemination, whatever the literacy rate. They are therefore excellent sources for examining how ordinary people – rather than just educated elites – were encouraged to understand the society in which they lived. Songs told the news of disasters, politics, crime and punishment, military conflicts, and sports. They also sang about workers and labour protests, emigration and new lands, and they told stories of heartbreak, loss, and victory. Ballads were often deliberately sensationalist, consciously seeking to manipulate our emotions. This conference will explore not only this long-standing European tradition of mass media, but also trace its evolution – through transportation ballads and songs about convict shipwrecks – to 19th-century Australia, a land already rich with Indigenous musical culture. Here, topical songs were often printed in newspapers, and editors commissioned ballads as a way to invent a romanticised image of the fledgling colony. How did this European practice engage – or not – with Australian Indigenous culture, the longest sustained traditions of song in the world? We invite talks and performances from a range of disciplines that will highlight the multi-media aspects of song and balladry in all its forms, including lyric, music, image, material form, performance, and practice in Europe, Australia, and beyond. We are also interested in how the digital humanities have transformed our understanding of historical song. How can we use technologies and tools of the 21st century to bring songs from the past to a modern audience? How can existing databases, such as those documenting Australia’s convict history, be linked to those cataloguing song, such as convict ballads? Trove has become an indispensable tool for contextualising the past, but how can we use it to connect and expand these linkages historically, contextually, and digitally? This 2-day gathering at the National Library of Australia, Canberra, will bring together historians, literary scholars, singers, musicians, musicologists, art historians, folklorists and folk song practitioners, scholars in digital humanities, archivists, librarians, and anyone interested in topics such as, but not limited to: • ballads, songs, and balladry • how popular song figures in musicology • folklore and folk song studies • singers, songwriters, and the songwriting process • the history of news, news media, and ‘fake news’ • political history, military history, colonial history • convict history, convict ballads • Australian history, Indigenous history, diasporic histories (including the many emigrant groups to Australia) • music and nation-building, national and sporting anthems • protest songs • maritime and shipwreck history, sea shanties • history of sports and sports songs • digital history, digital humanities, digital cultural heritage • archives, Trove, libraries (esp. digitised collections) • print media, print culture • visual material culture, broadsides Keynote speakers include: Professor Siv Gøril Brandtzæg (Norwegian University of Science and Technology), expert in Comparative Literature, broadside ballads and digital humanities. Dr Angela McShane (Warwick University), social and cultural historian of balladry in Britain. The conference will also launch the database Singing the News, hosted by the Centre for Early Modern Studies (CEMS) at the Australian National University. Submission Details: Given the many disciplines that study song, we invite a range of conference formats: traditional papers and panels, but also lightning talks, workshops (such as singing, music or dance lessons), and performances – feel free to get in touch to discuss ideas you might have about presentation formats. Please submit abstracts of c.250 words, plus a short bio (100 words) by 30 March 2027 to [email protected] with the subject line “Singing History 2027 Proposal” . Notifications of acceptance will be provided by the end of May. If you need earlier confirmation for travel or funding purposes, write to [email protected] .",
-      "event_kind": "Conference"
-    },
-    {
       "id": "3c76253fa432",
       "title": "Singing History: Interdisciplinary Approaches to Ballads and the Past",
       "organizer": "Centre for Early Modern Studies, College of Arts and Social Sciences, The Australian National University",
@@ -29023,7 +28839,7 @@ window.CONF_DATA = {
       "event_start": "2027-11-11",
       "event_end": "2027-11-12",
       "submission_deadline": "2027-03-30",
-      "location": null,
+      "location": "Canberra",
       "format": null,
       "official_url": null,
       "site_is_form": false,
@@ -34861,6 +34677,59 @@ window.CONF_DATA = {
         "activism"
       ],
       "text": "We are excited to announce preliminary details of the 6th Middle Ages in the Modern World (MAMO) conference! Save the date of Tuesday 22nd – Thursday 24th June, 2027. Our location is Lincoln College, Oxford, UK ( https://lincoln.ox.ac.uk/ ). The 6th international MAMO conference will explore the ways in which the Middle Ages have been imagined, invoked, forged, refashioned, used and abused in modernity. The conference will take place at Lincoln College, Oxford (UK). We invite proposals for papers, panels, workshops and other events, on aspects of the entire Middle Ages (c. 500-1500, with questions of periodisation welcome). Proposals might consider, but are not limited to the topics of: Modern media: literature, films, theatre, visual art, games, podcasts, etc; Translations, creative adaptations, retellings, creative criticism; Editions, printing, and the material text; the history of scholarship; Pedagogy and teaching with/as medievalism; Performance and re-enactment of the medieval; Local, national, and global medievalisms; the built environment; Oxford and medievalism; Inclusive medievalisms; Questions of ethics, morals, and responsibilities; medievalist activism. The deadline for proposals is 30 September 2026. Please send abstracts of c. 250 words, with a brief author bio, to CONFIRMED PLENARIES INCLUDE SPECIAL EVENT: A film screening and conversation with Robert Eggers , director of The Witch (2015), The Northman (2022), Nosferatu (2024), and Werwulf (2026) KEYNOTE SPEAKERS: Professors Carolyne Larrington (Oxford) and Elaine Treharne (Stanford) KEYNOTE ROUNDTABLE: Translation and adaptation with Matthew Francis , Bernard O’Donoghue , and Professor Eva von Contzen (Freiburg) If you have any suggestions or proposals for larger-scale events that we may need to include in the early planning stages, please do be in touch – all suggestions welcome. Email MAMO . The organising committee are Rachel Burns, Rebecca Menmuir, Marion Turner, and Laura Varnam. Visit the conference website at https://themamo.org/ Текст сайта конференции (https://lincoln.ox.ac.uk/): Stop automatic slide show Show slide 1 Show slide 2 Show slide 3 Show slide 4 Why Study at Lincoln? Undergraduate Study Graduate Study Celebrating 600 years Find out more Why Study at Lincoln? Undergraduate Study Graduate Study Why Study at Lincoln? Undergraduate Study Graduate Study Welcome to Lincoln College We are a small and friendly college, with a dynamic student body and supportive staff and Fellows. Education and research are at the heart of what we do, and this is reflected in our thriving academic community. Study at Lincoln Study Here Student Life Student Life Working with Schools Schools Alumni Alumni Lincoln Unlocked: Archives, Books, and Collections Lincoln Unlocked Virtual Tour Explore Lincoln with our 360° virtual tour of the main College site. Launch Tour Latest from Lincoln Connect with Lincoln Follow Lincoln on our social media channels… facebook instagram linkedin youtube News • 3 Dec 2026 Jane McAdam Awarded Gerda Henkel Prize News • 19 Nov 2026 Oxford study to explore new approach to recovery from common fractures Blog • 6 Nov 2026 The Head Gardener on Lincoln's Iconic Boston Ivy Blog • 8 Oct 2026 'Black at Lincoln': A New Exhibition We use cookies to ensure that we give you the best experience on our website. If you continue to use this site, we will assume that you are happy with it. Further details can be found in our Privacy policy . Accept",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "a3f3c826f26c",
+      "title": "Genome Informatics",
+      "organizer": "Wellcome Connecting Science",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-12-02",
+      "event_end": "2026-12-04",
+      "submission_deadline": "2026-10-05",
+      "location": "Wellcome Genome Campus, UK",
+      "format": "Hybrid",
+      "official_url": "https://www.hinxtonhall.org/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "wellcome_conferences",
+          "source_name": "Wellcome Connecting Science (conferences)",
+          "url": "https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: Genome Informatics 2–4 December 2026 Deadlines: all closed Home / Our events / Conferences / Genome Informatics Genome Informatics 2–4 December 2026 Wellcome Genome Campus, UK and Virtual Methods for analysis of large data sets Summary Summary Genome Informatics 2026 will once again be hosted on the Wellcome Genome Campus. This will be the 26th meeting in the series that alternates with Cold Spring Harbor Laboratory. This year’s conference will focus on algorithmic and informatics approaches to understanding genome structure and biology, and their application to human health and disease. It will showcase a range of methods for large genomic dataset analysis, including genome assembly, sequence algorithms, variant discovery, and functional genomics. Key themes will include pangenomes, evolutionary biology, single-cell and spatial omics, microbial methodologies, and genomic insights into cancer and other complex diseases. We welcome abstract submissions across all thematic areas of the conference, including machine learning and AI-driven approaches. A selection of abstracts will be chosen for short talks, while poster presentations and poster pitch talks will provide additional opportunities to share new findings, highlight work in progress, and engage in discussion with peers. The meeting will bring together computational biologists, human geneticists, and researchers in comparative and evolutionary genomics, fostering a highly interdisciplinary environment. Shared meals and informal discussions will provide generous networking opportunities and actively promote collaboration and exchange. Programme Programme The conference will start at approximately 12.00 on Wednesday, 2 December and close at approximately 13.00 on Friday, 4 December 2026. All times are in GMT. See the time where you are here . Discussions will focus on a variety of exciting topics, including: Pangenomes Genome assembly and sequencing algorithms Algorithmic evolutionary biology Single-cell and spatial omics Microbial genomics Cancer and other diseases Programme (updated October 2026) (199 KB) Organisers and speakers Organisers and speakers Scientific programme committee Zamin Iqbal University of Bath, UK Ben Langmead Johns Hopkins University, USA Camille Marchet Universite de Lille, France Confirmed speakers to date Chirag Jain (keynote speaker) Indian Institute of Science, India Tandy Warnow (keynote speaker) University of Illinois Urbana-Champaign, USA Ana Conesa Spanish National Research Council, Spain Christophe Dessimoz University of Lausanne/SIB Swiss Institute of Bioinformatics, Switzerland Jana Ebler Heinrich Heine University Düsseldorf, Germany Nadège Guiglielmoni Université Libre de Bruxelles, Belgium Rachel Karchin Johns Hopkins University, USA Heng Li Harvard University, USA Vijini Mallawaarachchi Flinders University, Australia Jean Monlong INSERM IRSD, France Nikolaus Rajewsky Max Delbruck Center for Molecular Medicine, Germany Eduardo Rocha Institut Pasteur, France Leena Salmela University of Helsinki, Finland Alexandru I. Tomescu University of Helsinki, Finland Organisers - Wellcome Connecting Science Nagehan Ramazanoglu Bahadir Programme developer Jemma Hume Event organiser Registration and accommodation Registration and accommodation Registration deadlines: Early-bird in-person registration deadline: 7 September 2026 Standard in-person registration deadline: 5 October 2026 Late in-person registration deadline: 2 November 2026 Virtual registration deadline: 23 November 2026 All deadlines are at 11:59 pm (UK time). In-person registration fees: Early-bird (until 7 September) Standard (until 5 October) Late (6 October – 2 November) Student £269 £359 £429 Academics/healthcare professionals (non-profit) £369 £459 £529 Commercial/for-profit organisation £609 £609 £609 Onsite accommodation* £240 £240 £240 The in-person registration fee includes: Full access to scientific programme: oral and poster presentations, and networking on campus. Access to the online conference portal to network with online participants. Recordings of the live-stream sessions, which will be available ‘on-demand’ for four weeks after the event ends. Lunch and refreshments during the conference. *Please note that breakfast and dinner will be provided for delegates who have booked onsite accommodation. Delegates not staying in onsite accommodation may purchase dinner at a cost of £45 per meal. Virtual Registration Fee Delegates from LMICs* Free Student/trainee £55 Academic/non-profit organisation £105 Healthcare professional £105 Commercial/for-profit organisation £165 Virtual registration fee includes: Access to the virtual event portal (Log in details will be emailed a few days before the event starts) Live-stream sessions, including posters and online networking channels Recordings of the live-stream sessions, available ‘on-demand’ for four weeks after the event ends. * To promote more inclusive scientific discussions with international colleagues at our conferences, virtual delegates based in Lower and Middle-Income Countries can register for free (see list of countries here ). If you are an editor or journalist, please contact the conference organiser for more information about the discounted fee or media pass. Accommodation Booked accommodation is for the nights of 2 and 3 November 2026. Please note: there is limited onsite accommodation and this will be allocated on a first-come, first-served basis; therefore, early registration is recommended. If you wish to book campus accommodation either side of the conference dates, please contact the Hinxton Hall Conference Centre directly. Accommodation services phishing scam – please be vigilant. More information . Travel visas Please check the UK government website for advice on whether you will need a visa or an electronic travel authorisation and how to obtain one: https://www.gov.uk/standard-visitor. Confirmed attendees requiring a letter to support a visa application s",
       "event_kind": "Conference"
     },
     {
@@ -40949,6 +40818,57 @@ window.CONF_DATA = {
       "keywords": [],
       "text": "https://sites.google.com/view/eac2026fukuoka/home To scholars in Ukraine: ICCEES and the conference organizing committee have obtained funding to provide remote-access virtual panels organized by scholars in Ukraine • Panel participants should be from different universities and may include a participant from another country. • Please use the above link to submit your 300-word panel description by 10 February 2026 Текст сайта конференции (https://sites.google.com/view/eac2026fukuoka/home): Search this site Embedded Files Skip to main content Skip to navigation May 29⁻31, 2026 The 13th East Asian Conference on Slavic Eurasian Studies at Kyushu University (May 29, Fri) & Fukuoka International Congress Center (May 30-31, Sat-Sun) WHAT’S NEW Dear Participants, Thank you very much for attending the East Asian Studies Association Conference. Thanks to your support, we successfully concluded the event with 210 participants and 49 sessions in total. As reflected in our conference title, \"The Age of Multipolarity, or the Arrival of a General Crisis,\" the current international situation remains unpredictable. Despite these challenges, we are deeply grateful for the vibrant, insightful discussions that transcended both national borders and academic disciplines. We have taken a few photos during the conference. Please feel free to view them at the link below: Photo Gallery URL: http://30d.jp/orthodoxfuku/7 Expiration Date: July 4, 2026 Thank you once again for your invaluable contributions to making this conference a great success. We wish you all the best in your future research and endeavors. Sincerely, Organizing Committee Final Circular (May 27) You can check your ID number in the official registry sheet available via the QR code below: EAC2026_Final_Circular_v3.pdf Regarding pre-registration (May 28) Pre-registration has closed. If you would like to attend, please come directly to the venue. The participation fee is 1,500 yen. Regarding the Advance Release of the Paper Individuals wishing to attend the conference as observers and who would like to access papers and related materials in advance are kindly requested to register here. Those who completed registration by early May were sent, on May 18, an email containing the URL of the website where the papers have been made available. If you believe you should have received this information but have not done so, please contact the Organizing Committee. Please find the announcement attached as a PDF. （May ７） Each participant should have received the password by email. Please use the password provided in that email to open the PDF. EAC2026_circular_0705.pdf The program is updated regularly. (May 1) The pre-event will be held at the Ito Campus ( East Zone ), Kyushu University, in Large Lecture Room II (Suzuyo Mirai Hall II). (No. 84 on the map) To finalize your participation, please follow the instructions below: Registration and Payment 🏦 Upon confirming your bank transfer, the Organizing Committee will send a confirmation email to your registered address. Please note that it may take several business days to process your payment and send the notification. Visa Support Accommodation (Special Offer for Students & Early Career Researchers) Cooperated organizations This event is supported by a subsidy from Fukuoka City, the Fukuoka Convention ＆ Visitors Bureau, and the Kajima Foundation. Web_ポスター修正3.pdf Contact Information Organizing Committee: Yoshiro IKEDA, Sanami TAKAHASHI, Yukimura SAKON, Koji KANAYAMA email: phone: ＋81-92-802-5180 address: 744 Motooka Nishi-ku Fukuoka 819-0395, Japan Kyushu University ＊Please be advised that we are using a new email address following technical difficulties with our server. We apologize for any inconvenience and ask that you reach us here from now on. Google Sites Report abuse Page details Page updated Google Sites Report abuse This site uses cookies from Google to deliver its services and to analyze traffic. Information about your use of this site is shared with Google. By clicking \"accept\", you agree to its use of cookies. Cookie Policy Reject Accept",
       "event_kind": "Conference"
+    },
+    {
+      "id": "af68b76ccfe2",
+      "title": "La nature imaginée : manières de voir, façons d’agir",
+      "organizer": "CHCSC - DYPAC",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2026-06-04",
+      "event_end": "2026-06-04",
+      "submission_deadline": "2026-02-19",
+      "location": "UVSQ",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "past",
+      "sources": [
+        {
+          "source": "uvsq_chcsc_appels",
+          "source_name": "CHCSC, UVSQ / Paris-Saclay (appels à communications)",
+          "url": "https://www.chcsc.uvsq.fr/la-nature-imaginee-manieres-de-voir-facons-dagir",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: 4 juin 2026. Appel à communications : journée d'étude doctorale CHCSC - DYPAC Vous êtes ici : CHCSC FR Manifestations scientifiques appels à communications Mis à jour le 23 février 2026 Imprimer Version PDF La nature imaginée : manières de voir, façons d’agir Appel à communications : journée d'étude doctorale CHCSC - DYPAC le 4 juin 2026 Jeudi 4 juin 2026 UVSQ Cette journée d’étude, consacrée à « La nature imaginée : manières de voir, façon d’agir », se propose d’examiner sous un angle renouvelé la relation qu’entretient l’être humain à la nature, en interrogeant d’une part la manière dont nos imaginaires façonnent nos pratiques, et, réciproquement, comment ces dernières modèlent les représentations de l’espace naturel. Les dernières décennies ont en effet été témoin d’une explosion de travaux s’intéressant à la nature, entendue comme « l’ensemble de la réalité matérielle considérée comme indépendante de l’activité et de l’histoire humaine [1] », et ce dans toutes les disciplines : on pensera bien sûr aux travaux de Descola en anthropologie, à ceux de Latour pour les sciences des techniques et des sociétés, à Larrère en philosophie environnementale ou encore à Haraway dans une perspective de gender studies . Dans ces travaux qui touchent tous les champs de recherche, un constat est partagé : la nature ne se limite en effet jamais à une simple fonction de décor : elle est au contraire objet de savoir, terrain d’expérimentations et de créations, tout autant qu’actrice, à part entière, de nos sociétés. Dans les sociétés occidentales, la relation de l’humain à la nature s’articule autour de de l’émerveillement, de la fascination pour le vivant, du savoir scientifique qui s’en est constitué depuis le XVIIIe siècle et de son exploitation parfois destructrice (FROMM, 1975). Cela résulte et produit à la fois l’opposition de deux visions antagonistes, où l’être humain serait d’une part en position de supériorité légitime sur la nature, et apparaîtrait de l’autre comme l’un des éléments appartenant à la nature, s’y inscrivent et composant avec elle en symbiose. Nos rapports au vivant découlent toujours d’une construction (CRONON, 1995) : dès lors, ils s’inscrivent dans des imaginaires, des discours et des normes qui définissent, ou à l’inverse prescrivent, ce que nous considérons légitime, possible ou désirable. Depuis le XVIIIe siècle en effet, la nature se déploie simultanément comme idéal et comme objet de discours (HAGIMONT, MATHIS, 2025). La traditionnelle distinction entre nature et culture analysée par Descola (2005) et revue par Charbonnier (2015) met en lumière la manière dont nos façons de voir et d’agir sont historiquement, culturellement et socialement médiatisées. Si les jardins à la française, emblèmes d’une nature ordonnée et domptée, matérialisent une vision esthétique et symbolique de la nature, la littérature ou les arts visuels, quant à eux, diffusent des imaginaires qui influencent nos perceptions et orientent autant nos pratiques que nos réalisations. À travers de telles médiations, la nature se construit comme le miroir de nos valeurs et projets sociétaux. Cette journée s’articulera autour de deux axes complémentaires. Le premier interrogera comment nos imaginaires conditionnent nos manières d’agir avec la nature. Il s’agira de montrer que les pratiques, entendues comme action humaine allant de la simple contemplation à la gestion ou protection des milieux naturels, sont toujours médiatisées par ders représentations – que celles- ci soient scientifiques, culturelles ou artistiques (BLANC, DEMULENAERE, et al., 2017). Le second s’attachera à explorer comment la transformation de nos imaginaires infléchit les pratiques humaines. En effet, sensibiliser, éduquer, ou encore expérimenter avec, et non plus contre, la nature, peut bouleverser profondément les rapports qu’hommes et femmes entretiennent avec le non-humain. La diffusion du culte de la wilderness aux États-Unis (JACOBY, 2001), les démarches d’écopoétique (SHOENTJES, 2015) ou de zoopoétique (carnet hypothèses Animots créé en 2011, dir. SIMON) illustrent que le renouvellement des imaginaires précède et accompagne bien souvent la réinvention des pratiques. Axe 1 : Nos imaginaires façonnent-ils nos manières d’agir avec la nature ? Au Ve siècle av. J.-C., Parménide écrit un traité intitulé De la nature dans lequel il établit que celle-ci est ontologiquement intangible et éternelle : la nature a toujours été et sera toujours. Cette réflexion philosophique, discutable, illustre bien que la nature a eu et aura toujours une place dans la pensée humaine. En effet, elle apparaît comme un élément central pour les sociétés et invite à la réflexion. Qu’elle soit perçue comme un espace à connaître, un milieu à maîtriser, un ensemble à exploiter, un patrimoine à protéger ou un partenaire avec lequel composer, la nature se laisse difficilement saisir sans un effort constant de conceptualisation. Les rapports humains à la nature ne sont jamais purement matériels : ils s’enracinent dans des représentations, des récits ou des images, éveillant les sensibilités et les émotions, et permettant d’établir des cadres de pensée qui orientent notre compréhension du monde et déterminent la légitimité de certaines actions plutôt que d’autres. En ce sens, les imaginaires – savants, culturels, artistiques, politiques ou sensibles – constituent des matrices d’interprétation qui façonnent les gestes, les pratiques et les politiques déployés vis-à-vis des milieux naturels. A l’instar de la mutation des comètes qui sont passées du statut aristotélicien de météore igné, situé dans l’atmosphère, au statut d’astre situé au-delà de la Lune, notre vision de la nature est en permanence interrogée et modifiée. Cet axe souhaite alors explorer les multiples façons dont la nature a été pensée, nommée, théorisée ou problématisée à travers les époques et les disciplines, ainsi qu’interroger, dans une perspective historique et interdisciplinaire, la ma",
+      "event_kind": "Workshop"
     },
     {
       "id": "1f6f5e33e906",

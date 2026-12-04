@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-a2a01c2f7662@still-open
-DTSTAMP:20261204T214600Z
+DTSTAMP:20261204T221132Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Social Resilience in Times of Polycrisis and Ongoing Ineq

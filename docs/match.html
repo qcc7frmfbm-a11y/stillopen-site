@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=d4b3ad24cc">
+<link rel="stylesheet" href="style.css?v=2e2422e20a">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -566,6 +566,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 </div><!-- /.about-group -->
 
+
 <div class="layout">
 <aside class="sidebar">
   <details class="filters glass" open>
@@ -596,7 +597,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <section class="fgroup" id="g-kind"><h3>Type</h3></section>
     <section class="fgroup" id="g-fmt"><h3>Format</h3></section>
     <section class="fgroup" id="g-region"><h3>Region</h3></section>
-    <section class="fgroup" id="g-more"><h3>More</h3></section>
+    <section class="fgroup" id="g-access"><h3>Who can apply</h3></section>
+    <section class="fgroup" id="g-more"><h3>Fees and funding</h3></section>
 
     <button id="reset" type="button">Reset filters</button>
   </details>
@@ -670,7 +672,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <p><b>Suggest a call or a source</b>: know an open call that isn't listed here, or a centre, society or
       conference listing that announces calls? <a href="suggest">Send it to us</a>.</p>
     <p class="license"><b>License</b>: © 2026 Daniil Goncharenko and Vadim Ustyuzhanin.
-      The data (<a href="stats#dataset">dataset.csv</a> and the fields of each card) is available under
+      The data (<a href="dataset">dataset.csv</a> and the fields of each card) is available under
       <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>: you can reuse and adapt it for non-commercial purposes with a link to
       Still Open, sharing adapted data under the same license; commercial use needs our permission.
       The site's texts, design and code: all rights reserved.
@@ -680,7 +682,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=cc87583f25"></script>
+<script src="data.js?v=ddb48cddbe"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1354,9 +1356,12 @@ function addChecks(target, values, name, labelOf) {
     cb.type = "checkbox"; cb.name = name; cb.value = v;
     label.appendChild(cb);
     const short = labelOf ? labelOf(v) : name === "disc" ? shortDisc(v) : v;
-    label.appendChild(document.createTextNode(" " + short + " "));
+    // подпись и счётчик – одним блоком рядом с галочкой (при переносе строка идёт под текстом)
+    const txt = el("span", "flabel");
+    txt.appendChild(document.createTextNode(" " + short + " "));
     const cnt = el("span", "fcount", "");
-    label.appendChild(cnt);
+    txt.appendChild(cnt);
+    label.appendChild(txt);
     if (name === "disc" && short !== v) {  // «(incl. …)» -> «incl. …» отдельной строкой
       label.title = v;
       label.appendChild(el("small", "fnote", v.slice(short.length).trim().replace(/^\(|\)$/g, "")));
@@ -1456,8 +1461,14 @@ const MORE = {
             test: c => !closedTo(c, "masters"), shown: c => closedTo(c, "masters")},
 };
 const moreKeys = Object.keys(MORE).filter(k => ALL.some(MORE[k].shown || MORE[k].test));
-addChecks("g-more", moreKeys, "more", k => MORE[k].label);
-if (!moreKeys.length) document.getElementById("g-more").style.display = "none";
+// две группы (решение Дана 04.12): кто может подавать и деньги; имя отметок общее – more=…
+const ACCESS_KEYS = ["junior", "open_ug", "open_ma"];
+const accessKeys = moreKeys.filter(k => ACCESS_KEYS.includes(k));
+const moneyKeys = moreKeys.filter(k => !ACCESS_KEYS.includes(k));
+addChecks("g-access", accessKeys, "more", k => MORE[k].label);
+addChecks("g-more", moneyKeys, "more", k => MORE[k].label);
+if (!accessKeys.length) document.getElementById("g-access").style.display = "none";
+if (!moneyKeys.length) document.getElementById("g-more").style.display = "none";
 
 // Пустой архив (в начале проекта прошедших конференций ещё нет): вместо пустых
 // фильтров – объяснение во всю ширину (текст – в emptyHelp)
@@ -1623,7 +1634,8 @@ function sortValue() {
 function chipLabel(input) {
   const lab = input.closest("label");
   if (!lab) return input.value;
-  return [...lab.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(" ").trim()
+  const box = lab.querySelector(".flabel") || lab;   // подпись addChecks – в span.flabel
+  return [...box.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(" ").trim()
     || input.value;
 }
 function renderChips(needle) {

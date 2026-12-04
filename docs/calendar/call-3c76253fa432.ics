@@ -3,14 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-3c76253fa432@still-open
-DTSTAMP:20261204T214600Z
+DTSTAMP:20261204T221132Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Deadline: Singing History: Interdisciplinary Approaches to Ballads 
  and the Past
-DESCRIPTION:Event: 11–12 November 2027\nhttps://cems.anu.edu.au/2026/08/c
- all-for-papers-singing-history-interdisciplinary-approaches-to-ballads-and
- -the-past/\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 11–12 November 2027\nCity: Canberra\nhttps://cems.anu.
+ edu.au/2026/08/call-for-papers-singing-history-interdisciplinary-approache
+ s-to-ballads-and-the-past/\nAlways check the details on the organizer's we
+ bsite.
 URL:https://cems.anu.edu.au/2026/08/call-for-papers-singing-history-interdi
  sciplinary-approaches-to-ballads-and-the-past/
 BEGIN:VALARM

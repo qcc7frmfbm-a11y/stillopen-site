@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6c31ec90e04c@still-open
+DTSTAMP:20261204T221132Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Deadline: Edinburgh Linguistics and English Language Postgraduate C
+ onference 2027
+DESCRIPTION:Event: 2–4 June 2027\nCity: Edinburgh\nFormat: In person\nhtt
+ ps://pgc.lel.ed.ac.uk/\nAlways check the details on the organizer's websit
+ e.
+URL:https://pgc.lel.ed.ac.uk/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Edinburgh Linguistics and English Language 
+ Postgraduate Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Edinburgh Linguistics and English Language 
+ Postgraduate Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Edinburgh Linguistics and English Language P
+ ostgraduate Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

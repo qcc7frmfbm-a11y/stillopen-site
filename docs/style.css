@@ -71,13 +71,12 @@ body {
   font: 16px/1.55 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 header h1 { margin: 0 0 6px; font-size: 1.7rem; }
-/* знак: плитка с кольцом перед названием, 1.3 высоты прописных букв (единица cap; браузер без
-   неё берёт .94em) и по центру прописных: низ на базовой линии, сдвиг вниз на .15cap; цвета – в
-   самом SVG, как у favicon */
-.brand { display: flex; align-items: baseline; gap: .3em; }
+/* знак: плитка с кольцом перед названием, .94em (около 1.3 высоты прописных) и по центру строки –
+   это середина прописных с точностью около 1 px. Без единицы cap: в одном из браузеров с ней
+   ширина и высота плитки считались по-разному, и плитка обрезалась справа (04.12) */
+.brand { display: flex; align-items: center; gap: .3em; }
 a.brand { display: inline-flex; }
-.brand .logo { position: relative; flex: none;
-               width: .94em; height: .94em; top: .11em; width: 1.3cap; height: 1.3cap; top: .15cap; }
+.brand .logo { flex: none; width: .94em; height: .94em; }
 /* подстраницы (призыв, дисциплина): название сайта – не h1, но выглядит так же */
 header .site-name { margin: 0 0 6px; font-size: 1.7rem; font-weight: 700; line-height: 1.2; }
 header .site-name a { color: inherit; text-decoration: none; }
@@ -568,6 +567,9 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .fgroup label { display: block; padding: 3px 0; cursor: pointer; }
 .fcount { color: var(--muted); font-size: .85em; }
 .fgroup input { margin-right: 6px; accent-color: var(--accent-strong); }
+/* галочка и подпись рядом: перенесённая строка подписи – под текстом, а не под галочкой */
+.fgroup > label { display: flex; align-items: baseline; gap: 6px; }
+.fgroup > label > input { flex: none; margin: 0; }
 /* дисциплины: область OECD (1-й уровень) и её поля (2-й уровень) */
 .dgroup { margin: 0 0 6px; }
 .dgroup-head { display: flex; align-items: flex-start; padding: 3px 0; }
@@ -1126,6 +1128,29 @@ body.bar-mini .glassbar .theme-toggle { width: 40px; height: 40px; }
 #arch-parts .n { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
 .arch-h { margin: 22px 0 12px; font-size: 1.15rem; }
 .arch-h:first-child { margin-top: 0; }
+
+/* переключатель раздела Statistics: Overview · Archive · Dataset (три страницы, текущая – с линзой) */
+.sect-nav {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 480px; margin: 0 0 18px;
+  padding: 3px; border-radius: 999px; background: var(--gray-bg); box-shadow: inset 0 0 0 .5px var(--tile-edge);
+}
+.sect-nav a {
+  height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 999px;
+  font-weight: 600; font-size: .95rem; color: var(--muted); text-decoration: none; transition: color .2s;
+}
+.sect-nav a:hover { color: var(--text); }
+.sect-nav a[aria-current="page"] { color: var(--text); background: var(--lg-seg-on); box-shadow: var(--lg-lens-shadow); }
+.sect-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (max-width: 480px) { .sect-nav { max-width: none; } }
+/* архив – страница раздела Statistics: без блока «о проекте», как Match */
+body[data-page="archive"] .about-group { display: none; }
+/* страница датасета */
+.ds-get { margin: 12px 0 14px; }
+.ds-wrap { overflow-x: auto; }
+.ds-cols { width: 100%; border-collapse: collapse; font-size: .92rem; line-height: 1.45; }
+.ds-cols th, .ds-cols td { text-align: left; vertical-align: top; padding: 8px 14px 8px 0; border-top: 1px solid var(--border); }
+.ds-cols th { font-weight: 600; color: var(--muted); border-top: 0; }
+.ds-cols td:first-child { white-space: nowrap; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85rem; }
 
 /* 3. всплывающие окна из стекла: меню календаря и подсказки графиков вырастают с пружинкой */
 .calchoices, .viz-tip {
