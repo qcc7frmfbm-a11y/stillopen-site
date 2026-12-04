@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-63fbf11b1f91@still-open
-DTSTAMP:20261204T221132Z
+DTSTAMP:20261204T224613Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Global Histories of Working Women. Gender\, Labor and the

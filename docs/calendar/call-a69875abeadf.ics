@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-a69875abeadf@still-open
-DTSTAMP:20261204T221132Z
+DTSTAMP:20261204T224613Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Performance\, Mutating Archives and Fugitive Museographie

@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=2e2422e20a">
+<link rel="stylesheet" href="style.css?v=a9b064258c">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -416,7 +416,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <div class="about-group">
 
 <details class="about">
-  <summary>Why this site exists</summary>
+  <summary>About</summary>
   <div class="about-body">
 
     <div class="letter">
@@ -449,12 +449,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       universities and research institutes in the same way (the site is in Russian).
     </p>
 
-  </div>
-</details>
-
-<details class="about">
-  <summary>What this site can do</summary>
-  <div class="about-body">
+    <h3 class="about-h">What this site can do</h3>
     <ul class="features">
       <li><b>Browse open calls.</b> Each card shows the submission deadline, event dates, place
         and format, registration fee, travel support and who can apply. Filter by deadline, event
@@ -487,7 +482,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </details>
 
 <details class="about">
-  <summary>How this site works</summary>
+  <summary>How it works</summary>
   <div class="about-body">
     <p>
       Every day the site collects news, events and calls for papers from academic associations,
@@ -623,6 +618,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <button id="mclear" type="button">Clear</button>
       <span class="muted">Matching runs in your browser – your text is not sent anywhere.</span>
     </div>
+    <p class="mtry" id="mtry"><span>Try:</span>
+      <button type="button" class="mtry-b" data-q="Climate change adaptation in cities. Keywords: climate change, urban planning, resilience">Climate change and cities</button>
+      <button type="button" class="mtry-b" data-q="Ethics of artificial intelligence. Keywords: artificial intelligence, ethics, regulation">AI and ethics</button>
+      <button type="button" class="mtry-b" data-q="Migration, borders and citizenship. Keywords: migration, borders, citizenship, refugees">Migration</button>
+      <button type="button" class="mtry-b" data-q="Literature and cultural memory. Keywords: literature, memory, narrative">Literature and memory</button>
+      <button type="button" class="mtry-b" data-q="Health inequalities and public health policy. Keywords: public health, inequality">Public health</button>
+    </p>
     <p id="mhint" class="mhint"></p>
   </section>
   
@@ -682,7 +684,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=ddb48cddbe"></script>
+<script src="data.js?v=4e8cad36cf"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -841,7 +843,7 @@ function ringEl(d) {
   r.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/>' +
     '<circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="' +
     (ringFraction(d) * C).toFixed(2) + ' ' + C + '"/></svg>';
-  const n = el("span", "ring-n", String(d));
+  const n = el("span", "ring-n", d ? String(d) : "");  // в последний день без «0»: рядом «last day»
   n.setAttribute("aria-hidden", "true");
   r.appendChild(n);
   return r;
@@ -1997,7 +1999,7 @@ const MATCH = (() => {
     if (document.querySelectorAll('input[name="fmt"]:checked').length) out.push("the format filter");
     if (document.querySelectorAll('input[name="region"]:checked, input[name="country"]:checked').length)
       out.push("the region filter");
-    if (document.querySelectorAll('input[name="more"]:checked').length) out.push("the “More” filters");
+    if (document.querySelectorAll('input[name="more"]:checked').length) out.push("the “Who can apply” or “Fees and funding” filters");
     if (typeof dlRange !== "undefined" && dlRange) out.push("the deadline dates");
     if (typeof evRange !== "undefined" && evRange) out.push("the event dates");
     return out;
@@ -2123,6 +2125,11 @@ const MATCH = (() => {
     // файле, где других страниц нет, – прямо на главной)
     box.hidden = !(PAGE === "match" || document.body.dataset.matcher === "inline");
     document.getElementById("mgo").addEventListener("click", run);
+    // примеры запросов: подставляют текст и сразу запускают подбор
+    document.querySelectorAll(".mtry-b").forEach(b => b.addEventListener("click", () => {
+      document.getElementById("mq").value = b.dataset.q;
+      run();
+    }));
     document.getElementById("mclear").addEventListener("click", () => { reset(); apply(); });
     document.getElementById("mq").addEventListener("keydown", e => {
       if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); run(); }
@@ -2507,6 +2514,27 @@ const aboutGen = document.getElementById("about-generated");
 if (aboutGen) aboutGen.textContent =
   `${ALL.length} conferences in the database. Data updated ${fmtGeneratedMsk(dataStamp)}.`;
 
+// «о проекте» одной строкой «About | How it works | Feedback» (решение Дана 04.12): кнопка открывает
+// тот же раздел карточкой под строкой; без JavaScript – прежние раскрывающиеся строки
+(function () {
+  const group = document.querySelector(".about-group");
+  if (!group) return;
+  const items = [...group.children].filter(d => d.matches("details.about"));
+  if (!items.length) return;
+  const nav = el("nav", "about-links");
+  nav.setAttribute("aria-label", "About Still Open");
+  items.forEach(d => {
+    const s = d.querySelector("summary");
+    const b = el("button", null, s ? s.textContent.trim() : "");
+    b.type = "button";
+    b.setAttribute("aria-expanded", String(d.open));
+    b.addEventListener("click", () => { d.open = !d.open; });
+    d.addEventListener("toggle", () => b.setAttribute("aria-expanded", String(d.open)));
+    nav.appendChild(b);
+  });
+  group.insertBefore(nav, group.firstChild);
+  group.classList.add("about-row");
+})();
 // аккордеон: открытие одного раздела «о проекте» сворачивает остальные
 document.querySelectorAll(".about-group .about").forEach(d => {
   d.addEventListener("toggle", () => {
