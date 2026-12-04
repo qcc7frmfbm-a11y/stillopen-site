@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-de66260c1c57@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: 48th International Child Phonology Conference
+DESCRIPTION:Event: 1–3 June 2027\nCity: Alicante\nFormat: In person\nhttp
+ s://linguistlist.org/issues/37/4010/\nAlways check the details on the orga
+ nizer's website.
+URL:https://linguistlist.org/issues/37/4010/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 48th International Child Phonology Conferen
+ ce
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 48th International Child Phonology Conferen
+ ce
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 48th International Child Phonology Conferenc
+ e
+END:VALARM
+END:VEVENT
+END:VCALENDAR

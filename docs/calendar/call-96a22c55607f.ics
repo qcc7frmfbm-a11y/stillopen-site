@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-96a22c55607f@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Back to the Land? Interdisciplinary Approaches to Cultiva
+ tion in the Ancient Mediterranean
+DESCRIPTION:https://classicalstudies.org/annual-meeting/back-land-interdisc
+ iplinary-approaches-cultivation-ancient-mediterranean-organizer\nAlways ch
+ eck the details on the organizer's website.
+URL:https://classicalstudies.org/annual-meeting/back-land-interdisciplinary
+ -approaches-cultivation-ancient-mediterranean-organizer
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Back to the Land? Interdisciplinary Approac
+ hes to Cultivation in the Ancient Mediterranean
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Back to the Land? Interdisciplinary Approac
+ hes to Cultivation in the Ancient Mediterranean
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Back to the Land? Interdisciplinary Approach
+ es to Cultivation in the Ancient Mediterranean
+END:VALARM
+END:VEVENT
+END:VCALENDAR

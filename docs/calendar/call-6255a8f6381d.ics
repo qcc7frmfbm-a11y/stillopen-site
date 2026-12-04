@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6255a8f6381d@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Deadline: La police camerounaise hier\, aujourd’hui et demain
+DESCRIPTION:Event: 1 August 2027\nCity: Yaoundé\nFormat: In person\nhttps:
+ //calenda.org/1447627\nAlways check the details on the organizer's website
+ .
+URL:https://calenda.org/1447627
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La police camerounaise hier\, aujourd’hui
+  et demain
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La police camerounaise hier\, aujourd’hui
+  et demain
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La police camerounaise hier\, aujourd’hui 
+ et demain
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-789d63c4194d@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Deadline: 14th European Workshops in International Studies
+DESCRIPTION:Event: 30 June – 2 July 2027\nCity: Bordeaux\nFormat: In pers
+ on\nhttps://eisa-net.org/ewis-2027\nAlways check the details on the organi
+ zer's website.
+URL:https://eisa-net.org/ewis-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 14th European Workshops in International St
+ udies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 14th European Workshops in International St
+ udies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 14th European Workshops in International Stu
+ dies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

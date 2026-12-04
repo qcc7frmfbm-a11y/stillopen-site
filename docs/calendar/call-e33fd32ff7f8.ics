@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e33fd32ff7f8@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Psycholinguistics Section
+DESCRIPTION:Event: 28–30 June 2027\nhttps://linguistlist.org/issues/37/40
+ 28/\nAlways check the details on the organizer's website.
+URL:https://linguistlist.org/issues/37/4028/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Psycholinguistics Section
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Psycholinguistics Section
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Psycholinguistics Section
+END:VALARM
+END:VEVENT
+END:VCALENDAR

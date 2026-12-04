@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-00db0844a7a8@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: The 13th TMU Student Philosophy Conference
+DESCRIPTION:Event: 10–11 December 2026\nCity: Tehrān\nFormat: Hybrid\nht
+ tps://philevents.org/event/show/153913\nAlways check the details on the or
+ ganizer's website.
+URL:https://philevents.org/event/show/153913
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The 13th TMU Student Philosophy Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The 13th TMU Student Philosophy Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The 13th TMU Student Philosophy Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

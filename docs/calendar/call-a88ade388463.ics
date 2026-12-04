@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a88ade388463@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: 19th Conference on Austronesian and Papuan Languages and 
+ Linguistics
+DESCRIPTION:Event: 31 August – 2 September 2027\nCity: Graz\nFormat: In p
+ erson\nhttps://apll19.sciencesconf.org/submission/submit\nAlways check the
+  details on the organizer's website.
+URL:https://apll19.sciencesconf.org/submission/submit
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 19th Conference on Austronesian and Papuan 
+ Languages and Linguistics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 19th Conference on Austronesian and Papuan 
+ Languages and Linguistics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 19th Conference on Austronesian and Papuan L
+ anguages and Linguistics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

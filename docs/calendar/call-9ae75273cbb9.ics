@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9ae75273cbb9@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: TAG North America 2027
+DESCRIPTION:Event: 7–9 May 2027\nCity: Brown University\nFormat: In perso
+ n\nhttps://sites.brown.edu/archaeologynews/2026/11/17/call-for-sessions-at
+ -tag-north-america-2027-now-open/\nAlways check the details on the organiz
+ er's website.
+URL:https://sites.brown.edu/archaeologynews/2026/11/17/call-for-sessions-at
+ -tag-north-america-2027-now-open/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: TAG North America 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: TAG North America 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: TAG North America 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

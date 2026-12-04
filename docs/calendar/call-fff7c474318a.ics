@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-fff7c474318a@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: 39th ACM Symposium on Parallelism in Algorithms and Archi
+ tectures
+DESCRIPTION:Event: 5–11 June 2027\nCity: Atlanta\nFormat: In person\nhttp
+ s://spaa.acm.org/\nAlways check the details on the organizer's website.
+URL:https://spaa.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 39th ACM Symposium on Parallelism in Algori
+ thms and Architectures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 39th ACM Symposium on Parallelism in Algori
+ thms and Architectures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 39th ACM Symposium on Parallelism in Algorit
+ hms and Architectures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

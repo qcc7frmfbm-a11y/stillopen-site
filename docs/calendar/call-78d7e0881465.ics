@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-78d7e0881465@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: The Humanities Write Back: Reclaiming the Value of Critic
+ al Thought and Creative Texts
+DESCRIPTION:City: Aveiro\nFormat: In person\nhttps://call-for-papers.sas.up
+ enn.edu/node/110427\nAlways check the details on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110427
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Humanities Write Back: Reclaiming the V
+ alue of Critical Thought and Creative Texts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Humanities Write Back: Reclaiming the V
+ alue of Critical Thought and Creative Texts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Humanities Write Back: Reclaiming the Va
+ lue of Critical Thought and Creative Texts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9c081a5c3758@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Janus-Faced Science — Toronto Graduate Conference 2027
+DESCRIPTION:Event: 2–3 April 2027\nCity: Toronto\nFormat: Hybrid\nhttps:/
+ /www.icohtec.org/2026/11/23/call-for-papers-janus-faced-science-toronto-gr
+ aduate-conference-2027/\nAlways check the details on the organizer's websi
+ te.
+URL:https://www.icohtec.org/2026/11/23/call-for-papers-janus-faced-science-
+ toronto-graduate-conference-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Janus-Faced Science — Toronto Graduate Co
+ nference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Janus-Faced Science — Toronto Graduate Co
+ nference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Janus-Faced Science — Toronto Graduate Con
+ ference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

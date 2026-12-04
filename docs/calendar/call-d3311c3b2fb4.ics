@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d3311c3b2fb4@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Making and Unmaking Health: Construction\, Contestation\,
+  Collapse
+DESCRIPTION:Event: 31 August – 3 September 2027\nCity: Prague\nFormat: In
+  person\nhttps://www.icohtec.org/2026/11/29/call-for-papers-european-assoc
+ iation-for-the-history-of-medicine-and-health-prague-2027/\nAlways check t
+ he details on the organizer's website.
+URL:https://www.icohtec.org/2026/11/29/call-for-papers-european-association
+ -for-the-history-of-medicine-and-health-prague-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Making and Unmaking Health: Construction\, 
+ Contestation\, Collapse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Making and Unmaking Health: Construction\, 
+ Contestation\, Collapse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Making and Unmaking Health: Construction\, C
+ ontestation\, Collapse
+END:VALARM
+END:VEVENT
+END:VCALENDAR

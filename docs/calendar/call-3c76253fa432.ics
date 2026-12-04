@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3c76253fa432@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Deadline: Singing History: Interdisciplinary Approaches to Ballads 
+ and the Past
+DESCRIPTION:Event: 11–12 November 2027\nhttps://cems.anu.edu.au/2026/08/c
+ all-for-papers-singing-history-interdisciplinary-approaches-to-ballads-and
+ -the-past/\nAlways check the details on the organizer's website.
+URL:https://cems.anu.edu.au/2026/08/call-for-papers-singing-history-interdi
+ sciplinary-approaches-to-ballads-and-the-past/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Singing History: Interdisciplinary Approach
+ es to Ballads and the Past
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Singing History: Interdisciplinary Approach
+ es to Ballads and the Past
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Singing History: Interdisciplinary Approache
+ s to Ballads and the Past
+END:VALARM
+END:VEVENT
+END:VCALENDAR

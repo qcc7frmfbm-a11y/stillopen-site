@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b0c8cad52c11@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: « [C]’est elle-même\, la couleur que son œil invente
+  ». (Im)posture(s) d’écriture\, ou à partir de quelles matières écr
+ ire ?
+DESCRIPTION:Event: 15–16 April 2027\nCity: Montréal\nFormat: In person\n
+ https://www.fabula.org/actualites/138198/30e-edition-du-ciel-et-19e-editio
+ n-du-colloque-de.html\nAlways check the details on the organizer's website
+ .
+URL:https://www.fabula.org/actualites/138198/30e-edition-du-ciel-et-19e-edi
+ tion-du-colloque-de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: « [C]’est elle-même\, la couleur que so
+ n œil invente ». (Im)posture(s) d’écriture\, ou à partir de quelles 
+ matières écrire ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: « [C]’est elle-même\, la couleur que so
+ n œil invente ». (Im)posture(s) d’écriture\, ou à partir de quelles 
+ matières écrire ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: « [C]’est elle-même\, la couleur que son
+  œil invente ». (Im)posture(s) d’écriture\, ou à partir de quelles m
+ atières écrire ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

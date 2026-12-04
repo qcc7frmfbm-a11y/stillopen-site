@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e8457ca98615@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: 12th All India Conference of Linguistics and Folklore
+DESCRIPTION:Event: 4–6 February 2027\nCity: Bathinda\nFormat: In person\n
+ https://sites.google.com/view/12aiclf\nAlways check the details on the org
+ anizer's website.
+URL:https://sites.google.com/view/12aiclf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 12th All India Conference of Linguistics an
+ d Folklore
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 12th All India Conference of Linguistics an
+ d Folklore
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 12th All India Conference of Linguistics and
+  Folklore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

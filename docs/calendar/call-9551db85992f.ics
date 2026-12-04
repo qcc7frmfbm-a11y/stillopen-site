@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9551db85992f@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: Usages (inter)disciplinaires des littératures de jeuness
+ e : que deviennent les objets culturels d’enfance et de jeunesse en clas
+ se ?
+DESCRIPTION:Event: 13–14 October 2027\nCity: Arras\nFormat: In person\nht
+ tps://www.fabula.org/actualites/138227/usages-inter-disciplinaires-des-lit
+ teratures-de-jeunesse-que-deviennent.html\nAlways check the details on the
+  organizer's website.
+URL:https://www.fabula.org/actualites/138227/usages-inter-disciplinaires-de
+ s-litteratures-de-jeunesse-que-deviennent.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Usages (inter)disciplinaires des littératu
+ res de jeunesse : que deviennent les objets culturels d’enfance et de je
+ unesse en classe ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Usages (inter)disciplinaires des littératu
+ res de jeunesse : que deviennent les objets culturels d’enfance et de je
+ unesse en classe ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Usages (inter)disciplinaires des littératur
+ es de jeunesse : que deviennent les objets culturels d’enfance et de jeu
+ nesse en classe ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

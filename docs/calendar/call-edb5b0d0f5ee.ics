@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-edb5b0d0f5ee@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: 1st Speech and Language Technologies Evaluation Workshop
+DESCRIPTION:Event: 14 May 2027\nCity: Macau\nFormat: Hybrid\nhttps://lingui
+ stlist.org/issues/37/3984/\nAlways check the details on the organizer's we
+ bsite.
+URL:https://linguistlist.org/issues/37/3984/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 1st Speech and Language Technologies Evalua
+ tion Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 1st Speech and Language Technologies Evalua
+ tion Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 1st Speech and Language Technologies Evaluat
+ ion Workshop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

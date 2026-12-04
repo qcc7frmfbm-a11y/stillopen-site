@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dcbe6cb17451@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Les mondes imaginaires\, des outils pour questionner les 
+ normes sociales\, éthiques et juridiques
+DESCRIPTION:Event: 18 June 2027\nCity: Arras\nFormat: In person\nhttps://ww
+ w.fabula.org/actualites/138122/les-mondes-imaginaires-des-outils-pour-ques
+ tionner-les-normes-sociales-ethiques-et-juridiques.html\nAlways check the 
+ details on the organizer's website.
+URL:https://www.fabula.org/actualites/138122/les-mondes-imaginaires-des-out
+ ils-pour-questionner-les-normes-sociales-ethiques-et-juridiques.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les mondes imaginaires\, des outils pour qu
+ estionner les normes sociales\, éthiques et juridiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les mondes imaginaires\, des outils pour qu
+ estionner les normes sociales\, éthiques et juridiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les mondes imaginaires\, des outils pour que
+ stionner les normes sociales\, éthiques et juridiques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

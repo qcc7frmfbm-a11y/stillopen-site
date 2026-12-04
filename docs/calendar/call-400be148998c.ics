@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-400be148998c@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: International Workshop on Empirical and Psycholinguistic 
+ Studies on Balkan Languages
+DESCRIPTION:Event: 20–22 May 2027\nhttps://linguistlist.org/issues/37/394
+ 1/\nAlways check the details on the organizer's website.
+URL:https://linguistlist.org/issues/37/3941/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International Workshop on Empirical and Psy
+ cholinguistic Studies on Balkan Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International Workshop on Empirical and Psy
+ cholinguistic Studies on Balkan Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International Workshop on Empirical and Psyc
+ holinguistic Studies on Balkan Languages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

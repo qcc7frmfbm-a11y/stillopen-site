@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bc6bfbdc9748@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Deadline: Collected\, Hoarded\, Displayed – Haunted: Objects and 
+ Material Culture in Victorian Horror and Gothic Fiction
+DESCRIPTION:Event: 17–18 September 2027\nFormat: Online\nhttps://www.fabu
+ la.org/actualites/138237/collected-hoarded-displayed-haunted-objects-and-m
+ aterial-culture-in.html\nAlways check the details on the organizer's websi
+ te.
+URL:https://www.fabula.org/actualites/138237/collected-hoarded-displayed-ha
+ unted-objects-and-material-culture-in.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Collected\, Hoarded\, Displayed – Haunted
+ : Objects and Material Culture in Victorian Horror and Gothic Fiction
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Collected\, Hoarded\, Displayed – Haunted
+ : Objects and Material Culture in Victorian Horror and Gothic Fiction
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Collected\, Hoarded\, Displayed – Haunted:
+  Objects and Material Culture in Victorian Horror and Gothic Fiction
+END:VALARM
+END:VEVENT
+END:VCALENDAR

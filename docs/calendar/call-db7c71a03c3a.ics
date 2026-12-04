@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-db7c71a03c3a@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Minor Finnic Languages
+DESCRIPTION:Event: 10–11 June 2027\nCity: Tartu\nFormat: In person\nhttps
+ ://linguistlist.org/issues/37/4018/\nAlways check the details on the organ
+ izer's website.
+URL:https://linguistlist.org/issues/37/4018/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Minor Finnic Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Minor Finnic Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Minor Finnic Languages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-03T21:49:34+00:00",
+  "generated_at": "2026-12-04T03:42:34+00:00",
   "crawled_at": "2026-12-03T04:47:16+00:00",
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -547,12 +547,12 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 307
+      "n": 371
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 54
+      "n": 60
     },
     {
       "name": "Engineering and technology",
@@ -567,12 +567,12 @@ window.CONF_DATA = {
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 157
+      "n": 184
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 162
+      "n": 198
     }
   ],
   "feeds": [
@@ -695,6 +695,54 @@ window.CONF_DATA = {
         "science studies"
       ],
       "text": "CFP: Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027 Submission deadline: December 4, 2026 Conference date(s): April 2, 2027 - April 3, 2027 This event is available both online and in-person Conference Venue: Institute for the History and Philosophy of Science and Technology, University of Toronto Toronto, Canada Topic areas General Philosophy of Science Philosophy of Science, Miscellaneous Details The Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto is pleased to announce the call for papers for our annual graduate conference. This year our theme is Janus-Faced Science: Models, Metaphors, and (Mis)representations. Please see below for details. Submissions are due December 4, 2026. Janus is a two-faced Roman god often taken to symbolize opposites and contrasts. Models, metaphors and (mis)representations in science have a similar kind of duality: the search for truth sometimes requires turning a blind eye to the false assumptions made in the process. This conference explores the ways in which such practices can facilitate and distort scientific understanding. We welcome proposals related to models, metaphors, and (mis)representations from graduate and early-career scholars in history, philosophy, and broader humanistic studies of science. Below are questions we are interested in: Are idealizations just stepping stones towards the truth, or are they themselves ever the end goal? How does acknowledging false assumptions change the ways in which science is viewed, used, or practiced? When have scientists explicitly decided to make assumptions in their work and how did they justify their decisions? How do measurements or representations of invisible phenomena influence our understanding of processes we cannot directly observe? How can we think critically about the relationship between theoretical or idealized constructs, and reality? How are specific communities differentially impacted by the benefits or harms of scientific idealisation? How does the use of idealizations in science impact science communication, funding, or policy? The conference will take place on April 2-3, 2027 at the University of Toronto. Accepted proposals will be matched with a University of Toronto faculty commentator who will provide feedback on the presentation. Those accepted will also have the option to publish their paper in the conference proceedings alongside the faculty commentary in our graduate journal Spontaneous Generations ( https://spontaneousgenerations.com ) Application instructions: Proposals are due by December 4, 2026 and can be submitted using this form: https://docs.google.com/forms/d/e/1FAIpQLSdF4Ur2MBHgEtgl9AN_2vNYsCeuWFQGziCgzxJBGoqbvJ2l6Q/viewform . We intend to respond to all proposals by January 11, 2027. Proposals should be about 500 words (references excluded). Clearly state the main argument of the presentation and how it connects to the conference theme. Once accepted, participants must provide a full paper (max. 8000 words) by February 26, 2027. The conference will be a hybrid format. Please specify whether you would like to attend virtually through Zoom or on-site in Toronto (we will prioritize in-person papers). There is no conference fee, and we are unable to cover travel or accommodation costs. If you have any questions, please reach out to [email protected] . Hongyu Chen, Rebecca Muscant, Kye Palider, and Luna Wang IHPST Graduate Conference Organization Team University of Toronto Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Hongyu Chen Enter your message below. Your message has been sent. Close Report \"Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k Текст сайта конференции (https://spontaneousgenerations.com/): Current issue · Volume 13, Issue 1 Beyond Anthropocentrism: Non-Human Agents and Objects in Science This issue examines how non-human objects and agents participate in and co-produce scientific knowledge. Read the issue Browse the archive Published 2026 Articles 4 Open access Free to read Inside the issue Articles in this issue Complete table of contents Mediating Science: Draper’s Tithonic Rays and Lunar Photography Giulio Galimberti This article examines John William Draper’s practice of lunar photography and his proposal of the so-called “tithonic rays” to argue that scientific phenomena emerge through the material and operational affordances of technical media rather than being merely recorded by them. The article offers... Article page The Dimensions of Value-Ladenness in Dementia Measurement Isabella Braga Dementia staging—the tracking of the progression of dementia—has become a crucial exercise in meeting the healthcare needs of an aging global population with unprecedentedly high life expectancies. Dementia-staging instruments—the tests and/or interviews used to assess the severity of... Article page Hamsters, Pet Trade and Biosecurity During the 2022 COVID-19 Outbreaks in Hong Kong Rachel Yang This paper uses the 2022 mass culling of pet hamsters in Hong Kong during COVID-19 to explore the biosecurity logics that guide responses to zoonotic outbreaks. Drawing on post-humanist perspectives and infrastructure studies, this paper demonstrates how disease transmission emerges through... Article page Can We Epistemically Trust Conversational AI Testimony? Parker DuVall Why do we distrust conversational AI (CAI) testifiers? That is to say, why do many have the intuition that CAI are less epistemically trustworthy than a standard human testifie",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "9c081a5c3758",
+      "title": "Janus-Faced Science — Toronto Graduate Conference 2027",
+      "organizer": "Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-04-02",
+      "event_end": "2027-04-03",
+      "submission_deadline": "2026-12-04",
+      "location": "Toronto",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/23/call-for-papers-janus-faced-science-toronto-graduate-conference-2027/",
+          "published_date": "2026-11-23"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto invites proposals for its annual graduate conference, “Janus-Faced Science: Models, Metaphors, and (Mis)representations,” on 2–3 April 2027. The conference will be held in a hybrid format, with in-person presentations prioritised. The call welcomes graduate and early-career scholars in … Continue reading \"Call for Papers: Janus-Faced Science — Toronto Graduate Conference 2027\"",
       "event_kind": "Conference"
     },
     {
@@ -1629,6 +1677,55 @@ window.CONF_DATA = {
         "biophysics"
       ],
       "text": "Applications are now open for the 26th FEBS Young Scientists’ Forum (YSF 2027) , taking place from 1–3 July 2027 in Pärnu, Estonia , ahead of the 51st FEBS Congress in Riga, Latvia (3–7 July 2027). The FEBS Young Scientists’ Forum brings together PhD students and early-career researchers from across the molecular life sciences to share their research, exchange ideas and build international connections. The three-day event will feature scientific lectures, oral and poster presentations, career development sessions and opportunities to interact with established scientists and fellow early-career researchers. Participants will then travel to Riga to attend the FEBS Congress. Who can apply? Applications are welcome from PhD students and postdoctoral researchers within five years of completing their PhD , who are generally aged 35 or under, subject to certain exceptions. Applicants from FEBS countries must be members of a FEBS Constituent Society and meet the full eligibility criteria. Selected participants from FEBS countries will receive a YSF grant , covering: Registration fees for both the YSF and the FEBS Congress. Shared accommodation during both events. Up to 80% of travel costs, to a maximum of €350. In addition, IUBMB will support two young researchers from countries outside the FEBS area , with financial assistance towards registration, accommodation and travel. How to apply Applications must be submitted through the FEBS Congress 2027 online system, including a research abstract and the required supporting documents. Application deadline: 9 December 2026, 23:59 CET. Successful applicants will be notified in February 2027. Interested researchers are encouraged to review the full eligibility criteria and application instructions before submitting their applications. Discover YSF 2027 and apply → Текст сайта конференции (https://febscongress.org/ysf-welcome/): Skip to content YSF Welcome Welcome to the FEBS Young Scientists’ Forum 2027! Dear fellow young scholars, We are delighted to invite you to the FEBS Young Scientists’ Forum 2027 (YSF 2027), a truly special event that, like previous FEBS YSFs, brings together some of the brightest young biochemists, in the broadest sense, from Europe and beyond. This year, YSF 2027 will take place in Pärnu, Estonia, on the coast of the Baltic Sea. Known as the summer capital of Estonia, Pärnu offers an inspiring setting where science, community, and the refreshing atmosphere of the seaside come together. With its welcoming spirit and beautiful surroundings, it is the perfect place for young scientists to meet, exchange ideas, and build lasting connections. The YSF gives young scientists the opportunity to present their own research, explore the broad landscape of biochemistry, network with colleagues, listen to inspiring lectures, discuss with leading scientists, take part in career sessions, and, of course, have lots of fun. The YSF spirit is also inspired by biochemistry itself: reactions and interactions can only happen when molecules find themselves in the right place together. In the same way, being in the right place at the right time can shape what lies ahead. YSF 2027 will provide a multidisciplinary and engaging programme, creating space for scientific exchange, professional development, and deep discussions between early-career researchers and experienced scientists. Through presentations, workshops, mentoring opportunities, and informal interactions, participants will not only share their research but also broaden their perspectives and strengthen the networks that will support their future careers. This forum is more than just a prelude to the FEBS Congress. It is a unique opportunity for young scientists to become part of an international community, to gain confidence in presenting their work, and to discover new directions for their scientific journey. In the inspiring surroundings of Pärnu, we hope that YSF 2027 will become a memorable starting point for new ideas, collaborations, and friendships. We look forward to welcoming you to Estonia and sharing this exciting experience with you. Join us at YSF 2027 and let us come together to shape the future of molecular life sciences. Looking forward to meeting you in Pärnu! Dr. Tõnis Laasfeld (Chair) Dr. Anni Allikalt (Co-Chair) and the FEBS YSF 2027 organising team Explore more YSF pages YSF Welcome YSF Committee YSF Programme YSF Speakers YSF Applications YSF Venue & Travel RECEIVE THE LATEST CONGRESS UPDATES Sign up to our newsletter ATTEND THE FEBS CONGRESS Register here IMPORTANT DATES Abstract Submissions Regular submissions closed Outcome notification to submitters: Early April 2026 Late Abstract Submissions Late-breaking submissions closed Poster acceptance notifications to submitters: mid-May 2026 FEBS Young Scientists’ Forum 2027 1 – 3 July 2027 The FEBS Congress 2027 3 – 7 July 2027",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "00db0844a7a8",
+      "title": "The 13th TMU Student Philosophy Conference",
+      "organizer": "Department of Philosophy, Tarbiat Modares University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-12-10",
+      "location": "Tehrān",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/153913",
+          "published_date": null
+        }
+      ],
+      "country": "Iran",
+      "region": "Middle East & North Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "CFP: The 13th TMU Student Philosophy Conference TMU Student Philosophy Conference Submission deadline: December 10, 2026 Conference date(s): December 10, 2026 - December 11, 2026 This event is available both online and in-person Conference Venue: Department of Philosophy, Tarbiat Modares University Tehrān, Iran Topic areas General Details The 13th TMU Student Philosophy Conference The Department and Student Association of Philosophy at Tarbiat Modares University is pleased to announce the 13th TMU Student Philosophy Conference The conference welcomes submissions from students at all levels and graduates of B.A. and M.A. programs in all fields of study, provided that their research is related to philosophy, logic, or theology. Papers in the fields of Philosophy and War and Philosophy and Blockchain are particularly welcome. Manuscript Format MS Word, single-spaced Font: Times New Roman, 12 point An abstract of no more than 100 words Make sure that you include your full name, email, and current academic affiliation on the title page Word limit: 1500-2500 (including references, footnotes, etc.) Use the American Psychological Association (APA) citation and format style Body text should be justified Quotations that are 40 words or longer should appear as blocked quotations Date: December 10, 2025 Guidelines on the Use of Artificial Intelligence at the 2026 Conference In view of the emergence of new tools, and with the aim of fostering a collective learning experience within the philosophical community, authors may use artificial intelligence only on the condition that they ensure full transparency regarding its use. Accordingly, all submitted papers must include a separate statement, placed after the main text and before the references, providing a full and explicit disclosure, in accordance with the example below, of the AI tool and model version used, as well as the extent and manner of its use. This statement should clarify the role AI played in the development and composition of the paper, including whether it contributed to formulating the research problem or central question, suggesting or developing ideas and arguments, generating or elaborating hypotheses, analyzing and evaluating philosophical positions, or drafting and editing the text. If an idea or research problem originated in, or was adopted from, an interaction with AI, this must also be explicitly stated. Example: 1. Model and version: For example, ChatGPT (GPT-5). 2. Extent of use: The degree and scope of AI use in the research and writing process. 3. Nature of use: For example, translation, language editing, rewriting, brainstorming, formulating the research problem, generating or developing arguments, and contributing to philosophical analysis. If no AI tools have been used, this must also be explicitly stated. Where deemed necessary, the conference's academic committee reserves the right to reject papers solely on the grounds of insufficient transparency regarding the use of artificial intelligence. Note: This policy applies exclusively to the present edition of the conference. In ordinary teaching and research activities, the relevant procedures and regulations should be followed Location: Tarbiat Modares University, Tehran, Iran Submission Deadline: December 1, 2025 Please submit your papers to: [email protected] For updates and more information: Instagram: @tmu.philosophy Telegram: @tmuphil Telegram Admin:@tmu_philosophy_admin Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Amirreza Farzamkia Enter your message below. Your message has been sent. Close Report \"The 13th TMU Student Philosophy Conference\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-x5w2k",
       "event_kind": "Conference"
     },
     {
@@ -4720,6 +4817,58 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "e612d89b3b33",
+      "title": "19th ACM Web Science Conference",
+      "organizer": "ACM",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-05-25",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2026-12-15",
+      "location": "WebSci '27 All Day",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.767,
+      "field_flags": [
+        "organizer",
+        "location",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "acm_deadlines",
+          "source_name": "ACM (upcoming submission deadlines)",
+          "url": "https://websci27.webscience.org",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: WebSci '27 All Day August 2026 Call for Papers published The WebSci 2027 Call for Papers is now available, including submission formats, confirmed paper deadlines, ACM publication guidance, and topic areas. Read more →",
+      "event_kind": "Conference"
+    },
+    {
       "id": "60141c58b229",
       "title": "For a Global Intellectual History of Education",
       "organizer": "Research Cluster Global History, University of Vienna",
@@ -5040,6 +5189,54 @@ window.CONF_DATA = {
         "phenomenology"
       ],
       "text": "Дата в календаре источника (начало события или срок подачи): 2026-11-03. 3 November - 15 December - 12:00 am Gossip: A Multidisciplinary Conference, Newcastle University, UK – CALL FOR PAPERS Date / time: 3 November - 15 December, 12:00 am Calls for Papers External events Gossip: A Multidisciplinary Conference 16th-18th June 2027, Newcastle University, UK What a gossip! To gossip is to be disruptive, to be unsocial; it is also to bring people together, to be social. One is a gossip, and one gossips – noun and verb speak to the semantic fluctuations of this concept; as Patricia Meyer Spacks notes, in her seminal work on gossip, the term has had a vexed and complex history. From carvings on tomb walls in Old Kingdom Egypt to the chatter in teahouses of the Tang dynasty, and from the corridors of Versailles to Snapchat streaks today, gossip has served as a means of circulating knowledge: forming publics and counterpublics; policing morality; controlling identities; forging and maintaining social bonds; making and breaking reputations. This multidisciplinary conference is interested in the figure of the gossip and the act of gossiping: these are transhistorical and transcultural phenomena and they cut across scholarly disciplines. We welcome traditional conference papers and panels, as well as roundtables, workshops and critical-creative sessions. The conference will have sessions dedicated to co-writing and the development of networks, and funding applications: gossipy activities and connections will be encouraged. Invitations to apply for one of the several funded keynote address spots will be extended to those PGRs/ECRs whose abstracts are accepted. Abstracts from all disciplines (including, but not exclusively so, history, gender and race studies, psychology, sociology, anthropology, law, literature, geography, medicine, media and communication studies, film, business) are welcome for this in-person conference. Please share the CFP with colleagues in all these disciplines: spread the word, have a coze, spill the tea! Possible topics include, but are not limited to, gossip and any of the following: – Oral, manuscript, print, visual and/or digital forms – Identity politics – Epistemology – Control, law, power – Literature/film/television – Socio-cultural figurations – Genre and narrative – Management structures – Media and discourse – Semantics – Phenomenology Please email your submission of 300-Word Abstract (including 5-6 keywords) in a Word file to [email protected] : 15 December 2026 Notification of Decision: 15 January 2027 Registration Deadline: 1 March 2027 Draft Programme: 15 March 2027 Conference Organisers Stacy Gillis, Abi Hockaday & Kirsten MacLeod (School of English Literature, Language & Linguistics – Newcastle University) [email protected]",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b5c9634afd07",
+      "title": "Femmes et football France 2019–Brésil 2027 : progression, stagnation ou régression du football féminin français ?",
+      "organizer": "université de Rouen",
+      "disciplines": [
+        "Psychology",
+        "Economics and business",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": "2027-06-24",
+      "event_end": "2027-06-25",
+      "submission_deadline": "2026-12-15",
+      "location": "Rouen",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1446432",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Organisé à l’université de Rouen les 24 et 25 juin 2027, en partenariat avec l’UFR STAPS et le CETAPS, le colloque pluridisciplinaire « Femmes et football France 2019–Brésil 2027 : progression, stagnation ou régression du football féminin français ? » souhaite rendre visible les travaux de recherches menés au sujet du football des femmes à la veille de la Coupe du Monde Féminine qui se tiendra au Brésil en juin et juillet 2027. Les contributions pourront relever de domaines variés tels que la psychologie, de l’histoire, de la sociologie, de l’économie, des sciences de gestion, des sciences de l’entrainement en football, du suivi physiologique, du reporting des charges et de l’épidémiologie des blessures.",
       "event_kind": "Conference"
     },
     {
@@ -5528,6 +5725,51 @@ window.CONF_DATA = {
         "political science"
       ],
       "text": "CFP (Final Call): CLMPST 2027: The 18th edition of the International Congress of Logic, Methodology and Philosophy of Science and Technology CLMPST Submission deadline: December 15, 2026 Conference date(s): August 23, 2027 - August 28, 2027 Conference Venue: Under the auspices of IUHPST/DLMPST (the Division of Logic, Methodology and Philosophy of Science and Technology of the International Union for History and Philosophy of Science and Technology), Japan Association for Philosophy of Science, Kobe University, and others Kōbe, Japan Topic areas Science, Logic, and Mathematics Details Call for papers Aims and Scope As in previous editions, CLMPST 2027 aims to foster connections between the research fields of logic and philosophy of science and technology, as well as research studying the foundations and methodology of science and technology. We are looking forward to having papers and symposia on all topics pertaining to our fields, from mathematical logic to metaphilosophy, from the foundations of the exact sciences to philosophy of the social sciences, from philosophy of technology to historical perspectives on the sciences, presented by researchers from all regions and cultures of the world. CLMPST 2027 calls for contributed papers and contributed symposia in 21 thematic sections: A. Logic A.1 Mathematical Logic A.2 Philosophical Logic A.3 Computational Logic and Applications of Logic A.4 Historical Aspects of Logic A.5 Educational Aspects of Logic B. General Philosophy of Science B.1 Methodology B.2 Formal Philosophy of Science and Formal Epistemology B.3 Empirical and Experimental Philosophy of Science and Technology B.4 Metaphysical Issues in the Philosophy of Science and Technology B.5 Ethical, Social and Political Issues in the Philosophy of Science and Technology B.6 Historical Aspects in the Philosophy of Science and Technology B.7 Educational Aspects of Philosophy of Science and Technology C. Philosophical Issues of Particular Disciplines C.1 Philosophy of the Formal Sciences (including Logic, Mathematics, Statistics) C.2 Philosophy of the Physical Sciences (including Physics, Chemistry, Earth Science, Climate Science) C.3 Philosophy of the Biological Sciences C.4 Philosophy of the Biomedical and Health Sciences C.5 Philosophy of the Cognitive and Behavioural Sciences C.6 Philosophy of Computing and Computation C.7 Philosophy of the Humanities and the Social Sciences C.8 Philosophy of the Applied Sciences and Technology C.9 Philosophy of Emerging and Interdisciplinary Sciences The language of the congress is English. Contributed papers Submissions will be made through the EasyChair platform, which will be available in mid-July. Once the submission page is open, please submit an abstract of 500 words, including the references, prepared for anonymous review. Indicate to which congress section you submit the paper (tick the appropriate box). The allocated time for each contributed paper is 30 minutes, including discussion. Contributed symposia Symposia are groups of talks on a common theme. Each symposium consists of four to twelve papers. In EasyChair (which will be available in mid-July), please make a submission for (a) the symposium as a whole; and (b) each paper in the symposium (so, for example, for a four-paper symposium, you should make a total of five submissions). (a) For the symposium as a whole, please provide an abstract with a general description of the format and the topic of the proposed symposium and its significance (up to 500 words), and suggest a symposium chair. If desired, it is acceptable for the symposium organiser to be the chair. Indicate to which congress section you submit the symposium (tick the appropriate box). After the abstract, please list the titles of the talks in the order they should appear at the conference. Please provide the symposium with an acronym, and write this acronym at the beginning of the title of the symposium (: ). The acronym will be used by the Programme Committee to keep the individual submissions in a proposal together during reviewing and when creating the conference programme. (b) For each paper within a symposium, please submit a 500-word abstract (including references). Indicate to which congress section the symposium belongs (tick the appropriate box). Please write the acronym of the symposium at the beginning of the title of the talk (: ). The acronym will be used by the Programme Committee to keep the individual submissions in a proposal together during reviewing and when creating the conference program. Note to symposium organisers: papers intended to be presented as parts of a symposium must be submitted by their respective authors. Symposium organisers should contact all symposium speakers in advance and make sure that they submit their abstracts by the submission deadline of 15 November 2026. The symposium description is submitted by the symposium organiser by the same deadline. Please make sure that all parts of the submission are prepared for anonymous review and submitted to the same congress section (the same box is ticked in all of them). When submitting a symposium proposal, the EasyChair requires you to take the role of a “speaker“. This is for formal reasons only, and in no way precludes you from submitting a paper of your own (to that same symposium, to a different symposium, or a contributed paper). In this case, you will appear as a “speaker“ on 2 submissions, one of which must be the symposium proposal. Although the exact format of symposia is up to the symposium organizers, the allocated time for each symposium paper is 30 minutes. For instance, a symposium with 4 speakers is a 2 hour session (4 x 30 minutes). Note that if a symposium consists of more than 4 speakers, it might be split into two sessions due to coffee breaks in the programme. Registration requirements The corresponding author of each individual paper and of each symposium paper as well as the organiser of a symposium must be registered ",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "cfa29e021501",
+      "title": "Third International History of Knowledge Conference",
+      "organizer": "Utrecht University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-08-25",
+      "event_end": "2027-08-27",
+      "submission_deadline": "2026-12-15",
+      "location": "Utrecht",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/29/call-for-contributions-third-international-history-of-knowledge-conference-utrecht-2027/",
+          "published_date": "2026-11-29"
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Utrecht University will host the third International History of Knowledge Conference from 25 to 27 August 2027. The meeting offers an interdisciplinary forum for investigating how knowledge has been produced, transmitted and contested throughout history. Its central theme, Decentering the History of Knowledge, invites scholars to reconsider established geographical and intellectual hierarchies. For historians of … Continue reading \"Call for Contributions: Third International History of Knowledge Conference — Utrecht 2027\"",
       "event_kind": "Conference"
     },
     {
@@ -6440,6 +6682,54 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "18542273f3b6",
+      "title": "Écrire depuis l’exil, dire la blessure : l’œuvre transnationale au miroir des violences congolaises",
+      "organizer": "The African Literature Association",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-18",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.6,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ala_african_lit",
+          "source_name": "African Literature Association",
+          "url": "https://africanlit.org/cfp-ecrire-depuis-lexil-dire-la-blessure-loeuvre-transnationale-au-miroir-des-violences-congolaises/",
+          "published_date": "2026-09-29"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Appel à contribution Écrire depuis l'exil, dire la blessure : l'œuvre transnationale au miroir des violences congolaises Dr. Joséphine Mulumba Tumba, Ludwig-Maximilians-Universität, Munich (Allemagne) Argumentaire Le professeur Pius Ngandu Nkashama (1946-2023) incarne la figure de l’intellectuel nomade. Sa trajectoire académique Read More ... The post CfP: Écrire depuis l’exil, dire la blessure : l’œuvre transnationale au miroir des violences congolaises first appeared on The African Literature Association .",
+      "event_kind": null
+    },
+    {
       "id": "d21906bdd064",
       "title": "2027 University of Kentucky Graduate Philosophy Conference: Language and World",
       "organizer": "University of Kentucky",
@@ -7006,6 +7296,60 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "9ae75273cbb9",
+      "title": "TAG North America 2027",
+      "organizer": "TAG",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-05-07",
+      "event_end": "2027-05-09",
+      "submission_deadline": "2026-12-20",
+      "location": "Brown University",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "brown_archaeology_cfp",
+          "source_name": "Brown University, Joukowsky Institute (archaeology CFPs)",
+          "url": "https://sites.brown.edu/archaeologynews/2026/11/17/call-for-sessions-at-tag-north-america-2027-now-open/",
+          "published_date": "2026-11-17"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "The call for sessions at TAG North America 2027 is now open. This year’s meetings will be hosted at Brown University, May 7-9, 2027 with the theme Information: Knowledge, Narrative, Sovereignty . Please see the TAG 2027 website for the full conference abstract, a list of seed sessions, and further details. Paper panels, roundtables, and workshops focusing on any theory-forward and/or critically-engaged aspect of archaeology – including those not directly linked with the conference theme – are welcome. All sessions are organized in 1.5 hour blocks, so paper panels should generally include between 3 and 8 presenters, with extra time allocated for questions and discussion. A list of seed sessions can be viewed on this website’s Sessions page. Accepted sessions will be notified by January 1st, and individual paper abstracts will be accepted from January 2nd to March 1st, 2027. To propose a session, please submit the online form by December 20th, 2027.",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "3636f41268b9",
       "title": "4° International Conference Renaissance in Economics 2027",
       "organizer": "University of Naples Federico II & Italian Society of Development Economics (SITES) & Italian Society of Public Economics (SIEP)",
@@ -7084,6 +7428,107 @@ window.CONF_DATA = {
       ],
       "text": "Из ленты анонсов: Call for Papers for a Workshop, Workshop, Conference, Call for Papers for a Conference × Call for Papers: 4° International Conference Renaissance in Economics 2027 University of Naples Federico II & Italian Society of Development Economics (SITES) & Italian Society of Public Economics (SIEP) Attendance On-Site Type Workshop cfp, workshops, conferences, conference cfp Posted on 22 November 2026 Conference Start Date 10 June 2027 End Date 11 June 2027 Deadline for paper submissions 20 December 2026 Applications OPEN Show Contact Information Name Luca Raffaele Email bHVjYS5yYWZmYWVsZUBuZXh0ZWNvbm9taWEub3Jn Phone KzM5MzQ5Mzk3NDE0OQ== Renaissance in Economics is the largest international conference on the themes of the new economy The Conference will focus on presentation and Discussion of the Manifesto of New Economy and Research Paper Sessions A selection of contributions will be published, subject to editorial review, in a volume of the Springer series. The prize of Young Scholar Award amounts: to €2,500 (gross, before taxes). Be Part of the Future of Economics! 📅 Conf. Details: 10 & 11 June 2027, University Federico II of Naples (Via Leopoldo Rodinò, 22 Naples) 📄 Call & Guidelines: Click here 4° INTERNATIONAL CONFERENCE \"Renaissance in Economics 2027\". This conference aims to facilitate interdisciplinary dialogue among economists, social scientists, policymakers, business leaders, and civil society advocates . By examining five interrelated dimensions of research, participants are invited to critically assess and redesign economic models and policy frameworks in light of the Sustainability Goals. The program seeks to advance a shared understanding of how these models can contribute to a just and sustainable global future. Who Should Attend: This conference is open to researchers, academics, policy advisors, business leaders, non-profit organizations, and any individuals interested in advancing an economic paradigm shift toward sustainability, equity, and resilience. Expectedconference participants are both senior and young. Participants may contribute in the following ways: Themes for Submissions Submissions should align with one or more of the Research Focus Areas: 1) Beyond Homo Oeconomicus; 2) Beyond Profit Maximization; 3) Beyond GDP; 4) Beyond Top-Down Political Economy; 5) Toward Civic Engagement) The five pillars of the Manifesto for the New Economy must be read and interpreted from both a microeconomic, mesoeconomic, and macroeconomic perspective. Formatting Guidelines: Extended Abstracts for Presentations . Submit an extended abstract (600-1,200 words) summarizing the main arguments, research questions, and key insights of your research or practice-based work. Full Research Papers . Submit a complete paper presenting new findings or theoretical contributions related to the conference themes. Papers may focus on advanced topics or deep analyses that explore the potential for transformative change in economic paradigms. Policy or Practice-Oriented Contributions . For those with expertise in policymaking, consulting, or applied research, we welcome policy papers or case studies that demonstrate real-world applications and impacts related to the conference themes. Submissions should provide in-depth analysis, insights, and lessons that inform best practices or actionable recommendations. Submission Process Submit documents in PDF or Word format by December 20th, 2026 . Each submission should include the author’s name, affiliation, and contact information. Review and Selection Process Submissions will be reviewed by the conference committee for alignment with conference themes, originality, and potential to contribute to actionable insights. Accepted participants will be notified by January 31th, 2027 . A selection of contributions will be published, subject to editorial review, in a volume of the Springer series Renaissance in Economics: Common Good, Well-Being and Sustainability. Call for Special issues in international Journals will be later circulated. For researchers under 35 or within 5 years of completing their PhD, the reference call is as follows: https://forms.gle/Vk9CYSe4b3pEi6ot8 For more information on the call for papers, visit the event's official website www.renaissanceineconomics.it . Benefits of Participation for Contributors. Participants will have opportunities to: A selection of contributions will be published, subject to editorial review, in a volume of the Springer series Renaissance in Economics: Common Good, Well-Being and Sustainability. Present their work to an engaged audience of academics, young researchers, and practitioners. Lead and participate in discussions that shape the direction of emerging economic paradigms. Network with other experts and collaborate on interdisciplinary projects. The prize of Young Scholar Award amounts: to €2,500 (gross, before taxes). More Information Visit Website Type Workshop CfP, Workshops, Conferences, Conference CfP Attendance On-Site Posted on 22 November 2026 Conference Start Date 10 June 2027 End Date 11 June 2027 Deadline for paper submissions 20 December 2026 Applications OPEN Show Contact Information Name Luca Raffaele Email bHVjYS5yYWZmYWVsZUBuZXh0ZWNvbm9taWEub3Jn Phone KzM5MzQ5Mzk3NDE0OQ== Turn On Deadline Reminders Follow Via%20Leopoldo%20Rodin%C3%B2%2022%2C%20Naples%2C%20Italy Via Leopoldo Rodinò 22 80138 Naples , Italy GDP; economy; US; growth; second quarter; jobs; unemployment Civil Economy Social Economy Wellbeing ESG SDGs business sustainability issue Текст сайта конференции (https://festivalnazionaleconomiacivile.it/renaissance-in-economics/home-renaissance-in-economics/): Shape the Future of Economics: Call for Papers 2027 Present your research at the 4th International Conference in Naples. Join researchers and experts from around the world to redefine models of well-being and sustainability Deadline 20th december 2026 Call for Papers Senior Contributions Professors, experienced researc",
       "event_kind": "Conference"
+    },
+    {
+      "id": "02e45dec2d04",
+      "title": "Appréhender les enjeux relatifs à la positionnalité et à la réflexivité dans les études sur les migrations et les minorités (ethno)raciales",
+      "organizer": "non spécifié",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-20",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.667,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "afs",
+          "source_name": "Association française de sociologie (AFS)",
+          "url": "https://afs-socio.fr/journee-detude-apprehender-les-enjeux-relatifs-a-la-positionnalite-et-a-la-reflexivite-dans-les-etudes-sur-les-migrations-et-les-minorites-ethnoraciales/",
+          "published_date": "2026-11-24"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Journée d’étude Appréhender les enjeux relatifs à la positionnalité et à la réflexivité dans les études sur les migrations et les minorités (ethno)raciales Appel à communications Les recherches sur les migrations et les minorités sont aujourd’hui traversées par un tournant réflexif qui s’impose avec une intensité nouvelle dans les débats méthodologiques en sciences sociales (Bédinadé et Mayenga, 2023 ; Boyer et al., 2024). La question de la positionnalité (Haraway, 1988...",
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "6545abc9bd56",
+      "title": "Imagining Europe: Representations of European Countries in Modern Korea",
+      "organizer": "unknown",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-20",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.7,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1448653",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The colloquium examines how people in modern and contemporary Korea perceived, imagined, and represented European countries. Through what channels did information and images of Europe reach Korean audiences, and how did those audiences interpret and rework what they encountered? We also ask how representations of Europe figured in debates about modernity, civilization, imperialism, and nationalism, and how they changed across colonial, postcolonial, and Cold War contexts. We invite papers on Korean perceptions and representations of European countries. Contributions may draw on political and intellectual discourse, newspapers and magazines, literature, travelogues, films, and textbooks.",
+      "event_kind": "Symposium"
     },
     {
       "id": "9744279b8b2a",
@@ -8931,6 +9376,52 @@ window.CONF_DATA = {
       "event_kind": null
     },
     {
+      "id": "71cf47409419",
+      "title": "The Slavonic Metaphrasis of Byzantine Compilation Literature",
+      "organizer": "KU Leuven",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-09-08",
+      "event_end": "2027-09-10",
+      "submission_deadline": "2026-12-31",
+      "location": null,
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447882",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "Belgium",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "We are delighted to announce the call for papers for the international workshop The Slavonic Metaphrasis of Byzantine Compilation Literature held at KU Leuven from 8 to 10 September 2027. This workshop explores the Slavonic reception and transformation of Byzantine compilation literature—from florilegia and chronographic collections to doctrinal, hagiographical, and spiritual anthologies. We welcome contributions that bridge Byzantine Studies and Slavic Studies, and that shed light on the rich compilatory culture shaping early Slavonic literary traditions.",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "7354a5f6ab15",
       "title": "Economic Cosmologies and Ethics in Islamic Scholarship",
       "organizer": "Research Center for Islamic Legislation & Ethics (CILE), Hamad Bin Khalifa University",
@@ -9007,6 +9498,63 @@ window.CONF_DATA = {
       ],
       "text": "CFP: Economic Cosmologies and Ethics in Islamic Scholarship Submission deadline: December 31, 2026 Conference date(s): September 14, 2027 - September 16, 2027 Conference Venue: Research Center for Islamic Legislation & Ethics (CILE), Hamad Bin Khalifa University Doha, Qatar Topic areas Applied Ethics Meta-Ethics Normative Ethics Details This research seminar is convened by Dr. Sami Al-Daghistani (Centre for Theology and Religious Studies, Lund University). We invite researchers to submit proposals for a seminar exploring the ethical and cosmological foundations of economic thought across Islamic intellectual traditions. The seminar examines how Muslim scholars have understood wealth, ownership, exchange, production, and livelihood within broader conceptions of morality, divine trust, and human flourishing. Over recent decades, Islamic economics and finance have attracted considerable attention from scholars and practitioners. The field has been variously understood as a “third-way” economic system, part of wider Islamization efforts, and a discipline within the social sciences. These different approaches have generated debates about its scope, methods, and relationship to classical Islamic sources. Despite the growth of scholarship on Islamic economics, the relationship between classical ethical frameworks and modern Islamic economics remains underexplored. This seminar addresses that relationship by asking: What are the ethical-economic principles of classical Islamic thought? What is the nature of ownership? What is the purpose of wealth? How is the human being situated in relation to economic resources and the lived environment? Is the economy primarily a sphere of competition, or one of trust and stewardship? https://www.cilecenter.org/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: Amneh Tarkhan Enter your message below. Your message has been sent. Close Report \"Economic Cosmologies and Ethics in Islamic Scholarship\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-n6tfc Текст сайта конференции (https://www.cilecenter.org/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic): Call for Papers: Research Seminar on Economic Cosmologies and Ethics in Islamic Scholarship 01 October 2026 This research seminar is convened by Dr. Sami Al-Daghistani (Centre for Theology and Religious Studies, Lund University). We invite researchers to submit proposals for a seminar exploring the ethical and cosmological foundations of economic thought across Islamic intellectual traditions. The seminar examines how Muslim scholars have understood wealth, ownership, exchange, production, and livelihood within broader conceptions of morality, divine trust, and human flourishing. Over recent decades, Islamic economics and finance have attracted considerable attention from scholars and practitioners. The field has been variously understood as a “third-way” economic system, part of wider Islamization efforts, and a discipline within the social sciences. These different approaches have generated debates about its scope, methods, and relationship to classical Islamic sources. Despite the growth of scholarship on Islamic economics, the relationship between classical ethical frameworks and modern Islamic economics remains underexplored. This seminar addresses that relationship by asking: What are the ethical-economic principles of classical Islamic thought? What is the nature of ownership? What is the purpose of wealth? How is the human being situated in relation to economic resources and the lived environment? Is the economy primarily a sphere of competition, or one of trust and stewardship? The seminar brings together researchers working in Islamic studies, moral philosophy, economics, law, history, politics, and the social sciences. It is structured around two interrelated perspectives: (1) Re-examining Classical Economic Cosmologies This part of the seminar invites papers examining economic life within the scholarly disciplines of the Islamic tradition, including jurisprudence ( fiqh ), legal theory ( uṣūl al-fiqh ), theology ( kalām ), philosophy ( falsafa ), Sufism ( taṣawwuf ), moral literature ( adab ), and works on microeconomics ( kasb ) and macroeconomics ( kharāj and amwāl ). Topics may include: Ethical-economic genre in classical Islamic tradition Commercial law and Islamic jurisprudence (fiqh) Fair conduct and character ( adab and akhlāq ) Epistemological gaps between classical and modern economic thought in Islamic tradition (2) Critiquing and Reimagining Modern Islamic Economics This part of the seminar invites papers examining the emergence and development of modern Islamic economics and finance. Contributions may draw on political economy, sociology, critical theory, postcolonial studies, decolonial thought, and other relevant fields. Topics may include: Theories and methodologies of modern Islamic economics Islamic political economy Gender and economics Decoloniality and Islamic economic thought Background Paper Applicants should review the full background paper before preparing their abstracts to ensure that their proposals engage with the seminar’s scope and objectives. Submission Guidelines Abstracts should not exceed 500 words and should outline the paper’s research question, argument, methodology, and contribution. Please include a short biography of 200 words covering your academic background, research interests, and key publications. Submissions must be original and must not have been published or submitted for publication elsewhere. Authors of ",
       "event_kind": "Conference"
+    },
+    {
+      "id": "a24c20ebb3a7",
+      "title": "Linguistic Variation in Romance-based Creole Languages",
+      "organizer": "University of Gießen",
+      "disciplines": [
+        "Other social sciences",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-27",
+      "event_end": "2027-09-30",
+      "submission_deadline": "2026-12-31",
+      "location": "Gießen",
+      "format": "In person",
+      "official_url": "https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3986/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English",
+        "Spanish"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "This call for papers is available in: English: https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf French: https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027fr.pdf Spanish: https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027es.pdf German: https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/roman Текст сайта конференции (https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf): L I N G U I S T I C VA R I A T I O N I N R O M A N C E - B A S E D C R E O L E L A N G U A G E S T H E M AT I C S E C T I O N O F T H E 40 T H R O M A N I S T I K TA G U N I V E R S I T Y O F G I E S S E N — 27-30 S E P T E M B E R 2027 Organisers: Amalia Canes-N´apoles & Jakob Egetenmeyer University of Cologne Variation has long played a central role in creole studies, particularly through concepts such as diglossia, creolisation and decreolisation, the post-creole con- tinuum, code-switching and interlectal practices (Ferguson 1959; DeCamp 1971; Winford 1985; Patrick 2008; Kriegel et al. 2019). These approaches have shown that creole-speaking communities are not homogeneous and that speakers draw on complex diasystems shaped by history, ideology, identity and social interac- tion. However, as recently noted, intralinguistic variation in creole languages remains unevenly documented (L´eglise et al. 2021). For example, major refer- ence works such as APICS (Michaelis et al. 2013) often present individual creole languages as relatively homogeneous systems. Although substantial work has addressed the history, documentation, grammatical description, sociolinguistic situation, linguistic practices, and regional and social variation of Romance- based creole languages (see L´eglise et al. 2021; Patrick 2008; for French-based creole languages, see Kr¨amer et al. 2026), the systematic analysis of grammatical variation in the use of these languages remains relatively underexplored. Although the scholarly literature cites examples of linguistic variation, these are not always examined comprehensively from a variationist and sociolinguistic perspective. The study of grammatical subject expression illustrates how gram- matical variation in creole languages can be approached beyond their categorical characterisation as null-subject languages. In the case of Cabo Verdean Creole, Rodr´ıguez-Riccelli (2021) analyses subject expression as a variable system using spoken data from Santiago and Maio, comparing subject clitics, structures with doubled subject pronouns and null subjects in the strict sense. The study shows that null subjects are infrequent but systematically favoured, for example, with third-person referents and readily accessible antecedents, whereas doubled sub- ject pronouns occur preferentially at reference shifts and in contrastive contexts. According to Rivera Castillo (2022: 43), Papiamentu exhibits variation in word order in subordinate clauses: most follow the V-O order of main clauses, whereas 30% exhibit O-V order. With regard to how speakers express motion in French Guianese Creole, Wiesinger (2025) finds that this does not follow the structure 1 of the substrate language, but shows a clear influence from French in the use of prepositions and lexical restrictions. These examples confirm that creole gram- mars can be analysed as fully variable linguistic systems, in the same sense in which variation is studied in non-creole languages: as structured, probabilistic systems conditioned by multiple interacting linguistic and social factors. One of the main practical obstacles to the study of variation in creole lan- guages has been the scarcity of corpora and annotated resources, compounded by the absence of stable or agreed orthographic conventions (Chaudenson 2008). However, several recent initiatives are helping to overcome these limitations. Haitian Creole now has tagged (spoken) reference corpora (Andrus et al. 2017; Lent et al. 2024). Corpus projects are also being developed for other French-based creole languages, such as the creoles of Guadeloupe and Martinique (Zribi-Hertz et al. 2012; Canes-N´apoles & Repp 2026) and Mauritian Creole (Veenstra 2024). These projects are complemented by historical written corpora, such as Moly´e (Dent et al. 2024), and data for cross-linguistic comparison (Manfredi & Quint 2024). These developments are increasingly enabling corpus-based research on linguistic variation. Nevertheless, the availability of resources remains uneven across languages; moreover, existing resources are often limited, restricted to specific genres or communicative situations, and only partially annotated. Against this background, this section invites contributions that approach Romance-based creole languages as variable linguistic systems. Studies based on corpora or experimental methods, focusing on spoken or written language, adopting a comparative perspective and grounded in theory, are particularly welcome. We are especially interested in work that examines the factors condi- tioning different grammatical choices and how these choices are distributed and interpreted in actual language use. Possible topics include: • Variation in subject and/or object expression • Null arguments • Pronominal systems • Tense, aspect and mood markers • Word order • Clause linking and subordinating conjunctions • Discourse markers • Stability and change in the phonological system • Prosodic variation • Neologisms, e.g., from new contact languages • The role of grammatical variation in education (Migge et al. 2010) and the media • The interaction between variation within a creole language and contact with lexifier languages or other languages • Variation in code-switching, e.g., in relation to the vitality of the creole language, its prestige or grammatical contras",
+      "event_kind": null
     },
     {
       "id": "8ead1e53956d",
@@ -9426,6 +9974,107 @@ window.CONF_DATA = {
       ],
       "text": "CFP: Analytic Approaches to the History of Philosophy Submission deadline: January 1, 2027 Conference date(s): June 5, 2027 - June 6, 2027 Conference Venue: Bilkent University Ankara, Turkey Details This is a call for papers in the “philosophical history of philosophy.” The term has been used in various ways in debates about methodology in the study of philosophy’s history. In this CFP, we do not only mean using philosophical ideas from the past to inform or shape one’s own contemporary philosophical commitments. We also mean the opposite: the deliberate and explicit use of contemporary analytic philosophy to inform and deepen our understanding of past philosophical ideas. This is not limited to reconstructing the ideas of past philosophers; at times this approach seeks to explore what these ideas themselves amount to, even beyond the conscious intentions of their authors. As this perspective naturally raises methodological questions,we welcome not only work that uses this approach but also work that reflects on it, whether positively or critically, as a methodology in the history of philosophy. The subject area for this inaugural edition of the Analytic Approaches Conference is limited to metaphysics . We invite papers in metaphysics that adopt or discuss an explicitly analytic approach for a two-day workshop in Ankara. The call is open to contributions from all philosophical traditions, including Western, Eastern, and Islamic philosophies. The Analytic Approaches Conference is an event jointly organized by the Departments of Philosophy at Middle East Technical University (Ankara), Bilkent University (Ankara), and Koç University (Istanbul). The inaugural meeting will be held on June 5–6, 2027, and hosted by the Department of Philosophy at Bilkent University. We are pleased to announce our keynote speakers: Monima Chadha (University of Oxford) Kris McDaniel (University of Notre Dame) While we are unable to offer travel funding, the Bilkent University Department of Philosophy will provide free on-campus lodging and meals for all conference participants. Please join us in discovering, rethinking, and engaging the past through the lens of analytic philosophy. We invite submissions of abstracts (600–800 words) for papers suitable for 30-minute presentations on any period in the history of metaphysics up to the end of the twentieth century. Abstracts should be submitted to [email protected] by January 1, 2027 and prepared for blind review. Please include a separate title page with your name and institutional affiliation. Organizers : Refik Güremen (METU), James Kinkaid (Bilkent University), Damien Storey (Koç University) Supporting material Add supporting material (slides, programs, etc.) Reminders Add to Outlook Add to Google Calendar Email: the day before | the same day Contacting: James Kinkaid Enter your message below. Your message has been sent. Close Report \"Analytic Approaches to the History of Philosophy\" Provide reason for reporting this event: Thank you for reporting this event. An administrator of the site will review it. Close © 2026 The PhilPapers Foundation Terms and conditions of use Privacy Page generated on philevents-web-58d8844b6d-xjrq7",
       "event_kind": "Conference"
+    },
+    {
+      "id": "3a7d5b51b7ee",
+      "title": "LSA 2027",
+      "organizer": "Lagos Studies Association",
+      "disciplines": [
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": "2027-06-15",
+      "event_end": "2027-06-19",
+      "submission_deadline": "2027-01-01",
+      "location": "Lagos",
+      "format": "Hybrid",
+      "official_url": "https://www.lagosstudies.org/lsa-2027",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171172/extended-deadline-lsa-2027-call-papers",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "Nigeria",
+      "region": "Sub-Saharan Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Письмо рассылки. От: H-Net Notifications <drupaladmin@mail.h-net.org>. Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. Extended Deadline for LSA 2027 Call for Papers [Announcement] Bánkó̩lé Wright Location Lagos Nigeria Extended Deadline for LSA 2027 The new submission deadline for LSA 2027 is now January 1. You can submit to any of the 108 organized panels or the general pool: https://www.lagosstudies.org/lsa-2027 Organized panels Money: Ololade Asake’s 4th Album https://www.lagosstudies.org/s/Folajimi-62mx.docx (Re)generating African Indigenous Knowledge Systems: Documentary Film, Memory, Practice, Transmission, and New Ways of Knowing https://www.lagosstudies.org/s/Okwuowulu-ty62.docx Performing the Self: (Re)generation of Autobiographical and Verbatim Theatre Scholarship, Pedagogy and Activism on the Nigerian Stage https://www.lagosstudies.org/s/Ojoniyi-f4cj.docx Reimagining African Visual Knowledge through Art, Design and Artificial Intelligence https://www.lagosstudies.org/s/Ajayi-d8pl.docx African Migrants and Transnational Influence: Rethinking Diaspora Agency across Borders https://www.lagosstudies.org/s/Oluwasanmi-pt4y.docx Regenerating Belonging: Ritual of Loss, Rupture and Social Remaking in Africa https://www.lagosstudies.org/s/Odewumi.docx Regenerating Knowledge from Below: Culture, Gender, and Community-Based Scholarship in North-Central Nigeria https://www.lagosstudies.org/s/Salihu-sb7y.docx Diaspora Real Estate Investment in African Urban … Extended Deadline for LSA 2027 Call for Papers Call for Papers Date November 29, 2026 Location Lagos, Nigeria Subject Fields African History / Studies , Area Studies , Colonial and Post-Colonial History / Studies , Cultural History / Studies , Urban History / Studies Extended Deadline for LSA 2027 The new submission deadline for LSA 2027 is now January 1. You can submit to any of the 108 organized panels or the general pool: https://www.lagosstudies.org/lsa-2027 Organized panels Money: Ololade Asake’s 4th Album https://www.lagosstudies.org/s/Folajimi-62mx.docx (Re)generating African Indigenous Knowledge Systems: Documentary Film, Memory, Practice, Transmission, and New Ways of Knowing https://www.lagosstudies.org/s/Okwuowulu-ty62.docx Performing the Self: (Re)generation of Autobiographical and Verbatim Theatre Scholarship, Pedagogy and Activism on the Nigerian Stage https://www.lagosstudies.org/s/Ojoniyi-f4cj.docx Reimagining African Visual Knowledge through Art, Design and Artificial Intelligence https://www.lagosstudies.org/s/Ajayi-d8pl.docx African Migrants and Transnational Influence: Rethinking Diaspora Agency across Borders https://www.lagosstudies.org/s/Oluwasanmi-pt4y.docx Regenerating Belonging: Ritual of Loss, Rupture and Social Remaking in Africa https://www.lagosstudies.org/s/Odewumi.docx Regenerating Knowledge from Below: Culture, Gender, and Community-Based Scholarship in North-Central Nigeria https://www.lagosstudies.org/s/Salihu-sb7y.docx Diaspora Real Estate Investment in African Urban Spaces https://www.lagosstudies.org/s/Sanwo-Olu.docx African Cities: Urban Memory, Infrastructure, and the Politics of Renewal https://www.lagosstudies.org/s/Boge-579k.docx Science and the Humanities in Africa: Interdisciplinary Perspectives https://www.lagosstudies.org/s/Omilani-3ypp.doc Of Streets and Streeters: Gender, Sexuality, and the (Re)making of African Urban Spaces https://www.lagosstudies.org/s/Wright-mfg6.docx Law, Society, and Social Transformation in Africa: Emerging Challenges, Contestations, and New Frontiers https://www.lagosstudies.org/s/Olanrewaju-Elufowoju2.docx Medical Knowledge in Africa: Missionaries, Migrants, and Indigenous Healing Traditions https://www.lagosstudies.org/s/Ogunbode.doc Transmitting New Thinking through Archival Memory: African Aesthetics through Indigenous Textiles, Fashion and Pottery Artistry https://www.lagosstudies.org/s/Quadri.docx Copyright, Digital Piracy and Intellectual Property Governance in Nigeria’s Publishing Industry https://www.lagosstudies.org/s/Ajayi2.docx Making Development: Careers, Knowledge, and Expertise in Late Colonial and Postcolonial Africa https://www.lagosstudies.org/s/Yusuff-b787.docx (Re)making Hausa Knowledge: Epistemologies, Pedagogies, and the Persistence of Indigenous Thought https://www.lagosstudies.org/s/LSA-Hausa-Panel-2027.docx Marriage, Children, or Neither? Agency, Countercultural Choices and the Remaking of Family Life in Contemporary Africa https://www.lagosstudies.org/s/Agidigbo-gj5t.docx (Re)thinking Farmers–Herders' Conflicts in Northern Nigeria: A Discourse Beyond Scholarship, Pedagogy and Activism https://www.lagosstudies.org/s/Aule.docx Regenerating African Ecological Knowledge through Text, Memory, Language, and Digital Culture https://www.lagosstudies.org/s/CEDHUL.docx Who Gets to Belong? Migration, Mobility and Identity in Africa https://www.lagosstudies.org/s/Anbali.doc Speculative Canvas: Afrofuturistic Methodologies, Art-Activism and the African Art Pedagogy https://www.lagosstudies.org/s/Quadri-2nd-panel_Speculative-Canvas.docx Playwrights and the Regeneration of Playmaking in African Literature, Media and Film https://www.lagosstudies.org/s/Ernest-Samuel-5jjh.docx Decolonising the Nigerian Screen: Contributions of Yoruba Dramatists and Cineastes to African Cinemas https://www.lagosstudies.org/s/Olayiwola.docx Whose Child Is It? Unlearning and (Re)generating Child Welfare Knowledge in Africa https://www.lagosstudies.org/s/Ezeh-bgl8.docx Unlocking Sustainable Wellbeing in the Digital Age: Reimagining Life, Livelihood and Belonging in Nigeria and Beyond https://www.lagosstudies.org/s/Balogun-yyj9.docx Extalgia: Regenerative Reflections on Migration, Immobility, Grief and the Creative Response of Transcendence in Ethnography, Text, Philosophy and (Popular) Culture https://www.lagosstudies.org/s/Olaoluwa.doc Bodies and the State: Politicising Gender and Sexuality in Contemporary African Crisis https://www.lagosstudies.org/s/",
+      "event_kind": null
+    },
+    {
+      "id": "31e6b4e95443",
+      "title": "3. und 4. Generation von Nachkommen nationalsozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrative, Partizipation und Formen der Verarbeitung",
+      "organizer": "Stiftung niedersächsische Gedenkstätten, Denkort Bunker Valentin / Landeszentrale für politische Bildung Bremen, Stiftung Hamburger Gedenkstätten und Lernorte",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-03-19",
+      "event_end": "2027-03-20",
+      "submission_deadline": "2027-01-02",
+      "location": "Hamburg",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-165998",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Hamburg, 19.03.2027-20.03.2027, Elke Gryglewski, Stiftung niedersächsische Gedenkstätten; Christel Trouvé, Denkort Bunker Valentin / Landeszentrale für politische Bildung Bremen; Oliver von Wrochem, Stiftung Hamburger Gedenkstätten und Lernorte, Bewerbungsschluss: 02.01.2027 3. und 4. Generation von Nachkommen nationalsozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrative, Partizipation und Formen der Verarbeitung",
+      "event_kind": null
     },
     {
       "id": "e895798dee7e",
@@ -10419,6 +11068,55 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
+      "id": "3147502226d2",
+      "title": "Les mystères à Paris sous l’Ancien Régime",
+      "organizer": "Sorbonne",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-06-18",
+      "event_end": "2027-06-19",
+      "submission_deadline": "2027-01-06",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1445566",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Cet évènement scientifique s’adresse aux historiens, mais nous sommes bien sûrs ouverts à toute proposition venant d'autres disciplines. D'autre part, nous encourageons les propositions de jeunes chercheurs. Home Les mystères à Paris sous l’Ancien Régime Call for papers History Date(s) 06 Jan 2027 Subjects History of science Cultural history History of religions Political history Early modern Urban history Les mystères à Paris sous l’Ancien Régime * * * Abstract Cet évènement scientifique s’adresse aux historiens, mais nous sommes bien sûrs ouverts à toute proposition venant d'autres disciplines. D'autre part, nous encourageons les propositions de jeunes chercheurs. Announcement L'évènement aura lieu en Sorbonne, les 18-19 juin 2027. Argumentaire En juin 1842, Eugène Sue publiait dans Le Journal des Débats les premières feuilles de son roman Les Mystères de Paris. Ce dernier allait connaître un grand succès populaire, emblématique de la diffusion du genre des romans-feuilletons au XIX e siècle. Par là, le Paris de la monarchie de Juillet, qui connaissait alors des transformations rapides et profondes du fait de la Révolution industrielle, se trouvait durablement associé à l’image d’une capitale pleine de contrastes brutaux, qui opposaient le brio apparent de sa société mondaine à des bas-fonds miséreux et criminels, entre lesquels il existait pourtant de mystérieuses communications réciproques, que perçait peu à peu le prince Rodolphe, héros de l’intrigue d’Eugène Sue. À la même époque, sur le « boulevard du crime », d’innombrables vaudevilles brodaient sur le même thème, et contribuaient également à faire de Paris, dans l’imaginaire collectif, un vaste théâtre rempli de mystères et d’intrigues [Dominique Kalifa, Les bas-fonds, 2013]. Or si cette image d’une capitale tentaculaire et mystérieuse semble prégnante avant tout pour le XIX e siècle, il nous semble que, sous l’Ancien Régime, Paris pouvait aussi laisser l’impression d’une ville emplie de mystères, aux visiteurs de passage comme à ses propres habitants. En raison de sa taille même, où la société d’interconnaissance trouvait ici ses limites, nombreux étaient en effet les Parisiens et leurs hôtes à se montrer convaincus que leur capitale dissimulait de profonds mystères, voire des secrets inavouables. Pourtant, non seulement le Paris de l’Ancien Régime était une ville profondément différente de la métropole du XIX e siècle, mais la notion même de « mystères », à l’époque moderne, ne recouvrait pas exactement la même aire de sens ni les mêmes connotations, même si elle désignait déjà en première approche ce qui est caché, obscur et inexplicable à l’entendement. AXE 1 : MYSTERES DE LA FOI, DE LA LITURGIE A L’AUTEL ET DE LA SCENE THEATRALE En effet, le sens premier du mot est éminemment religieux, comme le montre bien la première édition du Dictionnaire de l’Académie , en 1694 : Il se dit proprement en matiere de Religion, & signifie ce qu’il y a de plus caché dans une Religion. Les fausses Religions ont leurs mysteres aussi bien que la veritable. les mysteres de Cerés, d’Eleusine. les mysteres de la bonne Déesse. les mysteres d’Isis & d’Osiris. estre initié aux mysteres. se faire initier aux mysteres. On appelle plus particulierement Mystere dans la Religion Chrestienne tout ce qui est proposé pour estre l’objet de la foy, & du culte des fidelles (…) Le mystere de la Trinité. le mystere de l’Incarnation. il faut adorer les mysteres, sans les vouloir approfondir. les mysteres que Dieu a revelez. penetrer dans les mysteres. le mystere du Corps & du sang de Jesus-Christ. la profanation des mysteres. les principaux mysteres de la foy. les lieux où Dieu a operé le mystere de nostre salut. On appelle au pluriel, Les saints mysteres, Le sacrifice de la Messe, & l’Eucharistie. Ainsi on dit, Participer aux saints mysteres. s’approcher des saints mysteres, pour dire, Participer au Corps & au Sang de Jesus-Christ ; Et, Celebrer les saints mysteres, pour dire, Celebrer la Messe Selon cette acception doctrinale, le mot « mystère » signifie de prime abord les vérités divines révélées, incompréhensibles à la science des hommes sans le don de la foi théologale. C’est en gardant à l’esprit ce sens que Paul Hazard a pu aller jusqu’à écrire que « le sentiment du mystère, c’est l’essence même de l’esprit religieux » [Paul Hazard, La crise de la conscience européenne, 1935]. Dans leur acception liturgique, les « saints mystères » les plus fréquents dans la capitale de la monarchie Très-Chrétienne à l’époque moderne n’ont rien d’occulte : il s’agit des cérémonies de la messe, qui sont publiquement célébrées tous les jours dans la cinquantaine de paroisses et la centaine d’églises conventuelles que compte alors Paris. Tout Parisien peut y assister, mais la célébration de la messe n’en conserve pas moins une grande sacralité : l’accès du chœur où elle est dite ou chantée en latin n’est réservé qu’aux seuls clercs, et le canon, sa partie la plus sainte, est récité par le célébrant à voix basse [Xavier Bisaro, Une nation de fidèles : l’Eglise et la liturgie parisienne au XVIII e siècle, 2006]. Même le déroulement de la messe, dont plusieurs explications à destination des fidèles sont alors publiées, peut être décrit comme une initiation progressive aux mystères du Salut, une mystagogie divine. Chercher à pénétrer plus avant les mystères de Paris sous l’Ancien Régime implique donc de ne pas omettre les mystères de la religion, qui forment la plus immédiate acception du terme pour un Parisien de l’époque moderne. De ce sens premier sacral et chrétien, dérive aussi une nouvelle acception du terme, très courante au Moyen Âge et encore en usage au début de l’époque moderne : les « mystères » désignent alors les scènes théâtrales de la vie de Jésus-Christ, et spécialement de sa Passion, qui sont représentées sur les parvis des églises aux alentours des célébrations pascales comme des autres fêtes les plus solennelles du calendrier liturgique à des fins d’édificatio",
+      "event_kind": null
+    },
+    {
       "id": "e993beddd7d1",
       "title": "Berkeley/Stanford Computational Mechanics Festival (CompFest)",
       "organizer": "Mechanics and Computation",
@@ -11101,6 +11799,56 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "a2597e14f75b",
+      "title": "Global Indigeneity: Roots and Futures in the Arts",
+      "organizer": "Université de Bretagne Occidentale",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-03-09",
+      "event_end": "2027-03-10",
+      "submission_deadline": "2027-01-10",
+      "location": "Brest",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.85,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138197/global-indigeneity-roots-and-futures-in-the-arts.html",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Global Indigeneity: Roots and Futures in the Arts March 9-10, 2027, Faculté Victor Segalen, Université de Bretagne Occidentale Call for Papers The Université de Bretagne Occidentale invites proposals for Global Indigeneity: Roots and Futures in the Arts, an international conference devoted to exploring the historical roots, current states, and future possibilities of global Indigeneity through literary, cultural, and artistic networks, [...] Lire la suite sur Fabula",
+      "event_kind": "Conference"
+    },
+    {
       "id": "376982064b78",
       "title": "Travels & Intercultural Encounters Throughout the Ages",
       "organizer": "Jagiellonian University History Students’ Association",
@@ -11170,6 +11918,58 @@ window.CONF_DATA = {
         "historical geography"
       ],
       "text": "Дата в календаре источника (начало события или срок подачи): 2026-12-01. 1 December - 10 January - 12:00 am Travels & Intercultural Encounters Throughout the Ages – Student Conference – CALL FOR PAPERS Date / time: 1 December - 10 January, 12:00 am Calls for Papers External events The Jagiellonian University History Students’ Association is thrilled to announce the 5th Cracovian Congress of History Students, taking place in Kraków from 15 to 17 April 2027! The Cracovian Congress of History Students is an annual conference held at the Jagiellonian University. Our conference gives students and young researchers a space to present their work, build their academic skills, and connect with peers across history. “Travels & Intercultural Encounters Throughout the Ages” — this year’s conference invites us to explore the many ways in which people, ideas, cultures, and communities have encountered one another throughout history. From ancient journeys and pilgrimages to diplomacy, migration, trade, and cultural exchange, we want to examine how movement and encounters have shaped societies across the ages. We warmly invite undergraduate, graduate, and doctoral students of history and related disciplines to submit paper proposals exploring the diverse experiences and consequences of travel and intercultural encounters throughout history. Call for papers submission closing date: January 10th 2027 Full information including location and fees: https://historia.uj.edu.pl/pl_PL/dla-studentow2/komunikaty-ogloszenia/-/journal_content/56_INSTANCE_jbMwtzSiGvnd/11050764/161789759",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b0c8cad52c11",
+      "title": "« [C]’est elle-même, la couleur que son œil invente ». (Im)posture(s) d’écriture, ou à partir de quelles matières écrire ?",
+      "organizer": "Association des étudiant·es en langue et littérature françaises inscrit·es aux études supérieures de l’Université McGill (ADELFIES) et Colloque interuniversitaire étudiant de littérature (CIEL)",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-04-15",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2027-01-10",
+      "location": "Montréal",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138198/30e-edition-du-ciel-et-19e-edition-du-colloque-de.html",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Appel conjoint à communications 19e édition du Colloque de l’Association des étudiant·es en langue et littérature françaises inscrit·es aux études supérieures de l’Université McGill (ADELFIES) : « [C]’est elle-même, la couleur que son œil invente ». (Im)posture(s) d’écriture, ou à partir de quelles matières écrire ? & 31e édition du Colloque interuniversitaire étudiant de littérature (CIEL) DATE LIMITE : 10 janvier 2027 Cette année, [...] Lire la suite sur Fabula",
       "event_kind": "Conference"
     },
     {
@@ -11966,6 +12766,55 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "e8457ca98615",
+      "title": "12th All India Conference of Linguistics and Folklore",
+      "organizer": "Department of Punjabi, CU Punjab in collaboration with Punjabi Linguistics Association (PLA), Patiala and Central Institute of Indian Languages (CIIL), Mysuru",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-02-04",
+      "event_end": "2027-02-06",
+      "submission_deadline": "2027-01-12",
+      "location": "Bathinda",
+      "format": "In person",
+      "official_url": "https://sites.google.com/view/12aiclf",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3946/",
+          "published_date": "2026-11-25"
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "The conference aims to explore folklore as a linguistic and interdisciplinary domain, examining its role in preserving multilingual heritage, transmitting traditional knowledge and enriching Indian Knowledge Systems. It also seeks to engage with contemporary developments in mother-tongue education, digital humanities, language documentation and artificial intelligence. Papers are invited on the following Sub-themes: - Folklore as Language: Theoretical and Interdisciplinary Perspectives; Текст сайта конференции (https://sites.google.com/view/12aiclf): Search this site Embedded Files Skip to main content Skip to navigation Conference Theme: Folklore is Language: Linguistic Perspectives, Cultural Knowledge and Emerging Technologies 12th All India Conference of Linguistics and Folklore 4-6 February, 2027 @ Central University of Punjab, Bathinda Organized by Department of Punjabi, CU Punjab in collaboration with Punjabi Linguistics Association (PLA), Patiala and Central Institute of Indian Languages (CIIL), Mysuru Folklore is not merely a repository of cultural memory; it is language in action, shaped by sound, syntax, performance and community. This conference aims to explore folklore as a linguistic and interdisciplinary domain, examining its role in preserving multilingual heritage, transmitting traditional ecological knowledge and enriching Indian Knowledge Systems. It also seeks to engage with contemporary developments in mother-tongue education, digital humanities, language documentation and artificial intelligence, envisioning new possibilities for safeguarding and revitalising folklore across generations. Together, the scholars will reimagine folklore’s past, present and future across time, space and languages. Call for Papers: Abstract focused on conference theme/sub-theme can be submitted through email at 12aiclf.cup@gmail.com . Link for Registration Sub-Themes: Folklore as Language: Theoretical and Interdisciplinary Perspectives Linguistic and Sociolinguistic Dimensions of Folk Performance Language Contact, Folk Traditions and the Dynamics of Multilingual India Punjabi Folklore: Linguistic Heritage, Oral Traditions and Digital Transformation Eco-Folklore, Language and Traditional Ecological Knowledge Indian Knowledge Systems through Linguistic Perspectives NEP-2020, Mother-Tongue Pedagogy, and Language Revitalization Digital Humanities, Language Resources and Digital Archives of Folklore AI, LLMs, Linguistic Diversity and the Future of Folklore Folklore across Time, Space and Languages Venue University Auditorium, Aryabhatta Academic Block, Central University of Punjab, VPO Ghudda, District Bathinda (Punjab) Google Sites Report abuse Page details Page updated Google Sites Report abuse This site uses cookies from Google to deliver its services and to analyze traffic. Information about your use of this site is shared with Google. By clicking \"accept\", you agree to its use of cookies. Cookie Policy Reject Accept",
+      "event_kind": "Conference"
+    },
+    {
       "id": "a40df1c05b7d",
       "title": "EGU General Assembly 2027",
       "organizer": "EGU",
@@ -12110,6 +12959,59 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
+      "id": "ef57251c5e26",
+      "title": "3rd Workshop on Ecology, Environment, and Natural Language Processing",
+      "organizer": "COLING",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-05-13",
+      "event_end": "2027-05-14",
+      "submission_deadline": "2027-01-12",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.733,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4032/",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "We invite submissions to the third edition of NLP4Ecology, a workshop bringing together researchers in natural language processing, computational linguistics, ecolinguistics, and related fields. We welcome work on how ecological and environmental issues are represented in language, how NLP can support environmental research and communication, and how language technologies themselves represent humans, other species, and ecosystems. Topics of interest include: - Computational ecolinguistics, e",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "5ea3d9babe90",
       "title": "Abstract Deadline",
       "organizer": "Society for Medical Decision Making (SMDM)",
@@ -12181,6 +13083,62 @@ window.CONF_DATA = {
       ],
       "text": "Из ленты анонсов: first_date: 2027-01-12; last_date: 2027-01-12 Close modal Conference/Symposium Society for Medical Decision Making (SMDM) Abstract Deadline Sponsored by Department of Surgery Tuesday, January 12, 2027 Add to calendar: This event is open to: Everyone Request disability accommodations and access info Visit the event website Save Share: Share Society for Medical Decision Making (SMDM) Abstract Deadline Share Society for Medical Decision Making (SMDM) Abstract Deadline on Facebook Share Society for Medical Decision Making (SMDM) Abstract Deadline on X Share Society for Medical Decision Making (SMDM) Abstract Deadline on LinkedIn Event Details: The Society for Medical Decision Making (SMDM) is collecting abstract submissions for the 49th Annual Meeting which will be hosted in Toronto, Canada. Abstracts will be accepted from October 30th, 2026 through January 12, 2027 , at 11:59 pm PDT. Visit this website for more information Conference/Symposium Meeting Education See Who Is Interested Save Текст сайта конференции (https://smdm.org/civicrm/event/info/?reset=1&id=184): SMDM 49th Annual Meeting 06 JUN SMDM 49th Annual Meeting Sunday, June 06, 2027 8:00 AM EDT 350 Victoria Street, Toronto, ON, M5B 2K3 About this Event 6-9 June, 2027: Join us in Toronto for SMDM’s 49th Annual Meeting as we explore universal, sustainable, patient-centred healthcare through better decision making. The meeting will bring together 300-500 scholars, clinicians, public health policy makers, trainees, students, and early career researchers dedicated to advancing medical decision making. It will feature short courses, oral sessions, symposia, clinician focused sessions, poster presentations, and the prestigious Lee B. Lusted Student Prize Competition. Expand your professional network by connecting with colleagues throughout the event! [/49th-annual-meeting-details]",
       "event_kind": "Symposium"
+    },
+    {
+      "id": "fbe61dbe9d40",
+      "title": "Sorties de guerre en Océanie, 1767-1945",
+      "organizer": "Université de la Polynésie Française",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-10-26",
+      "event_end": "2027-10-27",
+      "submission_deadline": "2027-01-12",
+      "location": "French Polynesia",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1446689",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Pluridisciplinaire et international, ce colloque vise à mettre en dialogue des communications, en français ou en anglais, relevant de l’ensemble des sciences humaines et sociales : histoire, anthropologie, archéologie, sociologie, ethnologie, droit, relations internationales, sciences de l’éducation, littérature, histoire de l’art, … Home Sorties de guerre en Océanie, 1767-1945 Call for papers History Date(s) 12 Jan 2027 Subjects Sociology Ethnology, anthropology Geography Oceania Political studies Law Sorties de guerre en Océanie, 1767-1945 Reconfigurations, acteurs, mémoires, institutions * * * Abstract Pluridisciplinaire et international, ce colloque vise à mettre en dialogue des communications, en français ou en anglais, relevant de l’ensemble des sciences humaines et sociales : histoire, anthropologie, archéologie, sociologie, ethnologie, droit, relations internationales, sciences de l’éducation, littérature, histoire de l’art, … Announcement Colloque international Université de la Polynésie Française - 26-27 octobre 2027 Argumentaire Depuis la période dite du « contact » dans le Pacifique (dernier tiers du XVIII e siècle), l’histoire des territoires de la région est marquée par de nombreux épisodes de guerres et conflits. Aujourd’hui, la mémoire de ces guerres reste largement présente tant dans l’espace que dans le débat public, des premiers contacts entre populations autochtones et Européens à la bataille de Fei Pi (1815), la guerre franco-tahitienne de 1844, les « frontier wars » en Australie, les « musket wars » et les New Zealand Wars en Nouvelle-Zélande, les guerres de 1878-79 et de 1917 en Nouvelle-Calédonie, et les deux guerres mondiales (la deuxième étant ressentie et vécue de manière particulièrement dure dans le Pacifique, directement touchée par les combats et au cœur d’enjeux de mémoire et de décolonisation particulièrement prégnants). Plus encore que les simples champs de bataille et opérations militaires, la recherche s’intéresse désormais de très près non seulement au monde combattant, mais également à tout ce qui l’entoure : le soldat régulier et irrégulier sur le terrain ou à l’arrière, l’officier, l’agent du renseignement, l’infirmier/ère, l’ambulancier/ère, le médecin, l’aumônier, le supplétif, l’intendant, le prisonnier de guerre, le civil (victime ou acteur de la guerre, d’une façon ou d’une autre), l’ancien combattant, la présence et le rôle des femmes, … Plus largement, selon le ministère des Armées, le monde combattant rassemble « tous ceux qui, anciens combattants, militaires, victimes civiles ou d’actes de guerre ou de terrorisme, ainsi que des associations et fondations qui œuvrent pour la mémoire des conflits ». Nous renvoyons ici tout particulièrement à la série d’ouvrages en quatre tomes dirigés par François Cochet sur l’expérience combattante [1] , ainsi qu’aux travaux de Stéphane Audoin-Rouzeau [2] . Dans ce contexte, le concept de « sortie de guerre » s’impose depuis quelques années comme un objet d’étude à part entière. Dérivé de celui d’« après-guerre [3] », celui-ci désigne l’ensemble des processus économiques, culturels, politiques, militaires, sociaux et mémoriels par lesquels une société sort du temps de guerre pour revenir au temps de paix. Ce colloque vise ainsi à inscrire l’Océanie dans la compréhension globale du phénomène, étudié notamment par John Horne [4] , Bruno Cabanes [5] , Guillaume Piketty [6] et, pour l’Australie et la Grande Guerre, par Romain Fathi [7] , en croisant les approches, les chronologies, les territoires, et surtout les disciplines. Il s’agira également de développer des problématiques relatives aux mémoires et aux reconnaissances, aux reconfigurations politiques, économiques, sociales et institutionnelles. De même, une part importante sera accordée aux parcours individuels et collectifs d’acteurs en sortie de guerre et à leurs expériences vécues et subies : deuil, reconstruction, entrée en politique, … En somme, il s’agira de voir en quoi l’espace Pacifique et les territoires qui le constituent représentent (ou non) un espace singulier en la matière. Cadrage géographique et chronologique Ce colloque considère l’Océanie et le Pacifique insulaire dans une optique globale et comparatiste. Les communications relatives à la Polynésie française, à la Nouvelle-Calédonie, à la Nouvelle-Zélande, à l’Australie et aux îles Hawai’i seront les très bienvenues, sans pour autant négliger les autres territoires, îles et archipels qui trouveront toute leur place au sein de ce colloque. Du point de vue chronologique, l’on considèrera l’ensemble des guerres et conflits, dans une acceptation aussi large que possible, survenus entre la période dite du « contact » entre Européens et Océaniens au dernier tiers du XVIII e siècle et 1945, laissant la possibilité d’aborder la sortie des conflits post-1945 lors d’un prochain colloque. Les communications portant sur la sortie de la Seconde Guerre mondiale pourront aller jusqu’à 1946-1947, voire 1950. Cette longue durée, chère à Fernand Braudel [8] et, pour le Pacifique, à Colin Newbury [9] , vise à permettre de mettre en lumière les ruptures et les continuités institutionnelles, politiques, coloniales, religieuses, mais également humaines et mémorielles successives induites par les conflits de la période coloniale. Ces guerres et conflits pourront inclure, sans strictement s’y délimiter : Les « conflits » d’évangélisation (fin XVIII e / début XIX e siècles) Les guerres de la frontière en Australie (1788-1934) Les Musket Wars (1806-1845) et les New Zealand Wars (années 1840-années 1870) en Nouvelle-Zélande La guerre franco-tahitienne (1844-1846) Les rébellions hawaiiennes (1887–1895) La guerre des îles Sous-le-Vent (1887-1897) La Première Guerre mondiale (1914-1918) Les guerres de 1878-1879 et de 1917-1918 en Nouvelle-Calédonie La Seconde Guerre mondiale (1939-1945) / la Guerre du Pacifique (1941-1945) A xes de questionnement Les communications délivrées lors de ce colloque pourront développer d",
+      "event_kind": "Conference"
     },
     {
       "id": "d77d8670ba15",
@@ -12500,6 +13458,58 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "31b096cf0d4d",
+      "title": "In the Works: Emerging Scholars on Technology and Society in Asia",
+      "organizer": "Science and Technology in Asia seminar series",
+      "disciplines": [
+        "Economics and business",
+        "History and archaeology"
+      ],
+      "event_start": "2027-03-18",
+      "event_end": "2027-03-18",
+      "submission_deadline": "2027-01-15",
+      "location": "Science Center 465, Harvard University, 1 Oxford Street, Cambridge, MA",
+      "format": "In person",
+      "official_url": "https://forms.gle/fc6fbXsZmeMw6WAu7",
+      "site_is_form": true,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "submission_deadline_not_in_text"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171332/cfp-works-emerging-scholars-technology-and-society-asia",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Письмо рассылки. От: H-Net Notifications <drupaladmin@mail.h-net.org>. Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. CFP | In the Works: Emerging Scholars on Technology and Society in Asia [Announcement] Victor Seow Location MA United States IN THE WORKS: EMERGING SCHOLARS ON TECHNOLOGY AND SOCIETY IN ASIA On March 18, 2027 , the Science and Technology in Asia seminar series will be hosting an afternoon of graduate student lightning talks at Harvard University, timed to coincide with the Association for Asian Studies annual conference in Boston. We are inviting graduate students working on the history and social studies of technology across Asia to introduce their research projects in 5 minutes, using just 1 slide each . 12 speakers will be selected, with an eye toward bringing together work that spans different disciplines, geographical regions, and historical periods. Dissertation research in progress is particularly welcome! The talks will be introduced and moderated by the noted interdisciplinary scholar Yangyang Cheng , followed by informal conversations over refreshments. 📅 𝗧𝗵𝘂𝗿𝘀𝗱𝗮𝘆, 𝗠𝗮𝗿𝗰𝗵 𝟭𝟴, 𝟮𝟬𝟮𝟳, 𝟮:𝟬𝟬–𝟰:𝟬𝟬 𝗽𝗺 📍 𝗦𝗰𝗶𝗲𝗻𝗰𝗲 𝗖𝗲𝗻𝘁𝗲𝗿 𝟰𝟲𝟵, 𝗛𝗮𝗿𝘃𝗮𝗿𝗱 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆, 𝟭 𝗢𝘅𝗳𝗼𝗿𝗱 𝗦𝘁𝗿𝗲𝗲𝘁, 𝗖𝗮𝗺𝗯𝗿𝗶𝗱𝗴𝗲, 𝗠𝗔 📝 𝗣𝗿𝗼𝗽𝗼𝘀𝗮𝗹𝘀 𝗱𝘂𝗲 𝗯𝘆 𝗝𝗮𝗻𝘂𝗮𝗿𝘆 𝟭𝟱, 𝟮𝟬𝟮𝟳 Submit a proposal here: https://forms.gle/fc6fbXsZmeMw6WAu7 Everyone is welcome to attend , whether you are a graduate student, faculty member, independent scholar, or simply interested in things technological. This event is indepen … CFP | In the Works: Emerging Scholars on Technology and Society in Asia Call for Papers Date March 18, 2027 Location Massachusetts, United States Subject Fields Asian History / Studies , History of Science, Medicine, and Technology IN THE WORKS: EMERGING SCHOLARS ON TECHNOLOGY AND SOCIETY IN ASIA On March 18, 2027 , the Science and Technology in Asia seminar series will be hosting an afternoon of graduate student lightning talks at Harvard University, timed to coincide with the Association for Asian Studies annual conference in Boston. We are inviting graduate students working on the history and social studies of technology across Asia to introduce their research projects in 5 minutes, using just 1 slide each . 12 speakers will be selected, with an eye toward bringing together work that spans different disciplines, geographical regions, and historical periods. Dissertation research in progress is particularly welcome! The talks will be introduced and moderated by the noted interdisciplinary scholar Yangyang Cheng , followed by informal conversations over refreshments. 📅 𝗧𝗵𝘂𝗿𝘀𝗱𝗮𝘆, 𝗠𝗮𝗿𝗰𝗵 𝟭𝟴, 𝟮𝟬𝟮𝟳, 𝟮:𝟬𝟬–𝟰:𝟬𝟬 𝗽𝗺 📍 𝗦𝗰𝗶𝗲𝗻𝗰𝗲 𝗖𝗲𝗻𝘁𝗲𝗿 𝟰𝟲𝟵, 𝗛𝗮𝗿𝘃𝗮𝗿𝗱 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆, 𝟭 𝗢𝘅𝗳𝗼𝗿𝗱 𝗦𝘁𝗿𝗲𝗲𝘁, 𝗖𝗮𝗺𝗯𝗿𝗶𝗱𝗴𝗲, 𝗠𝗔 📝 𝗣𝗿𝗼𝗽𝗼𝘀𝗮𝗹𝘀 𝗱𝘂𝗲 𝗯𝘆 𝗝𝗮𝗻𝘂𝗮𝗿𝘆 𝟭𝟱, 𝟮𝟬𝟮𝟳 Submit a proposal here: https://forms.gle/fc6fbXsZmeMw6WAu7 Everyone is welcome to attend , whether you are a graduate student, faculty member, independent scholar, or simply interested in things technological. This event is independent of the AAS conference; AAS registration is not required. Please help spread the word to graduate students who may be interested, and join us if you are in the Boston area then! Contact Information Victor Seow John L. Loeb Associate Professor of the Social Sciences Department of the History of Science Harvard University Contact Email seow@fas.harvard.edu URL https://seow.scholars.harvard.edu Attachments works-graduate-student-lightning-talks-march-18-2027.png",
+      "event_kind": null
+    },
+    {
       "id": "433836f4581b",
       "title": "Name Studies 2027",
       "organizer": "SNSBI and other onomastic societies",
@@ -12697,8 +13707,7 @@ window.CONF_DATA = {
       "panel_deadline": null,
       "audience": "open",
       "submission_types": [
-        "abstract",
-        "panel"
+        "abstract"
       ],
       "languages": [
         "English"
@@ -13682,6 +14691,56 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "c4ff33d16c64",
+      "title": "Du CECR à la classe : une approche actionnelle équitable et inclusive en français langue seconde dans les universités canadiennes",
+      "organizer": "APFUCC",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-29",
+      "submission_deadline": "2027-01-15",
+      "location": "Université de l’Île-du-Prince-Edouard",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.85,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138211/du-cecr-a-la-classe-une-approche-actionnelle.html",
+          "published_date": "2026-11-29"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "APPEL À COMMUNICATIONS COLLOQUE ANNUEL DE L’APFUCC Du 26 au 29 mai 2027 Université de l’Île-du-Prince-Edouard (UPEI), Canada ATELIER « Du CECR à la classe : une approche actionnelle équitable et inclusive en français langue seconde dans les universités canadiennes » Céline Bonnotte (Université Carleton) et Frenand Léger (Université Carleton) CelineBonnotte@cunet.carleton.ca; FrenandLeger@cunet.carleton.ca Le Cadre européen commun de référence pour les langues (CECRL) sorti [...] Lire la suite sur Fabula",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "29cdcacd7461",
       "title": "1. Internationale Nutzerkonferenz der GLEN Studie",
       "organizer": "GLEN Study",
@@ -13997,6 +15056,52 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "48b201795717",
+      "title": "Huitième congrès de l’Association pour les études sur la guerre et la stratégie",
+      "organizer": "AEGES",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2027-01-15",
+      "location": "Lille",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.733,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1446143",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "L’AEGES lance un appel à communications pour son prochain congrès, organisé en partenariat avec Sciences Po Lille, l’université de Lille et l’université catholique de Lille, qui aura lieu du 28 au 30 juin 2027 à Lille. Les propositions de communication pourront s’insérer dans l’une des 23 sections thématiques du congrès, dont vous trouverez la liste synthétique puis une présentation détaillée ci-dessous.",
+      "event_kind": "Conference"
+    },
+    {
       "id": "05eebd52bede",
       "title": "La guerre en archéologie, l’archéologie en guerre : dialogue interdisciplinaire et « archéologie stratégique »",
       "organizer": "Association pour les études sur la guerre et la stratégie (AEGES)",
@@ -14155,6 +15260,51 @@ window.CONF_DATA = {
         "comparative politics"
       ],
       "text": "The International Network for Social Policy Teaching and Research and the European Network for Social Policy Analysis (ESPAnet) invite submissions for a joint international conference at Sciences Po on the 1st and 2nd of July 2027. Bringing together scholars from political science, sociology, political economy, public policy, and social policy, the conference will examine inequality, welfare state transformation, and comparative social policy across Europe, North America, Latin America, East Asia, and other regions. Although the two networks address closely related substantive and theoretical questions, they have largely developed in parallel, with limited opportunities for sustained intellectual exchange. The conference will facilitate dialogue between European and global perspectives on social policy, as well as among institutional, historical, comparative, and empirical approaches to social policy analysis. It will provide opportunities to situate European welfare state developments within broader international contexts and to foster comparative research on shared challenges, including rising inequality, labour market transformation, demographic change, political polarization, and growing pressures on systems of social protection. The intellectual agenda of the conference will be organized around six central themes: Inequality and public policy The transformation of political conflict and middle-class polarization Welfare state development and institutional change Global and comparative social policy AI and Social Policy Practice and Pitfalls European Social Fund+ Past and Future Across these themes, the conference will encourage exchange between different theoretical traditions, methodological approaches, and geographical areas. Its broader aim is to strengthen connections between research communities and to develop a more genuinely comparative understanding of how social policies are changing in an age of uncertainty. Abstracts of 350–500 words should be submitted by January 15, 2027 . Submissions from doctoral students and early-career scholars are strongly encouraged. A limited number of participation grants will be available to these applicants to help cover travel and accommodation expenses. Authors will be notified of acceptance in March 2027. For the full call for papers and submission instructions, please visit the conference website https://socialpol2027.sciencesconf.org/resource/page/id/1 . Convenors: Cyril Benoît (Sciences Po – CEE, CNRS), Douglas Besharov (University of Maryland), Emanuele Ferragina (Sciences Po – CRIS) and Neil Gilbert (UC Berkeley).",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "275c3684556b",
+      "title": "Resources and Their Histories",
+      "organizer": "Swiss Society for Economic and Social History",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-09-03",
+      "event_end": "2027-09-03",
+      "submission_deadline": "2027-01-15",
+      "location": "Bern",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.833,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/29/call-for-papers-resources-and-their-histories-bern-2027/",
+          "published_date": "2026-11-29"
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The Swiss Society for Economic and Social History invites contributions to an international conference at the University of Bern on 3 September 2027. The meeting examines the historical processes through which societies have identified, exploited and contested resources. Its approach offers opportunities for historians of technology to investigate extraction, industrial development, energy systems and the … Continue reading \"Call for Papers: Resources and Their Histories — Bern 2027\"",
       "event_kind": "Conference"
     },
     {
@@ -14455,6 +15605,111 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "65f34af4e6ae",
+      "title": "Libertés et émancipations des individus au sein de la famille et de la vie privée",
+      "organizer": "non spécifié",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-15",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.7,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447792",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Cet appel à communications interroge les libertés, l’autonomie et les émancipations des individus dans la famille et la vie privée. Partant de l’ambivalence de la famille — espace de solidarités mais aussi d’inégalités et de rapports de domination —, il propose cinq axes : l’accès et l’exercice de la parentalité face aux normes sociales ; les transformations de la médecine reproductive et leurs effets ambivalents sur l’émancipation ; les solidarités familiales, leurs inégalités et leurs reconfigurations ; les conditions de l’enquête sur les familles et l’intimité, dans un contexte de contestation des savoirs ; et, en session croisée avec le RT15, l’émancipation des jeunes vis-à-vis de leur famille.",
+      "event_kind": null
+    },
+    {
+      "id": "78d7e0881465",
+      "title": "The Humanities Write Back: Reclaiming the Value of Critical Thought and Creative Texts",
+      "organizer": "Portuguese Association for English and American Studies",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-15",
+      "location": "Aveiro",
+      "format": "In person",
+      "official_url": "47APEAA2027Aveiro.web.ua.pt",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110427",
+          "published_date": "2026-11-17"
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "panel",
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "Portuguese"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Portuguese Association of Anglo-American Studies american interdisciplinary international conferences theory translation studies deadline for submissions: January 15, 2027 The Portuguese Association for English and American Studies will hold its forthcoming conference under the title \"The Humanities Write Back: Reclaiming the Value of Critical Thought and Creative Texts.\" The conference will focus on English-speaking or English mediated contexts and will be conducted principally in English, although papers in Portuguese are also welcome. At a time when the value, purpose, and public role of the Humanities are under severe pressure, yet again, this conference asks how the Humanities can respond, intervene, and make themselves heard. What can literary and cultural studies, the visual arts, translation studies, language studies, history, philosophy, and related fields contribute to contemporary debates about knowledge, society, technology, identity, and the future? The title The Humanities Write Back evokes both a response and an act of resistance: a refusal to remain silent in the face of reductive accounts of what constitutes “useful” knowledge. At a moment when universities increasingly speak the languages of productivity, metrics, employability, innovation, and technological optimisation, the Humanities find themselves, once more, called upon to justify their existence. But what if justification is itself the wrong question? What if the Humanities are not merely required to demonstrate their usefulness, but are uniquely positioned to interrogate the systems through which usefulness is defined? The Humanities Write Back proposes the Humanities as a critical practice of interruption: a space in which dominant narratives can be questioned, inherited categories unsettled, silences exposed, and alternative futures imagined. To write back is not simply to respond. It is to challenge who has the authority to speak, whose epistemology counts, whose histories are remembered, and whose futures are considered possible. We invite contributions that explore, contest, rethink, or reinvent the Humanities and their objects, methods, institutions, and publics in the context of English Studies. Possible areas of inquiry include, but are not limited to:  Literature, culture, and political or social change  The future of Humanities research and scholarship  The Humanities in the age of AI and digital technologies  Posthumanism, technology, and the de/construction of the human  Decolonising knowledge, postcolonial studies, Indigenous perspectives  Gender, sexuality, queerness, race, and the production of identities  Ecocriticism, the Environmental Humanities, and Critical Animal Studies  The Medical Humanities and Critical Disability Studies  Translation studies, terminology, multilingualism, and cultural exchange  Language technologies, AI-mediated communication, and linguistic agency  Language, discourse, communities  Mobility, migration and zones of cultural and linguistic contact  Teaching English and the Humanities in changing educational contexts  Public Humanities and engagement beyond the academy We welcome individual papers, panels, roundtables, and innovative formats that write back to the questions confronting the Humanities today. There will be space for Postgraduate students to present their research projects in poster format if preferred. Send your proposal to cllc-Humanitieswriteback@ua.pt by the 15th January, 2027. Notice of acceptance will be sent by the 5th February. Note that this is an in-person event. Website: 47APEAA2027Aveiro.web.ua.pt",
+      "event_kind": "Conference"
+    },
+    {
       "id": "131108e87a65",
       "title": "12th LEER Conference Education Economics",
       "organizer": "Katholieke Universiteit Leuven - Faculty of Economics and Business",
@@ -14615,6 +15870,51 @@ window.CONF_DATA = {
       ],
       "text": "Письмо рассылки. От: H-Net Notifications <drupaladmin@mail.h-net.org>. Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. Ozarks Studies Association Annual Meeting [Announcement] Jared Phillips Announcement Type Call for Papers Call for Presentations Ozarks Studies Association 7th Annual Meeting April 9th, 2027 at MSU-West Plains West Plains, Missouri The Ozarks Studies Association (OSA) invites presentations, papers, and posters for its seventh annual meeting in West Plains, Missouri on April 9, 2027. Presentations from across the disciplines on broad array of issues related to any aspect of Ozarks life throughout Arkansas, Oklahoma, Missouri, and Kansas are invited. We invite proposals of complete panels (with or without a chair) or individual papers by scholars, archivists, museum staff, independent scholars, and graduate students in the fields of anthropology, archelogy, biology, environmental studies, engineering, geography, geology, history, literature, museum design, pedagogy, preservation, urban studies, zoology, etc. To be considered, submit an abstract a two-page CV label it as paper or poster To Dr. Jared Phillips at jmp006@uark.edu . All materials must be received by January 16th, 2027. Notifications will be made by February 16th, 2027. Please remember, beginning this year, to present at the OSA Annual Meeting, you must be a member in good standing (meaning you have paid your annual dues of $30 for academics and independent scholars or $15 dollar … Ozarks Studies Association Annual Meeting Announcement Type Call for Papers Subject Fields American History / Studies , Anthropology , Area Studies , Creative Writing , Rural History / Studies Call for Presentations Ozarks Studies Association 7th Annual Meeting April 9th, 2027 at MSU-West Plains West Plains, Missouri The Ozarks Studies Association (OSA) invites presentations, papers, and posters for its seventh annual meeting in West Plains, Missouri on April 9, 2027. Presentations from across the disciplines on broad array of issues related to any aspect of Ozarks life throughout Arkansas, Oklahoma, Missouri, and Kansas are invited. We invite proposals of complete panels (with or without a chair) or individual papers by scholars, archivists, museum staff, independent scholars, and graduate students in the fields of anthropology, archelogy, biology, environmental studies, engineering, geography, geology, history, literature, museum design, pedagogy, preservation, urban studies, zoology, etc. To be considered, submit an abstract a two-page CV label it as paper or poster To Dr. Jared Phillips at jmp006@uark.edu . All materials must be received by January 16th, 2027. Notifications will be made by February 16th, 2027. Please remember, beginning this year, to present at the OSA Annual Meeting, you must be a member in good standing (meaning you have paid your annual dues of $30 for academics and independent scholars or $15 dollars for graduate students.) If you would be willing to chair a panel, submit a two-page CV Dr. Jared Phillips by March 5th, 2027. All inquiries should be sent to Dr. Jared Phillips at jmp006@uark.edu . Contact Information Dr. Jared Phillips Department of History University of Arkansas Contact Email jmp006@uark.edu",
       "event_kind": "Conference"
+    },
+    {
+      "id": "6255a8f6381d",
+      "title": "La police camerounaise hier, aujourd’hui et demain",
+      "organizer": "Groupe de Recherche en Sciences sociales et en Développement en Afrique",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-08-01",
+      "event_end": "2027-08-01",
+      "submission_deadline": "2027-01-16",
+      "location": "Yaoundé",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.833,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447627",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "Cameroon",
+      "region": "Sub-Saharan Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "À l’occasion du centenaire de la police régulière au Cameroun, le Groupe de Recherche en Sciences sociales et en Développement en Afrique lance un appel à communications pour une journée d’études prévue en août 2027 à Yaoundé. Cette rencontre scientifique ambitionne de réunir chercheurs, universitaires, doctorants, professionnels de la sécurité et praticiens de l’administration publique autour d’une réflexion pluridisciplinaire sur l’histoire, les transformations et les perspectives d’évolution de l’institution policière au Cameroun.",
+      "event_kind": "Workshop"
     },
     {
       "id": "2d7d6385b317",
@@ -15237,6 +16537,52 @@ window.CONF_DATA = {
         "political iconography"
       ],
       "text": "Augsburg, 12.03.2027, Robert Bauernfeind; Dorothee Fischer-Kuklau, Bewerbungsschluss: 22.01.2027 Online-Workshop: \"Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit\" (12.03.2027) Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit / Termine Info Drucken Online-Workshop: \"Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit\" (12.03.2027) Veranstalter Robert Bauernfeind; Dorothee Fischer-Kuklau PLZ 86159 Ort Augsburg Land Deutschland Findet statt Digital Vom - Bis 12.03.2027 - Deadline 22.01.2027 Von Robert Bauernfeind & Dorothee Fischer-Kuklau Online-Workshop zum Thema „Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit“ am 12. März 2027. Gesucht werden interdisziplinäre Beiträge, die sich mit Darstellungen toter Tiere in der visuellen Kultur der Frühen Neuzeit befassen. Details siehe unten. Bewerbungsdeadline: 22. Januar 2027. Online-Workshop: \"Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit\" (12.03.2027) Tote nicht-menschliche Tiere sind ein verbreitetes Motiv in der europäischen Kunst der Frühen Neuzeit. In der Malerei sind sie etwa als Beute in Jagdstilleben zu sehen, als Schlachtvieh während der Verarbeitung und in der Auslage von Markt- und Küchenstilleben. Die entsprechenden Bilder und ihre Gattungen sind ausführlich erforscht und interpretiert worden: Aus der Perspektive der Künstlersozialgeschichte etwa als Belege eines sezierenden Blicks, mit dem Künstler:innen ihr Material mit gleichsam wissenschaftlicher Aufmerksamkeit durchdrungen haben, um den Anspruch ihres Tuns zu untermauern und mimetische Präzision in der Behandlung unterschiedlicher Stofflichkeit vorzuführen; ikonographisch können tote Tiere u.a. als Mahnmale der Vanitas und Anspielungen auf die Passion Christi verstanden werden. Generell schienen von Menschen getötete Tiere buchstäblich in Ordnung zu sein, sofern sie auf eine religiös und philosophisch begründete Vorrangstellung des Menschen in der Welt hinwiesen. In Hinsicht auf das von vielen Menschen mit einer gewissen Gleichgültigkeit zur Kenntnis genommene Massenaussterben der Gegenwart fragt der projektierte Workshop nach frühneuzeitlichen Darstellungen toter Tiere, die auf Brüche in solchen Ordnungsmodellen hindeuten. Ein Beispiel bieten Wale, deren gestrandete Kadaver noch Ende des 16. Jahrhunderts auf Flugblättern als Monstren, als Zeichen göttlichen Missfallens, gedeutet wurden, wohingegen massenhaft getötete Wale wenige Jahrzehnte später auf Gemälden von der prosperierenden Wirtschaft des arktischen Walfangs zeugten. Ein anderes Beispiel besteht in Tierpräparaten: Solche repräsentierten einerseits in Kunstkammern die Vielfalt, aber auch verwirrende Auswüchse der göttlichen Schöpfung, andererseits dienten manipulierte Präparate von Rochen, Krokodilen und anderen Tieren der Abwehr böser Wesen, die als beständige Bedrohung der menschlichen Gemeinschaft imaginiert wurden. In anatomischen Illustrationen erscheinen tierliche Ecorchés beschwingt und erinnern an Totentänze; über die wissenschaftliche Präzision der Darstellung hinaus gemahnen sie daran, dass Menschen und nicht-menschliche Tiere ihre Sterblichkeit gemein haben. Ihnen ähneln tote Tiere, denen Hexen in der Genremalerei und in illustrierten Traktaten ein unheilvolles Leben einhauchen und deren Teile sie für Zaubereien gebrauchen, die die göttliche Ordnung unterwandern sollen. Nicht zuletzt seien Kadaver am Wegesrand in der Landschaftsmalerei erwähnt, die eine Bedrohung für frühneuzeitliche Menschen darstellten, da der bloße Kontakt mit ihnen deren Ehre kontaminierte. Gesucht werden Beiträge, die sich mit derartigen und weiteren Darstellungen toter Tiere in der visuellen Kultur der Frühen Neuzeit befassen. Die Fragestellung sollte jeweils reflektieren, wie sich die Darstellung toter Tiere zu bestimmten Ordnungsmodellen – der göttlichen Schöpfung, den Reichen der Natur, den Planeten, Temperamenten, Erdteilen, Zivilisation und Wildnis, den Ständen, Berufen, der Gesellschaft und ihren Randfiguren und Außenseitern etc. – verhält. Auf theoretischer Ebene sollte insbesondere die Frage diskutiert werden, mit welchen Begriffen und ästhetischen Konzepten – das Monströse, das Groteske, das Abjekte – die Motive erfasst werden können. Der Workshop ist um interdisziplinäre Anschlussmöglichkeiten bemüht; erwünscht sind daher Beiträge nicht nur aus Kunstgeschichte und Bildwissenschaft, sondern auch aus der historischen Ethnologie, der Wissenschafts- und Umweltgeschichte, der Literaturwissenschaft u.a.m. Ausdrücklich willkommen sind Beiträge aus dem wissenschaftlichen Nachwuchs. Abstracts von rund 300 Wörtern für Beiträge von 20 Minuten senden Sie bitte neben einem kurzen Lebenslauf bis zum 22.01.2027 an robert.bauernfeind@philhist.uni-augsburg.de sowie an fischerd@uni-trier.de. Kontakt PD Dr. Robert Bauernfeind (robert.bauernfeind@philhist.uni-augsburg.de) & Dorothee Fischer-Kuklau (fischerd@uni-trier.de) Zitation Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit , in: H-Soz-Kult, 30.11.2026, https://www.hsozkult.de/event/id/event-165985 . Copyright (c) 2026 by H-NET, Clio-online and H-Soz-Kult, and the author, all rights reserved. This work may be copied and redistributed for non-commercial, educational purposes, if permission is granted by the author and usage right holders.. For permissions please contact hsk.redaktion@geschichte.hu-berlin.de. Nach oben ⇑ / Termine Redaktion Veröffentlicht am 30.11.2026 Autor(en) Dorothee Fischer Beiträger Dorothee Fischer Zitation ⇓ Klassifikation Epoche(n) Frühe Neuzeit (1500-1789) Region(en) Europa Thema Kultur Weitere Informationen Typ Call for Papers Land Veranstaltung Deutschland Sprach(en) der Veranstaltung Deutsch Sprache der Ankündigung Deutsch",
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "edb5b0d0f5ee",
+      "title": "1st Speech and Language Technologies Evaluation Workshop",
+      "organizer": "Language Technologies Research Centre (LTRC), IIIT Hyderabad",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-05-14",
+      "event_end": "2027-05-14",
+      "submission_deadline": "2027-01-22",
+      "location": "Macau",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3984/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "China",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "We are pleased to announce the first call for papers for the 1st Speech and Language Technologies Evaluation Workshop (SLT-Eval 2027), to be held as a hybrid event on May 14, 2027, co-located with COLING 2027 in Macau, China, and organized by the Language Technologies Research Centre (LTRC), IIIT Hyderabad. We invite researchers and practitioners to contribute original research, share perspectives, and participate in shared tasks addressing evaluation challenges across speech and language tec",
       "event_kind": "Workshop"
     },
     {
@@ -16050,6 +17396,96 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "de66260c1c57",
+      "title": "48th International Child Phonology Conference",
+      "organizer": "University of Alicante",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-01",
+      "event_end": "2027-06-03",
+      "submission_deadline": "2027-01-29",
+      "location": "Alicante",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4010/",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The University of Alicante is pleased to invite submissions to the 48th International Child Phonology Conference (ICPC 2027), which will take place in person from 1 to 3 June 2027 in Alicante, Spain. The conference brings together scholars from different disciplines working on children's speech, phonological acquisition and development, and speech sound disorders. ICPC 2027 welcomes theoretical, empirical, experimental and clinical contributions from a wide range of disciplinary and method",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "fff7c474318a",
+      "title": "39th ACM Symposium on Parallelism in Algorithms and Architectures",
+      "organizer": "ACM Special Interest Groups on Algorithms and Computation Theory ( SIGACT ) and Computer Architecture ( SIGARCH )",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-06-05",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-01-29",
+      "location": "Atlanta",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "acm_deadlines",
+          "source_name": "ACM (upcoming submission deadlines)",
+          "url": "https://spaa.acm.org/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: SPAA '27 All Day SPAA 2027 The 39th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA ’27) is sponsored by the ACM Special Interest Groups on Algorithms and Computation Theory ( SIGACT ) and Computer Architecture ( SIGARCH ) and organized in cooperation with the European Association for Theoretical Computer Science . SPAA 2027 will be held in Atlanta, GA, USA, at the Hyatt Regency Atlanta, in the week of June 5-11, 2027. The conference will be co-located with other ACM events at the Federated Computing Research Conference (FCRC). Yan Gu and Yihan Sun will be the PC co-chairs. The Call for Papers is available here .",
+      "event_kind": "Symposium"
+    },
+    {
       "id": "ce4681da83a6",
       "title": "Voices and Silences in the Lives and Histories of Women Religious",
       "organizer": "H-WRBI in conjunction with KU Leuven KADOC and CRIID",
@@ -16192,6 +17628,58 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "2e93fb979589",
+      "title": "Configurational and Mechanistic Public Policy Analysis",
+      "organizer": "IPPAPublicPolicy.org",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-07-07",
+      "event_end": "2027-07-09",
+      "submission_deadline": "2027-01-29",
+      "location": "Rennes",
+      "format": "In person",
+      "official_url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/panel-list/29/panel/configurational-and-mechanistic-public-policy-analysis/2183",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "dvpw_cfp",
+          "source_name": "DVPW (Call for Papers)",
+          "url": "https://www.dvpw.de/informationen/call-papers/details?tx_bcacademicevents_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Event&tx_bcacademicevents_events%5Bevent%5D=2562%7D&cHash=25edab18015c69dd24b39fb380b80032",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: Frist: 29.01.2027 Frist: 29.01.2027 CfP - Configurational and Mechanistic Public Policy Analysis - ICPP8 Rennes 2027, Rennes, France Stichtag für Abstracts: 29.01.2027 Website der Veranstaltung aufrufen Public policy problems are complex, involving multiple interacting conditions, context-dependent causal relationships, and processes that unfold through different pathways. Theories of the policy process mirror this complexity, modelling both the causal processes and the complex, context-dependent combinations of factor that bring about policy outcomes. Understanding how policies emerge, are implemented, and produce their effects therefore requires analytical approaches that move beyond assumptions of simple, uniform causal relationships. Set-theoretic approaches offer one way of doing so. They conceive of causal relationships in terms of necessity and sufficiency and are designed to capture causal complexity in its main forms: conjunctural causation, where conditions produce an outcome only in combination; equifinality, where different combinations lead to the same outcome; and causal asymmetry, where the explanation of an outcome does not simply mirror the explanation of its absence. Set relations, however, tell us which conditions and combinations are linked to an outcome, not how they bring it about. Connecting cross-case configurational findings with within-case analysis of causal mechanisms, for instance through process tracing in cases selected on the basis of set-theoretic results, is one way to address this gap. This panel invites contributions that apply, advance, or consolidate configurational and mechanistic approaches to public policy analysis. We welcome papers theorizing complex and mechanistic causation in public policy, papers applying or innovating methods such as Qualitative Comparative Analysis (QCA) and related configurational approaches, contributions that develop or refine methods for investigating causal mechanisms and the processes through which policy outcomes come about, as well as work that combines the two. The panel aims to bring together scholars working on methodological innovation, consolidation, and empirical application. We are particularly interested in contributions that explore how configurational and mechanistic perspectives can capture causal complexity, account for contextual variation, and advance our understanding of public policy processes and outcomes. By putting these perspectives into dialogue, the panel seeks to strengthen methodological approaches to studying causal complexity in public policy research. Abstracts of no more than 400 words should include: - Paper title and all contributing authors with email addresses - Puzzle addressed and relevance of the paper - Main theoretical or methodological arguments and core contribution(s) - Where applicable, data and methods - How it moves configurational or mechanistic public policy analysis forward Текст сайта конференции (https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/panel-list/29/panel/configurational-and-mechanistic-public-policy-analysis/2183): LIST OF PANELS P108. Configurational and Mechanistic Public Policy Analysis Methods & Research Design / Policy Process Theories SUBMIT PAPER PANEL CHAIR(S) Eva Thomann Universität Konstanz Main chair Giulia Bazzan Tilburg University Second chair Guillaume Fontaine FLACSO Ecuador Third chair Johanna Hornung University of Lausanne Fourth chair CATEGORISATION POLICY TOPIC Methods & Research Design Policy Process Theories SECTOR Other KEYWORDS Qualitative Comparative Analysis Complexity Causal mechanisms GENERAL OBJECTIVES, RESEARCH QUESTIONS AND SCIENTIFIC RELEVANCE Public policy problems are complex, involving multiple interacting conditions, context-dependent causal relationships, and processes that unfold through different pathways. Theories of the policy process mirror this complexity, modelling both the causal processes and the complex, context-dependent combinations of factor that bring about policy outcomes. Understanding how policies emerge, are implemented, and produce their effects therefore requires analytical approaches that move beyond assumptions of simple, uniform causal relationships. Set-theoretic approaches offer one way of doing so. They conceive of causal relationships in terms of necessity and sufficiency and are designed to capture causal complexity in its main forms: conjunctural causation, where conditions produce an outcome only in combination; equifinality, where different combinations lead to the same outcome; and causal asymmetry, where the explanation of an outcome does not simply mirror the explanation of its absence. Set relations, however, tell us which conditions and combinations are linked to an outcome, not how they bring it about. Connecting cross-case configurational findings with within-case analysis of causal mechanisms, for instance through process tracing in cases selected on the basis of set-theoretic results, is one way to address this gap. This panel invites contributions that apply, advance, or consolidate configurational and mechanistic approaches to public policy analysis. We welcome papers theorizing complex and mechanistic causation in public policy, papers applying or innovating methods such as Qualitative Comparative Analysis (QCA) and related configurational approaches, contributions that develop or refine methods for investigating causal mechanisms and the processes through which policy outcomes come about, as well as work that combines the two. The panel aims to bring together scholars working on methodological innovation, consolidation, and empirical application. We are particularly interested in contributions that explore how configurational and mechanistic perspectives can capture causal complexity, account for contextual variation, and advance our understanding of public policy processes and outcomes. By putting these perspectives into dialogue, the panel seeks t",
+      "event_kind": null
+    },
+    {
       "id": "bda3a76da48e",
       "title": "Muslims of the UK and Europe Symposium 2027",
       "organizer": "Centre of Islamic Studies",
@@ -16259,6 +17747,55 @@ window.CONF_DATA = {
       ],
       "text": "Письмо рассылки. От: H-Net Notifications <drupaladmin@mail.h-net.org>. Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. Muslims of the UK and Europe Symposium 2027 [Announcement] Neil Cunningham Location Cambridgeshire United Kingdom The Centre of Islamic Studies invites applications from current Masters and PhD candidates or those who have recently received their PhD to present their research on issues pertaining to Muslims of the UK and Europe, from any discipline. This postgraduate symposium, taking place on 27th/28th September 2027 at the Moller Institute in Cambridge, will be a platform for students to present and exchange current research on any topic in this field in a dynamic forum. Papers should present, analyse or interpret research findings, data or material. This year we are partnering with the Cambridge Interfaith Programme and will be opening up entries related to research into peace and conflict as a specific theme for one of the panels. Entries in this category still need to be focused on the UK and/or Europe but may cover ‘local’ responses to conflict in other regions. Participants are expected to attend all sessions. Accommodation will be provided and economy travel expenses will be reimbursed up to £300. To apply please submit a 500-word abstract, with curriculum vitae outlining current research interests, to enquiries@cis.cam.ac.uk by 29 January 2027. Successful candidates will be notified at the start of March 2027 and invited to submi … Muslims of the UK and Europe Symposium 2027 Call for Papers Date September 27, 2027 - September 28, 2027 Location Cambridgeshire, United Kingdom Subject Fields Anthropology , Islamic History / Studies , Peace History / Studies , Race / Ethnic Studies , Social History / Studies The Centre of Islamic Studies invites applications from current Masters and PhD candidates or those who have recently received their PhD to present their research on issues pertaining to Muslims of the UK and Europe, from any discipline. This postgraduate symposium, taking place on 27th/28th September 2027 at the Moller Institute in Cambridge, will be a platform for students to present and exchange current research on any topic in this field in a dynamic forum. Papers should present, analyse or interpret research findings, data or material. This year we are partnering with the Cambridge Interfaith Programme and will be opening up entries related to research into peace and conflict as a specific theme for one of the panels. Entries in this category still need to be focused on the UK and/or Europe but may cover ‘local’ responses to conflict in other regions. Participants are expected to attend all sessions. Accommodation will be provided and economy travel expenses will be reimbursed up to £300. To apply please submit a 500-word abstract, with curriculum vitae outlining current research interests, to enquiries@cis.cam.ac.uk by 29 January 2027. Successful candidates will be notified at the start of March 2027 and invited to submit draft papers of no more than 3000 words by 1 Sept 2027. Click here to read about the biennial ‘Muslims of the UK and Europe’ Postgraduate Symposium. Contact Information Programmes Manager, Centre of Islamic Studies Contact Email enquiries@cis.cam.ac.uk URL https://www.cis.cam.ac.uk/homepage/muslims-of-the-uk-and-europe-2027-call-for-p… Текст сайта конференции (https://www.cis.cam.ac.uk/homepage/muslims-of-the-uk-and-europe-2027-call-for-papers/): Study at Cambridge About the University Research at Cambridge Home People Centre Staff Research & Outreach Associates Affiliated Researchers Visiting Scholars Postgraduate Award Holders Research Current Research Outputs Postgraduate Small Grants Outreach School Workshops Teacher Training A-Level Resources on Islam for Teachers Researcher Outreach Workshops for Organisations Arabic Teaching Events Public Talks Conferences Partner Events Call for Papers: Muslims of the UK and Europe Postgraduate Symposium Organised by the Prince Alwaleed Bin Talal Centre of Islamic Studies at the University of Cambridge The Centre of Islamic Studies invites applications from current Masters and PhD candidates to present their research on issues pertaining to Muslims of the UK and Europe, from any discipline. This postgraduate symposium, taking place on 27th/28th September 2027 at the Moller Institute in Cambridge, will be a platform for students to present and exchange current research on any topic in this field in a dynamic forum. Papers should present, analyse or interpret research findings, data or material. This year we are partnering with the Cambridge Interfaith Programme and will be opening up entries related to research into peace and conflict as a specific theme for one of the panels. Entries in this category still need to be focused on the UK and/or Europe but may cover ‘local’ responses to conflict in other regions. Participants are expected to attend all sessions. Accommodation will be provided and economy travel expenses will be reimbursed up to £300. To apply please submit a 500-word abstract, with curriculum vitae outlining current research interests, to admin@cis.cam.ac.uk by 29 January 2027. Successful candidates will be notified at the start of March 2027 and invited to submit draft papers of no more than 3000 words by 1 Sept 2027. Click here to read about the biennial ‘Muslims of the UK and Europe’ Postgraduate Symposium. The Alwaleed Cultural Network connects leading universities, museums and cultural institutions across three continents to change lives through culture. Latest News “Resisting Labels” – Our Islamic Art Research Associate reflects on the continued uneasiness of the “Islamic art” label and the kinds of connections it fosters, especially in museum and gallery settings. Great talk by Stefan Williamson Fa as part of the Cambridge Festival of Islamic Arts Resounding Love: Sonic and Poetic Devotion to the Family of the Prophet in Turkey – a new talk in collaboration",
       "event_kind": "Symposium"
+    },
+    {
+      "id": "29392d473230",
+      "title": "SENSURE",
+      "organizer": "Université de Poitiers",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-04-01",
+      "event_end": "2027-04-03",
+      "submission_deadline": "2027-01-30",
+      "location": "Poitiers",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.833,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138156/sensure.html",
+          "published_date": "2026-11-26"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Colloque « SENSURE » Université de Poitiers, 1-3 avril 2027 Organisé par Stéphane Bikialo, Robert Bonamy, Julien Rault, Gabrielle de Tournemire Appel à communications « Pendant plusieurs années, j’ai essayé de faire entendre en toute occasion le mot SENSURE, sans doute parce qu’il me semble recouvrir un phénomène capital, et aussi parce que j’envisagerais volontiers que ce seul mot survive anonymement de [...] Lire la suite sur Fabula",
+      "event_kind": "Conference"
     },
     {
       "id": "c2aa07601073",
@@ -16339,6 +17876,54 @@ window.CONF_DATA = {
       ],
       "text": "Письмо рассылки. От: H-Net Notifications <drupaladmin@mail.h-net.org>. Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. CFP: The Problem of Piracy V: An Interdisciplinary Conference on Plunder by Sea across the World from the Ancient to the Modern, University of Strathclyde, Glasgow, UK, 24-25 June 2027 [Announcement] David Wilson Location United Kingdom The Problem of Piracy V: An Interdisciplinary Conference on Plunder by Sea across the World from the Ancient to the Modern, University of Strathclyde, Glasgow, UK, 24-25 June 2027 Piracy, and other forms of maritime predation, are global phenomena that have lasted millennia, yet they pose persistent problems. States, maritime communities, victims, courts, and the general public have struggled to define, understand, combat, or suppress piracy. The broad scope of piracy and its wide-ranging implications continue to challenge scholars across disciplines. In June 2027, the Problem of Piracy Network invites all scholars whose work touches on maritime predation to participate in its fifth biennial conference, exploring the problem of piracy and its study across chronological, geographical, and disciplinary barriers. The fifth biennial conference will be held in person at the University of Strathclyde, Glasgow, on 24-25 June 2027 . We welcome proposals for both individual papers of twenty minutes and three- or four-paper panels. There is also the option for Postgraduate and Early Career Researchers to present sho … CFP: The Problem of Piracy V: An Interdisciplinary Conference on Plunder by Sea across the World from the Ancient to the Modern, University of Strathclyde, Glasgow, UK, 24-25 June 2027 Call for Papers Date November 30, 2026 Location United Kingdom Subject Fields Colonial and Post-Colonial History / Studies , Labor History / Studies , Law and Legal History , Maritime History / Studies , World History / Studies The Problem of Piracy V: An Interdisciplinary Conference on Plunder by Sea across the World from the Ancient to the Modern, University of Strathclyde, Glasgow, UK, 24-25 June 2027 Piracy, and other forms of maritime predation, are global phenomena that have lasted millennia, yet they pose persistent problems. States, maritime communities, victims, courts, and the general public have struggled to define, understand, combat, or suppress piracy. The broad scope of piracy and its wide-ranging implications continue to challenge scholars across disciplines. In June 2027, the Problem of Piracy Network invites all scholars whose work touches on maritime predation to participate in its fifth biennial conference, exploring the problem of piracy and its study across chronological, geographical, and disciplinary barriers. The fifth biennial conference will be held in person at the University of Strathclyde, Glasgow, on 24-25 June 2027 . We welcome proposals for both individual papers of twenty minutes and three- or four-paper panels. There is also the option for Postgraduate and Early Career Researchers to present shorter ten-minute papers as part of dedicated ECR roundtables. We will also organise one or two entirely virtual panels for participants who are prevented from travelling (please contact us for details). There will be ample social and networking opportunities. Proposed papers can discuss any aspect of piracy or maritime predation occurring across the world from the ancient to the modern period . Possible themes include, but are not limited to: Acts of maritime predation in any region or time period, including contemporary piracy Perceptions of piracy and maritime predation, broadly defined Legal issues of maritime predation historically or in the present day The factors driving increases in maritime predation across time and place The victims of piracy and maritime predation The pirate as a cultural figure in popular media Please note that this is an unfunded conference, so we are unfortunately unable to offer travel bursaries or other financial support. There will be a small registration fee to cover catering costs, which we will keep as low as possible. About Problem of Piracy: The Problem of Piracy Network formed in 2019 to investigate these and other questions in an inclusive, collegial environment. We welcome anyone studying any aspect of piracy and maritime predation in any time or place, or through any disciplinary lens. The network brings together a wide range of postgraduate, early career, and senior researchers from various disciplines. Our first edited volume, The Problem of Piracy in the Early Modern World , was published by Amsterdam University Press in 2024. Visit our website to learn more: https://www.problemofpiracy.com . Abstracts of up to 250 words along with a short biographical note should be submitted via our online proposal form here by 30 January 2027. If you have any questions, please contact David Wilson on david.wilson.101@strath.ac.uk . Contact Information Conference Organisational Team: Sam Cavell, John Coakley, Nathan Kwan, James Rankine, & David Wilson Contact Email David.wilson.101@strath.ac.uk URL https://www.problemofpiracy.com Attachments pop-v-cfp.pdf Текст сайта конференции (https://www.problemofpiracy.com/): An interdisciplinary network focused on the study of maritime predation from the ancient to the modern. Learn More",
       "event_kind": "Conference"
+    },
+    {
+      "id": "e9e02690217b",
+      "title": "CERNAI Workshop on Normative Generics",
+      "organizer": "CERNAI – The Center for Reasoning, Normativity and AI, and the University of Pavia",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-07",
+      "event_end": "2027-04-08",
+      "submission_deadline": "2027-01-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3985/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "CERNAI – The Center for Reasoning, Normativity and AI, and the University of Pavia are pleased to invite scholars to submit abstracts for the CERNAI Workshop on Normative Generics, to be held on April 7–8, 2027. Why is “boys don't cry” not merely a description? What makes statements like this different from ordinary generic generalizations such as “Swedes are tall”, and how do they convey or reinforce social norms? This workshop takes place within the context of the GENERIC Reasoning pro",
+      "event_kind": "Workshop"
     },
     {
       "id": "1854d7dad9e2",
@@ -16908,6 +18493,60 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "10f8e9d35ecb",
+      "title": "Linguistics Prague 2027: Corpus Section",
+      "organizer": "Linguistics Prague conference",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2027-01-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.733,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4029/",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "We invite methodological and applied research that is focused on or primarily uses corpus or statistical approaches to text and language. For decades, Prague has been an important centre of corpus linguistics, and we are determined to build on this tradition for the Linguistics Prague conference and beyond. We are open to any computational/statistical methods for the empirical study of language (in the broadest sense); specifically, we welcome papers on novel and innovative approaches such as LL",
+      "event_kind": "Conference"
+    },
+    {
       "id": "97198549c3a8",
       "title": "Logic Algebra and Truth Degrees 2027",
       "organizer": "Eszterházy Károly Catholic University",
@@ -16985,6 +18624,56 @@ window.CONF_DATA = {
       ],
       "text": "Из ленты анонсов: Date: 28 June - 2 July 2027. Location: Eszterházy Károly Catholic University, Eger [HU]. Costs: €300 - 400. Deadline: Sunday 31 January 2027 28 June - 2 July 2027, LATD2027 (Logic Algebra and Truth Degrees 2027), Eszterházy Károly Catholic University, Eger [HU] Date: 28 June - 2 July 2027 Location: Eszterházy Károly Catholic University, Eger [HU] Costs: €300 - 400 Deadline: Sunday 31 January 2027 The assumption that “truth comes in degrees” has proved to be very useful in many theoretical and applied areas of Mathematics, Computer Science, and Philosophy. The Logic Algebra and Truth Degrees (LATD) conference series started as an official meeting of the working group on Mathematical Fuzzy Logic (the subdiscipline of mathematical logic dealing with graded truth) and evolved into a wider meeting in algebraic logic and related areas. Its main goal is to foster collaboration between researchers in these areas, and to promote communication and cooperation with members of neighbouring fields. Invited are contributions on any relevant aspects of logical systems (including many-valued, fuzzy, substructural, modal, and quantum logics), in particular: Proof theory and computational complexity; Algebraic semantics and abstract algebraic logic; First-order, higher-order, and modal formalisms; Applications and foundational issues; Geometric and game theoretic aspects. For more information, see https://latd2027.uni-eszterhazy.hu or contact Sándor Jenei at jenei.sandor at uni-eszterhazy.hu .",
       "event_kind": null
+    },
+    {
+      "id": "e33fd32ff7f8",
+      "title": "Psycholinguistics Section",
+      "organizer": "Linguistics Prague conference",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2027-01-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.633,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4028/",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "In line with the Linguistics Prague conference’s strong emphasis on empirical research on language and its methodology, we invite submissions presenting original, data-driven research exploring a wide range of psycholinguistic aspects of language. Submissions may report on empirical studies employing a variety of methods, including behavioural experiments, eye-tracking, EEG/ERP, and analyses of behavioural corpora, as well as other empirical approaches investigating the cognitive processes under",
+      "event_kind": "Conference"
     },
     {
       "id": "9344a5e92154",
@@ -17155,6 +18844,99 @@ window.CONF_DATA = {
       ],
       "text": "Meiningen, 07.07.2027-09.07.2027, Henrik Dosdall, für öffentliche Verwaltung des Landes Thüringen, Bewerbungsschluss: 31.01.2027 Polizei, Terrorismus, Staatsterror: Interdisziplinäre Perspektiven auf Täter, Opfer und „Dritte“ seit dem 18. Jahrhundert (36. Kolloquium zur Polizeigeschichte) Polizei, Terrorismus, Staatsterror: Interdisziplinäre Perspektiven auf Täter, Opfer und „Dritte“ seit dem 18. Jahrhundert / Termine Info Drucken Polizei, Terrorismus, Staatsterror: Interdisziplinäre Perspektiven auf Täter, Opfer und „Dritte“ seit dem 18. Jahrhundert (36. Kolloquium zur Polizeigeschichte) Veranstalter Henrik Dosdall, für öffentliche Verwaltung des Landes Thüringen Veranstaltungsort Bildungseinrichtungen der Thüringer Polizei PLZ 98617 Ort Meiningen Land Deutschland Findet statt In Präsenz Vom - Bis 07.07.2027 - 09.07.2027 Deadline 31.01.2027 Website https://polizei.thueringen.de/bildungseinrichtungen/kolloquium_zur_polizeigeschichte Von Lena Haase, FB III (Geschichte), Universität Trier de en Polizei, Terrorismus, Staatsterror: Interdisziplinäre Perspektiven auf Täter, Opfer und „Dritte“ seit dem 18. Jahrhundert Die Polizei ist in demokratisch verfassten Staaten die Inhaberin des staatlichen Gewaltmonopols nach Innen. In dieser Rolle der verkörperten Staatsmacht fordern terroristische Anschläge sie immer heraus. Dies gilt für rechten, linken, ethnonationalistischen wie für religiös motivierten Terrorismus. In autoritären Systemen, in Diktaturen oder in Kolonien, kann Polizei hingegen auch selbst zu staatsterroristischen Mitteln greifen. Die Beziehung der Polizei zu Terrorismus variiert folglich nach politischem, gesellschaftlichem und historischem Kontext. Hinzu kommt, dass der Begriff Terrorismus sehr unscharf ist, und oft benutzt wird, um politische Anliegen zu diskreditieren. Police, Terrorism, State Terror: Interdisciplinary Perspectives on Perpetrators, Victims and \"Third Parties\" since the 18th Century In democratic states, the police hold the state's monopoly on the legitimate use of force internally. In this role as the embodiment of state power, they are constantly being challenged by terrorist attacks. This applies equally to right-wing, left-wing, ethnonationalist and religiously motivated terrorism. In authoritarian systems, dictatorships or colonies, by contrast, the police themselves may resort to state terrorist means. The relationship between the police and terrorism therefore varies according to political, social and historical context. In addition, the term terrorism is highly imprecise and is often used to discredit political causes. de en Polizei, Terrorismus, Staatsterror: Interdisziplinäre Perspektiven auf Täter, Opfer und „Dritte“ seit dem 18. Jahrhundert (36. Kolloquium zur Polizeigeschichte) Die Polizei ist in demokratisch verfassten Staaten die Inhaberin des staatlichen Gewaltmonopols nach Innen. In dieser Rolle der verkörperten Staatsmacht fordern terroristische Anschläge sie immer heraus. Dies gilt für rechten, linken, ethnonationalistischen wie für religiös motivierten Terrorismus. In autoritären Systemen, in Diktaturen oder in Kolonien, kann Polizei hingegen auch selbst zu staatsterroristischen Mitteln greifen. Die Beziehung der Polizei zu Terrorismus variiert folglich nach politischem, gesellschaftlichem und historischem Kontext. Hinzu kommt, dass der Begriff Terrorismus sehr unscharf ist, und oft benutzt wird, um politische Anliegen zu diskreditieren. Einen Ausgangspunkt für kritische Debatten liefern von Peter Waldmann (Terrorismus, München 1998, S. 10) vorgeschlagene Definitionen. Waldmann definiert Terrorismus als planmäßig vorbereitete, schockierende Gewaltanschläge gegen eine politische Ordnung aus dem Untergrund. Sie sollen sowohl Angst und Schrecken, aber auch Sympathie und Unterstützungsbereitschaft erzeugen. Während Terrorismus somit als Angriff gegen eine staatlich-politische Ordnung verstanden werden kann, meint Terror verschiedene Formen staatlicher Gewalt- und Schreckensherrschaft. Polizei- und Terrorismusforschung verschiedener Disziplinen haben in den vergangenen Jahrzehnten beeindruckende Wissensbestände zu diesen Themenfeldern zusammengetragen, oft eingebettet in die Ergebnisse der neueren Gewaltforschung. Systematisch aufeinander bezogen wurden diese Erkenntnisse aber nur selten. Zudem bleiben viele Studien entweder personenzentriert oder argumentieren hoch abstrakt, ohne sich auf die Interaktionen in konkreten gesellschaftlichen Situationen einzulassen. Darüber hinaus wird die Bedeutung medialer Kommunikation nur selten einbezogen. Trotz erster Ansätze fehlen immer noch Arbeiten, die dem Wandel im Zeitverlauf nachgehen, also geschichtswissenschaftlich erweitert sind. Das 36. Kolloquium zur Polizeigeschichte an der Fachhochschule für öffentliche Verwaltung Thüringen in Meiningen lädt dazu ein, den oben skizzierten Problemfeldern genauer nachzugehen. Ein zentrales Anliegen des Kolloquiums ist es, unterschiedliche Disziplinen miteinander ins Gespräch zu bringen und dabei verschiedene Epochen und Länder in den Blick zu nehmen. Ausgangspunkt für Untersuchungen in dem Feld Polizei, Terrorismus und Staatsterror könnte die These sein, dass Gewalt ein kommunikativer Akt ist, der in triadischen Kontexten stattfindet. Akteure (m/w/d) in diesem Dreier-Setting sind Täter, Opfer und Dritte (Bystander, Medien). Im Einzelnen scheinen folgende Fragen vielversprechende Erkenntnisse liefern zu können, wobei stets die Zeitspezifik und der Wandel im Zeitverlauf mitzuberücksichtigen wären: - Wie wirkt sich terroristische und staatsterroristische Gewalt (bis hin zur Folter) bei den Opfern aus und wie verarbeiten sie deren Folgen? - Wie erleben Täter die von ihnen praktizierte Gewalt und wie verarbeiten sie diese Gewaltpraktiken? Dieses Problemfeld wird seit etwa 1980 als Post Traumatic Stress Disorder bezeichnet. - Mit welchen Akteurstypen terroristischer Gewalt (Einzeltäter, Gruppen, Organisationen) sind und waren Polizeien konfrontiert? - Welche Wechselwirku",
       "event_kind": "Symposium"
+    },
+    {
+      "id": "4e5b5c0d65c7",
+      "title": "17th International Conference on the History of Science in East Asia",
+      "organizer": "International Society for the History of East Asian Science, Technology and Medicine (ISHEASTM)",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-08-15",
+      "event_end": "2027-08-20",
+      "submission_deadline": "2027-01-31",
+      "location": "Beijing",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/15/call-for-papers-and-panels-17th-international-conference-on-the-history-of-science-in-east-asia/",
+          "published_date": "2026-11-15"
+        }
+      ],
+      "country": "China",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The International Society for the History of East Asian Science, Technology and Medicine (ISHEASTM) invites proposals for the 17th International Conference on the History of Science in East Asia (ICHSEA 2027). The conference will take place in Beijing, China, from 15 to 20 August 2027, hosted by the University of Science and Technology Beijing and … Continue reading \"Call for Papers and Panels: 17th International Conference on the History of Science in East Asia\"",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "d3311c3b2fb4",
+      "title": "Making and Unmaking Health: Construction, Contestation, Collapse",
+      "organizer": "European Association for the History of Medicine and Health",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-08-31",
+      "event_end": "2027-09-03",
+      "submission_deadline": "2027-01-31",
+      "location": "Prague",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/29/call-for-papers-european-association-for-the-history-of-medicine-and-health-prague-2027/",
+          "published_date": "2026-11-29"
+        }
+      ],
+      "country": "Czechia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The European Association for the History of Medicine and Health (EAHMH) has announced its 2027 biennial conference, which will take place in Prague from 31 August to 3 September 2027. Entitled Making and Unmaking Health: Construction, Contestation, Collapse, the conference provides a forum for investigating historical transformations in medicine and health across different societies and … Continue reading \"Call for Papers: European Association for the History of Medicine and Health — Prague 2027\"",
+      "event_kind": "Conference"
     },
     {
       "id": "4c0e295f2c7e",
@@ -17388,6 +19170,99 @@ window.CONF_DATA = {
         "cultural history"
       ],
       "text": "Из ленты анонсов: 6–8 October 2027. GHIL. Deadline for submissions: 31 January 2027 Conference Medieval History Seminar 2027 6–8 October 2027 Conveners: Fiona Griffiths (Stanford University), Michael Grünbart (Universität Münster), and David Ditchburn (Trinity College Dublin) Venue: GHIL The German Historical Institutes in London and Washington, D.C., are pleased to announce the fifteenth Medieval History Seminar , to be held in London from Wednesday, 6 October, to Friday, 8 October 2027. The seminar will bring together Ph.D. candidates and recent Ph.D. recipients (2026/2027) in medieval history from universities in the United States, Canada, the United Kingdom, Ireland, and Germany for three days of scholarly discussion and collaboration. Participants will have the opportunity to present their work to their peers and to distinguished scholars from both sides of the Atlantic . The conveners of the 2027 seminar will be Fiona Griffiths (Stanford University), Michael Grünbart (Universität Münster), and David Ditchburn (Trinity College Dublin). The Medieval History Seminar invites proposals from all areas and periods of medieval history . Applications are not limited to historians working on German history or German-speaking regions of Europe. All methodological approaches are welcome. Applications from neighbouring disciplines are also welcome, provided that the proposed project has a distinct historical focus. The seminar is bilingual. Participants may submit their papers in either German or English, according to whichever language they are most comfortable using. Accordingly, participants are expected to be able to engage with contributions in both languages . Successful applicants will be required to submit a paper of approximately 5,000 words by 15 August 2027. Each participant will also be required to serve as a commentator on another participant’s paper. Travel and accommodation expenses of the participants will be covered. Applications Applications may be submitted in German or English and should include: a CV, including institutional affiliation, postal address, and email address; a description of the proposed paper (4–5 pages, double-spaced); and one letter of recommendation. Please submit a single PDF file containing all application materials by email to: events@ghil.ac.uk The deadline for submissions is 31 January 2027. For further information, please contact: Thomas H. Kaal Research Fellow in Medieval History Email: t.kaal@ghil.ac.uk Tel.: +44 (0)20 7309 2032",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "36ae8df38d61",
+      "title": "45th History of Technology Conference: Invisible Technologies",
+      "organizer": "The Iron Library (Eisenbibliothek)",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-11-12",
+      "event_end": "2027-11-13",
+      "submission_deadline": "2027-01-31",
+      "location": "Schlatt/Schaffhausen",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/18/call-for-papers-45th-history-of-technology-conference-invisible-technologies/",
+          "published_date": "2026-11-18"
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "12–13 November 2027 | Schlatt/Schaffhausen, Switzerland The Iron Library (Eisenbibliothek) invites proposals for the 45th History of Technology Conference, devoted to the theme Invisible Technologies. The conference will take place at Klostergut Paradies, near Schaffhausen, Switzerland, on 12–13 November 2027. The conference explores technologies, practices, infrastructures, and forms of labour that are essential to technological … Continue reading \"Call for Papers — 45th History of Technology Conference: Invisible Technologies\"",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "6797a3f8e6bd",
+      "title": "Borders Under the Microscope: Methodologies in Border Studies",
+      "organizer": "Not specified in the text",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.667,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1446951",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "This conference invites doctoral students and early-career researchers to put the methodologies of Border Studies under the microscope. We welcome contributions that examine, apply, critique, or combine methodological approaches to borders and border regions — from ethnography and discourse analysis, GIS and quantitative borderland mapping, praxeology and “border as method,” to visual and aesthetic approaches, and the reflexive ethics of fieldwork with vulnerable populations. We are particularly interested in how methodological choices shape not only findings, but the very questions researchers ask and the ways borders are understood.",
       "event_kind": "Conference"
     },
     {
@@ -17876,6 +19751,52 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
+      "id": "db7c71a03c3a",
+      "title": "Minor Finnic Languages",
+      "organizer": "University of",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-02-01",
+      "location": "Tartu",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4018/",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "Estonia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Following the conferences held in Uppsala (2022) and Riga (2024), the third edition of the conference Minor Finnic Languages will take place in Tartu, Estonia, on 10–11 June 2027. The conference provides an opportunity for linguists working on minor Finnic languages to present and discuss their research with colleagues and the wider linguistic community, as well as to explore opportunities for future research collaboration. Keynote speeches will be delivered by Milla Uusitupa (University of",
+      "event_kind": "Conference"
+    },
+    {
       "id": "d8f89e62f056",
       "title": "Writing Scottish Japan",
       "organizer": "English Literature Society, Aoyama Gakuin University",
@@ -18117,6 +20038,51 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "dcbe6cb17451",
+      "title": "Les mondes imaginaires, des outils pour questionner les normes sociales, éthiques et juridiques",
+      "organizer": "CDEP (Centre Droit, Ethique et Procédures, UR 2471) et « Textes et cultures »(UR4028) Université d’Artois",
+      "disciplines": [
+        "Law (incl. criminology)"
+      ],
+      "event_start": "2027-06-18",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2027-02-01",
+      "location": "Arras",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.833,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138122/les-mondes-imaginaires-des-outils-pour-questionner-les-normes-sociales-ethiques-et-juridiques.html",
+          "published_date": "2026-11-25"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Appel à communications « Les mondes imaginaires, des outils pour questionner les normes sociales, éthiques et juridiques » Journée d’étude organisée par le CDEP (Centre Droit, Ethique et Procédures, UR 2471) et « Textes et cultures »(UR4028) Université d’Artois, Arras, maison de la recherche, 18 juin 2027 Comité d’organisation : Anne Besson, Université d’Artois, Textes et cultures Nicolas Bué, Université d’Artois, CDEP – CERAPS Olivier [...] Lire la suite sur Fabula",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "f95db035ec7f",
       "title": "Cold Wars, Old and New: Taiwan, the PRC, the US and the World",
       "organizer": "Taiwan Research Hub at the University of Nottingham",
@@ -18343,6 +20309,56 @@ window.CONF_DATA = {
       ],
       "text": "Latin American & Caribbean Digital Humanities Symposium humanities computing and the internet interdisciplinary international conferences online conferences deadline for submissions: February 1, 2027 LACDH 2027 Call for Papers Deadline: 1 February, 2027 Submission link The University of Florida, the University of North Florida, the Universidad San Francisco de Quito, and the Universidad Autónoma Benito Juárez de Oaxaca (UABJO) will host the fifth annual Latin American & Caribbean Digital Humanities Symposium from October 13-15, 2027, in person at the Instituto de Investigaciones en Humanidades – UABJO in Oaxaca, México. The symposium will also offer virtual sessions the week of October 25, 2027. We seek proposals related to our conference theme, “Food, Art and Performance in Digital Humanities,” focusing on ways that scholars, creators, activists and others are using digital tools and methodologies to engage with and analyze cultural production in Latin America and the Caribbean. We also invite proposals on other topics within Latin America and Caribbean digital humanities. We welcome participation by those within higher education (students, faculty, staff, and independent scholars) as well by representatives of cultural institutions and organizations. Presentations may address projects at any stage of completion. Possible formats include papers (15 minutes maximum), pre-formed panels with 3-4 speakers, roundtables of up to 6 participants, and posters. Proposals may be submitted in English, Spanish, Portuguese, or French by February 1st, 2027. We are accepting submissions for papers, posters, pre-formed panels, and roundtables. Proposal guidelines Papers and Posters: Please submit an abstract of no more than 250 words. Pre-formed panels (3-4 speakers): Please submit the following materials together in one proposal (Max 1000 words total): Description of the overall panel Abstracts for each of the presentations within the panel. Include presentation title, presenters' name and their email. Moderator's name and their email Roundtables (up to 6 participants): Please submit no more than 750 words describing the overall theme and objectives of the session as well as the names and emails of all the roundtable participants and moderator. Participation limit: An individual may appear twice on the program, once as a presenter of a poster or paper (submitted individually or as part of a pre-formed panel) and once on a round table. Serving as moderator does not count toward participation limits. LACDH 2027: convocatoria de ponencias Fecha límite: 1 de febrero de 2027 Formulario de propuestas La Universidad de Florida, la Universidad del Norte de Florida, la Universidad San Francisco de Quito y la Universidad Autónoma Benito Juárez de Oaxaca (UABJO) organizarán el quinto Simposio Anual de Humanidades Digitales de América Latina y el Caribe del 13 al 15 de octubre de 2027, de manera presencial en el Instituto de Investigaciones en Humanidades – UABJO y el Centro Cultural San Pablo de la Fundación Alfredo Harp Helú en Oaxaca, México.El simposio también ofrecerá sesiones virtuales la semana del 25 de octubre de 2027. El simposio también ofrecerá sesiones virtuales durante la semana del 25 de octubre de 2027. Buscamos propuestas relacionadas con el tema de la conferencia, «Comida, Arte y Performance en las humanidades digitales», centradas en las formas en que académicos, creadores, activistas y otras personas utilizan herramientas y metodologías digitales para abordar y analizar la producción cultural en América Latina y el Caribe. Asimismo, invitamos a presentar propuestas sobre otros temas relacionados con las humanidades digitales en la región. Damos la bienvenida a la participación de integrantes del ámbito de la educación superior (estudiantes, docentes, personal administrativo y académicos independientes), así como de representantes de instituciones y organizaciones culturales. Las presentaciones pueden versar sobre proyectos en cualquier etapa de desarrollo. Los formatos posibles incluyen ponencias (máximo 15 minutos), paneles organizados previamente con 3 o 4 ponentes, mesas redondas de hasta 6 participantes, y pósteres. Las propuestas pueden enviarse en inglés, español, portugués o francés hasta el 1 de febrero de 2027. Directrices para las propuestas Ponencias y pósteres: Envíe un resumen de no más de 250 palabras. Paneles organizados previamente (3-4 ponentes): Envíe los siguientes materiales juntos en una única propuesta (máximo 1000 palabras en total): Descripción general del panel. Resúmenes de cada una de las presentaciones del panel. Incluya el título de la presentación, así como el nombre y el correo electrónico de los ponentes. Nombre y correo electrónico del moderador. Mesas redondas (hasta 6 participantes): Envíe una descripción de no más de 750 palabras que detalle el tema general y los objetivos de la sesión, así como los nombres y correos electrónicos de todos los participantes y del moderador. Límite de participación: Una misma persona puede figurar dos veces en el programa: una vez como presentador de un póster o ponencia (ya sea de forma individual o como parte de un panel organizado previamente) y otra vez en una mesa redonda. La función de moderador no computa a efectos de los límites de participación. LACDH 2027: appel à communications Date limite : 1er février 2027 Lien de soumission L'Université de Floride, l'Université de North Florida, l'Universidad San Francisco de Quito et l'Universidad Autónoma Benito Juárez de Oaxaca (UABJO) accueilleront le cinquième Symposium annuel des humanités numériques d'Amérique latine et des Caraïbes, qui se tiendra en présentiel du 13 au 15 octobre 2027 à l'Instituto de Investigaciones en Humanidades de l'UABJO et le Centro Cultural San Pablo of the Fundación Alfredo Harp Helú, à Oaxaca, au Mexique. Le symposium proposera également des sessions virtuelles durant la semaine du 25 octobre 2027. Nous sollicitons des propositions en lien avec l",
       "event_kind": "Symposium"
+    },
+    {
+      "id": "cdff808e6471",
+      "title": "Qui parle ? Paroles, écrits et pouvoirs des femmes dans la Révolution française",
+      "organizer": "journées d’études grenobloises",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-02-01",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.533,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447429",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Pour leur quatrième édition, les journées d’études grenobloises consacrées au rôle et à l’agentivité des femmes en Révolution portent sur l’expression des femmes, orale et écrite, avant, pendant et après les révolutions. Elles s’intéressent aux paroles consignées dans les procès-verbaux ou prononcées devant les tribunaux, jusqu’aux procès coloniaux. Elles s’intéressent aussi aux cahiers de doléances, aux correspondances et aux journaux, et aux histoires des révolutions écrites par des femmes. Les propositions s’attacheront de préférence au cadre urbain ou inter-urbain. Elles interrogeront la genèse de ces paroles, leur conservation et leur rapport aux dominations sociales, politiques et genrées.",
+      "event_kind": "Workshop"
     },
     {
       "id": "8cd4b1250e32",
@@ -18675,6 +20691,53 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "5785f00b04f3",
+      "title": "Two Hundred Years of Egyptology in the Museum",
+      "organizer": "Department of Egyptian Antiquities, Musée du Louvre and Institut national d'histoire de l'art",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-02-07",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.667,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1446549",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Jean-François Champollion le Jeune, Auguste Mariette et Christiane Desroches-Noblecourt sont des figures connues du public qui ont marqué l’histoire de l’égyptologie et du département des antiquités égyptiennes depuis la création de la « seconde conservation des antiques ». L’histoire de ce service emblématique des collections publiques françaises et des grands musées égyptologiques du monde a cependant rarement fait l’objet d’études poussées. Cette riche histoire désormais pluriséculaire comporte ainsi des périodes et des thèmes pratiquement inexplorés. Le département des antiquités égyptiennes du musée du Louvre et l’Institut national d’histoire de l’art s’associent à l’occasion de ce bicentenaire à travers un colloque scientifique destiné à encourager les chercheurs à explorer cette histoire et ses chapitres méconnus.",
+      "event_kind": null
+    },
+    {
       "id": "7ca91989193e",
       "title": "Lives in Transition. Rethinking Biographic Approaches to Modern and Contemporary Ukrainian Studies",
       "organizer": "Department of East European History",
@@ -18749,6 +20812,58 @@ window.CONF_DATA = {
       ],
       "text": "Wien, 13.05.2027-14.05.2027, Cole Ashkenazy, Nadiia Chervinska, Martin Rohde, Hannah Steckelberg, Bewerbungsschluss: 10.02.2027 Lives in Transition. Rethinking Biographic Approaches to Modern and Contemporary Ukrainian Studies Lives in Transition. Rethinking Biographic Approaches to Modern and Contemporary Ukrainian Studies / Termine Info Drucken Lives in Transition. Rethinking Biographic Approaches to Modern and Contemporary Ukrainian Studies Veranstalter Cole Ashkenazy, Nadiia Chervinska, Martin Rohde, Hannah Steckelberg Ausrichter Department of East European History Veranstaltungsort Spitalgasse 2, Hof 3 (Campus) Gefördert durch Faculty of Historical and Cultural Sciences, University of Vienna; Global Invisible University; Austrian-Ukrainian Historical Commission PLZ 1090 Ort Wien Land Austria Findet statt In Präsenz Vom - Bis 13.05.2027 - 14.05.2027 Deadline 10.02.2027 Von Hannah Steckelberg, Department of East European History, University of Vienna The early career scholars workshop “Lives in Transition. Rethinking Biographic Approaches to Modern and Contemporary Ukrainian Studies” aims to rethink Ukraine’s turbulent 20th century history through the lens of individual and collective biographies. The in-person workshop will be held at the University of Vienna on 13–14th May 2027. Lives in Transition. Rethinking Biographic Approaches to Modern and Contemporary Ukrainian Studies While the joke about a Transcarpathian villager who never engaged in mobility but collected numerous citizenships throughout his life belongs to the most-cited anecdotes of modern Ukrainian history, it is rarely set alongside the 25 regime changes that inhabitants of the city of Katerynoslav (today’s Dnipro) lived through in 1917–20. The turbulent long 20th century subjected the inhabitants of the Ukrainian lands to extraordinary mobilities as much as to staying in place while borders changed, which demanded adaptation to diverse new states and regimes, and required integration into numerous emigration destinations. Generations of officials were no longer needed when their states collapsed, or regions were annexed. Intellectuals, clerics, and other notables frequently became objects of concern. Suspicions of disloyalty among the “old elites” led not only to the end of careers or forced mobility but also to surveillance and, in the most extreme circumstances, persecution, deportation, and death. Waves of emigration led to the formation of émigré centres in European as well as transcontinental destinations, while nowadays the life of a “digital nomad” opens up new opportunities for displaced and emigrated Ukrainians. Mobility, voluntary or forced, was one response that developed in reaction to the extremes of Ukraine’s long 20th century, and staying behind was another. Both, however, had to adapt to new regimes and lived realities, re-negotiate their identities and forge new paths for themselves under changed circumstances—sometimes successfully, sometimes not. Their experiences were also heavily gendered, as who was (un)able to leave and who stayed behind depended to a considerable degree on gender. This workshop aims to rethink these turbulent histories through the lens of individual and collective biographies. It aims to encompass not only biographies of people who actively crossed boundaries in space, time, and social, cultural, political, or national milieus, but also those who found themselves at war, under occupation or in a new regime; who either did not want to or could not transcend any boundaries; who had to find ways to accommodate themselves to it or adapt to it in order to survive. The extraordinary number of regime changes, the destruction of lives, buildings, and archives, as well as the (im)mobility of institutions and intellectuals, created a situation in which historians often struggle with either a scarcity of sources, their extraordinarily wide geographical distribution, or their multilingual nature. These sources are shaped by various factors, including age, ethnicity, and gender, which defined what lives were documented, how, and by whom. This situation pushes historians to look for unconventional approaches and sources. Therefore, we invite critical investigations of particular genres of life writing, ranging from family photo albums and applications for government services to secret service files, as well as reflections on the gendered nature of the archive and of biographical genres themselves. We encourage submissions including, but not limited to, the following fields of biographic inquiry: - Transregional, transnational, global biographies - Imperial and post-imperial careers - Biographic impact of formal and informal networks - Collective biographies of families, generations, and professional or social groups - Gendered experiences of (im)mobility, displacement, occupation, and adaptation across regime changes - Intersections of gender and sexuality with age, socio-economic status, nationality, language, religion, and location in biographies - Genres and forms of life writing and biographic documentation in times of crisis and transition - Innovative methodological approaches to (auto)biographies The workshop is hosted by the University of Vienna and will take place in person on 13–14 May 2027. The working language is English. We particularly encourage applications from early-career researchers and from scholars based in Ukraine. Please submit your application by 10 February 2027 using the application form: https://forms.gle/tXmZ4BQPeNCfAUmB8 Your application should include an abstract (up to 300 words) and a short biographical note (up to 100 words). Applicants will be notified by early March 2027. We are currently securing funding to cover travel and accommodation costs. Please indicate in the form whether you require travel funding and, if so, the estimated amount. Kontakt hannah.steckelberg@univie.ac.at Zitation Lives in Transition. Rethinking Biographic Approaches to Modern and ",
       "event_kind": null
+    },
+    {
+      "id": "789d63c4194d",
+      "title": "14th European Workshops in International Studies",
+      "organizer": "European International Studies Association (EISA)",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-06-30",
+      "event_end": "2027-07-02",
+      "submission_deadline": "2027-02-11",
+      "location": "Bordeaux",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eisa_events",
+          "source_name": "EISA (upcoming events)",
+          "url": "https://eisa-net.org/ewis-2027",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: Conference / 30 June - 1 July 2027 HOME IMPORTANT DATES ABSTRACT SUBMISSION GUIDELINES PROGRAMME AT A GLANCE VENUE ACCOMMODATION MOBILITY FUND CONTACTS 1 4 th European Workshops in International Studies Sciences Po Bordeaux, France, 30 June - 2 July 2027 The European Workshops in International Studies (EWIS), launched by the EISA in 2013, have fast established themselves as a spirited place for the European IR community to engage in sustained, in-depth discussion with a diverse range of peers from various institutions, countries, disciplines and career stages. EWIS has proven to be a popular and productive format, perfect for preparing special issues, edited volumes or exploring new ideas, themes and directions in a vibrant and friendly atmosphere. Welcome We are delighted to invite you to the 14th European Workshops in International Studies (EWIS), taking place at Sciences Po Bordeaux, France, from 30 June to 2 July 2027. This year’s edition, hosted under the theme Boundaries across Scales: Power, Territory, and Spatial Imaginaries will offer a platform for imaginative and rigorous debate in a productive yet relaxed atmosphere. Continuing the EWIS tradition, the workshop will bring together scholars, researchers, and practitioners from across the globe to engage with the pressing challenges of world politics. As always, participants will have the opportunity to present their work, exchange ideas with peers, and develop future collaborations. We look forward to welcoming you to Bordeaux! Workshops Theme Boundaries across Scales: Power, Territory, and Spatial Imaginaries The European International Studies Association (EISA) invites workshop proposals for EWIS 2027, to be held at Sciences Po Bordeaux from 30 June to 2 July 2027. The European Workshops in International Studies (EWIS), launched by the EISA in 2013, have fast established themselves as a spirited place for the European IR community to engage in sustained, in-depth discussion with a diverse range of peers from various institutions, countries, disciplines and career stages. EWIS has proven to be a popular and productive format, perfect for preparing special issues, edited volumes or exploring new ideas, themes and directions in a vibrant and friendly atmosphere. EWIS 2027 will take place in Bordeaux, France, at a time when the uses and implications of maps, scales and boundaries once again reveal their centrality to the controversies shaping international politics. A recent example is the United Nations General Assembly’s September 2026 resolution supporting a more equitable representation of the world’s regions on maps. Framed in terms of ‘cognitive justice and memorial reparation’, particularly towards Africa, Latin America, and Southeast Asia, this initiative ‘to correct the map’ reminds us how seemingly technical questions of cartographic representation are actually objects of political and international contestation. Such questions are neither confined to cartography nor the United Nations. From the critique of the “territorial trap” and the state-centred assumptions underpinning conventional representations of world politics, to renewed attention to multiscalar social spaces, networks, infrastructures, fields, guilds and digital environments, scholars have continuously challenged the authority of maps and scales whilst proposing other forms of conceptualisation and visualisation of how the institutionalisation of spaces structures politics (and vice versa). At this critical juncture, these critiques and proposals raise fundamental methodological, epistemological, and theoretical issues for International Studies at large. Hence, the 14th iteration of EWIS at Sciences Po Bordeaux invites participants to explore how different understandings and representations of spaces and scales are produced, on the one hand, and, on the other, how they confront, overlap or become articulated with one another. In both cases, the key question is: what does research on these representations reveal about contemporary configurations of power? We also encourage critical reflection on the boundaries of International Studies itself, including how those boundaries shift when International Studies is understood as interdisciplinary. How might innovative analytical approaches and alternative spatial imaginaries open up new epistemological and ontological perspectives on international phenomena? We therefore invite workshops that connect debates on space and scale to broader transformations in world politics, such as multidimensional challenges in international security, global health, political economy, environmental conditions, and artificial intelligence, to name just a few. Workshops may engage with this year’s theme from theoretical, methodological, empirical, historical, comparative, and interdisciplinary perspectives. Daniela Lai EISA President (2025-2027) Royal Holloway, University of London Magdalena Kozub-Karkut EISA Governing Board Liaison , Programme Co-Chair Jagiellonian University Iratxe Perea Ozerin EISA Governing Board Liaison, Programme Co-Chair University of the Basque Country Andy Smith Local Organiser & Programme Co-Chair Sciences Po Bordeaux Anthony Amicelle Local Organiser & Programme Co-Chair Sciences Po Bordeaux Important Dates 29 September 2026 Call for Workshop Proposals Opens 25 November 2026 Call for Workshop Proposals Closes 14 December 2026 Decision on Successful Workshops 12 January 2027 Abstract Submission Opens 11 February 2027 Abstract Submission Deadline 25 March 2027 Acceptance Emails Sent – Registration Opens 5 May 2027 Registration Closes 14 May 2027 Finalisation of Workshops 28 May 2027 Finalisation of Programme Workshop Secretariat C-IN Prague Congress Centre 5. kvetna 65 140 21 Prague 4 Czech Republic Tel.: +420 296 219 600 Website: www.c-in.eu",
+      "event_kind": "Workshop"
     },
     {
       "id": "f6102cf92727",
@@ -18832,6 +20947,108 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "78f51494abae",
+      "title": "Purdue Linguistics Symposium 2027",
+      "organizer": "Department of Linguistics at Purdue University",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-04-09",
+      "event_end": "2027-04-10",
+      "submission_deadline": "2027-02-12",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3945/",
+          "published_date": "2026-11-25"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "The Department of Linguistics at Purdue University is announcing its annual Purdue Linguistics Symposium (PLS) 2027. We invite scholars working within all theoretical and applied areas of linguistics to submit their research and join us at PLS 2027. Topics include, but are not limited to syntax, semantics, syntax-semantics interface, phonetics, phonology, morphology, L2 acquisition, bilingualism, pragmatics, historical linguistics, sociolinguistics, sign language, and corpus linguistics. PLS 202",
+      "event_kind": "Symposium"
+    },
+    {
+      "id": "c434d65f36cc",
+      "title": "Cell biology of the nervous system: development, degeneration, and repair",
+      "organizer": "EMBO",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-05-03",
+      "event_end": "2027-05-06",
+      "submission_deadline": "2027-02-12",
+      "location": "Heraklion",
+      "format": "In person",
+      "official_url": "http://events.embo.org/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "embo_events",
+          "source_name": "EMBO (workshops and symposia)",
+          "url": "https://meetings.embo.org/event/27-nervoussystem",
+          "published_date": null
+        }
+      ],
+      "country": "Greece",
+      "region": "Europe",
+      "fee_min": 805.0,
+      "fee_max": 1850.0,
+      "fee_currency": "EUR",
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: event_type: EMBO Workshop; date_label: 3–6 May 2027; city: Heraklion; country: Greece; deadline_date: 2027-02-12; registration_status: open Your browser does not support or is disabling JavaScript. MENU About Speakers Programme Registration Contact Location EMBO Workshop Cell biology of the nervous system: development, degeneration, and repair 03 – 06 May 2027 | Heraklion, Greece Childcare grants Travel grants Accessibility grants Registration Deadline 12 February 2027 Abstract Submission Deadline 12 February 2027 Chosen Participants Will Be Notified By 26 February 2027 Payment Deadline 19 March 2027 Apply now! Use #EMBOneuroCellBio Download calendar invitation Download poster ▼ About the Workshop This EMBO Workshop focuses on development, degeneration, and repair of the nervous system across lifespan. These three fields of neurobiology have greatly expanded over the last years, with exciting new intersecting discoveries that revealed both commonalities and diversities across the molecular and cellular processes that drive these events. For example, axonal growth and regeneration were shown to share several intrinsic and extrinsic signals and, similarly, neuronal degeneration has been linked to events occurring early during neuronal development. Thus, two main objectives of this EMBO Workshop are to highlight the most exciting recent findings in these areas, but also to allow senior and emerging scientists working in their specific fields to interact, exchange ideas, and start new collaborations. Moreover, the structure of this workshop, with a significant emphasis on emerging scientists, provides them an important platform for the presentation of new data, gaining exposure, and strengthening the scientific community, which is our third objective. Finally, a full session will be dedicated to technological advances with presentations from key leaders who are driving innovations that impact all fields, with the fourth objective to provide participants with important new knowledge on the most recent experimental tools and techniques available to drive their research forward. Image credits: Dr. Ramon Martinez-Marmol (Hilliard lab) About EMBO Courses and Workshops EMBO Courses and Workshops are selected for their excellent scientific quality and timelines, provision of good networking activities for all participants and speaker gender diversity (at least 40% of speakers must be from the underrepresented gender). Organisers are encouraged to implement measures to make the meeting environmentally more sustainable. Programme Registration Registration Deadline 12 February 2027 Abstract Submission Deadline 12 February 2027 Chosen Participants Will Be Notified By 26 February 2027 Payment Deadline 19 March 2027 STUDENTS/POSTDOCS (Single room) EUR 1205 STUDENTS/POSTDOCS (Shared room) EUR 805 ACADEMIC EUR 1425 INDUSTRY EUR 1850 Online application Apply now! Payment Pay now! Registration includes: 4 nights of accommodation in single or shared double room at the venue hotel in all-inclusive basis, including the overnight stay tax Check in May 2 – Check out May 6 2027 Admission to all lectures Workshop materials Coffee breaks All food & drinks included in the all-inclusive program of the hotel (until 23:00) Conference gala dinner Registration information To Register and/or submit an Abstract , click on the “ ONLINE APPLICATION ” button and complete that form. Payment All participants first register through the “ ONLINE APPLICATION ” button. Then click on the “ PAYMENT ” button. Follow the steps and fill in this form as well. You will receive an email with your Reference ID number, a proform invoice on credit (attachment in pdf) and payment instructions/information. You can pay for your Registration fee, either at the same time as when you fill in the form or you can use the payment information to make the payment later until the deadline, which is 19 March 2027 . Please include in your payment details, the name of the participant and the Reference ID. By bank transfer to the following bank account: Bank Name: EUROBANK Bank Address: 1, 62 Martyron Ave, Heraklion, Crete, Greece Account Holder: CCBS GREECE Account Number: 0026.0134.00.0200765110 Account IBAN: GR9602601340000000200765110 SWIFT CODE: ERBKGRAA VAT: 800532670 (for Recipient Identification if requested by bank system) Currency: EURO Please include in your payment the name of the participant and the reference ID. All bank transfers must be made without any charges to the recipient. By online payment via credit card (Visa / Mastercard only) by using this link . For any question regarding payments, extension of stay before/after the dates of the conference, accompanying persons etc. please contact: Mrs Katerina Koronaiou at embo-neuro2027@ccbsgreece.gr Cancellation policy Until 2 April, 2027: Full refund minus 40€ administrative fee From 3 April until 15 April, 2027: 50% cancellation fee From 16 April 2027 onwards: No refund of registration fees Please note any changes or cancellations MUST BE RECEIVED by email at embo-neuro2027@ccbsgreece.gr or fax at +30 2810 330606. The EMBO Workshop organizers would like to strongly emphasize that, for registration purposes and accommodation offers, only our OFFICIAL partner company CCBS GREECE P.C, the official EMBO website, as well as the links and contacts advised herein, should be used. Selection criteria Participants will be selected based on scientific excellence. Abstract guidelines Only one abstract can be submitted per participant. Half of the presentations in this meeting will be selected form submitted abstracts. Please, include a note if you wish your abstract to be considered for a oral presentation. The abstract (maximum 200 words) should contain a clear description of the results that will be presented, their biological significance and impact, and the methods employed to obtain the results. The title should be no more than 80 characters including spaces. Poster specifications A",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "c8d1489196f2",
       "title": "Society for Classical Studies 159th Annual Meeting",
       "organizer": "Society for Classical Studies",
@@ -18904,6 +21121,59 @@ window.CONF_DATA = {
         "classical literature"
       ],
       "text": "The Society for Classical Studies (SCS) is calling for papers for their 159th Annual Meeting in Denver, CO, January 6-9 2028. The deadline is February 12th, 2027 . For the complete description of submissions, please see the SCS website . Possible questions that papers can investigate include: How did agricultural writing contribute to ancient concepts of identity and forms of self-fashioning? How was agriculture perceived in moments of political or environmental crisis? How is nature represented in agricultural writing and art? How do these depictions differ from representations of nature in non-agricultural texts? How do agricultural writers cultivate a distinctive literary style? How do agricultural prose authors and poets engage with each other across traditions? How did agricultural knowledge and practice shape ancient religion, and vice versa? What can textual and material evidence reveal about the nature of ancient agricultural labor? How can we recover the ideas, perspectives, and knowledge of enslaved and hired laborers? How did Greek and Roman agricultural texts and artifacts shape later writings on agriculture written in and beyond the Mediterranean world? How have ancient ideas about landownership, productivity, and labor continued to shape human perspectives on nature up until the present day? We wish you good luck on your submissions! All questions regarding the Annual Meeting can be directed to Katie Dennis ( kedennis2@wisc.edu ) or Kirsten Traudt ( kirsten.traudt@yale. edu ).",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "96a22c55607f",
+      "title": "Back to the Land? Interdisciplinary Approaches to Cultivation in the Ancient Mediterranean",
+      "organizer": "AIA/SCS",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-02-12",
+      "location": null,
+      "format": null,
+      "official_url": "https://classicalstudies.org/annual-meeting/back-land-interdisciplinary-approaches-cultivation-ancient-mediterranean-organizer",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "event_start_not_in_text"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "brown_archaeology_cfp",
+          "source_name": "Brown University, Joukowsky Institute (archaeology CFPs)",
+          "url": "https://sites.brown.edu/archaeologynews/2026/11/04/2028-aia-scs-annual-meeting-call-for-papers-back-to-the-land-interdisciplinary-approaches-to-cultivation-in-the-ancient-mediterranean/",
+          "published_date": "2026-11-04"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "The organizers invite abstracts for an Organizer-Refereed Panel at the 2028 AIA/SCS Annual Meeting. We hope to include a range of disciplinary perspectives and plan to propose the panel as an AIA/SCS joint session—members of both societies are encouraged to apply. Abstracts are due by 12 February 2027. See link below for instructions and guidelines, and contact Katie Dennis ( kedennis2@wisc.edu ) or Kirsten Traudt ( kirsten.traudt@yale. edu ) with questions. https://classicalstudies.org/annual-meeting/back-land-interdisciplinary-approaches-cultivation-ancient-mediterranean-organizer",
       "event_kind": "Conference"
     },
     {
@@ -19068,6 +21338,101 @@ window.CONF_DATA = {
       ],
       "text": "Из ленты анонсов: Call for Papers for a Conference × Active Territories: Sport and Leisure Conference 2027 Éklore-Ed School Of Management Type Conference cfp Event Attendance On-Site Posted on 17 November 2026 Event Start Date 14 April 2027 End Date 15 April 2027 Deadline for paper submissions 15 February 2027 Registrations OPEN Show Contact Information Name Jean-Philippe Serbera Email YXRzbC1la2xvcmVAc2NpZW5jZXNjb25mLm9yZw== Phone KzMzIDU1OTkyNjQ0OQ== Active Territories: Sport and Leisure Conference (AT:SL) The Active Territories: Sport and Leisure Conference (AT:SL) is a multidisciplinary event organised by éklore-ed School of Management and hosted, for its 2027 edition, by the Institute of Sport Sciences (ISS) in Fes, Morocco. We warmly invite academics, researchers and industry professionals to submit a detailed abstract for presentation at the conference. KEYNOTE SPEAKERS Dennis Coates, Professeur à University of Maryland, Baltimore County, États-Unis. Billy Graeff, Professeur Associé à Institute of Education, Federal University of Rio Grande, Brésil, et School of Sport, Exercise and Health Sciences, Loughborough University, Royaume-Uni. PARTNER JOURNALS Journal of Sports Economics Management & Avenir Call for Papers Track 1. Sport marketing, territorial attractiveness and tourism Contributions may analyse how sporting events, infrastructure and sports brands shape the image of territories, examine the nation branding and place marketing strategies deployed around the 2030 World Cup and the Africa Cup of Nations, and question the forms of public-private governance and multi-country coordination that accompany sports tourism. They may also explore the contribution of digital technologies to destination promotion, from digital communication to immersive experiences and smart tourism. Track 2. Management of sport and sports organisations Papers may study the governance of clubs and leagues, the growing role of managers and staff in financial and human resources decisions, and the professionalisation of the sector. They may also discuss the transfer of coaching, leadership and collective management practices from sport to business, and examine the rise of women’s sport and the related inclusion issues in their managerial, financial and marketing dimensions. Track 3. Sport finance and economics Proposals may compare the business models and profitability of leagues and clubs, question the evolution of broadcasting rights and their distribution, and analyse the arrival of private equity, multi-club ownership and sovereign wealth funds. They may also address new sources of financing such as fan tokens and tokenisation, model the competitive structure of sports industries using econometric tools and game theory, and assess regulatory mechanisms such as salary caps and financial fair play. Track 4. Economic impact of sporting mega-events, territorial transformations and legacy Papers may assess the costs and benefits of major events, measure their direct, indirect and deferred effects on employment and local economic activity, and discuss the nature of the tangible and intangible legacy they leave, including the risk of white elephants. Contributions may also study the effects of major events on urban planning and mobility, as well as the spatial and social distribution of benefits and opportunity costs. Track 5. Ecological transition and resilience of sport and leisure territories Contributions may examine the environmental footprint of practices, facilities and events, whether in terms of water and energy consumption, travel, land take or waste management. They may also address infrastructure sufficiency and the trade-offs between tourism development, resource conservation and the needs of local populations. Finally, papers may examine strategies for reducing carbon footprints, adapting sports practices and resorts to climate change, and promoting eco-responsibility among event organisers. Track 6. Innovation, digital transformation, data and new geographies of sport Contributions may identify the opportunities offered by data and artificial intelligence for performance, injury prevention and the spectator experience, and analyse new formats for broadcasting and consuming sports content, including esports. They may also question the entry of emerging countries and the BRICS, the rise of new leagues and Gulf investment in view of the 2034 World Cup, the economic growth of African football and Morocco’s position as a regional hub, as well as their effects on competitive balance with established actors. Further contributions may examine the role of digital platforms and connected devices in managing flows, facilities and services, their effects on occupations and uses, and the issues of data protection, algorithmic bias and digital inequalities. Track 7. Territorial governance and business models of sport and leisure This track focuses on coordination among local authorities, federations, clubs, businesses and associations. Contributions may address local sport and leisure policies, public-private partnerships, facility management, and the participation of elected officials and civil society in decision-making. Research may also analyse the business models of leisure facilities and companies, the financing of local investment, entrepreneurship and employment. Particular attention will be paid to profitability, to the financial risks associated with decision-making in sports activities and in upstream and downstream activities, and to the distribution of costs and revenues between public and private actors. Track 8. Accessibility, inclusion and well-being of populations Research in this track may analyse inequalities in access to sport and leisure by income, gender, age, disability or place of residence. It may also study local practices, leisure in rural areas and uses of public space. The aim is to examine the contribution of these activities to health, social cohesion and quality of life. Tr",
       "event_kind": "Conference"
+    },
+    {
+      "id": "022692c9e193",
+      "title": "L'infra-ordinaire dans les pratiques langagières, littéraires, artistiques et didactiques",
+      "organizer": "département de Français – FLSHK",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-04-26",
+      "event_end": "2027-04-27",
+      "submission_deadline": "2027-02-15",
+      "location": "Kairouan",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.85,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138200/l-infra-ordinaire-dans-les-pratiques-langagieres-litteraires-artistiques-et-didactiques.html",
+          "published_date": "2026-11-28"
+        }
+      ],
+      "country": "Tunisia",
+      "region": "Middle East & North Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "L’infra-ordinaire dans les pratiques langagières, littéraires, artistiques et didactiques Colloque international du département de Français – FLSHK 26 – 27 avril 2027 – Faculté des Lettres et des Sciences Humaines de Kairouan Contact : colloque.linfraordinaire.flshk@gmail.com L’ordinaire a longtemps été relégué à l’arrière-plan des préoccupations scientifiques et esthétiques, au profit de l’événement, du spectaculaire et de l’exceptionnel. A travers le concept d’ [...] Lire la suite sur Fabula",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "400be148998c",
+      "title": "International Workshop on Empirical and Psycholinguistic Studies on Balkan Languages",
+      "organizer": "unknown",
+      "disciplines": [
+        "Other social sciences",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-05-20",
+      "event_end": "2027-05-22",
+      "submission_deadline": "2027-02-15",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.567,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3941/",
+          "published_date": "2026-11-25"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The International Workshop on Empirical and Psycholinguistic Studies on Balkan Languages aims to bring together researchers working on psycholinguistic and other empirical, experimental, and data-driven approaches to Balkan languages. The workshop will focus on research addressing Balkan languages, their contact within the Balkan language area or their contact with other languages, their acquisition and processing. We particularly welcome submissions that involve empirical data-driven research,",
+      "event_kind": "Workshop"
     },
     {
       "id": "ca363e669fc2",
@@ -19362,6 +21727,59 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "9a0cf07f4a7e",
+      "title": "20th ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+      "organizer": "ACM",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-06-29",
+      "event_end": "2027-07-02",
+      "submission_deadline": "2027-02-15",
+      "location": "Singapore",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "acm_deadlines",
+          "source_name": "ACM (upcoming submission deadlines)",
+          "url": "https://ntu-dtc.github.io/wisec2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Singapore",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "full_paper",
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: WiSec '27 All Day About ACM WiSec 2027 The 20 th ACM Conference on Security and Privacy in Wireless and Mobile Networks (ACM WiSec 2027) will be held in Singapore from 29 June - 2 July, 2027 . The conference will be supported by TBD . ACM is the world’s largest educational and scientific computing society. ACM WiSec is the leading ACM and SIGSAC conference dedicated to all aspects of security and privacy in wireless and mobile networks and their applications, mobile software platforms, the Internet of Things, cyber-physical systems, usable security and privacy, biometrics, and cryptography. ACM WiSec is a very competitive, high-quality conference, and is very well attended by industry, government, and academia to share information, network, explore ideas, and learn about emerging trends and today’s hottest and most provocative cybersecurity topics. This event is a great opportunity for like-minded colleagues, researchers, students, and industry to attend and learn about the current advances in the security and privacy field. Registration Coming soon… Travel Grants for PhD-Holders Coming soon… Call for Papers The call for papers is released , please check the section about the Important update on ACM’s new open access publishing model for 2027 ACM Conferences Past conferences WiSec 2026 / WiseML 2026 WiSec 2025 / WiseML 2025 WiSec 2024 / WiseML 2024 WiSec 2023 / WiseML 2023 WiSec 2022 / WiseML 2022 WiSec 2021 / WiseML 2021 WiSec 2020 / WiseML 2020 WiSec 2019 / WiseML 2019 WiSec 2018 WiSec 2017 WiSec 2016 WiSec 2015 WiSec 2014 WiSec 2013 WiSec 2012 WiSec 2011 WiSec 2010 WiSec 2009 WiSec 2008 Текст сайта конференции (https://wisec26.events.cispa.de/): About ACM WiSec 2026 The 19 th ACM Conference on Security and Privacy in Wireless and Mobile Networks (ACM WiSec 2026) will be held from June 30 to July 3, 2026 in Saarbrücken, Germany . The conference will be supported by CISPA Helmholtz Center for Information Security . ACM is the world’s largest educational and scientific computing society. ACM WiSec is the leading ACM and SIGSAC conference dedicated to all aspects of security and privacy in wireless and mobile networks and their applications, mobile software platforms, the Internet of Things, cyber-physical systems, usable security and privacy, biometrics, and cryptography. ACM WiSec is a very competitive, high-quality conference, and is very well attended by industry, government, and academia to share information, network, explore ideas, and learn about emerging trends and today’s hottest and most provocative cybersecurity topics. This event is a great opportunity for like-minded colleagues, researchers, students, and industry to attend and learn about the current advances in the security and privacy field. Registration Registration for ACM WiSec 2026 is now open . We have started to add travel information in the Attending section now. Travel Grants for PhD-Holders WiSec'26 is supported by DFG, which allows us to offers a limited number of travel grants for attendees who have a PhD already (requirement by DFG). In addition, you need to have registered and co-authored an accepted paper in the conference. These grants are awarded on a competitive basis and are intended to reimburse travel expenses. Only expenses made after acceptance by the travel grant can be reimbursed. Full details on the grant is available here . To apply for a travel grant, please complete and submit this form . Call for Papers The call for papers is released , please check the section about the Important update on ACM’s new open access publishing model for 2026 ACM Conferences Past conferences WiSec 2025 / WiseML 2025 WiSec 2024 / WiseML 2024 WiSec 2023 / WiseML 2023 WiSec 2022 / WiseML 2022 WiSec 2021 / WiseML 2021 WiSec 2020 / WiseML 2020 WiSec 2019 / WiseML 2019 WiSec 2018 WiSec 2017 WiSec 2016 WiSec 2015 WiSec 2014 WiSec 2013 WiSec 2012 WiSec 2011 WiSec 2010 WiSec 2009 WiSec 2008 Important Dates First Cycle deadlines Submission: November 18, 2025 (AOE) Notification: January 13, 2026 Camera-ready: February 3, 2026 Artifacts: Submission: February 9, 2026 (AoE) Notification: March 2, 2026 Second Cycle deadlines Submission: March 3, 2026 (AOE) Notification: April 14, 2026 Camera-ready: May 5, 2026 Artifacts: Submission: April 21, 2026 (AoE) Notification: May 5, 2026 Call for Workshops Proposals Submission: February 9, 2026 Notification: February 13, 2026 Workshop Paper Submission Submission: March 15, 2026 Notification: April 9, 2026 WiseML Paper Submission Submission: April 5, 2026 Notification: April 21, 2026 Posters/Demo deadlines Submission: April 7, 2026 (AOE) Notification: April 21, 2026 Camera-ready: May 5, 2026 Author registration May 5, 2026 (Firm) Conference dates June 30 to July 3, 2026 Venue Conference Sponsors Travel Grants Sponsor Corporate Sponsors Past Conferences WiSec 2025 / WiseML 2025 WiSec 2024 / WiseML 2024 WiSec 2023 / WiseML 2023 WiSec 2022 / WiseML 2022 WiSec 2021 / WiseML 2021 WiSec 2020 / WiseML 2020 WiSec 2019 / WiseML 2019 WiSec 2018 WiSec 2017 WiSec 2016 WiSec 2015 WiSec 2014 WiSec 2013 WiSec 2012 WiSec 2011 WiSec 2010 WiSec 2009 WiSec 2008 [Страница сайта «Registration»: http://wisec26.events.cispa.de/attending-registration/] ACM WiSec 2026 Registration Registration for ACM WiSec 2026 is planned to open in April. All authors and attendees should use the following link to register for the main conference and the WiseML workshops. At lest one author of each accepted paper must register by May 5, 2026 (see Author registration ). Register Now Registration Fees Access Type Membership Status Early Bird Fee Late Fee (after May 7, 2026) Full Conference Access Non-Member €775 €825 ACM Member €700 €750 Student Non-Member €600 €650 Student ACM Member €575 €625 Workshop Only Non-Member €325 €350 ACM Member €300 €325 Additional Banquet Ticket €75 €75 All fees/payments are non-refundable. Registration Deadlines Author Registration Deadline : May 5, 2026 (Firm) Early Registration Dead",
+      "event_kind": "Conference"
+    },
+    {
       "id": "839bdf074987",
       "title": "IUPAC World Chemistry Congress 2027",
       "organizer": "International Union of Pure and Applied Chemistry",
@@ -19512,6 +21930,104 @@ window.CONF_DATA = {
         "embodiment"
       ],
       "text": "updated: Thursday, November 19, 2026 - 8:15pm Caroline Hildebrandt / Université Grenoble Alpes international conferences religion romantic science and culture victorian deadline for submissions: February 15, 2027 International conference Organization: Caroline Hildebrandt and Nicholas Manning Institut des langues et cultures d'Europe, Amérique, Afrique, Asie et Australie (ILCEA4); Grenoble Alpes Medical Humanities (GAMES); Institut Universitaire de France (IUF) Maison de la Création et de l’Innovation (MACI), Université Grenoble Alpes October 7 –8, 2027 Since the 1990s, and increasingly over the past decade, the history of medicine and the medical humanities at large have undergone a profound methodological renewal that has shifted the focus from accounts of medicalization and the triumph of biomedicine to the study of the “entanglements” between scientific knowledge, cultural and literary practices, and belief systems. Recent research has also helped challenge the grand narratives of secularization by showing the ongoing negotiations between scientific expertise and religious authorities, and the extent to which experimental physiology, psychiatry, and public health often developed within religious frameworks, in an Atlantic space characterized by intense exchanges of people, texts, therapeutic practices, and conceptions of health. Similarly, secular and post-secular studies have shown how, in the United States and the wider Atlantic world throughout the long nineteenth century, theology and physiology developed in constant dialogue, shaping competing understandings of the body, the soul, and the concept of “human nature.” Religious doctrines informed debates over heredity, race, health, sexuality, and moral reform, while advances in physiological and biological knowledge challenged established theological frameworks. Technological developments opened up new ways of being religious by displacing previously “religious” experiences onto the secular sphere. These exchanges crossed confessional, national, disciplinary, and ideological boundaries, linking scientific inquiry with missionary networks, abolitionism, colonialism, emerging medical institutions, and alternative medical practices. Work on biopolitics in the period, particularly in critical race, feminist, queer, affect, and disability studies, has drawn attention to embodiment and to the coexistence of several models of the body and of healing. Many of these studies share the idea that literary form and the imagination served as heuristic and aesthetic tools with which writers could confront, or move beyond, Cartesian accounts of the relation between body and mind, and could register the interplay of secular, medical, and religious discourses. The Université Grenoble Alpes and the ILCEA4 research unit invite proposals for papers and panels on the relationship between theology, physiology, and health imaginaries in the long nineteenth century (ca. 1776-1914), although contributions may also look back to earlier episodes such as the Boston smallpox inoculation controversy of 1721. The conference is open to literary scholars, historians, art historians, scholars of aesthetics and of the history of ideas, and researchers in the medical humanities. Proposals from PhD candidates and postgraduate students are welcome. The event is held under the auspices of the Institut Universitaire de France and the Grenoble Alpes Medical Humanities initiative (GAMES), and a selection of papers will be submitted for publication, as a collective volume or a special issue of a journal, to a publisher in the United Kingdom or the United States. Possible topics for papers include: The place of and relationship between literary epistemologies and philosophy when thinking about health in the long nineteenth century; the role of specific literary genres in addressing these questions (e.g. the sentimental novel) Secularization; secular, and post-secular approaches to the relationship between medicine (as both a set of practices and discourses) and religious discourses; the links between “science” and “religion” The interplay between alternative medicines (such as homeopathy, hydropathy, magnetism, and mesmerism), religious movements (Spiritism, Swedenborgianism, or Christian Science), and (institutionalized) religions; the dynamics of transatlantic exchanges in the context of alternative medical practices and of religious movements The political import of health imaginaries and their interconnected scales, ranging from the singular to the collective, and from the intimate to the social; the biopolitics of a health imaginary; the role of public health crises in the shaping of a public discourse around health, and their representation in literary and cultural texts Moral treatment, religious models of madness, and the theological roots of early psychiatry The racialization of medical knowledge in proslavery and abolitionist writing, and the theological arguments on which both sides drew The moral and physiological education of children and adolescents in religious and secular writing on health Missionary medicine and colonial health archives, where evangelization and medical intervention went hand in hand Diet, temperance, and other regimens of self-government that were at once pious and physiological Death, dying, and mourning in theological and physiological thought, including conceptions of the soul and the afterlife This list is merely indicative, and proposals will be considered across a wide range of subjects related to the ties between theology and physiology, in the broad senses of both of these categories. Proposals of 300 words maximum for individual papers should be sent for consideration before 15 February 2027 to the following addresses: caroline.hildebrandt@univ-grenoble-alpes.fr and nicholas.manning@univ-grenoble-alpes.fr . Notification of acceptance will be sent by 10 March 2027. Confirmed speakers and panelists include: Sari Altschuler , Northeas",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "81b3c6fa942e",
+      "title": "Wandering Theologies",
+      "organizer": "unknown",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-02-15",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.667,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447657",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "This conference brings the intellectual and cultural history of theology into dialogue with religious history and the history of knowledge by exploring the mobility of theological knowledge and its vertical and horizontal circulation. It seeks to understand how theological doctrines, innovations, experiments and controversies moved between scholarly circles, institutional settings, and political, linguistic and cultural contexts, and how they spread into forms of religious life in these settings, including in missionary contexts. Proposals exploring interconfessional and interreligious exchanges within the Catholic world are also welcome.",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "8f66025678da",
+      "title": "20th Pan-European Conference on International Relations",
+      "organizer": "EISA",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-09-14",
+      "event_end": "2027-09-17",
+      "submission_deadline": "2027-02-16",
+      "location": "Ljubljana",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eisa_events",
+          "source_name": "EISA (upcoming events)",
+          "url": "https://eisa-net.org/pec-2027",
+          "published_date": null
+        }
+      ],
+      "country": "Slovenia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: Conference / 14-17 September 2027 HOME IMPORTANT DATES PROGRAMME AT A GLANCE SECTION CHAIRS Regular Sections FAQ Standing Sections FAQ ABSTRACTS Abstract Submission Guidelines VENUE ACCOMMODATION MOBILITY FUND CHILDCARE CONTACT 20th Pan-European Conference on International Relations University of Ljubljana, Slovenia We are pleased to invite you to the 20th EISA Pan-European Conference on International Relations (PEC), to be held at the University of Ljubljana, Slovenia, on 14-17 September 2027. This twentieth edition is a round anniversary for our association . Over the years, the conference has grown into the leading annual gathering for International Relations in Europe , while preserving its decentral and member-led character. We are proud of what our community has built together. Welcome We are pleased to invite you to the 20th EISA Pan-European Conference on International Relations (PEC), to be held at the University of Ljubljana, Slovenia, on 14-17 September 2027. This twentieth edition is a round anniversary for our association. Over the years, the conference has grown into the leading annual gathering for International Relations in Europe, while preserving its decentral and member-led character. We are proud of what our community has built together. The theme for PEC 2027, developed by Programme Chairs Eric Sangar and Katarina Kušić, asks participants to step back from discourses of urgency and examine time itself. How do we grasp time in the study and practice of international politics? To whom does it matter, and whose past, present or future gets fixed by the categories we use? And what is our scholarship for, if the conditions under which we produce it leave so little time to understand the world? A twentieth edition is a good moment for such questions, since an anniversary is itself a pause to take stock of where a community has been and where it is going. Ljubljana is a fitting place to ask these questions. In little more than a century, the city has been part of the Habsburg Empire, royal and socialist Yugoslavia, and, since 1991, independent Slovenia, since 2004 as member of the European Union. Each of these transitions brings its own account of past and future. Each of these transitions brings its own account of past and future. Much of today’s city is the work of the architect Jože Plečnik, whose interwar designs wove Roman remains, older streets and new public spaces into a single city, a reminder that past and future are always built on top of one another. The University of Ljubljana has also long connected scholarship from Central and Eastern Europe with the wider European IR community, not least through its Centre of International Relations, where the Journal of International Relations and Development has its home. As always, the conference will be organised in thematic sections, both standing and regular, and will welcome colleagues from the many traditions that make up international studies, from Europe and beyond. For the first time in PEC’s history, the Programme Chairs will curate their own thematic sections. Expect a diverse group of panels around questions of time and temporality, from memory and historicity to forecasting and futures. Plenary sessions will take up the theme with leading voices from the association, while the Early Career Development Group, social events and professional development activities will offer room to meet, learn and build networks. Although we won’t be able to fund all applicants, EISA’s Mobility Fund will again support colleagues in financial need, so that attending does not depend on the size of one’s travel budget. Over twenty editions, the Pan-European Conference has been a place where ideas are formulated, debated, criticised and sharpened in mutual respect. We hope you will join us in Ljubljana to celebrate that tradition, and to take the time to carry it forward on the banks of the Ljubljanica. Daniela Lai EISA President (2025-2027) Royal Holloway, University of London Katarina Kušić Programme Chair University of Rijeka Rens van Munster EISA Governing Board Liaison Danish Institute for International Studies Ana Bojinović Fenko Local Organiser University of Ljubljana Sibel Karadağ EISA Governing Board Liaison Kadir Has University Jure Požgan Local Organiser University of Ljubljana Eric Sangar Programme Chair Sciences Po Lille / CERAPS, University of Lille Conference Theme Time is of the Essence? The Temporal Fabric of the Practice and Study of International Relations Much of international politics, but also academic life itself, seems to unfold in a state of urgency. News are showing in real-time how human-made global heating and mass extinction are rapidly changing the planet, strategic analysts are warning about new and old rivalries, tech evangelists preach the catastrophic or redemptive impact of AI on social orders, even philosophers are thinking about acceleration as the basis of modern capitalism. They all seem to be screaming: Time is of the essence! For the 2027 PEC, we propose to take a step back and look at the (perceived) essence of time: not to perpetuate the narratives of crisis, but to examine how, to whom, and for what time is indeed essential in both the study and practice of international politics. Despite narratives of immediate crisis and breakdown, we therefore invite participants to take time to think about the multiple notions of time as the essence: in the ways we study international relations, but also in our own practices. …but how… IR scholars have considered the phenomenon of time with an impressive variety of concepts and methods. Both rationalist and reflectivist theoretical traditions consider the factor of time in one way or the other to understand the objects they study. Notions such as path-dependency, institutional culture, or critical archeology all imply that the passage of time has an objectifiable impact on the way actors interpret and act upon themselves and the ext",
       "event_kind": "Conference"
     },
     {
@@ -19763,6 +22279,55 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "a88ade388463",
+      "title": "19th Conference on Austronesian and Papuan Languages and Linguistics",
+      "organizer": "University of Graz",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-08-31",
+      "event_end": "2027-09-02",
+      "submission_deadline": "2027-02-26",
+      "location": "Graz",
+      "format": "In person",
+      "official_url": "https://apll19.sciencesconf.org/submission/submit",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3971/",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": "Austria",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "The 19th Conference on Austronesian and Papuan Languages and Linguistics will be hosted by the University of Graz and it will take place in Graz, Austria, 31. August - 2. September 2027. Local organizers: Lidia Federica Mazzitelli and Veronika Mattes Abstract submission for the 19th APLL is now open. Any aspect of the linguistics of Austronesian and Papuan languages is relevant to this conference. We especially welcome studies involving small, endangered, and understudied languages. We a Текст сайта конференции (https://apll19.sciencesconf.org/submission/submit): You must be authenticated to access this page",
+      "event_kind": "Conference"
+    },
+    {
       "id": "7bd38120ef92",
       "title": "Future of Journalism Conference 2027",
       "organizer": "Cardiff University",
@@ -19846,6 +22411,58 @@ window.CONF_DATA = {
       ],
       "text": "Из ленты анонсов: 9-10 September 2027. Cardiff U, Wales, UNITED KINGDOM Future of Journalism Conference 2027 - CFP Cardiff University invites abstracts of papers on all aspects of journalism for consideration for presentation at the 11th biennial Future of Journalism conference. Hosted by the School of Journalism, Media and Culture, the event will take place at Cardiff University on 9 and 10 September 2027. The organisers especially encourage contributions addressing the theme of “Visions of Journalism: Sustainability, Independence, and Renewal”. This includes, but is not limited to, papers addressing themes such as: · Public service media under financial and political pressure · Business models for journalism after the collapse of advertising and the decline of search and social referral traffic · New entrants and organisational forms: cooperatives, non-profits, and member-owned newsrooms · The independence of creator-journalists, newsletters, and one-person newsrooms · The sustainability of local, regional, and community news · Journalism’s dependence on platforms and AI companies · Generative AI in the newsroom · The environmental footprint of news production, including the energy costs of AI · Creativity, imagination, and play in reinventing journalism · Precarity, freelancing, and the sustainability of journalism as a career · Burnout, trauma, empathy, care, and wellbeing in journalistic work · The poetic, the human and the imperfect in journalism theory and practice · Journalism’s role in sustaining democracy · Exile journalism and independent reporting under authoritarian rule · Diversity, inclusion, and decolonisation as conditions of renewal · Visions from the Global South and challenges to Western models of journalism · Rethinking objectivity, impartiality, and transparency · Rethinking journalism education · Methods and theories for studying a field in transition · Journalism across disciplines: transdisciplinary perspectives and collaborations The deadline for abstracts (300 words maximum) is Friday, 26 February 2027. Abstracts should be submitted online via the link: https://lnkd.in/eXQXHpsj Registration for the two-day conference will be £395, including the conference dinner. There will also be a limited number of tickets for PhD students priced at £199. Queries can be emailed to foj2027@cardiff.ac.uk",
       "event_kind": "Conference"
+    },
+    {
+      "id": "304987c14b24",
+      "title": "21st Annual Cornell Undergraduate Linguistics Colloquium",
+      "organizer": "Undergraduates in Linguistics (Underlings) at Cornell University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-05-01",
+      "event_end": "2027-05-02",
+      "submission_deadline": "2027-02-28",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3943/",
+          "published_date": "2026-11-25"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "undergraduate",
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Cornell Undergraduate Linguistics Colloquium (CULC) is a conference run by undergraduate students highlighting undergraduate research in linguistics. The Undergraduates in Linguistics (Underlings) at Cornell University are now accepting abstracts for the 21st Annual Cornell Undergraduate Linguistics Colloquium. We are looking for undergraduate presenters from any university to submit their abstracts for a 20-minute oral presentation or poster presentation. Abstract Submission Guidelines: The",
+      "event_kind": "Symposium"
     },
     {
       "id": "252b2e6cb304",
@@ -20856,6 +23473,59 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "6724d4aef487",
+      "title": "40 Years of Research in Linguistics and Language Education: Describing, Sharing, Transforming / 40 ans de recherche en linguistique et didactique des langues : décrire, partager, transformer",
+      "organizer": "Lidilem",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-12-08",
+      "event_end": "2027-12-10",
+      "submission_deadline": "2027-03-01",
+      "location": null,
+      "format": "In person",
+      "official_url": "https://lidilem40.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
+      "site_is_form": false,
+      "confidence": 0.833,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/3930/",
+          "published_date": "2026-11-24"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Languages used at the conference: French or English. Subject languages: any. Reflecting the research areas developed within the research unit, we invite proposals addressing four major themes. Theme 1 – Linguistic Description, Corpora and NLP Proposals submitted under this theme should adopt an empirical and/or theoretical perspective based on the exploitation and modelling of linguistic data derived from annotated and instrumented corpora. Topics may include, for example, the compil Текст сайта конференции (https://lidilem40.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en): Home To mark its 35th anniversary, Lidilem chose to celebrate its history internally, during a general assembly, by bringing together those who have been part of this scientific and human journey ( a look back at Lidilem’s 35 years and its history ). Five years have passed, and for its 40th anniversary, the laboratory wishes to open this celebration to as many people as possible . The Lidilem 40 conference will highlight the laboratory’s contributions to its core research fields, while bringing together those in France and abroad who are working on related issues, have collaborated with the laboratory, or wish to engage with its members. Since its founding in 1987, Lidilem has undergone profound changes: new generations have joined its ranks, new research topics and practices have emerged, and its international networks have grown stronger. The conference will thus provide an opportunity to bring together diverse professional paths, bridge the gap between generations, revisit past research while exploring current and future directions, and build interdisciplinary bridges. The event is also intended to be festive : we will celebrate Lidilem, as well as research, curiosity, the power of exploration, and the ability to renew our understanding of the world.",
+      "event_kind": "Conference"
+    },
+    {
       "id": "b8d7f2976224",
       "title": "Synergien der Editorik",
       "organizer": "Arbeitsgemeinschaft für germanistische Editionen",
@@ -21116,6 +23786,53 @@ window.CONF_DATA = {
       ],
       "text": "XXI Meeting of the Spanish Society for Neuroscience (SENC) Zaragoza, Spain Organiser: Other Website Attendance type(s): In Person Event Dates: 01—3 Sep 2027 01/09/2027 02/09/2027 03/09/2027 Registration Deadline: 3 Jun 2027 XXI SENC Biennial Meeting · Zaragoza, 1–3 September 2027 Every two years, the SENC meeting brings our community together to share discoveries, exchange ideas, build new collaborations and support the next generation of neuroscientists. We’re working to make SENC 2027 an outstanding scientific and personal experience, reflecting the diversity and international reach of neuroscience in Spain. The call for symposia and other contributions opens soon, with details on abstracts, grants, registration and accommodation to follow. The programme will be shaped by your ideas, so start preparing your proposals! We look forward to welcoming you to Zaragoza, a vibrant city with a strong scientific tradition, where Santiago Ramón y Cajal studied medicine and took his first steps toward the founding of modern neuroscience. Main topics Developmental Neurobiology Neuronal Excitability, Synapses and Glia: Cellular Mechanisms Sensory and Motor Systems Cognitive and Behavioral Neuroscience Theoretical and Computational Neuroscience Disorders, Nervous System Repair and Healthy Aging Homeostatic and Neuroendocrine Systems Circuit Dynamics and Oscillations New Methods and Technologies History, Education and Ethics General Neuroscience Topics Contact Details Name: Auditorio de Zaragoza Princesa Leonor Address: C. de Eduardo Ibarra, 3, 50009 Zaragoza Phone: 0034976721300 Email: registration@congresosenc.es URL: http://www.senc.es Location Auditorio de Zaragoza - Princesa Leonor, Calle de Eduardo Ibarra, Zaragoza, Spain FENS News Alert Subscribe to our monthly News Alert, with information about our latest calls and activities. Leave this field empty if you're human: Текст сайта конференции (https://congresosenc.es/): Welcome to the 21st Meeting of the Spanish Society for Neuroscience 1-3 september 2027 Zaragoza MORE INFORMATION Venue Auditorio de Zaragoza Princesa Leonor KNOW MORE Call for Abstracts Submission Deadline: March 5, 2027 KNOW MORE The Spanish Society for Neuroscience warmly welcomes you to Zaragoza. for our 21st Biennial Meeting, to be held on 1-3 September 2027. Zaragoza is a historic Spanish city blending Roman, Islamic, and Christian heritages. Located by the Ebro river, its highlights include the stunning Basílica del Pilar, the medieval Aljafería Palace, and the Goya Museum. Visitors love its vibrant culinary scene, famous for tapas in El Tubo district. Our Meeting will be held between 1-3 September at the Auditorio de Zaragoza Princesa Leonor equipped with versatile and multipurpose spaces and the best technologies needed to organize it. During the three days of our meeting, there will be numerous sessions in different formats (round tables, workshops or symposia) in which the congress participants will be provided with the necessary tools to face the present and anticipate the future of neuroscience research. But we also want it to be a Congress tailored to your scientific and professional concerns. For this reason, we have listened to and collected your proposals to include them in the programme so that it meets all your needs. Waiting for you. LEARN MORE DEADLINES TO REMEMBER Symposia proposal submission from September 23, 2026 to January 15, 2027 Satellite event proposal submission from September 23, 2026 to January 15, 2027 Abstracts submission from November 1, 2026 to March 5, 2027 Call SENC 2027 fellowships from November 17, 2026 to March 5, 2027 Early registration deadline until June 3, 2027 PROGRAMME Check the programme KNOW MORE REGISTRATION Early registration deadline June 3 2027 REGISTER NOW CALL FOR ABSTRACTS Deadline: March 5 2027 SUBMIT ABSTRACT Why attend? Scientific Programme Inspiring scientific programme with numerous sessions and lectures examining and discussing all crucial topics in neuroscience and conveying our present scientific and technological revolution. Multidisciplinary and diversity The programme is aimed at a divers community of speakers and participants, offering opportunities to explore and share best practices in different settings and formats. Meet your colleagues We will bring together more than 1000 scientists, researchers, practitioners, device developers and healthcare providers to share an unforgettable experience. Quick menu Scientific Programme Call for abstracts Registration Contact AM Conferences & Meetings +34 91 833 74 33 secretariat@congresosenc.es © 21st Meeting of the Spanish Society of Neuroscience. 2027 All rights reserved",
       "event_kind": null
+    },
+    {
+      "id": "1f69082f6537",
+      "title": "MINE STORY — Mining and Industrial Heritage",
+      "organizer": "Juraj Dobrila University of Pula",
+      "disciplines": [
+        "Economics and business",
+        "History and archaeology"
+      ],
+      "event_start": "2027-09-23",
+      "event_end": "2027-09-25",
+      "submission_deadline": "2027-03-10",
+      "location": "Pula",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/15/call-for-papers-mine-story-mining-and-industrial-heritage-pula-2027/",
+          "published_date": "2026-11-15"
+        }
+      ],
+      "country": "Croatia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The Juraj Dobrila University of Pula, Croatia, invites contributions to MINE STORY: International Conference on Sustainable Valorisation and Interpretation of Mining and Industrial Heritage, scheduled for 23–25 September 2027. Organised within the Interreg Slovenia–Croatia MINE STORY project, the conference examines the historical, cultural, environmental and economic significance of mining and industrial landscapes. Its themes include … Continue reading \"Call for Papers: MINE STORY — Mining and Industrial Heritage, Pula 2027\"",
+      "event_kind": "Conference"
     },
     {
       "id": "3fb7961560e0",
@@ -22410,6 +25127,51 @@ window.CONF_DATA = {
       "event_kind": null
     },
     {
+      "id": "3c76253fa432",
+      "title": "Singing History: Interdisciplinary Approaches to Ballads and the Past",
+      "organizer": "Centre for Early Modern Studies, College of Arts and Social Sciences, The Australian National University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-11-11",
+      "event_end": "2027-11-12",
+      "submission_deadline": "2027-03-30",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "anu_cems",
+          "source_name": "ANU Centre for Early Modern Studies (news)",
+          "url": "https://cems.anu.edu.au/2026/08/call-for-papers-singing-history-interdisciplinary-approaches-to-ballads-and-the-past/",
+          "published_date": "2026-08-18"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Select Page Call for papers – Singing History: Interdisciplinary Approaches to Ballads and the Past, 11-12 November 2027 Call for papers – Singing History: Interdisciplinary Approaches to Ballads and the Past, 11-12 November 2027 by Centre for Early Modern Studies The Centre for Early Modern Studies, College of Arts and Social Sciences, The Australian National University. Contact For enquiries, please contact admin.cems@anu.edu.au Image credits Full list of image source credits All rights reserved by the Centre for Early Modern Studies, ANU | Designed by Tabs",
+      "event_kind": null
+    },
+    {
       "id": "183e2e9b4471",
       "title": "Physiology in Focus 2027",
       "organizer": "Scandinavian Physiological Society and The Physiological Society, UK",
@@ -23027,6 +25789,102 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "561585b77a62",
+      "title": "Douglas Stuart: Gender, Class and Culture in Contemporary Scotland",
+      "organizer": "Université Sorbonne Nouvelle",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-10-06",
+      "event_end": "2027-10-08",
+      "submission_deadline": "2027-04-01",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138258/douglas-stuart-gender-class-and-culture-in-contemporary-scotland.html",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Call for Papers – Douglas Stuart: Gender, Class and Culture in Contemporary Scotland Université Sorbonne Nouvelle, 6-8 October 2027 Since the critical and popular success of his debut novel, Shuggie Bain (2020), Douglas Stuart has become a well-known figure in contemporary fiction and a representative of modern Scottish literature. From up to forty rejections by publishers fearing that the harsh [...] Lire la suite sur Fabula",
+      "event_kind": null
+    },
+    {
+      "id": "ab189263ebd0",
+      "title": "Intelligence artificielle : style(s), langue(s) et langage(s)",
+      "organizer": "Claire Badiou-Monferran (Université Sorbonne Nouvelle, CLESTHIA) et Alexandre Gefen (CNRS, UMR THALIM, Sorbonne Nouvelle / ENS)",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-11-15",
+      "event_end": "2027-11-17",
+      "submission_deadline": "2027-04-01",
+      "location": "Paris",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138089/intelligence-artificielle-style-s-langue-s-et-langage-s-paris-sorbonne-nouvelle.html",
+          "published_date": "2026-11-27"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Intelligence artificielle : style(s), langue(s) et langage(s) Appel à communications pour un colloque international organisé par Claire Badiou-Monferran (Université Sorbonne Nouvelle, CLESTHIA) et Alexandre Gefen (CNRS, UMR THALIM, Sorbonne Nouvelle / ENS), à l’Université Sorbonne Nouvelle (Paris), du 15 au 17 novembre 2027. Les propositions de communication (300 à 500 mots, accompagnées d’une notice biobibliographique de quelques lignes et de l’indication de [...] Lire la suite sur Fabula",
+      "event_kind": "Conference"
+    },
+    {
       "id": "4e7864cc2ded",
       "title": "AI x BIO",
       "organizer": "Wellcome Genome Campus",
@@ -23101,6 +25959,102 @@ window.CONF_DATA = {
         "political science"
       ],
       "text": "Из ленты анонсов: AI x BIO 7–9 June 2027 Deadlines: Bursary: 15 March 2027, Abstract: 12 April 2027, In-person registration: 10 May 2027, Virtual registration: 31 May 2027 Home / Our events / Conferences / AI x BIO AI x BIO 7–9 June 2027 Wellcome Genome Campus, UK and Virtual Enter the era of AI in Biology Summary Summary AI and Machine Learning is opening up new possibilities across the life sciences, changing how we investigate biology and approach challenges in medicine. Join us for the third annual AIxBIO conference to explore the latest advances, share your work and connect with researchers shaping this rapidly developing field. AIxBIO 2027 brings together researchers from artificial intelligence, computer science, biology and biomedical sciences to exchange ideas and explore what comes next. The meeting bridges data generation and AI as well as industry and academia. From gene regulation and protein structure to cells, tissues and organs, the conference aims to examine how AI and machine learning are helping us ask new questions and tackle longstanding scientific challenges. The scientific programme will span several interconnected themes including genomics and gene regulation, large-scale biological data generation, therapeutic development and drug discovery, understanding biological processes over time, applications in medicine, the opportunities offered by scaling data and AI capabilities, and the use of imaging to gain new insights into biology. Together, the themes will showcase how AI is transforming biological research, creating new opportunities for discovery and advancing our understanding of health and disease. Bring your research into the conversation. We welcome abstracts across these themes and the wider field of AI in biology. Selected submissions will feature in the main programme alongside invited talks from leading researchers, with further opportunities to present through lightning talks and posters. Whether you are developing AI methods, applying them to biological and biomedical questions or generating data, AIxBIO 2027 offers a chance to share approaches, discuss challenges and build connections across academia and industry. Join us for three days of discovery, discussion and new collaborations. Related Event: AI for Bioscience Hackathon | 9–11 June 2027 | Wellcome Genome Campus Following the AI x BIO conference, join us for a 2.5-day collaborative hackathon bringing together researchers, AI specialists, data scientists and software developers to tackle real-world challenges in bioscience. Work in interdisciplinary teams, supported by scientific and technical mentors, to explore innovative AI approaches and develop practical solutions across areas such as genomics, drug discovery, protein dynamics and biomedical imaging. Preference will be given to conference participants. Interested in taking part? Express your interest to receive further information when applications open. Organisers and speakers Organisers and speakers Scientific programme committee Ben Lehner Wellcome Sanger Institute, UK Mo Lotfollahi Wellcome Sanger Institute, UK Debbie Marks Harvard Medical School, USA Noelia Ferruz Centre for Genomic Regulation, Spain Jussi Taipale Wellcome Sanger Institute, UK | Karolinska Institute, Sweden Jun Cheng Google DeepMind, UK Confirmed speakers to date Benedetta Bolognesi Institute for Bioengineering of Catalunya - IBEC Bryan Dickinson University Of Chicago Emma Farley Uc San Deigo Joe Greener MRC Laboratory of Molecular Biology Ian Quigley Leash Biosciences Julio Saez-Rodriguez EMBL-EBI Hannah Wayment Steele University of Wisconsin Madison Mihaela van der Schaar Cambridge, Crick Anne Carpenter Purdue University Christine Orengo UCL Janani Durairaj Biozentrum University Basel Julia Zeitlinger Stowers Registration and accommodation Registration and accommodation Registration deadline: 10 May 2027 (in person) | 31 May (virtual) In-person registration fees: Early-bird (until 15 March) Standard (16 March to 12 April) Late (13 April- 10 May) Student £269 £359 £429 Academics/healthcare professionals (non-profit) £369 £459 £529 Commercial/for-profit organisation £609 £609 £609 Onsite accommodation* £242 £242 £242 The in-person registration fee includes: Full access to scientific programme: oral and poster presentations, and networking on campus Access to the online conference portal to network with online participants Meals (lunch and dinner) and refreshments during the conference. Breakfast will be provided for delegates who have booked onsite accommodation. Recordings of the live-stream sessions, which will be available ‘on-demand’ for four weeks after the event ends Virtual Registration Fee Delegates from LMICs* Free Student/trainee £55 Academic/non-profit organisation £105 Healthcare professional £105 Commercial/for-profit organisation £165 Virtual registration fee includes: Access to the virtual event portal (Log in details will be emailed a few days before the event starts) Live-stream sessions, including posters and online networking channels Recordings of the live-stream sessions, available ‘on-demand’ for four weeks after the event ends. * To promote more inclusive scientific discussions with international colleagues at our conferences, virtual delegates based in Lower and Middle-Income Countries can register for free (see list of countries here ). If you are an editor or journalist, please contact the conference organiser for more information about the discounted fee or media pass. Accommodation Booked accommodation is for the nights of 8 and 9 June 2027. Please note: there is limited onsite accommodation and this will be allocated on a first-come, first-served basis; therefore, early registration is recommended. If you wish to book campus accommodation either side of the conference dates, please contact the Hinxton Hall Conference Centre directly. Accommodation services phishing scam – please be vigilant. More information . Travel visas Please check the ",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "21f543e9be81",
+      "title": "7th International Baltic Symposium on Science and Technology Education (BalticSTE2027)",
+      "organizer": "Scientific Methodical Centre \"Scientia Educologica\", Lithuania",
+      "disciplines": [
+        "Educational sciences"
+      ],
+      "event_start": "2027-06-14",
+      "event_end": "2027-06-17",
+      "submission_deadline": "2027-04-15",
+      "location": "Šiauliai",
+      "format": "In person",
+      "official_url": "http://balticste.com",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171171/7th-international-baltic-symposium-science-and-technology-education",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "Lithuania",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Письмо рассылки. От: H-Net Notifications <drupaladmin@mail.h-net.org>. Тема: Notifications from the H-Net Commons. Дата письма: 2026-12-02. 7th International Baltic Symposium on Science and Technology Education (BalticSTE2027) [Announcement] Vincentas Lamanauskas Location Šiauliai Lithuania On behalf of the organising committee, we are delighted to welcome you to Šiauliai, Lithuania, for the VIIth International Baltic Symposium on Science and Technology Education, BalticSTE 2027. The Symposium will be held in Šiauliai (Lithuania) in June 2027 during days 14-17 . We cordially invite you to attend and contribute to one of the major events of 2027 in science and technology education. We are confident that you will appreciate the scientific program and the city of Šiauliai. We look forward to seeing you in 2027 in Lithuania. Contact Information Symposium Website: http://balticste.com E-mail: balticste@gmail.com , scientia@scientiasocialis.lt Symposium Organizer Scientific Methodical Centre „Scientia Educologica“, Lithuania http://gu.puslapiai.lt https://www.facebook.com/ScientiaEducologica Contact Email balticste@gmail.com URL http://balticste.com … 7th International Baltic Symposium on Science and Technology Education (BalticSTE2027) Symposium Date June 14, 2027 - June 17, 2027 Location Lithuania Subject Fields Social Sciences On behalf of the organising committee, we are delighted to welcome you to Šiauliai, Lithuania, for the VIIth International Baltic Symposium on Science and Technology Education, BalticSTE 2027. The Symposium will be held in Šiauliai (Lithuania) in June 2027 during days 14-17 . We cordially invite you to attend and contribute to one of the major events of 2027 in science and technology education. We are confident that you will appreciate the scientific program and the city of Šiauliai. We look forward to seeing you in 2027 in Lithuania. Contact Information Symposium Website: http://balticste.com E-mail: balticste@gmail.com , scientia@scientiasocialis.lt Symposium Organizer Scientific Methodical Centre „Scientia Educologica“, Lithuania http://gu.puslapiai.lt https://www.facebook.com/ScientiaEducologica Contact Email balticste@gmail.com URL http://balticste.com Attachments BalticSTE2027 Announcement Текст сайта конференции (http://balticste.com/): 7 th INTERNATIONAL BALTIC SYMPOSIUM ON SCIENCE AND TECHNOLOGY EDUCATION „SCIENCE AND TECHNOLOGY EDUCATION: BUILDING SUSTAINABLE FUTURES“ Dear Colleagues, On behalf of the organizing committee, we are delighted to welcome you to Šiauliai, Lithuania, for the VIIth International Baltic Symposium on Science and Technology Education, BalticSTE 2027. The Symposium will be held in Šiauliai (Lithuania) in June 2027 during days 14-17 . We cordially encourage you to attend and contribute to one of the major events of 2027 in the field of science and technology education. We are confident that you will appreciate the scientific program and the city of Šiauliai. We look forward to seeing you in 2027 in Lithuania. Kind regards, Symposium committee First Announcement & Call for Papers ↗ Symposium Brochure ↗ Activity timeline ( no later than ) 30/SEP 2026 First announcement (call for papers) 30/MAR 2027 Second announcement 30/MAR 2027 Confirmation of reviewers 15/APR 2027 Submission of papers for review 30/APR 2027 All review feedback to authors 20/MAY 2027 On-line registration closed 20/MAY 2027 Submission of re-worked papers 30/MAY 2027 Payment of registration fees by all participants (*See note below) 25/MAY 2027 Provisional programme released to participants 05/JUN 2027 Final programme released to participants and the public Note* If final arrangements for payment of registration fees are not processed by 30th May 2027, paper(s) of those concerned, will NOT be included in the symposium programme. Kindly adhere to deadline dates. ‘Early is good’. Keynote Speakers Dr. Laila Boisselle Higher Colleges of Technology, United Arab Emirates ResearchGate ↗ Title \"STARTING YOUNG AND RESISTING SCHOOLIFICATION: INTEGRATING CULTURE THROUGH A COMPLEX ADAPTIVE SYSTEM TO PROMOTE SCIENTIFIC UNDERSTANDING AND SCIENTIFIC THINKING\" Prof. Konstantinos Ravanis University of Patras, Greece ResearchGate ↗ Title \"STUDENTS' THINKING BETWEEN THE NATURAL WORLD AND SCIENTIFIC KNOWLEDGE: PRECURSOR MODELS FOR LEARNING AND TEACHING\" Prof. Muhammet Usak University of Kragujevac, Republic of Serbia ResearchGate ↗ Title \"FROM TRADITIONAL TO AI-ENHANCED PARADIGMS IN SCIENCE EDUCATION\" Dr. Branko Anđić Johannes Kepler University, Austria ResearchGate ↗ Title \"ARTIFICIAL INTELLIGENCE IN SCIENTIFIC RESEARCH: DEVELOPING COMPETENCIES AMONG EARLY-CAREER RESEARCHERS\" Prof. Mihai Calalb Chisinau State Pedagogical University, Republic of Moldova ResearchGate ↗ Title \"FROM DOING TO BEING: A DECADE OF CONSTRUCTIVIST PHYSICS EDUCATION RESEARCH AND THE ARCHITECTURE OF OWNERSHIP IN LEARNING\" [PDF с сайта: BalticSTE_2027_First_Announcement.pdf] 7th International Baltic Symposium on Science and Technology Education (BalticSTE2027) „SCIENCE AND TECHNOLOGY EDUCATION: BUILDING SUSTAINABLE FUTURES“ 14-17 June 2027, Siauliai, Lithuania First Announcement & Call for Papers Dear Colleagues, On behalf of the organizing committee, we are delighted to welcome you to Šiauliai, Lithuania, for the VIIth International Baltic Symposium on Science and Technology Education, BalticSTE 2027. The Symposium will be held in Šiauliai (Lithuania) in June 2027 during days 14-17. We cordially encourage you to attend and contribute to one of the major events of 2027 in the field of science and technology education. We are confident that you will appreciate the scientific program and the city of Šiauliai. We look forward to seeing you in 2027 in Lithuania. Symposium Organizer Scientific Methodical Centre „Scientia Educologica“, Lithuania http://gu.puslapiai.lt https://www.facebook.com/ScientiaEducologica Symposium Main Partners Šiauliai Technology Training Center https://www.stmc.lt Ecological Education Center, Vilniu",
+      "event_kind": "Symposium"
+    },
+    {
+      "id": "9551db85992f",
+      "title": "Usages (inter)disciplinaires des littératures de jeunesse : que deviennent les objets culturels d’enfance et de jeunesse en classe ?",
+      "organizer": "INSPE Nord de France",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-10-13",
+      "event_end": "2027-10-14",
+      "submission_deadline": "2027-04-15",
+      "location": "Arras",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138227/usages-inter-disciplinaires-des-litteratures-de-jeunesse-que-deviennent.html",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Appel à contributions Colloque de l’axe 5 du Gis-Préhauts « Usages (inter)disciplinaires des littératures de jeunesse : que deviennent les objets culturels d’enfance et de jeunesse en classe ? » 13-14 octobre 2027, INSPE Nord de France, site d’Arras — Comité d’organisation : Anne Besson, Université d’Artois, « Textes et Cultures » UR 4028 Isabelle de Peretti, INSPE Lille Nord de France, « Textes et Cultures » Béatrice Finet, [...] Lire la suite sur Fabula",
       "event_kind": "Conference"
     },
     {
@@ -23431,6 +26385,51 @@ window.CONF_DATA = {
         "proof assistants"
       ],
       "text": "Logic List Mailing Archive CfP: FSCD 2027: International Conference on Formal Structures for Computation and Deduction, 23–26 August 2027, Nijmegen (Netherlands) ======================================================================== CALL FOR PAPERS FSCD 2027 International Conference on Formal Structures for Computation and Deduction Radboud University Nijmegen, The Netherlands 23-26 August 2027 https://fscd-conference.org/2027 ======================================================================== FSCD (https://fscd-conference.org/) covers all aspects of formal structures for computation and deduction, from theoretical foundations to applications. Building on two communities, RTA (Rewriting Techniques and Applications) and TLCA (Typed Lambda Calculi and Applications), FSCD embraces their core topics and broadens their scope to closely related areas in logic, models of computation, semantics and verification in new challenging areas. ------------------------------------------------------------------------ IMPORTANT DATES ------------------------------------------------------------------------ All deadlines are midnight anywhere-on-earth (AoE); late submissions will not be considered. � Abstract: 19 April 2027 � Submission: 26 April 2027 � Author Response: 8-12 June 2027 � Notification: 28 June 2027 � Final Version: 10 July 2027 ------------------------------------------------------------------------ LIST OF TOPICS ------------------------------------------------------------------------ The suggested, but not exclusive, list of topics for submission is: 1. Calculi - Rewriting systems (string, term, higher-order, nominal, graph, conditional, modulo, infinitary, etc.) - Lambda calculus - Logics (first-order, higher-order, equational, modal, linear, classical, constructive, etc.) - Proof theory (natural deduction, sequent calculus, proof nets, etc.) - Type theory and logical frameworks - Homotopy type theory - Process algebras (synchronous, asynchronous, static and dynamic semantics with and without time, etc.) - Quantum calculi 2. Methods in Computation and Deduction - Type systems (polymorphism, dependent, recursive, intersection, session, etc.) - Induction, coinduction - Matching, unification, completion, orderings - Strategies (normalisation, completeness, etc.) - Tree automata - Model building and model checking - Proof search and theorem proving - Constraint solving and decision procedures 3. Semantics - Operational semantics and abstract machines - Game semantics and applications - Domain theory and categorical models - Quantitative models (timing, probabilities, etc.) - Quantum computation and emerging models of computation 4. Algorithmic Analysis and Transformations of Formal Systems - Type inference and type checking - Abstract interpretation - Complexity analysis and implicit computational complexity - Checking termination, confluence, derivational complexity and related properties - Symbolic computation 5. Formal Systems for Modelling and Verification - Machine learning algorithms - Neuro-symbolic systems - Certification - Security - Blockchain - Databases - Planning 6. Tools and Applications - Programming and proof environments - Verification tools - Proof assistants and interactive theorem provers - Applications in industry - Applications of formal systems in other sciences - Applications of formal systems in education ------------------------------------------------------------------------ PUBLICATION ------------------------------------------------------------------------ The proceedings will be published as an electronic volume in the Leibniz International Proceedings in Informatics (LIPIcs) of Schloss Dagstuhl. All LIPIcs proceedings are open access. ------------------------------------------------------------------------ SPECIAL ISSUE ------------------------------------------------------------------------ There will be a special issue of Logical Methods in Computer Science of selected papers. More details will be provided later. ------------------------------------------------------------------------ SUBMISSION GUIDELINES ------------------------------------------------------------------------ The submission site is: https://easychair.org/conferences/?conf=fscd2027 Submissions must be formatted using the LIPIcs style files and submitted via EasyChair. Submissions can be made in two categories: * Regular research papers are limited to 15 pages, excluding references and appendices. They must present original research which is unpublished and not submitted elsewhere. * System descriptions are limited to 15 pages, excluding references. Shorter papers are welcome and will be given equal consideration. A system description must present new software tools, or significantly new versions of such tools, in which FSCD topics play an important role. An archive of the code with instructions on how to install and run the tool must be submitted. In addition, a webpage where the system can be experimented with should be provided. Submissions must be unpublished and not submitted for publication elsewhere. They will be judged on relevance, significance, originality, correctness, and readability. Reviewers may consider material provided in appendices, but submissions must be self-contained within the page limit. If software or data is relevant to a paper, a link that provides access to the software/data must be provided to enable reproduction of results. One author of each accepted paper is expected to register and present the work in person at the conference. In case this is not possible, online presentation will be arranged, but in-person registration will still be required. ------------------------------------------------------------------------ BEST PAPER AWARD BY JUNIOR RESEARCHERS ------------------------------------------------------------------------ The programme committee will select a paper in which at least one author is a junior researcher, i.e. either a student or someone w",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "65a40e084b0b",
+      "title": "The Romantic Studies Association of Australasia Conference",
+      "organizer": "The Centre for Early Modern Studies, College of Arts and Social Sciences, The Australian National University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-11-18",
+      "event_end": "2027-11-20",
+      "submission_deadline": "2027-04-30",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.7,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "anu_cems",
+          "source_name": "ANU Centre for Early Modern Studies (news)",
+          "url": "https://cems.anu.edu.au/2026/06/cfp-the-romantic-studies-association-of-australasia-conference-2027/",
+          "published_date": "2026-06-18"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Select Page Call For Papers: The Romantic Studies Association of Australasia Conference, 18-20 November 2027 Call For Papers: The Romantic Studies Association of Australasia Conference, 18-20 November 2027 by Centre for Early Modern Studies The Centre for Early Modern Studies, College of Arts and Social Sciences, The Australian National University. Contact For enquiries, please contact admin.cems@anu.edu.au Image credits Full list of image source credits All rights reserved by the Centre for Early Modern Studies, ANU | Designed by Tabs",
       "event_kind": "Conference"
     },
     {
@@ -23921,6 +26920,51 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
+      "id": "bc6bfbdc9748",
+      "title": "Collected, Hoarded, Displayed – Haunted: Objects and Material Culture in Victorian Horror and Gothic Fiction",
+      "organizer": "Fabula",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-09-17",
+      "event_end": "2027-09-18",
+      "submission_deadline": "2027-05-23",
+      "location": null,
+      "format": "Online",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138237/collected-hoarded-displayed-haunted-objects-and-material-culture-in.html",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Call for Papers « Collected, Hoarded, Displayed—Haunted »: Objects and Material Culture in Victorian Horror and Gothic Fiction An online Study Day 17th-18th September 2027 As Helen Kingstone and Kate Lister wrote in their introduction to Paraphernalia! Victorian Objects, the Victorians are famous (one might say infamous) for « the collecting, hoarding, and displaying of things » (p.1). As a result of [...] Lire la suite sur Fabula",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "17475b242989",
       "title": "e-INS 2027: The 5th Joint Congress of the INS European Chapters",
       "organizer": "Other",
@@ -24062,6 +27106,51 @@ window.CONF_DATA = {
         "public finance"
       ],
       "text": "Из ленты анонсов: Call for Papers for a Workshop, Workshop, Conference, Call for Papers for a Conference × 15th UECE Conference on Economic and Financial Adjustments Lisboa School of Economics and Management (ISEG), University of Lisbon Type Workshop cfp, workshops, conferences, conference cfp Attendance On-Site Posted on 30 November 2026 Conference Start Date 16 July 2027 End Date 16 July 2027 Deadline for paper submissions 31 May 2027 Applications CLOSED (open from 20 June 2027) Show Contact Information Name António Afonso Email dWVjZUBpc2VnLnVsaXNib2EucHQ= UECE ( Research Unit on Complexity and Economics ) and ISEG are organising the 15th UECE Conference on Economic and Financial Adjustments, Lisbon, 16 July 2027 . In this context, we invite submissions addressing notably the following issues: economic and financial adjustments; economic imbalances; country issues; challenges to monetary policy and fiscal policies. Keynote speakers: Camelia Turcu (University of Orleans) Efrem Castelnuovo (University of Padova) This year's conference includes a special session on the socioeconomic determinants of political discontent, in connection with the FCT-funded TRANS_ISOLATION research project. The best paper presented at the conference by a PhD student will receive a monetary prize. Important dates 31 May 2027 , deadline for submissions. 10 June 2027 , acceptance decisions. 20 June 2027 , registration. Papers should be submitted electronically to : uece@iseg.ulisboa.pt Papers for the special session on discontent should be sent to: martin.hulenyi@iseg.ulisboa.pt Registration Fees (EUR) Early (till 20 June 2027) Late (from 21 June 2027) Regular 140 60 Student 180 100 Accompanying Person 80 120 The registration, besides the usual conference provisions, provides lunch and the conference dinner. Registration/Payment Description: EFA2027 and your name Receiver Name: UECE U E S COMPLEXIDADE ECONOMIA Receiver Address: Rua Miguel Lupi, 20, 1249-078 Lisboa, Portugal Bank: Caixa Geral de Depositos Bank Address: SANTOS-Avenida Dom Carlos I, 60-A 1200 - 649 LISBOA, Portugal NIB: 003 503 710 000 408 263 002 IBAN: PT50003503710000408263002 SWIFT: CGDIPTPL Program Please access the program here . Local Organizing Committee: Antonio Afonso (UECE; ISEG/UL). Joao Tovar Jalles (UECE; ISEG/UL). Jose Alves (UECE; ISEG/UL). Secretariat: uece@iseg.ulisboa.pt Contact Information Address: UECE, ISEG/UL Rua Miguel Lupi, 20, 1249-078 Lisboa, Portugal phone: (+351) 213 925 912 More Information Visit Website Type Workshop CfP, Workshops, Conferences, Conference CfP Attendance On-Site Posted on 30 November 2026 Conference Start Date 16 July 2027 End Date 16 July 2027 Deadline for paper submissions 31 May 2027 Applications CLOSED (open from 20 June 2027) Show Contact Information Name António Afonso Email dWVjZUBpc2VnLnVsaXNib2EucHQ= Turn On Deadline Reminders Follow Rua%20do%20Quelhas%2C%20n%C2%BA%206%2C%20Lisbon%2C%20Portugal Rua do Quelhas, nº 6 1200-781 Lisbon , Portugal EFA 2027 Also Interesting Economic Policy in an Era of Compounded Climatic, Geopolitical, and Technological Risks (4CMFI) Call for papers: Crypto Asset Lab Conference 2027 – Living in hybrid finance Eleventh Annual Mergers and Acquisitions Research Centre Conference Текст сайта конференции (https://uece2.rc.iseg.ulisboa.pt/events/2027/efae/conf2027.html): 15 th UECE Conference on Economic and Financial Adjustments ISEG - Lisbon School of Economics and Management, Universidade de Lisboa Lisbon, 16 July 2027 UECE ( Research Unit on Complexity and Economics ) and ISEG are organising the 15 th UECE Conference on Economic and Financial Adjustments . In this context we invite submissions addressing notably the following issues: economic and financial adjustments; economic imbalances; country issues; challenges to monetary policy and fiscal policies.addressing notably the following issues: economic and financial adjustments; economic imbalances; country This year's conference includes a special session on the socioeconomic determinants of political discontent, in connection with the FCT-funded TRANS_ISOLATION research project. The best paper presented at the conference by a PhD student will receive a monetary prize. Keynote speakers : Camelia Turcu (University of Orleans) Efrem Castelnuovo (University of Padova) Important dates 31 May 2027 , deadline for submissions. 10 June 2027 , acceptance decisions. 20 June 2027 , registration. Papers should be submitted electronically to : uece@iseg.ulisboa.pt Papers for the special session on discontent should be sent to: martin.hulenyi@iseg.ulisboa.pt Further information is available at the conference site . Program Committee - Antonio Afonso (UECE; ISEG-UL) - Camelia Turcu (( LEO; Faculte de droit, d' Economie et de gestion, Universite d' Orleans) - Carmen Blanco-Arana (University of Malaga) - Michael Arghyrou ( University of Piraeus ) - Peter Claeys ( Universidad Pontificia Comillas ; College of Europe) - Florence Huart ( University of Lille ) - Hubert Kempf (CES - Sorbonne Economic Centre, Ecole Normale Superieure de Cachan) - Jerome Creel ( Sciences Po , OFCE, ESCP Europe ) - Joao Tovar Jalles (UECE; ISEG-UL) - Alexandros Kontonikas (Essex University) - Javier Perez (Bank of Spain) - Miguel St. Aubyn (UECE; ISEG-UL) - Piotr Stanek ( Cracow University of Economics ) - Jose Alves (UECE; ISEG-UL) - Dimitrios Paparas ( Harper Adams University) - Special session: Bruno Rocha (UECE; ISEG-UL) and Martin Hulenyi (ISEG-UL) Registration Fees (EUR) Early (till 20 June 2027) Late (from 21 June 2027) Regular 140 180 Student 60 100 Accompanying Person 80 120 The registration, besides the usual conference provisions, lunch and the conference dinner. Registration/Payment Description: EFA2027 and your name Receiver Name: UECE U E S COMPLEXIDADE ECONOMIA Receiver Address : Rua Miguel Lupi, 20, 1249-078 Lisboa, Portugal Bank : Caixa Geral de Depositos Bank Address : SANTOS-Avenida Dom Carlos I, 60-A 1200 - 649 LISBOA, Portugal NIB: 003 ",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b8c2a57c85b4",
+      "title": "Global Mobility Humanities Conference",
+      "organizer": "Konkuk University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-10-28",
+      "event_end": "2027-10-30",
+      "submission_deadline": "2027-05-31",
+      "location": "Seoul",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/29/call-for-papers-and-sessions-global-mobility-humanities-conference-seoul-2027/",
+          "published_date": "2026-11-29"
+        }
+      ],
+      "country": "South Korea",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The 2027 Global Mobility Humanities Conference will take place at Konkuk University in Seoul, South Korea, from 28 to 30 October 2027. Under the theme Urban Mobilities and Infrastructures for Just Futures, the meeting invites interdisciplinary research on the relationship between urban environments, movement, technological systems and social justice. Historians of technology and transport are … Continue reading \"Call for Papers and Sessions: Global Mobility Humanities Conference — Seoul 2027\"",
       "event_kind": "Conference"
     },
     {
@@ -24696,6 +27785,61 @@ window.CONF_DATA = {
       ],
       "text": "The Making of Brain Circuits: From Cell Types to Function Organiser: FENS Additional Organiser: The Brain Prize Attendance type(s): In Person FENS members will benefit from preferential rates Event Dates: 25—29 Oct 2027 Registration Deadline: 20 Sep 2027 Why Participate – Distinct scientific focus: Neural cell-type diversity; Brain circuit development and organiz=sation; Genetic and activity-dependent mechanisms of neural development; Gene–cell–activity interactions; Neural circuit formation and maturation; Genomics and computational modeling; Single-cell functional imaging; Developmental dynamics across brain regions and species; Neurodevelopmental disorders and circuit dysfunction. – Direct access to leading experts: ample time for discussion, Q&A, and informal exchanges – Intimate format (≤150 participants): easier to connect with speakers and peers – Early-Career Researchers spotlight: strong opportunities to present, be seen, and engage – Support available: FENS and The Brain Prize stipends to facilitate attendance The Conference How do diverse cell types and circuits emerge in the developing brain, and how do they, in turn, shape one another? Moving beyond the classical distinction between intrinsic genetic programs and extrinsic influences, emerging evidence reveals continuous interactions between genes, cells, and neural activity. Advances in genomics, computational modeling, and single-cell functional imaging approaches now allow us to study these interactions across development, brain regions and species, potentially also offering new insights into the origins of neuropsychiatric disorders. This meeting will bring together experts from these different fields to discuss recent discoveries, challenge current models, and explore new directions in understanding how brain circuits develop and (dys)function. Co-Chairs Guillermina López-Bendito Institute for Neurosciences (IN), Spain Denis Jabaudon University of Geneva, Switzerland SPEAKERS TBA REGISTRATION Registration opens in March 2027. Your registration includes Over 20 expert lectures: Hear from leading international neuroscientists and discover cutting-edge research and unpublished data. Showcase your research: Submit an abstract to secure a poster presentation, with the opportunity to be selected for a short talk or one of our dedicated research spotlight sessions. Meaningful scientific interaction: Enjoy an intimate setting of no more than 150 participants, encouraging open discussions, direct exchange with speakers and new collaborations. Conference abstract booklet: Receive a collection of the research presented throughout the meeting. All meals and refreshments included: Enjoy delicious, freshly prepared lunches, dinners, coffee breaks and a special three-course farewell dinner, throughout the conference. An inspiring seaside setting: Experience Rungstedgaard, surrounded by beautiful parkland and overlooking the sea – the perfect environment to connect, exchange ideas and focus on science. Please note that accommodation and travel are not included in the registration fee. Preferential accommodation rates are available at the conference venue, subject to availability. VENUE & ACCOMMODATION Photo/Meeting Venue: Rungstedgaard (north of Copenhagen), Denmark Nestled in parkland and overlooking the sea just north of Copenhagen, Rungstedgaard - the conference venue - offers a warm, tranquil setting where conversations can easily continue from the lecture hall into the lounge, garden, or coastal walks. Please note that accommodation is not included in the conference registration fee. A limited number of single and shared rooms have been pre-booked by the organisers at Rungstedgaard, at preferential conference rates. Participants will receive a booking link to reserve and pay for accommodation at Rungstedgaard and to benefit from these preferential rates, should they wish to stay on site. Participants who wish to share a room can indicate a preferred roommate in the booking form or, if travelling alone, will be randomly paired with a roommate of the same gender. Breakfast is included in the room booking, should you choose accommodation at the conference venue. For participants not staying at the venue, coffee, juice and small snacks will be provided before each morning session. We recommend booking your accommodation well in advance, as there are limited rooms available. For alternative accommodation options to Rungstedgaard, you can try Kokkedal Slot , Hotel Marina , Airbnb , or there are many accommodation options in Copenhagen, which is reachable in 50 minutes (15 minutes walk + 30 minutes train). How to reach Rungstedgaard from the Copenhagen central airport (CPH Kastrup)? You can easily reach the conference location: there are trains from the Copenhagen central airport ( CPH Kastrup ) to Copenhagen Central station ( København H ), where you can swap to a train to Rungsted Kyst station, which is 1,6 km distance from the conference venue/Rungstedgaard. Connections are available every 30 minutes, at :15 and :45 past the hour. You will take the train to Østerport and descend at Copenhagen central station (København H), where you have 15 minutes to swap to the train to Nivå St. There are 6 intermediate stops until Rungsted Kyst St. The duration of the trip is about 50 minutes: You can check travel times online using the travel planner: https://www.rejseplanen.dk/webapp/?language=en_EN#!P|TP!histId|0!histKey|H312446 There is also an app you can use: https://www.dsb.dk/en/tickets-and-services/dsb-app/ Note : the travel planner and app by default recommend you take the metro M2 from the airport and then swap to the train at Nørreport St. This is also an option and the journey is a bit shorter (51 minutes), however it can be difficult to navigate as you have to exit the metro station completely and then find and enter the train station. If you nonetheless prefer to take this option, the tickets are purchasable in the same way as above,",
       "event_kind": null
+    },
+    {
+      "id": "b4510f90199c",
+      "title": "Ecoterrorism: Discourses, Fictions, Representations",
+      "organizer": "University of Edinburgh School of Philosophy, Theology and Religion",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2028-06-07",
+      "event_end": "2028-06-08",
+      "submission_deadline": "2027-10-01",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447943",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "This multidisciplinary conference aims to examine the emergence, use, evolution, and circulation of the terms ecoterrorism and ecoterrorist. It specifically invites a study of discourses on ecoterrorism in political and media spheres. The historical, geographical, legal, and sociological dimensions of this so-called “ecoterrorism” will also be addressed. Furthermore, the conference will explore how the discourses on ecoterrorism and the reality facing environmentalists interact with works of fiction (novels, films, video games, etc.) featuring characters or acts that could be considered as ecoterrorist.",
+      "event_kind": "Conference"
     },
     {
       "id": "5e2a5969d11b",
@@ -25763,6 +28907,53 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "9c07315e0225",
+      "title": "25th ACM/IEEE International Symposium on Code Generation and Optimization",
+      "organizer": "ACM/IEEE",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-03-20",
+      "event_end": "2027-03-24",
+      "submission_deadline": "2026-09-10",
+      "location": "Salt Lake City",
+      "format": null,
+      "official_url": "https://2027.cgo.org/track/cgo-2027-papers",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "acm_deadlines",
+          "source_name": "ACM (upcoming submission deadlines)",
+          "url": "https://conf.researchr.org/home/cgo-2027",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: CGO '27 All Day CGO 2027 Sat 20 - Wed 24 March 2027 co-located with HPCA/CGO/PPoPP/CC 2027 Toggle navigation Attending Venue: Venue Name (change me) Calls CGO 2027 Main Conference Artifact Evaluation Student Research Competition Workshops and Tutorials Co-hosted Conferences CC Compiler Construction CC CC Research papers HPCA HPCA HPCA Artifact Evaluation HPCA Main Track HPCA Industry Track HPCA Workshops and Tutorials PPoPP PPoPP PPoPP Main Conference PPoPP Workshops and Tutorials PPoPP Artifact Evaluation Organization CGO 2027 Committees Organizing Committee Steering Committee Track Committees Main Conference Program Committee External Review Committee Artifact Evaluation Student Research Competition Contributors People Index Co-hosted Conferences CC Compiler Construction Organizing Committee Program Committee HPCA Organizing Committee Main Track Industry Track PPoPP Organizing Committee Steering Committee Main Conference Program Committee Main Conference External Review Committee Artifact Evaluation Search Series Series CGO 2027 CGO 2026 CGO 2025 CGO 2024 CGO 2023 CGO 2022 CGO 2021 CGO 2020 CGO 2019 CGO 2018 CGO 2017 CGO 2016 CGO 2015 CGO 2014 CGO 2013 CGO 2012 CGO 2011 CGO 2010 CGO 2009 CGO 2008 CGO 2007 CGO 2006 CGO 2005 CGO 2004 CGO 2003 Sign in Sign up Photo by John Regehr Photo by John Regehr Photo by John Regehr Photo by John Regehr Photo by John Regehr CGO 2027 Welcome to the website of the CGO 2027 conference. The International Symposium on Code Generation and Optimization (CGO) will be held in Salt Lake City, Utah, USA from 20th March – 24th March 2027 and will be co-located with HPCA/PPoPP/CGO/CC 2027 . CGO is the premier venue to bring together researchers and practitioners working at the interface of hardware and software on a wide range of optimization and code generation techniques and related issues. The conference spans the spectrum from purely static to fully dynamic approaches, and from pure software-based methods to specific architectural features and support for code generation and optimization. Call for papers can be found at: https://2027.cgo.org/track/cgo-2027-papers CGO 2027 Main Conference | Artifact Evaluation | Student Research Competition | Workshops and Tutorials Show co-hosted events (3) Important Dates up till Sat 12 Dec 2026 Thu 10 - Sat 12 Dec 2026 Artifact Evaluation R2: Author Clarification Period All important dates Supporters Technical Sponsor Technical Sponsor Technical Sponsor x Tue 1 Dec 05:11 CGO 2027 contact form using conf.researchr.org ( v1.76.1 ) Support page CGO 2027 Main Conference Artifact Evaluation Student Research Competition Workshops and Tutorials Co-hosted Conferences CC 2027 HPCA 2027 PPoPP 2027 Attending Venue: Venue Name (change me) Sign Up Текст сайта конференции (https://2027.cgo.org/track/cgo-2027-workshops-and-tutorials): CGO 2027 Sat 20 - Wed 24 March 2027 co-located with HPCA/CGO/PPoPP/CC 2027 Toggle navigation Attending Venue: Venue Name (change me) Calls CGO 2027 Main Conference Artifact Evaluation Student Research Competition Workshops and Tutorials Co-hosted Conferences CC Compiler Construction CC CC Research papers HPCA HPCA HPCA Artifact Evaluation HPCA Main Track HPCA Industry Track HPCA Workshops and Tutorials PPoPP PPoPP PPoPP Main Conference PPoPP Workshops and Tutorials PPoPP Artifact Evaluation Organization CGO 2027 Committees Organizing Committee Steering Committee Track Committees Main Conference Program Committee External Review Committee Artifact Evaluation Student Research Competition Contributors People Index Co-hosted Conferences CC Compiler Construction Organizing Committee Program Committee HPCA Organizing Committee Main Track Industry Track PPoPP Organizing Committee Steering Committee Main Conference Program Committee Main Conference External Review Committee Artifact Evaluation Search Series Series CGO 2027 CGO 2026 CGO 2025 CGO 2024 CGO 2023 CGO 2022 CGO 2021 CGO 2020 CGO 2019 CGO 2018 CGO 2017 CGO 2016 CGO 2015 CGO 2014 CGO 2013 CGO 2012 CGO 2011 CGO 2010 CGO 2009 CGO 2008 CGO 2007 CGO 2006 CGO 2005 CGO 2004 CGO 2003 Sign in Sign up HPCA/CGO/PPoPP/CC 2027 ( series ) / CGO 2027 ( series ) / Workshops and Tutorials CGO 2027 About 5th Languages, Architectures, and Tools for Heterogeneous Computing (LATHC) Workshop 2027 More TBA Call for Workshops and Tutorials The 2027 IEEE/ACM International Symposium on Code Generation and Optimization (CGO), to be held in Salt Lake City, Utah, USA, is looking for proposals for co-located workshops and tutorials that will run before the main conference. The deadlines for the workshop and tutorial proposals have been announced. Interested parties are encouraged to contact the workshops and tutorials chair. Proposal Submission Guidelines If you wish to organize a workshop or tutorial (1/2 or 1 day), please e-mail a proposal (max. 2 pages) to the workshops and tutorials chair with the following details: Title of the workshop or tutorial Organizers and their affiliations Brief description of topics to be covered Expected duration; i.e., 1/2 day or full day Expected attendance (stats from previous years are ideal if available) URL of workshop/tutorial information (if available) Any special requirements the workshop or tutorial may have Workshop and Tutorial Chair cgo.workshops.2027@gmail.com Important Dates AoE (UTC-12h) Sat 31 Oct 2026 Workshop Proposal Submission Deadline Sat 31 Oct 2026 Tutorial Submission Deadline x Tue 1 Dec 05:11",
+      "event_kind": "Symposium"
+    },
+    {
       "id": "34565f7c2aee",
       "title": "Composer (avec) les matrimoines : connaissances, engagements et résistances",
       "organizer": "programmes de recherche «Les Écritures du Matrimoine à l’ère du numérique : [re]découverte, découvrabilité, reconnaissance» (projet HERMES – Université Sorbonne Nouvelle) et «Matrimoines & patrimoines minorés» (projet SPHINX – Sorbonne Université)",
@@ -25846,90 +29037,6 @@ window.CONF_DATA = {
         "archives"
       ],
       "text": "Chères et chers collègues, Nous avons le plaisir de vous informer du lancement de l’appel à communication pour le colloque international et interdisciplinaire Composer (avec) les matrimoines : connaissances, engagements et résistances , co-organisé par les programmes de recherche «Les Écritures du Matrimoine à l’ère du numérique : [re]découverte, découvrabilité, reconnaissance» (projet HERMES – Université Sorbonne Nouvelle) et «Matrimoines & patrimoines minorés» (projet SPHINX – Sorbonne Université), avec le soutien du GIS Institut du Genre, qui se tiendra les 14 et 15 janvier 2027 à Paris (exclusivement en présentiel). Nous sollicitons des contributions pouvant s’inscrire, sans s’y limiter, dans l’un des axes suivants : Connaissances du matrimoine Engagements et matrimoines Résistances aux matrimoines Vous trouverez l’appel dans son intégralité ci-dessous. Les propositions de communication doivent être envoyées en suivant ce lien : https://framaforms.org/composer-avec-les-matrimoines-connaissances-engagements-et-resistances-colloque-international Date limite d’envoi des propositions de communication : vendredi 11 septembre 2026 . Bien cordialement, Anne Isabelle François (GIS Institut du Genre, Université Sorbonne Nouvelle, CERC) Jean-François Laplénie (Sorbonne Université, SPHINX, REIGENN) Cécile Prévost-Thomas (Université Sorbonne Nouvelle, HERMES, Cerlis) Charlotte Ribeyrol (Sorbonne Université, SPHINX, VALE) Morgane Tocco (Université Sorbonne Nouvelle, HERMES, Cerlis) Co AAC: 14-15/01/2027, COLL internat. SPHINX / HERMES: « Composer (avec) les matrimoines : connaissances, engagements et résistances, Publication publiée : 1 juillet 2026 Catégorie de la publication : CFP Chères et chers collègues, Nous avons le plaisir de vous informer du lancement de l’appel à communication pour le colloque international et interdisciplinaire Composer (avec) les matrimoines : connaissances, engagements et résistances , co-organisé par les programmes de recherche «Les Écritures du Matrimoine à l’ère du numérique : [re]découverte, découvrabilité, reconnaissance» (projet HERMES – Université Sorbonne Nouvelle) et «Matrimoines & patrimoines minorés» (projet SPHINX – Sorbonne Université), avec le soutien du GIS Institut du Genre, qui se tiendra les 14 et 15 janvier 2027 à Paris (exclusivement en présentiel). Nous sollicitons des contributions pouvant s’inscrire, sans s’y limiter, dans l’un des axes suivants : Connaissances du matrimoine Engagements et matrimoines Résistances aux matrimoines Vous trouverez l’appel dans son intégralité ci-dessous. Les propositions de communication doivent être envoyées en suivant ce lien : https://framaforms.org/composer-avec-les-matrimoines-connaissances-engagements-et-resistances-colloque-international Date limite d’envoi des propositions de communication : vendredi 11 septembre 2026 . Bien cordialement, Anne Isabelle François (GIS Institut du Genre, Université Sorbonne Nouvelle, CERC) Jean-François Laplénie (Sorbonne Université, SPHINX, REIGENN) Cécile Prévost-Thomas (Université Sorbonne Nouvelle, HERMES, Cerlis) Charlotte Ribeyrol (Sorbonne Université, SPHINX, VALE) Morgane Tocco (Université Sorbonne Nouvelle, HERMES, Cerlis) Colloque International Composer (avec) les matrimoines : connaissances, engagements, résistances Université Sorbonne Nouvelle et Sorbonne Université Jeudi 14 et vendredi 15 janvier 2027 Le colloque international et interdisciplinaire Composer (avec) les matrimoines : connaissances, engagements et résistances est le fruit du partenariat entre les programmes de recherche «Les Écritures du Matrimoine à l’ère du numérique : [re]découverte, découvrabilité, reconnaissance» (projet HERMES – Université Sorbonne Nouvelle) et «Matrimoines & patrimoines minorés» (projet SPHINX – Sorbonne Université), avec le soutien du GIS Institut du Genre. Au croisement des différentes significations du verbe «composer», cette manifestation scientifique internationale se donne comme double objectif de comprendre d’une part, quelles sont les connaissances disciplinaires, quels sont les engagements individuels ou collectifs et les résistances idéologiques qui, à travers le temps, contribuent à former, revendiquer, déformer ou contourner le concept de matrimoine, et de saisir d’autre part, la diversité et la complémentarité des initiatives artistiques, citoyennes et institutionnelles qui encouragent les pratiques de désinvisibilisation et de reconnaissance des héritages culturels féminins et plus largement minorés. Pour ce faire, ce colloque propose de mettre en lumière la pluralité des recherches en lettres, sciences humaines et sociales, récentes ou plus anciennes, qui interrogent le concept de matrimoine, ses différentes acceptions et ses différents terrains d’application, à l’aune de l’étude des rapports sociaux et des processus de catégorisation, classification et hiérarchisation sociale. Il invite également à faire dialoguer ces recherches d’une part, avec les initiatives qui se saisissent de ces questions d’héritages culturels propres aux femmes ou aux groupes sociaux minorisés et d’autre part, avec les arbitrages politiques qui côtoient, approuvent ou réfutent les usages relevant et les pratiques traitant de ces questions. D’un emploi courant au Moyen Âge, signifiant «les biens hérités de la mère», le terme de matrimoine est tombé en désuétude avant d’être réhabilité au tournant du XXIe siècle par des recherches scientifiques (Hertz, 2002), des mobilisations féministes, des créations artistiques, etc. tout en rencontrant différentes formes de résistances, à la fois sociales, idéologiques, institutionnelles et politiques. Une analyse des usages du mot matrimoine à partir de différentes sources médiatiques francophones (traditionnelles et numériques) montre qu’il connaît un engouement récent. Si l’on repère de rares apparitions du terme dès la seconde moitié du XXe siècle, principalement autour du roman ",
-      "event_kind": "Conference"
-    },
-    {
-      "id": "d1514b15ea15",
-      "title": "Exile as a Foreign Body International Conference",
-      "organizer": "Institut des Sciences sociales du Politique, Sorbonne Université, UMR 8224 Eur’ORBEM UXIL & Campus Condorcet",
-      "disciplines": [
-        "Other social sciences",
-        "History and archaeology"
-      ],
-      "event_start": "2026-12-02",
-      "event_end": "2026-12-03",
-      "submission_deadline": "2026-09-13",
-      "location": "Paris Nanterre",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "creees_cfp",
-          "source_name": "CREEES, UT Austin (calls for papers)",
-          "url": "https://sites.utexas.edu/creees/2026/08/04/cfp-exile-as-a-foreign-body-international-conference-sorbonne/",
-          "published_date": "2026-08-04"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English",
-        "French"
-      ],
-      "sections": [
-        "Discontinuities Between Body, Memory, and Imagination",
-        "Dwelling in Exile: Heterotopias, Provisional Spaces, and Forms of Habitation",
-        "Social, Administrative, and Legal Dimensions",
-        "Exclusion and integration",
-        "Control",
-        "Identification",
-        "Documentation",
-        "Work",
-        "Daily Discipline",
-        "Practices of Self-Care",
-        "Intimacy",
-        "Sexualities",
-        "Ageing",
-        "Illness",
-        "Death"
-      ],
-      "keywords": [
-        "exile",
-        "migration",
-        "body",
-        "memory",
-        "identity",
-        "diaspora",
-        "archives",
-        "literature",
-        "social history",
-        "cultural history",
-        "legal history",
-        "material culture",
-        "political science",
-        "comparative politics",
-        "urban studies"
-      ],
-      "text": "Deadline: September 13, 2026 EXILE AS A FOREIGN BODY International Conference will be held 2–3 December 2026 at Université Paris Nanterre, Institut des Sciences sociales du Politique, Sorbonne Université, UMR 8224 Eur’ORBEM UXIL & Campus Condorcet CALL FOR PAPERS Concept and Rationale This conference proposes to approach the experience of exile in the twentieth century through the lens of the body. The body is understood here as a point of intersection between the material conditions of existence, the institutional mechanisms that frame migration, and the cultural forms through which exile is lived and represented. This perspective seeks to complement approaches that have primarily examined exile through the lenses of memory, identity, cultural circulation, and intellectual transfer. The exiled body is confronted with the demands of everyday life: finding housing, performing often precarious work, adapting to a new social environment, learning new habits, and rebuilding forms of sociability. At the same time, memory remains attached to lost places, temporalities, and forms of belonging, or to those reconstructed through remembrance. The experience of exile thus invites us to examine the complex relationships between the exiled body, memory, and institutions, as well as the tensions and reconfigurations that arise from their encounter. This tension is also produced by the legal, administrative, and political frameworks to which every migrant is subject. The exiled body becomes an identified, documented, and controlled body, sometimes immobilised or displaced by administrative procedures, migration policies, or practices of surveillance. It thus constitutes not only an object of experience, but also an object of government, inscribed within institutions that organise possibilities of integration as well as forms of exclusion. Particular attention will be given to twentieth-century migrations, and more specifically to the migratory waves of the 1920s and 1930s, a period during which new diasporic configurations and new regimes of mobility emerged, continuing to shed light on later migratory experiences. Theoretical and Methodological Framework Without imposing a single theoretical framework, the conference seeks to bring into dialogue several fields of research: the social and cultural history of exile, the sociology and anthropology of migration, legal history, literary and artistic studies, memory studies, and the study of material culture. The reflection builds in particular on works devoted to the social frameworks of memory (Maurice Halbwachs), heterotopias and dispositifs of government (Michel Foucault), and cultural memory (Aleida Assmann). It also engages with historical and sociological research on the politics of exile and asylum, the administration of displaced populations, and the history of the “making of refugees,” notably in the work of Catherine Gousseff, Alexis Spire, Karen Akoka, and Michel Agier. Exile is both a social and historical reality and an object of representation. Literary and artistic works, testimonies, correspondence, and archives reveal the many ways in which bodily experiences of exile are narrated, reworked, and remembered. The conference seeks to bring these different levels of analysis into dialogue by confronting approaches from the humanities and social sciences with literary, artistic, and cultural studies. Breaking Down Disciplinary Boundaries Particular attention will be given to research that places forms of representation of exile in dialogue with the historical realities that underpin them. Spaces of temporary residence — camps, hotels for émigrés, boarding houses, hostels, and other provisional forms of dwelling — may thus be studied in literary works, testimonies, or archives in relation to actual housing practices, reception policies, and the urban context of their time. One of the main aims of this conference is to foster dialogue between approaches that often remain compartmentalised. The material, social, legal, and institutional dimensions of exile — working conditions, forms of dwelling, administrative statuses, migration policies, or practices of control — are frequently studied separately from their representations in literature, the arts, and testimonies. The conference aims to place these perspectives in relation to one another in order to illuminate the multiple dimensions of the experience of exile. From this perspective, the study of the transposition of the material conditions of exile into literary texts goes beyond a purely aesthetic reading. The analysis of specific narrative strategies — whether Vladislav Khodasevich’s “double exposure,” Walter Benjamin’s “porosity” of experience, or Georg Lukács’s “transcendental homelessness” — invites us to question the links between forms of representation of exile and social realities. Bringing literary works into dialogue with testimonies, archives, and other historical sources thus makes it possible to situate individual experiences of exile within the materiality of their social, urban, and institutional environment. RESEARCH AXES Discontinuities Between Body, Memory, and Imagination The fragmentation of the experience of exile, understood as the rupture between the present of everyday life and the lost past. This division manifests itself through the superimposition of spaces and temporalities, in which past and present coexist. The displacements of memory—that is, its shifts and superimpositions—in relation to imagined or lost spaces. The relationships between bodily experience, individual and collective memory, diasporic imaginaries, identities, transmission, and cultural practices. Dwelling in Exile: Heterotopias, Provisional Spaces, and Forms of Habitation Hotels, boarding houses, temporary housing, retirement homes, wandering, hospitality, asylum applications. Places of exile understood as heterotopias, at the intersection of several regimes of space, memory, and belonging. Trans",
       "event_kind": "Conference"
     },
     {
@@ -26187,6 +29294,57 @@ window.CONF_DATA = {
         "dehumanization"
       ],
       "text": "Из ленты анонсов: 12-15 January 2027. Lisbon, Catholic University of Portugal, PORTUGAL Title Lisbon Winter School | Media and Dignity | 12-15 January 2027 Call for Paper Type Other Deadline September 15, 2026 Conference Date January 12-15, 2027 Location Lisbon, Catholic University of Portugal Organizer(s) Catholic University of Portugal, the Annenberg Schools for Communication at the University of Pennsylvania and the University of Southern California, the Chinese University of Hong Kong’s School of Journalism and Communication, the University of Helsinki’s Institute for Social Sciences and Humanities and The Europium Description Human dignity is perhaps more at risk today than at any other time in recent memory. Subject to targeted threats like exploitation, misrepresentation and humiliation alongside the more subtle erosion caused by persistent violence, exclusion and inequality, most of us live within entrenched systems that deny us some form of recognition, agency and the right to speak freely or dissent from those in power. Exacerbated by the tumult and uncertainty of war, geopolitical tension, tribalism, exclusionary politics and victimization, today’s realities force growing numbers of individuals into silence, left unable to cope with loss, invisibility, worthlessness, disregard, displacement and dehumanization. Dignity flounders when suffering is normalized, empathy diminished and the protection of human rights abandoned. Today, even threats to dignity that were long avoided or banned—such as public shaming, brute objectification, ignominy, spectacles of violence and hate speech—are back in our lives with a vengeance. So perhaps it is no surprise that dignity prompts more responses and questions than scholars can easily settle. Some see dignity as an unassailable right—echoing Immanuel Kant’s famous dictum that dignity requires treating individuals as ends, not means—while others maintain its vagueness undercuts its conceptual worth. Some perseverate whether dignity is a value or status, and others wonder whether the concept of dignity is primarily moral, legal or political in nature. Larger questions of impact—how dignity’s repudiation can best be stymied, against which institutions and structures does dignity need to be assessed or with which institutions and structures can it best thrive—remain out of reach. All the while, threats to human dignity continue to loom large, even as we have not figured out how best to identify them, much less wrestle with their resolution. Hannah Arendt steers us toward the media as a solution to dignity’s predicaments. In her seminal work The Human Condition, she not only makes clear that totalitarianism destroys people’s dignity but also that the respect for human dignity entails recognizing others as “builders of worlds or cobuilders of a common world.” Respect for—or violation of—the right of others to live a dignified life is manifested not only in concrete actions but also in mediated narratives that cultivate empathy or hostility, shaping the humanization or dehumanization of individuals, communities and even nations. Dignity, therefore, is not only safeguarded or threatened by political institutions but is also continuously negotiated within media environments, through communicative practices and regimes of representation. We aim, then, to shift the discussion of dignity by asking what role do the media play in dignity’s centering and assailment. How do the media help and hinder its presence? As sites of symbolic power, the media both witness and report on dignity’s ascendance and descendance as well as on the conditions that promote its intensification and diminishment. They also give it shape, by determining whose dignity matters and in which way, whose voices are heard and whose remain silenced. Can the media help ensure a more widespread sense of individual and collective worth, acceptance and belonging? And should we expect them to do so? In today’s challenging and uncertainty times, the 2027 Lisbon Winter School for the Study of Communication will discuss the interconnections between Media and Dignity. Dignity can be addressed from a wide range of perspectives, understood as a moral construct but also as a communicative practice that is enacted, negotiated, and either affirmed or violated through language, representation and public visibility. How do the media represent individuals, communities and nations that are presented as threats in political discourses? How do communication practices reproduce or contest stereotypes that legitimize discrimination? And what about those faced to live or flee war: how are their voices made (in)visible? Beyond the media, how do activists use different communitive tools to promote human dignity? Which strategies can be used to push back on exclusionary politics and its promotion of the “other” as unworthy of living a dignified life? How do online harassment, political intimidation and precarious labor conditions undermine journalists’ and media practioners’ capacity to act as advocates of human dignity? These are just some of the questions we aim to debate at the 7th edition of the Lisbon Winter School for the Study of Communication—a venture begun by the Faculty of Human Sciences (Universidade Católica Portuguesa) and the Center for Media@Risk (Annenberg School for Communication, University of Pennsylvania)—and now coordinated by the Faculty of Human Sciences (Universidade Católica Portuguesa), the Annenberg Schools for Communication at the University of Pennsylvania and the University of Southern California, the Chinese University of Hong Kong’s School of Journalism and Communication, the University of Helsinki’s Institute for Social Sciences and Humanities and The Europaeum. We welcome proposals by doctoral students and early career post-doctoral researchers from all over the world to discuss the intertwined relations between media and dignity in different geographies and temporalities. The li",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "4bcee2cf092a",
+      "title": "Virginia Woolf’s To the Lighthouse at 100",
+      "organizer": "Sorbonne Université, Aix Marseille Université, Université de Picardie – Jules Verne, Société d’Études Woolfiennes",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-07-01",
+      "event_end": "2027-07-03",
+      "submission_deadline": "2026-09-15",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "sorbonne_vale_cfp",
+          "source_name": "VALE, Sorbonne Université (calls for papers)",
+          "url": "https://vale.sorbonne-universite.fr/cfp-coll-01-03-07-2027-virginia-woolfs-to-the-lighthouse-at-100/",
+          "published_date": "2026-05-05"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "“Time Passes”: Virginia Woolf’s To the Lighthouse at 100 International Conference, Sorbonne Université, Paris, 1-3 July 2027 Call for papers Joint sponsors : Sorbonne Université (VALE UR 4085), Aix Marseille Université (LERMA UR 853), Université de Picardie – Jules Verne (CORPUS UR-UPJV 4295), Société d’Études Woolfiennes Confirmed keynote speakers: Rosi Braidotti (Utrecht University), Jane Goldman (University of Glasgow), Catherine Lanone (Université Sorbonne Nouvelle), Kabe Wilson (Artist in residence, Jesus College, Cambridge) Organizers : Nicolas Boileau (Aix Marseille Université), Marie Laniel (Université de Picardie – Jules Verne), Juliana Lopoukhine (Sorbonne Université) The Poets light but Lamps – Themselves – go out – The Wicks they stimulate If vital Light Inhere as do the Suns – Each Age a Lens Disseminating their Circumference – Emily Dickinson, n°930 (1865) There are works of art that, however true to their historical moment, continue to shine their light on successive generations. Not only do they convey renewed emotion to readers, but they also remain a constant source of inspiration. To the Lighthouse is undoubtedly one of those works, still deeply resonant a century later. Perhaps because it is an intensely autobiographical novel, transfiguring the personal experience of loss into a shared language, or because it raises the old question of how art can console in a new, genre-defying idiom. It may also be because the novel exemplifies a different strain of mod CFP: COLL, 01-03/07/2027: « Virginia Woolf’s To the Lighthouse at 100 » Publication publiée : 5 mai 2026 Catégorie de la publication : CFP “Time Passes”: Virginia Woolf’s To the Lighthouse at 100 International Conference, Sorbonne Université, Paris, 1-3 July 2027 Call for papers Joint sponsors : Sorbonne Université (VALE UR 4085), Aix Marseille Université (LERMA UR 853), Université de Picardie – Jules Verne (CORPUS UR-UPJV 4295), Société d’Études Woolfiennes Confirmed keynote speakers: Rosi Braidotti (Utrecht University), Jane Goldman (University of Glasgow), Catherine Lanone (Université Sorbonne Nouvelle), Kabe Wilson (Artist in residence, Jesus College, Cambridge) Organizers : Nicolas Boileau (Aix Marseille Université), Marie Laniel (Université de Picardie – Jules Verne), Juliana Lopoukhine (Sorbonne Université) The Poets light but Lamps – Themselves – go out – The Wicks they stimulate If vital Light Inhere as do the Suns – Each Age a Lens Disseminating their Circumference – Emily Dickinson, n°930 (1865) There are works of art that, however true to their historical moment, continue to shine their light on successive generations. Not only do they convey renewed emotion to readers, but they also remain a constant source of inspiration. To the Lighthouse is undoubtedly one of those works, still deeply resonant a century later. Perhaps because it is an intensely autobiographical novel, transfiguring the personal experience of loss into a shared language, or because it raises the old question of how art can console in a new, genre-defying idiom. It may also be because the novel exemplifies a different strain of modernism, both “experimental” and “nostalgic” (Hermione Lee, Virginia Woolf , 1996), “backward-turning but formally inventive” (Elizabeth Abel, Odd Affinities , 2024), since it registers the aesthetic, ethical, and political break induced by the First World War, but also the haunting power of the pre-war past. Like the members of her close circle, who unanimously praised the novel as a “masterpiece” (Virginia Woolf’s Diary , 23 January 1927), Woolf was certainly aware of its distinctive status. She saw To the Lighthouse as the culmination of the “method” she had developed in her previous works, which, as Roger Fry observed, enabled her to “go backwards and forwards in time with an extraordinary enrichment of each moment of consciousness” (Virginia Woolf’s Letters , 27 May 1927). She was also fully aware that the combination of prose and poetry, particularly in “Time Passes” – which contains the “lyric portions” of the novel ( Diary , 5 September 1926) – led her onto formally uncharted territory. A century after its publication, writers, artists, and critics continue to engage with Woolf’s novel. Its “unsettled, sometimes conflictive dynamic of solace” (David James, Discrepant Solace , 2019), reflected both by the “break of unity in [its] design” ( Diary , 20 July 1925) and in its final image – the line traced by Lily Briscoe on her canvas, both uniting and dividing – has proved a central concern for many contemporary novelists. Ian McEwan in Atonement (2001), Jeanette Winterson in Lighthousekeeping (2004), Ali Smith in The Accidental (2005), Maggie Humm in Talland House (2020), Cécile Wajsbrot in Nevermore (2021), and Namwali Serpell in The Furrows: An Elegy (2022) all return or refer to Woolf’s novel, sometimes critically, in order to explore or question the possibility for art to salvage the past, or bridge the gap with a sometimes dislocated present. To the Lighthouse has also given rise to new forms of life writing. “Bibliomemoirs” such as Olivia Laing’s To the River (2011) and Katharine Smyth’s All the Lives We Ever Lived: Seeking Solace in Virginia Woolf (2019) highlight the reparative effects that Woolf’s novel has had on the authors’ personal lives (Monica Latham et al., Recycling Woolf , 2022). The novel has likewise inspired multimedia works such as Kabe Wilson’s Looking for Virginia: An Artist’s Journey through 100 Archives (2023), which explores the interplay between personal memories, archival research and literary criticism. Perhaps the influence of To the Lighthouse has been most sustaining in times of crisis. The Covid-19 pandemic led writers such as Michael Cunningham ( Day , 2023) and Olivia Laing ( The Garden Against Time , 2024) to turn to Woolf’s novel in order to articulate the uncanny suspension of time, the odd “counter-surge” of beauty provided by nature (Laing), the impossibility of of",
       "event_kind": "Conference"
     },
     {
@@ -26961,6 +30119,53 @@ window.CONF_DATA = {
       "event_kind": "Conference"
     },
     {
+      "id": "20c0280a53f8",
+      "title": "The 2027 William & Louise Greaves Filmmaker Seminar",
+      "organizer": "Institute for Diversity in the Arts (IDA)",
+      "disciplines": [
+        "Arts (incl. art history, performing arts and music)"
+      ],
+      "event_start": "2027-03-05",
+      "event_end": "2027-03-07",
+      "submission_deadline": "2026-10-05",
+      "location": "Harmony House",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "stanford_conferences",
+          "source_name": "Stanford Events (conferences and symposia)",
+          "url": "https://events.stanford.edu/event/2025-greaves-filmmaker-seminar",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: first_date: 2027-03-05; last_date: 2027-03-07; location_name: Harmony House Close modal Conference/Symposium The 2027 William & Louise Greaves Filmmaker Seminar Sponsored by Institute for Diversity in the Arts (IDA) Friday, March 5, 2027 10am to 7pm PT Show more dates through March 7, 2027 Saturday, March 6, 2027 10am to 7pm PT Sunday, March 7, 2027 10am to 7pm PT Add to calendar: Harmony House, Various Locations at Stanford University 561 Lomita Drive, Stanford, CA 94305 View map This event is open to: Everyone Request disability accommodations and access info Free Event Register Save Share: Share The 2027 William & Louise Greaves Filmmaker Seminar Share The 2027 William & Louise Greaves Filmmaker Seminar on Facebook Share The 2027 William & Louise Greaves Filmmaker Seminar on X Share The 2027 William & Louise Greaves Filmmaker Seminar on LinkedIn Event Details: The BlackStar Greaves Seminar is a gathering artists working in cinematic realms. The Seminar will take place March 5-7, 2027 at Stanford University in Palo Alto, CA. Over the course of three days, attendees will explore the technical and creative aspects of media-making, connect with one another, and take part in a thoughtful and intimate exchange of ideas. The Seminar is an opportunity for artists, scholars, and filmmakers to center their practice while being immersed in the natural beauty of northern California. The Seminar is hosted in partnership with the Institute for Diversity in the Arts (IDA) at Stanford University. Our 2027 call for proposals is now open . Curators, film programmers, filmmakers, film workers, and film scholars are invited to submit a proposal to present a session at the seminar. Learn more and submit by October 5. General registration will open in November. For questions, please contact seminar@blackstarprojects.org . Conference/Symposium Film/Screening Arts/Media Humanities Diversity/Identity film blackstar See Who Is Interested Save Location: Hide map Show map Public transport Car Walking <p>Your browser does not support iframes.</p> Текст сайта конференции (https://blackstarprojects.org/seminar/2027-seminar): 2027 Seminar 2027 BlackStar Greaves Seminar The BlackStar Greaves Seminar is a gathering for Black, Brown, and Indigenous artists working in cinematic realms. The 7th annual Seminar will take place March 5-7, 2027 at Stanford University in Palo Alto, CA. Over the course of three days, attendees will explore the technical and creative aspects of media-making, connect with one another, and take part in a thoughtful and intimate exchange of ideas. The Seminar is an opportunity for artists, scholars, and filmmakers to center their practice while being immersed in the natural beauty of northern California. The Seminar is hosted in partnership with the Institute for Diversity in the Arts (IDA) at Stanford. Registration is now open. Register by Thursday, February 11. For questions, please contact seminar@blackstarprojects.org . Register Sponsorship Opportunities Call For Proposals FAQ How do I register? + When is the registration deadline? + Are group rates available? + Student and Low-income Discounts? + Schedule + Load More Program The Seminar is named after visionary filmmakers William and Louise Greaves, who together co-produced landmark documentaries such as Symbiopsychotaxiplasm and Ralph Bunche: An American Odyssey . Read more about the importance of William’s decades-long career, which included over 200 documentary films, here . Participants can expect to explore the technical and creative aspects of media-making, while having honest conversations about the successes and pitfalls of their work. Our environment considers the intersection of cinema and visual arts, and is exclusively designed for people of color to focus and not manage the added burden of representation. Seminar Archive Look back at our programming for a glimpse of what to expect. 2026 Programs ← → ( Seminar ) Mar 6, 2026 Keynote Address: Michèle Stephenson The Seminar Keynote Address will be given by Michèle Stephenson. Stephenson draws from her Caribbean roots to disrupt dominant storytelling practices. Grounded in a Black Atlantic lens, she crafts form-defying narratives of resistance and healing, centering a Black radical tradition and the lived experiences of the Black diaspora. Learn More : Keynote Address: Michèle Stephenson ( Seminar ) Mar 8, 2026 Filmmaking as Community Care: Short Film Program Curated by Maya S. Cade This short film program centers L.A. Rebellion alum and legendary filmmaker Ben Caldwell and discusses his career beyond the narrow prism through which we have publicly understood his work. Learn More : Filmmaking as Community Care: Short Film Program ( Seminar ) Mar 7, 2026 BLKNWS Producer’s Commentary w/ Onye Anyanwu Onye Anyanwu shares her insight and experience of producing and co-writing the acclaimed BLKNWS: Terms & Conditions (2025). More information about this program coming soon. Learn More : BLKNWS Producer’s Commentary w/ Onye Anyanwu ( Seminar ) Mar 7, 2026 Work-in-Progress with Lendl Tellington Director Lendl Tellington shares a work-in-progress screening of The Age of All Women: The Becoming of Younousse Sèye . A documentary that follows the life and career of Younousse Seye, one of Senegal’s first female contemporary artists. The film examines the contingencies that govern Black women artists’ remembrance… and resurgence. Learn More : Work-in-Progress with Lendl Tellington ( Seminar ) Mar 8, 2026 Impact Producing Through A Disability Justice Lens Workshop presented by Rosemary McDonnell-Horita and xana lenore Learn how to expand and queer impact by centering the needs of filmmakers, participants and/or actors throughout the life cycle of a film’s creation. The co-impact producers of Fire Through Dry Grass discuss disability justice and the care roots of this practice. Learn More : Impact Producing Through A Disability Justice Lens ( Seminar ) Mar 7, 2026 The Image That Elud",
+      "event_kind": "Symposium"
+    },
+    {
       "id": "c0c9dfaaf91e",
       "title": "Capturing iridescence in Early Modern Europe (16th-19th century)",
       "organizer": "Sorbonne Université",
@@ -27210,6 +30415,101 @@ window.CONF_DATA = {
         "cultural trajectories"
       ],
       "text": "The SHADES (Sharing Heritage and Archaeology Data Effectively) Conference will take place on 17–18 December 2026 , between Rome and Amman, and will bring together scholars working on Bronze Age Western Asia for interdisciplinary discussion on settlements, interaction networks, material culture, archaeometry, landscape archaeology, and cultural heritage. The deadline for submissions to SHADES: Settlements, Networks, and Change in Bronze Age Western Asia has been extended to 15 October 2026. Please see the Call for Papers below for more information. SHADES2026_Call for Paper Текст сайта конференции (https://shades-conference.netlify.app/): SHADES International Conference · 17-18 December 2026 Settlements, Networks, and Change in Bronze Age Western Asia The Doctoral School in Archaeology of Sapienza University of Rome – Curriculum Orientale is pleased to invite submissions for SHADES: Settlements, Networks, and Change in Bronze Age Western Asia, an international conference dedicated to exploring the cultural, social, political, and economic transformations that shaped Western Asia during the Bronze Age. Submit abstract View program About the conference (Call for Paper) Sessions Session 1 - Landscape, Networks and Change The session examines Bronze Age Western Asia as a dynamic arena of human-environment interaction, where settlements, networks, and social transformations unfolded across diverse landscapes. We invite contributions that explore how communities organized and reshaped their territories through patterns of mobility, resource management, and connectivity. With an expanding array of tools - from remote sensing and geophysical survey to GIS analysis and palaeoenvironmental proxies - the field faces an increasing need to refine its interpretive frameworks. This session encourages papers and posters that critically engage with the practical challenges of data acquisition, processing, and integration, prioritizing workflow, calibration, and multi-scalar analysis to develop robust, reproducible strategies for understanding long-term societal change. Session 2 - Public Spaces: Dynamics of Ritual and Power Public spaces played a central role in shaping the political, social, and ideological landscapes of Bronze Age Western Asia. From palaces and administrative complexes to temples, sacred precincts, and other multifunctional buildings, these spaces, both inside and outside cities, actively constructed and negotiated authority, collective identities, and community life. This session explores how public architecture mediated the relationship between cult, power, and society, asking how it functioned not only as an expression of authority but also as a catalyst for settlement development, institutional organisation, interregional connectivity, and long-term social change. At its core lies a central research question: how do public spaces reflect and stimulate social transformation and changes in community life? Interdisciplinary approaches addressing how the built environment not only reflected authority but also actively created and sustained it are especially encouraged. Session 3 - Imagining Trade and Exchange Trade and exchange - in all their forms - played a central role in ancient Western Asia, yet their definition and archaeological visibility remain far from straightforward. This session invites contributions that explore how forms of trade and exchange can be identified through material culture and textual evidence, and the markers that distinguish them. We welcome papers and posters addressing their role in the development of ancient complex societies, the reconstruction of production and distribution networks, the roles of institutions, private actors and intermediaries, and the function of mobility as a system shaped by interactions between people, animals, routes, and places. We also encourage critical reflections on interpretative models, and on the applicability of modern concepts such as value, price, and globalisation to ancient Western Asia. Session 4 - Nexuses and Cultural Trajectories The word nexus derives from the Latin nexus, the past participle of nectere, meaning to bind, weave together, or connect. Its etymology conveys the idea of a bond or interweaving. In archaeology and the social sciences, nexuses refer not simply to connections between elements, but to points of convergence where multiple relations, processes, people, objects, and practices intersect, interact, and generate change. A nexus is thus best understood as a dynamic node of interaction rather than a linear or static link. This session encourages the discussion from the point of view of periodization, material culture, ideas, technologies, settlements and cultural trajectories. Overall, the session aims to foster a critical dialogue on how innovation arises from the process of interaction and entanglement. Session 5 - Documenting the Past, Protecting the Future In a time marked by conflict, displacement, and the political instrumentalization of the past, cultural heritage is not only a fragile legacy to be protected, but also a space for ethical responsibility, dialogue, and shared knowledge. This session explores the role of heritage studies in documenting, preserving, and communicating the past of Western Asia. We welcome papers and posters on tangible and intangible heritage, from settlements, landscapes, and museum collections, to archives, digital records, and community memories. Contributions may discuss conservation, site monitoring, risk assessment, conflict-related damage, looting, museum narratives, repatriation, public engagement, or the use of digital tools, remote sensing, 3D documentation, and open-access data. The session encourages critical reflections on ethics, accessibility, sustainability, and collaborative approaches that connect academic research with local communities and wider audiences. Goals The five thematic sessions welcome contributions employing a wide range of scientifi",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "2f375832a5ce",
+      "title": "Queer Translation(s) in/of African Literature & Culture",
+      "organizer": "African Literature Association",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-02",
+      "event_end": "2027-06-04",
+      "submission_deadline": "2026-10-15",
+      "location": "University of Delaware",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ala_african_lit",
+          "source_name": "African Literature Association",
+          "url": "https://africanlit.org/cfp-queer-translations-in-of-african-literature-culture/",
+          "published_date": "2026-09-11"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Call for Papers African Literature Association Conference University of Delaware June 2-4, 2027 Queer Translation(s) in/of African Literature & Culture Sponsored by the ALA Queer African Studies and Translation Caucuses The Queer African Studies Caucus (QASALA) and the Translation Caucus Read More ... The post CfP: Queer Translation(s) in/of African Literature & Culture first appeared on The African Literature Association .",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "d9b2f98a96c3",
+      "title": "Remembering Queer African Lives: Living Archives, Contested Pasts, and Possible Futures",
+      "organizer": "African Literatures Association",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-02",
+      "event_end": "2027-06-04",
+      "submission_deadline": "2026-10-15",
+      "location": "University of Delaware",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.833,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ala_african_lit",
+          "source_name": "African Literature Association",
+          "url": "https://africanlit.org/cfp-remembering-queer-african-lives-living-archives-contested-pasts-and-possible-futures/",
+          "published_date": "2026-09-11"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "Call For Papers African Literatures Association Annual Meeting University of Delaware June 2-4, 2027 Remembering Queer African Lives: Living Archives, Contested Pasts, and Possible Futures Sponsored by the Queer African Studies Caucus of the African Literature Association (QASALA) Amadou Hampâté Read More ... The post CfP: Remembering Queer African Lives: Living Archives, Contested Pasts, and Possible Futures first appeared on The African Literature Association .",
       "event_kind": "Conference"
     },
     {
@@ -27538,6 +30838,56 @@ window.CONF_DATA = {
         "macroeconomy"
       ],
       "text": "Из ленты анонсов: 2026-09-15 16:40 Call for Papers 2026 Tsinghua PBCSF Winter Finance Forum Tsinghua PBCSF | Beijing, China | December 10, 2026 Tsinghua PBCSF will host the 2026 Tsinghua PBCSF Winter Finance Forum in Beijing on December 10, 2026 . This year’s forum focuses on research on the interactions among financial markets, financial intermediaries, policy, the macroeconomy, and the evolving global financial architecture. We invite high-quality theoretical and empirical papers. Research on China and other emerging economies is particularly welcome, but a China focus is not required. The forum will be small and highly selective, with no parallel sessions and ample time for discussion. A separate invitation-only, closed-door policy roundtable will be held on December 9 , bringing together academic researchers and senior participants from China’s financial policy and regulatory community. Topics of Interest Topics include, but are not limited to: 1. Macro-Finance and Asset Pricing 2. Financial Intermediation and Financial Stability 3. Monetary and Fiscal Policy 4. International Macro-Finance and Geoeconomics 5. Capital Markets and the Real Economy 6. Digital Finance, AI, and the Financial System Submission Guidelines · Please submit a complete paper in PDF format. Submissions must be written in English. · There is no submission fee. · Send submissions to macrofinance@pbcsf.tsinghua.edu.cn with the subject line: “Submission — Paper Title” . Important Dates Submission Deadline: October 18, 2026, 11:59 pm (Beijing time) Notification of Acceptance: October 25, 2026 Forum: December 10, 2026 Organizing and Program Committee Yan Bai , University of Rochester and The Chinese University of Hong Kong Kaiji Chen , Emory University Kai Li , Tsinghua University PBC School of Finance Vincenzo Quadrini , University of Southern California Xiaoyan Zhang , Tsinghua University PBC School of Finance Inquiries: macrofinance@pbcsf.tsinghua.edu.cn",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "0ff6809be347",
+      "title": "Bibliothèques en langues étrangères : histoire(s) d'un phénomène socioculturel (XIXe-XXIe siècle)",
+      "organizer": "Jean-Charles Geslot (UVSQ) et Nicolas Pitsos (BULAC)",
+      "disciplines": [
+        "Social and economic geography (incl. urban studies)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-06-17",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2026-10-19",
+      "location": "UVSQ, campus de Guyancourt",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "uvsq_chcsc_appels",
+          "source_name": "CHCSC, UVSQ / Paris-Saclay (appels à communications)",
+          "url": "https://www.chcsc.uvsq.fr/bibliotheques-en-langues-etrangeres-histoires-dun-phenomene-socioculturel-xixe-xxie-siecle",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: 17 juin 2027 - 18 juin 2027. Appel à communications : colloque organisé par Jean-Charles Geslot (UVSQ) et Nicolas Pitsos (BULAC) Vous êtes ici : CHCSC FR Manifestations scientifiques appels à communications Mis à jour le 29 juin 2026 Imprimer Version PDF Bibliothèques en langues étrangères : histoire(s) d'un phénomène socioculturel (XIXe-XXIe siècle) Appel à communications : colloque organisé par Jean-Charles Geslot (UVSQ) et Nicolas Pitsos (BULAC) du 17 juin 2027 au 18 juin 2027 Les 17 et 18 juin 2027 UVSQ, campus de Guyancourt L’étude des bibliothèques s’inscrit dans un champ disciplinaire situé au carrefour de l’histoire culturelle, de l’histoire sociale, de l’histoire des savoirs, des imaginaires, des politiques et des pratiques culturelles. Ces établissements, les projets qui les sous-tendent, leurs usages et leurs perceptions ont évolué en même temps que les sociétés qui les ont vu naître et fait vivre. Au sein de cet ensemble institutionnel, les bibliothèques en langues étrangères représentent une catégorie à part entière. Des établissements tels que la Bibliothèque polonaise, la BULAC (Bibliothèque universitaire de langues et civilisations) ou avant elle la BIULO (Bibliothèque des langues orientales), les bibliothèques de centres culturels (Cervantes, Camões, Institut italien…), la Bibliothèque de l’association Tourgueniev, la Bibliothèque ukrainienne Simon Petlura, la bibliothèque de l’IMA, ou La Contemporaine, sont seulement certains exemples illustrant cette catégorie. Ce colloque consacré à l’étude, pour la période contemporaine (de la fin du XVIIIe siècle à nos jours) de l’histoire des bibliothèques en langues étrangères, ainsi que des collections en langues étrangères dans les bibliothèques non spécialisées dans ce domaine, qu’elles soient publiques ou privées, vise à contribuer à l’écriture de cette histoire en reconstituant les trajectoires de leurs acteurs (donateurs, bibliothécaires, bienfaiteurs), en retraçant les projets fondateurs (bâtiments construits ou déjà existants convertis en lieux d’accueil des collections), en interrogeant les outils et méthodes de classification et de constitution de leurs collections et en étudiant la manière dont ces institutions ont été implantées dans un tissu urbain et social local, bénéficiant parfois d’un rayonnement à une échelle plus large. Les propositions pourront contribuer aux questionnements suivants – sans caractère d’exclusive : • Comment ont été constituées les collections de ces bibliothèques ? • Quel était le rôle des donateurs, individuels, institutionnels ? • Dans quelle mesure ces collections peuvent-elles constituer des outils de diplomatie culturelle ? • Quel fut le rôle de l’émigration, de l’exil et de la dissidence politique dans la création de ces établissements ? • Quelle est l’histoire des bâtiments qui hébergent ces collections ? • Comment le classement de ces collections reflète-t-il une lecture, une perception du monde, et comment ces bibliothèques participent-elles d’une volonté de rendre plus intelligibles les enjeux géopolitiques de leur époque, notamment dans un contexte colonial et post-colonial ? • Quel est le profil sociologique des publics qui fréquentent ces bibliothèques et la conformité aux publics visés initialement ? • Quelle est la place des lecteurs et lectrices issues de l’immigration ou de l’exil, des personnes réfugiées, des membres des communautés enseignants et étudiantes en langues étrangères ? Ces bibliothèques représentent-elles des lieux de sociabilité pour ces diverses communautés ? • Comment ces institutions s’insèrent-elles dans le paysage culturel de la ville qui les accueille ? Quelles sont leurs interactions et les formes de leur dialogue avec la société locale, à travers notamment leurs actions de valorisation culturelle (ou autres formes de manifestations) ? Les communications pourront concerner une approche monographique (études de cas) ou bien s’inscrire dans une échelle plus petite ; elles pourront également proposer des réflexions de type méthodologique sur les possibilités d’étude de ces bibliothèques (sources notamment). Elles pourront être présentées par des historiennes ou historiens, des spécialistes de bibliothèques issus d’autres disciplines, ou bien par des personnes issues du milieu professionnel ou bénévoles impliquées dans la création, la gestion et/ou l’animation de ces bibliothèques. Modalités de soumission et calendrier Les propositions, d’une page maximum, indiqueront la problématique et les principales idées qu’on se propose de développer, leur adéquation aux divers axes définis ci-dessous, ainsi que les sources utilisées. Elles seront accompagnées d’une brève bio-bibliographie du contributeur ou de la contributrice. Elles sont à adresser jusqu’au 19 octobre , conjointement à : jean-charles.geslot@uvsq.fr et nicolas.pitsos@bulac.fr . Les réponses seront adressées dans le courant du mois de novembre. Le colloque se déroulera à l’Université de Versailles Saint-Quentin-en-Yvelines (site de Guyancourt), les 17 et 18 juin 2027. Une partie des frais pourra être prise en charge par l’organisation du colloque.",
       "event_kind": "Conference"
     },
     {
@@ -28026,6 +31376,55 @@ window.CONF_DATA = {
         "gerontology"
       ],
       "text": "Researchers are invited to submit work for the second annual CenSoc Users Conference, taking place virtually on December 4, 2026 , with an option to attend in person in Berkeley, California. The conference brings together interdisciplinary researchers using CenSoc data to study old-age mortality and disparities by geography, race, and socioeconomic status in the United States. CenSoc datasets link the 1940 U.S. Census with Social Security mortality records and are freely available at censoc.berkeley.edu . Submission deadline: October 31. Please also RSVP if you are interested in attending but do not wish to present. Send submissions and RSVPs here . The post Call for Submissions: 2026 CenSoc Users Conference appeared first on Population Sciences .",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "240de87b0e41",
+      "title": "African Literatures: Materialities, Institutions, Translations",
+      "organizer": "The African Literature Association",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-03-04",
+      "event_end": "2027-03-05",
+      "submission_deadline": "2026-10-31",
+      "location": "Athens",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format",
+        "official_url",
+        "event_start_not_in_text"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ala_african_lit",
+          "source_name": "African Literature Association",
+          "url": "https://africanlit.org/cfp-african-literatures-materialities-institutions-translations/",
+          "published_date": "2026-09-29"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "African Literatures: Materialities, Institutions, Translations A two-day conference to celebrate the launch the African Language Literatures in Translation book series Thursday 4 to Friday 5 March, 2027 University of Georgia, Athens GA Scholars of African literature have long interrogated the Read More ... The post CfP: African Literatures: Materialities, Institutions, Translations first appeared on The African Literature Association .",
       "event_kind": "Conference"
     },
     {
@@ -29291,6 +32690,61 @@ window.CONF_DATA = {
       "event_kind": "Workshop"
     },
     {
+      "id": "858f1f03b1ff",
+      "title": "AWARE-DAYS 2027",
+      "organizer": "gruppo di ricerca AWARE",
+      "disciplines": [
+        "Environmental biotechnology"
+      ],
+      "event_start": "2027-02-04",
+      "event_end": "2027-02-05",
+      "submission_deadline": "2026-11-20",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.85,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "polimi_aware",
+          "source_name": "AWARE, Politecnico di Milano (news)",
+          "url": "https://www.aware.polimi.it/aware-days-2027-anticipazioni-sul-programma-delle-due-giornate/",
+          "published_date": "2026-10-14"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Sono disponibili le prime anticipazioni sul programma degli AWARE-DAYS , l’evento di 2 giorni dedicato ai 10 anni di attività del gruppo di ricerca AWARE. Giorno 1 – 8 a edizione della Giornata di studio “Rifiuti e Life Cycle Thinking” (in italiano) La prima giornata sarà dedicata alla presentazione e alla discussione di contributi scientifici sul tema Il Life Cycle Thinking per decisioni più sostenibili nella gestione di rifiuti e risorse . Vi ricodiamo che la c all for abstracts è aperta e la scadenza per l’invio è stata prorogata al 20 novembre 2026 : vi invitiamo a inviare i vostri contributi cliccando qui . Giorno 2 – Dieci anni di ricerca del gruppo AWARE (in inglese) La mattinata della seconda giornata sarà dedicata alle presentazioni delle attività di ricerca del gruppo AWARE, offrendo l’occasione per ripercorrere i principali temi affrontati e i risultati raggiunti negli ultimi dieci anni. Il pomeriggio ospiterà invece workshop e tavole rotonde con ospiti internazionali , per approfondire le sfide attuali e le prospettive future su temi quali la cooperazione internazionale, la responsabilità estesa del produttore (EPR) e il ruolo della LCA nella riduzione degli impatti ambientali. Ulteriori dettagli sul programma e sulle modalità di iscrizione a entrambe le giornate saranno comunicati prossimamente. Locandina2 AWAREdays (1) Download Vi aspettiamo agli AWARE-DAYS per due giornate di confronto e condivisione!",
+      "event_kind": "Workshop"
+    },
+    {
       "id": "a8b841245003",
       "title": "Giornata di Studio “Rifiuti e Life Cycle Thinking”",
       "organizer": "AWAREdays Rifiuti&LCT",
@@ -29743,6 +33197,60 @@ window.CONF_DATA = {
       ],
       "text": "The Hong Kong Baptist University, in partnership with CMS, invites and funds one doctoral student in migration studies to attend the International Doctoral Symposium 2027: Global Perspectives on Social Problems, Policy, and Practice , hosted on March 8-12, 2027, in Hong Kong. Call for Abstracts The rapid transition toward a digital future, intersecting with ongoing demographic and ecological changes, is reshaping how media and markets influence human well-being globally. Artificial intelligence and digital communication have undoubtedly created new forms of connectivity and social opportunity. Yet, this transformation also introduces complex policy challenges across diverse social arenas. While technological and market evolution can drive economic growth, they often deepen existing inequalities, leading to stark disparities in urban housing, employment, and inclusive development. At the same time, these rapid shifts place new pressures on youth, families, and mental health, while adding complexity to global patterns of migration and displacement. These dynamics disproportionately affect marginalized populations and place significant strain on social service systems and governance models. Addressing these multifaceted issues demands innovative, cross-sector collaboration among state, market, civil society, and philanthropic actors. As these stakeholders navigate their evolving roles, effectively communicating rigorous social research becomes essential to shaping responsive policies and driving meaningful public impact. This doctoral symposium will provide an opportunity for selected doctoral students from nine universities— Fudan University, Hong Kong Baptist University, Nanyang Technological University, Seoul National University, University of British Columbia, University of Chicago, University of Melbourne, University of Michigan, and University of Toronto— to present their work and engage in scholarly exchange and networking with their counterparts around the world. We are particularly interested in abstracts that speak to one of six themes: ⁠AI, Digital Communication, Markets, and Social Inequality ⁠Migration, Displacement, Demographic Change, and Social Policy Urban Inequality, Housing, Work, and Inclusive Development Youth, Families, and Mental Health amid Technological and Ecological Change Philanthropy, Social Innovation, and Cross-Sector Responses to Social Problems Communicating Social Research for Policy and Public Impact The doctoral symposium also aims to establish a sustained network for doctoral students. To facilitate meaningful connections, the program will include dedicated sessions for student networking and scholarly exchange. Additionally, the symposium will feature a specialized Journal Publication Roundtable. Drawing upon the firsthand experiences of recently published doctoral students and established faculty members, this roundtable is designed to provide practical insights into the academic publishing process and support early scholarly career development. Furthermore, the “Doctoral Micro Seed Grant Competition” will be officially launched. This global initiative is designed to catalyze cross-institutional collaboration among doctoral students and accelerate the development of thoughtful, high-impact publications. Doctoral candidates are highly encouraged to seize this opportunity to forge intellectual synergies and translate visionary concepts into rigorous collaborative scholarship. Up to four doctoral students from each university will be selected based on the quality of their proposals and their fit with other submissions. For UBC applicants, the school of social work will select 2 while sociology and migration studies select 2 doctoral students. The symposium will last for five days from March 8-12, 2027 (from Mon to Fri). The symposium will also include site visits to local communities experiencing, and organizations addressing, relevant contemporary social problems. Students are expected to participate fully in all sessions. Contact Information Dr. Mohamed Ibrahim Chair International Committee, School of Social Work, University of British Columbia mohamed.ibrahim@ubc.ca Funding Support The cost of airfare and accommodation (6 nights) for students travelling to Hong Kong from Vancouver will be covered, as will some organized group meals. Flight arrangements will be coordinated collectively, ensuring that you and your university peers arrive in and depart from Hong Kong together. The subsidy is limited to economy class tickets, with a maximum of HKD$16,000 per student. Accommodation will consist of twin rooms shared by two students. PLEASE NOTE : Visa procurement rests with the applicants and eligibility will be decided by the Chinese consulate. Funding Eligibility Funding is available exclusively to UBC CMS affiliates. CMS affiliates at other universities are not eligible. If you are at the University of British Columbia and you are not yet an affiliate, please complete the CMS affiliation form . How to Apply We welcome proposals that align with the conference theme, broadly defined. Submissions are due by November 27, 2026 . The submission package requires the following information: Paper title Abstract (300 words max) Please complete the submission form below. The post Call for Papers: International Doctoral Symposium 2027 appeared first on Centre for Migration Studies .",
       "event_kind": "Symposium"
+    },
+    {
+      "id": "edd25a445276",
+      "title": "2027 SACM Conference",
+      "organizer": "University of Bern",
+      "disciplines": [
+        "Media and communications"
+      ],
+      "event_start": "2027-04-22",
+      "event_end": "2027-04-23",
+      "submission_deadline": "2026-11-27",
+      "location": "Bern",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.817,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "dgs_cfp",
+          "source_name": "Deutsche Gesellschaft für Soziologie (Call for Papers)",
+          "url": "https://www.ikmb.unibe.ch/unibe/portal/fak_wiso/c_dep_sowi/inst_kmb/content/e1819766/e1819767/e1841465/CfP_SGKM_2027_Bern_ger.pdf",
+          "published_date": "2026-11-04"
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "2027 SACM Conference, 22-23 April 2027, University of Bern 2027 SACM CONFERENCE 22-23 April 2027 University of Bern Communication in a Challenged World: From Division to Connection Across contemporary societies and geographies, communication has become simultaneously a force for fragmentation and a potential instrument of repair. Deepening polarization, the erosion of shared epistemic foundations, and the uneven distribution of digital infrastructure are reshaping the conditions under which public discourse occurs with consequences for democratic participation, institutional trust, and social cohesion both in Switzerland and worldwide. Digital transformations, accelerated by rapid advancements in artificial intelligence (AI) and related technologies, have intensified these dynamics by widening existing inequalities and perpetuating a sense of uncertainty and precariousness. Within Western democracies, disinformation and conspiracy narratives have been spreading with unprecedented speed across platforms, undermining the informed deliberation that democratic systems require. Meanwhile, the authority of traditional media and journalism continues to erode as authoritarian models of governance are gaining traction globally. Yet, divisions also create openings and opportunities both for traditional communication actors (e.g., journalistic media or educational institutions) and new ones (e.g., human and AI- powered influencers). In the case of Switzerland, which is one of the world’s leading hubs of AI-driven technological innovation, the technological transformations—and societal changes amplified by them—offer a unique possibility to explore how communication-related shifts bring not only harm but also good by fostering new forms of public debate and political participations, bridging group divides, and identifying new standards and principles for different forms of communication. This conference is organized around the belief that communication research can not only pinpoint these ongoing societal challenges but also bring forward opportunities to bridge divides. We are calling on scholars to tackle these questions, among others, with rigorous research and ideas. KEY QUESTIONS — How can communication practices foster meaningful dialogue across social and political divides? — What strategies reinforce trust in democratic institutions and strengthen resilience against disinformation, propaganda, and hate speech, and how can new AI technologies contribute to these strategies? — How do we build inclusive information ecosystems in which structurally marginalized voices are heard, and what is the role of different technological affordances in strengthening and undermining them? — What do current sociopolitical ruptures and divides demand from communication research, theory, and practice? To address these questions, the overarching theme of the conference is further divided into six interconnected subthemes: 1. Journalism Research Legacy media is losing ground while platform-native news formats and peripheral actors are becoming increasingly present and powerful in the information landscape. Political pressures in newsrooms and ownership concentration further threaten journalistic independence. At the same time, independent and audience-funded media are emerging with unprecedented momentum. Finally, the rise and proliferation of AI-generated content, including but not limited to deepfakes, creates further challenges for journalistic practitioners. These challenges are particularly pronounced in the case of Switzerland with its distinct multilingual media ecosystem and the rapid scale of adoption of new technologies. This subtheme invites research on how journalists navigate disinformation ecosystems, rebuild source credibility, and adapt to professional norms under political pressure and economic precarity. KEY QUESTIONS — How do journalists maintain independence under political and corporate pressure? — What reporting practices effectively counter information pollution without amplifying it? — How does journalism contribute to democratic resilience? — What models sustain quality journalism in under-resourced contexts? 2. Media Education & Media Socialization As algorithmically curated feeds and AI-generated content start dominating information environments, the cultivation of critical media literacies becomes urgent. Media socialization increasingly occurs outside formal institutions, shaped by peers, platforms, and influencers, which also opens critical avenues for research around old and new ways of social media use among the younger and older generation and its implications for wellbeing. Finally, access to quality media education varies dramatically across geographies, socioeconomic contexts, and demographic groups, leading to unequal opportunities for critical media engagement. This subtheme explores how education systems, families, and communities can equip citizens, especially younger generations, to engage constructively with contested information environments, and how they can either reproduce or disrupt existing inequalities in media literacy and education. KEY QUESTIONS — What media literacy interventions help reduce susceptibility to information pollution? — How do sociodemographics shape media socialization outcomes? — Can digital media education foster cross-cutting exposure rather than reinforce echo chambers? — What role do informal educators and influencers play in shaping media norms? 3. Media Policy, Structures & History Regulatory frameworks designed for the broadcast era are straining under platform capitalism and transnational information flows. Historical analysis reveals how media structures have always reflected and reinforced social hierarchies as well as how they can be contested. Today, debates over platform regulation, public media funding, and digital sovereignty carry high democratic stakes. This subtheme examines policy responses to fragmentation and the structural ",
+      "event_kind": "Conference"
     },
     {
       "id": "20a694916ee2",
@@ -30203,6 +33711,55 @@ window.CONF_DATA = {
       ],
       "text": "Say a Body where None. Necromanticism and Thanatological Imagination of the Afterlife in the Modern and Contemporary Age Abstracts deadline : 30 November 2026 Notification of acceptance : 11 December 2026 Registration deadline : 5 February 2027 Provisional programme : available by mid‑December Contact : sayabodywherenoneconference@gmail.com Keynote speakers Dr. Davide Sisto Dr. Katarzyna Nowaczyk-Basinska Format : in-person only (no hybrid/online options) Registration fee : none (free to attend and present) Conference language : English About the conference Today, generative AI does not merely preserve the past: it produces immersive environments in which it becomes inhabitable, explorable, and endlessly restaged. Through thanabots, VR/AR simulations, POV-history trends, and historical vlogs users can now converse with digitally reconstructed figures or experience “a day in” another century. Yet this engagement with the past and its dead is not new. From antiquity to Renaissance, and later through Romanticism and Freud’s theorisation of mourning, Western culture has repeatedly sought forms of proximity to the dead. What distinguishes the present moment is the emergence of an 'age of the undead' in which the modern thanatological paradigm of Necromanticism appears increasingly unsettled. The publication of Winckelmann’s Geschichte der Kunst des Alterthums (1764) marked a decisive shift: the past becomes a “foreign country” (Lowenthal 2019), recoverable archaeologically and spiritually but ontologically irreproducible. Nineteenth‑century necromantic practices – pilgrimages to graves, sepulchral monuments, and literary invocations – thus operated within an ontology of acknowledged loss. However, a structural shift seems to have occurred today. Contemporary generative systems re-stage absence as a consumable spectacle, producing what Penfold‑Mounce (2020) calls “reanimated corpses”, encapsulating the dead within algorithmic systems which are made available on demand. These technologies do not simply evoke the dead, they operationalise them. This raises a fundamental question: does Necromanticism still describe our condition? Tracing the historical roots of such post-life practices from the late eighteenth century onwards, this conference examines the current transformation of the thanatological imagination. Are we witnessing a rupture in our epistemology of death and loss? When did the dead cease to be objects of mourning and become “perfect objects of exploitation” (Lehner 2019)? Do we still inhabit a Romantic regime of absence, or have we entered a post‑Romantic configuration in which the dead are no longer mourned but engineered? Targeted at PGR researchers and early-career scholars across disciplines, the conference seeks to explore our contemporary relationship with the past and its dead, by reassessing Necromanticism (Westover 2012) as a historically bounded occult practice, and by interrogating its validity as an epistemic device today. The temporal scope extends Winckelmann’s disruptive publication through eighteenth-century mesmerism and the birth of the modern medium; nineteenth-century spiritualism, literary necromancy, and post-mortem photography; twentieth century notions of trauma, archive and phantasmatic presence; and into a potential new rupture marked by the twenty-first century AI, deepfakes, avatars, and digital afterlife. Suggested topics We welcome contributions from literature, philosophy, history, art history, media studies, digital humanities, psychology, and social sciences. By deconstructing Necromanticism and questioning its contemporary relevance, the conference invites critical reflections on evocative technologies, archives, simulations, textual survivals, and posthumous practices. Indicative thematic areas include: necromancy, eidolopoeia , textual voice, and the undead; literary afterlives and spectral canons; technologies of resurrection (photography, sound, AI, archives); philosophical reflections on absence, remains, past, data, and traces; artistic practices of haunting, evocation, and re-enactment; practices of mourning and resurrection. Submission guidelines We invite scholars to submit a short abstract (maximum 300 words), with a provisional title , 3-5 keywords , and a biographical note (maximum 150 words) as a PDF attachment to Francesca Luppino at sayabodywherenoneconference@gmail.com by Monday 30 November 2026 . Participants may also be invited to publish their contributions in an edited collection. A registration form for all attendees (speakers and participants) will be available soon. This conference is sponsored by the Humanities Research Centre (HRC) at the University of Warwick. We look forward to your contributions to this interdisciplinary inquiry into afterlife practices, spectral epistemologies, and the shifting configurations of our relationship with the dead. For inquiries, please contact Francesca Luppino at sayabodywherenoneconference@gmail.com. February 27 2027 Wolfson Research Exchange Link opens in a new window University of Warwick Library Organiser: Francesca Luppino Link opens in a new window",
       "event_kind": null
+    },
+    {
+      "id": "aacd0702c21d",
+      "title": "International Symposium on Hydrometeorology: Research, Innovation and Applications",
+      "organizer": "Faculty of Exact and Natural Sciences of the University of Buenos Aires",
+      "disciplines": [
+        "Earth and related environmental sciences"
+      ],
+      "event_start": "2027-03-02",
+      "event_end": "2027-03-05",
+      "submission_deadline": "2026-11-30",
+      "location": "Buenos Aires",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "egu_calendar",
+          "source_name": "EGU (meetings calendar)",
+          "url": "https://sites.google.com/view/prevenir-es/home/symposium2027?authuser=0",
+          "published_date": null
+        }
+      ],
+      "country": "Argentina",
+      "region": "Latin America & Caribbean",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "text": "Из ленты анонсов: International Symposium on Hydrometeorology: Research, Innovation and Applications Buenos Aires, Argentina 2–5 March 2027. In the context of climate change, hydrometeorological extremes become more frequent and severe; mitigating their impact requires a seamless integration of science, technology, and society. This symposium is motivated by the need to bridge the gap between advanced observational networks, physical understanding, predictive modeling, and the end users. Search this site Embedded Files Skip to main content Skip to navigation Prevenir MOTIVA TION As, in the context of climate change, hydrometeorological extremes become more frequent and severe, mitigating their impact requires a seamless integration of science, technology, and society. This symposium is motivated by the need to bridge the gap between advanced observational networks, physical understanding, predictive modeling, and the end users. By bringing together researchers, operational agencies, and decision makers, we aim to build a comprehensive framework that leverages atmospheric and hydrological knowledge for the development of early warning systems for extreme events. The meeting is organized in the framework of the PREVENIR project (prevenir.smn.gob.ar) which involves scientific-technical institutions from Argentina and Japan in an interdisciplinary effort for the development of flash flood early warning systems. The project is funded by the Japan International Cooperation Agency (JICA) and the Japanese Science and Technology Agency (JST). THEMATIC AREAS Measurement and monitoring methodologies (instrumentation and techniques such as Radar- and Satellite-based QPE, LSPIV, etc). Monitoring networks. Atmospheric, hydrological, and hydraulic modeling and forecasting across different scales. Education, communication, and citizen science. Integrated early warning systems. Operational systems. Community services. Users. Decision-making. Climatology and characterization of extreme hydrometeorological events. ABSTRACTS SUBMISSION The template for submitting abstracts is available . It must be submitted via the abstract submission form no later than November 30th . As this is an international symposium, English has been chosen as the main language to facilitate knowledge exchange and encourage interaction among participants from different countries. Therefore, abstracts, oral presentations, and posters must be submitted and presented in English. However, to broaden the reach of the symposium across our region and encourage participation from the local and regional community, please contact the organizing committee at prevenirsatreps@gmail.com to discuss the possibility of delivering your presentation in Spanish. PARTICIPATION AND FEES The participation fees for the sympoisum are as follows: Presenters: AR$ 150 , 000 | 100 USD Attendees: AR $ 75 , 000 Argentinian pesos | 50 USD In this link you will find all the instructions and available payment methods inside the form. Pleas e do it no later than December 18th . For inquiries regarding registration fees or to request a justified fee waiver, please contact the organizing commitee at: prevenirsatreps@gmail.com No matter if you're participating as a speaker or only as attendee, you must fill out the registration form no later than December 18th . VENUE The symposium will take place at the Faculty of Exact and Natural Sciences of the University of Buenos Aires (Buenos Aires, Argentina). ORGANIZING COMMITTEE President s : Dra. Yanina García Skabar Dr. Takemasa Miyoshi Secretaries: Dra. Romina Mezher Ing. Leandro Kazimierski Executive committee: Dra. Milagros Álvarez Imaz Dra. María Eugenia Dillon Dr. Marcelo García Ing. Daniel Grigera Lic. Valentina Rabanal Ing. Mariano Re Dr. Juan Ruiz Dr. Luciano Vidal Scientific committee Dr. Pablo García Prof. Julian Goñi Dr. Paula Maldonado Dr. Sebastián López Ing. Andrés Portigliatti Dr. Manuel Pulido Dra. Paola Salio Contact Mail: prevenirsatreps@gmail.com This event has been supported by Google Sites Report abuse Google Sites Report abuse This site uses cookies from Google to deliver its services and to analyze traffic. Information about your use of this site is shared with Google. By using this site, you agree to its use of cookies. Learn more Got it",
+      "event_kind": "Symposium"
     },
     {
       "id": "d38a9da15033",
@@ -31661,6 +35218,51 @@ window.CONF_DATA = {
       ],
       "text": "52nd Meeting of the European Brain and Behaviour Society (EBBS) County Dublin, Ireland Organiser: Other Website Attendance type(s): In Person Event Dates: 29 Jun—2 Jul 2027 29/06/2027 30/06/2027 01/07/2027 02/07/2027 We are assembling scientists interested in bridging brain and behavior, in health and disease, and using the most innovative theoretical and technical approaches in the neuroscience field. We have a wonderful line up of Plenary speakers and invite you to enrich the programme with excellent Parallel Symposia. EBBS will provide travel awards to attend the meeting on a competitive basis, and there will be an exciting social programme. Please visit this website and check back regularly for updates on this exciting meeting. Contact Details Name: Trinity College Dublin Email: EBBS.2027@azuleon.org URL: https://ebbs-science.org/ Location Trinity College Dublin, Dublin, Ireland FENS News Alert Subscribe to our monthly News Alert, with information about our latest calls and activities. Leave this field empty if you're human: Текст сайта конференции (https://ebbs2027.azuleon.org/): EBBS 2027 Proposals Programme Awards myEBBS2027 Proposals Programme Awards myEBBS2027 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland 52nd Meeting European Brain and Behaviour Society 29 June - 2 July 2027 • Dublin, Ireland Submit your proposal »» Symposium Proposals The European Brain and Behaviour Society (EBBS) invites symposium proposals for the 52nd EBBS Meeting that will take place in Dublin, 29 June - 2 July 2027. Proposals can be submitted from 1 September . Symposia Guidelines The EBBS Programme Committee welcomes excellent symposia that advance our knowledge of the brain and behaviour, in health and disease, using all research approaches. Excellent proposals covering either a hot topic in the field or a novel topic not represented in previous EBBS meetings will be favoured. A symposium may be proposed by any established researcher who did not have a symposium proposal accepted at the EBBS 2025 meeting. Members of the Programme Committee can neither propose a symposium nor be speakers in a symposium. Proposers of successful symposia would be expected to be or become full members of the EBBS * . Each symposium will require one (or two) chairperson(s) and four speakers (the chair may be one of the speakers). Preference will be given to proposals that represent diversity (across age, gender, and origin). Symposia will be two hours long, allowing four talks of approximately 20-25 minutes each, plus time for questions. The selection of symposia will take place in December, handled by members of the EBBS Board and Committee, with results announced to the proposers at the beginning of January 2027. Please note that EBBS cannot cover any travel or registration costs for chairs or speakers of a symposium. Please complete the EBBS symposium proposal form by following this link by 1 December 2026 . For any questions, please contact the EBBS Secretary at secretary@ebbs-science.org . * Being a member of EBBS comes with many advantages, including full FENS membership, at a low fee of 60 EUR per year. Apply for membership at: https://ebbs-science.org/become-a-member Plenary Speakers Ray Dolan UCL / Max Planck Centre for Computational Psychiatry, UK Catherine Dulac Harvard / HHMI Cambridge, MA, USA Liisa Galea CAMH Toronto, Canada Nadine Gogolla Max Planck Institute of Psychiatry Munich, Germany Johannes Gräff EPFL Lausanne, Switzerland Christian Keysers Netherlands Institute for Neuroscience Amsterdam, Netherlands Local Organising Committee Tomás Ryan Trinity College Dublin Áine Kelly Trinity College Dublin Emma Cahill University of Bristol Paul Kenny Mount Sinai School of Medicine, New York Shane O’Mara Trinity College Dublin David Finn University of Galway Dorothy Tse Edge Hill University Thomas McWilliams University of Helsinki Róisín McMackin Trinity College Dublin Save the date to your calendar! Google Calendar Outlook Calendar Apple Calendar With the support of Need more INFORMATION? CONTACT our web support service ©2026 • Powered by Azuleon Meeting Management Systems Privacy Policy",
       "event_kind": null
+    },
+    {
+      "id": "ac623af2b3f2",
+      "title": "Digital History Switzerland 2027 — History and Reproducibility",
+      "organizer": "Laboratory for the History of Science and Technology at EPFL and the Digital Humanities Chair at the University of Geneva",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-09-06",
+      "event_end": "2027-09-08",
+      "submission_deadline": "2026-12-01",
+      "location": "Geneva",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/23/call-for-papers-digital-history-switzerland-2027-history-and-reproducibility/",
+          "published_date": "2026-11-23"
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [],
+      "languages": [],
+      "sections": [],
+      "keywords": [],
+      "text": "The second Digital History Switzerland Conference will take place at the University of Geneva on 6–8 September 2027 under the theme “History and Reproducibility.” The meeting is organised by the Laboratory for the History of Science and Technology at EPFL and the Digital Humanities Chair at the University of Geneva. The conference examines two related … Continue reading \"Call for Papers: Digital History Switzerland 2027 — History and Reproducibility\"",
+      "event_kind": "Conference"
     },
     {
       "id": "220eca22ec13",
@@ -33185,6 +36787,90 @@ window.CONF_DATA = {
       "sections": [],
       "keywords": [],
       "text": "Дата в календаре источника (начало события или срок подачи): 2028-04-25 39th Rhine-Knee Regiomeeting in Quarten, Switzerland Date: 7 - 9 October 2026 The Rhine-Knee Regiomeeting on Structural Biology is a long-standing scientific forum dedicated to fostering exchange among young researchers from the Upper Rhine region and beyond. Founded in 1987 as an informal platform for discussion, the meeting has evolved into a high-level conference showcasing advances in experimental and methodological innovation in integrative structural biology. The meeting promotes exchange among academia, industry, and research infrastructures, with a strong focus on early-career scientists, who are encouraged to present their results to an international audience in a supportive, interactive environment. Deadline for Registration and Abstract Submission: August 31, 2026 Registration Fees (including food and accommodation) Student/PhD/Postdoc: CHF 360 Senior/Other: CHF 440",
+      "event_kind": "Conference"
+    },
+    {
+      "id": "d1514b15ea15",
+      "title": "Exile as a Foreign Body International Conference",
+      "organizer": "Institut des Sciences sociales du Politique, Sorbonne Université, UMR 8224 Eur’ORBEM UXIL & Campus Condorcet",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2026-12-02",
+      "event_end": "2026-12-03",
+      "submission_deadline": "2026-09-13",
+      "location": "Paris Nanterre",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "creees_cfp",
+          "source_name": "CREEES, UT Austin (calls for papers)",
+          "url": "https://sites.utexas.edu/creees/2026/08/04/cfp-exile-as-a-foreign-body-international-conference-sorbonne/",
+          "published_date": "2026-08-04"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [
+        "Discontinuities Between Body, Memory, and Imagination",
+        "Dwelling in Exile: Heterotopias, Provisional Spaces, and Forms of Habitation",
+        "Social, Administrative, and Legal Dimensions",
+        "Exclusion and integration",
+        "Control",
+        "Identification",
+        "Documentation",
+        "Work",
+        "Daily Discipline",
+        "Practices of Self-Care",
+        "Intimacy",
+        "Sexualities",
+        "Ageing",
+        "Illness",
+        "Death"
+      ],
+      "keywords": [
+        "exile",
+        "migration",
+        "body",
+        "memory",
+        "identity",
+        "diaspora",
+        "archives",
+        "literature",
+        "social history",
+        "cultural history",
+        "legal history",
+        "material culture",
+        "political science",
+        "comparative politics",
+        "urban studies"
+      ],
+      "text": "Deadline: September 13, 2026 EXILE AS A FOREIGN BODY International Conference will be held 2–3 December 2026 at Université Paris Nanterre, Institut des Sciences sociales du Politique, Sorbonne Université, UMR 8224 Eur’ORBEM UXIL & Campus Condorcet CALL FOR PAPERS Concept and Rationale This conference proposes to approach the experience of exile in the twentieth century through the lens of the body. The body is understood here as a point of intersection between the material conditions of existence, the institutional mechanisms that frame migration, and the cultural forms through which exile is lived and represented. This perspective seeks to complement approaches that have primarily examined exile through the lenses of memory, identity, cultural circulation, and intellectual transfer. The exiled body is confronted with the demands of everyday life: finding housing, performing often precarious work, adapting to a new social environment, learning new habits, and rebuilding forms of sociability. At the same time, memory remains attached to lost places, temporalities, and forms of belonging, or to those reconstructed through remembrance. The experience of exile thus invites us to examine the complex relationships between the exiled body, memory, and institutions, as well as the tensions and reconfigurations that arise from their encounter. This tension is also produced by the legal, administrative, and political frameworks to which every migrant is subject. The exiled body becomes an identified, documented, and controlled body, sometimes immobilised or displaced by administrative procedures, migration policies, or practices of surveillance. It thus constitutes not only an object of experience, but also an object of government, inscribed within institutions that organise possibilities of integration as well as forms of exclusion. Particular attention will be given to twentieth-century migrations, and more specifically to the migratory waves of the 1920s and 1930s, a period during which new diasporic configurations and new regimes of mobility emerged, continuing to shed light on later migratory experiences. Theoretical and Methodological Framework Without imposing a single theoretical framework, the conference seeks to bring into dialogue several fields of research: the social and cultural history of exile, the sociology and anthropology of migration, legal history, literary and artistic studies, memory studies, and the study of material culture. The reflection builds in particular on works devoted to the social frameworks of memory (Maurice Halbwachs), heterotopias and dispositifs of government (Michel Foucault), and cultural memory (Aleida Assmann). It also engages with historical and sociological research on the politics of exile and asylum, the administration of displaced populations, and the history of the “making of refugees,” notably in the work of Catherine Gousseff, Alexis Spire, Karen Akoka, and Michel Agier. Exile is both a social and historical reality and an object of representation. Literary and artistic works, testimonies, correspondence, and archives reveal the many ways in which bodily experiences of exile are narrated, reworked, and remembered. The conference seeks to bring these different levels of analysis into dialogue by confronting approaches from the humanities and social sciences with literary, artistic, and cultural studies. Breaking Down Disciplinary Boundaries Particular attention will be given to research that places forms of representation of exile in dialogue with the historical realities that underpin them. Spaces of temporary residence — camps, hotels for émigrés, boarding houses, hostels, and other provisional forms of dwelling — may thus be studied in literary works, testimonies, or archives in relation to actual housing practices, reception policies, and the urban context of their time. One of the main aims of this conference is to foster dialogue between approaches that often remain compartmentalised. The material, social, legal, and institutional dimensions of exile — working conditions, forms of dwelling, administrative statuses, migration policies, or practices of control — are frequently studied separately from their representations in literature, the arts, and testimonies. The conference aims to place these perspectives in relation to one another in order to illuminate the multiple dimensions of the experience of exile. From this perspective, the study of the transposition of the material conditions of exile into literary texts goes beyond a purely aesthetic reading. The analysis of specific narrative strategies — whether Vladislav Khodasevich’s “double exposure,” Walter Benjamin’s “porosity” of experience, or Georg Lukács’s “transcendental homelessness” — invites us to question the links between forms of representation of exile and social realities. Bringing literary works into dialogue with testimonies, archives, and other historical sources thus makes it possible to situate individual experiences of exile within the materiality of their social, urban, and institutional environment. RESEARCH AXES Discontinuities Between Body, Memory, and Imagination The fragmentation of the experience of exile, understood as the rupture between the present of everyday life and the lost past. This division manifests itself through the superimposition of spaces and temporalities, in which past and present coexist. The displacements of memory—that is, its shifts and superimpositions—in relation to imagined or lost spaces. The relationships between bodily experience, individual and collective memory, diasporic imaginaries, identities, transmission, and cultural practices. Dwelling in Exile: Heterotopias, Provisional Spaces, and Forms of Habitation Hotels, boarding houses, temporary housing, retirement homes, wandering, hospitality, asylum applications. Places of exile understood as heterotopias, at the intersection of several regimes of space, memory, and belonging. Trans",
       "event_kind": "Conference"
     },
     {

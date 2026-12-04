@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-65f34af4e6ae@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Libertés et émancipations des individus au sein de la f
+ amille et de la vie privée
+DESCRIPTION:https://calenda.org/1447792\nAlways check the details on the or
+ ganizer's website.
+URL:https://calenda.org/1447792
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Libertés et émancipations des individus a
+ u sein de la famille et de la vie privée
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Libertés et émancipations des individus a
+ u sein de la famille et de la vie privée
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Libertés et émancipations des individus au
+  sein de la famille et de la vie privée
+END:VALARM
+END:VEVENT
+END:VCALENDAR

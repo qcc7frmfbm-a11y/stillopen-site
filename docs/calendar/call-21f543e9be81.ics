@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-21f543e9be81@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: 7th International Baltic Symposium on Science and Technol
+ ogy Education (BalticSTE2027)
+DESCRIPTION:Event: 14–17 June 2027\nCity: Šiauliai\nFormat: In person\nh
+ ttp://balticste.com\nAlways check the details on the organizer's website.
+URL:http://balticste.com
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 7th International Baltic Symposium on Scien
+ ce and Technology Education (BalticSTE2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 7th International Baltic Symposium on Scien
+ ce and Technology Education (BalticSTE2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 7th International Baltic Symposium on Scienc
+ e and Technology Education (BalticSTE2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

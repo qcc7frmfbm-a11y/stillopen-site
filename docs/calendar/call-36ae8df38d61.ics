@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-36ae8df38d61@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 45th History of Technology Conference: Invisible Technolo
+ gies
+DESCRIPTION:Event: 12–13 November 2027\nCity: Schlatt/Schaffhausen\nForma
+ t: In person\nhttps://www.icohtec.org/2026/11/18/call-for-papers-45th-hist
+ ory-of-technology-conference-invisible-technologies/\nAlways check the det
+ ails on the organizer's website.
+URL:https://www.icohtec.org/2026/11/18/call-for-papers-45th-history-of-tech
+ nology-conference-invisible-technologies/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 45th History of Technology Conference: Invi
+ sible Technologies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 45th History of Technology Conference: Invi
+ sible Technologies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 45th History of Technology Conference: Invis
+ ible Technologies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

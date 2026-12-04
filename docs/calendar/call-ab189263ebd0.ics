@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ab189263ebd0@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Intelligence artificielle : style(s)\, langue(s) et langa
+ ge(s)
+DESCRIPTION:Event: 15–17 November 2027\nCity: Paris\nhttps://www.fabula.o
+ rg/actualites/138089/intelligence-artificielle-style-s-langue-s-et-langage
+ -s-paris-sorbonne-nouvelle.html\nAlways check the details on the organizer
+ 's website.
+URL:https://www.fabula.org/actualites/138089/intelligence-artificielle-styl
+ e-s-langue-s-et-langage-s-paris-sorbonne-nouvelle.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Intelligence artificielle : style(s)\, lang
+ ue(s) et langage(s)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Intelligence artificielle : style(s)\, lang
+ ue(s) et langage(s)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Intelligence artificielle : style(s)\, langu
+ e(s) et langage(s)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

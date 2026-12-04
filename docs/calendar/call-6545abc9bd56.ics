@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6545abc9bd56@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Imagining Europe: Representations of European Countries i
+ n Modern Korea
+DESCRIPTION:https://calenda.org/1448653\nAlways check the details on the or
+ ganizer's website.
+URL:https://calenda.org/1448653
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Imagining Europe: Representations of Europe
+ an Countries in Modern Korea
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Imagining Europe: Representations of Europe
+ an Countries in Modern Korea
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Imagining Europe: Representations of Europea
+ n Countries in Modern Korea
+END:VALARM
+END:VEVENT
+END:VCALENDAR

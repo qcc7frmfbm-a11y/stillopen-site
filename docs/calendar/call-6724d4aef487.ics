@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6724d4aef487@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: 40 Years of Research in Linguistics and Language Educatio
+ n: Describing\, Sharing\, Transforming / 40 ans de recherche en linguistiq
+ ue et didactique des langues : décrire\, partager\, transformer
+DESCRIPTION:Event: 8–10 December 2027\nFormat: In person\nhttps://lidilem
+ 40.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en
+ \nAlways check the details on the organizer's website.
+URL:https://lidilem40.sciencesconf.org/?forward-action=index&forward-contro
+ ller=index&lang=en
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 40 Years of Research in Linguistics and Lan
+ guage Education: Describing\, Sharing\, Transforming / 40 ans de recherche
+  en linguistique et didactique des langues : décrire\, partager\, transfo
+ rmer
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 40 Years of Research in Linguistics and Lan
+ guage Education: Describing\, Sharing\, Transforming / 40 ans de recherche
+  en linguistique et didactique des langues : décrire\, partager\, transfo
+ rmer
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 40 Years of Research in Linguistics and Lang
+ uage Education: Describing\, Sharing\, Transforming / 40 ans de recherche 
+ en linguistique et didactique des langues : décrire\, partager\, transfor
+ mer
+END:VALARM
+END:VEVENT
+END:VCALENDAR

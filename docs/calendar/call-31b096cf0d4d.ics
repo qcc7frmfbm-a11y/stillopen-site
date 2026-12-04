@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-31b096cf0d4d@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: In the Works: Emerging Scholars on Technology and Society
+  in Asia
+DESCRIPTION:Event: 18 March 2027\nCity: Science Center 465\, Harvard Univer
+ sity\, 1 Oxford Street\, Cambridge\, MA\nFormat: In person\nhttps://forms.
+ gle/fc6fbXsZmeMw6WAu7\nAlways check the details on the organizer's website
+ .
+URL:https://forms.gle/fc6fbXsZmeMw6WAu7
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: In the Works: Emerging Scholars on Technolo
+ gy and Society in Asia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: In the Works: Emerging Scholars on Technolo
+ gy and Society in Asia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: In the Works: Emerging Scholars on Technolog
+ y and Society in Asia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

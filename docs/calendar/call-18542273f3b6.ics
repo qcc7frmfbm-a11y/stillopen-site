@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-18542273f3b6@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Écrire depuis l’exil\, dire la blessure : l’œuvre t
+ ransnationale au miroir des violences congolaises
+DESCRIPTION:https://africanlit.org/cfp-ecrire-depuis-lexil-dire-la-blessure
+ -loeuvre-transnationale-au-miroir-des-violences-congolaises/\nAlways check
+  the details on the organizer's website.
+URL:https://africanlit.org/cfp-ecrire-depuis-lexil-dire-la-blessure-loeuvre
+ -transnationale-au-miroir-des-violences-congolaises/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Écrire depuis l’exil\, dire la blessure 
+ : l’œuvre transnationale au miroir des violences congolaises
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Écrire depuis l’exil\, dire la blessure 
+ : l’œuvre transnationale au miroir des violences congolaises
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Écrire depuis l’exil\, dire la blessure :
+  l’œuvre transnationale au miroir des violences congolaises
+END:VALARM
+END:VEVENT
+END:VCALENDAR

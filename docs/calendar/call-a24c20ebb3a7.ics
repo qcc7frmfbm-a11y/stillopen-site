@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a24c20ebb3a7@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Linguistic Variation in Romance-based Creole Languages
+DESCRIPTION:Event: 27–30 September 2027\nCity: Gießen\nFormat: In person
+ \nhttps://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/Ca
+ nesNapoles/romanistiktagSek8_2027en.pdf\nAlways check the details on the o
+ rganizer's website.
+URL:https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/C
+ anesNapoles/romanistiktagSek8_2027en.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Linguistic Variation in Romance-based Creol
+ e Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Linguistic Variation in Romance-based Creol
+ e Languages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Linguistic Variation in Romance-based Creole
+  Languages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

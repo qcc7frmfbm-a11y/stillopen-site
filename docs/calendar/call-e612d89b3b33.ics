@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e612d89b3b33@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 19th ACM Web Science Conference
+DESCRIPTION:Event: 25–28 May 2027\nCity: WebSci '27 All Day\nhttps://webs
+ ci27.webscience.org\nAlways check the details on the organizer's website.
+URL:https://websci27.webscience.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 19th ACM Web Science Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 19th ACM Web Science Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 19th ACM Web Science Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

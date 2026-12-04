@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c4ff33d16c64@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Du CECR à la classe : une approche actionnelle équitabl
+ e et inclusive en français langue seconde dans les universités canadienn
+ es
+DESCRIPTION:Event: 26–29 May 2027\nCity: Université de l’Île-du-Princ
+ e-Edouard\nFormat: In person\nhttps://www.fabula.org/actualites/138211/du-
+ cecr-a-la-classe-une-approche-actionnelle.html\nAlways check the details o
+ n the organizer's website.
+URL:https://www.fabula.org/actualites/138211/du-cecr-a-la-classe-une-approc
+ he-actionnelle.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Du CECR à la classe : une approche actionn
+ elle équitable et inclusive en français langue seconde dans les universi
+ tés canadiennes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Du CECR à la classe : une approche actionn
+ elle équitable et inclusive en français langue seconde dans les universi
+ tés canadiennes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Du CECR à la classe : une approche actionne
+ lle équitable et inclusive en français langue seconde dans les universit
+ és canadiennes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

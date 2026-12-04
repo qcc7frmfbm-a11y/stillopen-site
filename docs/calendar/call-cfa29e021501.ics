@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cfa29e021501@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Third International History of Knowledge Conference
+DESCRIPTION:Event: 25–27 August 2027\nCity: Utrecht\nFormat: In person\nh
+ ttps://www.icohtec.org/2026/11/29/call-for-contributions-third-internation
+ al-history-of-knowledge-conference-utrecht-2027/\nAlways check the details
+  on the organizer's website.
+URL:https://www.icohtec.org/2026/11/29/call-for-contributions-third-interna
+ tional-history-of-knowledge-conference-utrecht-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Third International History of Knowledge Co
+ nference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Third International History of Knowledge Co
+ nference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Third International History of Knowledge Con
+ ference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

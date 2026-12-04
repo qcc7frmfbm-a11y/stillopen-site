@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-31e6b4e95443@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Deadline: 3. und 4. Generation von Nachkommen nationalsozialistisch
+ er Verfolgung und Täterschaft – Perspektiven auf Narrative\, Partizipat
+ ion und Formen der Verarbeitung
+DESCRIPTION:Event: 19–20 March 2027\nCity: Hamburg\nFormat: In person\nht
+ tps://www.hsozkult.de/event/id/event-165998\nAlways check the details on t
+ he organizer's website.
+URL:https://www.hsozkult.de/event/id/event-165998
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 3. und 4. Generation von Nachkommen nationa
+ lsozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrativ
+ e\, Partizipation und Formen der Verarbeitung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 3. und 4. Generation von Nachkommen nationa
+ lsozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrativ
+ e\, Partizipation und Formen der Verarbeitung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 3. und 4. Generation von Nachkommen national
+ sozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrative
+ \, Partizipation und Formen der Verarbeitung
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e9e02690217b@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: CERNAI Workshop on Normative Generics
+DESCRIPTION:Event: 7–8 April 2027\nhttps://linguistlist.org/issues/37/398
+ 5/\nAlways check the details on the organizer's website.
+URL:https://linguistlist.org/issues/37/3985/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CERNAI Workshop on Normative Generics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CERNAI Workshop on Normative Generics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CERNAI Workshop on Normative Generics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

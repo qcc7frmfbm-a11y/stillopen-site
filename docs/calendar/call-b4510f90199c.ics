@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b4510f90199c@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Deadline: Ecoterrorism: Discourses\, Fictions\, Representations
+DESCRIPTION:Event: 7–8 June 2028\nhttps://calenda.org/1447943\nAlways che
+ ck the details on the organizer's website.
+URL:https://calenda.org/1447943
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ecoterrorism: Discourses\, Fictions\, Repre
+ sentations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ecoterrorism: Discourses\, Fictions\, Repre
+ sentations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ecoterrorism: Discourses\, Fictions\, Repres
+ entations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

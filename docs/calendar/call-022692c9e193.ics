@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-022692c9e193@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: L'infra-ordinaire dans les pratiques langagières\, litt
+ éraires\, artistiques et didactiques
+DESCRIPTION:Event: 26–27 April 2027\nCity: Kairouan\nFormat: In person\nh
+ ttps://www.fabula.org/actualites/138200/l-infra-ordinaire-dans-les-pratiqu
+ es-langagieres-litteraires-artistiques-et-didactiques.html\nAlways check t
+ he details on the organizer's website.
+URL:https://www.fabula.org/actualites/138200/l-infra-ordinaire-dans-les-pra
+ tiques-langagieres-litteraires-artistiques-et-didactiques.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: L'infra-ordinaire dans les pratiques langag
+ ières\, littéraires\, artistiques et didactiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: L'infra-ordinaire dans les pratiques langag
+ ières\, littéraires\, artistiques et didactiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: L'infra-ordinaire dans les pratiques langagi
+ ères\, littéraires\, artistiques et didactiques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

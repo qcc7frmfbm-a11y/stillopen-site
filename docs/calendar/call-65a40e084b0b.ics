@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-65a40e084b0b@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Deadline: The Romantic Studies Association of Australasia Conferenc
+ e
+DESCRIPTION:Event: 18–20 November 2027\nhttps://cems.anu.edu.au/2026/06/c
+ fp-the-romantic-studies-association-of-australasia-conference-2027/\nAlway
+ s check the details on the organizer's website.
+URL:https://cems.anu.edu.au/2026/06/cfp-the-romantic-studies-association-of
+ -australasia-conference-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Romantic Studies Association of Austral
+ asia Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Romantic Studies Association of Austral
+ asia Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Romantic Studies Association of Australa
+ sia Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

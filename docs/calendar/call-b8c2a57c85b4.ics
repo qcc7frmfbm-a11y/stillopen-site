@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b8c2a57c85b4@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Global Mobility Humanities Conference
+DESCRIPTION:Event: 28–30 October 2027\nCity: Seoul\nFormat: In person\nht
+ tps://www.icohtec.org/2026/11/29/call-for-papers-and-sessions-global-mobil
+ ity-humanities-conference-seoul-2027/\nAlways check the details on the org
+ anizer's website.
+URL:https://www.icohtec.org/2026/11/29/call-for-papers-and-sessions-global-
+ mobility-humanities-conference-seoul-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Global Mobility Humanities Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Global Mobility Humanities Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Global Mobility Humanities Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

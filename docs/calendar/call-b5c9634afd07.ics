@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b5c9634afd07@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Femmes et football France 2019–Brésil 2027 : progressi
+ on\, stagnation ou régression du football féminin français ?
+DESCRIPTION:Event: 24–25 June 2027\nCity: Rouen\nFormat: In person\nhttps
+ ://calenda.org/1446432\nAlways check the details on the organizer's websit
+ e.
+URL:https://calenda.org/1446432
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Femmes et football France 2019–Brésil 20
+ 27 : progression\, stagnation ou régression du football féminin françai
+ s ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Femmes et football France 2019–Brésil 20
+ 27 : progression\, stagnation ou régression du football féminin françai
+ s ?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Femmes et football France 2019–Brésil 202
+ 7 : progression\, stagnation ou régression du football féminin français
+  ?
+END:VALARM
+END:VEVENT
+END:VCALENDAR

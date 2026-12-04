@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6797a3f8e6bd@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Borders Under the Microscope: Methodologies in Border Stu
+ dies
+DESCRIPTION:https://calenda.org/1446951\nAlways check the details on the or
+ ganizer's website.
+URL:https://calenda.org/1446951
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Borders Under the Microscope: Methodologies
+  in Border Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Borders Under the Microscope: Methodologies
+  in Border Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Borders Under the Microscope: Methodologies 
+ in Border Studies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-71cf47409419@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: The Slavonic Metaphrasis of Byzantine Compilation Literat
+ ure
+DESCRIPTION:Event: 8–10 September 2027\nFormat: In person\nhttps://calend
+ a.org/1447882\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1447882
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Slavonic Metaphrasis of Byzantine Compi
+ lation Literature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Slavonic Metaphrasis of Byzantine Compi
+ lation Literature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Slavonic Metaphrasis of Byzantine Compil
+ ation Literature
+END:VALARM
+END:VEVENT
+END:VCALENDAR

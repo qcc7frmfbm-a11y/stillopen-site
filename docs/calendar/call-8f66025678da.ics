@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8f66025678da@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Deadline: 20th Pan-European Conference on International Relations
+DESCRIPTION:Event: 14–17 September 2027\nCity: Ljubljana\nFormat: In pers
+ on\nhttps://eisa-net.org/pec-2027\nAlways check the details on the organiz
+ er's website.
+URL:https://eisa-net.org/pec-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 20th Pan-European Conference on Internation
+ al Relations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 20th Pan-European Conference on Internation
+ al Relations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 20th Pan-European Conference on Internationa
+ l Relations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-561585b77a62@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Douglas Stuart: Gender\, Class and Culture in Contemporar
+ y Scotland
+DESCRIPTION:Event: 6–8 October 2027\nhttps://www.fabula.org/actualites/13
+ 8258/douglas-stuart-gender-class-and-culture-in-contemporary-scotland.html
+ \nAlways check the details on the organizer's website.
+URL:https://www.fabula.org/actualites/138258/douglas-stuart-gender-class-an
+ d-culture-in-contemporary-scotland.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Douglas Stuart: Gender\, Class and Culture 
+ in Contemporary Scotland
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Douglas Stuart: Gender\, Class and Culture 
+ in Contemporary Scotland
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Douglas Stuart: Gender\, Class and Culture i
+ n Contemporary Scotland
+END:VALARM
+END:VEVENT
+END:VCALENDAR

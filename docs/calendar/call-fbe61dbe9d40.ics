@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-fbe61dbe9d40@still-open
+DTSTAMP:20261204T034246Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Sorties de guerre en Océanie\, 1767-1945
+DESCRIPTION:Event: 26–27 October 2027\nCity: French Polynesia\nFormat: In
+  person\nhttps://calenda.org/1446689\nAlways check the details on the orga
+ nizer's website.
+URL:https://calenda.org/1446689
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Sorties de guerre en Océanie\, 1767-1945
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Sorties de guerre en Océanie\, 1767-1945
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Sorties de guerre en Océanie\, 1767-1945
+END:VALARM
+END:VEVENT
+END:VCALENDAR
