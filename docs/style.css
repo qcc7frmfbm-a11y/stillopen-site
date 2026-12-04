@@ -867,6 +867,15 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 .5px color-mix(in srgb, var(--text) 28%, transparent);
 }
 .dgroup-fields label .cflag { width: 16px; height: 12px; margin: 0 2px 0 0; align-self: center; }
+/* метка формата: Online – зелёная, Hybrid – синяя (по образцу PhilEvents) */
+.fmtb {
+  display: inline-flex; align-items: center; gap: 4px; margin-left: 4px; padding: 1px 8px 1px 6px;
+  border-radius: 999px; font-size: .78rem; font-weight: 600; line-height: 1.5; vertical-align: .08em;
+  white-space: nowrap; color: var(--fc); background: color-mix(in srgb, var(--fc) 13%, transparent);
+}
+.fmtb svg { width: 1.1em; height: 1.1em; flex: none; }
+.fmtb-online { --fc: var(--green-tx); }
+.fmtb-hybrid { --fc: var(--accent); }
 .entry .flags { margin: 6px 0 0; }
 .entry .match { margin: 8px 0 0; }
 .entry .more { margin: 8px 0 0; }

@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=25456981d9">
+<link rel="stylesheet" href="style.css?v=9a6ef2884d">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -783,7 +783,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=bd6811a486"></script>
+<script src="data.js?v=747ac3d8cc"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -995,6 +995,24 @@ function whenWhere(c) {
   if (f === "hybrid") t += place ? " and online" : ", hybrid";
   else if (f === "in person") t += ", in person";
   return t;
+}
+// карточка: Online и Hybrid – плашкой (fmtBadge), тогда в строке слово не повторяется
+const FMT_BADGE = {online: ["Online", '<path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.6a10 10 0 0 1 14 0"/><path d="M8.5 16.4a5 5 0 0 1 7 0"/><path d="M12 20h.01"/>'],
+                   hybrid: ["Hybrid", '<circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 8.5a5.5 5.5 0 0 1 6 0"/><path d="M17.2 11.7a2.6 2.6 0 0 1 2.6 0"/>']};
+function cardWhere(c) {
+  const f = (c.format || "").toLowerCase();
+  if (!FMT_BADGE[f]) return whenWhere(c);
+  const when = (c.event_start || c.event_end) ? fmtRange(c.event_start, c.event_end) : "Dates not announced";
+  const place = fmtPlace(c);
+  return when + (place && f === "hybrid" ? ` in ${place}` : "");
+}
+function fmtBadge(c) {
+  const f = (c.format || "").toLowerCase();
+  if (!FMT_BADGE[f]) return null;
+  const b = el("span", "fmtb fmtb-" + f);
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + FMT_BADGE[f][1] + "</svg>";
+  b.appendChild(document.createTextNode(FMT_BADGE[f][0]));
+  return b;
 }
 // кто может подавать (eligibility.py; те же подписи – в Python: elig_facts)
 const ELIG_LEVELS = ["undergraduate", "masters", "phd"];
@@ -1366,9 +1384,11 @@ function render(items, help) {
       h2.prepend(nm, " ");
     }
     body.appendChild(h2);
-    const ww = el("p", "ww", whenWhere(c));
-    const fimg = flagImg(c.country);
+    const ww = el("p", "ww", cardWhere(c));
+    const fimg = (c.format || "").toLowerCase() === "online" ? null : flagImg(c.country);  // онлайн – без флага
     if (fimg) ww.prepend(fimg);
+    const fb = fmtBadge(c);
+    if (fb) ww.append(" ", fb);
     body.appendChild(ww);
     const fx = cardFacts(c);
     if (fx.length) {
