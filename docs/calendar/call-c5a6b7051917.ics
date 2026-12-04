@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c5a6b7051917@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Deadline: XXIst Congress of the International Association of Buddhi
+ st Studies (IABS)
+DESCRIPTION:Event: 30 July – 4 August 2028\nCity: British Columbia\nForma
+ t: In person\nhttps://event.fourwaves.com/ubc-iabs2028\nAlways check the d
+ etails on the organizer's website.
+URL:https://event.fourwaves.com/ubc-iabs2028
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: XXIst Congress of the International Associa
+ tion of Buddhist Studies (IABS)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: XXIst Congress of the International Associa
+ tion of Buddhist Studies (IABS)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: XXIst Congress of the International Associat
+ ion of Buddhist Studies (IABS)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

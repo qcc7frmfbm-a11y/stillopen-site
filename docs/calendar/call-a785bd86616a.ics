@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a785bd86616a@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deadline: Workshop on Development and Acquisition of Preverbal Synt
+ ax and Semantics
+DESCRIPTION:Event: 14–15 June 2027\nCity: Bellaterra\, Barcelona\nFormat:
+  In person\nhttps://linguistlist.org/issues/37/4056/\nAlways check the det
+ ails on the organizer's website.
+URL:https://linguistlist.org/issues/37/4056/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Development and Acquisition of 
+ Preverbal Syntax and Semantics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Development and Acquisition of 
+ Preverbal Syntax and Semantics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Development and Acquisition of P
+ reverbal Syntax and Semantics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

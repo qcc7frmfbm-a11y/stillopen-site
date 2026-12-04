@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cec9f23474c9@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Rechtsautoritäre Zukunftsentwürfe zwischen Technofuturi
+ smus und Naturideal
+DESCRIPTION:Event: 24–25 June 2027\nCity: Berlin\nFormat: In person\nhttp
+ s://soziologie.de/call-for-papers/news/article/rechtsautoritaere-zukunftse
+ ntwuerfe-zwischen-technofuturismus-und-naturideal\nAlways check the detail
+ s on the organizer's website.
+URL:https://soziologie.de/call-for-papers/news/article/rechtsautoritaere-zu
+ kunftsentwuerfe-zwischen-technofuturismus-und-naturideal
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rechtsautoritäre Zukunftsentwürfe zwische
+ n Technofuturismus und Naturideal
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rechtsautoritäre Zukunftsentwürfe zwische
+ n Technofuturismus und Naturideal
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rechtsautoritäre Zukunftsentwürfe zwischen
+  Technofuturismus und Naturideal
+END:VALARM
+END:VEVENT
+END:VCALENDAR

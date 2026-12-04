@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6199b82e1d2c@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Great Expectations
+DESCRIPTION:Event: 3 June 2027\nCity: LSE\nFormat: In person\nhttps://www.l
+ se.ac.uk/economic-history/seminars/workshops/2026-27/great-expectations\nA
+ lways check the details on the organizer's website.
+URL:https://www.lse.ac.uk/economic-history/seminars/workshops/2026-27/great
+ -expectations
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Great Expectations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Great Expectations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Great Expectations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

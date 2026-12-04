@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f513ad4a9c92@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: Femmes en mouvement : réseaux interurbains et enjeux pol
+ itiques des mobilités dans les mouvements pour les droits des femmes\, XV
+ IIIe-XXIe s.
+DESCRIPTION:Event: 3–4 June 2027\nCity: Champs-sur-Marne\nFormat: In pers
+ on\nhttps://www.fabula.org/actualites/138311/femmes-en-mouvement-reseaux-i
+ nterurbains-et-enjeux-politiques-des.html\nAlways check the details on the
+  organizer's website.
+URL:https://www.fabula.org/actualites/138311/femmes-en-mouvement-reseaux-in
+ terurbains-et-enjeux-politiques-des.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Femmes en mouvement : réseaux interurbains
+  et enjeux politiques des mobilités dans les mouvements pour les droits d
+ es femmes\, XVIIIe-XXIe s.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Femmes en mouvement : réseaux interurbains
+  et enjeux politiques des mobilités dans les mouvements pour les droits d
+ es femmes\, XVIIIe-XXIe s.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Femmes en mouvement : réseaux interurbains 
+ et enjeux politiques des mobilités dans les mouvements pour les droits de
+ s femmes\, XVIIIe-XXIe s.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

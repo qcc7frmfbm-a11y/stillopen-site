@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f1affc1abc1c@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: THE 32nd ANNUAL DICKENS SOCIETY SYMPOSIUM: DICKENS ROCKS!
+DESCRIPTION:Format: Online\nhttps://victorianist.wordpress.com/2026/11/03/c
+ fp-the-32nd-annual-dickens-society-symposium-dickens-rocks-virtual-12-15-j
+ uly-2027/\nAlways check the details on the organizer's website.
+URL:https://victorianist.wordpress.com/2026/11/03/cfp-the-32nd-annual-dicke
+ ns-society-symposium-dickens-rocks-virtual-12-15-july-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: THE 32nd ANNUAL DICKENS SOCIETY SYMPOSIUM: 
+ DICKENS ROCKS!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: THE 32nd ANNUAL DICKENS SOCIETY SYMPOSIUM: 
+ DICKENS ROCKS!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: THE 32nd ANNUAL DICKENS SOCIETY SYMPOSIUM: D
+ ICKENS ROCKS!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

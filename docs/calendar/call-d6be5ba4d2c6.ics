@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d6be5ba4d2c6@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Perspectives on Reflexivity and Reference: Between Gramma
+ r and Discourse
+DESCRIPTION:Event: 3–4 June 2027\nCity: Graz\nFormat: In person\nhttps://
+ sites.google.com/view/prefer2027/\nAlways check the details on the organiz
+ er's website.
+URL:https://sites.google.com/view/prefer2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Perspectives on Reflexivity and Reference: 
+ Between Grammar and Discourse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Perspectives on Reflexivity and Reference: 
+ Between Grammar and Discourse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Perspectives on Reflexivity and Reference: B
+ etween Grammar and Discourse
+END:VALARM
+END:VEVENT
+END:VCALENDAR

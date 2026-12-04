@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-824ad82fdecf@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: Fifth World Conference for Religious Dialogue and Coopera
+ tion
+DESCRIPTION:Event: 13–17 June 2027\nCity: Ohrid\nFormat: In person\nhttps
+ ://soziologie.de/call-for-papers/news/article/default-2bc4b8a9936f16d5b903
+ 3d892f9198c0\nAlways check the details on the organizer's website.
+URL:https://soziologie.de/call-for-papers/news/article/default-2bc4b8a9936f
+ 16d5b9033d892f9198c0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Fifth World Conference for Religious Dialog
+ ue and Cooperation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Fifth World Conference for Religious Dialog
+ ue and Cooperation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Fifth World Conference for Religious Dialogu
+ e and Cooperation
+END:VALARM
+END:VEVENT
+END:VCALENDAR

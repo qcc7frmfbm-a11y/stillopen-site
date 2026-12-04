@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-029faffc4d81@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: PROXY: Crossing the Boundaries XXXII
+DESCRIPTION:Event: 2 April 2027\nCity: Binghamton\nFormat: In person\nhttps
+ ://ctbbinghamton.cargo.site\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://ctbbinghamton.cargo.site
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: PROXY: Crossing the Boundaries XXXII
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: PROXY: Crossing the Boundaries XXXII
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: PROXY: Crossing the Boundaries XXXII
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b3c027fb05bb@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Beyond the Monument: The 70th Anniversary of the Auschwit
+ z-Birkenau International Competition
+DESCRIPTION:Event: 7–9 April 2027\nCity: Berlin\nFormat: In person\nhttps
+ ://berlin.instytutpileckiego.pl/de/news/call-for-papers-beyond-the-monumen
+ t-conference\nAlways check the details on the organizer's website.
+URL:https://berlin.instytutpileckiego.pl/de/news/call-for-papers-beyond-the
+ -monument-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Beyond the Monument: The 70th Anniversary o
+ f the Auschwitz-Birkenau International Competition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Beyond the Monument: The 70th Anniversary o
+ f the Auschwitz-Birkenau International Competition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Beyond the Monument: The 70th Anniversary of
+  the Auschwitz-Birkenau International Competition
+END:VALARM
+END:VEVENT
+END:VCALENDAR

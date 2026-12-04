@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bdb16c503a1c@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Crafting Judaism. Production\, Trade\, and Styles of Jewi
+ sh Ritual Objects from the Middle Ages until Today
+DESCRIPTION:Event: 7–9 June 2027\nCity: Vienna\nFormat: In person\nhttp:/
+ /www.injoest.ac.at/en\nAlways check the details on the organizer's website
+ .
+URL:http://www.injoest.ac.at/en
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Crafting Judaism. Production\, Trade\, and 
+ Styles of Jewish Ritual Objects from the Middle Ages until Today
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Crafting Judaism. Production\, Trade\, and 
+ Styles of Jewish Ritual Objects from the Middle Ages until Today
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Crafting Judaism. Production\, Trade\, and S
+ tyles of Jewish Ritual Objects from the Middle Ages until Today
+END:VALARM
+END:VEVENT
+END:VCALENDAR

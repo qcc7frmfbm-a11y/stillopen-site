@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1b9b84f33bfe@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: The Rolling Traces of War Hungarian Perceptions of the Se
+ cond World War
+DESCRIPTION:Event: 15–16 September 2027\nCity: Budapest\nFormat: In perso
+ n\nhttps://hdke.hu/en/call-for-papers-the-rolling-traces-of-war-perception
+ s-of-the-second-world-war-in-hungary/\nAlways check the details on the org
+ anizer's website.
+URL:https://hdke.hu/en/call-for-papers-the-rolling-traces-of-war-perception
+ s-of-the-second-world-war-in-hungary/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Rolling Traces of War Hungarian Percept
+ ions of the Second World War
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Rolling Traces of War Hungarian Percept
+ ions of the Second World War
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Rolling Traces of War Hungarian Percepti
+ ons of the Second World War
+END:VALARM
+END:VEVENT
+END:VCALENDAR

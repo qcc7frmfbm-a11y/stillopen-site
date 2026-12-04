@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-69547d8e85e0@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: 11. Dortmunder Symposium der Empirischen Bildungsforschun
+ g
+DESCRIPTION:Event: 10–11 June 2027\nCity: Dortmund\nFormat: In person\nht
+ tps://ifs.ep.tu-dortmund.de/symposium\nAlways check the details on the org
+ anizer's website.
+URL:https://ifs.ep.tu-dortmund.de/symposium
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 11. Dortmunder Symposium der Empirischen Bi
+ ldungsforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 11. Dortmunder Symposium der Empirischen Bi
+ ldungsforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 11. Dortmunder Symposium der Empirischen Bil
+ dungsforschung
+END:VALARM
+END:VEVENT
+END:VCALENDAR

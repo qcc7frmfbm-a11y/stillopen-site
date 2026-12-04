@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c3beb6607ccf@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Unexpected Journeys: New Pathways through Iberian History
+DESCRIPTION:Event: 22–25 June 2027\nCity: Exeter College\, University of 
+ Oxford\nFormat: In person\nhttps://medieval.ox.ac.uk/cfp-unexpected-journe
+ ys-new-pathways-through-iberian-history/\nAlways check the details on the 
+ organizer's website.
+URL:https://medieval.ox.ac.uk/cfp-unexpected-journeys-new-pathways-through-
+ iberian-history/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Unexpected Journeys: New Pathways through I
+ berian History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Unexpected Journeys: New Pathways through I
+ berian History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Unexpected Journeys: New Pathways through Ib
+ erian History
+END:VALARM
+END:VEVENT
+END:VCALENDAR

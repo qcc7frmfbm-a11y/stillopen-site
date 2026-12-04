@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-89d041ef90c5@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 14. Workshop zur Jugendbewegungsforschung
+DESCRIPTION:Event: 21–23 May 2027\nCity: Witzenhausen\nFormat: In person\
+ nhttps://www.burgludwigstein.de/forschen/veranstaltungen/workshop-jugendbe
+ wegungsforschung\nAlways check the details on the organizer's website.
+URL:https://www.burgludwigstein.de/forschen/veranstaltungen/workshop-jugend
+ bewegungsforschung
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 14. Workshop zur Jugendbewegungsforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 14. Workshop zur Jugendbewegungsforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 14. Workshop zur Jugendbewegungsforschung
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ad622a029c8c@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Rethinking Latin America and the Caribbean in the Light o
+ f Bartolomé de las Casas: Historical Memory\, Legal Reasoning\, and Imagi
+ ning Collective Identities
+DESCRIPTION:Event: 31 May – 3 June 2028\nCity: Distrito Capital de Bogot
+ á\nFormat: In person\nhttps://lascasianstudies.org/conference\nAlways che
+ ck the details on the organizer's website.
+URL:https://lascasianstudies.org/conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rethinking Latin America and the Caribbean 
+ in the Light of Bartolomé de las Casas: Historical Memory\, Legal Reasoni
+ ng\, and Imagining Collective Identities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rethinking Latin America and the Caribbean 
+ in the Light of Bartolomé de las Casas: Historical Memory\, Legal Reasoni
+ ng\, and Imagining Collective Identities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rethinking Latin America and the Caribbean i
+ n the Light of Bartolomé de las Casas: Historical Memory\, Legal Reasonin
+ g\, and Imagining Collective Identities
+END:VALARM
+END:VEVENT
+END:VCALENDAR

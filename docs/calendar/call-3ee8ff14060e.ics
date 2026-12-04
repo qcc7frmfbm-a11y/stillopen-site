@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3ee8ff14060e@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Intersecting Inequalities: Race\, Gender\, and Neoliberal
+ ism in U.S. Migration Governance
+DESCRIPTION:Event: 30 September – 1 October 2027\nCity: Passau\nFormat: I
+ n person\nhttps://www.intersectional-inequalities.de/english/migration-gov
+ ernance/\nAlways check the details on the organizer's website.
+URL:https://www.intersectional-inequalities.de/english/migration-governance
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Intersecting Inequalities: Race\, Gender\, 
+ and Neoliberalism in U.S. Migration Governance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Intersecting Inequalities: Race\, Gender\, 
+ and Neoliberalism in U.S. Migration Governance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Intersecting Inequalities: Race\, Gender\, a
+ nd Neoliberalism in U.S. Migration Governance
+END:VALARM
+END:VEVENT
+END:VCALENDAR

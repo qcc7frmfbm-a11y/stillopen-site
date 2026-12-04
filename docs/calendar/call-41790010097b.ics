@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-41790010097b@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Digital Parenting: Governing Children\, Governing Parents
+DESCRIPTION:Event: 28–30 June 2027\nCity: Taipei\nFormat: In person\nhttp
+ s://tcc2027.care-taiwan.org/\nAlways check the details on the organizer's 
+ website.
+URL:https://tcc2027.care-taiwan.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Digital Parenting: Governing Children\, Gov
+ erning Parents
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Digital Parenting: Governing Children\, Gov
+ erning Parents
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Digital Parenting: Governing Children\, Gove
+ rning Parents
+END:VALARM
+END:VEVENT
+END:VCALENDAR

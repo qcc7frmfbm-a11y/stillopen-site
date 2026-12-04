@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-52c48b2a1a00@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Deadline: 30 Years of SUMO: from discovery to translation
+DESCRIPTION:Event: 27–30 September 2027\nCity: Chania - Crete\nFormat: In
+  person\nhttps://meetings.embo.org/event/27-sumo\nAlways check the details
+  on the organizer's website.
+URL:https://meetings.embo.org/event/27-sumo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 30 Years of SUMO: from discovery to transla
+ tion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 30 Years of SUMO: from discovery to transla
+ tion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 30 Years of SUMO: from discovery to translat
+ ion
+END:VALARM
+END:VEVENT
+END:VCALENDAR

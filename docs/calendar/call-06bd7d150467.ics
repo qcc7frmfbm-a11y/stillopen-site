@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-06bd7d150467@still-open
+DTSTAMP:20261204T064036Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Emerging Technologies and Environmental Politics: Re-Imag
+ ing Democratic Futures
+DESCRIPTION:Event: 8 June 2027\nCity: University of Glasgow\, UK\nFormat: I
+ n person\nhttps://www.ecrea.eu/event-6939403\nAlways check the details on 
+ the organizer's website.
+URL:https://www.ecrea.eu/event-6939403
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Emerging Technologies and Environmental Pol
+ itics: Re-Imaging Democratic Futures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Emerging Technologies and Environmental Pol
+ itics: Re-Imaging Democratic Futures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Emerging Technologies and Environmental Poli
+ tics: Re-Imaging Democratic Futures
+END:VALARM
+END:VEVENT
+END:VCALENDAR
