@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ef50746a6495@still-open
-DTSTAMP:20261205T000146Z
+DTSTAMP:20261205T000800Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: International Scientific Conference - Political Socializa

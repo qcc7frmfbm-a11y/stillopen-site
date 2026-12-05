@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=6875f55c81">
+<link rel="stylesheet" href="style.css?v=21ad4f3323"><meta name="theme-color" content="#d8e3f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c2a38" media="(prefers-color-scheme: dark)">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Unsettling Familiarity in Community Health", "startDate": "2026-10-08", "endDate": "2026-10-09", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Oxford", "addressCountry": "United Kingdom"}}, "description": "Took place 8–9 October 2026 in Oxford, United Kingdom and online.", "url": "https://stillopen.org/call-35e50bb55103", "organizer": {"@type": "Organization", "name": "TORCH Medical Humanities Research Hub"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -69,11 +69,20 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       var next = isDark() ? "light" : "dark";
       root.dataset.theme = next;
       try { localStorage.setItem("theme", next); } catch (e) {}
-      label();
+      label(); barColor();
     });
   });
   if (mq && mq.addEventListener) mq.addEventListener("change", label);
   label();
+  // тема выбрана кнопкой – цвет панели браузера по ней, а не по системе
+  function barColor() {
+    if (!root.dataset.theme) return;
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+      m.setAttribute("content", isDark() ? '#1c2a38' : '#d8e3f3');
+      m.removeAttribute("media");
+    });
+  }
+  barColor();
   // «край прокрутки», как у Apple: пока панель прилипла к верху окна, полоса над ней
   // гасит уезжающий вверх текст (класс bar-stuck на body, стиль – body::before)
   var bar = document.querySelector(".glassbar"), queued = false;
@@ -384,7 +393,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   // обычный filter: url(); пока капсула едет, подписи под ней увеличиваются и гнутся у края,
   // в покое капсула как прежде. Пока по флагу: ?glass=lens – запоминается в этом браузере,
   // ?glass=nolens – выключить; ?glass=clear / ?glass=frosted – прозрачное стекло панели (ниже) ---
-  var lensOn = false, clearOn = false;
+  var lensOn = false, clearOn = false, slowOn = false;
   try {
     if (/(^|[?&])glass=lens(&|$)/.test(q)) localStorage.setItem("so-glass-lens", "1");
     if (/(^|[?&])glass=nolens(&|$)/.test(q)) localStorage.removeItem("so-glass-lens");
@@ -392,7 +401,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     if (/(^|[?&])glass=frosted(&|$)/.test(q)) localStorage.removeItem("so-glass-clear");
     lensOn = localStorage.getItem("so-glass-lens") === "1";
     clearOn = localStorage.getItem("so-glass-clear") === "1";
+    if (/(^|[?&])glass=slow(&|$)/.test(q)) localStorage.setItem("so-glass-slow", "1");
+    if (/(^|[?&])glass=fast(&|$)/.test(q)) localStorage.removeItem("so-glass-slow");
+    slowOn = localStorage.getItem("so-glass-slow") === "1";
   } catch (e) {}
+  // прозрачное стекло – во всех браузерах (в Safari и Firefox без преломления, только без размытия)
+  if (clearOn) document.documentElement.classList.add("lg-clear");
+  if (slowOn) document.documentElement.classList.add("lg-slow");
   if (lens && lensOn && !reduce) (function () {
     var copy = document.createElement("div"), lf = null, lastW = -1, lastX = -1, lastMag = -1, running = false, t0 = 0;
     copy.className = "lens-copy";
@@ -428,7 +443,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     }
     // увеличение, цветной край и блик растут и спадают по синусу за время движения капсулы (0.5 с)
     function tick() {
-      var p = Math.min(1, (performance.now() - t0) / 500);
+      var p = Math.min(1, (performance.now() - t0) / (slowOn ? 2000 : 500));
       build(Math.sin(Math.PI * p));
       if (p < 1 && running) requestAnimationFrame(tick);
       else { running = false; lastW = -1; build(0); }

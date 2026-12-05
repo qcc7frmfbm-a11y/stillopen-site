@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ef57251c5e26@still-open
-DTSTAMP:20261205T000146Z
+DTSTAMP:20261205T000800Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: 3rd Workshop on Ecology\, Environment\, and Natural Langu
