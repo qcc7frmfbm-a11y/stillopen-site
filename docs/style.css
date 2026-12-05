@@ -7,8 +7,8 @@
    яркие, главная кнопка синяя с белым текстом; контраст текста везде не ниже 4.5:1. */
 :root {
   color-scheme: light;
-  --bg: #f2f2f7; --card: #ffffff; --text: #2b2b2f; --muted: #6e6e73;
-  --w-title: 600; --w-name: 500; --wash-top: #d8e3f3;
+  --bg: #e7eef8; --card: #ffffff; --text: #2b2b2f; --muted: #6e6e73;
+  --w-title: 600; --w-name: 500; --wash-top: #d3e0f3;
   --accent: #0066cc; --accent-strong: #0066cc; --border: #e1e1e6; --chip: #eef2fb;
   --green-bg: #e6f4e6; --green-tx: #1a7f37;
   --orange-bg: #fff1df; --orange-tx: #b25e00;
@@ -28,8 +28,8 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: #161617; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
-    --w-title: 650; --w-name: 600; --wash-top: #1c2a38;
+    --bg: #131b25; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
+    --w-title: 650; --w-name: 600; --wash-top: #1a2a3c;
     --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
     --green-bg: #143820; --green-tx: #30d158;
     --orange-bg: #3c2a10; --orange-tx: #ff9f0a;
@@ -49,8 +49,8 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #161617; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
-  --w-title: 650; --w-name: 600; --wash-top: #1c2a38;
+  --bg: #131b25; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
+  --w-title: 650; --w-name: 600; --wash-top: #1a2a3c;
   --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
   --green-bg: #143820; --green-tx: #30d158;
   --orange-bg: #3c2a10; --orange-tx: #ff9f0a;
@@ -897,6 +897,14 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .ff-end { display: inline-flex; gap: 12px; align-items: center; margin-left: auto; color: var(--muted); }
 .ff-clear { font: inherit; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
 .ff-empty { margin: 0 0 16px; color: var(--muted); }
+.ff-more { color: var(--accent); text-decoration: none; }
+.ff-more:hover { text-decoration: underline; }
+.fieldpage .field-h1 { margin-bottom: 16px; }
+.field-about { margin: 28px 0 0; max-width: 72ch; color: var(--muted); font-size: .92rem; }
+.field-about h2 { margin: 0 0 6px; font-size: 1rem; color: var(--text); }
+.field-about p { margin: 0; }
+.field-about a { color: var(--accent); text-decoration: none; }
+.field-about a:hover { text-decoration: underline; }
 .fieldpage .field-intro a, .field-links a, .fields-nav a { color: var(--accent); text-decoration: none; }
 .fieldpage .field-intro a:hover, .field-links a:hover, .fields-nav a:hover { text-decoration: underline; }
 .field-links { margin: 26px 0 8px; font-size: .92rem; }

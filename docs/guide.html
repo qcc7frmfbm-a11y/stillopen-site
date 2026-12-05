@@ -7,11 +7,11 @@
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
 try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
 <title>Still Open – spot predatory calls</title>
-<meta name="description" content="Ten questions to ask before you submit to an academic conference.">
+<meta name="description" content="Eleven questions to ask before you submit to an academic conference.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=ff678437c8"><meta name="theme-color" content="#d8e3f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c2a38" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=ded1fbe0ea"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://stillopen.org/guide">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -77,7 +77,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   function barColor() {
     if (!root.dataset.theme) return;
     document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
-      m.setAttribute("content", isDark() ? '#1c2a38' : '#d8e3f3');
+      m.setAttribute("content", isDark() ? '#1a2a3c' : '#d3e0f3');
       m.removeAttribute("media");
     });
   }
@@ -595,9 +595,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="flag">A web form is the only way to get in touch.</p>
     </div>
     <div class="q">
-      <h3>Who is on the committee?</h3>
+      <h3>Who is on the committee, and who speaks?</h3>
       <p class="ok">People you can look up, who mention the event on their own pages.</p>
-      <p class="flag">Names you can’t link to the event: they are sometimes listed without the person’s agreement.</p>
+      <p class="flag">Names you can’t link to the event: they are sometimes listed without the person’s agreement. Speaker photos that an image search finds under other names.</p>
     </div>
     <div class="q">
       <h3>Has anyone you know been there?</h3>
@@ -639,8 +639,17 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     </div>
     <div class="q">
       <h3>Where and when exactly?</h3>
-      <p class="ok">A named venue and a programme that appears as the date gets closer.</p>
-      <p class="flag">One organiser running dozens of unrelated conferences in the same hotel on the same day.</p>
+      <p class="ok">A named venue with an address you can find on a map, and a programme that appears as the date gets closer.</p>
+      <p class="flag">One organiser running dozens of unrelated conferences in the same hotel on the same day, or a venue address that leads to an office block or to nothing.</p>
+    </div>
+  </section>
+
+  <section class="chart checklist">
+    <h2>The website</h2>
+    <div class="q">
+      <h3>Is the website carefully made?</h3>
+      <p class="ok">Edited text, with the same dates, fees and names on every page.</p>
+      <p class="flag">Many spelling mistakes, text copied from other events, leftover template text, or dates that differ from page to page.</p>
     </div>
   </section>
 
@@ -1125,7 +1134,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open calls for papers across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory conferences.</p>
-      <p id="generated">Still Open · v0.24.0 · data updated 4 December 2026, 04:12 UTC</p>
+      <p id="generated">Still Open · v0.25.0 · data updated 4 December 2026, 04:12 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
