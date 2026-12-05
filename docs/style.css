@@ -1047,7 +1047,10 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 }
 .fmtb svg { width: 1.1em; height: 1.1em; flex: none; }
 .fmtb-online { --fc: var(--green-tx); }
-.fmtb-hybrid { --fc: var(--accent); }
+.fmtb-hybrid {  /* 05.12: зелёный контур вместо синей заливки – меньше синего на странице */
+  --fc: var(--green-tx); background: transparent;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--green-tx) 55%, transparent);
+}
 .entry .flags { margin: 6px 0 0; }
 .entry .match { margin: 8px 0 0; }
 .entry .more { margin: 8px 0 0; }
