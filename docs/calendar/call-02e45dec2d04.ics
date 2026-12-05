@@ -3,39 +3,35 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-02e45dec2d04@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:Deadline: Appréhender les enjeux relatifs à la positionnalité et
-  à la réflexivité dans les études sur les migrations et les minorités
-  (ethno)raciales
-DESCRIPTION:https://afs-socio.fr/journee-detude-apprehender-les-enjeux-rela
- tifs-a-la-positionnalite-et-a-la-reflexivite-dans-les-etudes-sur-les-migra
- tions-et-les-minorites-ethnoraciales/\nAlways check the details on the org
- anizer's website.
-URL:https://afs-socio.fr/journee-detude-apprehender-les-enjeux-relatifs-a-l
- a-positionnalite-et-a-la-reflexivite-dans-les-etudes-sur-les-migrations-et
- -les-minorites-ethnoraciales/
+SUMMARY:Deadline: Journée d’étude : Appréhender les enjeux relatifs à
+  la positionnalité et à la réflexivité dans les études sur les migrat
+ ions et les minorités (ethno)raciales
+DESCRIPTION:https://marronnages.org/index.php/revue/issue/view/3\nAlways ch
+ eck the details on the organizer's website.
+URL:https://marronnages.org/index.php/revue/issue/view/3
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H
-DESCRIPTION:Deadline in 7 days: Appréhender les enjeux relatifs à la posi
- tionnalité et à la réflexivité dans les études sur les migrations et 
- les minorités (ethno)raciales
+DESCRIPTION:Deadline in 7 days: Journée d’étude : Appréhender les enje
+ ux relatifs à la positionnalité et à la réflexivité dans les études 
+ sur les migrations et les minorités (ethno)raciales
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT15H
-DESCRIPTION:Deadline in 3 days: Appréhender les enjeux relatifs à la posi
- tionnalité et à la réflexivité dans les études sur les migrations et 
- les minorités (ethno)raciales
+DESCRIPTION:Deadline in 3 days: Journée d’étude : Appréhender les enje
+ ux relatifs à la positionnalité et à la réflexivité dans les études 
+ sur les migrations et les minorités (ethno)raciales
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:Deadline tomorrow: Appréhender les enjeux relatifs à la posit
- ionnalité et à la réflexivité dans les études sur les migrations et l
- es minorités (ethno)raciales
+DESCRIPTION:Deadline tomorrow: Journée d’étude : Appréhender les enjeu
+ x relatifs à la positionnalité et à la réflexivité dans les études s
+ ur les migrations et les minorités (ethno)raciales
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -212,7 +212,7 @@ body:not([data-page="main"]) .match-link, body[data-matcher="inline"] .match-lin
 body[data-page="archive"] #g-open,
 body[data-page="archive"] #g-deadline { display: none; }
 /* календари дедлайнов и RSS – про открытые призывы: только на Current */
-body:not([data-page="main"]) .subsbar { display: none; }
+body:not([data-page="main"]) .subsbar, body:not([data-page="main"]) .trust-line { display: none; }
 /* пустой архив: ни фильтров, ни поиска – только объяснение во всю ширину */
 body.archive-empty .sidebar,
 body.archive-empty #matcher,
@@ -963,6 +963,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .ff-more { color: var(--accent); text-decoration: none; }
 .ff-more:hover { text-decoration: underline; }
 .fieldpage .field-h1 { margin-bottom: 16px; }
+.fieldpage .field-sub { margin: -8px 0 14px; max-width: 72ch; color: var(--muted); }
 /* 05.12: «More filters» – строка остальных фильтров под панелью */
 .ff-xbtn { font: inherit; padding: 4px 2px; border: 0; background: none; color: var(--accent); cursor: pointer; white-space: nowrap; }
 .ff-xbtn::after { content: " ▾"; }
@@ -1002,6 +1003,56 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .ff-ddp label { display: flex; align-items: baseline; gap: 6px; cursor: pointer; white-space: nowrap; color: var(--text); }
 .ff-ddp input { accent-color: var(--accent); margin: 0; }
 .ff-ddp .n { color: var(--muted); font-size: .85rem; }
+/* страницы дисциплин, 05.12 (вариант C): поиск и сортировка, строка кнопок со списками, включённые фильтры */
+.ffbar.fc3 { display: block; padding: 12px 14px; }
+.ffbar.fc3[hidden] { display: none; }
+.fc3 .ff-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.fc3 .ff-top .ff-q { flex: 1 1 300px; }
+.fc3 .ff-count { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+.ff-drops { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.fd { position: relative; }
+.fd-btn {
+  position: relative; display: inline-flex; align-items: center; font: inherit; font-size: .9rem; line-height: 1.35;
+  padding: 6px 30px 6px 13px; border-radius: 999px; border: 1px solid var(--border); background: transparent;
+  color: var(--text); cursor: pointer; white-space: nowrap;
+}
+.fd-btn::after {
+  content: ""; position: absolute; right: 12px; top: 50%; width: 10px; height: 10px; margin-top: -5px;
+  background: var(--muted); pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.fd.open .fd-btn::after { transform: rotate(180deg); }
+.fd-btn:hover { border-color: var(--muted); }
+.fd-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fd.on .fd-btn { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.fd.on .fd-btn::after { background: var(--accent); }
+.fd-pop {
+  display: none; position: absolute; z-index: 40; top: calc(100% + 6px); left: 0; min-width: 230px;
+  max-height: 340px; overflow-y: auto; padding: 10px 14px; flex-direction: column; gap: 7px;
+  background: var(--card); border: 1px solid var(--tile-edge); border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .16);
+}
+.fd.open .fd-pop { display: flex; }
+.fd-pop.fd-wide { width: 330px; overflow: visible; }
+.fd-pop label { display: flex; align-items: baseline; gap: 6px; cursor: pointer; white-space: nowrap; color: var(--text); }
+.fd-pop input { margin: 0; accent-color: var(--accent); }
+.fd-pop .n { color: var(--muted); font-size: .85rem; }
+.fd-rv { margin: 0; font-size: .9rem; font-weight: var(--w-strong, 600); }
+.fd-pop .range-slider { margin: 14px 10px 12px; }
+.fd-quick { display: flex; flex-wrap: wrap; gap: 6px; }
+.ff-active { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+.ff-active[hidden] { display: none; }
+.fchip {
+  font: inherit; font-size: .85rem; padding: 3px 10px; border: 0; border-radius: 999px; cursor: pointer;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.fchip:hover { background: color-mix(in srgb, var(--accent) 20%, transparent); }
+.fchip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .fd-pop { max-width: calc(100vw - 56px); }
+  .fd-pop.fd-wide { width: calc(100vw - 56px); }
+  .fd-pop label { white-space: normal; }
+}
 @media (max-width: 640px) { .ffbar:not(.open) .ff-x { display: none; } }
 /* поле поиска (главная и страницы дисциплин): лупа, синяя кайма и мягкий ореол – его видно сразу */
 .topbar input[type="search"], .ff-q input {

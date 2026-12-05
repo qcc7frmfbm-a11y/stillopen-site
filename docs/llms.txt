@@ -1,0 +1,54 @@
+# Still Open
+
+> Open calls for papers across all academic disciplines, collected daily from scholarly associations, research networks, university announcements, curated aggregators and mailing lists, and screened for predatory conferences. Free, no account.
+
+Still Open lists 395 calls for papers whose submission deadline is still ahead, with the deadline, dates and place, format (in person, hybrid, online), fees, travel support and who can apply.
+
+What makes it different:
+- Every discipline, not only computer science: social sciences, humanities, natural, medical and engineering sciences, grouped by the OECD Fields of Science.
+- Screened for predatory conferences: calls come only from sources we know, and organisers on our list of predatory publishers are left out. A listing is still not an endorsement.
+- Match: paste a paper title, keywords or abstract to find calls that fit; it runs in the browser.
+- Alerts: a calendar of deadlines with your own topics, keywords, format and region.
+- Spot predatory calls: a checklist and an automatic check of a call's web page.
+- Open data: the dataset is a CSV file under CC BY-NC-SA 4.0.
+
+## Main pages
+- [Open calls](https://stillopen.org/): all open calls, with filters by discipline, deadline, dates, format, region and eligibility
+- [Match my paper](https://stillopen.org/match): calls that fit a paper's title, keywords or abstract
+- [Alerts and calendars](https://stillopen.org/alerts): a calendar of deadlines with your filters
+- [Spot predatory calls](https://stillopen.org/guide): how to check a call before you submit
+- [Statistics](https://stillopen.org/stats): how many calls, from which sources, by field and month
+- [Dataset](https://stillopen.org/dataset): download the data (CSV)
+
+## Calls by field
+- [Natural sciences conferences: calls for papers](https://stillopen.org/calls-natural-sciences): 59 open calls
+- [Mathematics conferences: calls for papers](https://stillopen.org/calls-mathematics): 6 open calls
+- [Computer and information sciences conferences: calls for papers](https://stillopen.org/calls-computer-and-information-sciences): 22 open calls
+- [Physical sciences conferences: calls for papers](https://stillopen.org/calls-physical-sciences): 3 open calls
+- [Chemical sciences conferences: calls for papers](https://stillopen.org/calls-chemical-sciences): 3 open calls
+- [Earth and related environmental sciences conferences: calls for papers](https://stillopen.org/calls-earth-and-related-environmental-sciences): 4 open calls
+- [Biological sciences conferences: calls for papers](https://stillopen.org/calls-biological-sciences): 28 open calls
+- [Engineering and technology conferences: calls for papers](https://stillopen.org/calls-engineering-and-technology): 5 open calls
+- [Other engineering and technologies conferences: calls for papers](https://stillopen.org/calls-other-engineering-and-technologies): 3 open calls
+- [Medical and health sciences conferences: calls for papers](https://stillopen.org/calls-medical-and-health-sciences): 20 open calls
+- [Other medical sciences conferences: calls for papers](https://stillopen.org/calls-other-medical-sciences): 20 open calls
+- [Social sciences conferences: calls for papers](https://stillopen.org/calls-social-sciences): 203 open calls
+- [Psychology conferences: calls for papers](https://stillopen.org/calls-psychology): 17 open calls
+- [Economics and business conferences: calls for papers](https://stillopen.org/calls-economics-and-business): 43 open calls
+- [Educational sciences conferences: calls for papers](https://stillopen.org/calls-educational-sciences): 9 open calls
+- [Sociology conferences: calls for papers](https://stillopen.org/calls-sociology): 16 open calls
+- [Law conferences: calls for papers](https://stillopen.org/calls-law): 7 open calls
+- [Political science conferences: calls for papers](https://stillopen.org/calls-political-science): 64 open calls
+- [Social and economic geography conferences: calls for papers](https://stillopen.org/calls-social-and-economic-geography): 7 open calls
+- [Media and communications conferences: calls for papers](https://stillopen.org/calls-media-and-communications): 19 open calls
+- [Other social sciences conferences: calls for papers](https://stillopen.org/calls-other-social-sciences): 78 open calls
+- [Humanities and the arts conferences: calls for papers](https://stillopen.org/calls-humanities-and-the-arts): 209 open calls
+- [History and archaeology conferences: calls for papers](https://stillopen.org/calls-history-and-archaeology): 77 open calls
+- [Languages and literature conferences: calls for papers](https://stillopen.org/calls-languages-and-literature): 42 open calls
+- [Philosophy, ethics and religion conferences: calls for papers](https://stillopen.org/calls-philosophy-ethics-and-religion): 45 open calls
+- [Arts conferences: calls for papers](https://stillopen.org/calls-arts): 5 open calls
+- [Other humanities conferences: calls for papers](https://stillopen.org/calls-other-humanities): 74 open calls
+
+## Optional
+- [Archive](https://stillopen.org/archive): closed calls and past conferences
+- [Privacy](https://stillopen.org/privacy): what the site keeps and sends

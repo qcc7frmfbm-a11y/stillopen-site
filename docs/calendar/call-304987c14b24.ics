@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-304987c14b24@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: 21st Annual Cornell Undergraduate Linguistics Colloquium
-DESCRIPTION:Event: 1–2 May 2027\nhttps://linguistlist.org/issues/37/3943/
- \nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 1–2 May 2027\nCity: Ithaca\, NY\, USA\nFormat: In pers
+ on\nhttps://linguistlist.org/issues/37/3943/\nAlways check the details on 
+ the organizer's website.
 URL:https://linguistlist.org/issues/37/3943/
 BEGIN:VALARM
 ACTION:DISPLAY

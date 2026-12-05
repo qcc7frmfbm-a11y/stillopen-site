@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-78f51494abae@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Purdue Linguistics Symposium 2027
-DESCRIPTION:Event: 9–10 April 2027\nhttps://linguistlist.org/issues/37/39
- 45/\nAlways check the details on the organizer's website.
-URL:https://linguistlist.org/issues/37/3945/
+DESCRIPTION:Event: 9–10 April 2027\nCity: West Lafayette\nFormat: In pers
+ on\nhttps://forms.gle/5wtCp6kATf2dUkUe6\nAlways check the details on the o
+ rganizer's website.
+URL:https://forms.gle/5wtCp6kATf2dUkUe6
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

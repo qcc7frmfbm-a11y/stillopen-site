@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T03:10:22+00:00",
+  "generated_at": "2026-12-05T03:50:02+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
   "today": "2026-12-05",
   "license": {
@@ -693,6 +693,7 @@
     "Australia": "au",
     "Austria": "at",
     "Belgium": "be",
+    "Bosnia and Herzegovina": "ba",
     "Brazil": "br",
     "Bulgaria": "bg",
     "Cameroon": "cm",
@@ -758,7 +759,7 @@
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 60
+      "n": 59
     },
     {
       "name": "Engineering and technology",
@@ -773,12 +774,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 200
+      "n": 203
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 210
+      "n": 209
     }
   ],
   "feeds": [
@@ -6718,9 +6719,10 @@
     {
       "id": "18542273f3b6",
       "title": "Écrire depuis l’exil, dire la blessure : l’œuvre transnationale au miroir des violences congolaises",
-      "organizer": "The African Literature Association",
+      "organizer": "Dr. Joséphine Mulumba Tumba, Ludwig-Maximilians-Universität, Munich (Allemagne)",
       "disciplines": [
-        "Other humanities"
+        "Political science (incl. international relations and public administration)",
+        "Media and communications"
       ],
       "event_start": null,
       "event_end": null,
@@ -6729,16 +6731,16 @@
       "format": null,
       "official_url": null,
       "site_is_form": false,
-      "confidence": 0.6,
+      "confidence": 0.933,
       "field_flags": [
         "organizer",
-        "location",
         "disciplines",
-        "event_start",
-        "event_end"
+        "call_type",
+        "format",
+        "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -6758,30 +6760,17 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": null,
-      "submission_types": [],
-      "languages": [],
-      "sections": [
-        "l'œuvre transnationale"
+      "submission_types": [
+        "abstract"
       ],
-      "keywords": [
-        "congo",
-        "exile",
-        "violence",
-        "literature",
-        "transnationalism",
-        "intellectual nomadism",
-        "trauma",
-        "memory",
-        "african studies",
-        "postcolonialism",
-        "literary studies",
-        "political science",
-        "migration",
-        "identity",
-        "human rights"
+      "languages": [
+        "English",
+        "French"
       ],
+      "sections": [],
+      "keywords": [],
       "event_kind": null,
-      "tw": "appel ecrire:2 depuis:2 exil:2 dire:2 blessure:2 uvre:2 transnationale:2 miroir:2 violences:2 congolaises:2 josephine mulumba tumba ludwig maximilians universitat munich allemagne argumentaire professeur pius ngandu nkashama incarne figure intellectuel nomade trajectoire academique read post cfp appeared african literature association"
+      "tw": "cfp ecrire:2 depuis:2 exil:5 dire:5 blessure:3 uvre:6 transnationale:4 miroir:3 violences:4 congolaises:2 september:2 farah bakaari appel:3 josephine mulumba tumba ludwig maximilians universitat munich allemagne argumentaire professeur pius:3 ngandu:4 nkashama:4 incarne figure intellectuel nomade trajectoire academique personnelle dessine cartographie son:5 pays:5 origine:5 republique democratique congo:3 algerie passant par:2 france pour:2 etablir enfin louisiane aux:6 etats unis pourtant deploiement planetaire transatlantique jamais coupe cordon ombilical qui:4 liait terre:3 bien contraire deracinement:2 geographique:2 semble avoir aiguise:2 critique nourri litteraire:2 essais obsessionnellement rives:2 tragedies dictatures successives systemiques espace:3 congolais ces:2 melanges:2 proposent explorer:2 cette:4 tension:2 feconde paradoxale entre:4 universalisme carriere internationale fidelite absolue:2 memoire:3 douloureuse comment:7 eloignement:2 spatial devient:4 lieu:3 proximite textuelle brute avec:3 violence:5 natal trauma:2 traverse frontieres dans:8 perpetuel mouvement axes reflexion articuleront autour thematiques majeurs autopsie terreur interne envers carceral politique:3 premier aspect analyser:4 etatique est:5 dissequee esthetique trouve source premiere malediction fatalite existentielle detruisant corps exploration repression radicalise pacte sang geole claustration sont:3 pas:2 simples decors mais:2 mecanique totalitaire visant deshumanisation torture aneantissement conscience mort faite homme:2 doyen marri montrent universite sanctuaire:2 savoir:2 comme:4 disloque contributions:3 pourront:2 poetique enfermement dialogue dehors revelant que:3 sous joug seigneurs dirigeants tout:3 entier pris toile araignee condition axe:2 penchera sur:2 engagement dont roman:2 etoiles ecrasees chef deployant intrigue belgique recit interroge psychologique distance:2 racisme societe accueil poids agira etudier parcours transnational:2 personnages reveille eux necessite demontrant fuite poste observation dechirures deuil:2 retour:2 impossible:2 question transmission contexte migratoire avere centrale:2 notamment cendres pere maturite articule maniere poignante drame permanence lien ancetres travers:2 motif sepulture physique persistance generations disparition aines allegorie destruction jetant pont natale ecriture:2 langue:4 maternelle:2 ciluba:3 refuge resistance:2 ancrage mesure fondamentalement choix produire romanesque:2 majeure production:2 occupe place:2 dispositif creation cet textes romanesques:2 charnieres bidi:2 ntwilu mpelelu ainsi narrative ulterieure epouse contours americain europeen instar tuntuntu ntuntu mulongeshi wanyi paru paris chercheurs appeles utilisation fonctionne culturelle subversion codes classiques ici memoriel portatif permettant universitaire realites ruptures naviguant continent autre temoignages:2 mentor collegue parallele volume souhaite accorder honneur parole vivante memorielle nous lancons ceux ont connu afin restituer dimension humaine passeur propositions mots:2 accompagnees cinq cles redigees francais anglais envoyer avant date limite fixee decembre reponses comite scientifique concernant evaluation selection resumes seront transmises auteurs courant mois janvier share:2 post cfps"
     },
     {
       "id": "d21906bdd064",
@@ -7522,76 +7511,6 @@
       "tw": "ленты анонсов international:5 renaissance:5 economics:9 university:2 naples:5 federico:2 italian:2 society:3 development sites public siep attendance:2 site:2 type:2 cfp:4 posted:2 november:2 start:2 date:4 june:5 end:2 december:4 applications:3 open:3 contact:3 information:5 name:3 luca:2 raffaele:2 email:2 bhvjys5yywzmywvszubuzxh0zwnvbm9taweub3jn:2 phone:2 kzm5mzq5mzk3nde0oq:2 largest themes:5 new:4 economy:7 focus:3 presentation discussion manifesto:2 research:8 selection:4 contributions:6 published:3 subject:3 editorial:3 review:4 volume:3 springer:3 series:3 prize:2 young:4 scholar:2 award:2 amounts:2 gross:2 taxes:2 part future:3 conf details leopoldo:2 rodino:2 guidelines:2 click facilitate interdisciplinary:2 dialogue economists social:2 scientists policymakers business:3 leaders:2 civil:2 advocates five:2 interrelated dimensions participants:5 critically assess redesign economic:4 models:3 policy:4 frameworks light sustainability:6 goals program seeks advance shared understanding sustainable global attend researchers:4 academics:2 advisors non profit:2 organizations individuals interested advancing paradigm shift equity resilience expectedconference senior:2 following ways align areas beyond:4 homo oeconomicus maximization gdp:2 top political civic engagement pillars must read interpreted microeconomic mesoeconomic macroeconomic perspective formatting extended:2 presentations words summarizing main arguments questions key insights:3 practice:2 work:2 full complete presenting theoretical related:2 advanced topics deep analyses potential:2 transformative change paradigms:2 oriented expertise policymaking consulting applied case demonstrate real world:2 impacts provide depth analysis lessons inform best practices actionable:2 recommendations process:2 documents pdf word format 20th:2 author affiliation reviewed committee alignment originality accepted notified january 31th common:2 good:2 special issues journals later circulated years completing phd reference follows visit:2 official website:2 benefits participation contributors opportunities present:2 engaged audience practitioners lead participate discussions direction emerging network experts:2 collaborate projects turn reminders follow 20leopoldo 20rodin 20naples 20italy italy growth quarter jobs unemployment wellbeing esg sdgs issue текст саита конференции 4th join around redefine professors experienced researc"
     },
     {
-      "id": "02e45dec2d04",
-      "title": "Appréhender les enjeux relatifs à la positionnalité et à la réflexivité dans les études sur les migrations et les minorités (ethno)raciales",
-      "organizer": "non spécifié",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2026-12-20",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.667,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
-      "status": "open",
-      "sources": [
-        {
-          "source": "afs",
-          "source_name": "Association française de sociologie (AFS)",
-          "url": "https://afs-socio.fr/journee-detude-apprehender-les-enjeux-relatifs-a-la-positionnalite-et-a-la-reflexivite-dans-les-etudes-sur-les-migrations-et-les-minorites-ethnoraciales/",
-          "published_date": "2026-11-24"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [],
-      "keywords": [
-        "migration",
-        "minorities",
-        "ethnicity",
-        "race",
-        "positionality",
-        "reflexivity",
-        "methodology",
-        "social sciences",
-        "identity",
-        "intersectionality",
-        "power",
-        "representation",
-        "qualitative research",
-        "critical theory",
-        "sociology"
-      ],
-      "event_kind": "Workshop",
-      "tw": "journee etude apprehender enjeux relatifs positionnalite:2 reflexivite dans:2 etudes sur:2 migrations:2 minorites:2 ethno raciales appel communications recherches sont aujourd hui traversees par tournant reflexif qui impose avec intensite nouvelle debats methodologiques sciences sociales bedinade mayenga boyer question haraway"
-    },
-    {
       "id": "6545abc9bd56",
       "title": "Imagining Europe: Representations of European Countries in Modern Korea",
       "organizer": "unknown",
@@ -7674,6 +7593,61 @@
       ],
       "event_kind": "Symposium",
       "tw": "colloquium people modern contemporary korea perceived imagined represented european:2 countries:2 channels information images europe:2 reach korean:2 audiences:2 interpret rework encountered ask representations:2 figured debates modernity civilization imperialism nationalism changed colonial postcolonial cold war contexts perceptions contributions draw political intellectual discourse newspapers magazines literature travelogues films textbooks"
+    },
+    {
+      "id": "02e45dec2d04",
+      "title": "Journée d’étude : Appréhender les enjeux relatifs à la positionnalité et à la réflexivité dans les études sur les migrations et les minorités (ethno)raciales",
+      "organizer": "Marronnages",
+      "disciplines": [
+        "Psychology",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-20",
+      "location": null,
+      "format": null,
+      "official_url": "https://marronnages.org/index.php/revue/issue/view/3",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "afs",
+          "source_name": "Association française de sociologie (AFS)",
+          "url": "https://afs-socio.fr/journee-detude-apprehender-les-enjeux-relatifs-a-la-positionnalite-et-a-la-reflexivite-dans-les-etudes-sur-les-migrations-et-les-minorites-ethnoraciales/",
+          "published_date": "2026-11-24"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop",
+      "tw": "nov journee:3 etude:4 apprehender:2 enjeux:2 relatifs:2 positionnalite:7 reflexivite:7 dans:9 etudes:2 sur:14 migrations:5 minorites:6 ethno:5 raciales:4 publie 47h appels contributions communications:2 par:6 simeng wang:2 appel recherches sont:5 aujourd hui traversees:2 tournant reflexif:2 qui:11 impose:2 avec:4 intensite nouvelle debats methodologiques:3 sciences sociales bedinade:2 mayenga:2 boyer:2 question haraway harding:2 bracke puig bellacasa hartsock savoir:2 maniere:2 dont:6 identite sociale histoire appartenances:2 chercheur:6 faconnent son:2 rapport objet:2 etudie occupe place croissante ces:5 discussions:2 sans:3 avoir encore:3 trouve contours stabilises simandan larcher mettant lumiere normes tacitement masculines blanches bourgeoises sous tendraient neutralite axiologique conventionnelle beaubatie travaux defendent forte propre:2 constitue condition necessaire objectivite plus:3 exigeante tendent pourtant concentrer moment particulier experience terrain:4 comme:3 relevait avant tout copresence negociations situ enquete:4 cette:4 focalisation laisse ombre toutes autres:2 etapes travail:2 choix:3 constitution traitement donnees:3 ecriture publication diffusion egalement effets:3 car celle est:8 pas:4 seulement variable methodologique elle:6 constitutive trajectoire:2 professionnelle structure pour:2 celles:3 ceux eux elles memes racise:2 migrant issu conditions:2 leur:2 existence institution academique toujours:2 ete pensee celestine trucco doytcheva gastaut propose elargir perimetre amont aval micro macro institutionnelles interrogeant ensemble processus production:2 agisse publications academiques destinees publics larges axe:3 constituer traiter questionner:2 mesure:3 quantitative rapports:5 race:6 parcours migratoires quantitatives suppose categorisation:3 refletent cadres normatifs juridiques safi:2 france principe republicain indifference aux:2 origines:2 longtemps colorblindness statistique:3 brun cosquer rend:2 compromise saisie directe discriminations partir sources standardisees publique:2 produit ainsi:2 categories:2 fondees nationalite pays naissance filiation approchent origine jamais:2 nommer image enquetes trajectoires ined insee angles:2 morts:2 que:4 cela implique analyse inegalites contrainte proprement francaise comparaison internationale revele grande heterogeneite regimes raciale chaque dispositif national portant ses:5 propres:3 presupposes convient compter donc rendre visible invisible cet:2 enjeu comparabilite souligne aussi quel point fluctue complique facon:4 choses mesurees exemple selon contextes questionnee individus pensent etre percus ils percoivent:2 personnes exterieures effectivement personne concernee ibid interroger traversent posture:2 reflexive comment negocie correspondent experiences vecues populations etudiees quels bricolages permettent saisir discrimination migratoire reifier groupes cherche analyser quelle reconduisant contribue invisibiliser domination:2 pretend objectiver quelles seraient alternatives entrer sortir categorisations:2 methodes qualitatives souvent convoquee generale confronte directement limites contradictions holmes palaganas entree engage effet double mise presence porte objets:2 sujets derniers lui renvoient retour negociation symetrique traversee pouvoir tiennent fois position institutionnelle appartenance classe genre percues assignees contestees moralli penser regard soit enquetant"
     },
     {
       "id": "9744279b8b2a",
@@ -13939,29 +13913,26 @@
     },
     {
       "id": "ef57251c5e26",
-      "title": "3rd Workshop on Ecology, Environment, and Natural Language Processing",
-      "organizer": "COLING",
+      "title": "3rd Workshop on Ecology, Environment, and Natural Language Processing at COLING 2027",
+      "organizer": "University of Turin",
       "disciplines": [
-        "Computer and information sciences"
+        "Economics and business",
+        "Media and communications"
       ],
       "event_start": "2027-05-13",
       "event_end": "2027-05-14",
       "submission_deadline": "2027-01-12",
-      "location": null,
-      "format": null,
-      "official_url": null,
+      "location": "Macau",
+      "format": "Hybrid",
+      "official_url": "https://nlp4ecology2027.di.unito.it/",
       "site_is_form": false,
-      "confidence": 0.733,
+      "confidence": 0.95,
       "field_flags": [
         "organizer",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "submission_deadline",
-        "format"
+        "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -13971,8 +13942,8 @@
           "published_date": "2026-12-02"
         }
       ],
-      "country": null,
-      "region": null,
+      "country": "China",
+      "region": "Asia",
       "fee_min": null,
       "fee_max": null,
       "fee_currency": null,
@@ -13982,33 +13953,17 @@
       "audience": "open",
       "eligibility": null,
       "submission_types": [
+        "full_paper",
+        "other",
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [
-        "Computational ecolinguistics"
-      ],
-      "keywords": [
-        "ecology",
-        "environment",
-        "natural language processing",
-        "computational linguistics",
-        "ecolinguistics",
-        "environmental communication",
-        "language technologies",
-        "ecosystems",
-        "species",
-        "representation",
-        "linguistics",
-        "environmental science",
-        "digital humanities",
-        "corpus linguistics",
-        "machine learning"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Workshop",
-      "tw": "third edition nlp4ecology bringing together researchers natural language:3 processing computational:2 linguistics ecolinguistics:2 related fields work ecological environmental:2 issues represented nlp support research communication technologies themselves represent humans species ecosystems topics interest"
+      "tw": "linguist:2 list:2 wed dec:2 confs 3rd:3 ecology:5 environment:4 natural:6 language:14 processing:6 coling:3 china:3 editor issue valeriia:2 vyshnevetska date:3 nov francesca:2 grasso:3 subject mail:2 message friend short:2 title nlp4ecology:5 theme advancing computational:7 linguistics:9 research:4 sustainability location macau meeting:2 url linguistic:2 field applied discourse:4 analysis:4 documentation text corpus jan third edition bringing together:3 researchers:4 ecolinguistics:3 related:2 fields:2 work:4 ecological:8 environmental:11 issues:3 represented:2 nlp:9 support communication:3 technologies themselves:2 represent:2 humans species ecosystems:2 topics interest framing narratives sentiment stance argument debates:2 anthropocentric speciesist biases data:2 models:2 misinformation:2 fact checking greenwashing:2 detection climate change biodiversity conservation monitoring corpora annotation lexical semantic resources:2 multilingual:2 low resource multimodal approaches:2 justice ecofeminism representation indigenous knowledge policy education public engagement important dates january notification acceptance february camera ready march exact confirmed anywhere earth aoe categories:2 long pages:3 original previously:2 unpublished accepted:2 appear proceedings:3 non:2 archival contributions:3 progress communications published position pieces similar presented excluded must:3 acl template page:2 limits exclude references submitted openreview hybrid remote presenters register organising committee cristina bosco muhammad okky ibrohim manfred stede previous editions:2 updated supported following:2 publishers australian society:2 bloomsbury publishing cambridge university:3 press:6 cascadilla gruyter brill edinburgh european association elra john benjamins science lincom gmbh:2 mdpi languages:3 matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции interdisciplinary addressing challenges anthropogenic crisis pressing time:2 tangible consequences people human:2 animals worldwide urgent challenge community disciplines:2 actively engage context offer unprecedented opportunities analysing large scale media:2 genres provide frameworks tools essential understanding communicated negotiated methods help identify recurring patterns:2 harmful framings political online detect trace concepts evolve combined critical allow multiple levels revealing societal perceptions policies world:2 become object particularly brings perspectives offering space dialogue engaged questions success continues grow point working intersection check contact"
     },
     {
       "id": "5ea3d9babe90",
@@ -19765,23 +19720,23 @@
       "title": "CERNAI Workshop on Normative Generics",
       "organizer": "CERNAI – The Center for Reasoning, Normativity and AI, and the University of Pavia",
       "disciplines": [
+        "Other social sciences",
+        "Languages and literature (incl. linguistics)",
         "Philosophy, ethics and religion"
       ],
       "event_start": "2027-04-07",
       "event_end": "2027-04-08",
       "submission_deadline": "2027-01-31",
-      "location": null,
-      "format": null,
+      "location": "Pavia",
+      "format": "In person",
       "official_url": null,
       "site_is_form": false,
-      "confidence": 0.867,
+      "confidence": 0.983,
       "field_flags": [
-        "location",
-        "disciplines",
-        "format"
+        "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -19791,8 +19746,8 @@
           "published_date": "2026-11-30"
         }
       ],
-      "country": null,
-      "region": null,
+      "country": "Italy",
+      "region": "Europe",
       "fee_min": null,
       "fee_max": null,
       "fee_currency": null,
@@ -19804,31 +19759,13 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
-      "sections": [
-        "Normative generics",
-        "Social norms",
-        "Generic generalizations"
+      "languages": [
+        "English"
       ],
-      "keywords": [
-        "generics",
-        "normativity",
-        "social norms",
-        "reasoning",
-        "artificial intelligence",
-        "description",
-        "generalization",
-        "sweden",
-        "gender",
-        "masculinity",
-        "linguistics",
-        "philosophy",
-        "logic",
-        "semantics",
-        "political science"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Workshop",
-      "tw": "cernai:2 center reasoning:2 normativity ai university pavia pleased scholars normative generics held april boys don cry merely description makes statements like different ordinary generic:2 generalizations swedes tall convey reinforce social norms takes place context pro"
+      "tw": "linguist:2 list:2 mon nov:3 confs cernai:5 normative:20 generics:18 italy:2 editor issue valeriia:2 vyshnevetska date:2 federico:3 cella:3 subject mail message friend apr:2 location pavia:4 contact:2 email:6 protected:3 linguistic:4 field cognitive science:2 philosophy language:6 pragmatics:3 semantics:3 jan center reasoning:2 normativity:3 ai university:9 pleased scholars:2 held april boys don cry merely description makes statements:3 like different ordinary generic:3 generalizations:2 swedes tall convey reinforce social:6 norms:2 takes place context:3 project functions raise fundamental questions:3 relationship:3 meaning:4 expression distinguishes types content:2 come interpretation:3 provide forum discussing competing theoretical approaches phenomena addressing sources:2 nature:2 role:3 broadly advance understanding clarify implications:2 analysis interface:2 genericity topics:2 limited distinction descriptive dimension conventions stereotypes practices expectations behavior essentialism languages:2 cultures theories cognition confirmed speakers samia hesni dartmouth college daniel skibra hadil karawani konstanz martina rosola logos barcelona pedro moniz lopes lisbon virginia presi miguel garcia godinez vittorio catalano vienna guidelines length maximum words excluding bibliography format pdf anonymized january english notification acceptance february accompanying full name institutional affiliation current:2 position phd obtained particularly encourage early career actively working whose approach argument underrepresented state art contacts information page updated supported following publishers australian linguistics:2 society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley"
     },
     {
       "id": "1854d7dad9e2",
@@ -20717,29 +20654,24 @@
     {
       "id": "10f8e9d35ecb",
       "title": "Linguistics Prague 2027: Corpus Section",
-      "organizer": "Linguistics Prague conference",
+      "organizer": "Faculty of Arts, Charles University",
       "disciplines": [
-        "Other humanities"
+        "Psychology"
       ],
       "event_start": "2027-06-28",
       "event_end": "2027-06-30",
       "submission_deadline": "2027-01-31",
-      "location": null,
-      "format": null,
-      "official_url": null,
+      "location": "Prague",
+      "format": "In person",
+      "official_url": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
       "site_is_form": false,
-      "confidence": 0.733,
+      "confidence": 0.95,
       "field_flags": [
         "organizer",
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "submission_deadline",
-        "format"
+        "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -20749,8 +20681,8 @@
           "published_date": "2026-12-02"
         }
       ],
-      "country": null,
-      "region": null,
+      "country": "Czechia",
+      "region": "Europe",
       "fee_min": null,
       "fee_max": null,
       "fee_currency": null,
@@ -20765,30 +20697,61 @@
       "languages": [
         "English"
       ],
-      "sections": [
-        "corpus linguistics",
-        "statistical approaches",
-        "computational methods",
-        "empirical study of language"
-      ],
-      "keywords": [
-        "corpus linguistics",
-        "statistical analysis",
-        "computational linguistics",
-        "text analysis",
-        "language processing",
-        "empirical methods",
-        "natural language",
-        "prague school",
-        "machine learning",
-        "linguistics",
-        "digital humanities",
-        "computational social science",
-        "artificial intelligence",
-        "data science"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference",
-      "tw": "methodological applied research focused primarily corpus:2 statistical:2 approaches:2 text language:2 decades prague:2 important centre linguistics:2 determined build tradition beyond open computational methods empirical broadest sense specifically novel innovative"
+      "tw": "linguist:2 list:2 wed dec:2 confs linguistics:16 prague:12 corpus:18 section:9 czech:2 republic:2 editor issue valeriia:2 vyshnevetska date:2 nov daniela:2 koranova:2 subject mail message friend short title lp2027 jun:2 location meeting url linguistic field discourse:2 analysis:3 text:5 jan methodological:2 applied:2 research:7 focused:2 primarily:3 statistical:4 approaches:3 language:6 decades:2 important:3 centre:2 determined:2 build:2 tradition:2 beyond:2 open:2 computational:3 methods:6 empirical:4 broadest:2 sense:2 specifically:2 novel:3 innovative:2 llms:2 new:7 specialised:2 corpora:4 applying underexplored:2 domains:2 topics interest limited adjusted measurements frameworks tools:2 purpose design previously assisted applications news social media internet forums llm outputs sources learner parallel:2 translation quantitative application topic modelling sentiment readability etc stylometry register sociolinguistics incorporation ai nlp:2 advised aimed linguists purely technical suitable choice guidelines:2 ask:2 january:3 cet:3 must:6 anonymous:2 reveal:2 identities:2 authors:2 way:2 length:2 exceed:2 words:2 word:4 count:4 provided:2 body:2 references:2 formulas:2 tables:2 figures:2 glosses:2 examples:2 languages:3 english:2 respective:2 paraphrases:2 included:2 point:2 times:2 roman:2 unicode:2 font:2 single:3 line:2 spacing:2 set:2 margins:2 sides:2 final:2 document:2 fit:2 pages:2 link:2 available website dates notification acceptance march april page updated supported following:2 publishers australian society bloomsbury publishing cambridge university:4 press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции edition take:2 place june faculty arts charles decided expand days:2 unlike previous editions general instead programme run thematic sections throughout psycholinguistics:2 grammar:2 oral presentations poster plenary lecture data:2 driven completed ongoing projects even collection yet started still progress individual download template author permitted authored submitted pdf format openreview:3 note profiles:2 created:2 institutional:2 email:2 activated automatically moderation process weeks"
+    },
+    {
+      "id": "e33fd32ff7f8",
+      "title": "Linguistics Prague 2027: Psycholinguistics Section",
+      "organizer": "Faculty of Arts, Charles University",
+      "disciplines": [
+        "Psychology"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2027-01-31",
+      "location": "Prague",
+      "format": "In person",
+      "official_url": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4028/",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "Czechia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference",
+      "tw": "linguist:2 list:2 wed dec:2 confs linguistics:11 prague:9 psycholinguistics:6 section:9 czech:2 republic:2 editor issue valeriia:2 vyshnevetska date:2 nov daniela:2 koranova:2 subject mail message friend short title lp2027 jun:2 location meeting url linguistic field jan line:3 strong emphasis empirical:5 research:7 language:13 methodology presenting original data:4 driven:2 wide range psycholinguistic aspects report employing variety methods:4 behavioural:2 experiments eye tracking eeg erp analyses corpora:3 approaches:3 investigating cognitive processes underlying contributions reporting completed:2 ongoing:2 projects:2 collection:2 still:2 progress:2 topics:2 interest:2 limited:2 sentence processing:2 reading comprehension:2 acquisition native:2 non perception production:2 bilingualism multilingualism lexical access representation memory attention age related individual:2 differences multimodal communication disorders impairments computational:2 models guidelines:2 ask:2 january:3 cet:3 must:6 anonymous:2 reveal:2 identities:2 authors:2 way:2 length:2 exceed:2 words:2 word:4 count:4 provided:2 body:2 references:2 formulas:2 tables:2 figures:2 glosses:2 examples:2 languages:3 english:2 respective:2 paraphrases:2 included:2 point:2 times:2 new:7 roman:2 unicode:2 font:2 single:3 spacing:2 set:2 margins:2 sides:2 final:2 document:2 fit:2 pages:2 link:2 available website important:2 dates notification acceptance march april page updated supported following:2 publishers australian society bloomsbury publishing cambridge university:4 press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции edition take:2 place june faculty arts charles decided expand days:2 unlike previous editions general instead programme run parallel thematic sections throughout corpus:9 grammar:2 oral presentations poster plenary lecture even yet started download template author permitted authored submitted pdf format openreview:3 note profiles:2 created:2 institutional:2 email:2 activated automatically moderation process weeks methodological applied focused primarily statistical:2 text decades centre determined build tradition beyond open broadest sense specifically novel:2 innovative llms specialised:2 applying underexplored:2 domains:2 adjusted measurements frameworks tools purpose design previously"
     },
     {
       "id": "97198549c3a8",
@@ -20870,82 +20833,6 @@
       ],
       "event_kind": null,
       "tw": "ленты анонсов date:2 june:3 july:3 location:2 eszterhazy:4 karoly:3 catholic:3 university:3 eger:3 costs:2 sunday:2 january:2 latd2027 logic:6 algebra:2 truth:4 degrees:3 assumption comes proved useful theoretical applied areas:3 mathematics computer science philosophy latd series started official meeting:2 working group mathematical:2 fuzzy:2 subdiscipline dealing graded evolved wider algebraic:3 related main goal foster collaboration researchers promote communication cooperation members neighbouring fields contributions relevant aspects:2 logical systems valued substructural modal:2 quantum logics particular proof theory computational complexity semantics order:2 higher formalisms applications foundational issues geometric game theoretic information see contact sandor:2 jenei:2 uni"
-    },
-    {
-      "id": "e33fd32ff7f8",
-      "title": "Psycholinguistics Section",
-      "organizer": "Linguistics Prague conference",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-06-28",
-      "event_end": "2027-06-30",
-      "submission_deadline": "2027-01-31",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.633,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines",
-        "event_start",
-        "event_end"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
-      "status": "open",
-      "sources": [
-        {
-          "source": "linguist_confs",
-          "source_name": "LINGUIST List (Conferences)",
-          "url": "https://linguistlist.org/issues/37/4028/",
-          "published_date": "2026-12-02"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [],
-      "sections": [
-        "empirical research on language",
-        "methodology",
-        "behavioural experiments",
-        "eye-tracking",
-        "EEG/ERP",
-        "analyses of behavioural corpora",
-        "cognitive processes"
-      ],
-      "keywords": [
-        "psycholinguistics",
-        "language processing",
-        "cognitive psychology",
-        "empirical methods",
-        "behavioural data",
-        "eye tracking",
-        "eeg",
-        "erp",
-        "corpus analysis",
-        "linguistics",
-        "cognitive science",
-        "experimental design",
-        "language acquisition",
-        "neurolinguistics",
-        "psychology"
-      ],
-      "event_kind": "Conference",
-      "tw": "line linguistics prague strong emphasis empirical:3 research:2 language:2 methodology presenting original data driven wide range psycholinguistic aspects report employing variety methods behavioural:2 experiments eye tracking eeg erp analyses corpora approaches investigating cognitive processes"
     },
     {
       "id": "9344a5e92154",
@@ -23914,26 +23801,22 @@
       "title": "Purdue Linguistics Symposium 2027",
       "organizer": "Department of Linguistics at Purdue University",
       "disciplines": [
-        "Other social sciences"
+        "Languages and literature (incl. linguistics)"
       ],
       "event_start": "2027-04-09",
       "event_end": "2027-04-10",
       "submission_deadline": "2027-02-12",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.8,
+      "location": "West Lafayette",
+      "format": "In person",
+      "official_url": "https://forms.gle/5wtCp6kATf2dUkUe6",
+      "site_is_form": true,
+      "confidence": 1.0,
       "field_flags": [
         "organizer",
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "format"
+        "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -23943,8 +23826,8 @@
           "published_date": "2026-11-25"
         }
       ],
-      "country": null,
-      "region": null,
+      "country": "United States",
+      "region": "North America",
       "fee_min": null,
       "fee_max": null,
       "fee_currency": null,
@@ -23959,40 +23842,10 @@
       "languages": [
         "English"
       ],
-      "sections": [
-        "syntax",
-        "semantics",
-        "syntax-semantics interface",
-        "phonetics",
-        "phonology",
-        "morphology",
-        "l2 acquisition",
-        "bilingualism",
-        "pragmatics",
-        "historical linguistics",
-        "sociolinguistics",
-        "sign language",
-        "corpus linguistics"
-      ],
-      "keywords": [
-        "syntax",
-        "semantics",
-        "phonology",
-        "morphology",
-        "acquisition",
-        "bilingualism",
-        "pragmatics",
-        "historical linguistics",
-        "sociolinguistics",
-        "sign language",
-        "corpus linguistics",
-        "theoretical linguistics",
-        "applied linguistics",
-        "linguistic analysis",
-        "language variation"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Symposium",
-      "tw": "department linguistics:5 purdue:2 university announcing symposium pls:3 scholars working theoretical applied areas research join topics limited syntax:2 semantics:2 interface phonetics phonology morphology acquisition bilingualism pragmatics historical sociolinguistics sign language corpus"
+      "tw": "linguist:2 list:2 wed nov:3 confs purdue:6 linguistics:11 symposium:4 usa:2 editor issue valeriia:2 vyshnevetska date:2 yiying:3 jiang:3 jian1084 subject mail message friend short title:2 pls:4 apr:2 location west:2 lafayette:2 contact:2 email:5 protected:3 linguistic field general feb department university:5 announcing scholars working theoretical applied areas research join topics limited:2 syntax:2 semantics:2 interface phonetics phonology morphology acquisition bilingualism pragmatics historical sociolinguistics sign language:3 corpus held person campus information:2 individual presentations:2 poster words excluding references:2 fit single:2 page:3 spaced point times new roman font additional containing tables figures examples included must contain identifying important dates open november 23rd february:2 12th author notifications week 22nd march 14th following:2 link updated supported publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley"
     },
     {
       "id": "c434d65f36cc",
@@ -24151,7 +24004,7 @@
       "title": "Back to the Land? Interdisciplinary Approaches to Cultivation in the Ancient Mediterranean",
       "organizer": "AIA/SCS",
       "disciplines": [
-        "Other humanities"
+        "History and archaeology"
       ],
       "event_start": null,
       "event_end": null,
@@ -24163,14 +24016,13 @@
       "confidence": 0.983,
       "field_flags": [
         "title",
-        "organizer",
         "disciplines",
         "event_start",
         "event_end",
         "event_start_not_in_text"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -24196,28 +24048,10 @@
       "languages": [
         "English"
       ],
-      "sections": [
-        "Cultivation in the Ancient Mediterranean"
-      ],
-      "keywords": [
-        "ancient mediterranean",
-        "cultivation",
-        "agriculture",
-        "archaeology",
-        "classical studies",
-        "interdisciplinary approaches",
-        "land use",
-        "ancient societies",
-        "mediterranean region",
-        "historical geography",
-        "environmental history",
-        "material culture",
-        "economic history",
-        "comparative politics",
-        "ancient history"
-      ],
-      "event_kind": "Conference",
-      "tw": "organizers organizer refereed aia:2 scs:2 meeting hope range disciplinary perspectives plan propose joint members societies encouraged apply due february see link instructions guidelines contact katie dennis kirsten:2 traudt:2 yale edu questions"
+      "sections": [],
+      "keywords": [],
+      "event_kind": null,
+      "tw": "archaeology:7 news:3 announcements:3 brown:5 university:3 joukowsky:3 institute:3 ancient:3 world fieldwork:2 opportunities:2 position:2 cfp:3 funding:2 fellowships:2 related:2 links:2 department:2 anthropology:2 art:2 artifacts:2 rhode:2 island:2 hall:2 contact:3 aia:3 scs:3 meeting:2 back land interdisciplinary approaches cultivation mediterranean dcastilh november organizers organizer refereed hope range disciplinary perspectives plan propose joint members societies encouraged apply due february see link instructions guidelines katie dennis kirsten:2 traudt:2 yale edu questions share:3 facebook:2 opens:2 new:2 window:2 previous uatx open applications full part time faculty rome hellenistic greece late antiquity early christianity next arc vol local communities menu comments:3 section user general sample page powered wordpress theme anders noren"
     },
     {
       "id": "a785bd86616a",
@@ -24523,27 +24357,26 @@
     {
       "id": "400be148998c",
       "title": "International Workshop on Empirical and Psycholinguistic Studies on Balkan Languages",
-      "organizer": "unknown",
+      "organizer": "University of Sarajevo – Faculty of Philosophy",
       "disciplines": [
-        "Other social sciences",
+        "Psychology",
+        "Sociology (incl. demography, anthropology and gender studies)",
         "Languages and literature (incl. linguistics)"
       ],
       "event_start": "2027-05-20",
       "event_end": "2027-05-22",
       "submission_deadline": "2027-02-15",
-      "location": null,
-      "format": null,
+      "location": "Sarajevo",
+      "format": "In person",
       "official_url": null,
       "site_is_form": false,
-      "confidence": 0.567,
+      "confidence": 1.0,
       "field_flags": [
-        "organizer",
         "disciplines",
-        "event_start",
-        "event_end"
+        "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -24553,11 +24386,11 @@
           "published_date": "2026-11-25"
         }
       ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
+      "country": "Bosnia and Herzegovina",
+      "region": "Europe",
+      "fee_min": 50.0,
+      "fee_max": 100.0,
+      "fee_currency": "EUR",
       "fee_source_url": null,
       "travel_support": null,
       "panel_deadline": null,
@@ -24566,32 +24399,13 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
-      "sections": [
-        "Balkan languages",
-        "language contact",
-        "language acquisition",
-        "language processing"
+      "languages": [
+        "English"
       ],
-      "keywords": [
-        "balkan languages",
-        "psycholinguistics",
-        "empirical studies",
-        "experimental linguistics",
-        "data-driven research",
-        "language contact",
-        "language acquisition",
-        "language processing",
-        "linguistics",
-        "sociolinguistics",
-        "cognitive linguistics",
-        "typology",
-        "historical linguistics",
-        "geography",
-        "southeast europe"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Workshop",
-      "tw": "international empirical:3 psycholinguistic:2 balkan:4 languages:4 bring together researchers working experimental data:2 driven:2 approaches focus research:2 addressing contact:2 language area acquisition processing particularly involve"
+      "tw": "linguist:2 list:2 wed nov:3 confs international:5 empirical:7 psycholinguistic:5 balkan:11 languages:11 bosnia:5 herzegovina:5 editor issue valeriia:2 vyshnevetska date:2 nermina:5 cordalija:4 subject:2 mail message friend short title beps:2 location sarajevo:7 linguistic:2 field clinical linguistics:4 cognitive science:2 language:7 acquisition:3 psycholinguistics sociolinguistics feb bring together researchers working experimental data:2 driven:2 approaches focus research:2 addressing contact:3 area:2 processing:2 particularly:2 involve involves experiments psycho neurolinguistic aspects corpus historical investigations multilingualism minorities balkans endangerment revitalisation spoken heritage minority outside speakers duygu sar soy middle east technical university:11 sabina baksic dusica filipovic evic belgrade:2 minute:2 presentations followed discussion limited page:3 examples included additional figures references margins written font size author:2 name affiliation email:3 sent doc file protected mention anonymised organisers review order guarantee diversity person:2 presented english held important dates:2 february notification acceptance march:2 confirmation participation fee regular students venue faculty:3 philosophy:2 franje rackog program committee:3 seckin arslan cnrs universite cote azur nice france mirjana miric institute sasa serbia christina manouilidou department comparative general arts ljubljana:2 slovenia popov groningen:2 netherlands:2 organizing behalf cengic nejla kalajdzisalihovic merima osmankadic matea tolic mirsad turanovic cooperation slavic updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag graduate school landelijke lot peter lang sil publications toronto wiley"
     },
     {
       "id": "ca363e669fc2",
@@ -25716,28 +25530,25 @@
     {
       "id": "304987c14b24",
       "title": "21st Annual Cornell Undergraduate Linguistics Colloquium",
-      "organizer": "Undergraduates in Linguistics (Underlings) at Cornell University",
+      "organizer": "Cornell Undergraduate Linguistics",
       "disciplines": [
-        "Other humanities"
+        "Languages and literature (incl. linguistics)"
       ],
       "event_start": "2027-05-01",
       "event_end": "2027-05-02",
       "submission_deadline": "2027-02-28",
-      "location": null,
-      "format": null,
+      "location": "Ithaca, NY, USA",
+      "format": "In person",
       "official_url": null,
       "site_is_form": false,
-      "confidence": 0.8,
+      "confidence": 0.983,
       "field_flags": [
         "location",
         "disciplines",
-        "event_start",
-        "event_end",
-        "submission_deadline",
         "format"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -25747,8 +25558,8 @@
           "published_date": "2026-11-25"
         }
       ],
-      "country": null,
-      "region": null,
+      "country": "United States",
+      "region": "North America",
       "fee_min": null,
       "fee_max": null,
       "fee_currency": null,
@@ -25761,28 +25572,13 @@
         "poster",
         "abstract"
       ],
-      "languages": [],
-      "sections": [
-        "oral presentation",
-        "poster presentation"
+      "languages": [
+        "English"
       ],
-      "keywords": [
-        "linguistics",
-        "undergraduate research",
-        "oral presentation",
-        "poster presentation",
-        "language",
-        "phonetics",
-        "syntax",
-        "semantics",
-        "morphology",
-        "sociolinguistics",
-        "cognitive linguistics",
-        "applied linguistics",
-        "theoretical linguistics"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Symposium",
-      "tw": "cornell:3 undergraduate:5 linguistics:4 colloquium:2 culc run students highlighting research undergraduates underlings university:2 accepting 21st looking presenters minute oral presentation:2 poster guidelines"
+      "tw": "linguist:2 list:2 wed nov:3 confs 21st:4 cornell:7 undergraduate:9 linguistics:11 colloquium:5 usa:2 editor issue valeriia:2 vyshnevetska date:2 culc:3 subject mail message friend short title:2 location ithaca linguistic field general feb run students highlighting research undergraduates underlings university:5 accepting looking presenters minute oral presentation:2 poster guidelines words excluding citations pdf:2 format completely anonymous name:4 affiliation:2 file:2 email:2 protected sure page updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european language:2 resources association elra john benjamins science lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley"
     },
     {
       "id": "252b2e6cb304",
@@ -36961,27 +36757,29 @@
     {
       "id": "a8b841245003",
       "title": "Giornata di Studio “Rifiuti e Life Cycle Thinking”",
-      "organizer": "AWAREdays Rifiuti&LCT",
+      "organizer": "gruppo di ricerca AWARE del dipartimento di Ingegneria Civile e Ambientale del Politecnico di Milano",
       "disciplines": [
-        "Environmental biotechnology"
+        "Environmental engineering"
       ],
       "event_start": "2027-02-04",
       "event_end": "2027-02-04",
       "submission_deadline": "2026-11-20",
-      "location": null,
+      "location": "Campus Leonardo",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
-      "confidence": 0.85,
+      "confidence": 0.917,
       "field_flags": [
         "title",
-        "organizer",
         "location",
         "disciplines",
+        "event_end",
+        "submission_deadline",
+        "format",
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "status": "closed",
       "sources": [
         {
@@ -36991,10 +36789,10 @@
           "published_date": "2026-09-09"
         }
       ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -37007,28 +36805,10 @@
       "languages": [
         "Italian"
       ],
-      "sections": [
-        "Life Cycle Thinking"
-      ],
-      "keywords": [
-        "life cycle thinking",
-        "waste management",
-        "circular economy",
-        "sustainability",
-        "methodology",
-        "case study",
-        "resource management",
-        "environmental science",
-        "industrial ecology",
-        "environmental policy",
-        "sustainable development",
-        "material flows",
-        "recycling",
-        "urban planning",
-        "environmental engineering"
-      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Workshop",
-      "tw": "giovedi febbraio svolgera ottava edizione rifiuti:4 life:2 cycle:2 thinking:2 giornata dedicata alla presentazione discussione lavori sul tema decisioni piu sostenibili nella gestione:2 risorse accettano contributi sia sviluppi metodologici che casi studio applicazioni delle metodologie lct:2 contesto della dei dell economia circolare ora aperta clicca qui accedere form inviare tuo contributo scadenza stata prorogata novembre awaredays download"
+      "tw": "aperta:3 dell:4 ottava:3 giornata:5 studio:5 rifiuti:10 life:8 cycle:8 thinking:8 giovedi febbraio:2 svolgera edizione:3 dedicata:2 alla:2 presentazione:2 discussione lavori sul:2 tema:2 decisioni:2 piu:2 sostenibili:2 nella:2 gestione:4 risorse:2 accettano:2 contributi:2 sia:2 sviluppi:2 metodologici:2 che:2 casi:2 applicazioni:2 delle:2 metodologie:2 lct:3 contesto:2 della:3 dei:2 economia:2 circolare:2 ora clicca qui accedere form:2 inviare:2 tuo contributo scadenza stata prorogata novembre:3 awaredays:2 download autore gaia brussa pubblicato settembre categorie uncategorized текст информационного письма rifiutilct pdf aware:3 days aula magna pesenti campus leonardo celebrare anni del:3 gruppo:2 ricerca:3 invitiamo politecnico:2 milano:2 programma due giorni oltre terranno discussioni:2 altri nostri temi partecipazione evento:3 gratuita direttori scientifici rigamonti grosso dolci organizzato dal dipartimento ingegneria civile ambientale maggiori informazioni scannerizzare qrcode oppure consultare sito alle presentazioni partecipare necessario entro compilando seguente lca social lcalcc fine verra premiata miglior scan con patrocinio sponsor"
     },
     {
       "id": "26b0fa03eedd",

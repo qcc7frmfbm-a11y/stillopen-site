@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-400be148998c@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: International Workshop on Empirical and Psycholinguistic 
  Studies on Balkan Languages
-DESCRIPTION:Event: 20–22 May 2027\nhttps://linguistlist.org/issues/37/394
- 1/\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 20–22 May 2027\nCity: Sarajevo\nFormat: In person\nhtt
+ ps://linguistlist.org/issues/37/3941/\nAlways check the details on the org
+ anizer's website.
 URL:https://linguistlist.org/issues/37/3941/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -3,31 +3,32 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ef57251c5e26@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: 3rd Workshop on Ecology\, Environment\, and Natural Langu
- age Processing
-DESCRIPTION:Event: 13–14 May 2027\nhttps://linguistlist.org/issues/37/403
- 2/\nAlways check the details on the organizer's website.
-URL:https://linguistlist.org/issues/37/4032/
+ age Processing at COLING 2027
+DESCRIPTION:Event: 13–14 May 2027\nCity: Macau\nFormat: Hybrid\nhttps://n
+ lp4ecology2027.di.unito.it/\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://nlp4ecology2027.di.unito.it/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H
 DESCRIPTION:Deadline in 7 days: 3rd Workshop on Ecology\, Environment\, and
-  Natural Language Processing
+  Natural Language Processing at COLING 2027
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2DT15H
 DESCRIPTION:Deadline in 3 days: 3rd Workshop on Ecology\, Environment\, and
-  Natural Language Processing
+  Natural Language Processing at COLING 2027
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
 DESCRIPTION:Deadline tomorrow: 3rd Workshop on Ecology\, Environment\, and 
- Natural Language Processing
+ Natural Language Processing at COLING 2027
 END:VALARM
 END:VEVENT
 END:VCALENDAR

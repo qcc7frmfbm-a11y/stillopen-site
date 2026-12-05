@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-10f8e9d35ecb@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Linguistics Prague 2027: Corpus Section
-DESCRIPTION:Event: 28–30 June 2027\nhttps://linguistlist.org/issues/37/40
- 29/\nAlways check the details on the organizer's website.
-URL:https://linguistlist.org/issues/37/4029/
+DESCRIPTION:Event: 28–30 June 2027\nCity: Prague\nFormat: In person\nhttp
+ s://linguisticsprague.ff.cuni.cz/call-for-abstracts.html\nAlways check the
+  details on the organizer's website.
+URL:https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

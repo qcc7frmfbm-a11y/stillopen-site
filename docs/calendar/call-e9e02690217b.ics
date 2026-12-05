@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e9e02690217b@still-open
-DTSTAMP:20261205T031036Z
+DTSTAMP:20261205T035016Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: CERNAI Workshop on Normative Generics
-DESCRIPTION:Event: 7–8 April 2027\nhttps://linguistlist.org/issues/37/398
- 5/\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 7–8 April 2027\nCity: Pavia\nFormat: In person\nhttps:
+ //linguistlist.org/issues/37/3985/\nAlways check the details on the organi
+ zer's website.
 URL:https://linguistlist.org/issues/37/3985/
 BEGIN:VALARM
 ACTION:DISPLAY
