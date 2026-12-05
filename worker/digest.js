@@ -1,36 +1,36 @@
-// Still Open: рассылка «Email digest» – раз в две недели письмо с открытыми призывами под выбор
-// подписчика (темы, ключевые слова, формат, тип, регион).
+// Still Open: the "Email digest" mailing: every two weeks, an email with open calls matching the
+// subscriber's choice (topics, keywords, format, type, region).
 //
-// Где что:
-//   – страница alerts.html (build_site.py) – выбор, живой подсчёт, капча, изменение и отписка;
-//     там же календарь дедлайнов с теми же фильтрами (/api/digest/calendar.ics – выбор в адресе,
-//     ничего не хранится; работает и без базы и Resend);
-//   – digest-index.json (build_site.py) – открытые призывы с готовыми основами слов (поле w);
-//   – этот модуль – /api/digest/* и сводки по расписанию (cron, wrangler.jsonc);
-//   – подписки – в базе Cloudflare D1 (привязка DB), таблицы создаются сами;
-//   – письма – через Resend (секрет RESEND_API_KEY).
-// Без базы или ключа всё отвечает «not_configured» и ничего не отправляет – так модуль можно
-// выкладывать заранее.
+// What is where:
+//   - the alerts.html page (build_site.py): the choice, live count, captcha, changes and unsubscribing;
+//     also the deadline calendar with the same filters (/api/digest/calendar.ics: the choice is in the URL,
+//     nothing is stored; it works without the database and Resend too);
+//   - digest-index.json (build_site.py): open calls with precomputed word stems (field w);
+//   - this module: /api/digest/* and scheduled digests (cron, wrangler.jsonc);
+//   - subscriptions: in the Cloudflare D1 database (binding DB), tables are created automatically;
+//   - emails: through Resend (secret RESEND_API_KEY).
+// Without the database or the key everything answers "not_configured" and sends nothing, so the module
+// can be deployed in advance.
 //
-// Хранится только: адрес, выбор (ключевые слова, не аннотация – аннотацию страница разбирает у
-// человека в браузере), даты и какие призывы уже были в письмах. Отписка удаляет запись целиком.
+// Stored only: the address, the choice (keywords, not an abstract: the page parses the abstract in the
+// person's browser), dates, and which calls have already been emailed. Unsubscribing deletes the whole record.
 //
-// Двойное согласие: письмо со ссылкой на страницу подтверждения; страница сама отправляет POST.
-// Так подписку не подтверждают программы, которые заранее открывают ссылки из писем (то же для
-// отписки по ссылке в тексте письма). Почтовые программы отписывают по заголовку
-// List-Unsubscribe-Post одним нажатием (RFC 8058).
+// Double opt-in: an email with a link to a confirmation page; the page itself sends the POST.
+// This way, programs that open links in emails in advance do not confirm a subscription (the same for
+// unsubscribing by the link in the email text). Mail programs unsubscribe through the
+// List-Unsubscribe-Post header in one click (RFC 8058).
 //
-// Лимит бесплатного Cloudflare – 10 мс процессора на запуск: подбор для одного подписчика по
-// готовому индексу – 1,5–2 мс (замер 02.12 на 154 призывах), поэтому за запуск – один
-// подписчик (DIGEST_BATCH), запуск раз в 5 минут. Лимит бесплатного Resend – 100 писем в день:
-// DIGEST_DAILY_LIMIT (90, включая письма подтверждения).
+// The free Cloudflare limit is 10 ms of CPU per invocation: matching for one subscriber against the
+// precomputed index takes 1.5-2 ms (measured 02.12 on 154 calls), so one invocation handles one
+// subscriber (DIGEST_BATCH), invoked every 5 minutes. The free Resend limit is 100 emails a day:
+// DIGEST_DAILY_LIMIT (90, including confirmation emails).
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const DAY_MS = 86400000;
-const CONFIRM_TTL_DAYS = 7;          // неподтверждённая подписка и ссылка подтверждения живут неделю
-const RESEND_GAP_MS = 5 * 60000;     // письмо подтверждения на тот же адрес – не чаще раза в 5 минут
-const FIRST_DELAY_MS = 10 * 60000;   // первая сводка – через 10 минут после подтверждения
-const RETRY_MS = 3600000;            // не отправилось – повтор через час
+const CONFIRM_TTL_DAYS = 7;          // an unconfirmed subscription and its confirmation link live for a week
+const RESEND_GAP_MS = 5 * 60000;     // a confirmation email to the same address at most once every 5 minutes
+const FIRST_DELAY_MS = 10 * 60000;   // the first digest is sent 10 minutes after confirmation
+const RETRY_MS = 3600000;            // not sent: retry in an hour
 const MAX_SENT_IDS = 800;
 const FMT = ["In person", "Hybrid", "Online"];
 const KINDS = ["Conference", "Workshop", "Symposium"];
@@ -51,10 +51,10 @@ function config(env) {
 }
 export function digestReady(env) { return !!(env && env.DB && env.RESEND_API_KEY); }
 
-// <digest-match> одинаковый код здесь и в build_site.py (DIGEST_MATCH_JS): страница подписки
-// показывает ровно то, что потом придёт письмом. Словарь основ слов призывов (vocab, post в индексе)
-// заранее считает build_site.py (dg_terms) тем же способом. Без обратной косой: блок вставляется в
-// строку-шаблон Python.
+// <digest-match> the same code here and in build_site.py (DIGEST_MATCH_JS): the subscription page
+// shows exactly what will later arrive by email. The dictionary of call word stems (vocab, post in the index)
+// is precomputed by build_site.py (dg_terms) in the same way. No backslashes: the block is inserted into
+// a Python template string.
 var DG_STOP = new Set(("a an and are as at be by for from in into is it of on or the to with without " +
   "about between within across their its our your this that these those new").split(" "));
 var DG_SUFFIX = ["isations", "isation", "ations", "ation", "ising", "ised", "ises", "ings", "ing", "ness",
@@ -64,7 +64,7 @@ function dgFold(s) {
   var t = String(s || "").normalize("NFD").toLowerCase(), out = "";
   for (var i = 0; i < t.length; i++) {
     var c = t.charCodeAt(i);
-    if (c >= 768 && c <= 879) continue;  // диакритика (U+0300 – U+036F)
+    if (c >= 768 && c <= 879) continue;  // diacritics (U+0300 to U+036F)
     out += (c >= 97 && c <= 122) || (c >= 48 && c <= 57) ? t[i] : " ";
   }
   return out.split(" ").filter(Boolean).join(" ");
@@ -80,15 +80,15 @@ function dgStem(w) {
 function dgTerms(text) {
   return dgFold(text).split(" ").filter(function (w) { return w && !DG_STOP.has(w); }).map(dgStem);
 }
-// словарь основ (index.vocab, по алфавиту) и при каждой основе – номера призывов (index.post):
-// ключ ищется делением пополам, призывы не перебираются (лимит 10 мс у Worker)
-function dgFind(A, k) {  // первый номер, где A[i] >= k
+// dictionary of stems (index.vocab, alphabetical) and for each stem the call numbers (index.post):
+// the key is found by bisection, calls are not iterated (the Worker's 10 ms limit)
+function dgFind(A, k) {  // first index where A[i] >= k
   var lo = 0, hi = A.length;
   while (lo < hi) { var mid = (lo + hi) >> 1; if (A[mid] < k) lo = mid + 1; else hi = mid; }
   return lo;
 }
-// номера призывов со словом w: та же основа или одна из основ – начало другой (от 4 букв и не короче
-// половины другой: «migr» – «migrant» да, «demo» – «democracy» нет)
+// numbers of calls with the word w: the same stem, or one stem is the start of the other (at least 4 letters and
+// at least half of the other: "migr" and "migrant" yes, "demo" and "democracy" no)
 function dgWordCalls(index, w) {
   var V = index.vocab || [], P = index.post || [], hit = new Set(), j, add = function (n) { hit.add(n); };
   for (j = dgFind(V, w); j < V.length && V[j].slice(0, w.length) === w; j++)
@@ -100,7 +100,7 @@ function dgWordCalls(index, w) {
   }
   return hit;
 }
-// номера призывов, у которых есть все слова хотя бы одного ключа
+// numbers of calls that contain all words of at least one keyword
 function dgKwCalls(index, kw) {
   var out = new Set();
   kw.forEach(function (k) {
@@ -113,36 +113,36 @@ function dgKwCalls(index, kw) {
   });
   return out;
 }
-// выбор подписчика -> то, что нужно для проверки (один раз на подписчика)
+// subscriber's choice -> what the check needs (once per subscriber)
 function dgCompile(p, index) {
   p = p || {};
-  var area = {};  // область OECD -> её поля
+  var area = {};  // OECD area -> its fields
   (index.groups || []).forEach(function (g) { if (g.name) area[g.name] = g.fields || []; });
   var kw = (p.kw || []).map(dgTerms).filter(function (k) { return k.length; });
-  // отмечена целая область (её название) – подходят все её поля
+  // a whole area is ticked (by its name): all its fields match
   var disc = new Set();
   (p.disc || []).forEach(function (d) { disc.add(d); (area[d] || []).forEach(function (f) { disc.add(f); }); });
   return { fmt: p.fmt || [], kind: p.kind || [], region: p.region || [], more: p.more || [],
            disc: disc, area: area, kw: kw.length ? dgKwCalls(index, kw) : null };
 }
-// открыт ли приём (как status() на страницах сайта)
+// is submission open (like status() on the site pages)
 function dgOpen(c, today) {
   var end = c.ee || c.es;
   if (end && end < today) return false;
   if (c.dl) return c.dl >= today;
   return !(c.es && c.es < today);
 }
-// призыв (номер i в index.calls) подходит: в каждой группе – любой из отмеченных пунктов (пустая
-// группа не ограничивает), «More» – все отмеченные; ключевые слова – хотя бы одно, все его слова
+// call (number i in index.calls) matches: in each group any of the ticked items (an empty
+// group does not restrict), "More": all ticked items; keywords: at least one, with all its words
 function dgPass(c, q, i) {
-  if (q.fmt.length && c.f && q.fmt.indexOf(c.f) < 0) return false;  // без формата – проходит, как на сайте
+  if (q.fmt.length && c.f && q.fmt.indexOf(c.f) < 0) return false;  // no format: passes, as on the site
   if (q.kind.length && q.kind.indexOf(c.k || DG_KIND_NONE) < 0) return false;
   if (q.region.length && q.region.indexOf(c.r) < 0) return false;
   for (var x = 0; x < q.more.length; x++) if ((c.m || []).indexOf(q.more[x]) < 0) return false;
   if (q.disc.size) {
     var ok = (c.d || []).some(function (d) {
       if (q.disc.has(d)) return true;
-      // у призыва целая область – подходит, если отмечено хоть одно её поле
+      // the call has a whole area: matches if at least one of its fields is ticked
       return (q.area[d] || []).some(function (f) { return q.disc.has(f); });
     });
     if (!ok) return false;
@@ -158,7 +158,7 @@ function dgSelect(index, prefs, today) {
 
 export { dgFold, dgStem, dgTerms, dgFind, dgWordCalls, dgKwCalls, dgCompile, dgOpen, dgPass, dgSelect };
 
-// ---------- ответы ----------
+// ---------- responses ----------
 function json(body, status = 200) {
   return new Response(JSON.stringify(body), {
     status,
@@ -186,12 +186,12 @@ function newToken() {
   for (const x of b) s += String.fromCharCode(x);
   return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
-const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);  // без localeCompare – см. buildDigest
+const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);  // no localeCompare: see buildDigest
 const nowIso = deps => (deps && deps.now ? deps.now() : new Date()).toISOString();
 const plusMs = (iso, ms) => new Date(Date.parse(iso) + ms).toISOString();
 const dayOf = iso => iso.slice(0, 10);
 
-// ---------- проверка входных данных ----------
+// ---------- input validation ----------
 export function cleanEmail(s) {
   s = String(s || "").trim().toLowerCase();
   if (s.length > 254 || !/^[^\s@<>,;:"()[\]]+@[^\s@<>,;:"()[\]]+\.[a-z0-9-]{2,}$/.test(s)) return null;
@@ -235,7 +235,7 @@ async function verifyTurnstile(secret, token, ip, fetchImpl) {
   } catch (e) { return false; }
 }
 
-// ---------- база ----------
+// ---------- database ----------
 const schemaDone = new WeakSet();
 async function schema(db) {
   if (schemaDone.has(db)) return;
@@ -259,7 +259,7 @@ async function countSent(db, now) {
                    "ON CONFLICT(day) DO UPDATE SET n = n + 1").bind(dayOf(now)).run();
 }
 
-// ---------- письма ----------
+// ---------- emails ----------
 async function sendMail(env, cfg, msg, deps) {
   const f = (deps && deps.fetchImpl) || fetch;
   try {
@@ -342,8 +342,8 @@ export function buildDigest(index, prefs, sentIds, today, cfg) {
   const sel = dgSelect(index, prefs, today);
   const seen = new Set(sentIds || []);
   const horizon = new Date(Date.parse(today + "T00:00:00Z") + cfg.days * DAY_MS).toISOString().slice(0, 10);
-  // обычное сравнение строк: первый localeCompare в новом процессе – около 8 мс (правила сортировки),
-  // а лимит бесплатного Cloudflare – 10 мс на запуск
+  // plain string comparison: the first localeCompare in a new process takes about 8 ms (collation rules),
+  // and the free Cloudflare limit is 10 ms per invocation
   const byDl = (a, b) => cmp(a.dl || "9999", b.dl || "9999") || cmp(a.t, b.t);
   const fresh = sel.filter(c => !seen.has(c.id)).sort(byDl);
   const soon = sel.filter(c => seen.has(c.id) && c.dl && c.dl <= horizon).sort(byDl);
@@ -388,7 +388,7 @@ export function digestEmail(cfg, row, prefs, d) {
   };
 }
 
-// ---------- индекс призывов (digest-index.json со статического сайта) ----------
+// ---------- call index (digest-index.json from the static site) ----------
 let indexCache = null;
 async function loadIndex(env, cfg, deps) {
   const now = Date.now();
@@ -403,7 +403,7 @@ async function loadIndex(env, cfg, deps) {
   } catch (e) { return null; }
 }
 
-// ---------- календарь дедлайнов с фильтрами (подписка webcal://…/api/digest/calendar.ics?…) ----------
+// ---------- deadline calendar with filters (subscription webcal://.../api/digest/calendar.ics?...) ----------
 export function prefsFromQuery(sp) {
   const g = k => sp.getAll(k);
   return cleanPrefs({ disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"),
@@ -413,7 +413,7 @@ function icsText(s) {
   return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,")
     .replace(/\r?\n/g, "\\n");
 }
-function icsFold(line) {  // строки длиннее 75 байт – перенос с пробелом (RFC 5545)
+function icsFold(line) {  // lines longer than 75 bytes are folded with a space (RFC 5545)
   const enc = new TextEncoder();
   if (enc.encode(line).length <= 75) return line;
   const out = [];
@@ -460,7 +460,7 @@ async function calendar(request, env, cfg, deps) {
   });
 }
 
-// ---------- обработчики /api/digest/* ----------
+// ---------- /api/digest/* handlers ----------
 export async function handleDigest(request, env, deps = {}) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "");
@@ -502,7 +502,7 @@ export async function handleDigest(request, env, deps = {}) {
       await db.prepare("UPDATE digest_subs SET prefs = ?, confirm = ? WHERE email = ?")
         .bind(JSON.stringify(prefs), code, email).run();
     }
-    // письмо подтверждения уже ушло только что – новое не шлём: ссылка из него применит новый выбор
+    // a confirmation email has just been sent: do not send a new one; its link will apply the new choice
     if (recent) return json({ ok: true });
     if (!(await canSend(db, now, cfg))) return json({ ok: false, error: "busy" }, 429);
     const sent = await sendMail(env, cfg, confirmEmail(cfg, email, prefs, code, change), deps);
@@ -554,8 +554,8 @@ export async function handleDigest(request, env, deps = {}) {
   }
 
   if (path === "/api/digest/unsubscribe") {
-    // ссылка из текста письма (GET) – на страницу, она отпишет сама (POST); программы, которые
-    // заранее открывают ссылки, так никого не отпишут
+    // a link from the email text (GET) goes to the page, which unsubscribes itself (POST); programs that
+    // open links in advance therefore unsubscribe no one
     const qt = url.searchParams.get("t") || "";
     if (request.method === "GET")
       return Response.redirect(`${cfg.site}/alerts?unsub=${TOKEN_RE.test(qt) ? qt : ""}`, 303);
@@ -567,18 +567,18 @@ export async function handleDigest(request, env, deps = {}) {
       const body = await readJson(request);
       t = body && String(body.t || "");
     } else {
-      // одно нажатие в почтовой программе (RFC 8058): POST на адрес из List-Unsubscribe
+      // one click in the mail program (RFC 8058): POST to the address from List-Unsubscribe
       const form = await request.text().catch(() => "");
       if (!/List-Unsubscribe=One-Click/i.test(form)) return json({ ok: false, error: "bad_request" }, 400);
     }
     if (!t || !TOKEN_RE.test(t)) return json({ ok: false, error: "invalid" }, 400);
     await db.prepare("DELETE FROM digest_subs WHERE token = ?").bind(t).run();
-    return json({ ok: true });  // и если записи уже не было – отписан
+    return json({ ok: true });  // and if the record was already gone: unsubscribed
   }
   return json({ ok: false, error: "not_found" }, 404);
 }
 
-// ---------- сводки по расписанию ----------
+// ---------- scheduled digests ----------
 export async function runDigestCron(env, deps = {}) {
   if (!digestReady(env)) return { skipped: "not_configured" };
   const cfg = config(env), db = env.DB;
@@ -601,7 +601,7 @@ export async function runDigestCron(env, deps = {}) {
     try { ids = JSON.parse(row.sent_ids || "[]"); } catch (e) { ids = []; }
     const d = buildDigest(index, prefs, ids, today, cfg);
     const next = plusMs(now, cfg.days * DAY_MS);
-    if (!d.fresh.length && !d.soon.length) {  // ничего нового и сроков нет – письма не будет
+    if (!d.fresh.length && !d.soon.length) {  // nothing new and no deadlines: no email
       await db.prepare("UPDATE digest_subs SET next_send = ? WHERE token = ?").bind(next, row.token).run();
       skipped++;
       continue;
