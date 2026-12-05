@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=21ad4f3323"><meta name="theme-color" content="#d8e3f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c2a38" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=ff678437c8"><meta name="theme-color" content="#d8e3f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c2a38" media="(prefers-color-scheme: dark)">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="alerts">
@@ -523,6 +523,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       calendar from its card, or subscribe to a whole area below.</p></noscript>
   </section>
 
+  <div class="al-grid">
   <form class="chart method al-form" id="al-form" hidden>
     <h2>Your filters</h2>
     <p class="muted">Leave a group empty to keep everything in it. The numbers show how many open calls fit right now.</p>
@@ -530,9 +531,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <fieldset class="al-g">
       <legend>Keywords</legend>
       <label class="al-hint" for="al-kw">One keyword or short phrase per line. A call fits if every word of one
-        of them appears in its title, topics or sections, so “polarisation” also finds “polarized”.</label>
-      <textarea id="al-kw" rows="4" spellcheck="false"
-        placeholder="affective polarisation&#10;protest&#10;public opinion"></textarea>
+        of them appears in its title, topics or sections, so “urbanisation” also finds “urbanized”.</label>
+      <textarea id="al-kw" rows="3" spellcheck="false"
+        placeholder="climate adaptation&#10;machine learning&#10;medieval history"></textarea>
       <details class="al-abs">
         <summary>Suggest keywords from my abstract</summary>
         <textarea id="al-abs-text" rows="6" placeholder="Paste your abstract here. It stays in your browser: only the keywords you pick are used."></textarea>
@@ -540,24 +541,29 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         <div class="al-chips" id="al-abs-out"></div>
       </details>
     </fieldset>
-    <fieldset class="al-g" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g" id="al-kind"><legend>Type</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g" id="al-region"><legend>Region</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g" id="al-more"><legend>More</legend><div class="al-opts"></div></fieldset>
-    <div class="al-preview" aria-live="polite"><p id="al-count"></p><ul id="al-list"></ul></div>
+    <fieldset class="al-g al-row" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-kind"><legend>Type</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-region"><legend>Region</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-more"><legend>More</legend><div class="al-opts"></div></fieldset>
   </form>
+
+  <aside class="al-side" id="al-side" hidden aria-label="Calls that fit and how to follow them">
 
   <section class="chart method al-out" id="al-cal" hidden>
     <h2>A calendar with these filters</h2>
-    <p>Subscribe once: the deadlines of calls that fit appear in your calendar by themselves, new ones
-      included, and closed ones drop out. To change the filters later, subscribe again with new ones.</p>
+    <p>Subscribe once: deadlines of calls that fit appear in your calendar by themselves, and closed ones
+      drop out.</p>
     <div class="acts">
       <a class="pill" id="al-cal-apple">📅 Apple Calendar / Outlook</a>
       <a class="pill" id="al-cal-google" target="_blank" rel="noopener">Google Calendar</a>
       <button type="button" class="pill" id="al-cal-copy">Copy link</button>
     </div>
     <details class="al-urlbox"><summary>Show the link</summary><p class="muted al-url" id="al-cal-url"></p></details>
+    <p class="muted al-later">To change the filters later, subscribe again with new ones.</p>
   </section>
+
+  <p class="chart method al-soon" id="al-soon"><b>Email alerts are coming soon.</b> Until then, the calendar
+    above updates itself, and every area has an RSS feed below.</p>
 
   <section class="chart method al-out" id="al-mail" hidden>
     <h2 id="al-mail-h">Email every two weeks</h2>
@@ -577,6 +583,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <p class="muted">We keep your address and these filters, nothing else, only to send the digest. Every
       email has a link to change the filters and a one-click unsubscribe, which deletes your address.</p>
   </section>
+  <section class="chart method al-sum" aria-live="polite"><p id="al-count"></p><ul id="al-list"></ul></section>
+  </aside>
+  </div>
 
   <section class="chart method">
     <h2>Other ways to follow</h2>
@@ -604,6 +613,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <li><a href="dataset">Dataset (CSV)</a></li>
       <li><a href="stats#sources">Sources we read</a></li>
       <li><a href="suggest">Suggest a call or a source</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
     </ul></nav>
     <div class="foot-col"><h2>People</h2><ul>
       <li>Daniil Goncharenko<br>
@@ -1130,13 +1140,14 @@ function dgSelect(index, prefs, today) {
     checks($("al-kind"), "kind", KINDS);
     checks($("al-region"), "region", index.regions || []);
     checks($("al-more"), "more", Object.keys(MORE), function (k) { return MORE[k]; });
-    form.hidden = false;
+    form.hidden = false; $("al-side").hidden = false;
     form.addEventListener("change", update);
     kwBox.addEventListener("input", update);
     var api_ok = !!(status && status.ok);
     $("al-cal").hidden = !api_ok;
     var mailOn = EMAIL_ON && api_ok && status.ready;
     $("al-mail").hidden = !mailOn;
+    $("al-soon").hidden = EMAIL_ON;  // рассылка выключена в сборке – «coming soon»
     if (!api_ok) say(state, "Calendars with filters are not available right now. Please try again later.", "bad");
     render();
     if (!mailOn) return;

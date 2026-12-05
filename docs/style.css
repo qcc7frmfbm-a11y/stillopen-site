@@ -16,7 +16,7 @@
   --ring-orange: #ea580c; --ring-red: #dc2626;
   --gray-bg: #e9e9ee; --gray-tx: #6e6e73; --btn-hover: #e1e1e6;
   --primary-bg: #0071e3; --primary-hover: #0068d1; --primary-tx: #ffffff;
-  --viz-1: #257de0; --viz-2: #f47230; --viz-grid: #e9e9ee; --viz-axis: #c7c7cc;
+  --viz-1: #257de0; --viz-2: #1f9d55; --viz-grid: #e9e9ee; --viz-axis: #c7c7cc;
   --viz-bar: #c4cedb;
   --map-land: #e6e6eb;
   --tile-edge: rgba(0, 0, 0, .05);
@@ -37,7 +37,7 @@
     --ring-orange: #ff9f0a; --ring-red: #ff453a;
     --gray-bg: #333336; --gray-tx: #a1a1a6; --btn-hover: #3c3c3f;
     --primary-bg: #0071e3; --primary-hover: #0068d1; --primary-tx: #ffffff;
-    --viz-1: #338ced; --viz-2: #e76624; --viz-grid: #333336; --viz-axis: #4a4a4d;
+    --viz-1: #338ced; --viz-2: #34c759; --viz-grid: #333336; --viz-axis: #4a4a4d;
   --viz-bar: #4a5262;
   --map-land: #38383b;
     --tile-edge: rgba(255, 255, 255, .07);
@@ -58,7 +58,7 @@
   --ring-orange: #ff9f0a; --ring-red: #ff453a;
   --gray-bg: #333336; --gray-tx: #a1a1a6; --btn-hover: #3c3c3f;
   --primary-bg: #0071e3; --primary-hover: #0068d1; --primary-tx: #ffffff;
-  --viz-1: #338ced; --viz-2: #e76624; --viz-grid: #333336; --viz-axis: #4a4a4d;
+  --viz-1: #338ced; --viz-2: #34c759; --viz-grid: #333336; --viz-axis: #4a4a4d;
   --viz-bar: #4a5262;
   --map-land: #38383b;
   --tile-edge: rgba(255, 255, 255, .07);
@@ -667,6 +667,32 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .subsbar a.pill { color: var(--text); }
 /* --- страница Alerts: календарь дедлайнов с фильтрами и рассылка --- */
 .alerts .al-form fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+/* Alerts (05.12): фильтры слева, итог и календарь справа, колонка прилипает под панелью вкладок */
+.alerts .al-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, 340px); gap: 0 16px; align-items: start; }
+.alerts .al-side { position: sticky; top: 72px; }
+.alerts .al-side[hidden] { display: none; }
+.alerts .al-side .chart { margin-bottom: 12px; }
+.alerts .al-sum p { margin: 2px 0 6px; font-weight: 600; }
+.alerts .al-sum ul { margin: 0 0 4px; padding-left: 1.1rem; font-size: .88rem; }
+.alerts .al-later { font-size: .85rem; margin: 6px 0 2px; }
+.alerts .al-sum li { margin: 4px 0; }
+.alerts .al-side .acts { flex-direction: column; align-items: stretch; }
+.alerts .al-side .acts .pill { justify-content: center; }
+.alerts .al-soon { font-size: .92rem; color: var(--muted); }
+.alerts .al-soon[hidden] { display: none; }
+.alerts .al-soon b { color: var(--text); font-weight: 600; }
+/* Format, Type, Region, More: подпись слева, варианты в строку */
+.alerts .al-form fieldset.al-row { margin-bottom: 12px; }
+.alerts .al-form .al-row legend { float: left; width: 76px; margin: 0; }
+.alerts .al-row .al-opts { margin-left: 88px; }
+@media (max-width: 860px) {
+  .alerts .al-grid { grid-template-columns: minmax(0, 1fr); }
+  .alerts .al-side { position: static; }
+}
+@media (max-width: 520px) {
+  .alerts .al-form .al-row legend { float: none; width: auto; margin: 0 0 6px; }
+  .alerts .al-row .al-opts { margin-left: 0; }
+}
 .alerts .al-form legend { font-weight: 600; padding: 0; margin: 0 0 6px; }
 .alerts .al-opts { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .alerts .al-opts label { display: inline-flex; align-items: baseline; gap: 4px; cursor: pointer; }
@@ -681,7 +707,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .alerts .al-area-row b { font-weight: var(--w-name, 600); }
 .alerts .al-opts input, .alerts .al-area-row input { margin: 0 4px 0 0; accent-color: var(--accent); }
 .alerts .n { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
-.alerts .al-area { border-top: 1px solid var(--border); padding: 7px 0; }
+.alerts .al-area { border-top: 1px solid var(--border); padding: 5px 0; }
 .alerts .al-area:first-child { border-top: 0; padding-top: 0; }
 .alerts .al-area-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .alerts .al-fbtn { flex: none; background: none; border: 0; padding: 4px 2px; font: inherit; font-size: .9rem; color: var(--accent); cursor: pointer; }
@@ -849,6 +875,28 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .entry h1 { padding-right: 34px; }
 .fieldpage .field-h1 { font-size: 1.5rem; line-height: 1.25; margin: 4px 0 8px; }
 .fieldpage .field-intro { color: var(--muted); margin: 0 0 18px; max-width: 72ch; }
+/* страницы дисциплин: фильтры и сортировка над списком (05.12) */
+.ffbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 0 0 16px; padding: 10px 14px;
+  background: var(--card); border: 1px solid var(--tile-edge); border-radius: 16px; font-size: .9rem;
+}
+.ffbar[hidden], .ff-empty[hidden], .ff-clear[hidden], .entry[hidden] { display: none; }
+.ff-sel { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.ff-sel select {
+  font: inherit; color: var(--text); background: var(--gray-bg); border: 1px solid transparent;
+  border-radius: 999px; padding: 5px 10px; cursor: pointer;
+}
+.ff-chips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.ffc {
+  font: inherit; line-height: 1.35; padding: 5px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid transparent; background: var(--gray-bg); color: var(--text);
+}
+.ffc:hover, .ff-sel select:hover { border-color: var(--border); }
+.ffc[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.ffc:focus-visible, .ff-sel select:focus-visible, .ff-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ff-end { display: inline-flex; gap: 12px; align-items: center; margin-left: auto; color: var(--muted); }
+.ff-clear { font: inherit; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
+.ff-empty { margin: 0 0 16px; color: var(--muted); }
 .fieldpage .field-intro a, .field-links a, .fields-nav a { color: var(--accent); text-decoration: none; }
 .fieldpage .field-intro a:hover, .field-links a:hover, .fields-nav a:hover { text-decoration: underline; }
 .field-links { margin: 26px 0 8px; font-size: .92rem; }
