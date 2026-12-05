@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3a2f3ad20290@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Sociology of Religion Annual Conference 2027
+DESCRIPTION:Event: 12–14 July 2027\nCity: Leicester\nFormat: In person\nh
+ ttps://www.britsoc.co.uk/events/key-bsa-events/sociology-of-religion-annua
+ l-conference-2027/\nAlways check the details on the organizer's website.
+URL:https://www.britsoc.co.uk/events/key-bsa-events/sociology-of-religion-a
+ nnual-conference-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Sociology of Religion Annual Conference 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Sociology of Religion Annual Conference 202
+ 7
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Sociology of Religion Annual Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

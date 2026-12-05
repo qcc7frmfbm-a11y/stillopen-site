@@ -1,7 +1,7 @@
 window.CONF_DATA = {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T03:50:02+00:00",
-  "crawled_at": "2026-12-04T04:12:57+00:00",
+  "generated_at": "2026-12-05T15:04:29+00:00",
+  "crawled_at": "2026-12-05T04:26:19+00:00",
   "today": "2026-12-05",
   "license": {
     "data": "CC BY-NC-SA 4.0",
@@ -718,6 +718,7 @@ window.CONF_DATA = {
     "Italy": "it",
     "Jamaica": "jm",
     "Japan": "jp",
+    "Kuwait": "kw",
     "Liechtenstein": "li",
     "Lithuania": "lt",
     "Luxembourg": "lu",
@@ -728,6 +729,7 @@ window.CONF_DATA = {
     "New Zealand": "nz",
     "Nigeria": "ng",
     "North Macedonia": "mk",
+    "Pakistan": "pk",
     "Peru": "pe",
     "Poland": "pl",
     "Portugal": "pt",
@@ -745,6 +747,7 @@ window.CONF_DATA = {
     "Taiwan": "tw",
     "Tunisia": "tn",
     "Turkey": "tr",
+    "Uganda": "ug",
     "Ukraine": "ua",
     "United Kingdom": "gb",
     "United States": "us"
@@ -754,12 +757,12 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 395
+      "n": 444
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 59
+      "n": 76
     },
     {
       "name": "Engineering and technology",
@@ -769,17 +772,17 @@ window.CONF_DATA = {
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 20
+      "n": 21
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 203
+      "n": 226
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 209
+      "n": 223
     }
   ],
   "feeds": [
@@ -850,7 +853,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -936,14 +945,20 @@ window.CONF_DATA = {
       ],
       "country": "United States",
       "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
+      "fee_min": 0.0,
+      "fee_max": 0.0,
       "fee_currency": null,
-      "fee_source_url": null,
+      "fee_source_url": "https://sites.google.com/view/gscope-2027/registration",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1027,7 +1042,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1106,7 +1127,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1183,7 +1210,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1257,7 +1290,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1341,7 +1380,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -1390,6 +1435,108 @@ window.CONF_DATA = {
       "tw": "ленты анонсов codaspy:7 day:4 latest news november:6 link industry:3 lightning:3 talks:3 iwspa:2 located online:5 page limits every type listed extended december aoe firm see:4 important:4 dates:4 october:2 pilots acm:12 shadow program:2 committee:2 members posted:4 september:6 posters:2 poster organizing venue:2 hotel recommendations website hosts getting around fort:2 collins:2 sigsac announces continuation data:8 application:2 security:23 privacy:18 seventeenth held colorado:2 state university usa 8th gathering community:2 finally reached consensus pronunciation acronym officially called spa koh spy rapid global penetration internet:2 smart phones resulting productivity social:2 gains world becoming increasingly:2 dependent cyber:2 infrastructure criminals spies predators kinds learned exploit landscape quicker defenders advanced technologies become essential concern applications:2 systems:3 throughout lifecycle concerns rapidly moved software stack web matured functionality cost usability tradeoffs necessary practical system:2 effectively achieved layers provides dedicated high quality research:5 arena seeks foster focus:2 follow policy:3 harassment:2 activities familiarize yourself guide reporting unacceptable behavior published:3 author authors subject publications:2 policies:2 new:2 involving human participants subjects make:2 sure complies publication текст саита конференции search site embedded files skip:2 main:3 content:3 navigation thirteenth series analytics:3 sophisticated techniques:5 machine:5 learning:5 mining:6 statistics:4 natural:5 language:6 processing:5 applied challenges:2 experts areas:3 venues meet exchange ideas strong collaborations emerge fields learn another:2 moreover current courses:2 curricula sufficiently emphasize students emerging deep knowledge topics:4 hence propose continue started development efforts apply analytical course twelve years proceedings downloaded times according digital:2 library citations google scholar related:2 methodology design directions significant furthermore educational:2 field highly encouraged tutorials limited following cryptographic inference control preserving ai large models network analysis multimedia forensics blockchain case datasets support planned june last must:2 describe original currently review journal submitted electronically hotcrp guidelines full:2 pages:4 total:2 bibliography:2 appendices:2 short:2 format double column sigconf template implies"
     },
     {
+      "id": "66d9d4cf6532",
+      "title": "TGA - Toward General Autoformalization at AAAI-27 Bridge",
+      "organizer": "AAAI.org",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Other social sciences"
+      ],
+      "event_start": "2027-02-16",
+      "event_end": "2027-02-17",
+      "submission_deadline": "2026-12-08",
+      "location": "Montréal",
+      "format": "In person",
+      "official_url": "https://openreview.net/group?id=AAAI.org/2027/Bridge/TGA",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "uva_logic_list",
+          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
+          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12697",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": 750.0,
+      "fee_max": 1250.0,
+      "fee_currency": "USD",
+      "fee_source_url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/",
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Proof assistants",
+        "Logics and verification",
+        "Declarative languages",
+        "Planning",
+        "Ontologies",
+        "LLM-based approaches",
+        "Neuro-symbolic approaches",
+        "Semantic faithfulness",
+        "Evaluation metrics",
+        "Benchmarks",
+        "Interactive autoformalization systems",
+        "Cross-domain transfer",
+        "Cross-formalism transfer",
+        "Trustworthy AI",
+        "Medicine",
+        "Introductory tutorials",
+        "Invited perspectives",
+        "Hands-on activities",
+        "Posters",
+        "Demos",
+        "Lightning talks",
+        "Facilitated cross-community discussions",
+        "Computational Epistemic and Empirical Reasoning"
+      ],
+      "keywords": [
+        "autoformalization",
+        "formal languages",
+        "reasoning",
+        "verification",
+        "trustworthy ai",
+        "large language models",
+        "semantics",
+        "benchmarks",
+        "evaluation",
+        "transfer learning",
+        "knowledge representation",
+        "logic programming",
+        "planning",
+        "artificial intelligence",
+        "mathematics"
+      ],
+      "event_kind": "Conference",
+      "tw": "logic:4 list:2 mailing:2 archive cfp tga:8 general:2 autoformalization:7 aaai:9 bridge:10 february:5 montreal canada:3 apologies cross:6 posting extended pleased contributions:10 day:3 taking place:2 person:2 montr:2 brings together researchers:3 practitioners:2 automated:2 reasoning:2 formal:7 methods:3 mathematics:2 programming:2 planning:3 knowledge:2 representation:2 shared:6 challenges:5 opportunities:3 translating natural:2 language:3 representations important:2 dates december:2 aoe author:2 notification site website program translation statements:2 specifications:2 languages:4 increasingly verification:3 trustworthy:2 ai:4 recent advances large models opened new:2 automating process raising fundamental questions semantic:3 faithfulness:3 reliability evaluation:6 resulting translations although relevant:4 research:7 communities:6 developed:2 tools benchmarks:4 independently fostering discussion around five transfer:2 formalisms:2 robustness role humans loop goal establish vocabulary identify common initiate collaborations:2 formalism:2 methodologies teaching materials open:2 problems topics:2 interest addressing wide range frameworks proof assistants lean coq isabelle hol:2 logics fol smt ltl ctl declarative prolog asp datalog pddl ontologies owl rdf llm neuro symbolic approaches:3 metrics interactive systems domain applications law medicine particularly encourage principles different:3 format community:2 learning exploration introductory tutorials perspectives hands activities discussions:2 provide learn represented exchange collaboration posters:2 demos:2 selected:3 lightning:2 talks:2 facilitated focus emerging protocols future types pages:2 original work:2 progress previously published short position benchmark system demo descriptions must template page limits exclude references accepted:2 presented presentations take non archival appear proceedings authors share version arxiv:2 subject:2 agreement publication rights policies attendance students:2 interested connections limited support early career planned details follow committee:2 agnieszka mensfelt royal:6 holloway:6 university:7 london:6 david tena cucala santiago franco angeliki koutsoukou argyraki cambridge kostas stathis look forward welcoming best regards email:3 contents attachments:2 intended solely:2 addressee contain confidential information:3 certain circumstances legal privilege unauthorised disclosure copying permitted received error notify immediately permanently delete views opinions expressed personal emails necessarily represent responsibility ensure virus free provided dlmpst subscription management found текст саита конференции home november 41st",
+      "sw": "agent benchmarks deployment:2 evidence bridging evaluation science practice"
+    },
+    {
       "id": "f8ca19caa9dc",
       "title": "British Society for Ethical Theory",
       "organizer": "British Society for Ethical Theory",
@@ -1428,7 +1575,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1496,7 +1649,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1572,7 +1731,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -1644,7 +1809,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "undergraduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "no",
+        "phd": "no",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -1717,7 +1888,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1794,7 +1971,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1865,7 +2048,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -1954,7 +2143,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -2029,7 +2224,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -2116,7 +2317,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -2191,7 +2398,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -2269,7 +2482,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -2367,7 +2586,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -2442,7 +2667,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -2518,7 +2749,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -2604,7 +2841,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -2696,7 +2939,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -2761,7 +3010,7 @@ window.CONF_DATA = {
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -2775,6 +3024,12 @@ window.CONF_DATA = {
           "source_name": "International Sociological Association",
           "url": "https://www.isa-sociology.org/international-perspectives-on-mental-health-social-work",
           "published_date": "2026-11-06"
+        },
+        {
+          "source": "isa_sociology",
+          "source_name": "International Sociological Association",
+          "url": "https://www.isa-sociology.org/sites/default/files/2026-11/cfp-rc49-social-resilience-symposium-deadline-extended-14-december-2026.pdf",
+          "published_date": null
         }
       ],
       "country": null,
@@ -2786,7 +3041,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -2854,7 +3115,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -2938,7 +3205,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3015,7 +3288,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper",
@@ -3095,7 +3374,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3166,7 +3451,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3237,7 +3528,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -3329,7 +3626,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3426,7 +3729,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3502,7 +3811,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3584,7 +3899,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -3660,7 +3981,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3735,7 +4062,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3812,7 +4145,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -3895,7 +4234,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3974,7 +4319,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4051,7 +4402,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4116,7 +4473,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4149,6 +4512,89 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "cfp graduate:6 political:8 philosophy:12 work:18 december:3 date april:5 venue pompeu:7 fabra:7 university:10 barcelona:2 spain details keynote:2 speakers:2 serena:2 olsaretti:2 icrea:2 lisa:2 herzog:2 groningen:2 students:2 day:4 pre:4 read:4 held:2 analytic:4 adjacent:2 fields:2 tradition:2 ethics:2 social:2 economics:2 normative:2 dimensions:2 topics:2 limited:2 unrecognised:2 forms:2 care:2 domestic:2 automation:2 ai:2 future:2 goods:2 bads:2 theories:2 labour:2 market:2 justice:2 format:4 offer:2 participants:6 opportunity:2 closely:2 engage:2 receive:2 feedback:2 peers:2 specialising:2 area:2 follows:2 full:4 circulated:2 month:2 advance:2 participant:2 give:2 short:2 talk:2 introducing:2 devoted:2 discussion:2 apply:2 send:2 following:2 email:9 protected:4 extended:2 words:4 excluding:4 references:4 prepared:2 anonymous:2 review:3 separate:2 cover:4 sheet:2 name:2 institution:2 degree:2 programme:2 stage:2 title:2 notifications:2 sent:3 january:2 latest:2 selected:2 asked:2 notes:2 march:2 costs:3 fee:2 unfortunately:2 currently:2 unable:2 travel:2 accommodation:2 direct:2 inquiries:2 supporting:2 material:2 add:3 slides programs etc reminders outlook google calendar contacting jose:2 andres:2 cano:2 rodriguez:2 enter message:2 close:2 report provide reason reporting:2 thank administrator site philpapers foundation terms conditions privacy page generated philevents web 58d8844b6d x5w2k текст саита конференции cfa organisers gergana boncheva erasmus rotterdam"
+    },
+    {
+      "id": "131a5b5652bb",
+      "title": "Joint ICTP-IAEA Workshop on Dose Management Systems: from Setting Up to Quality Assurance",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-04-12",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2026-12-15",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11421",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "DICOM and medical imaging data",
+        "PACS architecture and interoperability",
+        "Building an open-source PACS environment",
+        "Digital tools for imaging QA and optimization",
+        "Dose Management Systems and clinical applications",
+        "DMS acceptance testing and quality control",
+        "Data analytics, dashboards and benchmarking",
+        "AI and emerging digital tools in medical physics"
+      ],
+      "keywords": [
+        "dose management",
+        "medical physics",
+        "quality assurance",
+        "dicom",
+        "pacs",
+        "imaging",
+        "optimization",
+        "data analytics",
+        "artificial intelligence",
+        "digital tools",
+        "medical imaging",
+        "patient safety",
+        "radiotherapy",
+        "nuclear medicine",
+        "health physics"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов apr:4 dec ictp:6 euler:2 lecture:2 hall:2 search:2 overview scientific programme:2 list:2 author apply home joint iaea:3 dose:5 management:6 systems:3 setting quality:7 assurance:5 smr starts ends central european time strada costiera trieste italy:2 application open:3 strengthen:2 capacity:2 medical:6 physicists:2 patient:2 optimization:4 imaging:4 provide:2 focused training:2 implementation:2 dms:5 acceptance:3 testing:3 routine:2 digital:5 tools:4 practical:2 dicom:2 pacs:4 image data:5 principles steps developing:2 source:2 environment:2 particular emphasis placed control:2 lectures demonstrations hands exercises participants:3 support:2 reliable collection interoperability:2 continuous improvement clinical:2 practice emerging:2 applications:3 ai:2 big analytics:2 introduced topics architecture building dashboards benchmarking physics directos virginia:2 tsapaki:2 marco:2 esposito:2 speakers jonas anderson efomp umea university:3 sweden niki fitousi athens greece mika kortesiemi iomp helsinki finland humberto romano institute nuclear technologies health argentina ehsan samei duke usa annalisa trianni santa chiara hospital grants:2 limited:2 number:2 available:2 attendance selected:2 priority given countries fee research:2 applicants encouraged brief edge intelligence oral presentation contributed talks template download activity mail templates poster organizers local organiser sponsors"
     },
     {
       "id": "83fef3c27f61",
@@ -4188,7 +4634,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4271,7 +4723,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4343,7 +4801,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4423,7 +4887,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4503,7 +4973,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4535,6 +5011,173 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "jahrestagung:5 internationalen:4 erich:8 fromm:9 gesellschaft:7 iefg:3 april:3 akademie:3 hofgeismar:4 lust:2 auf:8 zerstorung:2 wurzeln:2 menschlicher:2 destruktivitat:6 biophile:2 antworten:2 dezember:3 zugehorige dateien pdf:2 текст информационного письма cfa jt2027 biologisch:2 nichtadaptive bosartige:2 aggression:3 hei grausamkeit:2 stellt keine verteidigung gegen eine:7 bedrohung dar sie:7 ist:8 nicht:5 phylogenetisch programmiert kennzeichnet allein menschen:2 schadlich:2 weil sozial zerstorerisch wirkt ihre:2 hauptmanifestationen mord sind:2 lustvoll ohne dass:3 einem:2 anderen zweck dienen brauchen nur:2 denjenigen angegriffen wird:2 sondern auch:2 angreifer zwar kein instinkt aber ein:3 menschliches bedingungen menschlichen:4 existenz selbst:2 verwurzeltes potenzial 1973a anatomie:2 deutschland europa werden:4 rechtspopulistische rechtsextreme krafte immer starker:2 wachsender teil unserer wut erfasst demokratischen prozesse fremdes lebensentwurfen raster tradierter gesellschaftscharaktere passen pragender sozialpsychologe hinter freudomarxistischen gesellschaftstheorie frankfurter schule psychotherapeut beschrieb verschiedene arten mindestens ihnen liegt:2 begrundet charakter sich:2 durch ungelebte leben entwickelt wer drang zur:2 forderung lebens lebendigen biophilie ausreichend auslebt kann:2 ablehnung gegenuber diesen geraten wurzelt darin neu aufflammende faschismus oder:2 woran destruktive strebungen zerstorungsgeluste akzeptiert man gedacht hoffnungsvollen autor haben:2 sein kunst liebens entgegensetzen vorbereitung ihrer ruft internationale dazu bis:3 zum:2 vortrage einzureichen thema auseinandersetzen dabei sollte bezug fromms denken seine schriften deutlich doch akzeptieren wir:3 neben beitragen aus:2 akademischen wissenschaft gerne solche beruflichen praxis besonderes interesse sinne nachwuchsforderung einreichungen:2 personen lebensjahr ausgewahlten vortragenden erhalten moglichkeit kostenlos inklusive:3 ubernachtungen vollverpflegung teilzunehmen maximale zeichenanzahl leerzeichen:2 betragt jedem kurzbiographie circa zeichen selben dokument beizufugen zudem mail:2 adresse kontaktaufnahme anzugeben beitrage:2 einer direkt senden nils bischof sowie benjamin schramm nach uhr berucksichtigt pro person einreichung zulassig benachrichtigung uber annahme erfolgt spatestens januar vorstand wunscht viel kreativitat gutes gelingen beim schreiben freuen uns"
+    },
+    {
+      "id": "7567098c13fe",
+      "title": "Surfaces in Trieste, Workshop on Two-Dimensional Dynamics",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Mathematics",
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-04-26",
+      "event_end": "2027-05-07",
+      "submission_deadline": "2026-12-15",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11423",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Topological and differentiable surface dynamics",
+        "Fine curve graphs and big mapping class groups",
+        "Symplectic dynamics and twist maps",
+        "Rotation theory",
+        "Flat surfaces",
+        "Symbolic dynamics and inverse limits"
+      ],
+      "keywords": [
+        "surface dynamics",
+        "topology",
+        "geometry",
+        "dynamics",
+        "symplectic methods",
+        "rotation theory",
+        "low-dimensional topology",
+        "big mapping class groups",
+        "inverse limits",
+        "mathematics",
+        "dynamical systems",
+        "geometric topology",
+        "symplectic geometry",
+        "latin america",
+        "asia"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов apr:2 dec ictp:8 kastler:2 lecture:2 hall:3 agh:3 search:2 overview scientific:2 programme:2 list:2 author apply home surfaces:3 trieste:3 dimensional:4 dynamics:9 smr:2 starts ends central european time adriatico guest house riva massimiliano carlotta grignano italy:6 brings together researchers:2 five:3 mini:3 courses:3 research:2 connecting surface:3 topology:3 geometry:2 related:2 fields week:2 april:2 features hour introducing current directions topics:2 devoted lectures exchange activity:2 interact systems topological:2 differentiable:2 symplectic:2 methods rotation:2 theory:2 low connect established experts students early career promote collaboration disciplines strengthen participation scientists developing:2 countries:3 particularly latin america asia fine curve graphs big mapping class groups twist maps flat symbolic inverse limits directors claudio:2 arezzo:2 jernej:2 cinc:2 university:17 maribor slovenia:2 sebastian:2 hensel:2 lmu:2 germany:2 alejandro:3 kocsard:2 impa:2 brazil:6 patrice:2 calvez:2 sorbonne:5 france:9 stefano:2 luzzatto:2 kathryn:2 mann:2 imj:4 prg:4 passeggi udelar:2 uruguay:4 speakers:2 carvalho ime:3 usp:3 fanoni cnrs:2 liverpool uk:3 roux xavier imerl fing valdez unam morelia mexico addas zanata sao:4 paulo:4 bernardi padova boronski jagiellonian poland:3 capinski krakow crovisier universite:5 paris saclay einabadi garcia sassi guiheneuf kilassa kvaternik zagreb:2 croatia:3 militon cote azur oprocha ostrava czech:2 republic:2 piran universidad:2 republica:2 salomao shenzhen international center mathematics sustech china:2 sambarino schuback stimac armando tal tao oklahoma usa van koert seoul national south korea jian nankai webb manchester grants:3 limited:2 number available support:2 attendance selected participants:2 priority given fee applicants:2 developed territories listed indicate interest financial application process requests considered subject availability funds form travel due funding accommodation meal expenses covered category andorra australia austria belgium bermuda bulgaria canada channel islands:2 denmark estonia faeroe finland greece greenland hungary iceland ireland isle man japan latvia liechtenstein lithuania luxembourg malta monaco netherlands new zealand norway portugal romania san marino slovakia spain sweden switzerland united states mail templates poster organizers local organiser sponsors"
+    },
+    {
+      "id": "6159e69137a2",
+      "title": "New frontiers in dispersive integrable equations",
+      "organizer": "American Institute of Mathematics",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-05-10",
+      "event_end": "2027-05-14",
+      "submission_deadline": "2026-12-15",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aim_workshops",
+          "source_name": "American Institute of Mathematics (workshops)",
+          "url": "https://aimath.org/workshops/dispersiveint/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Long-time asymptotic behavior of integrable and near-integrable equations",
+        "Soliton resolution conjectures",
+        "Explicit formulas for integrable models and their applications",
+        "Finite-dimensional reductions",
+        "Periodic boundary conditions",
+        "Riemann-Hilbert methodology",
+        "Soliton gases as models for turbulence",
+        "Kinetic theory for soliton gases"
+      ],
+      "keywords": [
+        "dispersive equations",
+        "integrable systems",
+        "solitons",
+        "asymptotic behavior",
+        "nonlinear optics",
+        "water waves",
+        "initial data",
+        "explicit formulas",
+        "statistical physics",
+        "phase shift",
+        "nonlinearity",
+        "mathematical physics",
+        "dynamical systems",
+        "partial differential equations",
+        "integrability"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов organizers tamara:2 grava:2 peter:2 miller:2 monica:2 visan:2 new:2 frontiers dispersive:6 integrable:10 equations:13 american institute mathematics dates organized applications:3 open:2 apply:2 december sign sponsored nsf devoted models:4 hamiltonian partial differential landscape:2 vast scope:2 touching water wave dynamics:2 nonlinear:2 optics mathematical topics:2 range posedness theory:3 long:3 time:3 asymptotic:3 limits:2 deterministic:2 random scenarios since:2 discovery nearly years ago like:2 korteweg vries schrodinger useful guideposts integrability provides tools otherwise available allowing precise main behavior near admit exact soliton:6 solutions:5 localized coherent structures great:2 interest:2 prove resolution conjectures:2 asserting roughly initial:5 conditions:4 resolve times sums solitons:4 decaying radiative component methods establish complicated features traditional examples:2 nonlocality higher dimensionality multiple components carried nonintegrable follow radiation dichotomy maximal class:2 explicit:5 formulas:4 recently gerard others found way:2 explicitly express solution certain terms given data:3 raises questions:2 example obtained:2 broader finite dimensional reductions line analogues periodic boundary:2 adapted method construction reference done setting riemann hilbert methodology detail formula regarding especially large small dispersion gases:3 turbulence retain identity interactions regarded interacting particles:2 composed viewed macroscopic properties formulated problem involving statistical physics introduce randomness:2 attempt deduce statistics:2 gas introduced:3 parameters natural directly different kinetic fundamentally spatial phase:2 shift:2 collisions happens leading:2 term vanishes run style participants:2 problems:4 begins posted website specific:2 hope making progress ambitious influence future activity field lectures focused familiarizing background material schedule discussion parallel working information email"
     },
     {
       "id": "7e4231872bf4",
@@ -4577,7 +5220,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -4629,14 +5278,20 @@ window.CONF_DATA = {
       ],
       "country": "United States",
       "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 240.0,
+      "fee_max": 530.0,
+      "fee_currency": "USD",
+      "fee_source_url": "https://www.vafweb.org/2023-Conference-Costs",
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -4725,7 +5380,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4804,7 +5465,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -4873,7 +5540,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -4966,7 +5639,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "poster_only",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -5045,7 +5724,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -5121,7 +5806,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -5204,7 +5895,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -5227,6 +5924,111 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "organise universite rouen juin:2 partenariat avec ufr staps cetaps colloque pluridisciplinaire femmes:2 football:4 france bresil:2 progression stagnation regression feminin francais souhaite rendre visible travaux recherches menes sujet veille coupe monde feminine qui tiendra juillet contributions pourront relever domaines varies tels que psychologie histoire sociologie economie sciences:2 gestion entrainement suivi physiologique reporting charges epidemiologie blessures"
+    },
+    {
+      "id": "5313dbb25e15",
+      "title": "Futures Research Best Graduate Student Paper Award",
+      "organizer": "International Sociological Association Research Committee on Futures Research (ISARC07)",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-07-04",
+      "event_end": "2027-07-10",
+      "submission_deadline": "2026-12-15",
+      "location": "Gwangju",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "isa_sociology",
+          "source_name": "International Sociological Association",
+          "url": "https://www.isa-sociology.org/research-networks/research-committees/rc07-futures-research/award-for-best-graduate-student-paper",
+          "published_date": null
+        }
+      ],
+      "country": "South Korea",
+      "region": "Asia",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "no",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Possible, probable, preventable, and preferable futures",
+        "Sociological futures research",
+        "Futures in Turbulence",
+        "Erosion of democratic institutions",
+        "Concentration of power and wealth",
+        "Rise of expulsion, militarism and warfare",
+        "Lack of concerted global action on climate change and environmental degradation",
+        "Conceptualizing futures",
+        "Courageous resistance against oppression",
+        "Creative seizure of opportunities",
+        "Imagination and anticipation in the construction of futures",
+        "Generative Artificial Intelligence (GenAI) in the social research process",
+        "Media Sociology: Inequalities in Emergent Global Contexts",
+        "Multipolar Globalization",
+        "Civic Innovation and Social Movements",
+        "Futures of the Anthropocene",
+        "Democratic institutions",
+        "Technological transformation",
+        "Human rights",
+        "International norms",
+        "Climate change",
+        "Environmental degradation",
+        "Social Sciences",
+        "Globalization",
+        "Social movements"
+      ],
+      "keywords": [
+        "futures",
+        "sociology",
+        "turbulence",
+        "democracy",
+        "technology",
+        "climate",
+        "environment",
+        "artificial intelligence",
+        "globalization",
+        "social change",
+        "inequality",
+        "anthropocene",
+        "political science",
+        "comparative politics",
+        "social research"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов december:2 rc07:7 futures:11 research:12 focus promoting worldwide sociological:5 possible probable preventable preferable network:2 applies diverse perspectives understand actively tomorrow societies visit:2 website:2 links statutes history past boards newsletters archive pandemic economic:3 crisis social:5 unrest future award:11 best:5 graduate:7 student:6 distinguished:2 page:2 established competition:2 international:4 association:3 committee:2 isarc07:4 pleased announce third time:4 honoring related:2 winner:2 present scheduled xxi:3 isa:5 world:3 congress:2 sociology:3 gwangju:2 korea july:2 name:2 published:2 newsletter:6 consists certificate citation monetary reward amount expenses attending forum eligibility eligible:2 authored:2 accepted:2 inclusion program:2 author:3 must:10 registered degree:3 granting institution submitted:4 employment academic staff junior faculty:2 reason exclusion candidates:2 hold:2 undergraduate equivalent:3 cannot yet advisor someone holding already publication years:2 prior english:3 accompanying translation:2 maximum length words:3 bibliography:2 plus winners member:3 receiving full:2 applications emailed email:2 protected:2 copy subject line cover:2 letter:3 separate attached files follow scholarly standards proper referencing documentation sources typed double spaced point font numbered pages standard size around:2 21cm 29cm margins notes appear end formatted formats adobe pdf:4 rich text file rtf word document doc front bear title:3 brief:2 five keywords affiliation names:2 contact information period curriculum vitae indicating institutions attended degrees:2 obtained progress indicated original language explanation equivalency added addition statement:2 ai:2 phase aspect preparing writing describe transparent manner appropriate details:2 normally residing south:2 category:2 countries:2 encouraged provide residency status periods spent abroad considered special:2 mentioning travel subsidies conforming rules:2 run risk rejection jury:3 reserves right request particulars selection:2 evaluated scholars primary criteria originality ideas relevance conceptual rigor analytical perceptiveness clarity style accordance decide split extend recognition make honorary mentions runners give notified march networks committees complementary interests join:3 community part global access sage journals apply grants participate congresses become:2 текст саита:2 конференции see activities sciences:2 lecture:2 presented facultad latinoamericana ciencias sociales flacso mexico city series jan nederveen pieterse multipolar globalization small communication media postconference plenary communicating change civic innovation movements anthropocene a8e8ef cff75b1f3ba24f6e9ebb2bd9f2249ec8 format memoriam:2 jurgen:2 habermas:2 content issue wor"
     },
     {
       "id": "e57d403ac99f",
@@ -5270,7 +6072,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -5365,7 +6173,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -5443,7 +6257,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -5510,7 +6330,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "panel",
@@ -5584,7 +6410,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -5676,7 +6508,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -5767,7 +6605,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -5831,7 +6675,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -5916,7 +6766,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -5987,7 +6843,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster"
       ],
@@ -6070,7 +6932,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6141,7 +7009,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -6215,7 +7089,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6300,7 +7180,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": "2026-12-04",
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "panel",
@@ -6382,7 +7268,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6434,7 +7326,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -6509,7 +7407,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6603,7 +7507,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6684,7 +7594,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "English"
@@ -6759,7 +7675,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6767,8 +7689,30 @@ window.CONF_DATA = {
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "L'autopsie de la terreur interne et l'envers carcéral du politique",
+        "La condition transnationale au miroir du déracinement",
+        "La mémoire, le deuil et le retour impossible",
+        "L'écriture en langue maternelle, le ciluba comme lieu de refuge et de résistance",
+        "Appel à témoignages : l'homme, le mentor et le collègue"
+      ],
+      "keywords": [
+        "congo",
+        "exile",
+        "trauma",
+        "memory",
+        "violence",
+        "literature",
+        "identity",
+        "diaspora",
+        "political repression",
+        "linguistics",
+        "postcolonialism",
+        "francophone literature",
+        "african studies",
+        "migration",
+        "decolonization"
+      ],
       "event_kind": null,
       "tw": "cfp ecrire:2 depuis:2 exil:5 dire:5 blessure:3 uvre:6 transnationale:4 miroir:3 violences:4 congolaises:2 september:2 farah bakaari appel:3 josephine mulumba tumba ludwig maximilians universitat munich allemagne argumentaire professeur pius:3 ngandu:4 nkashama:4 incarne figure intellectuel nomade trajectoire academique personnelle dessine cartographie son:5 pays:5 origine:5 republique democratique congo:3 algerie passant par:2 france pour:2 etablir enfin louisiane aux:6 etats unis pourtant deploiement planetaire transatlantique jamais coupe cordon ombilical qui:4 liait terre:3 bien contraire deracinement:2 geographique:2 semble avoir aiguise:2 critique nourri litteraire:2 essais obsessionnellement rives:2 tragedies dictatures successives systemiques espace:3 congolais ces:2 melanges:2 proposent explorer:2 cette:4 tension:2 feconde paradoxale entre:4 universalisme carriere internationale fidelite absolue:2 memoire:3 douloureuse comment:7 eloignement:2 spatial devient:4 lieu:3 proximite textuelle brute avec:3 violence:5 natal trauma:2 traverse frontieres dans:8 perpetuel mouvement axes reflexion articuleront autour thematiques majeurs autopsie terreur interne envers carceral politique:3 premier aspect analyser:4 etatique est:5 dissequee esthetique trouve source premiere malediction fatalite existentielle detruisant corps exploration repression radicalise pacte sang geole claustration sont:3 pas:2 simples decors mais:2 mecanique totalitaire visant deshumanisation torture aneantissement conscience mort faite homme:2 doyen marri montrent universite sanctuaire:2 savoir:2 comme:4 disloque contributions:3 pourront:2 poetique enfermement dialogue dehors revelant que:3 sous joug seigneurs dirigeants tout:3 entier pris toile araignee condition axe:2 penchera sur:2 engagement dont roman:2 etoiles ecrasees chef deployant intrigue belgique recit interroge psychologique distance:2 racisme societe accueil poids agira etudier parcours transnational:2 personnages reveille eux necessite demontrant fuite poste observation dechirures deuil:2 retour:2 impossible:2 question transmission contexte migratoire avere centrale:2 notamment cendres pere maturite articule maniere poignante drame permanence lien ancetres travers:2 motif sepulture physique persistance generations disparition aines allegorie destruction jetant pont natale ecriture:2 langue:4 maternelle:2 ciluba:3 refuge resistance:2 ancrage mesure fondamentalement choix produire romanesque:2 majeure production:2 occupe place:2 dispositif creation cet textes romanesques:2 charnieres bidi:2 ntwilu mpelelu ainsi narrative ulterieure epouse contours americain europeen instar tuntuntu ntuntu mulongeshi wanyi paru paris chercheurs appeles utilisation fonctionne culturelle subversion codes classiques ici memoriel portatif permettant universitaire realites ruptures naviguant continent autre temoignages:2 mentor collegue parallele volume souhaite accorder honneur parole vivante memorielle nous lancons ceux ont connu afin restituer dimension humaine passeur propositions mots:2 accompagnees cinq cles redigees francais anglais envoyer avant date limite fixee decembre reponses comite scientifique concernant evaluation selection resumes seront transmises auteurs courant mois janvier share:2 post cfps"
     },
@@ -6812,7 +7756,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -6901,7 +7851,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -6947,6 +7903,183 @@ window.CONF_DATA = {
       "tw": "письмо рассылки net:2 notifications:2 тема commons дата письма function:6 humour:32 transdisciplinary:6 online:7 jan:2 announcement roula maria dib january:5 december:3 form:5 fees:4 non:2 members:4 excluding:2 eventbrite:2 discount:2 labrc:4 humor:2 mankind:2 greatest:2 blessing:2 mark:2 twain:2 long:2 served:2 mirror:2 society:2 revealing:2 truths:2 wit:2 irony:2 laughter:3 transcends:2 boundaries:3 offers:2 comfort:2 times:3 hardship:2 plays:2 critical:2 role:5 cultural:5 social:4 psychological:2 domains:2 ancient:3 comedy:2 modern:2 satire:3 continues:2 perceive:2 world:2 interact:2 another:2 london:3 arts:8 research:9 centre:3 day:2 intersections:3 virtual:4 creatives:2 comedians:2 course:2 scholars:2 researchers:2 practitioners:2 multifaceted:2 different:2 fields:3 cultures:2 historical:3 periods:2 leveraged:2 subject:3 method:2 inquiry:3 encourage:2 minute:2 presentations:2 academic:2 creative:2 date history:3 psychology:3 film:3 journalism media:2 theatre performance formats engage theme wide range disciplines literature:2 anthropology philosophy sociology topics interest limited popular culture tool:2 critique political discourse digital age memes viral content:2 cross perspectives:2 mental health coping mechanisms resilience education pedagogy:2 contemporary ethics offense freedom expression ethical considerations contexts:2 everyday life personal relationships theoretical frameworks analysing case projects incorporating knowledge dissemination public engagement affective dimensions artistic guidelines word along short bio accepted participants notified early inquiries feel free contact:4 let functions impact communication transformative potential various umbrella information email url attachments flyer текст саита конференции recaptcha privacy:2 terms:2 neither created endorsed google service policy look suspicious report:2 forms:2 help:2 feedback owner improve"
     },
     {
+      "id": "f7a38c81ed93",
+      "title": "School and Workshop on Birational and Enumerative Geometry of Moduli Spaces",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-02-15",
+      "event_end": "2027-02-26",
+      "submission_deadline": "2026-12-20",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11413",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "aspects of the birational geometry of moduli spaces of sheaves",
+        "Brill-Noether theory",
+        "geometry of spaces of quasimaps to moduli spaces of sheaves",
+        "quantum cohomology of moduli spaces of sheaves",
+        "derived category",
+        "hyperkähler geometry",
+        "stability conditions",
+        "wallcrossing for moduli spaces of stable objects",
+        "structure of invariants of quasimap spaces",
+        "quiver varieties",
+        "hyperkähler moduli spaces",
+        "hyperholomorphic bundles",
+        "algebraic cycles on hyperkähler varieties",
+        "invariants of moduli spaces of stable sheaves on surfaces",
+        "Vafa-Witten theory"
+      ],
+      "keywords": [
+        "birational geometry",
+        "enumerative geometry",
+        "moduli spaces",
+        "sheaves",
+        "brill-noether theory",
+        "quasimaps",
+        "quantum cohomology",
+        "hyperkähler geometry",
+        "stability conditions",
+        "wallcrossing",
+        "algebraic cycles",
+        "surfaces",
+        "derived category",
+        "quiver varieties",
+        "vafa-witten theory"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов feb:4 dec:2 school:4 ictp:7 budinich:2 lecture:2 hall:2 search:2 overview scientific programme:2 list:2 author apply support:4 home birational:2 enumerative geometry:5 moduli:10 spaces:11 smr starts ends central:2 european time strada costiera trieste italy:6 application:3 open november financial:2 december applications:2 opening activity special program structures invariants:3 take place february week:3 consist five minicourses topics:3 theory:4 focus current striking building material:2 aspects sheaves:5 brill:2 noether:2 quasimaps quantum cohomology relation derived category new developments hyperkahler:3 stability conditions wallcrossing stable:2 objects structure quasimap quiver varieties:2 hyperholomorphic bundles algebraic cycles surfaces vafa witten speakers:2 michela artebani universidad:3 concepcion:2 chile:2 izzet coskun university:12 illinois chicago usa:4 martijn kool utrecht:2 netherlands:2 georg oberdieck heidelberg germany:2 alessandra sarti universite poitiers france noah arbesfeld arend bayer edinburgh scotland francesca carocci universita:3 roma:2 annalisa grossi trento jack huizenga penn state antonio laface woonam lim yonsei south korea cesar lozano huerta nacional autonoma mexico:2 davesh maulik denis nesterov eth:2 zurich:2 switzerland:2 kieran grady sapienza riccardo ontani angela ortega humboldt:2 rahul pandharipande laura pertusi degli studi milano junliang shen yale balazs szendroi vienna austria qizheng yin peking china confirmed research:2 form applicants requested brief poster:2 presentation contributed talk:2 limited:2 number:2 selected:2 give templates available:2 download grants:2 attendance participants:2 priority given developing countries fee wish accommodated guesthouses mention information comments section requests granted availability template nov organizers carolina araujo impa barbara fantechi sissa:2 gavril farkas universitaet berlin andrea ricolfi local organiser alina marian"
+    },
+    {
+      "id": "323e6a371fc5",
+      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
+      "organizer": "Center for Comparative Philosophy at Duke University",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-19",
+      "event_end": "2027-02-20",
+      "submission_deadline": "2026-12-20",
+      "location": "Durham",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/157157",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Epistemology",
+        "Asian Philosophy",
+        "Philosophy of Science",
+        "Conceptions of knowledge",
+        "Inquiry",
+        "Evidence and justification",
+        "Knowledge and politics",
+        "Knowledge and ethics",
+        "Philosophy",
+        "Medicine",
+        "Divination",
+        "Astronomy",
+        "Religion"
+      ],
+      "keywords": [
+        "epistemology",
+        "asian philosophy",
+        "philosophy of science",
+        "chinese traditions",
+        "knowledge production",
+        "historical inquiry",
+        "evidence",
+        "justification",
+        "ethics",
+        "politics",
+        "medicine",
+        "divination",
+        "astronomy",
+        "religion",
+        "comparative philosophy"
+      ],
+      "event_kind": "Conference",
+      "tw": "cfp knowledge:6 making:3 chinese:3 traditions:4 history:2 philosophy:7 science:6 december:2 date february:3 venue duke:3 center:2 comparative:2 university:5 durham united states topic areas epistemology asian:2 miscellaneous details hosted brings together scholars:2 range disciplines produced organized transmitted comparisons western interdisciplinary contributions philosophers historians religion:2 specialists texts researchers:2 related fields possible:2 topics conceptions:2 theory practice inquiry methods standards evidence justification relationship politics ethics takes broad approach medicine divination astronomy narrowly construed critiques conventional open keynote colloquium lisa raphals california:2 riverside friday saturday program feature presentations:3 qiannan davis rose novick washington alongside shorter style selected participants minute followed minutes works progress completed encourage graduate students career stages approximately words title author name institutional affiliation notification acceptance january send emily kluge email:3 protected:2 gus law:2 supporting:2 material:2 add:3 slides programs etc reminders outlook google calendar day:2 contacting kelson enter message:2 sent close:2 report provide reason reporting:2 thank administrator site review philpapers foundation terms conditions privacy page generated philevents web 58d8844b6d xjrq7"
+    },
+    {
       "id": "70cbf6c716fc",
       "title": "Destination Management and Mobility Justice for Sustainable Human and More-than-human Futures: Approaching Florence (and Destinations Beyond) in Motion",
       "organizer": "Gonzaga University Florence",
@@ -6988,7 +8121,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7077,7 +8216,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -7163,7 +8308,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7237,7 +8388,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -7314,7 +8471,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7396,7 +8559,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel"
       ],
@@ -7468,7 +8637,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -7551,7 +8726,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7639,15 +8820,38 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "French"
       ],
       "sections": [],
-      "keywords": [],
+      "keywords": [
+        "migration",
+        "minorities",
+        "race",
+        "ethnicity",
+        "positionality",
+        "reflexivity",
+        "categorization",
+        "discrimination",
+        "qualitative methods",
+        "quantitative methods",
+        "intersectionality",
+        "power dynamics",
+        "fieldwork",
+        "representation",
+        "social research"
+      ],
       "event_kind": "Workshop",
-      "tw": "nov journee:3 etude:4 apprehender:2 enjeux:2 relatifs:2 positionnalite:7 reflexivite:7 dans:9 etudes:2 sur:14 migrations:5 minorites:6 ethno:5 raciales:4 publie 47h appels contributions communications:2 par:6 simeng wang:2 appel recherches sont:5 aujourd hui traversees:2 tournant reflexif:2 qui:11 impose:2 avec:4 intensite nouvelle debats methodologiques:3 sciences sociales bedinade:2 mayenga:2 boyer:2 question haraway harding:2 bracke puig bellacasa hartsock savoir:2 maniere:2 dont:6 identite sociale histoire appartenances:2 chercheur:6 faconnent son:2 rapport objet:2 etudie occupe place croissante ces:5 discussions:2 sans:3 avoir encore:3 trouve contours stabilises simandan larcher mettant lumiere normes tacitement masculines blanches bourgeoises sous tendraient neutralite axiologique conventionnelle beaubatie travaux defendent forte propre:2 constitue condition necessaire objectivite plus:3 exigeante tendent pourtant concentrer moment particulier experience terrain:4 comme:3 relevait avant tout copresence negociations situ enquete:4 cette:4 focalisation laisse ombre toutes autres:2 etapes travail:2 choix:3 constitution traitement donnees:3 ecriture publication diffusion egalement effets:3 car celle est:8 pas:4 seulement variable methodologique elle:6 constitutive trajectoire:2 professionnelle structure pour:2 celles:3 ceux eux elles memes racise:2 migrant issu conditions:2 leur:2 existence institution academique toujours:2 ete pensee celestine trucco doytcheva gastaut propose elargir perimetre amont aval micro macro institutionnelles interrogeant ensemble processus production:2 agisse publications academiques destinees publics larges axe:3 constituer traiter questionner:2 mesure:3 quantitative rapports:5 race:6 parcours migratoires quantitatives suppose categorisation:3 refletent cadres normatifs juridiques safi:2 france principe republicain indifference aux:2 origines:2 longtemps colorblindness statistique:3 brun cosquer rend:2 compromise saisie directe discriminations partir sources standardisees publique:2 produit ainsi:2 categories:2 fondees nationalite pays naissance filiation approchent origine jamais:2 nommer image enquetes trajectoires ined insee angles:2 morts:2 que:4 cela implique analyse inegalites contrainte proprement francaise comparaison internationale revele grande heterogeneite regimes raciale chaque dispositif national portant ses:5 propres:3 presupposes convient compter donc rendre visible invisible cet:2 enjeu comparabilite souligne aussi quel point fluctue complique facon:4 choses mesurees exemple selon contextes questionnee individus pensent etre percus ils percoivent:2 personnes exterieures effectivement personne concernee ibid interroger traversent posture:2 reflexive comment negocie correspondent experiences vecues populations etudiees quels bricolages permettent saisir discrimination migratoire reifier groupes cherche analyser quelle reconduisant contribue invisibiliser domination:2 pretend objectiver quelles seraient alternatives entrer sortir categorisations:2 methodes qualitatives souvent convoquee generale confronte directement limites contradictions holmes palaganas entree engage effet double mise presence porte objets:2 sujets derniers lui renvoient retour negociation symetrique traversee pouvoir tiennent fois position institutionnelle appartenance classe genre percues assignees contestees moralli penser regard soit enquetant"
+      "tw": "nov journee:3 etude:4 apprehender:2 enjeux:2 relatifs:2 positionnalite:7 reflexivite:7 dans:9 etudes:2 sur:14 migrations:5 minorites:6 ethno:5 raciales:4 publie 47h appels contributions communications:2 par:6 simeng wang:2 appel recherches sont:5 aujourd hui traversees:2 tournant reflexif:2 qui:11 impose:2 avec:4 intensite nouvelle debats methodologiques:3 sciences sociales bedinade:2 mayenga:2 boyer:2 question haraway harding:2 bracke puig bellacasa hartsock savoir:2 maniere:2 dont:6 identite sociale histoire appartenances:2 chercheur:6 faconnent son:2 rapport objet:2 etudie occupe place croissante ces:5 discussions:2 sans:3 avoir encore:3 trouve contours stabilises simandan larcher mettant lumiere normes tacitement masculines blanches bourgeoises sous tendraient neutralite axiologique conventionnelle beaubatie travaux defendent forte propre:2 constitue condition necessaire objectivite plus:3 exigeante tendent pourtant concentrer moment particulier experience terrain:4 comme:3 relevait avant tout copresence negociations situ enquete:4 cette:4 focalisation laisse ombre toutes autres:2 etapes travail:2 choix:3 constitution traitement donnees:3 ecriture publication diffusion egalement effets:3 car celle est:8 pas:4 seulement variable methodologique elle:6 constitutive trajectoire:2 professionnelle structure pour:2 celles:3 ceux eux elles memes racise:2 migrant issu conditions:2 leur:2 existence institution academique toujours:2 ete pensee celestine trucco doytcheva gastaut propose elargir perimetre amont aval micro macro institutionnelles interrogeant ensemble processus production:2 agisse publications academiques destinees publics larges axe:3 constituer traiter questionner:2 mesure:3 quantitative rapports:5 race:6 parcours migratoires quantitatives suppose categorisation:3 refletent cadres normatifs juridiques safi:2 france principe republicain indifference aux:2 origines:2 longtemps colorblindness statistique:3 brun cosquer rend:2 compromise saisie directe discriminations partir sources standardisees publique:2 produit ainsi:2 categories:2 fondees nationalite pays naissance filiation approchent origine jamais:2 nommer image enquetes trajectoires ined insee angles:2 morts:2 que:4 cela implique analyse inegalites contrainte proprement francaise comparaison internationale revele grande heterogeneite regimes raciale chaque dispositif national portant ses:5 propres:3 presupposes convient compter donc rendre visible invisible cet:2 enjeu comparabilite souligne aussi quel point fluctue complique facon:4 choses mesurees exemple selon contextes questionnee individus pensent etre percus ils percoivent:2 personnes exterieures effectivement personne concernee ibid interroger traversent posture:2 reflexive comment negocie correspondent experiences vecues populations etudiees quels bricolages permettent saisir discrimination migratoire reifier groupes cherche analyser quelle reconduisant contribue invisibiliser domination:2 pretend objectiver quelles seraient alternatives entrer sortir categorisations:2 methodes qualitatives souvent convoquee generale confronte directement limites contradictions holmes palaganas entree engage effet double mise presence porte objets:2 sujets derniers lui renvoient retour negociation symetrique traversee pouvoir tiennent fois position institutionnelle appartenance classe genre percues assignees contestees moralli penser regard soit enquetant",
+      "sw": "constituer traiter donnees questionner mesure quantitative rapports:2 race:2 parcours migratoires entrer sortir terrain reflexivite categorisations domination dans methodes qualitatives produire diffuser savoirs sur discriminations tabous resistances positionnalites"
     },
     {
       "id": "9744279b8b2a",
@@ -7690,7 +8894,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7775,7 +8985,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "undergraduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "no",
+        "phd": "no",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7853,7 +9069,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -7936,7 +9158,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8021,7 +9249,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -8107,7 +9341,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8186,7 +9426,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8272,7 +9518,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8345,7 +9597,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -8417,7 +9675,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -8510,7 +9774,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8587,7 +9857,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8744,7 +10020,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -8870,6 +10152,96 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "cfp social:17 norms:13 ontology:9 applications:4 critique:4 december:2 date march:2 venue labont:3 center:3 university:3 turin:3 torino:2 italy:2 topic:2 areas metaphysics details way people act relate:2 another understand appropriate required sustain institutions constrain agency yet give rise inequality:2 injustice raise questions order normative authority conditions:2 transformation provides theoretical:2 framework addressing issues nature functions challenges associated interrelated perspectives:2 grounded collective attitudes reasons action differ moral requirements legal:2 obligations conventions sustains compliance operate specific domains workplaces professions organisations law gender role group job compare structure function travel:2 groups contexts interact:2 overlap conflict power entrench conformity transgenerational commitments responsibilities future generations strategies exist resistance change researchers:2 career:3 stages particularly phd students early contributions:2 connection different philosophical traditions methodological approaches work connects conceptual analysis concrete institutional political problems contributed:2 talk lasts minutes:2 followed send words prepared anonymous review:3 email:3 protected name affiliation stage body notification acceptance january practical information fee speakers expected cover accommodation selected considered publication editorial committed inclusive accessible environment let know access caring needs take place scienza nuova institute corso rodolfo montevecchio see page:2 informations support supporting:2 material:2 add:3 slides programs etc reminders outlook google calendar day:2 contacting luca moretti enter message:2 sent close:2 report provide reason reporting:2 thank administrator site philpapers foundation terms privacy generated philevents web 58d8844b6d xjrq7"
+    },
+    {
+      "id": "194f29828426",
+      "title": "Dezentrierung in der Slavistik und im Vergleich",
+      "organizer": "Annelie Bachmaier / Tatjana Hofmann, Alfried Krupp Wissenschaftskolleg Greifswald / Institut für Slawistik, Universität Greifswald",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-03-18",
+      "event_end": "2027-03-19",
+      "submission_deadline": "2026-12-31",
+      "location": "Greifswald",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166006",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German"
+      ],
+      "sections": [
+        "Definitionen von Dezentrierung",
+        "Implikationen von Dezentrierung",
+        "Praktiken der Dezentrierung",
+        "Umgang mit einzelnen Ländern, Regionen und Sprachen",
+        "Wandel von Netzwerken",
+        "Fokusverschiebungen in Forschung und Lehre",
+        "Fallstudien",
+        "Interdisziplinärer Vergleich von Dezentrierungsprozessen",
+        "Rolle der Dezentrierung in der geisteswissenschaftlichen Wissensproduktion",
+        "Vergleich mit anderen Disziplinen",
+        "Auswertungen von fortschreitenden Rekonfigurationen",
+        "Berücksichtigung des Zusammenspiels mit anderen Aspekten",
+        "Umgang mit Gender, Sprache, Kanon und Genre"
+      ],
+      "keywords": [
+        "decentering",
+        "decolonization",
+        "postcolonialism",
+        "epistemology",
+        "russia",
+        "ukraine",
+        "slavistics",
+        "identity",
+        "power",
+        "history",
+        "literature",
+        "linguistics",
+        "east europe",
+        "political science",
+        "comparative politics"
+      ],
+      "event_kind": "Conference",
+      "tw": "greifswald:9 annelie:3 bachmaier:3 tatjana:4 hofmann:4 alfried:4 krupp:4 wissenschaftskolleg:3 institut:3 slawistik:3 universitat:3 bewerbungsschluss dezentrierung:15 slavistik:6 vergleich:6 definitionen:4 implikationen:4 praktiken:4 termine info drucken veranstalter veranstaltungsort kolleg plz ort land deutschland findet statt prasenz vom:2 bis:5 diskussionen uber kunftige ausrichtungen slavistischen:2 forschung:2 lehre:2 seit beginn vollumfanglichen russischen angriffskriegs gegen ukraine fallt haufig stichwort meist wird:2 sinne:2 eines decolonial turn als:3 abkehr traditionellen russozentrismus verstanden jedoch:2 nicht:4 naher bestimmt:2 wir mochten diesem trend nachgehen inwiefern:4 handelt sich:2 tatsachliche verschiebungen slogans dekolonisierung lediglich wandel:2 implizieren ideal epistemologischen gerechtigkeit naherzukommen konferenz:3 mochte:2 daher:2 konzept:2 seinen theoretischen:2 wie:10 auch:4 praktischen dimensionen nachvollziehen:2 kommentieren weiteren gebrauch ausdifferenzieren drei:2 aspekte stehen:2 zentrum:3 hier:4 interessieren uns ursprunge auffassungen begriffs einzelnen:2 disziplinen:3 vergleichend betrachtet seine bedeutungsbandbreite programmatischen praxisorientierten kontexten welche:5 akteure gegenstande fragen:2 sollen:2 wann warum bedeutet peripherie dabei verhaltnis dekolonialisierung postkolonialem denken bestimmbar verhalt dieses postulat anfangen debatte dominante imperiale aber nationalstaatliche ordnungen eurozentrische epistemologien frage gestellt hat fragt nach:2 deklarierten genauso ungewollten unvorhersehbaren bereits sichtbaren oder:2 kunftig moglichen folgen solcher entwicklungen:2 wer gerat fokus aufmerksamkeit damit forderungen drittmittel sowie:3 stellenpolitik mechanismen werden:2 dafur:2 aktiviert passiert ehemaligen zentren peripherien neuen konfigurationen entstehen dadurch auf welchen ebenen liegt:2 mehrwert neugewichtungen pluralisiert gestaltung wissenschaft starkt sie:2 kriegsbedingte politisierung akademischer arbeit innovationsgehalt gefahr renationalisierender ressentimentgeladener muster sind:2 auswertungen fortschreitenden rekonfigurationen ihre:2 wissenshistorischen einordnungen willkommen:2 naheliegend ware:2 berucksichtigung zusammenspiels anderen darunter hochschulpolitisch relevanten aspekten:2 institutionellen logiken neben:2 etablierten dezentrierungskategorien gender sprache kanon genre dies schlie umgang landern regionen sprachen unter veranderten politischen bedingungen netzwerken weitere:2 individuelle institutionelle internationalisierende nationalisierende fokusverschiebungen ein:2 laufen prozesse konkreten projekten instituten soziokulturellen kommunikativen kreativen handlungsmoglichkeiten kommen individuell kollektiv zum einsatz mogliche fallstudien konnen umstrukturierung auto ethnografische einblicke forschungs lehrpraxis geben interdisziplinarer dezentrierungsprozessen kann parallelen asymmetrische verlaufe aufzeigen ubergreifende betreffen rolle geisteswissenschaftlichen wissensproduktion generell vergleichende perspektiven slavistischer facher haben andere:2 spezifischen dis kontinuitaten normativitatsanspruche neu geordneten machtverhaltnisse theorie praxis verarbeitet interesse innen:4 hochschulpolitik inter nationale regionale forschungsdynamische interessenlagen einer:3 bestimmten fachkultur interagieren beispielen vergleichbare debatten umsetzungen worst case best practice anderer:2 geisteswissenschaften einbezogen literatur sprachwissenschaftlich ausgerichtete slavist wissenschaftshistoriker vertreter osteuropaische geschichte kulturanthropologie philologien theaterwissenschaften etc ins gesprach bringen ziel ist:2 ihren:3 prospektiv normativen problematischen produktiven facetten beleuchten kritisch praxeologischen begriffsgeschichte verwendung scharfen eine publikation ergebnisse themenheft fachzeitschrift geplant organisation bitte schicken vortragstitel ggf zuordnung zusammen einem kurzen max seite"
     },
     {
       "id": "bbd8bdfc1676",
@@ -9026,6 +10398,87 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "cfp 4th:2 inquiry:18 network:6 december:2 date april:3 venue mid:2 south:2 philosophy:4 memphis:2 united states topic:2 areas epistemology mind miscellaneous details hosting rhodes college meeting held conjunction anonymized:2 words:2 related:2 example:2 topics norms relationship:2 interrogative attitudes curiosity suspension judgment attention salience semantics pragmatics questions virtues vices specific domains scientific philosophical:2 historical approaches work:3 american pragmatists ancient pyrrhonians etc:2 ethics eod email:2 protected supporting:2 material:2 add:3 slides programs reminders outlook google calendar day:2 contacting david thorstad enter message:2 sent close:2 report provide:2 reason reporting:2 thank administrator site review philpapers foundation terms conditions privacy page generated philevents web 58d8844b6d xjrq7 текст саита конференции home:2 progress:2 talks:2 past:2 founded fall goal organizing inclusive low stakes collaborative space ideas join group sign mailing list powered create unique website customizable templates get started"
+    },
+    {
+      "id": "f01a175266a5",
+      "title": "Workshop on Scientific Computing and AI",
+      "organizer": "Kuwait University, ICTP",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-04-03",
+      "event_end": "2027-04-05",
+      "submission_deadline": "2026-12-31",
+      "location": "Kuwait City",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11558",
+          "published_date": null
+        }
+      ],
+      "country": "Kuwait",
+      "region": "Middle East & North Africa",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Deep Learning for Scientific Discovery",
+        "Scientific Data Analysis",
+        "HPC for Science",
+        "HPC for AI",
+        "Foundation models for Science",
+        "Edge AI"
+      ],
+      "keywords": [
+        "scientific computing",
+        "artificial intelligence",
+        "machine learning",
+        "high-performance computing",
+        "data analysis",
+        "deep learning",
+        "foundation models",
+        "edge ai",
+        "arab region",
+        "scientific discovery",
+        "poster presentation",
+        "scientific data",
+        "computer science",
+        "data science",
+        "physics"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов apr:4 dec kuwait:20 city:2 search:2 overview scientific:8 programme:2 list:2 author apply support:2 home computing:3 ai:5 smr starts ends asia applications:2 open tailored students early career researchers arab:2 region:2 provide theoretical hands training high:2 performance crucial data:2 analysis:2 pipelines latest machine learning:2 accelerate discovery:2 part activities selected:2 participants:3 present:2 research:4 poster:2 format topics deep hpc:2 science:3 foundation models edge speakers burahmah:2 university:10 hussain:2 alrushaid:2 alsenafi:2 hetlani gioia ictp:5 italy:2 zennaro:2 following joint symposium:2 serve level platform faculty institutions:2 pioneering engage strategic discussions lay groundwork impactful long term international collaborations application form applicants:2 willing brief presentation kindly requested template:2 available:2 download section important note wish attend must register grants:2 limited number attendance priority given developing countries fee organizers abdulaziz naser tariq zaid contact marco"
     },
     {
       "id": "78d3c06ee350",
@@ -9282,6 +10735,106 @@ window.CONF_DATA = {
       "tw": "review reviews publications exhibitions reports archive web site net discussion logs editorial board subscription technical:5 instructions copyright cfp dec:2 materialities:2 photographic:6 image:9 toulouse:3 ensav university matilda holloway traces:4 media:7 dispositifs:2 marks:2 bicentenary oldest conserved photograph medium:3 history:2 view window gras:2 point vue created nicephore niepce pewter plate coated bitumen judea ways:5 fixing declined variations following decades physautotype daguerreotype albumen print cyanotype wet collodion pigment prints turn 19th century:2 industrial exploitation:3 stabilised around film silver:2 gelatine:2 processes:2 succeeded magnetic tape digital:2 exploration:2 imaging:2 systems:2 followed cinema born along scientific:3 imagery:2 inaugurated discovery:2 rays year throughout:2 20th evolutions unceasingly found new making:2 world:2 visible:2 anniversary presents occasion reflect milestones technological development advances alongside aesthetic:2 renewal consider:2 material requirements aesthetics:2 conveys primary:2 utilitarian:2 artistic:2 confront stakes raised different:7 solutions machine:2 configurations interpretations iconicity visual:4 regimes work:2 perspective:2 propose look:4 tangibility pictures:5 approach:3 encourages connections art science production linking together:2 procedures aesthetical:2 research:3 creation:3 process:2 question:3 inscribing onto physical:2 chemical computational principles allow:2 form resort techniques:3 themselves:3 make:2 natural phenomena else:2 materials:2 textures colours guide gaze viewer experience interpretation seeking establish inventory made concentrate specific:2 technique order practical:2 philosophical ramifications practices:2 arise preexisting others invent unique protocols suitably create intersection reality seek represent means record desired monographic linked:2 instrument led individual team possible concerns techno aspects:2 links exist dispositif materiality:3 thinking:2 images:3 function contemplative accumulation contemporary culture demands yet opposed although answer representational basis present mutually transformative interactions cases successive iterations indicate desire see:3 better least differently manifest concrete terms good picture depending questions acuity colourisation processing great quantities data composite passage optical electronic ones approached accordance disciplines put transfers recuperations arts sciences hybrid inputs explicitly claimed creators final representation trace directs markers inscribed recordings dust scratches impact:2 wear glitches metadata imprint rendered ai like vestiges indexing train models generation short accidents analogue artefacts exploited rejected sector players ask remains conserve matter outside capturing instance left behind extraction raw needed tools:4 acetate petrol coltan ecological works:2 conservation circulation infrastructures part contexts:2 concurrent activities fundamental depend considered preserve typically fall victim agents deterioration time infection manipulation lead"
     },
     {
+      "id": "06042bfe59af",
+      "title": "Modernisms Transgressing Identities and Borders",
+      "organizer": "Freie Universität Berlin",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-06-07",
+      "event_end": "2027-06-08",
+      "submission_deadline": "2026-12-31",
+      "location": "Berlin",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "arthist",
+          "source_name": "ArtHist.net",
+          "url": "https://arthist.net/archive/58086",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "trans-gender modernisms",
+        "trans-national / trans-continental modernisms",
+        "trans-gressing modernisms",
+        "trans-historical / trans-temporal modernisms",
+        "trans-itional modernisms",
+        "trans-medial modernisms",
+        "sexology",
+        "gender non-conformity",
+        "binary and non-binary transness",
+        "dysphoria",
+        "inversion",
+        "expatriate/immigrant/transplant modernism",
+        "global modernisms",
+        "modernist exile",
+        "travelling modernisms",
+        "neo-modernism",
+        "pastiche",
+        "avant-garde movements",
+        "queer temporalities",
+        "transitional narratives",
+        "queer and trans life writing",
+        "remembrance practices",
+        "intermedial modernisms",
+        "multimodality",
+        "ekphrasis"
+      ],
+      "keywords": [
+        "modernism",
+        "transness",
+        "queerness",
+        "gender",
+        "sexology",
+        "migration",
+        "exile",
+        "identity",
+        "literature",
+        "visual arts",
+        "berlin",
+        "gender non-conformity",
+        "transnationalism",
+        "avant-garde",
+        "life writing"
+      ],
+      "event_kind": "Conference",
+      "tw": "review reviews publications exhibitions reports archive:2 web site net discussion logs editorial board subscription technical instructions copyright cfp dec:2 modernisms:16 transgressing:2 identities:3 borders:2 berlin:8 jun:2 freie universitat:2 chiara harrison lambe humboldt trans:20 nazi youths raided library:2 magnus hirschfeld institut sexualwissenschaft institute sexual science tiergarten holdings burned four days later bebelplatz loss meticulously researched queer:12 history:2 scientific inquiry indicates break transnational:3 shift spatial significance modernist:12 transness:4 underscores situated enduring relevance topic modernism:6 intertwined theories homosexuality precursors described transgender experiences discussed developed scholars sexology:4 late nineteenth early:3 twentieth centuries setting motion culminate destruction archived source material simultaneously literary:3 visual:4 modernists:5 played gender:8 social:2 expectations new artistic:2 strategies forms methods keen interest contemporaneous sexological:5 discourse:2 others:2 disregarded entirely famously radclyffe hall loneliness explicitly:2 names karl heinrich ulrichs:2 richard krafft ebing text:2 published:2 alongside commentary havelock ellis virginia woolf:2 orlando year narrative:2 strategically operates realm fantastical pays mind writes let pens treat sex sexuality:2 quit odious subjects soon claude cahun marcel moore produced self:3 portraits:2 collages destabilising binary:3 authored short called:2 jeux uranian:3 games positing theory:2 title intertextually references work:2 1860s:2 romaine brooks renata borgatti gluck una troubridge capture essence female masculinity:2 halberstam proto canvas myriad ways writers artists navigated:2 around beyond normativity broadening possible art:5 writing:3 pushing back censored deemed obscene engages broad conceptions transmodernisms centring non:4 conformity:2 role mobility link transcontinental vital given anchored single place modernised world intervened community:2 practices:4 like salon nightlife even cruising positions centres margins settled simply passed metropolises sites transition actualisation personal trajectories travelling:2 staying home transforming remaining breaking tradition reviving old themselves painting especially interested modes literature:3 conforming navigate creative endeavours building:2 feminist:2 scholarship past decades broaden scope:2 overriding focus lesbian note terminology:5 temporal:3 employ loose:2 definition roughly spanning neo:2 approaches contemporary:4 largely anachronistic:2 contexts terms:2 umbrella indicate understanding holding space agency determination individuals encourage critical inversion:2 participants reflect pronouns minute topics limited queerness dysphoria national continental expatriate immigrant transplant global marginal exile fiction headings discussions following gressing norms boundaries form method counter politically dubious historical pastiche avant garde movements temporalities transitioning itional yet longer transitional narratives life remembrance medial intermedial multimodality ekphrasis bridging multidisci"
+    },
+    {
       "id": "4ea9d2291fa3",
       "title": "Fourteenth Annual Symposium on Medieval and Renaissance Studies",
       "organizer": "Symposium on Medieval and Renaissance Studies",
@@ -9321,7 +10874,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -9955,14 +11514,20 @@ window.CONF_DATA = {
       ],
       "country": null,
       "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 50.0,
+      "fee_max": 200.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://gmpca-2027.sciencesconf.org/page/page_personnalisable?lang=fr",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10478,6 +12043,92 @@ window.CONF_DATA = {
       "tw": "письмо рассылки net:2 notifications:2 тема commons дата письма extended:4 lsa:6 announcement bankole wright location:2 lagos:2 nigeria:7 new:6 january:2 organized:4 general:2 pool:2 money:2 ololade:2 asake:2 4th:2 album:2 generating:3 african:17 indigenous:5 knowledge:11 systems:2 documentary:2 film:3 memory:5 practice:2 transmission:2 ways:2 knowing:2 performing:2 self:2 generation:2 autobiographical:2 verbatim:2 theatre:2 scholarship:5 pedagogy:4 activism:4 nigerian:3 stage:2 reimagining:3 visual:2 art:4 design:2 ai:2 migrants:3 transnational:2 influence:2 rethinking:2 diaspora:4 agency:3 borders:2 regenerating:5 belonging:3 ritual:2 loss:2 rupture:2 social:3 remaking:3 africa:9 culture:4 gender:4 community:2 north:2 central:2 real:2 estate:2 investment:2 urban:5 date november subject fields history:4 area colonial:3 post cultural spaces:2 cities infrastructure politics renewal science humanities interdisciplinary perspectives streets streeters sexuality:2 making:3 law society transformation emerging challenges contestations frontiers medical missionaries healing traditions transmitting thinking:2 archival aesthetics textiles fashion pottery artistry copyright digital:3 piracy intellectual property governance publishing industry development careers expertise late postcolonial hausa epistemologies pedagogies persistence thought marriage children neither countercultural choices family life:2 contemporary:2 farmers herders conflicts northern discourse beyond:2 ecological text:2 language gets belong migration:2 mobility identity speculative canvas afrofuturistic methodologies playwrights regeneration playmaking literature media decolonising screen contributions yoruba dramatists cineastes cinemas whose child:2 unlearning welfare unlocking sustainable wellbeing age livelihood extalgia regenerative reflections immobility grief creative response transcendence ethnography philosophy popular bodies state politicising crisis research"
     },
     {
+      "id": "0424d971cf81",
+      "title": "Cycle Brecht / Brecht-Reihe",
+      "organizer": "Réseau Artsceg Arts de la scène & Études germaniques",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-01",
+      "location": null,
+      "format": "Online",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "event_end",
+        "official_url",
+        "event_start_not_in_text",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138322/cycle-brecht-brecht-reihe.html",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "German",
+        "French"
+      ],
+      "sections": [
+        "André Port le roi's work",
+        "Gender studies",
+        "Postcolonial studies",
+        "Environmental turn",
+        "Images of Brecht"
+      ],
+      "keywords": [
+        "brecht",
+        "theater",
+        "german studies",
+        "performance",
+        "dramaturgy",
+        "translation",
+        "europe",
+        "france",
+        "political theater",
+        "modernity",
+        "public domain",
+        "stagings",
+        "adaptation",
+        "contemporary art",
+        "cultural heritage"
+      ],
+      "event_kind": null,
+      "tw": "reseau:4 artsceg:4 arts:4 scene:10 etudes:5 germaniques:4 programme:2 appel:3 communication:2 cycle:5 brecht:31 1er:2 janvier:4 soixante:2 dix:2 ans:2 apres:2 mort:2 bertolt:5 uvres:5 dont:2 est:7 unique:2 auteur:3 entreront:2 dans:10 domaine:2 public:2 regard:2 actualite:2 politique:3 europe:2 ses:4 reapparaissent:2 depuis:2 quelques:2 saisons:2 plus:3 regulierement:2 sur:9 scenes:2 francaises:2 grand:3 peur:3 lire suite fabula reihe:2 date tombee ligne:2 voir facebook:2 bluesky linkedin publie decembre par:6 faculte lettres universite lausanne source elisabeth darrobers misere:2 iiie:2 reich:2 mis:2 julie:2 duclos:2 tnb mere:2 courage:2 mise:2 lisa:2 houbrecht:2 citee sylvain:2 creuzevault:2 esthetique:3 resistance:2 exception:2 regle:2 bernard:2 sobel:2 bonne:2 ame:2 tchouan:2 nora:2 granovsky:2 encore cercle:2 craie:2 caucasien:2 emmanuel:2 demarcy:2 mota:2 theatre:5 ville paris plusieurs:2 publications scientifiques:2 recentes interrogent predominance figure methodes que:5 soit andre:2 port:2 roi:2 populare:2 irrtumer:2 andere:2 wahrheiten:2 klartext:2 verlag:2 bill:2 gelber:2 engaging:2 making:2 21st:2 century:2 palgrave:2 macmillan:2 bloomsbury:2 recemment olivier:3 neveux:4 mauvais:2 temps:2 nouveaux:2 fabrique:2 dernier ouvrage notait spectre plane creation theatrale contemporaine lors question peut:4 faire:3 avec:2 evidemment contre difficile sans:2 dire ignorer legs:2 comme tout:2 gaspiller refuser detourner pour:4 recherche:3 actuelle:2 alors discipline theatrales constituee reference:2 allemande:2 penser:2 croisement entre spectacle aujourd:3 hui:3 comment:3 travers uvre:2 renouvellement thematiques gender postcolonial environmental turn lance interet inviter jeunes chercheur euses doctorant travaillant:2 venir partager leurs recherches leur rapport cet theoricien:2 aussi incontournable intimidant quelle place concrete pensee son tiennent nos:3 parcours preoccupations actuelles pourquoi mobiliser quelles:2 sont mediations qui:2 nous relient lui images:2 herite enseignements imaginaire collectif renouvelle elle ces deploiera seances:2 long annee fevrier avril juin auront lieu francais:2 allemand:2 propositions:2 interventions peuvent:2 recouvrir formats presentation:3 sujet mobilise offrant coherence thematique croisements disciplinaires cinema musique sciences sociales lecture:2 guidee texte animer sous forme groupe aspect periode dramaturge metteur reflexion enjeux esthetiques economiques strategiques traductions artiste compagnie bien analyse scenique mises adaptations contemporaines reception france ailleurs idees mots accompagnees breve bio bibliographie etre envoyees avant adresse beitragsaufruf januar siebzig jahre nach tod werden werke:2 gemeinfrei als alleiniger autor verfasst hat angesichts aktuellen politischen lage europas sind seine letzten spielzeiten wieder haufiger auf:2 franzosischen buhnen sehen regie:5 bezug nimmt oder:2 mehrere neuere publikationen befassen sich vormachtstellung brechts:2 seiner:2 theaterpraxis zum beispiel zuletzt auch noch monographie stellt fest dass gespenst uber zeitgenossischen theaterszene schwebt sobald theater politik geht kann:2 man:3 arbeiten:2 selbstverstandlich gegen schwierig ist jedoch ohne auszukommen hei sein erbe:2 ignorieren wie jedes versch"
+    },
+    {
       "id": "31e6b4e95443",
       "title": "3. und 4. Generation von Nachkommen nationalsozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrative, Partizipation und Formen der Verarbeitung",
       "organizer": "Stiftung niedersächsische Gedenkstätten, Denkort Bunker Valentin / Landeszentrale für politische Bildung Bremen, Stiftung Hamburger Gedenkstätten und Lernorte",
@@ -10546,6 +12197,88 @@ window.CONF_DATA = {
       ],
       "event_kind": null,
       "tw": "hamburg elke gryglewski stiftung:2 niedersachsische gedenkstatten:2 christel trouve denkort bunker valentin landeszentrale politische bildung bremen oliver wrochem hamburger lernorte bewerbungsschluss generation nachkommen nationalsozialistischer verfolgung taterschaft perspektiven auf narrative partizipation formen verarbeitung"
+    },
+    {
+      "id": "b8a91e472c46",
+      "title": "L’Union européenne et le développement du droit international",
+      "organizer": "Centre de droit international de Nanterre (Cedin)",
+      "disciplines": [
+        "Law (incl. criminology)"
+      ],
+      "event_start": "2027-03-31",
+      "event_end": "2027-03-31",
+      "submission_deadline": "2027-01-03",
+      "location": "Nanterre",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1448921",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [
+        "Droit international de l’environnement",
+        "Droit international pénal",
+        "Droit international des migrations",
+        "Droit international humanitaire",
+        "Droit du commerce international",
+        "Droit international des investissements"
+      ],
+      "keywords": [
+        "european union",
+        "international law",
+        "treaties",
+        "customary law",
+        "jurisprudence",
+        "diplomacy",
+        "negotiations",
+        "human rights",
+        "international relations",
+        "comparative law",
+        "public international law",
+        "european law",
+        "international organizations",
+        "dispute settlement",
+        "environmental law"
+      ],
+      "event_kind": null,
+      "tw": "centre:3 droit:20 international:20 nanterre:3 cedin:3 lance:3 appel:3 communications:4 pour:9 septieme:4 edition:4 journee:5 patrick:4 daillier:4 qui:3 sera:3 consacree:3 aux:10 aspects:3 actuels:3 union:26 europeenne:17 developpement:10 home law:2 date jan subjects legal history sociology quelle:10 influence dans:9 monde mutation announcement argumentaire paragraphe traite:2 sur:9 prevoit que:2 contribue dotee personnalite juridique:2 internationale:5 competences:4 propres participe:2 elaboration:2 interpretation mise:2 uvre regles:2 notamment:2 par:6 pratique:4 conventionnelle ses:4 actes unilateraux participation institutionnelle:3 organisations:4 internationales:4 toutefois nature portee cette:3 demeurent:2 sujettes discussion cote transfert institutions:2 densite fournissent materiau riche autre exigence autonomie ordre repartition:3 avec:2 etats:2 membres:2 specificite son:2 cadre institutionnel peuvent conduire interroger:3 transposabilite ailleurs evolutions:2 voire restructurations cours:2 architecture relations exigent repenser place:2 sein:2 cotes celle rapport autres:3 entend determiner mesure:3 precisement remplit aujourd hui objectif lui:2 assigne contribuer:2 moyens action:2 deployes cet effet sont hauteur ambition officiellement affichee repondre problematique etudes articulera autour trois axes reflexion expression positions diplomatiques juridiques:2 scene:3 enjeux modalites:2 limites contributeur:3 rice:2 pourront:4 representation:2 entre:2 leur implication forums negociations formels informels niveau:2 agira analyser institution:5 intervien nen selon quelles:2 formulation transmission position:3 dela contributions interesser touchant peut:2 elle:3 parler seule voix:2 permet peser debats comparaisons dresser assure suivi projets:2 reponse rapports questionnaires commission:4 nations:3 unies:3 cdi comite:2 conseillers public cahdi commercial cnudci comment:2 articulent roles service europeen:2 exterieure groupes travail specialises conseil:2 declarations communes presentees devant:2 sixieme assemblee generale formule amendements:2 conventions negociation voir exemple:3 recentes propositions projet articles relatif protection personnes cas catastrophe accord partiel elargi direction tribunal special crime agression contre ukraine defini ssen lorsqu decision est:2 prise parties cop organes europe ont competence exprimer lors procedures consultatives contentieuses instar demandes avis consultatifs changement climatique differends organisation mondiale commerce quel role joue parlement echelle valeur resolutions questions majeur general:2 effets fond diffusion egard differentes branches encore analyses comparatives seront bienvenues aborder problematiques suivantes evolution",
+      "sw": "expression positions diplomatiques juridiques union:3 europeenne:3 sur scene internationale contributeur majeur developpement:2 droit:2 international:2 general branches specialisees"
     },
     {
       "id": "e895798dee7e",
@@ -10863,6 +12596,87 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "frei:3 organisierter:3 goethe:4 universitat:4 frankfurt:4 main:4 peter:3 schulz:4 jasmin:3 schreyer:4 dennis:3 eckhardt:4 widerspruchen:2 forschen:2 potentiale:2 dialektik:12 qualitative:3 sozialforschung:4 januar zugehorige dateien pdf:2 текст информационного письма ffm soziologischen:2 theorie:5 insbesondere zeitdiagnosen erlebt motiv widerspruchs:2 eine:2 konjunktur siehe exemplarisch beregow brichzin ifs reckwitz sowohl:2 themenfeldern denen:4 widerspruch:3 zum:3 repertoire klassiker soziologie:2 gehort etwa:2 auseinandersetzung:2 arbeitsverhaltnissen voswinkel ihrem zwischen:3 arbeit kapi tal pfeiffer:2 dorre oder:7 geschlechter becker schmidt knapp gesundheitssoziologie graefe werden:5 widerspruche:7 diagnosti ziert theoretisiert auch:3 gerade:2 gesellschaftlich diskutierten aktuellen themen wie:8 digitalisierung staab klimawandel lessenich saito autoritarismus amlinger nacht wey decker neue alte beobachtet zur:3 erklarung herangezogen anders als:15 differenz:2 gegensatz ruft begriff:4 zumindest griffsgeschichtlich auf:2 verhaltnis:2 widerspruchlichen momente:2 ihre dynamik fassen:2 beansprucht bachelard firestone marx:2 engels merleau ponty jeweils unter:2 verstanden wird:3 bleibt jedoch oft unterbestimmt sie:3 empirische:3 forschung:4 zuganglich kann:2 ist:2 sel ten thema etablierte verfahren qualitativen halten eher abstand starken dialektischer widerspruchlichkeit arbeiten offeneren konzepten kontrast irritation:2 zugleich kennen rekonstruktive theore tisierende ansatze einer:2 dialektischen:2 bewegung nahekommen ohne:4 solche:2 ektieren stutzen material:2 zirkulare datum theoretischer annahmen durch empirie:2 hirschauer hier setzt:2 lotet aus:3 konzepte leisten konnen:2 denkbewegung forschungsprozess:2 vollzo gen nicht:3 schema daten:2 angewendet schlie philoso phische diskussionen deutschen idealismus hegel bei:2 kritischen horkheimer marcuse adorno:5 stapelfeldt einen spezi schen setzen auszuschlie bruch dreischritt antithese synthese ihn nega tive vollzieht muller ritsert dabei ebenso gegenstand:2 sein terialistische hermeneutische pragmatistische lesarten uns leitet vermutung:2 dass storung glatten sondern:2 erkenntnismoment ernst nehmen sind:3 stellen:2 sache ineinander aufgehen gesellschaftliche verhaltnisse einzelfall sichtbar verstehen:2 wir:3 sem sinne vermittlung:2 keinen mittelweg sucht beide wechselseitig spannung gegenstandsangemessen heit offenheit empirischer:3 preiszugeben diese mochten entlang drei miteinander verbundenen dimensionen diskussion epistemische praxis:2 lassen sich:3 wertung theoriebildung produktiv machen vorschnell aufzulosen woran lasst:2 erkennen ein che liegt reflexive positioniertheit situiertheit forschenden perspektivierenden effekte theorien methoden sowie:2 anspruche beforschten selbst schung reflexivitat kritik statt selbstbespiegelung methodologie zusammenspiel gelebter fahrung theoretischen begriffen methodisch geleitetem ver mittlung allgemeinem besonderem welche darstellungsfor men typus konstellation narration entsprechen solchen nimmt damit methodengeleitete erforschung gesellschaftli cher reflexion soziologischer blick willkommen theoretisch konzeptionelle methodologische beitrage ausdrucklich frucht barkeit denkens bezweifeln seine grenzen ausloten berichte laufenden projekten aufgetaucht noch keine begriffe bereitstehen plant bitten einreichung seite bis verwendete literatur theodor sozialwissenschaften theo dor dahrendorf ralf pilot harald albert hans habermas jurgen popper karl hrsg positivismusstreit"
+    },
+    {
+      "id": "3bc8a593044d",
+      "title": "Intelligence artificielle : style(s), langue(s) et langage(s)",
+      "organizer": "Sorbonne-Nouvelle",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-01-04",
+      "event_end": "2027-01-04",
+      "submission_deadline": "2027-01-04",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4071/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Repérer : détection intuitive et détection outillée",
+        "Expliquer : le style au regard du fonctionnement des modèles",
+        "Anthropomorphiser : ce que la notion de style prête aux machines"
+      ],
+      "keywords": [
+        "large language models",
+        "artificial intelligence",
+        "style detection",
+        "machine translation",
+        "idiolect",
+        "text generation",
+        "algorithmic bias",
+        "digital forensics",
+        "stylistics",
+        "natural language processing",
+        "corpus linguistics",
+        "machine learning",
+        "computational linguistics",
+        "french language",
+        "literary theory"
+      ],
+      "event_kind": "Conference",
+      "tw": "argumentaire:2 depuis:2 que:14 grands:2 modeles:7 langage:6 produisent:2 textes:5 quantite:2 industrielle:2 question:3 revient:3 sous:2 formes:2 contradictoires:2 ces:5 ont:5 ils:4 style:17 notion:3 semble:2 abord:3 mal:2 leur:8 convenir:2 tant:2 est:5 puisse:2 definir:2 comme:9 production:3 conjointe:2 forme:2 contenu:2 granger:2 travail:2 individualisation:2 interne:2 encore:3 differenciation:2 proprietes:2 perceptibles:2 jenny:2 devient:3 linguist list fri dec:2 confs intelligence:3 artificielle:3 langue:10 france:2 editor issue valeriia:2 vyshnevetska date claire:3 badiou:3 monferran:3 subject:2 mail message friend short:2 title sll location paris contact:2 email:2 protected linguistic field discourse analysis language french fra stan1290 jan concept lorsqu:2 applique produite par:3 chaine:2 technique responsabilite disperse entre:5 corpus:4 annotateurs concepteurs utilisateurs bender crawford double paradoxe empirique decrite tout fois depourvue correcte lisse moyenne idiolecte:2 immediatement reconnaissable point expertise profane developpee bajohr:2 propose appeler folk forensics qui:5 identifie machine:3 ses:3 tirets listes constructions ternaires dans:6 meme:3 temps experiences aveugle indiquent lecteurs distinguent pas poemes:2 generes humains accordent parfois jugements plus favorables jusqu source soit revelee kobis mossink porter machery tandis classifieurs separent eux:2 avec:2 precision elevee zaitsu jin comment rendre compte cet ecart perception jugement:2 mesure reconnait quand croit reconnaitre sens theorie:2 litteraire:4 donne mot norme:3 statistique autre:2 chose interrogations cesse etre:2 purement theoriques:2 detecteurs automatiques sont:6 employes enseignement edition scientifique monde plusieurs:2 affaires recentes prix akutagawa commonwealth story prize rentree francaise juges sur:4 outils:2 dont:3 biais documentes liang sadasivan quelles:2 conditions:2 peut:2 devenir element preuve consequences pour:2 ecritures ecartent laquelle ete entraines cadres:2 explication aujourd hui concurrence colloque:3 voudrait mettre discussion plutot trancher faut comprendre effet sedimente preentrainement aux:4 procedures alignement ouyang bai clark martin mahowald linguistique:2 historiquement situee comparable hypernormes passe vaugelas etiemble descripteur parmi autres espaces latents lecture divise deja specialistes:3 grietzer icard penser anthropomorphisation implique parler lui supposer auteur agit illusion dissiper heuristique feconde approcher objets techniques autrement illisibles pratique sociale:2 convient decrire questions excedent enfin seul domaine engagent rapport elle machines multilingues entrainees tres inegalement repartis langues:4 part tient operations traduction:2 paraphrase nivellement accomplissent permanence compris semblent ecrire directement donnee variation dialectale historique stylistique:2 fait son objet elles:2 egalement exposees homogeneisation normes diffusent memes souhaite:2 ainsi ouvrir dela reflexion font diversite reunir linguistes historiens chercheurs traitement automatique:2 interpretabilite philosophes traductologues sociologues culture praticiens ecriture assistee privilegiera propositions:2 partent description precise faits dispositifs explicitent methodes mobilises axes thematiques pourront inscrire plu"
     },
     {
       "id": "017a742b6c11",
@@ -11464,6 +13278,87 @@ window.CONF_DATA = {
       ],
       "event_kind": null,
       "tw": "publica:12 participation:3 zur:2 jetzt:2 idee:3 rp27:3 programm:4 einreichen:5 image ist:6 wieder soweit geoffnet hast eine:4 ein:2 projekt recherche experiment oder:13 kunstlerische intervention digitale:2 gesellschaft:2 voranbringt nicht:5 fehlen darf dann bist:2 hier:3 genau richtig denn:2 ohne:3 dich:2 deine:7 ware vom:2 mai verwandeln wir:7 station berlin:2 einen ort austausch:2 begegnungen debatten:2 kunst:3 viele uberraschungen bereits zum:7 mal:3 sei dabei:3 gestalte:2 beim cfp:2 warum mitmachen:3 solltest:2 lebt euren perspektiven:4 menschen:2 etwas:2 sagen:2 haben:3 hinterfragen:2 ecke denken forschen gestalten ansto denen projekte:4 anschieben umsetzen communities aufbauen schaffen beruhrt einladt freuen:3 uns:6 auf:7 expertise stimme kreativitat egal ersten schon lange teil community:2 welche formate:6 kannst:3 konferenzbereich folgende:2 kurz vortrag prasentationen einem thema allein zweit gesprach:2 dialog streitgesprach moderation podiumsdiskussion moderiertes verschiedenen podcast:2 dein:2 bestehender unserer buhne meet offenes treffen rede interaktive:2 dialogorientierte wie:2 fishbowl praktisch partizipative nightlife unterhaltung spateren stunden embodiment korperbasierte bewegung meditation sonderformat alles:3 keine:2 schublade:2 passt stage bereich installationen arbeiten festivalgelande spiele analoge games interventionen aktionen raum publikum:2 einbeziehen diy maker mitmach ausprobieren sonderformate ungewohnliche uberraschende worauf bei einreichung:3 ankommt wichtig dass:2 beitrag:2 themen:2 digitalen weiterdenkt kritischen fragen:2 uber neue:2 visionen bis konkreten losungen gesellschaftspolitisch kunstlerisch technisch wissenschaftlich aktivistisch ganz personlich ideen besonders uberzeugt:2 relevanz aktualitat losungsorientierung eigene haltung klare perspektive mehrwert unser:3 vielfalt sichtbarkeit verschiedener stimmen marketing sales pitch buzzwords substanz motto:4 optinism opt hei:2 bewusst sich:3 entscheiden optimismus daran glauben veranderung positiven moglich zusammen wird daraus wollen euch diskutieren experimentieren streiten entdecken nach jahren wissen:2 bessere zukunft fallt himmel sie braucht einmischen dinge einfach anfangen gedanklicher rahmen thematische muss ausdrucklich beziehen weitere:2 inspiration findest unseren diesjahrigen tracks schwerpunkt schaust dir zahlreichen videomitschnitte vergangener festivals unserem youtube kanal alle infos musst zusammengestellt geht schau doch gern unsere faq endet uhr mez mach deinen"
+    },
+    {
+      "id": "3a0200d6f58c",
+      "title": "Combating Harmful Stereotyping: A Cross-Disciplinary Approach",
+      "organizer": "Université Grenoble Alpes",
+      "disciplines": [
+        "Psychology"
+      ],
+      "event_start": "2027-06-17",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2027-01-05",
+      "location": "Grenoble",
+      "format": "In person",
+      "official_url": "https://combatstereo.sciencesconf.org/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4070/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": 40.0,
+      "fee_max": 60.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "How to best counter the us versus them stereotypical categorisation",
+        "What exactly is the effect of cognitive heuristics",
+        "More generally, how can awareness of implicit bias be raised",
+        "What linguistic modes of expression could be favoured or disfavoured",
+        "Can language and discourse be enough",
+        "What role can counter-evidence play",
+        "What exactly is the power of narratives"
+      ],
+      "keywords": [
+        "stereotypes",
+        "bias",
+        "categorization",
+        "cognition",
+        "linguistics",
+        "social psychology",
+        "discrimination",
+        "heuristics",
+        "identity",
+        "discourse",
+        "prejudice",
+        "essentialism",
+        "narratives",
+        "populism",
+        "intergroup contact"
+      ],
+      "event_kind": null,
+      "tw": "established:2 research:3 social:9 arena:3 number:4 stereotypes:9 harmful:9 preconceived:3 oversimplified:2 idea:3 characteristics:2 typify:2 person:2 situation:3 etc:3 oed:2 stereotype:5 lead:2 biases:4 perception:3 individuals:4 considered:2 basis:3 membership:2 group:6 rather:2 individual:2 qualities:2 explicit:2 overtly:2 discriminatory:2 beliefs:2 actions:3 institutional:2 linguist list fri dec:2 confs combating:3 stereotyping:4 cross:3 disciplinary:3 approach:3 france:2 editor issue:2 valeriia:2 vyshnevetska date:2 laure:3 gardelle:3 sandrine sorlin subject mail message friend jun:2 location grenoble contact:2 email:2 protected meeting url linguistic:2 field cognitive:6 science theories philosophy:2 language:3 psycholinguistics sociolinguistics:2 jan policies implicit taking form:2 unconscious tacit attitudes unintentional rutgers detrimental targeted life peaceful society:2 countless:2 initiatives:3 discussions web networks urging combat:2 international organisations unesco european commission governments charities associations press workplace billion word iweb corpus contemporary english verb:2 frequently associated challenge davies query focus:2 primarily gender sexual orientation race ethnicity lesser degree disability class profession lawyers nurses cleaners farmers concern:2 generally:2 human:4 category tourists students young people:2 neighbours viewers read books related categories:4 football sports dancing sewing animals instance sharks dangerous yet despite resistant complex relating contexts norms communities practice self esteem identity discourse:3 causes:2 solutions:3 put forward fields disciplines:2 little dialogue bring together specialists generalizations especially linguistics:2 analysis pragmatics communication:2 psychology:3 organizational behaviour political sciences evolutionary sociology anthropology identify exact resistance:2 implemented attempts bound fail reduce deleterious effects harmonious relations groups:3 countries simple view ideal devoid ideas utopia runs counter:2 basic function categorisation:2 living beings need make sense world entity:2 unique allow planning quick decision making holds even simplest unicellular organisms survival:2 requires least ability categorize edible kind taylor categorization turn inevitably:2 involves simplification:2 recurring features scripts frames perceptions schema langacker conventional called putnam necessity emphasized lippmann serve foundation learning lehmans veyrieras reach point harmfulness prejudice allport dovidio sociological:2 defense mechanisms members later nations creating dichotomies good bad lahire law nature inclinations countered talks reasons possible questions particular interest following best versus stereotypical interrupt seems natural tendency build hierarchies peoples divides feed populist wodak exactly effect heuristics essentialism bias:2 outgroup homogeneity"
     },
     {
       "id": "6b15f1b85798",
@@ -12092,6 +13987,95 @@ window.CONF_DATA = {
       "tw": "письмо рассылки net:2 notifications:2 тема commons дата письма home:14 work:11 constructing:5 domesticities:5 43rd:5 mary:7 cornille:7 grs:7 boston:9 university:8 graduate:8 symposium:9 history:7 art:8 architecture:8 announcement megan horn location:5 united:2 states:2 homes:9 domestic:18 cultures:5 imagined:7 constructed:3 material:11 visual:12 culture:5 residence:3 building:3 architects:3 designers:3 design:4 houses:3 housing:3 structure:3 life:8 place:3 indicates:3 individual:3 senses:3 belonging:3 identity:3 private:4 experience:3 related:3 sites:3 labor:5 reprieves:3 inhabitants:3 families:4 communities:3 laborers:3 construct:3 creating:3 acquiring:3 routinely:3 objects:6 immune:2 outside:2 influence:2 ideologies:3 regarding:2 nationality:3 citizenship:3 gender:3 class:2 race:3 ideas:2 kinds:2 people:2 activities:2 belong:2 furthermore:2 representations:2 provid date october january:2 massachusetts subject fields provide insight idea negotiated reimagined challenged time possible subjects limited following roles parenthood caregiving childhood servitude enslavement animal domestication multigenerational communal living furniture textiles clothing dining:2 wares decorative arts:3 jewelry technology tvs radio laundry machine etc:3 ephemera magazines newspapers advertisements space vernacular kitchens bedrooms bathrooms rooms gardens suburban urban rural speculative blueprints plans styles bauhaus minimalism crafts movement public house museums sexuality ethnicity femininity masculinity immigration politics faith religion students:2 stages area must original previously unpublished send words fewer title selected speakers:2 notified early february longer minutes length followed question answer held friday april:2 museum fine saturday note cover travel costs generously sponsored additional information:2 visit website contact:3 annually organized feel free reach coordinators questions listed email:2 url attachments homework cfp:2 pdf текст саита конференции"
     },
     {
+      "id": "8b8c4629bba7",
+      "title": "10th Nordic Regional Studies Association (NoRSA) Conference",
+      "organizer": "Aalborg University and the Nordic Division of the RSA",
+      "disciplines": [
+        "Economics and business",
+        "Sociology (incl. demography, anthropology and gender studies)",
+        "Social and economic geography (incl. urban studies)"
+      ],
+      "event_start": "2027-04-22",
+      "event_end": "2027-04-23",
+      "submission_deadline": "2027-01-08",
+      "location": "Aalborg",
+      "format": "In person",
+      "official_url": "https://www.norsa2027.aau.dk/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rsa_events",
+          "source_name": "Regional Studies Association (events)",
+          "url": "https://www.regionalstudies.org/events/10th-norsa-conference/",
+          "published_date": null
+        }
+      ],
+      "country": "Denmark",
+      "region": "Europe",
+      "fee_min": 200.0,
+      "fee_max": 200.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Regional transformation, path development and agency",
+        "Green, digital and just transitions",
+        "Regional inequalities, left-behind places and spatial justice",
+        "Innovation, entrepreneurship and regional competitiveness",
+        "Regional resilience, adaptation and development traps",
+        "Peripheries, rural regions and alternative development pathways",
+        "Interregional networks, cross-border regions and global connections",
+        "Institutions, leadership and territorial governance",
+        "Cities, spatial planning and urban–regional relations",
+        "People, skills, migration, wellbeing and inclusive regional development",
+        "Culture, tourism, creative economies and place development",
+        "Quantitative regional research and place-based policy",
+        "Reading regions through the web"
+      ],
+      "keywords": [
+        "regional studies",
+        "regional development",
+        "territorial governance",
+        "nordic countries",
+        "spatial inequalities",
+        "green transition",
+        "digital transition",
+        "climate crisis",
+        "innovation",
+        "rural regions",
+        "urban planning",
+        "economic geography",
+        "political science",
+        "comparative politics",
+        "place-based policy"
+      ],
+      "event_kind": "Conference",
+      "tw": "territorial:4 denmark:3 date time:2 start april:3 end:2 important dates 8th january:3 notification acceptance 15th:3 open close march:2 publication programme 30th 10th norsa imagining regional:21 futures:2 economies:2 societies places:4 transition organised aalborg:3 university:2 nordic:5 division rsa:13 take place:3 22nd 23rd strengthen cooperation knowledge:4 exchange:3 researchers:3 states represented council association:2 estonia finland iceland latvia lithuania norway sweden information found regions:10 countries beyond reshaped multiple transformations climate crisis green:3 digital:3 transitions:3 demographic change:2 shifting patterns production work spatial:3 inequalities:3 new:2 geopolitical realities combining create opportunities:2 profound challenges people:2 live capacities innovation:3 adaptation:2 remain highly uneven raises fundamental questions imagined governed realised able actively development:11 pathways:2 others:2 struggle provides international:3 forum transformation:2 bringing together theoretical empirical:2 policy:4 perspectives presentations students working:2 practice themes:2 path agency left behind justice entrepreneurship competitiveness resilience traps peripheries rural alternative interregional networks:3 cross border global:4 connections institutions leadership governance cities:2 planning urban relations skills:2 migration wellbeing inclusive culture tourism creative indicative rather exhaustive contributions:2 addressing aspects special:2 reading:2 web:2 organiser milad abbasiharofteh quantitative research:6 long relied patents surveys official statistics arrive delays favor large:2 organizations:2 reveal little actors activities connect:2 organizational:2 websites offer complementary lens widely available continuously updated describe linked hyperlinks combined machine learning language models yield fine grained geo referenced evidence technology diffusion institutional priorities inter conceptual methodological approaches understand evolve critical reflections bias validation reproducibility implications policymaking like considered write submitted related documents memebership benefits:2 publish contact details location:2 aau innovate thomas manns vej aalbord текст информационного письма membership:5 pdf join:2 community:4 online head lounge:2 email founded network policymakers practitioners areas concerned support:4 members:3 latest funding schemes:2 publishing networking:3 professional:3 webinars:2 spaces grow careers influence journals:2 distinguished influential science:2 diverse grant awards programmes providing facilitating globally engaging heavily membersh right different categories rates:2 reflect career:2 stage student early individual retired emeritus organisational corporate geographical country bands joining:2 become part active engaged benefit meet hub app expert register link share wider audiences blog ezine communities women receive reduced helps profession develop free industry webinar:2 series:2 hour enjoy convenient demand access archive"
+    },
+    {
       "id": "9aa05f8bb18f",
       "title": "Poetics of Joy: The Emotion that Inhabits Words - 4th International Seminar on Literature and Emotions",
       "organizer": "School of Arts and Humanities, University of Lisbon",
@@ -12168,6 +14152,99 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "gerd hammer school:3 arts:5 humanities:4 university:6 lisbon:3 cultural:2 historical approaches film television international:3 poetry:2 science culture january:2 poetics joy:21 emotion:5 inhabits words:3 4th:2 seminar:3 literature:7 emotions:5 date venue online:2 keynote speaker birgit neumann rene descartes six basic classified primary paul:2 ekman:2 wallace:2 friesen:2 phoebe:2 ellsworth:2 associated:2 pleasurable positive:2 sensations serves adaptive function encourages repetition activity behaviour brings form:3 reward phenomenon occurs individual collective levels fostering social cohesion future planning despite regarded deceptive:2 trap state:2 false optimism:2 berlant:2 preventing flourishing overcoming obstacles keeping happy:2 yet stagnant speak industrialisation happiness:4 pursuit:2 lead:2 new forms:2 control cabanas illouz become subject wide range disciplines natural sciences represented interpreted questioned even subverted human:2 artistic:3 expression art:2 cinema:4 music theatre representation conveyed work ideal narratives inform another instance represent define constructing ideals:2 take romantic love marriage family belonging professional success freedom wealth macdowell:2 frequently appear universal universally desirable really case limitations deviate conventions perceived ahmed:2 constant actually opposite finally room understood capable collectively mobilising individuals around common cause edition organised part project aesthetics:2 memory centre comparative thematised becomes foundation creativity aesthetic principle limited alone seeks fictionalisation fields word:2 document:2 minute together authors biographical notes included sent working languages portuguese english fee speakers students exempt participants possible topics means maintaining status quo mobilisation joyful sublime photography reading sara promise duke:2 press:4 lauren cruel botton alain architecture vintage books felski rita wiley james endings hollywood cliche convention final couple edinburgh face guidelines research integration pergamon"
+    },
+    {
+      "id": "be78b8b454cc",
+      "title": "Boulder Summer Conference on Consumer Financial Decision Making",
+      "organizer": "University of Colorado Boulder",
+      "disciplines": [
+        "Psychology",
+        "Economics and business",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2027-01-08",
+      "location": "Boulder",
+      "format": "In person",
+      "official_url": "https://www.colorado.edu/business/centers/center-research-consumer-financial-decision-making/boulder-summer-conference",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "inomics_cfp",
+          "source_name": "INOMICS (calls for papers)",
+          "url": "https://inomics.com/callforpapers/boulder-summer-conference-on-consumer-financial-decision-making-1556096",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Consumer Financial Decision Making",
+        "Financial Behavior",
+        "Consumer Decision-Making",
+        "Mortgages",
+        "Saving for college or retirement",
+        "Credit cards",
+        "Healthcare and insurance",
+        "Stock market investing",
+        "Consumer welfare",
+        "Public policy",
+        "Business practices",
+        "Consumer education initiatives",
+        "Financial decision-making under stress",
+        "Fundamental processes that guide everyday financial choices",
+        "Plenary sessions",
+        "Poster presentations"
+      ],
+      "keywords": [
+        "consumer finance",
+        "financial behavior",
+        "behavioral economics",
+        "decision making",
+        "mortgages",
+        "credit cards",
+        "retirement",
+        "psychology",
+        "economics",
+        "behavioral finance",
+        "consumer research",
+        "household finance",
+        "policy",
+        "investing",
+        "debt"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов boulder:16 summer:11 consumer:18 financial:20 decision:14 making:13 university:2 colorado:3 type:2 cfp:2 attendance:2 site:2 posted:2 december:2 start:2 date:4 end:2 january:3 contact:2 information:3 name:2 nicholas:3 reinholtz:3 email:2 bmljag9syxmucmvpbmhvbhr6qgnvbg9yywrvlmvkdq:2 premier:2 international:3 forum:3 interdisciplinary:2 research:9 consumers:5 make:4 decisions:4 dear colleagues pleased announce leading advancing intersection behavior brings:2 together:3 top:2 researchers:2 policymakers:2 industry:2 leaders discuss groundbreaking work:3 field:3 details:2 dates wednesday 26th friday:2 28th location julien:3 hotel:4 spa:2 encourage:2 possible inclusion program:3 page extended:2 preferred full:2 working:2 considered:2 authors:2 accepted must:2 commit available:2 share discussant month advance:2 8th form accommodation provide:2 links website:2 register reserve rooms:2 negotiated excellent room rates attendees:2 families come served basis popular destination accommodations fill quickly early booking look forward receiving welcoming emily gallagher directors:2 center:2 leeds school business:3 visit turn reminders follow behavioral:3 finance:7 household:2 interesting crypto asset lab living hybrid welfare:2 policy:2 bordeaux rsep universidade autonoma lisboa economics:3 текст саита конференции unique scholars:3 diverse fields:2 psychology sociology sciences law along regulators services professionals advocates originally started john lynch donnie lichtenstein primary goal foster cross disciplinary:2 dialogue basic applied rapidly evolving cfdm:2 seminars series output affiliated faculty ranging choosing mortgages saving college retirement credit cards managing debt paying healthcare insurance investing stock market profound impact actually valuable insights inform public practices education initiatives ultimately helping better choices:2 showcases cutting edge mix plenary:2 poster presentations ample opportunities informal interaction feature different:2 disciplines addressing common theme discussion led expert government representative scholar third covers wide range topics:2 stress fundamental processes guide everyday presentation committee:2 selects quality relevance breadth approaches considers pair past programs highlight impressive scope depth presented bringing practitioners intimate collaborative setting continues drive innovation future decisio"
     },
     {
       "id": "1839bb204b64",
@@ -12710,6 +14787,84 @@ window.CONF_DATA = {
       "tw": "appel conjoint communications 19e edition:2 colloque:2 association etudiant:2 langue litterature:2 francaises inscrit aux etudes superieures universite mcgill adelfies est elle meme couleur que son invente posture ecriture partir quelles matieres ecrire 31e interuniversitaire ciel date limite janvier cette annee lire suite sur fabula"
     },
     {
+      "id": "86faf991d1fa",
+      "title": "QCSC Workshop 2027",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-04-19",
+      "event_end": "2027-04-30",
+      "submission_deadline": "2027-01-10",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11422",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Quantum computing theory",
+        "Algorithms",
+        "Applications",
+        "Quantum simulation",
+        "Quantum hardware"
+      ],
+      "keywords": [
+        "quantum computing",
+        "quantum simulation",
+        "algorithms",
+        "hardware",
+        "theory",
+        "phd students",
+        "postdoctoral fellows",
+        "simulation",
+        "computing",
+        "physics",
+        "mathematics",
+        "scientific computing",
+        "computational science"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов apr:4 jan ictp:4 budinich:2 lecture:2 hall:2 search:2 overview scientific programme:2 list:2 author apply support:2 home qcsc smr starts ends central european time strada costiera trieste italy application:2 open school provide comprehensive introduction quantum:4 computing:2 simulation:2 targeted phd students early postdoctoral fellows working field feature combination theory:2 lectures experimental seminars covering basic advanced topics:2 algorithms applications hardware research:2 form applicants encouraged brief poster presentation templates available:2 download grants:2 limited number attendance selected participants:2 priority given developing countries fee template organizers sheldon sarah ibm local organiser antonello scardicchio"
+    },
+    {
       "id": "9b7d7c467f4e",
       "title": "ICon-MaSTEd 2027",
       "organizer": "Kryvyi Rih State Pedagogical University",
@@ -12893,7 +15048,7 @@ window.CONF_DATA = {
         "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -12901,6 +15056,12 @@ window.CONF_DATA = {
           "source_name": "H-Net (H-Announce)",
           "url": "https://networks.h-net.org/group/announcements/20171637/cfp-crafting-judaism-production-trade-and-styles-jewish-ritual-objects",
           "published_date": null
+        },
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166054",
+          "published_date": "2026-12-04"
         }
       ],
       "country": "Austria",
@@ -13951,7 +16112,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "other",
@@ -13960,10 +16127,33 @@ window.CONF_DATA = {
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Sentiment, stance, and argument analysis of environmental debates",
+        "Anthropocentric and speciesist biases in language data and language models",
+        "Environmental misinformation, fact-checking, and greenwashing detection",
+        "NLP for climate change, biodiversity, conservation, and environmental monitoring",
+        "NLP for environmental policy, education, and public engagement"
+      ],
+      "keywords": [
+        "ecolinguistics",
+        "environmental discourse",
+        "climate change",
+        "biodiversity",
+        "conservation",
+        "greenwashing",
+        "misinformation",
+        "framing",
+        "stance analysis",
+        "language models",
+        "multilingualism",
+        "environmental justice",
+        "critical discourse analysis",
+        "natural language processing",
+        "computational linguistics"
+      ],
       "event_kind": "Workshop",
-      "tw": "linguist:2 list:2 wed dec:2 confs 3rd:3 ecology:5 environment:4 natural:6 language:14 processing:6 coling:3 china:3 editor issue valeriia:2 vyshnevetska date:3 nov francesca:2 grasso:3 subject mail:2 message friend short:2 title nlp4ecology:5 theme advancing computational:7 linguistics:9 research:4 sustainability location macau meeting:2 url linguistic:2 field applied discourse:4 analysis:4 documentation text corpus jan third edition bringing together:3 researchers:4 ecolinguistics:3 related:2 fields:2 work:4 ecological:8 environmental:11 issues:3 represented:2 nlp:9 support communication:3 technologies themselves:2 represent:2 humans species ecosystems:2 topics interest framing narratives sentiment stance argument debates:2 anthropocentric speciesist biases data:2 models:2 misinformation:2 fact checking greenwashing:2 detection climate change biodiversity conservation monitoring corpora annotation lexical semantic resources:2 multilingual:2 low resource multimodal approaches:2 justice ecofeminism representation indigenous knowledge policy education public engagement important dates january notification acceptance february camera ready march exact confirmed anywhere earth aoe categories:2 long pages:3 original previously:2 unpublished accepted:2 appear proceedings:3 non:2 archival contributions:3 progress communications published position pieces similar presented excluded must:3 acl template page:2 limits exclude references submitted openreview hybrid remote presenters register organising committee cristina bosco muhammad okky ibrohim manfred stede previous editions:2 updated supported following:2 publishers australian society:2 bloomsbury publishing cambridge university:3 press:6 cascadilla gruyter brill edinburgh european association elra john benjamins science lincom gmbh:2 mdpi languages:3 matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции interdisciplinary addressing challenges anthropogenic crisis pressing time:2 tangible consequences people human:2 animals worldwide urgent challenge community disciplines:2 actively engage context offer unprecedented opportunities analysing large scale media:2 genres provide frameworks tools essential understanding communicated negotiated methods help identify recurring patterns:2 harmful framings political online detect trace concepts evolve combined critical allow multiple levels revealing societal perceptions policies world:2 become object particularly brings perspectives offering space dialogue engaged questions success continues grow point working intersection check contact"
+      "tw": "linguist:2 list:2 wed dec:2 confs 3rd:3 ecology:5 environment:4 natural:6 language:14 processing:6 coling:3 china:3 editor issue valeriia:2 vyshnevetska date:3 nov francesca:2 grasso:3 subject mail:2 message friend short:2 title nlp4ecology:5 theme advancing computational:7 linguistics:9 research:4 sustainability location macau meeting:2 url linguistic:2 field applied discourse:4 analysis:4 documentation text corpus jan third edition bringing together:3 researchers:4 ecolinguistics:3 related:2 fields:2 work:4 ecological:8 environmental:11 issues:3 represented:2 nlp:9 support communication:3 technologies themselves:2 represent:2 humans species ecosystems:2 topics interest framing narratives sentiment stance argument debates:2 anthropocentric speciesist biases data:2 models:2 misinformation:2 fact checking greenwashing:2 detection climate change biodiversity conservation monitoring corpora annotation lexical semantic resources:2 multilingual:2 low resource multimodal approaches:2 justice ecofeminism representation indigenous knowledge policy education public engagement important dates january notification acceptance february camera ready march exact confirmed anywhere earth aoe categories:2 long pages:3 original previously:2 unpublished accepted:2 appear proceedings:3 non:2 archival contributions:3 progress communications published position pieces similar presented excluded must:3 acl template page:2 limits exclude references submitted openreview hybrid remote presenters register organising committee cristina bosco muhammad okky ibrohim manfred stede previous editions:2 updated supported following:2 publishers australian society:2 bloomsbury publishing cambridge university:3 press:6 cascadilla gruyter brill edinburgh european association elra john benjamins science lincom gmbh:2 mdpi languages:3 matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции interdisciplinary addressing challenges anthropogenic crisis pressing time:2 tangible consequences people human:2 animals worldwide urgent challenge community disciplines:2 actively engage context offer unprecedented opportunities analysing large scale media:2 genres provide frameworks tools essential understanding communicated negotiated methods help identify recurring patterns:2 harmful framings political online detect trace concepts evolve combined critical allow multiple levels revealing societal perceptions policies world:2 become object particularly brings perspectives offering space dialogue engaged questions success continues grow point working intersection check contact",
+      "sw": "computational ecolinguistics environmental:4 discourse analysis framing ecological narratives corpora annotation lexical semantic resources research multilingual low resource multimodal approaches communication justice ecofeminism representation indigenous knowledge"
     },
     {
       "id": "5ea3d9babe90",
@@ -14281,6 +16471,88 @@ window.CONF_DATA = {
       "tw": "inter:9 asian:18 perspectives:9 virtual:5 symposium:9 series:3 jin wang announcement date november january:3 subject fields art:15 history:7 visual spring:4 work:4 group:2 iap:4 cuny:3 graduate:3 center:3 taking:2 place:2 monthly:2 march:2 april:2 seeks:4 foster:2 collaborative:2 intellectual:2 community:2 scholars:6 working:4 modern:6 contemporary:6 bringing:2 together:2 research:6 east:2 south:2 southeast:2 northeast:2 central:2 west:2 asia:8 encourage:4 comparative:2 cross:2 regional:4 transnational:4 approaches:4 rethink:2 established:2 geographic:2 cultural:4 disciplinary:2 boundaries:4 advanced:2 stage:2 doctoral:2 students:2 emerging:2 particularly:6 interested:4 engages:2 following:2 areas:2 transregional:2 transcultural:2 currents:2 artistic:2 exchanges:2 movements:2 networks:2 traverse:2 national:6 dialogues:2 connections:2 encounters:2 circulations:2 involving:2 underrepresented:2 regions:4 communities:2 histories:6 rethinking:2 theoretical:2 methodological:2 interventions:2 critically:2 defined:2 represented:2 alternative:4 modernisms:2 contemporaneity:2 challenge:2 eurocentric:2 narratives:2 conventional:2 models:2 temporality:2 frameworks:4 concepts:2 engage:2 competing:2 overlapping:2 nonlinear:2 temporalities:2 themes:2 intended:2 points:2 departure:2 rather:2 restrictive:2 categories:2 introduce:2 new:2 questions:5 methods:2 bring:2 different:2 scholarly:2 conversation:2 feature:2 four:2 presenters:2 sharing:2 drawn:2 dissertation:2 chapter:2 progress:2 presentations:2 approximately:2 minutes:2 followed:2 discussion:2 moderated:2 scholar:2 expertise:2 topic:2 participants:4 required:2 attend:2 facilitate:2 participation:2 borders:2 time:4 zones:2 prioritizing:2 outside:2 united:2 states:2 word:2 title:2 short:2 biography:2 current:2 location:2 potential:2 conflict:2 email:3 contact:2 information attachments cfpiap:2 pdf:2 текст информационного письма department"
     },
     {
+      "id": "7af15bcd0103",
+      "title": "Postgraduate Network (PGN) Conference 2027: Emerging voices in International Studies: Rethinking global politics",
+      "organizer": "Postgraduate Network (PGN)",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-03-01",
+      "event_end": "2027-03-02",
+      "submission_deadline": "2027-01-15",
+      "location": "King's College London",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bisa",
+          "source_name": "BISA",
+          "url": "https://www.bisa.ac.uk/news/call-papers-bisa-postgraduate-network-pgn-annual-conference-2027-emerging-voices-international",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "research panels",
+        "foreign policy panels",
+        "The Rise of Middle Powers: Agency and Influence in World Politics",
+        "Emerging Security Challenges and the Changing Practice of Foreign Policy",
+        "publishing",
+        "research methods",
+        "academic careers"
+      ],
+      "keywords": [
+        "international studies",
+        "foreign policy",
+        "global politics",
+        "security challenges",
+        "middle powers",
+        "agency",
+        "influence",
+        "emerging powers",
+        "political science",
+        "international relations",
+        "research methods",
+        "early career researchers",
+        "phd students",
+        "academic networks"
+      ],
+      "event_kind": "Conference",
+      "tw": "postgraduate:3 network:3 pgn:3 emerging:3 voices:2 international:4 rethinking:2 global:2 politics:3 tue announces person:3 king:2 college:2 london:2 march:3 news published:2 december:2 pleased announce hosted organised:3 department war kcl:3 collaboration:2 bisa foreign:7 policy:9 working:5 group:5 bring together phd:3 students:2 early career researchers ecrs:2 present research:6 receive:2 constructive feedback:3 strengthen academic:4 networks purpose structure line commitment supporting professional:3 development:3 year:2 combine plenary discussion networking opportunities:3 feature parallel dedicated:3 convened hillary briffa maisa edwards robert ralston university birmingham participants opportunity:3 discuss peers discussants provide exchange experiences:2 develop skills areas publishing methods careers individual broad field scholarly analysis work progress chapters take place strand campus won virtual:2 hybrid option offer:2 participation:2 throughout page:3 social media previous prospective attendees:2 meet spend enriching couple days getting know exchanging ideas free:2 coffee breaks spirit making accessible:2 possible venues classrooms equipped entrances allergies dietary requirements:2 accommodated asked share:5 opens:3 accessibility contact:3 happy help:4 works participate presenter words form:4 january:5 59pm:3 uk:3 time:3 successful applicants:2 notified presenters:4 open following notification:2 acceptance timeline emails sent february final programme costs:2 bursaries:2 non limited number needs cover travel accommodation select considered:2 led:2 consideration rise middle powers agency influence world security challenges changing practice assessed convenors selected either automatically ready queries photo kilocharlielima wikimedia commons:2 file licensed creative attribution alike license twitter email copy url текст саита конференции content neither created endorsed google terms service privacy look suspicious report:2 forms:2 owner improve"
+    },
+    {
       "id": "cb235373586b",
       "title": "Conversations 2027",
       "organizer": "Diversity and Equity Committee (DEC) of Dalhousie University's School of Social Work",
@@ -14517,6 +16789,84 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "письмо рассылки net:2 notifications:2 тема commons дата письма cfp:2 works:5 emerging:4 scholars:4 technology:9 society:4 asia:8 announcement victor:2 seow:2 location:2 united:2 states:2 march:4 science:4 seminar:2 series:2 hosting:2 afternoon:2 graduate:8 student:5 lightning:3 talks:5 harvard:3 university:3 timed:2 coincide:2 association:2 asian:3 boston:3 inviting:2 students:3 working:2 history:5 social:3 introduce:2 research:4 projects:2 minutes:2 slide:2 speakers:2 selected:2 eye:2 bringing:2 together:2 work:2 spans:2 different:2 disciplines:2 geographical:2 regions:2 historical:2 periods:2 dissertation:2 progress:2 particularly:2 introduced:2 moderated:2 noted:2 interdisciplinary:2 scholar:4 yangyang:2 cheng:2 followed:2 informal:2 conversations:2 refreshments:2 everyone:2 attend:2 faculty:2 member:2 independent:3 simply:2 interested:3 things:2 technological:2 indepen date massachusetts subject fields medicine aas:2 required help spread word join area contact:2 information john loeb associate professor sciences department email url attachments png"
+    },
+    {
+      "id": "9dfe4b3a5dd9",
+      "title": "La maternité comme fardeau : maternités subies, souffrances psychiques et figures des \"mauvaises mères malgré elles\"",
+      "organizer": "Faculté des lettres - Université de Lausanne",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-03-18",
+      "event_end": "2027-03-19",
+      "submission_deadline": "2027-01-15",
+      "location": "Urbino",
+      "format": "In person",
+      "official_url": "https://www.geku.uni-passau.de/romanistik-frankreich/aktuelles/tagungen",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138334/la-maternite-comme-fardeau-maternites-subies-souffrances-psychiques-et.html",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "La « mauvaise mère » et la déconstruction du mythe maternel",
+        "Maternité subie, maternité douloureuse et ambivalence",
+        "Mères malades, postpartum et souffrance psychique",
+        "Traumatismes, filiation et transmission transgénérationnelle",
+        "Maternité, vulnérabilité sociale et configurations familiales"
+      ],
+      "keywords": [
+        "motherhood",
+        "maternal",
+        "suffering",
+        "trauma",
+        "gender",
+        "literature",
+        "autobiography",
+        "postpartum",
+        "family",
+        "social norms",
+        "cultural expectations",
+        "identity",
+        "violence",
+        "transmission",
+        "vulnerability"
+      ],
+      "event_kind": "Conference",
+      "tw": "colloque:2 presentiel:2 mars:3 maternite:14 est:3 souvent:2 associee:2 epanouissement:2 feminin:2 amour:2 inconditionnel:2 devouement:3 pourtant:2 cet:5 ideal:2 maternel:4 repose:3 sur:13 normes:5 sociales:7 culturelles:4 qui:12 tendent:2 invisibiliser:2 experiences:7 celles:3 pour:3 devenir:2 mere:13 etre:5 assumer:2 responsabilite:2 enfant:3 constitue:2 epreuve:2 maladie:4 epuisement:2 solitude:2 traumatismes:4 precarite:3 lire suite fabula comme:3 fardeau:3 maternites:2 subies:2 souffrances:2 psychiques:2 figures:5 mauvaises:3 meres:7 malgre:3 elles:6 urbino:2 italie date tombee janvier voir facebook:2 bluesky linkedin publie decembre par:4 faculte lettres universite lausanne source marina:2 hertrampf:2 ambivalence:2 affective peuvent:5 transformer experience:5 douloureuse:3 vecue contrainte:2 perte:2 soi:4 comment:8 penser lorsqu elle:3 correspond pas:2 modele heureuse aimante disponible permanence que:3 revelent mauvaise:4 attentes:2 pesent femmes:2 rendre:2 compte maternelles:2 marquees souffrance:2 psychique:3 heritages:2 traumatiques:2 appel:2 contributions:2 propose interroger representations:3 mettant accent contraintes:2 douloureuses ainsi:2 inscrit dans:4 prolongement travaux ortrud notamment:2 mater genetrix images litterature:3 contemporaine expression francaise autosociobiographies autotheories ces:4 publications ouvrent perspectives analyser pluralite remise question mythe:2 formes:2 contemporaines ecriture articulent intime determinations construction objectif deplacer regard faute individuelle:2 vers rapports pouvoir conditions materielles familiales:3 faconnent maternelle:2 approches:2 interdisciplinaires etudes:2 genre sociologie histoire:2 philosophie anthropologie psychologie sont:2 particulierement bienvenues axes reflexion:2 non:2 exhaustives deconstruction defaillante froide absente monstrueuse interrogent definissent legitime arts deconstruisent ils:2 opposition entre:3 idealisee conforment aux:4 deviennent culpabilite stigmatisation resistance subie peut marquee regret sentiment enfermement axe explorer desiree ambivalences:2 affectives tensions identite role attention particuliere pourra accordee ecritures autobiographiques:2 autosociobiographiques autotheoriques donnent voix contestent dominantes malades postpartum:2 depression troubles anxieux manifestations psychotraumatiques fragiliser rapport entourage representees productions litteraires:3 vulnerabilite:2 heurte injonctions bonheur disponibilite maternels filiation:2 transmission transgenerationnelle violences:2 intrafamiliales anciens secrets silences familiaux affecter relations generations recits:3 representent repetition schemas relationnels tentatives rupture avec familiale pourront:2 articuler psychologiques analyses sociale configurations monoparentalite isolement conjugales situations dysfonctionnelles intensifier charge physique mentale uvres:3 rendent visibles:2 quelle mesure figure masque inegalites defaillances structures soutien placant centre entend contribuer critique echappent idealises agit contradictions tout interrogeant narratives lesquelles exprimees transmises contestees propositions porter francaises francophones temoignages films theatrales visuelles discou"
     },
     {
       "id": "433836f4581b",
@@ -15260,6 +17610,88 @@ window.CONF_DATA = {
       "event_kind": "Workshop",
       "tw": "ленты анонсов type embo:6 date:2 label city ascona:2 country switzerland:2 status open browser support disabling javascript menu speakers:3 programme:2 contact:2 location cellular:6 matters:2 self:5 organization:7 molecules:3 functions:2 childcare grants:3 travel:3 accessibility sustainable:2 meeting:3 january:4 chosen:3 participants:4 notified:2 february:4 payment:5 apply:2 embocellularmatters download:2 calendar invitation poster:2 spontaneous formation ordered structures individual:2 components fundamental phenomenon life underlies biological processes scales compartments emergence multicellular:3 architectures:2 organizing:2 principle allows simple local interactions:2 generate:2 increasingly complex:2 functionalities level crucially enables systems:3 adapt respond dynamically allowing context dependent decisions necessarily requiring centralized control focuses concepts:2 computation learning biochemistry biophysics emergent phenomena organisms addressing following core points cells integrate dynamic information:3 coherent adaptive behavior biochemical biophysical principles coordinate structure function intercellular influence development:2 key objective advance interdisciplinary biology:2 developing integrated experimental computational theoretical strategies promote interdisciplinarity new vibrant scientific:6 atmosphere avoid:2 division:2 rigid topical presenters variety topics included deeply saddened passing colleague marta shahbazi group leader cell mrc lmb cambridge heartfelt condolences family friends laboratory members colleagues organising committee:2 image credits bhagyanath suresh cytomorpho lab courses:2 selected:3 excellent quality timelines provision good networking:2 activities speaker gender:3 diversity:2 least must:2 underrepresented organisers encouraged implement measures make:2 environmentally students:2 postdocs shared:4 room:6 chf:6 academic industry:2 editor:2 supplement single online application:2 admission meals:3 lunch:2 dinner:2 coffee breaks apero evening drinks follow night accommodation:2 inclusive breakfast check:2 sunday wednesday rooms pre booked excursion job fair career:2 advice meet tbc participation table lottery banquet vat expenses fees:2 associated payments:2 charge attendees:5 like:2 extend stay assigned hotel directly arrangements paying separately extension visa:3 provide confirmation letter:2 regarding:2 details:2 process completed received:2 important note recommend book appointment soon possible delay motivation profile requested together grant applications submitted properly substantiated communicated email shall latest complete guarantee spot cancellation:2 policy waitlisted participant:2 accepts attend place registered cancel fee:2 refunded minus handling charges april replacement cannot found refund provided selection criteria:2 site ranging internationally renowned established scientists phd expected actively lectures posters excellence relevance addition select geography stage applied admitted editors journals join top scoring deliver oral presentation mins:2 total",
       "sw": "cells integrate dynamic information generate coherent adaptive behavior biochemical biophysical principles coordinate structure function cellular systems intercellular interactions influence development organization multicellular architectures"
+    },
+    {
+      "id": "53bc966c7a13",
+      "title": "Workshop on Non-crystalline and Correlated Topological Materials",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-05-10",
+      "event_end": "2027-05-14",
+      "submission_deadline": "2027-01-15",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11427",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Disordered systems",
+        "Amorphous materials",
+        "Quasicrystals",
+        "Moiré heterostructures",
+        "Methods for computing topological invariants",
+        "Strongly correlated topological phases",
+        "AI in topological physics"
+      ],
+      "keywords": [
+        "topological materials",
+        "correlated systems",
+        "disorder",
+        "amorphous",
+        "quasicrystals",
+        "moiré",
+        "topological invariants",
+        "electronic structure",
+        "first-principles simulations",
+        "mathematical physics",
+        "experimental physics",
+        "artificial intelligence",
+        "materials science",
+        "condensed matter physics",
+        "quantum physics"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов jan ictp:3 giambiagi:2 lecture:2 hall:2 agh:2 search:2 overview scientific programme:3 list:2 author apply:3 support:2 home non crystalline:2 correlated:2 topological:8 materials:4 smr starts ends central:2 european time strada costiera trieste italy applications open click left bring together researchers working aspects electronic:2 structure particular emphasis disordered:2 systems:2 amorphous:2 quasicrystals:2 moire:2 heterostructures:2 goal deepen understanding physics:3 compare advance methods:2 computing:2 invariants:2 regimes long range order absent correlations strong situations lie beyond standard theory phases:2 encourage lively discussion:2 cross pollination theorists practitioners principles simulations mathematical physicists experimentalists identifying shared challenges promoting collaborations special feature talks make best ai topics strongly confirmed speakers isidora araya day dipc spain carlo beenakker leiden university:6 netherlands soumya bera iit bombay mumbai india:2 annica black schaffer uppsala sweden alexander cerjan sandia national laboratories usa:3 roberta favata epfl switzerland felix flicker bristol uk:2 yves kwan texas dallas julia hannukainen illinois urbana champaign huaqing huang peking china manish jain iisc bangalore caio lewenkopf ufrj brazil benjamin sacepe institut neel cnrs uga france claudio zeni microsoft research cambridge note bsc msc students eligible contributed applicants encouraged poster:2 presentation templates available:2 download template:2 grants:2 limited number attendance selected participants:2 priority given developing countries fee organizers adhip agarwala indian institute technology kanpur adolfo grushin donostia international center antimo marrazzo sissa local organiser nicola seriani"
     },
     {
       "id": "d23b13f00efa",
@@ -17681,6 +20113,110 @@ window.CONF_DATA = {
       "tw": "flores:7 efficient:10 nlp:5 low:5 resource:5 languages:8 official:2 coling:7 macau:4 china:3 hybrid day:3 announced:5 website:2 direct january anywhere earth efficiency:5 cost:2 world:2 practical usually runs small:2 models:6 compressed:2 distilled:2 parameter:4 efficiently adapte текст саита конференции edition measuring mitigating building language:9 communities:2 run located:2 location dates:3 date:2 tbd:10 topic content practice capable reaches settings adapted methods trained:2 compact:3 start yet research:3 conducted almost:2 entirely:2 agnostically evaluated english:2 model loses morphologically rich tokenised data scarce essentially unmeasured promote intersection give dedicated home focus primarily written though spoken:2 technologies:2 topics:2 interest induced:2 degradation:2 scripts tokenisations measurement prediction mitigation compression:2 distillation:2 preserve destroy cross:2 lingual transfer adaptation:2 constraint target rather task scratch families evaluation:3 methodology:2 beyond deployment:2 real constraints device limited connectivity community scale compute participate bring:2 perspective archival:2 default non option encourage work progress full:2 guidelines formats link details:2 important notification acceptance camera ready takes place confirmed:2 separately program connect ideas programme combines talks:2 oral poster presentations:2 accepted closing discussion:2 open problems practices multilingual schedule timetable presentation appear people speakers:2 organizers:2 talk titles venue:5 32nd international:2 computational linguistics galaxy:2 convention center cotai room travel information specific arrangements"
     },
     {
+      "id": "20734a0730a6",
+      "title": "Imaginaires contemporains de la route. Arts, littératures, cinémas",
+      "organizer": "Université Paul-Valéry Montpellier 3",
+      "disciplines": [
+        "Media and communications",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-01-20",
+      "event_end": "2027-01-20",
+      "submission_deadline": "2027-01-20",
+      "location": "Montpellier",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138262/imaginaires-contemporains-de-la-route-arts-litteratures-cinemas.html",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "modernité occidentale",
+        "roman de Jack Kerouac",
+        "photographies de Robert Frank",
+        "road movie du Nouvel Hollywood",
+        "émancipation individuelle",
+        "mystique de la vitesse",
+        "crise écologique",
+        "critiques féministes et postcoloniales",
+        "souveraineté individuelle",
+        "road movie",
+        "mobilités",
+        "histoire culturelle",
+        "mondes post-apocalyptiques",
+        "migration contrainte",
+        "précarité résidentielle",
+        "ségrégation des années 1950",
+        "villes interdites aux Noirs",
+        "pratiques artistiques",
+        "expérience de la marche",
+        "territoires actuels",
+        "mythogéographie",
+        "jeu vidéo",
+        "adaptation",
+        "pratiques numériques",
+        "culture du vanlife"
+      ],
+      "keywords": [
+        "road",
+        "mobility",
+        "travel",
+        "modernity",
+        "landscape",
+        "identity",
+        "migration",
+        "technology",
+        "narrative",
+        "photography",
+        "cinema",
+        "literature",
+        "post-apocalypse",
+        "digital",
+        "borderlands"
+      ],
+      "event_kind": null,
+      "tw": "depuis:4 milieu:2 xxe:2 siecle:2 route:8 est:4 imposee:2 comme:5 chronotopes:2 majeurs:2 modernite:3 occidentale:2 roman:2 jack:2 kerouac:2 road:18 aux:5 photographies:2 robert:2 frank:2 reunies:2 dans:10 americains:3 puis:3 movie:6 nouvel:2 hollywood:2 elle:7 fixe:2 grammaire:3 depart:2 nouaient:2 emancipation:3 individuelle:3 mystique:3 lire suite sur:6 fabula imaginaires contemporains arts litteratures cinemas:2 montpellier:2 date tombee janvier universite paul valery voir:2 facebook:2 bluesky linkedin publie decembre par marc escola source lambert barthelemy vitesse:2 cette:5 longtemps celle:2 sujet:3 masculin blanc:2 motorise confiant inepuisabilite ressources trouve aujourd hui doublement ebranlee crise:2 ecologique:2 fait:5 automobile:3 infrastructure routiere emblemes modele:3 extractiviste tandis:2 que:10 critiques feministes:2 postcoloniales contestent monopole:2 recit:2 deplacement:2 promesse:2 attachee pas:3 disparu pour:3 autant:2 matthew crawford reaffirme autre terrain face vehicule autonome qui:7 promet faire conducteur simple passager defend conduite exercice competence liberte:3 voit enjeu souverainete aussi:2 bien democratique drive philosophy open redevient ainsi lieu defendre moment meme:2 critique:4 semblait avoir disqualifiee recherche accompagne cet ebranlement debut annees:4 david laderman genre:3 independant voyage culture suivi inflexions multiculturelles driving visions ewa mazierska laura rascaroli ont:4 soutenu etait devenu emblematique cinema europeen contemporain elles interroge ses:2 formes:2 propres regard americain:2 crossing new:2 europe neil archer prolonge:2 perspective:2 interessant tout abord:2 reconfigurations francaises fin french dissemination latino mondiaux search meaning ann brigham quant propose comprendre mobilite:2 maniere engager tensions sociales:2 non soustraire relit:2 masculinite racialisee apres:2 guerre recits feminins amerindiens american narratives plus:3 recemment matthias bauer christian riedel montre movies:2 novels:2 sont genres:2 contours arretes mais:2 ouvertes nourries influence reciproque film litterature accueillent nouveaux protagonistes variantes nationales eloignees neue blicke auf wandel eines tous ces travaux croisent tournant mobilites sciences sheller urry histoire culturelle tim cresswell controle entrave mouvement caracterisent son:3 acceleration move uvres contemporaines donnent forme tension versant fiction litteraire cinematographique survit propre ruine cormac mccarthy mad max fury george miller reconduisent mondes post apocalyptiques devient:2 espace survie fuite accueille experiences rien libre errance exil migration contrainte:2 precarite residentielle redessinent carte trip:2 archives enfants:3 perdus valeria luiselli conduisent famille yorkaise jusqu arizona fond migrants frontiere mexicaine font croiser archive conquete territoire apache avec:3 detenus nomadland chloe zhao adapte enquete jessica bruder femme agee symptome economie depossession plutot serie televisee conteste tour lovecraft country travers segregation villes interdites noirs coucher soleil reservation dogs californie horizon quatre adolescents autochtones oklahoma certaines pratiques artistiques opposent experience marche:3 entrer resonance chez hamish fulton uvre:3 sans walk work trajet motif objet expose conserve trace collectif romain stalker:2 pratique ouverture visibilisation espaces intermediaires zones friche appelle territoires actuels circulation laisse hors champ phil smith demarche faisant mythogeographie resistance uniformisation lieux agit maintenir ouverte pluralite signi"
+    },
+    {
       "id": "7a80016a7600",
       "title": "‘Watchful’ Women: Transnational Right-Wing and Socially Conservative Women’s Activism in the Twentieth Century",
       "organizer": "University of Strathclyde",
@@ -18397,6 +20933,86 @@ window.CONF_DATA = {
       "sw": "societies distribute resources risks:2 obligations:3 responsibilities time:2 different:2 cultural contexts concepts generation generational:3 equity solidarity responsibility:3 changed social:3 classes diverging understandings justice role norms values play individuals understand generations:4 invoked categories political economic ends pensions healthcare welfare public debt demographic change:2 come defined intergenerational problems inheritance property care family wealth structured relations climate nuclear waste long term generated claims future liability costs postwar repair assigned memory guilt historical legacies transmitted renegotiated"
     },
     {
+      "id": "db1bb3eb5400",
+      "title": "Wilson College Humanities Conference: The Human in the Humanities",
+      "organizer": "Wilson College",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-02-20",
+      "event_end": "2027-02-20",
+      "submission_deadline": "2027-01-25",
+      "location": "Chambersburg",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20171711/wilson-college-humanities-conference-human-humanities",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "How do we keep the human in the Humanities in this changed landscape?",
+        "What definition of humanity do we seek to preserve?",
+        "cultural work",
+        "creative approaches"
+      ],
+      "keywords": [
+        "humanities",
+        "digital humanities",
+        "posthumanism",
+        "anthropocene",
+        "artificial intelligence",
+        "agency",
+        "critical inquiry",
+        "pedagogy",
+        "cultural studies",
+        "ethics",
+        "identity",
+        "philosophy",
+        "literature",
+        "theory",
+        "aesthetics"
+      ],
+      "event_kind": "Conference",
+      "tw": "wilson:10 college:10 humanities:22 human:13 wendell:3 smith:3 announcement date february:2 location pennsylvania united states subject fields digital criticism theory:2 literature philosophy master program:3 upcoming feb chambersburg:3 online:2 year theme:2 scholars:3 discipline focus means today see attached cfp:3 details contact:3 information:2 philadelphia ave usa email attachments symposium:2 docx:3 текст информационного письма saturday est held brooks science complex sponsored:2 contributions:2 time:2 acute awareness paradigm shifts since donna haraway cyborg manifesto posthumanist critical:2 focused attention boundaries animal:2 machine:2 almost long scientists referring epoch defined effect activity planet anthropocene recently rise:2 ai galvanized need definition:2 mean term given following questions:2 stake challenges presented:2 changes augurs affect agency inquiry:2 pedagogy artistic practice limits previously contrasted cultural:2 work:2 keep changed landscape humanity seek preserve seeks bring together group students:3 around region world share scholarly defining disciplines working kind product faculty:2 graduate independent undergraduate must letter support current member institution:2 presentation:2 send:2 words less mail:3 professor spanish either rtf doc file simply:2 place text:2 sure full:3 name affiliated none note:2 title individual presentations:3 last:3 minutes:3 individuals submitted special creative approaches happily considered director participant due monday january approximately pages typed double spaced times new roman point font panelists placed groups hour providing ten submitting presenters act chair order prefer present",
+      "sw": "stake humanities challenges presented:2 rise changes augurs affect human:2 agency critical inquiry pedagogy artistic practice limits previously contrasted animal machine cultural work"
+    },
+    {
       "id": "e3bcd12cd799",
       "title": "Movement / Mouvement / Bewegung / Movimento—University of Pennsylvania FIGGS Graduate Conference 2027 (25.01.27)",
       "organizer": "Francophone, Italian and Germanic Studies Graduate Society (FIGGS) University of Pennsylvania",
@@ -18729,6 +21345,109 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "cfp europe:6 world:5 april:2 university:3 edinburgh:3 apply january:2 faces:2 unprecedented:2 culties stage challenges:2 eu institutions:2 european:5 values:3 seemingly compounding recent years russia invasion ukraine:3 brought:2 conflict back continent engendered cult orts shift strategic:2 cultures maintain coalition support trump election president challenged fundamentals transatlantic relations:3 raising spectre american disengagement irridentism vis:2 greenland deal heads neighbours meanwhile culty articulating interests democracy increasing strain internal:2 populist actors rise developments:2 changes:2 growing emphasis autonomy economic:2 security:2 alongside geopolitical protectionist mindset rapidly evolving relationships:2 partners scholars reflect example ability external:2 suitability appropriateness guiding principles worldview phd:3 early career researchers ecrs broadly conceived questions foreign:2 policy:4 defence trade identity norms institutional:2 structure capabilities inter key grand strategy facets keen feature diverse range:2 approaches:2 fields political science ir law social public sociology interdisciplinary perspectives broad theoretical methodological take place person hosted multi disciplinary europa:2 institute:2 words:2 submitted along:2 short biographical statement sentences applicants either current student ecr months award uk reasonable travel accommodation costs lunch dinner covered selected participate informed end:2 february participants:2 send written summaries max project march circulated read advance"
+    },
+    {
+      "id": "05ea9aa18003",
+      "title": "RSA Annual Conference 2027",
+      "organizer": "Regional Studies Association",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)",
+        "Social and economic geography (incl. urban studies)"
+      ],
+      "event_start": "2027-06-08",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-01-28",
+      "location": "Madrid",
+      "format": "In person",
+      "official_url": "https://www.regionalstudies.org/events/2027ac/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rsa_events",
+          "source_name": "Regional Studies Association (events)",
+          "url": "https://www.regionalstudies.org/events/2027ac/",
+          "published_date": null
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Globalisation, Value Chains & Trade",
+        "Touristification, Overtourism and Sustainable Tourism",
+        "Transport, Mobilities, Logistics, and Infrastructure",
+        "Housing, Financialization and Affordability",
+        "Regional Innovation and Technological Change",
+        "Social Inequalities, Race, Gender and Spatial Segregation",
+        "Digitalization, AI and Big Data",
+        "Informality, Peripheries and Spatial justice",
+        "Entrepreneurship and Innovation Systems",
+        "Planning Urban, Rural and Regional Future",
+        "Demography, Mobility, Migration and Labour",
+        "University Missions and Civic Action",
+        "Agglomeration, Networks and Clusters",
+        "Politics, Governance, Leadership and Institutional Change",
+        "Regions, Culture and Creativity",
+        "Climate Resilience, Adaptation and Regeneration",
+        "Urban Strategies",
+        "Sustainability Transitions, Circular economy, Just Transition",
+        "Regional Inequalities, Development Traps, EU Cohesion Policy",
+        "Geopolitics and North-South Relations",
+        "Regional and Urban Development in the Global South",
+        "Populism, Nationalism, Regionalism and Democracy",
+        "Healthy Cities and Wellbeing",
+        "Open Session",
+        "Closed Session"
+      ],
+      "keywords": [
+        "regional studies",
+        "regional science",
+        "economic development",
+        "urban planning",
+        "sustainable tourism",
+        "digital transformation",
+        "social inequality",
+        "geopolitics",
+        "mobility",
+        "innovation",
+        "governance",
+        "climate resilience",
+        "circular economy",
+        "just transition",
+        "political science"
+      ],
+      "event_kind": "Conference",
+      "tw": "rsa:2 europe spain:2 click:2 special:6 date time start june:4 end key dates january:5 general pool bursary application early:2 career:2 plenary:7 speaker opens mid february regional:14 association rsa27 held partnership department geography:2 complutense university:5 madrid:4 four day brings together:2 academics policymakers:3 exchange:2 news views research:3 fields science economic:4 development:6 policy:3 planning:2 representation around:2 different global:4 territories:2 gather established experts researchers vibrant city feature hundreds presentations high profile speakers:5 number specially convened professional networking:2 walking tours:2 field trips social:2 programme:2 dinner reception side exhibitor stalls post metropolitan:3 region serve arena bridge knowledge disciplines fostering scholars:2 stakeholders dialogue:2 new:2 technologies innovative current challenges:2 prominent position hub historical legacy strategic:2 gateway crossroad cultures align:2 naturally goals rsa2027 participants individual generates discussion debate urban:4 rural:2 futures:4 themes:2 globalisation value chains trade touristification overtourism sustainable tourism transport mobilities logistics infrastructure housing financialization affordability innovation:5 technological:2 change:3 inequalities:2 race gender spatial:2 segregation digitalization ai:5 big data informality peripheries justice entrepreneurship systems future:2 demography mobility migration labour missions civic action agglomeration networks:5 clusters politics governance:2 leadership institutional regions:5 culture creativity climate resilience:2 adaptation regeneration strategies sustainability transitions circular economy transition traps eu cohesion geopolitics:3 north south:2 relations populism nationalism regionalism democracy healthy cities:2 wellbeing practitioners inclusion upcoming offer:2 types open:2 organiser:2 proposes:2 topic:2 provides short description anyone interested closed:2 complete delegates note need register able present particularly interdisciplinary internationally collaborative great opportunity bring voices shared foster meaningful portal currently:2 submitted:2 opening:2 paradigm shift transforming:3 work wednesday:2 9th:2 identify opportunities:2 harness local inclusive growth critically risks threats poses andres rodriguez pose lse uk:2 elvira uyarra manchester pierre alexandre balland centre european harvard finance:3 space lecture:2 financial:4 fragmenting world:3 technology:2 digital:3 connect facilitating investment yet increasingly:2 geopolitical:2 tensions struggles sovereignty developments connections:2 mean prosperity inequality drawing intersection infrastructures vulnerabilities positioned power exercised emerging divisions reshape perspectives role connectivity fragmented carola westermeier philipps"
     },
     {
       "id": "2e594fcedf5e",
@@ -19755,17 +22474,137 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "The semantics and pragmatics of normative generics",
+        "The distinction between normative and descriptive generics",
+        "The sources and nature of the normative dimension of generics",
+        "The role of context in the interpretation of normative generics",
+        "Normative generics and social norms, conventions, and stereotypes",
+        "The relationship between normative generics and social practices",
+        "The role of normative generics in shaping social expectations and behavior",
+        "Normative generics and social essentialism",
+        "Normative generics across languages and cultures"
+      ],
+      "keywords": [
+        "generics",
+        "normativity",
+        "semantics",
+        "pragmatics",
+        "social norms",
+        "linguistic meaning",
+        "social practices",
+        "stereotypes",
+        "cross-cultural",
+        "essentialism",
+        "language",
+        "cognition",
+        "social psychology",
+        "philosophy of language",
+        "cognitive science"
+      ],
       "event_kind": "Workshop",
-      "tw": "linguist:2 list:2 mon nov:3 confs cernai:5 normative:20 generics:18 italy:2 editor issue valeriia:2 vyshnevetska date:2 federico:3 cella:3 subject mail message friend apr:2 location pavia:4 contact:2 email:6 protected:3 linguistic:4 field cognitive science:2 philosophy language:6 pragmatics:3 semantics:3 jan center reasoning:2 normativity:3 ai university:9 pleased scholars:2 held april boys don cry merely description makes statements:3 like different ordinary generic:3 generalizations:2 swedes tall convey reinforce social:6 norms:2 takes place context:3 project functions raise fundamental questions:3 relationship:3 meaning:4 expression distinguishes types content:2 come interpretation:3 provide forum discussing competing theoretical approaches phenomena addressing sources:2 nature:2 role:3 broadly advance understanding clarify implications:2 analysis interface:2 genericity topics:2 limited distinction descriptive dimension conventions stereotypes practices expectations behavior essentialism languages:2 cultures theories cognition confirmed speakers samia hesni dartmouth college daniel skibra hadil karawani konstanz martina rosola logos barcelona pedro moniz lopes lisbon virginia presi miguel garcia godinez vittorio catalano vienna guidelines length maximum words excluding bibliography format pdf anonymized january english notification acceptance february accompanying full name institutional affiliation current:2 position phd obtained particularly encourage early career actively working whose approach argument underrepresented state art contacts information page updated supported following publishers australian linguistics:2 society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley"
+      "tw": "linguist:2 list:2 mon nov:3 confs cernai:5 normative:20 generics:18 italy:2 editor issue valeriia:2 vyshnevetska date:2 federico:3 cella:3 subject mail message friend apr:2 location pavia:4 contact:2 email:6 protected:3 linguistic:4 field cognitive science:2 philosophy language:6 pragmatics:3 semantics:3 jan center reasoning:2 normativity:3 ai university:9 pleased scholars:2 held april boys don cry merely description makes statements:3 like different ordinary generic:3 generalizations:2 swedes tall convey reinforce social:6 norms:2 takes place context:3 project functions raise fundamental questions:3 relationship:3 meaning:4 expression distinguishes types content:2 come interpretation:3 provide forum discussing competing theoretical approaches phenomena addressing sources:2 nature:2 role:3 broadly advance understanding clarify implications:2 analysis interface:2 genericity topics:2 limited distinction descriptive dimension conventions stereotypes practices expectations behavior essentialism languages:2 cultures theories cognition confirmed speakers samia hesni dartmouth college daniel skibra hadil karawani konstanz martina rosola logos barcelona pedro moniz lopes lisbon virginia presi miguel garcia godinez vittorio catalano vienna guidelines length maximum words excluding bibliography format pdf anonymized january english notification acceptance february accompanying full name institutional affiliation current:2 position phd obtained particularly encourage early career actively working whose approach argument underrepresented state art contacts information page updated supported following publishers australian linguistics:2 society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley",
+      "sw": "implications normative generics theories linguistic meaning language cognition interface"
+    },
+    {
+      "id": "609dbd4b6989",
+      "title": "Bilkent History Graduate Symposium",
+      "organizer": "Bilkent University Department of History and Bilkent Historical Society",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-04-08",
+      "event_end": "2027-04-09",
+      "submission_deadline": "2027-01-31",
+      "location": "Ankara",
+      "format": "In person",
+      "official_url": "https://lucazavagno.wordpress.com/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20171744/call-papers-bilkent-history-graduate-symposium",
+          "published_date": null
+        }
+      ],
+      "country": "Turkey",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Theories and methodologies of historical inquiry on revolutions",
+        "Political revolutions",
+        "Social upheavals, rebellions, popular protests",
+        "Birth of new technologies and industries",
+        "Radical transformations of daily and courtly culture",
+        "Refiguration of economic structures",
+        "New scientific approaches",
+        "Changing perspectives of gender and sexuality",
+        "Disappearance of existing traditions",
+        "Rise of distinct tools of coercion",
+        "Transformative interpretations of religion",
+        "Formulation of communal identities"
+      ],
+      "keywords": [
+        "revolutions",
+        "political structures",
+        "social upheaval",
+        "technological advancements",
+        "economic relations",
+        "gender relations",
+        "american history",
+        "ancient history",
+        "medieval history",
+        "ottoman history",
+        "political theory",
+        "social movements",
+        "cultural history",
+        "historical methodology",
+        "identity formation"
+      ],
+      "event_kind": "Symposium",
+      "tw": "bilkent:7 history:14 graduate:4 symposium:7 luca zavagno announcement date december january:3 location ankara:2 turkiye subject fields american ancient medieval byzantine modern european ottoman turkish university:2 department:2 historical:7 society:3 students academic held april:2 8th 9th theme:3 year:2 revolutions:6 term revolution:4 refers radical:2 rupture:2 already existing:3 structure overarching transformation:3 profound ramifications shakes foundations paradigm preceded kinds phenomena diplomacy statecraft military affairs economic:4 relations:7 class:4 structures:5 gender:4 science literature culture:2 inquiry:2 constitutes significant approach continuities ruptures human agency participants:2 forms:3 changes:3 political:5 perception:2 societies:2 new:7 imaginings:2 knowledge:2 making:4 technological:2 advancements:2 altered:2 perspectives:3 anthropology:2 archaeology:2 art:2 architectural:2 literary:2 philosophy:2 theory:2 sociology:2 possible topics limited:3 theories methodologies continuity critique regime shifts dynasties states social:2 upheavals rebellions popular protests birth technologies industries inventions innovations impact transformations daily courtly refiguration emergence scientific approaches disciplines discoveries changing sexuality disappearance traditions invention ones rise distinct tools coercion novel war transformative interpretations religion faith formulation communal identities nations ideologies like participate send word:2 updated:2 reviewed committee accepted announced:2 february:2 presentations:2 minutes:2 contact:2 information faculty economics administrative sciences turkey tel email attachments gradsymp0:2 pdf:2 текст:2 информационного письма 31st acceptances 15th саита конференции recent prestigious dumbarton oaks finally"
     },
     {
       "id": "1854d7dad9e2",
@@ -19788,7 +22627,7 @@ window.CONF_DATA = {
         "format"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "status": "open",
       "sources": [
         {
@@ -19796,6 +22635,12 @@ window.CONF_DATA = {
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138126/journee-d-etudes-les-tentations-artistiques-dans-les-ecrits-du.html",
           "published_date": "2026-11-25"
+        },
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1448731",
+          "published_date": "2026-12-04"
         }
       ],
       "country": "France",
@@ -19849,6 +22694,84 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "journee:3 etudes:3 tentations:7 artistiques:8 dans:14 ecrits:3 xixe:6 siecle:7 poesie:5 prose:4 crp19:2 universite:3 paris:4 sorbonne:4 nouvelle:4 avril:2 nation:2 developpement:4 diversification:2 institutions:2 ouverture:2 museum:2 central:2 arts:5 louvre:2 musee:2 luxembourg:2 creation:4 salon:3 lire suite sur:4 fabula crp date tombee janvier voir:3 facebook:2 bluesky linkedin publie novembre par:4 perrine coudurier source ichrak ben hammouda refuses independants multiplication expositions universelles mais:3 aussi essor:2 presse illustree renouvellement techniques:2 production diffusion:3 image gravure lithographie photographie modifient conditions representation ainsi:3 que:10 rapport public aux:3 tout:2 genre plus:3 jamais confrontes art:4 pictural:2 images discours qui:10 leur:2 sont:8 lies ecrivains:4 amenes repenser litterature:5 fonction cette:3 autre forme:2 creative parallelement croissante musical:3 concerts:3 publics notamment depuis societe conservatoire grand opera:2 historique francaise succes seconde moitie pasdeloup colonne lamoureux mecenat prive offre poete ecrivain nouveaux horizons esthetiques objectif romantique fusion musique:4 conduit:3 elaborer nouvelles facons envisager ecriture:5 impregnant davantage:2 rythmes voix musicalite voire:2 pauses autres:3 effets silence auxquels elle:3 rendus sensibles est:6 wagner marque veritablement baudelaire:3 tannhauser jusqu:2 revue wagnerienne fondee edouard dujardin houston steward chamberlain wagnerien proposant semantisation inspire poetes romanciers:2 surtout desirer pour:3 langage saurait atteindre symbolistes penetres mallarme:2 reve capable reprendre son:2 bien peinture dessin:2 graphisme incarnent donc ensemble modeles procedes mettent defi parfois:2 entrent concurrence avec:3 outils lui:2 propres:2 comme:5 rappelle timothee picard ses differents travaux propose interroger:2 phenomene partir metaphore notion apparait ici fondamentale tant:2 question rendre compte differentes:2 manieres dont:2 ont:3 etre attires photographique concevant desir epreuve font effet encourir risque franchissement frontieres immiscer spheres etrangeres menace pas:4 remettre cause fonde specificite peut:2 depit limites:2 semiotiques siennes enserrer formes pratiques:2 filets mots exploration possibilites offertes moyens meme:6 essence force constater ces averees particulierement heureuses chez:3 certains:3 victor:2 hugo:2 tete peintures dessins recemment fait:3 objet exposition auteurs tels gautier musset nous:2 laisse temoignages representatifs leurs:2 graphiques nombreux ceux negligent non correspondance cahiers manuscrits croquis portraits griffonnages incitent penser geste:2 graphique:2 etroitement lie expression personnelle:2 accompagne concurrencer outre pratique parallele investir adonne essais poeme djinns daichi hirota maniere ostensible hesitent:2 jouer ponctuation espace roman excentrique ailleurs temps compositeurs hector berlioz ernest reyer alfred bruneau imposent scene litteraire journalistique musicale solliciter musiciens elaboration textes balzac jacques strunz composition massimilla doni cousin pons allant inserer fragments partition corps texte instar modeste mignon encore inventer partitions fictionnelles tel cela produit gambara esprit george sand avait consacre figure musicienne consuelo rattachant parcours formation:2 celui artistique reinvesti classique don giovanni"
+    },
+    {
+      "id": "0684833b2f5b",
+      "title": "Les iconomythes : imaginaires de l’altérité et rapports de domination dans la bande dessinée",
+      "organizer": "Université de Montpellier Paul-Valéry RIRRA21",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-04-22",
+      "event_end": "2027-04-22",
+      "submission_deadline": "2027-01-31",
+      "location": "Montpellier",
+      "format": "In person",
+      "official_url": "https://rirra21.www.umpv.fr/fr/news/aac-je-les-iconomythes-imaginaires-de-lalterite-et-rapports-de-domination-dans-la-bande",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138313/journee-d-etudes-pluridisciplinaire-les-iconomythes-imaginaires-de-l-alterite.html",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Les iconomythes semblent ainsi s’inscrire durablement dans les fictions",
+        "Les iconomythes inventent le réel des rapports culturels",
+        "Il s’agira d’explorer les modalités de représentation des altérités culturelles"
+      ],
+      "keywords": [
+        "iconomythes",
+        "altérité",
+        "domination",
+        "bande dessinée",
+        "colonialism",
+        "racism",
+        "visual culture",
+        "stereotypes",
+        "representation",
+        "narrative",
+        "mythology",
+        "cultural identity",
+        "power dynamics",
+        "postcolonialism",
+        "decolonization"
+      ],
+      "event_kind": "Workshop",
+      "tw": "appel:2 communication:2 journee:3 etudes:5 pluridisciplinaire:2 iconomythes:10 imaginaires:7 alterite:5 rapports:7 domination:4 dans:10 bande:10 dessinee:10 avril:2 universite:5 montpellier:6 paul:5 valery:5 rirra21:4 representer:2 inventer:2 realite:2 romantisme:2 21e:2 siecle:2 comite:2 organisation:2 flavio:3 paredes:4 cruz:4 eric:3 villagordo:4 programmes:2 recherche:2 formes:3 lire suite sur:3 fabula date tombee janvier voir facebook:2 bluesky linkedin publie decembre par leo mesguich source uvres multimodales francophonies mondialisation productions:2 culturelles:4 litteraires:2 artistiques concept:2 iconomythe:4 designe:2 configurations:2 iconographiques:3 recurrentes pluriseculaires scenes elements:2 visuels:2 qui:3 composent mettant jeu conflictualite inherente tout:3 recit:2 reactivant mythologies sens barthien terme relatives aux alterites travers signes:2 immediatement reconnaissables facilitent:2 identification cultures:2 entre:2 elles:2 risquant essentialiser ils:4 fonctionnent ainsi:3 comme:4 operateurs lisibilite narrative mais aussi:2 vecteurs presupposes:2 culturels:3 pouvoir:3 multiplies participent production:3 circulation:2 sedimentation inscrites genealogies anciennes ces:3 representations:4 mobilisent croyances systemes valeurs construisent:2 culturelle:3 reconduisent cette:2 propose aborder questions suivantes partir:2 comment:2 peuples proliferent coloniale lemaire blanchard:2 bancel mabanckou thomas discours racistes transforment images:4 recits:3 graphiques quelle mesure repetition:2 voire iconotextuelles contribue elle:2 naturaliser:2 historiquement:2 construites quelles:3 conditions:2 celles peuvent etre:2 detournees contestees reappropriees sont:2 reservoirs sources fiction visuelle imaginaire:4 force repris reactualises differents contextes reception:2 cristallisent repertoire:2 dont:2 signification parait aller soi plus:2 insere milieu toutes autres propagande politique coloniaux fictions aventures cinematographique litteraire theatral musicales reportage mediation dessin joue ici role essentiel appuyant stereotype:3 que:6 eisner:2 considere composante essentielle langage art sequentiel reconnaissance situations personnages:2 economie representation:2 vehicule visions differentialistes inegalitaires discriminantes echo diffusion racisme populaire systemique boetsch convient toutefois distinguer duquel individu collectif represente monde correspond simplifiee repetitive constitue quant lui configuration reproductible vaste sedimentee rencontre europeens autochtones groupe menacant aventurier occidental terrain hostile poteau torture sacrifice humain etc articulant fonctions narratives permet transformer notion generale autre objet:3 analyse concret scene avec postures tenue corps ensemble mis interaction fictionnelle proches impense pourrait appeler non lieux mentaux contribuent constructions sociales:2 leur rend familieres fondements historiques ideologiques tendent effacer tant puissant generateur multiplicateur participe mecanismes etude situe croisement visuelles socio anthropologie son corpus est immense debut nos jours soient:2 epoques:2 aires racontees genres narratifs considerer fois esthetique narratif pratique dispositif agit donc interroger lesquelles produits diffuses reactives sans cesse tra",
+      "sw": "comment:2 imaginaires cultures peuples:2 proliferent ils:3 dans:3 bande dessinee rapports domination culturelle coloniale discours racistes construisent transforment images recits graphiques:2 quelle mesure repetition configurations iconographiques contribue elle naturaliser representations:2 historiquement construites quelles conditions celles peuvent elles etre detournees contestees reappropriees alterite relevent pas uniquement conventions narratives premiere etude permis identifier analyser iconomythes associes aux originaires amerique latine"
     },
     {
       "id": "c109ab290712",
@@ -20426,6 +23349,88 @@ window.CONF_DATA = {
       "tw": "description:2 since:2 development:2 classical:2 binding:5 theory:2 chomsky:2 substantial:2 body:2 research:5 referential:16 dependencies:9 challenge:2 accounts:2 exclusively:2 structural:9 configurations:4 locality:2 conditions:2 phenomena:2 long:2 distance:2 anaphora:2 exempt:2 reflexives:6 pronominal:2 involve:2 canonical:2 motivated:3 alternative:3 approaches:2 representation:3 interpretation:14 expressi linguist list thu dec:2 confs perspectives:3 reflexivity:7 reference:4 grammar:4 discourse:16 austria:2 editor issue valeriia:2 vyshnevetska date:2 joeri vinke prefer2027 subject mail message friend short title prefer jun:2 location graz meeting url linguistic:3 field theories morphology:2 pragmatics:2 semantics:2 syntax:2 jan expressions:9 particular:5 logophoricity:2 highlighted role:3 perspective:11 reflexive:6 demonstrating distribution:5 sensitive factors:2 prominence:3 accessibility:3 taking:2 sells zribi hertz kaiser:2 rooryck vanden wyngaerd charnavel lyu related:6 line morphological:2 interpretive:3 connections:2 pronouns:4 intensifiers:2 crosslinguistic patterns syncretism multifunctionality analyses seek identify common grammatical:9 representations:2 mechanisms:3 underlying categories kiss mus konig:2 siemund gast relationship:2 intensification raised questions:3 information:8 structure:9 especially focus:3 associated contextual:2 alternatives:2 together:2 developments understanding:2 requires consideration background interaction:2 establishment attention:2 central question semantic constraints:3 interact:4 determining processing:2 make referents:2 antecedents holders:2 available constrain licensing:2 conversely themselves organization identifying establishing relations constraining contextually availableinterpretations interactions raise broader theoretical represented wiltschko extent determined dedicated features aspects depend pragmatic inference different sources real time language furthermore reveal bringing psycholinguistics seeks advance topics interest contributions investigating emphasis relevant limited particularly involving identification shifting attitude contexts affect contrast properties influence resolution intensificatio"
     },
     {
+      "id": "bc24fac99ec2",
+      "title": "Creative Resistance: Disability and Aesthetics",
+      "organizer": "University of Oxford",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-01-31",
+      "location": "Oxford",
+      "format": "In person",
+      "official_url": "medhum torch.ox.ac.uk",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "arthist",
+          "source_name": "ArtHist.net",
+          "url": "https://arthist.net/archive/58094",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": false,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The role of art, media, and design in disability activism and visibility",
+        "Creative practices as tools for self-expression and self-representation",
+        "Creative practices as a means of community-building",
+        "Alternative aesthetic languages and sensory experiences",
+        "Accessibility and inclusive creative practices",
+        "Architecture and design as tools for challenging ableist environments"
+      ],
+      "keywords": [
+        "disability",
+        "neurodiversity",
+        "aesthetics",
+        "artistic practices",
+        "creative resistance",
+        "self-representation",
+        "ableism",
+        "inclusive design",
+        "cultural discourses",
+        "sensory experiences",
+        "community building",
+        "artivism",
+        "visual media",
+        "performance art",
+        "design"
+      ],
+      "event_kind": "Conference",
+      "tw": "review:2 reviews:3 publications:2 exhibitions:2 reports:2 archive:2 web:2 site:2 net:2 discussion:2 logs:2 editorial:2 board:3 subscription:2 technical:2 instructions:2 copyright:2 cfp:2 dec:3 creative:10 resistance:2 disability:9 aesthetics:3 oxford:6 jun:3 university jan charlotte:3 dewarumez:2 practices:6 developed associated disabled:8 neurodivergent:4 communities contributions:3 critically tensions intersections history:2 cultural:2 medical discourses position non:2 body:2 norm bodies experiences:5 evaluated frameworks people:3 reduced simplistic stereotypes pitiable figure:2 whose must repaired rehabilitated made invisible inspirational overcomes condition achieve extraordinary things representations:2 tend obscure diversity complexity lives reduces identities set symptoms limitations narratives exceptional resilience artistic:2 self:3 representation:2 agency community:2 building:2 seeks role:2 art:3 literature:2 media:3 design:4 rights movements broadly making normative:2 life:2 visible challenging:2 dominant aesthetic:2 languages:2 forms:2 emerge challenge assumptions beauty movement time space means:2 live human speaker approximately minutes presentation:2 academic practitioners:2 advocates practice fine arts theatre music:2 visual performance organised toulouse huishu wang guidelines addressing limited following topics neurodiversity activism visibility:2 tools:2 expression alternative sensory accessibility inclusive architecture ableist environments recognition artists institutions sunday january medhum:2 title words:2 short biographical note:2 warmly researchers beyond unable cover travel expenses inquiry contact:2 reference accessed latest heritage meets hightech denkmalpflege moderne glastechnologie gesprach report emelie aurora mayer michelle anita kollmann kunstgeschichtliches institut albert ludwigs universitat freiburg presutti kelly land landscape reviewed:4 isabell schmock wieczorek haskell francis penny nicholas taste antique revised edition schreiter andreas zajic hrsg homme arme ursula marinelli christopher wood embedded portrait giotto giottino angelico jeanette kohl imprint donations advisory partners",
+      "sw": "visibility recognition disabled artists artistic cultural institutions"
+    },
+    {
       "id": "b032849f9b09",
       "title": "Workshop Liberalismus im Konflikt. Konstellationen der Liberalismuskritik",
       "organizer": "Anna Luise Munsky; Joshua Folkerts; Julian Nicolai Hofmann",
@@ -20690,15 +23695,63 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "New or adjusted corpus methods",
+        "New specialised corpora",
+        "Corpus-assisted discourse studies",
+        "Learner corpora",
+        "Parallel corpora",
+        "Quantitative text analysis",
+        "Stylometry",
+        "Register studies",
+        "Computational sociolinguistics",
+        "Incorporation of AI/LLMs into corpus research",
+        "NLP methods for corpus research",
+        "Sentence processing and reading comprehension",
+        "First and second language acquisition",
+        "Native and non-native language perception",
+        "Bilingualism and multilingualism",
+        "Lexical access and representation",
+        "Memory and attention in language",
+        "Age-related and individual differences in language",
+        "Multimodal communication",
+        "Language disorders and impairments",
+        "Computational models of language comprehension",
+        "Morphology",
+        "Syntax",
+        "Semantics",
+        "Pragmatics"
+      ],
+      "keywords": [
+        "corpus linguistics",
+        "statistical analysis",
+        "llms",
+        "discourse analysis",
+        "text analysis",
+        "sentiment analysis",
+        "topic modelling",
+        "stylometry",
+        "register",
+        "sociolinguistics",
+        "parallel corpora",
+        "learner corpora",
+        "psycholinguistics",
+        "grammar",
+        "semantics"
+      ],
       "event_kind": "Conference",
       "tw": "linguist:2 list:2 wed dec:2 confs linguistics:16 prague:12 corpus:18 section:9 czech:2 republic:2 editor issue valeriia:2 vyshnevetska date:2 nov daniela:2 koranova:2 subject mail message friend short title lp2027 jun:2 location meeting url linguistic field discourse:2 analysis:3 text:5 jan methodological:2 applied:2 research:7 focused:2 primarily:3 statistical:4 approaches:3 language:6 decades:2 important:3 centre:2 determined:2 build:2 tradition:2 beyond:2 open:2 computational:3 methods:6 empirical:4 broadest:2 sense:2 specifically:2 novel:3 innovative:2 llms:2 new:7 specialised:2 corpora:4 applying underexplored:2 domains:2 topics interest limited adjusted measurements frameworks tools:2 purpose design previously assisted applications news social media internet forums llm outputs sources learner parallel:2 translation quantitative application topic modelling sentiment readability etc stylometry register sociolinguistics incorporation ai nlp:2 advised aimed linguists purely technical suitable choice guidelines:2 ask:2 january:3 cet:3 must:6 anonymous:2 reveal:2 identities:2 authors:2 way:2 length:2 exceed:2 words:2 word:4 count:4 provided:2 body:2 references:2 formulas:2 tables:2 figures:2 glosses:2 examples:2 languages:3 english:2 respective:2 paraphrases:2 included:2 point:2 times:2 roman:2 unicode:2 font:2 single:3 line:2 spacing:2 set:2 margins:2 sides:2 final:2 document:2 fit:2 pages:2 link:2 available website dates notification acceptance march april page updated supported following:2 publishers australian society bloomsbury publishing cambridge university:4 press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции edition take:2 place june faculty arts charles decided expand days:2 unlike previous editions general instead programme run thematic sections throughout psycholinguistics:2 grammar:2 oral presentations poster plenary lecture data:2 driven completed ongoing projects even collection yet started still progress individual download template author permitted authored submitted pdf format openreview:3 note profiles:2 created:2 institutional:2 email:2 activated automatically moderation process weeks"
     },
@@ -20741,15 +23794,63 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "sentence processing and reading comprehension",
+        "first and second language acquisition",
+        "native and non-native language perception and production",
+        "bilingualism and multilingualism",
+        "lexical access and representation",
+        "memory and attention in language",
+        "age-related and individual differences in language processing",
+        "multimodal communication",
+        "language disorders and impairments",
+        "computational models of language comprehension and production",
+        "New or adjusted corpus methods",
+        "New specialised corpora",
+        "Corpus-assisted discourse studies",
+        "Learner corpora",
+        "Parallel corpora",
+        "Quantitative text analysis",
+        "Stylometry",
+        "register studies",
+        "computational sociolinguistics",
+        "Incorporation of AI/LLMs into corpus research",
+        "morphology",
+        "syntax",
+        "semantics",
+        "pragmatics",
+        "phonology"
+      ],
+      "keywords": [
+        "psycholinguistics",
+        "language acquisition",
+        "bilingualism",
+        "lexical semantics",
+        "cognitive processes",
+        "eye-tracking",
+        "eeg/erp",
+        "corpus linguistics",
+        "statistical approaches",
+        "llms",
+        "text analysis",
+        "sentiment analysis",
+        "stylometry",
+        "computational sociolinguistics",
+        "grammar"
+      ],
       "event_kind": "Conference",
       "tw": "linguist:2 list:2 wed dec:2 confs linguistics:11 prague:9 psycholinguistics:6 section:9 czech:2 republic:2 editor issue valeriia:2 vyshnevetska date:2 nov daniela:2 koranova:2 subject mail message friend short title lp2027 jun:2 location meeting url linguistic field jan line:3 strong emphasis empirical:5 research:7 language:13 methodology presenting original data:4 driven:2 wide range psycholinguistic aspects report employing variety methods:4 behavioural:2 experiments eye tracking eeg erp analyses corpora:3 approaches:3 investigating cognitive processes underlying contributions reporting completed:2 ongoing:2 projects:2 collection:2 still:2 progress:2 topics:2 interest:2 limited:2 sentence processing:2 reading comprehension:2 acquisition native:2 non perception production:2 bilingualism multilingualism lexical access representation memory attention age related individual:2 differences multimodal communication disorders impairments computational:2 models guidelines:2 ask:2 january:3 cet:3 must:6 anonymous:2 reveal:2 identities:2 authors:2 way:2 length:2 exceed:2 words:2 word:4 count:4 provided:2 body:2 references:2 formulas:2 tables:2 figures:2 glosses:2 examples:2 languages:3 english:2 respective:2 paraphrases:2 included:2 point:2 times:2 new:7 roman:2 unicode:2 font:2 single:3 spacing:2 set:2 margins:2 sides:2 final:2 document:2 fit:2 pages:2 link:2 available website important:2 dates notification acceptance march april page updated supported following:2 publishers australian society bloomsbury publishing cambridge university:4 press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley текст саита конференции edition take:2 place june faculty arts charles decided expand days:2 unlike previous editions general instead programme run parallel thematic sections throughout corpus:9 grammar:2 oral presentations poster plenary lecture even yet started download template author permitted authored submitted pdf format openreview:3 note profiles:2 created:2 institutional:2 email:2 activated automatically moderation process weeks methodological applied focused primarily statistical:2 text decades centre determined build tradition beyond open broadest sense specifically novel:2 innovative llms specialised:2 applying underexplored:2 domains:2 adjusted measurements frameworks tools purpose design previously"
     },
@@ -21072,6 +24173,103 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "international:3 society history:3 east:3 asian science:4 technology:2 medicine isheastm 17th:2 asia:2 ichsea take place beijing:2 china august hosted university continue reading"
+    },
+    {
+      "id": "e3830e457042",
+      "title": "ECER 2027 - Call for Proposals & Network Calls",
+      "organizer": "European Educational Research Association (EERA) and the University of Debrecen",
+      "disciplines": [
+        "Economics and business",
+        "Educational sciences"
+      ],
+      "event_start": "2027-08-31",
+      "event_end": "2027-09-03",
+      "submission_deadline": "2027-01-31",
+      "location": "Debrecen",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eera_ecer",
+          "source_name": "EERA (ECER call for proposals)",
+          "url": "https://eera-ecer.de/conferences/ecer-2027-debrecen/ecer-2027-call-for-proposals-network-calls",
+          "published_date": null
+        }
+      ],
+      "country": "Hungary",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Professional Development of Teacher Educators",
+        "Professional Learning and Development",
+        "Teacher Education Research",
+        "Educational Responses to Information Disorder",
+        "Open Learning: Media, Environments and Cultures",
+        "ICT in Education and Training",
+        "Teacher education for the multilingual classroom",
+        "Social Justice and Intercultural Education",
+        "The Human Side of Future Professional Learning",
+        "Mentoring, Relationships and Learning Communities in the Age of AI",
+        "Learning Communities and Shared Futures in Education",
+        "Learning",
+        "Teaching",
+        "Learning environments",
+        "Technology and learning",
+        "Data analytics",
+        "Individual and community-based aspects of learning",
+        "Democratic and sustainable futures for education"
+      ],
+      "keywords": [
+        "learning",
+        "education",
+        "teacher education",
+        "diversity",
+        "multilingualism",
+        "digital literacy",
+        "information disorder",
+        "mentoring",
+        "artificial intelligence",
+        "social justice",
+        "inclusion",
+        "equity",
+        "european contexts",
+        "community",
+        "pedagogy"
+      ],
+      "event_kind": null,
+      "tw": "download ecer:2 theme learning:14 communities:4 shared futures education:15 eera:2 contributions:4 broad range educational:13 research:16 addition:2 general networks like encourage discussion specific thematic topics issued special:8 remain open:7 area order listed select network:7 sure choose topic make professional:15 development:7 teacher:14 educators:6 read:11 decade ago goodwin colleagues posed question need know able issue remains:2 still work become increasingly:2 complex multifaceted backgrounds identities:2 practices:5 careers particularly contemporary developments:2 shortages increasing student diversity:4 emergence ai:5 reshape responses:3 information:4 disorder:4 media:4 environments:2 cultures ict:2 training joint support informed judgement responsible participation amid misinformation disinformation malinformation collectively referred bringing together:2 supported cultural:3 contexts:2 cognitive affective processes social:7 relationships:4 digital:2 encounters approaches theories methods schools universities adult community everyday:2 settings particular:2 interests critical:2 literacies generative learner agency evaluation diverse:2 european:3 international multilingual:3 classroom:2 justice:5 approach:2 linguistic:4 intercultural:3 led language classrooms:3 raises important questions whose languages knowledge recognised valued equip teachers:3 challenge:3 inequalities foster socially preparing pre:2 service:2 linguistically culturally develop implement attitudes multilingualism translanguaging broader structural institutional conditions human:2 side:2 future:2 mentoring:5 age:2 limited ways technological organized ecologies:2 induction:2 europe:4 time part since brings scholars interested supportive colorism:4 continuing:2 practice:3 pressing concern skin:2 color:2 associated belonging ability worth persistence manifestations implications drawing pedagogy intersectionality pragmatic commitment addressing real problems theoretical empirical methodological hierarchies learned reproduced challenged attention given participants perspectives context sensitive inquiry relationship ethics advance understanding inform grounded dialogue openness:3 negotiation:2 agendas:3 advancing:2 domains policies recommendations promoting collaboration transparency reuse dai filippo yet translation pract"
     },
     {
       "id": "d3311c3b2fb4",
@@ -21519,6 +24717,97 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "november:2 schlatt schaffhausen:2 switzerland:2 iron library eisenbibliothek 45th:2 history:2 technology:2 devoted theme invisible:2 technologies:3 take place klostergut paradies near practices infrastructures forms labour essential technological continue reading"
+    },
+    {
+      "id": "fe2bea63583e",
+      "title": "2nd International Health Humanities Conference",
+      "organizer": "The Health Humanities Research Group, part of the University Research Centre for Culture, Communication, and Society (CCCS) at Xi’an Jiaotong-Liverpool University",
+      "disciplines": [
+        "Psychology",
+        "Economics and business",
+        "Media and communications"
+      ],
+      "event_start": "2027-11-26",
+      "event_end": "2027-11-27",
+      "submission_deadline": "2027-01-31",
+      "location": "Suzhou",
+      "format": "In person",
+      "official_url": "https://indico.xjtlu.edu.cn/e/ihhc2027",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4068/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "China",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "sections": [
+        "The conceptualisation of medical remedies in a global and historical context",
+        "Ageing and care in a global context",
+        "Health and medical practices in indigenous and/or aboriginal contexts",
+        "Narratives of health and illness in the Global South",
+        "The intersection of culture, religion, health, and illness",
+        "Art and health",
+        "Space and health",
+        "Health communication",
+        "Migration and health",
+        "Technology and futures of health",
+        "Health and inclusion",
+        "Health, community, and co-design"
+      ],
+      "keywords": [
+        "medical remedies",
+        "ageing",
+        "indigenous health",
+        "global south",
+        "culture and illness",
+        "traditional medicine",
+        "art and health",
+        "health communication",
+        "migration",
+        "health technology",
+        "health inclusion",
+        "community design",
+        "medical humanities",
+        "cultural studies",
+        "sociology of health"
+      ],
+      "event_kind": "Conference",
+      "tw": "health:38 humanities:12 research:6 group:3 part:3 university:13 centre:3 culture:5 communication:7 society:4 cccs:3 jiaotong:7 liverpool:7 suzhou:5 china:6 delighted:3 announce:3 international:10 held:3 november:3 relevant:2 linguistics:6 focus:3 medical:6 discourse:2 narratives:4 illnes linguist:2 list:2 fri dec:2 confs 2nd:3 editor issue valeriia:2 vyshnevetska date:3 nov:6 esther:3 pascual:3 subject mail message friend short title ihhc2027 location:2 contact:3 yuexi:2 liu:2 email:2 protected meeting url linguistic:2 field applied clinical cognitive science:2 neurolinguistics psycholinguistics jan illness:5 speech patients language:5 pathology offers opportunities healthcare interactions patient experiences access care:3 cultural contexts:3 diverse:2 range:2 perspectives:2 interdisciplinary:2 approaches:4 key themes:2 lines inquiry limited:2 conceptualisation:2 remedies:2 global:6 historical:2 context:4 ageing:2 practices:4 indigenous:2 aboriginal:2 south:2 intersection:2 religion:2 role:2 traditional:2 medicine:2 contemporary:2 art:2 space:2 migration:2 technology:2 futures:2 inclusion:2 community:2 design:2 page updated supported following publishers australian bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil publications toronto wiley текст саита конференции building:2 academic:2 exchange:2 collaboration:2 center:2 sip:2 campus:2 asia:3 shanghai:3 timezone overview keynotes topics information:2 participants:2 english chinese presented clearly outline methodology made individual:2 themed roundtable discussions guidelines send words january inform acceptance march organising committee chair penelope scott emanuela corti francesco perono cacciafoco justin fendos mariia zolotova yvonne tse crepaldi operation team lei yuan yiyi time starts ends times ren ai road wuzhong district jiangsu province map open reviewing new",
+      "sw": "role traditional approaches health:2 medicine contemporary practices"
     },
     {
       "id": "6797a3f8e6bd",
@@ -22176,6 +25465,88 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "ленты анонсов type embo:11 date:2 label june:2 city amsterdam:2 country netherlands:2 status open browser support:2 disabling javascript menu speakers:3 programme:3 contact location cycling fate:2 cell:12 cycle:9 control:6 development:3 childcare:3 grants:12 travel:7 accessibility:3 sustainable:2 meeting:6 february:4 chosen:2 participants:10 notified:2 march:4 payment:3 apply:4 embocellcycle download:2 calendar invitation poster:7 tight division fundamental multicellular ensuring formation tissues organs correct size:2 function brings together researchers:3 working regulation:3 developmental:5 biology:2 quantitative imaging:2 single:3 approaches drives complexity four days covers five themes:2 tissue:3 growth patterning diversity:2 adaptations evolution early:3 embryonic coupling cellular differentiation clocks oscillators tempo recent:2 advances long term specific protein degradation genome editing sequencing revealing dynamic integrated signalling decisions morphogenesis foster dialogue career:2 established define shared frameworks spark new collaborations bridge communities image credits marek van oostrom courses:5 selected:4 excellent scientific:3 quality:3 timelines provision good networking activities speaker gender:2 least must:3 underrepresented organisers encouraged:2 implement measures make environmentally students postdocs eur:3 academic industry online application access:3 catering coffee breaks lunches dinners every day dinner rooftop party snacks drinks social excursion accommodation:2 included fee:5 book pay hotel room see section cancellation policy cancellations:2 sent writing administrator registrations:2 cancelled refunded:2 full minus administrative cannot unable attend place selection:2 criteria applicants:3 register considered:5 preference given registrants organizers:2 matilde galli silvia santos stefano talia taking:2 account content submitted:2 relevance scope ensure broad participation number institute capped exceed capacity diverse international group strongly guidelines describing unpublished work relevant title authors affiliations body plain text words indicate:3 prefer present short talk presentation:2 subset oral specifications posters portrait orientation wide high boards mounting materials provided site waivers:3 available:2 awardees handled directly allocated basis need:2 separately form:2 wish additional:3 embc associate member states chile india singapore taiwan child:3 care:2 offers:2 offset costs:5 incurred participating funded eligible fees caregiver:2 facility etc like grant:3 describe intend specify sum needs:2 cover euros adapt environment accompanied someone assist necessary system related"
+    },
+    {
+      "id": "933d4bea7e75",
+      "title": "2027 North American Summer Meeting",
+      "organizer": "Johns Hopkins University",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-13",
+      "submission_deadline": "2027-02-01",
+      "location": "Baltimore",
+      "format": "In person",
+      "official_url": "https://www.jhu.edu/conferences/2027-north-american-summer-meeting/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "econometric_meetings",
+          "source_name": "Econometric Society (meetings and schools)",
+          "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/06/10/2027-North-American-Summer-Meeting-Baltimore-MD",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Applied Microeconomics",
+        "Econometrics",
+        "Financial Economics",
+        "International Economics",
+        "Macroeconomics",
+        "Microeconomic Theory",
+        "Political Economy"
+      ],
+      "keywords": [
+        "microeconomics",
+        "econometrics",
+        "finance",
+        "macroeconomics",
+        "political economy",
+        "international trade",
+        "economic theory",
+        "applied economics",
+        "development economics",
+        "labor economics",
+        "behavioral economics",
+        "game theory",
+        "economic modeling",
+        "market structure",
+        "public policy"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов june:4 johns:12 hopkins:12 pleased announce north:5 american:5 summer:5 meeting:5 take:2 place:2 university:45 baltimore:5 maryland:2 program:5 chair:5 jesus:3 fernandez:3 villaverde:3 penn united states nasm2027 nasm hosted local:2 organizing:2 committee:4 seth:2 richards:2 shubik:2 scientific:2 pennsylvania:9 website:2 important dates open:2 december:2 close february:2 decision notifications march:3 opens presenters register release preliminary april plenary speakers lectures jean marc robin sciences president cecile gaubert california berkeley cowles lecture:3 ricardo reis london school:2 economics:3 political:2 science walras bowley leeat yariv princeton hotelling series host econometric:5 society:5 general support applied microeconomics michael dinerstein duke hanming fang eugenio miravete texas austin joseph:2 mullins minnesota:3 nicholas papageorge ronni pavan rochester:3 amil petrin econometrics victor aguirregabiria toronto stephane bonhomme chicago:2 yingyao juan rubio ramirez emory bernard salanie columbia:2 financial hengjie ai wisconsin:2 madison:2 juliane begenau stanford gsb joao gomes guillermo ordonez yufeng ohio state:2 fisher international olivier jeanne kim ruhl martin uribe macroeconomics francesco bianchi mark:2 bils christopher carroll mikhail golosov kyle herkenhoff kaboski notre dame dirk krueger pablo ottonello brown microeconomic theory nageeb ali:2 aislinn bohren asen kochov romans pancs itam harry pei northwestern doron ravid michigan shourideh carnegie mellon tepper rakesh vohra economy marina azzimonti federal reserve bank richmond koyama florida hamilton platform submitted:2 electronically pdf format oxford:2 person:2 present allowed author:2 multiple least must member:3 join renew membership click submitting email account choose drop menu appropriate field programme associated topic note details edited throughout process information venue accommodation travel visit share regional activities follow econtheory:2 ecmaeditors:2 editors:2 econometricsoc theeconometricsociety econometricsociety become"
     },
     {
       "id": "db7c71a03c3a",
@@ -23071,8 +26442,27 @@ window.CONF_DATA = {
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "linguistics",
+        "philosophy of language",
+        "linguistic anthropology"
+      ],
+      "keywords": [
+        "linguistics",
+        "language",
+        "anthropology",
+        "philosophy",
+        "postgraduate",
+        "oral",
+        "poster",
+        "general linguistics",
+        "language pedagogy",
+        "theoretical linguistics",
+        "sociolinguistics",
+        "cognitive linguistics",
+        "historical linguistics",
+        "political science"
+      ],
       "event_kind": "Conference",
       "tw": "linguistics:22 english:14 language:23 postgraduate:7 hosted:3 school:4 philosophy:5 psychology:3 sciences:3 university:8 edinburgh:11 open:5 students:3 recent:5 graduates:3 world:3 years:3 experience:3 offers:3 established:3 opportunity:3 refine:3 thoughts:3 existing:2 work:2 share:3 concerns:3 receive:3 constructive:3 criticism:3 supportive:3 convivial:3 environment:3 talks:5 social:3 linguist:2 list:2 thu dec:3 confs uk:3 editor issue valeriia:2 vyshnevetska date:2 thomas:2 wood:2 lel:2 pgc:2 subject mail message friend short title lelpgc27:3 jun:2 location meeting url linguistic:3 field general:3 feb person:2 online:2 hybrid:2 options:2 available:2 current:2 postgraduates:2 grads:2 subfield:2 anthropology:2 except:2 pedagogy:2 oral:2 poster:4 presentations:3 ensure:2 presentation:2 accessible:2 audience:2 minutes:5 questions:4 max:2 words:2 excluding:2 tables:2 references:2 examples:2 page:2 updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill european resources association elra john benjamins science lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate landelijke lot peter lang sil international publications toronto wiley текст саита конференции details plenary:2 speakers:2 previous:2 contact:3 logistics venue committee:3 home register june scheduled followed minute period inquiries easyabs like give:2 talk:2 plenaries soon announced yet see plan attending scotland meet team brittany bryant phd:7 ahmad ayyoub giorgia zantei katelynne shimkus steven cargill yantong xiang yutong wang mscr"
     },
@@ -23220,6 +26610,88 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "ленты анонсов day twenty eighth acm economics computation take place chicago:2 illinois:2 july:2 held northwestern:2 university:2 pritzker:2 school:2 law:2 key dates thursday february aoe page summary tba:6 phase:6 screening reports sent:5 authors:5 flagged author:2 rebuttals due:2 desk rejection decisions:3 reviews:2 meta responses monday final gold sponsors:3 silver bronze"
+    },
+    {
+      "id": "332d64d6f908",
+      "title": "3rd Workshop on Dynamics of Tropical and Extratropical Rossby Waves, Compound Extremes and Their Impacts",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Other natural sciences"
+      ],
+      "event_start": "2027-07-14",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2027-02-04",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11445",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Atmospheric drivers of persistent, concurrent, and sequential extremes",
+        "Rossby-wave patterns, blocking, and tropical–extratropical teleconnections",
+        "Predictability, attribution, and future changes in compound extremes",
+        "Compound hazards and their societal and ecosystem impacts"
+      ],
+      "keywords": [
+        "rossby waves",
+        "compound extremes",
+        "atmospheric dynamics",
+        "climate modeling",
+        "teleconnections",
+        "blocking",
+        "moisture transport",
+        "land surface",
+        "predictability",
+        "attribution",
+        "artificial intelligence",
+        "societal impacts",
+        "ecosystem impacts",
+        "tropical meteorology",
+        "extratropical meteorology"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов jul:4 apr ictp:4 kastler:2 lecture:2 hall:2 agh:2 search:2 overview scientific programme:2 list:2 author apply secretariat home 3rd dynamics:6 tropical:4 extratropical:4 rossby:3 waves:6 compound:6 extremes:9 impacts:5 smr starts ends central european time adriatico guest house riva massimiliano carlotta grignano trieste italy:3 applications open soon meeting connect:2 atmospheric:4 weather:2 climate:6 mechanisms:5 predictability:2 future:3 changes:2 societal:3 ecosystem:3 far reaching environmental crop losses water shortages risks human health multiple regions understanding organise essential improve prediction representation:2 models:2 assessment building bologna amsterdam:2 meetings bring together statistics impact research:2 identify key knowledge gaps directions talks posters focused discussions driving advance collaboration shared tools datasets embedded 8th:3 summer:3 school:3 theory:3 hierarchical:3 modelling:3 global:3 local:4 current training topics drivers:2 persistent concurrent sequential wave patterns blocking teleconnections interactions circulation moisture transport land surface processes attribution extreme ai approaches hazards applicants wishing present poster talk must upload application:2 form available:2 templates fee:2 grants:2 limited number support attendance selected participants:2 priority given developing countries considered separate parallel template organizers simona bordoni university:2 trento daniela domeisen lausanne switzerland:2 vera melinda galfi netherlands valerio lembo isac jacopo riboldi eth zurich organiser adrian mark tompkins",
+      "sw": "interactions atmospheric circulation moisture transport land surface processes representation extreme drivers climate models ai approaches"
     },
     {
       "id": "0b892b5405a6",
@@ -23628,6 +27100,86 @@ window.CONF_DATA = {
       "sw": "collective biographies:2 families generations professional social groups gendered experiences mobility displacement occupation adaptation regime changes intersections gender sexuality age socio economic status nationality language religion location genres forms life writing biographic documentation times crisis transition"
     },
     {
+      "id": "07893ff17a2a",
+      "title": "Interactions between discrete and large topological groups",
+      "organizer": "American Institute of Mathematics",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-07-19",
+      "event_end": "2027-07-23",
+      "submission_deadline": "2027-02-10",
+      "location": "American Institute of Mathematics",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aim_workshops",
+          "source_name": "American Institute of Mathematics (workshops)",
+          "url": "https://aimath.org/workshops/discreteandlarge-1435/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Connections between amenability-like properties",
+        "Interplay between measured group theory, topological dynamics and analysis",
+        "Realizations of countable groups",
+        "Approaches to amenability of groups of dynamical origin"
+      ],
+      "keywords": [
+        "topological groups",
+        "discrete groups",
+        "amenability",
+        "topological dynamics",
+        "measured group theory",
+        "analysis",
+        "full groups",
+        "transformation groups",
+        "automorphism groups",
+        "countable groups",
+        "dynamical origin",
+        "large groups",
+        "combinatorics",
+        "group theory",
+        "mathematical analysis"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов jul:2 organizers maksym:2 chaudkhari:2 kate:2 juschenko:2 friedrich:2 martin:2 schneider:2 interactions discrete:5 large:3 topological:4 groups:8 american institute mathematics dates july:2 organized applications:2 open:2 apply:2 february sign sponsored nsf aimed developing connections:2 dynamics:2 hand combinatorics countable:2 subgroups:2 particular focus amenability:7 like:2 properties:5 instance:2 extreme liouville property skew extensive etc main:2 objectives put substantial effort advancing common understanding different dynamical:2 phenomena connecting researchers several fields topics transformation automorphism group:4 structures combinatorial objects act interplay measured:2 theory analysis full equivalence relations counterparts potential asymptotic realizations dense approaches origin thompson interval exchange transformations concrete actions run style participants:2 problems:4 questions begins posted website specific:2 hope making progress ambitious influence future activity field lectures focused familiarizing background material leading schedule discussion parallel working information email"
+    },
+    {
       "id": "789d63c4194d",
       "title": "14th European Workshops in International Studies",
       "organizer": "European International Studies Association (EISA)",
@@ -23835,15 +27387,50 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "syntax",
+        "semantics",
+        "syntax-semantics interface",
+        "phonetics",
+        "phonology",
+        "morphology",
+        "L2 acquisition",
+        "bilingualism",
+        "pragmatics",
+        "historical linguistics",
+        "sociolinguistics",
+        "sign language",
+        "corpus linguistics"
+      ],
+      "keywords": [
+        "linguistics",
+        "syntax",
+        "semantics",
+        "phonology",
+        "morphology",
+        "sociolinguistics",
+        "historical linguistics",
+        "bilingualism",
+        "sign language",
+        "corpus linguistics",
+        "theoretical linguistics",
+        "applied linguistics",
+        "language acquisition",
+        "language variation"
+      ],
       "event_kind": "Symposium",
       "tw": "linguist:2 list:2 wed nov:3 confs purdue:6 linguistics:11 symposium:4 usa:2 editor issue valeriia:2 vyshnevetska date:2 yiying:3 jiang:3 jian1084 subject mail message friend short title:2 pls:4 apr:2 location west:2 lafayette:2 contact:2 email:5 protected:3 linguistic field general feb department university:5 announcing scholars working theoretical applied areas research join topics limited:2 syntax:2 semantics:2 interface phonetics phonology morphology acquisition bilingualism pragmatics historical sociolinguistics sign language:3 corpus held person campus information:2 individual presentations:2 poster words excluding references:2 fit single:2 page:3 spaced point times new roman font additional containing tables figures examples included must contain identifying important dates open november 23rd february:2 12th author notifications week 22nd march 14th following:2 link updated supported publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley"
     },
@@ -23921,6 +27508,184 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "ленты анонсов type embo:8 date:2 label city heraklion:3 country greece:5 status open browser support disabling javascript menu speakers:2 programme:2 contact:2 location cell biology nervous:2 system:3 development:3 degeneration:3 repair:2 childcare grants:3 travel accessibility february:6 chosen:2 participants:6 notified:2 payment:11 march:3 apply:2 emboneurocellbio download:2 calendar invitation poster:2 focuses lifespan fields:3 neurobiology greatly expanded last years exciting:2 new:4 intersecting discoveries revealed commonalities diversities molecular cellular processes drive:2 example axonal growth regeneration share several intrinsic extrinsic signals similarly neuronal:2 linked occurring early main objectives highlight recent:2 areas allow senior emerging:2 scientists:2 working specific interact exchange ideas start collaborations moreover structure significant emphasis provides important:2 platform presentation:2 data gaining exposure strengthening scientific:3 community third objective:2 finally full:2 dedicated technological advances presentations:2 key leaders driving innovations impact:2 fourth provide knowledge experimental tools techniques available research forward image credits ramon martinez marmol hilliard lab courses:2 selected:3 excellent quality timelines provision good networking activities speaker gender:2 diversity least must:3 underrepresented organisers encouraged implement measures make:2 meeting:2 environmentally sustainable students:2 postdocs:2 single:2 room:3 eur:4 shared:2 academic industry online:4 application:3 pay:2 nights accommodation:2 double venue hotel:2 inclusive:2 basis overnight stay:2 tax check:2 admission lectures materials coffee breaks food drinks included program gala dinner information:3 register:2 click:2 button:3 complete form:4 follow steps fill:2 receive email:2 reference:3 number:2 proform invoice credit:2 attachment pdf instructions fee:3 either time later details name:3 participant:3 bank:6 transfer following account:4 eurobank martyron ave crete holder ccbs:2 iban gr9602601340000000200765110 swift code erbkgraa vat recipient:2 identification requested currency euro transfers made charges card visa mastercard link question regarding payments extension dates accompanying persons etc mrs katerina koronaiou cancellation:2 policy april:4 refund:2 minus administrative onwards fees note:2 changes cancellations received fax organizers like strongly emphasize purposes offers official:2 partner company website links contacts advised herein selection criteria excellence guidelines submitted:2 half wish considered oral maximum words contain clear description presented biological significance methods employed obtain title characters spaces specifications posters printed portrait dimension"
+    },
+    {
+      "id": "3a2f3ad20290",
+      "title": "Sociology of Religion Annual Conference 2027",
+      "organizer": "BSA Sociology of Religion Study Group",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-07-12",
+      "event_end": "2027-07-14",
+      "submission_deadline": "2027-02-12",
+      "location": "Leicester",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bsa_events",
+          "source_name": "British Sociological Association (events)",
+          "url": "https://www.britsoc.co.uk/events/key-bsa-events/sociology-of-religion-annual-conference-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The Climate Crisis and Environment",
+        "Global Conflicts",
+        "LGBTQ+ Experiences",
+        "Educational Crisis and Socialisation",
+        "Crisis Through the Life Course",
+        "Political and Cultural Crisis",
+        "Crisis in Religious Institutions",
+        "Marginalised Voices",
+        "Communities in Crisis, Activism & Organisation",
+        "Technological and Digital Crisis",
+        "Methodological Crisis and Advancements",
+        "Crisis in Media and Representation",
+        "Roundtables",
+        "Panel Discussions",
+        "Workshops",
+        "Author Meets Critic"
+      ],
+      "keywords": [
+        "religion",
+        "spirituality",
+        "social change",
+        "crisis",
+        "environment",
+        "conflict",
+        "lgbtq+",
+        "education",
+        "politics",
+        "culture",
+        "marginalized communities",
+        "technology",
+        "methodology",
+        "media",
+        "activism"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов sociology:2 religion:5 world:2 crisis:14 belief social:2 change:2 bsa group july:2 montfort university leicester uk behalf socrel:5 committee:2 pleased announce open:2 era marked environmental degradation political:2 polarisation growing inequities spirituality:2 respond:2 polycrisis:3 future sociological:2 perspectives non:3 religious:2 institutions:2 movements individuals navigate interpret encourage:2 focusing challenges role fostering hope resistance time:3 welcoming:3 colleagues:3 keynote speakers year:5 whose work speaks theme:2 faces criticality fronts global:2 conflicts:2 rise fascism culture marginalised:2 communities:2 ecological sector name multiple streams climate environment lgbtq experiences educational socialisation life course cultural voices activism organisation technological digital methodological advancements media representation interdisciplinary submitted:3 must maintain:3 strong:2 focus additionally range formats:3 alongside traditional oral mins questions standard:2 roundtables discussions discuss recently published works author meets critic ask rationale provided capped particularly encourages pgrs ecrs presenting hosts specifically:2 postgraduate presenters opportunities community:2 building networking training lastly costings established last subsidises small amount cost attendee order engagement help access institutional funding number funded places available prioritising pgr ecr fractional precarious contracts application criteria details circulated coming months words:2 short biographical note:3 later midday gmt february entered box page starting word biography decisions notified march:2 expected early looking forward back kind regards alex arthur hastie celine benoit officers"
+    },
+    {
+      "id": "05cac7935f85",
+      "title": "Der Krieg in Afghanistan wird Geschichte",
+      "organizer": "Zentrum für Militärgeschichte und Sozialwissenschaften der Bundeswehr; Lehrstuhl für Militärgeschichte / Kulturgeschichte der Gewalt, Universität Potsdam",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-09-28",
+      "event_end": "2027-09-30",
+      "submission_deadline": "2027-02-12",
+      "location": "Berlin",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166049",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "sections": [
+        "The history of politics and strategy",
+        "Armed forces in civil-military relations",
+        "Armed forces as learning organizations",
+        "Military practice",
+        "Special forces",
+        "Privatization",
+        "Mentoring",
+        "Use of helicopters and tanks",
+        "Use of drones and satellites",
+        "Symbolic representation of combat",
+        "Material culture"
+      ],
+      "keywords": [
+        "military history",
+        "afghanistan",
+        "coalition warfare",
+        "asymmetric conflict",
+        "special operations",
+        "civil-military relations",
+        "security sector reform",
+        "counterinsurgency",
+        "strategic communication",
+        "archives",
+        "interpretation",
+        "narratives",
+        "exit strategies",
+        "political science",
+        "comparative politics"
+      ],
+      "event_kind": "Conference",
+      "tw": "berlin:2 zentrum:3 militargeschichte:10 sozialwissenschaften:4 bundeswehr:6 lehrstuhl:3 kulturgeschichte:3 gewalt:3 universitat:3 potsdam:4 bewerbungsschluss krieg:11 afghanistan:12 wird:6 geschichte:6 termine info drucken veranstalter plz ort:2 land deutschland:2 findet statt prasenz vom bis:3 linus birrel internationale:2 tagung:3 zentrums zusammenarbeit:2 historicizing war:6 international military:3 history:4 organised centre social sciences collaboration chair cultural violence university thema:2 english version gefuhrten allianz zwischen:2 ungewohnlich langer:2 dauer:3 anfangs geschlossenheit verbundeten:5 gro zweifel:2 notwendigkeit sich:9 hindukusch engagieren gab:2 kaum mission:2 dauerte hoher verluste:2 wurden desto mehr:2 wuchsen:2 sinnhaftigkeit ursprunglichen narrative politik:4 offentlichkeit trugen nicht:4 heute:2 gilt einsatz:2 vielfach als:2 ein:4 beispiel eine:5 impossible diese:2 richtung argumentieren auch:5 abschlussberichte enquetekommission deutschen bundestages zum afghanistaneinsatz untersuchungsausschusses uber:2 afghanistanruckzug seitdem nahm beschaftigung gesellschaft:3 medien spurbar aufmerksamkeit liegt nun:2 auf:6 ukraine landes bundnisverteidigung bislang ist debatte vor:2 allem militarfachlich sozialwissenschaftlich sicherheitspolitisch gefuhrt worden geschichtswissenschaft nur:2 ganz:2 vereinzelt diskussion:2 beteiligt historisierung:3 konfliktes muss austausch bisher dominanten diskursraumen beginnen jahre nach:2 seinem beginn stuck zeitgeschichte damit:2 bietet chance bisherige interpretationsmuster grundlage offnenden archivalischen uberlieferung prufen differenzieren notig frage:3 stellen mochte diesen:2 prozess:2 krieges vorantreiben dafur geht einem:2 breiten integrativen verstandnis aus:2 streitkrafte:5 koalitionspartner bilden dabei:2 gegenstand untersuchung charakter:2 allianzkrieges ergibt dass seiner betrachtung inter oder:5 transnationale zugange besondere:2 relevanz haben:3 leitfragen:2 operationalisieren werden vier themenfeldern zur:2 gestellt strategie diesem themenfeld stellt welchen erwartungen zielen militarfuhrungen eintraten wie:5 zeitlinie entwickelten wurde natur konflikts:4 wahrgenommen lange galt rahmen internationalen:3 krisenmanagements wann warum eng verbunden steht periodisierungen welche:5 zasuren ubergange sind:2 historisch sinnfallig politisch konstruiert taliban zugeschriebene diktum ihr habt uhr wir zeit deutet erdem unterschiedliche vorstellungen strategisch nutzbar machen lie eben hatten uberhaupt exit strategien fugten sie:3 amerikanischen vorgaben seit januar vorubergehende maximierung krafte anschlie enden transfer verantwortung afghanischen partner hin unilateralen absprache administration gegner doha hinausliefen setzte seine verregelung bemuhungen mandatierungen rules engagements caveats lassen beobachten unterschiede schlie lich konnen vortrage untersuchen staaten organisationen:2 konflikt nachbereitet etwa form untersuchungskommissionen amtlichen geschichtswerken ohne zivil:2 militarischen:5 beziehungen:2 weise dual verstehen bedingt durch:2 anspruch sicherheit umfassend bzw vernetzt schaffen asymmetrischen feldern zusehends unverzichtbaren faktor waren bei vertrauensbildung befahigung absicherung unverzichtbar stellte anderen ressorts regierungsorganisationen viele soldaten dimension ihrer tatigkeit dar selten ausbildung zuhause sondern oft erst erlernen mussten gleichzeit wahrnehmung wurdigung leistungen ihren eigenen"
     },
     {
       "id": "c8d1489196f2",
@@ -24041,15 +27806,40 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Interdisciplinary approaches",
+        "AIA/SCS joint session"
+      ],
+      "keywords": [
+        "ancient mediterranean",
+        "cultivation",
+        "archaeology",
+        "anthropology",
+        "classical studies",
+        "ancient rome",
+        "hellenistic greece",
+        "late antiquity",
+        "early christianity",
+        "agriculture",
+        "land use",
+        "material culture",
+        "historical archaeology",
+        "social history",
+        "environmental history"
+      ],
       "event_kind": null,
       "tw": "archaeology:7 news:3 announcements:3 brown:5 university:3 joukowsky:3 institute:3 ancient:3 world fieldwork:2 opportunities:2 position:2 cfp:3 funding:2 fellowships:2 related:2 links:2 department:2 anthropology:2 art:2 artifacts:2 rhode:2 island:2 hall:2 contact:3 aia:3 scs:3 meeting:2 back land interdisciplinary approaches cultivation mediterranean dcastilh november organizers organizer refereed hope range disciplinary perspectives plan propose joint members societies encouraged apply due february see link instructions guidelines katie dennis kirsten:2 traudt:2 yale edu questions share:3 facebook:2 opens:2 new:2 window:2 previous uatx open applications full part time faculty rome hellenistic greece late antiquity early christianity next arc vol local communities menu comments:3 section user general sample page powered wordpress theme anders noren"
     },
@@ -24395,15 +28185,50 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Clinical Linguistics",
+        "Cognitive Science",
+        "Language Acquisition",
+        "Psycholinguistics",
+        "Sociolinguistics",
+        "Balkan languages",
+        "Language contact",
+        "Multilingualism",
+        "Language endangerment",
+        "Language revitalisation",
+        "Heritage languages",
+        "Minority languages"
+      ],
+      "keywords": [
+        "balkan languages",
+        "psycholinguistics",
+        "language acquisition",
+        "sociolinguistics",
+        "language contact",
+        "heritage language",
+        "minority language",
+        "empirical studies",
+        "cognitive processing",
+        "neurolinguistics",
+        "corpus linguistics",
+        "language endangerment",
+        "linguistic minorities",
+        "balkan area",
+        "multilingualism"
+      ],
       "event_kind": "Workshop",
       "tw": "linguist:2 list:2 wed nov:3 confs international:5 empirical:7 psycholinguistic:5 balkan:11 languages:11 bosnia:5 herzegovina:5 editor issue valeriia:2 vyshnevetska date:2 nermina:5 cordalija:4 subject:2 mail message friend short title beps:2 location sarajevo:7 linguistic:2 field clinical linguistics:4 cognitive science:2 language:7 acquisition:3 psycholinguistics sociolinguistics feb bring together researchers working experimental data:2 driven:2 approaches focus research:2 addressing contact:3 area:2 processing:2 particularly:2 involve involves experiments psycho neurolinguistic aspects corpus historical investigations multilingualism minorities balkans endangerment revitalisation spoken heritage minority outside speakers duygu sar soy middle east technical university:11 sabina baksic dusica filipovic evic belgrade:2 minute:2 presentations followed discussion limited page:3 examples included additional figures references margins written font size author:2 name affiliation email:3 sent doc file protected mention anonymised organisers review order guarantee diversity person:2 presented english held important dates:2 february notification acceptance march:2 confirmation participation fee regular students venue faculty:3 philosophy:2 franje rackog program committee:3 seckin arslan cnrs universite cote azur nice france mirjana miric institute sasa serbia christina manouilidou department comparative general arts ljubljana:2 slovenia popov groningen:2 netherlands:2 organizing behalf cengic nejla kalajdzisalihovic merima osmankadic matea tolic mirsad turanovic cooperation slavic updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins lincom gmbh:2 mdpi multilingual matters narr francke attempto verlag graduate school landelijke lot peter lang sil publications toronto wiley"
     },
@@ -24939,6 +28764,96 @@ window.CONF_DATA = {
       "sw": "place relationship:2 literary:2 epistemologies philosophy thinking health:3 long nineteenth century role:2 specific genres addressing questions sentimental novel secular:2 post approaches medicine religious:4 discourses interplay alternative:2 medicines movements:2 institutionalized religions dynamics transatlantic exchanges context medical practices public:2 crises discourse around moral treatment models madness theological roots early psychiatry"
     },
     {
+      "id": "02c8f59167f8",
+      "title": "Interdisziplinäres Monatskolloquium des International Centre for War Crimes Trials (ICWC)",
+      "organizer": "International Centre for War Crimes Trials (ICWC) der Philipps-Universität Marburg",
+      "disciplines": [
+        "Law (incl. criminology)",
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-02-15",
+      "location": "Marburg",
+      "format": "In person",
+      "official_url": "https://www.uni-marburg.de/de/icwc/veranstaltungen/zentrumskolloquien",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url",
+        "event_start_not_in_text",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "dvpw_cfp",
+          "source_name": "DVPW (Call for Papers)",
+          "url": "https://www.dvpw.de/informationen/call-papers/details?tx_bcacademicevents_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Event&tx_bcacademicevents_events%5Bevent%5D=2567%7D&cHash=279f4e324ab656fa727488bea1b8f8e6",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "sections": [
+        "Völkerstrafrecht und internationale Strafjustiz",
+        "Humanitäres Völkerrecht und internationaler Menschenrechtsschutz",
+        "Globale Ordnung und internationale Verantwortung",
+        "Transitional Justice und gesellschaftliche Aufarbeitung von Gewaltverbrechen",
+        "Dokumentation und Beobachtung von Strafverfahren",
+        "Geschlecht und Vergeschlechtlichungen in völkerstrafrechtlichen Kontexten",
+        "Erinnerungskultur und Vergangenheitspolitik",
+        "Macht und Recht - ein ambivalentes Verhältnis globaler Ordnung"
+      ],
+      "keywords": [
+        "war crimes",
+        "international criminal law",
+        "humanitarian law",
+        "transitional justice",
+        "global order",
+        "violence",
+        "gender",
+        "memory",
+        "history",
+        "politics",
+        "law",
+        "international relations",
+        "criminal justice",
+        "political science",
+        "comparative politics"
+      ],
+      "event_kind": "Symposium",
+      "tw": "ленты анонсов frist:2 cfp:2 interdisziplinares:2 monatskolloquium:2 international:6 centre:6 war:6 crimes:6 trials:6 icwc:15 marburg:8 website veranstaltung aufrufen veranstalter:2 philipps:4 universitat:4 veranstaltungsort:2 zeitraum:2 sommersemester:6 einreichungsfrist:2 fortlaufend:2 februar:2 wintersemester:2 juli:2 ladt:2 wissenschaftler:5 innen:6 unterschiedlicher:2 fachdisziplinen:3 dazu:2 ein:4 sich:10 vortragsvorschlagen:3 gestaltung:2 seiner:3 interdisziplinaren:6 monatskolloquien:9 beteiligen:2 widmet:3 erforschung:2 volkerstrafrechts:2 sowie:4 dokumentation:3 aufarbeitung:5 volkerrechtsverbrechen:4 unter:3 dach:2 zentrums:3 werden:5 insbesondere:5 rechtswissenschaftliche:2 historische:5 politikwissenschaftliche:2 sozialwissenschaftliche:3 perspektiven:3 auf:3 entstehung:2 verfolgung:2 zusammengefuhrt:2 mittelpunkt:2 stehen:2 dabei:2 sowohl:3 rechtlichen:2 grundlagen:2 institutionellen:2 strukturen:2 internationaler:3 strafjustiz:3 als:5 auch:3 deren:2 politische:3 gesellschaftliche:3 voraussetzungen:2 wirkungen:2 interdisziplinare:3 verstehen:2 ort:2 austauschs:2 uber:2 aktuelle:3 forschung:2 sie:3 bieten:2 marburger:2 auswartigen:2 moglichkeit laufende:2 forschungsprojekte:2 forschungsergebnisse:2 theoretische:2 methodische:2 fragestellungen vorzustellen:2 einem:3 fachubergreifenden rahmen:2 zur:2 diskussion:2 stellen:2 fortlaufenden:2 mochte fachliche thematische vielfalt fordern impulse aus unterschiedlichen disziplinen angrenzenden forschungsfeldern aufnehmen willkommen:2 sind:6 beitrage:3 folgenden themenbereichen volkerstrafrecht internationale:2 humanitares volkerrecht menschenrechtsschutz globale ordnung:3 verantwortung transitional justice gewaltverbrechen krieg gewalt beobachtung strafverfahren geschlecht vergeschlechtlichungen volkerstrafrechtlichen kontexten erinnerungskultur vergangenheitspolitik genannten themenfelder nicht abschlie end neue oder:2 zugange forschungsbereichen eroffnen ausdrucklich:2 jahresthema:2 macht:2 recht:2 ambivalentes verhaltnis:2 globaler:2 jahr bei herausbildung aufrechterhaltung transformation diesem themenkomplex auseinandersetzen daher besonderem interesse bezug zum ist jedoch keine voraussetzung einreichung:2 eines:2 vortragsvorschlags zielgruppe teilnahme richtet aller karrierestufen nachwuchswissenschaftler promovierende postdocs eingeladen ihre forschungsarbeiten vorlaufige abgeschlossene wissenschaftliche arbeiten konnen:2 gegenstand vortrags sein reise ubernachtungskosten vortragenden:2 vom ubernommen interessierte gebeten einen:2 vortragsvorschlag vorlaufigen titel kurzen worter einer wissenschaftlichen kurzbiografie einzureichen vortragsvorschlage deutscher englischer sprache eingereicht handelt einreichungen:2 jederzeit moglich terminabstimmung erfolgt individuell absprache ruckfragen richten bitte mail:2 betreff uni downloads monatskolloqium:2 pdf:2 текст информационного письма wissenschaftl",
+      "sw": "historische politische sozialwissenschaftliche perspektiven auf krieg gewalt"
+    },
+    {
       "id": "81b3c6fa942e",
       "title": "Wandering Theologies",
       "organizer": "unknown",
@@ -25191,6 +29106,79 @@ window.CONF_DATA = {
       "tw": "ireland:22 spring:6 sharon connor tue physics:13 age:2 ai:2 machine learning iop:12 meeting:4 bringing:2 together:3 physicists:6 beyond:3 share:2 research:8 developments:3 discipline strengthen:2 connections:4 community:11 programme:3 features scientific:2 talks:2 postgraduate:7 presentations networking:3 opportunities:2 discussions open:4 career:3 stages:3 undergraduate:2 students:2 researchers:7 academics:2 teachers:3 industry:4 professionals:2 delegates:4 opportunity:4 engage:3 rosse:7 medal:6 competition:4 discover:2 field:2 connect colleagues universities:2 institutes:2 education:2 key:2 dates:2 february:2 close:2 fri sat castletroy:2 park:2 hotel:4 leisure:2 club:2 dublin:3 road:2 limerick:4 v94:2 yoan:2 members:2 stem school technicians person текст саита конференции chine learn march register:4 exists wider:3 provides:2 hear:2 different:2 areas:2 work:3 combines discussion gain attending current taking place immediate make new irish:2 activities:3 attend strong representation alongside:2 postdoctoral working particularly relevant participation widely anyone interest meet:3 representatives brings wide range contributing strongly poster part supporting connecting throughout year continue conversations made become involved institute next step join encouraged enter take present broad audience entry speakers:2 coming soon loading full agenda feb:2 closes options type fee:3 member:2 medallist non refreshments lunch evening meal bring guest location venue accessibility parking:2 accessible rooms minute drive city centre colbert station bus route stops directly 304a buses contact additional support needs organising committee steve campbell minstp:2 university:2 college robert lynch bsc phd:2 adolfo sanctis ceng afhea camlin energy ltd"
     },
     {
+      "id": "a49827625670",
+      "title": "Parallel (Hi)Stories? Memory Activism among Jewish and Non-Jewish Victims of National Socialism and the Holocaust After World War II",
+      "organizer": "The Fortunoff Video Archive",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-11-10",
+      "event_end": "2027-11-12",
+      "submission_deadline": "2027-02-18",
+      "location": "Berlin",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166074",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [
+        "national socialism",
+        "holocaust",
+        "memory activism",
+        "victims",
+        "jewish history",
+        "post-war era",
+        "oral history",
+        "trauma",
+        "identity",
+        "remembrance",
+        "world war ii",
+        "historical memory",
+        "social history",
+        "political science",
+        "cultural studies"
+      ],
+      "event_kind": null,
+      "tw": "berlin fortunoff:2 video:2 archive:2 organizing committee eliyana adler binghamton university:4 sarah grandke heidelberg anne christin klotz hebrew jerusalem stephen naron yale bewerbungsschluss parallel stories memory activism jewish:2 non victims national socialism holocaust world war"
+    },
+    {
       "id": "9fc1ffc790c4",
       "title": "Crypto Asset Lab Conference 2027 – Living in hybrid finance",
       "organizer": "Crypto Asset Lab - Università Milano-Bicocca",
@@ -25368,6 +29356,168 @@ window.CONF_DATA = {
       "event_kind": "Conference",
       "tw": "london arts:5 research:3 centre cultural:2 historical approaches:2 interdisciplinary:2 international religion:3 world:3 literatures indigenous february:2 sacred:12 spiritual:10 dimensions:3 artistic:3 expression:3 ritual:3 university:3 oxford:3 online:4 june:3 page fees:3 attendees:2 presenters:6 person:2 participation:2 virtual non:2 attend:2 ever:2 since:2 dawn:2 time:2 art:15 approach:2 spirituality:2 people:4 created:2 developed:2 ritualistic:2 relationships:6 artefacts:12 order:2 help:2 understand:2 express:2 communicate:2 divine:5 jewellery:4 iconography:5 music:4 garments:4 sculptures:4 architecture:5 incense:2 objects:4 encapsulated:2 preserved:2 religious:19 symbols:4 traditions:4 generations:2 bring:2 together:2 researchers:2 postgraduate:2 students:2 creatives:2 interested:2 role:2 rituals:4 play:3 perception:2 transdisciplinary:2 forum:2 sharing:2 ideas:2 relating:2 aspects:2 especially:4 regarding:2 matter:4 materials:2 materiality:2 cultures:3 throughout:2 ages:2 associated:2 around:4 icons:3 etc:3 capacity:2 depict:2 describe:2 archetypal:3 concepts:2 content:2 like:3 topics:3 revolving:2 connection:2 religions:2 material:2 culture:2 observing:2 informative:2 creative:4 scientific:2 ekphrastic:4 nature following questions understanding type responses:2 generated different:2 mediums factors come making:2 development significance:2 archaeological:2 tell history psyche minute presentations either:2 academic:2 form:2 central limited process meaning calligraphy practice:2 cross interactions influences discoveries modes interaction faiths creation special processes techniques renovation food sculpture classicism neo classicist renaissance ancient:2 civilizations contemporary fashion comparative manuscripts conversations consciousness imaginal realm expressions symbolism:2 mythology methodology alchemical held day hybrid take place share work poetry prose photography painting highly encourage stimulates reflection creativity image symbol archetype fill announcing plenary speakers full programme ready selected look forward receiving текст саита конференции prices exclude booking open",
       "sw": "modes interaction different cultures faiths creation artefacts religious significance"
+    },
+    {
+      "id": "5d9ca309c5a8",
+      "title": "Graph homomorphism inequalities",
+      "organizer": "American Institute of Mathematics",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-06-21",
+      "event_end": "2027-06-25",
+      "submission_deadline": "2027-02-21",
+      "location": "No location specified",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aim_workshops",
+          "source_name": "American Institute of Mathematics (workshops)",
+          "url": "https://aimath.org/workshops/graphinequalities/",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Subgraph counts",
+        "Statistical physics",
+        "Flag algebras",
+        "Computational methods"
+      ],
+      "keywords": [
+        "graph homomorphism",
+        "inequalities",
+        "subgraph counts",
+        "independent sets",
+        "colorings",
+        "statistical physics",
+        "flag algebras",
+        "computational methods",
+        "large graphs",
+        "open problems",
+        "combinatorics",
+        "discrete mathematics",
+        "graph theory",
+        "algebraic graph theory",
+        "optimization"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов jun:2 organizers david:2 conlon:2 joonkyung:2 lee:2 fan:2 wei:2 graph:2 homomorphism:2 inequalities:2 american institute mathematics dates june:2 organized applications open:2 apply:2 february sign sponsored nsf devoted aspects basic questions:2 relating subgraph:2 counts:2 large graphs:2 problems:7 regarding number:2 independent sets colorings hope:2 bring together broad selection researchers share ideas perspectives techniques studying main topics related interactions statistical physics flag algebras computational methods run style participants:2 begins posted website specific:2 making progress ambitious influence future activity field lectures focused familiarizing background material leading schedule discussion parallel working information email"
+    },
+    {
+      "id": "3fb59738632c",
+      "title": "Analytic and Geometric approaches to the Bhargava-Malle and Batyrev-Manin conjectures",
+      "organizer": "American Institute of Mathematics",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-08-02",
+      "event_end": "2027-08-06",
+      "submission_deadline": "2027-02-22",
+      "location": "Santa Cruz",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aim_workshops",
+          "source_name": "American Institute of Mathematics (workshops)",
+          "url": "https://aimath.org/workshops/bmsquared/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Arithmetic statistics",
+        "Number fields",
+        "Class groups",
+        "Point counting",
+        "Connections between Bhargava-Malle and Batyrev-Manin conjectures",
+        "Multiple Dirichlet Series",
+        "Rational points on stacks"
+      ],
+      "keywords": [
+        "arithmetic statistics",
+        "number fields",
+        "class groups",
+        "point counting",
+        "dirichlet series",
+        "conjectures",
+        "stacks",
+        "rational points",
+        "invariant height",
+        "discriminant ordering",
+        "algebraic geometry",
+        "number theory",
+        "mathematical physics",
+        "representation theory",
+        "topology"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов aug:4 organizers alina:2 bucur:2 kiran:2 kedlaya:2 david:2 zureick:3 brown:3 analytic geometric approaches bhargava:4 malle:5 batyrev:5 manin:5 conjectures:5 american institute mathematics dates organized applications open:2 apply:2 february sign sponsored nsf devoted arithmetic statistics want formulate:2 unifying point:2 view multiple:2 dirichlet:2 series:2 bring together researchers statistical questions:2 number fields class groups counting:3 concentrate problems:5 coming recent connections:3 main topics work darda yasuda ellenberg satriano introduce framework rational points stacks unifies interpolates equivalent conjecture count arbitrary inertial height invariant instead discriminant ordering run style participants:2 begins posted website specific:2 hope making progress ambitious influence future activity field lectures focused familiarizing background material leading schedule discussion parallel working information email"
     },
     {
       "id": "a88ade388463",
@@ -25567,7 +29717,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "undergraduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "no",
+        "phd": "no",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -25575,8 +29731,24 @@ window.CONF_DATA = {
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "oral presentation",
+        "poster presentation"
+      ],
+      "keywords": [
+        "linguistics",
+        "undergraduate research",
+        "oral presentation",
+        "poster presentation",
+        "general linguistics",
+        "linguistic field",
+        "anonymous submission",
+        "pdf format",
+        "cornell university",
+        "language science",
+        "theoretical linguistics",
+        "applied linguistics"
+      ],
       "event_kind": "Symposium",
       "tw": "linguist:2 list:2 wed nov:3 confs 21st:4 cornell:7 undergraduate:9 linguistics:11 colloquium:5 usa:2 editor issue valeriia:2 vyshnevetska date:2 culc:3 subject mail message friend short title:2 location ithaca linguistic field general feb run students highlighting research undergraduates underlings university:5 accepting looking presenters minute oral presentation:2 poster guidelines words excluding citations pdf:2 format completely anonymous name:4 affiliation:2 file:2 email:2 protected sure page updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european language:2 resources association elra john benjamins science lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate school landelijke lot peter lang sil international publications toronto wiley"
     },
@@ -26130,6 +30302,92 @@ window.CONF_DATA = {
       "tw": "munchen:3 mark:6 spoerer:6 universitat:3 regensburg:3 helmuth:4 trischler:4 deutsches:4 museum:5 bewerbungsschluss geschichte:9 luftrustung:9 deutschland:9 bis:10 termine:2 info drucken veranstalter ausrichter veranstaltungsort museumsinsel plz ort land:2 findet:2 statt:3 prasenz:2 vom:2 institut lehrstuhl wirtschafts sozialgeschichte luftfahrt:4 wurde:4 mindestens:2 1960er:2 jahren:2 hinein:2 starker:2 als:2 meisten:2 anderen:2 branchen:2 technikfeldern:2 intensiv:2 politischen:3 interessen:2 militarischen:2 nutzungsperspektiven:2 gepragt:2 insbesondere:3 hat:4 letzter:2 zeit:2 verstarkte:2 aufmerksamkeit:2 erfahren:2 sich:8 entsprechenden:2 forschungsprojekten:2 niedergeschlagen:2 soll:2 wissenschaftler:2 innen:2 aller:2 qualifikationsstufen:2 moglichkeit:2 bieten:2 ihre:2 vorlaufigen:2 forschungsergebnisse:2 vor:2 einem:2 fachkundigen:2 publikum:2 zur:3 diskussion:2 stellen:2 vorgeschlagenen themen sollten mussen aber nicht:2 zwingend eines folgenden felder adressieren luftrustungspolitik welche:7 strategien entwickelten verfolgten staatliche:3 akteure:2 inwieweit:4 setzten sie:5 auf:7 anreize krieg zwang wie:8 evaluierten konkurrierende entwurfe wahlten:2 aus allianzen konkurrenzkonstellationen lassen:2 unterschiedlichen regime identifizieren:2 unternehmens governance finanzierung gingen flugzeug motoren produzenten stark:2 schwankenden staatlichen nachfrage:2 nach:3 flugzeugen positionierten abwagung kurzfristigen gewinnchancen mittelfristigen risiken finanzierungsoptionen auch:2 hinblick kontrolle innovationprozesse dual:2 technologien gestaltete zusammenspiel hochschulen eruniversitarer forschung industrieunternehmen interaktionsdynamik kooperation konkurrenz strebten unternehmen:4 technologiefuhrerschaft oder:3 beschrankten lizenzbau pragte charakter innovationskultur ingenieure entstand mythos genialen konstrukteurs warum produktion falle wachsender schrumpfender staat gewunschten aufbau abbau produktionskapazitaten reagiert sicherten gegen mogliche uberkapazitaten lizenzfertigung zwischen potentiell konkurrierenden organisiert welchem fand rationalisierung ungelernte krafte frauen auslander haftlinge technologisch anspruchsvollen fertigung einsetzen konnen standortfaktoren faktoren waren bei:2 ansiedlung neuer werke entscheidend rolle spielten standortauswahl bewirkte standortwahl betroffenen kommunen kontinuitats diskontinuitatsfaktoren industriellen geografie langfristiger perspektive einreichungen max zeichen kurz einer pdf datei sind:2 spatestens februar richten nachmittag vormittag juli deutschen abendliche keynote wird lutz budra bochum gehalten tagungssprachen deutsch:3 englisch:2 reise ubernachtungskosten werden erstattet anfrage ist weiteren interessierten teilnahme eigene kosten moglich kontakt zitation:2 soz:2 kult:2 copyright net clio online author:2 rights reserved work copied redistributed non commercial educational purposes permission granted usage right holders permissions contact oben redaktion veroffentlicht autor beitrager klassifikation epoche region ohne regionalen schwerpunkt thema betriebs unternehmensgeschichte industriegeschichte handel gewerbe technikgeschichte wirtschaftsgeschichte wissenschaften wissenschaftsgeschichte wissensgeschichte weitere informationen typ veranstaltung:2 sprach sprache ankundigung"
     },
     {
+      "id": "da3a2d510edd",
+      "title": "Workshop on the Effects of Multilingualism on Language Learning and Cognition",
+      "organizer": "Sümeyye Koskulu",
+      "disciplines": [
+        "Psychology",
+        "Sociology (incl. demography, anthropology and gender studies)",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-09",
+      "event_end": "2027-09-10",
+      "submission_deadline": "2027-02-28",
+      "location": "Utrecht",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4073/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Effects of multilingualism on language learning",
+        "Effects of multilingualism on cognition",
+        "L3 advantages",
+        "Metalinguistic awareness",
+        "Executive functions",
+        "Attention",
+        "Memory",
+        "Learning",
+        "Cross-linguistic transfer in L3 learning",
+        "Multilinguals with developmental language disorder",
+        "Speech, language, and communication needs"
+      ],
+      "keywords": [
+        "multilingualism",
+        "language learning",
+        "cognition",
+        "children",
+        "executive functions",
+        "metalinguistic awareness",
+        "developmental language disorder",
+        "cross-linguistic transfer",
+        "psycholinguistics",
+        "language acquisition",
+        "applied linguistics",
+        "sociolinguistics",
+        "cognitive development",
+        "linguistic theory"
+      ],
+      "event_kind": "Workshop",
+      "tw": "experience:4 languages:3 language:13 learning:10 cognition:6 children:2 relationships:2 vary:2 pairs:2 contexts:2 developmental:5 profiles:2 brings:2 together:2 researchers:2 studying:2 child:2 multilingualism:5 linguistic:5 cognitive:2 perspectives:2 compare:2 populations:2 foster:2 new:2 collaborations:2 minute:2 talks:2 followed:2 minutes:2 discussion:2 main:2 focus:2 linguist:2 list:2 fri dec:3 confs effects:3 netherlands:4 editor issue valeriia:2 vyshnevetska date:2 sumeyye:2 koskulu:2 sumeyyekoskulu subject mail message friend sep:2 location:2 utrecht:2 field applied linguistics:3 acquisition theories psycholinguistics sociolinguistics feb multilingual:3 influences additional research:2 advantages influence metalinguistic awareness executive functions aspects attention memory cross transfer involving multilinguals disorder speech communication needs particularly longer words excluding references word attachment email protected confirmed speakers johanne paradis university:7 alberta evelina leivada autonomous barcelona nils jaekel hildesheim important dates:3 february notification acceptance march september:2 page updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi matters narr francke attempto verlag graduate school landelijke lot peter lang sil international publications toronto wiley"
+    },
+    {
       "id": "98630d4cebeb",
       "title": "German Abroad 7",
       "organizer": "Leibniz Institute for the German Language (IDS)",
@@ -26531,6 +30789,92 @@ window.CONF_DATA = {
       "tw": "ленты анонсов 16th:6 phd:11 student:8 economix:10 university:18 paris:18 nanterre:16 type:2 cfp:2 attendance:4 site:2 posted:2 november:2 start:2 date:6 end:2 march:7 participant:2 applications:3 open:3 contact:3 information:3 name:2 pauline:4 gandre:4 email:2 cgdhbmryzubwyxjpc25hbnrlcnjllmzy:2 cnrs:2 doctoral:2 school:2 eos:2 france:10 organizing:3 macroeconomics:12 international:7 scientific:3 committee:4 members:2 bank:3 ceps:2 saclay:3 lemna:2 nantes:3 universita:3 cattolica:3 del:3 sacro:3 cuore:3 milan italy:2 universitat:3 autonoma:3 barcelona:3 spain:2 held:2 wednesday:2 19th:4 surrounding:2 area students:2 selected presentation discussed:2 different:3 discussants:2 presenter:2 expected:2 discuss:2 another:2 fees:2 covered:2 topics:3 monetary:4 policy:6 inflation:2 risk:4 fiscal:2 public:2 debt:2 political:2 cycles:4 economic:3 growth:2 business:2 inequalities:2 exchange:2 rates:2 system:2 vulnerabilities:2 dependencies:2 supply:2 chains:2 trade:2 economics:8 climate:2 energy:2 transition:2 sustainable:2 finance:2 financial:4 stability:2 macroprudential:2 geopolitical:2 macroeconomy:2 macro:2 behavioral:2 visit website turn reminders follow 20avenue 20de 20la 20r a9publique 20nanterre 20france avenue republique текст саита конференции cette page rassemble colloques:3 journees etude organises par laboratoire elle presente evenements venir:2 ainsi que archives editions precedentes pour chaque manifestation scientifique sont indiques titre arrow back voir tous range mai building max weber amphitheatre universite important dates procedure 1st:2 acceptance decision 31th must necessarily author authors names institutional affiliations together mail correspondence program covering areas priority given original contributions empirical relevant question aforementioned full english appropriate topic champs obligatoires inessa benchora hamza bennani christophe:2 blot:2 french institute ife paul hubert antonia lopez villavicencio hugo:2 oriola:2 erica perego mehrafarin shetabi local nabil daher clara horkay thomas jacquet lord lenkongui veuillez patienter"
     },
     {
+      "id": "0e3699bd12a4",
+      "title": "ifo Dresden Workshop on Labor Economics and Social Policy",
+      "organizer": "ifo Institute Dresden Branch, Technische Universität Dresden",
+      "disciplines": [
+        "Economics and business",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-03-01",
+      "location": "Dresden",
+      "format": "In person",
+      "official_url": "https://www.ifo.de/veranstaltung/2027-06-10/16th-ifo-dresden-workshop-labor-economics-and-social-policy",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "inomics_cfp",
+          "source_name": "INOMICS (calls for papers)",
+          "url": "https://inomics.com/conference/ifo-dresden-workshop-on-labor-economics-and-social-policy-1556108",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": false,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "evaluations of labor market policies",
+        "evaluations of social programs",
+        "education",
+        "gender gaps",
+        "inequality",
+        "health",
+        "migration",
+        "behavioral economics",
+        "estimating causal effects",
+        "novel methods"
+      ],
+      "keywords": [
+        "labor economics",
+        "social policy",
+        "causal inference",
+        "econometrics",
+        "education",
+        "gender inequality",
+        "health economics",
+        "migration",
+        "behavioral economics",
+        "inequality",
+        "labor market",
+        "social programs",
+        "public policy",
+        "political economy",
+        "development economics"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов ifo:33 dresden:46 labor:11 economics:12 social:13 policy:8 institute:11 branch:11 type:2 cfp:3 attendance:2 site:2 posted:2 december:2 start:2 date:4 june:5 end:2 march:4 applications:2 open:2 contact:3 information:3 name:2 grega:8 ferenc:8 email:3 zmvyzw5jqglmby5kzq:2 technische:11 universitat:11 preliminary:3 16th:7 relevant:3 topics:6 evaluations:3 market:4 policies:3 programs:3 related:3 education:4 gender:4 gaps:3 inequality:4 health:4 migration:3 behavioral:3 preference:2 given:2 estimating:2 causal:2 effects:2 novel:2 methods:2 specifically:2 encourage:2 phd:2 students:2 post:2 doctoral:2 researchers:2 current:2 research:4 allocated:2 minutes:2 divided:2 presentation:2 discussion:4 assigned:2 participant:2 general:2 keynote:3 speaker:3 hans:3 henrik:3 sievertsen:3 1st:2 acceptance:2 decisions:2 announced:2 april:2 15th:2 looking forward seeing organizers:3 kamila:4 cygan:4 rehm:4 alexander:4 kemnitz:4 franziska:5 nuernbergk:5 selina:5 schulze:5 spuntrup:5 visit website:3 turn reminders follow einsteinstr:3 20dresden 20germany germany:2 minorities integration interesting posters high frequency financial econometrics apr:2 empirical macroeconomics international renaissance текст саита:2 конференции juni vive:2 danish:2 center:2 science:2 iza:2 scientific:2 organizer marz cet cest download pdf:3 seite:2 teilen:2 copied clipboard ical:6 google:2 outlook:2 konnte sie auch interessieren kontakt doktorandin:2 fax zum:3 profil:3 doktorand venue language english participation fee none offer travel grants link phone"
+    },
+    {
       "id": "5997b02a6613",
       "title": "First Andean Congress for Epistemology and Logic",
       "organizer": "Sociedad de Epistemología y Lógica (SEPLO - Perú)",
@@ -26612,6 +30956,84 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "logic:14 list:3 mailing:2 archive cfp:2 new:5 dates:4 caelo1 andean:4 congress:6 epistemology:12 sept oct lima:5 peru:7 ursprungliche nachricht seplo:4 gesendet donnerstag november betreff caelo:4 september:3 october:3 date:2 march:3 due expected rise temperatures caused nino phenomenon change edition held:2 inaugural:2 marks:2 beginning:2 planned:2 series:2 meetings:2 dedicated:2 bringing:2 together:2 scholars:2 researchers:2 students:2 diverse:2 backgrounds:2 offers:2 space:2 rigorous:2 discussion:2 exchange:2 topics:4 philosophy:6 science:2 analytic:2 metaphysics:2 social:2 empirically:2 informed:2 approaches:2 philosophically:2 scientifically:2 oriented:2 related:2 areas:2 keynote speakers otavio bueno umiami usa:2 karine chemla paris france itala ottaviano unicamp brazil luis estrada gonzalez unam mexico maria frapolli ugr spain tomasz jarmuzek ncu poland hannes leitgeb lmu munchen germany zalta stanford university tba see:3 information:5 special instructions:2 sent:2 english:2 preferred:3 spanish:2 indicate:3 category:2 talk:7 poster:5 thematic:6 subject:2 line:2 email:4 propose:2 notification:4 acceptance:4 rejection:4 talks:5 posters:5 april:2 soon:2 possible:2 weeks:2 sociedad epistemologia logica society:2 provided dlmpst subscription management found текст саита конференции search site:4 embedded files skip:2 main content navigation pleased announce relation proposed:3 following link round:2 tables authors must:2 anonymised:2 author:2 identifying format:2 length words:2 body name:2 institutional affiliation:2 title:2 presentation organiser description theme table participants available google:4 sites:2 report:2 abuse:2 page:2 details updated cookies:2 deliver services analyze traffic shared agree learn got"
+    },
+    {
+      "id": "aa99b838f2db",
+      "title": "Literary Reading and Reading Literacy: New Perspectives for Education",
+      "organizer": "KU Leuven",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-11-22",
+      "event_end": "2027-11-23",
+      "submission_deadline": "2027-03-01",
+      "location": "Antwerp",
+      "format": "In person",
+      "official_url": "https://www.arts.kuleuven.be/conferences/litreading/home",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138340/literary-reading-and-reading-literacy-new-perspectives-for-education.html",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Belgium",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "What skills are part of literary reading or literary competence?",
+        "The relation between knowledge and skills in reading education"
+      ],
+      "keywords": [
+        "reading literacy",
+        "literary reading",
+        "reading skills",
+        "critical reading",
+        "text comprehension",
+        "reading motivation",
+        "fiction reading",
+        "long-form reading",
+        "immersive reading",
+        "aesthetic reading",
+        "digital literacy",
+        "information overload",
+        "misinformation",
+        "adolescents",
+        "education"
+      ],
+      "event_kind": "Conference",
+      "tw": "literary:22 reading:65 literacy:5 new:4 perspectives:3 education:9 leuven:4 antwerp:3 belgium:3 november:2 theme:2 decline:5 young:3 people:2 cause:2 concern:2 countries:3 although:2 larger:2 social:4 cultural:2 shifts:2 partly:2 account:2 way:2 skills:20 taught:8 tested:2 come:2 scrutiny:2 lire suite sur:2 fabula date tombee mars campus antwerpen voir facebook:2 bluesky linkedin publie decembre par faculte lettres universite lausanne source thijs keersmaekers series strategic:2 aimed processing assessing information:5 complex:2 set:2 practices:8 need flexibly deployed depending text:2 context seek higher:5 level:5 entail best particular emphasis insights made useful:2 critical:8 flexible crucial importance:2 democratic citizenship full:2 participation society:2 form:5 basis personal development:2 interaction lifelong learning expanding screen technologies media:2 gen ai:2 put:2 increasing pressure:2 long:3 immersive:2 non ljubljana manifesto yet overload misinformation engaged become even:2 important question diverse adolescents adults secondary:2 university strategy instruction:3 functional comprehension:3 model constitute:2 dominant didactic:2 approach:3 recent research:2 highlighted motivation:2 fiction dialogic teaching:7 literature:3 curricula:2 hand mostly implicitly analytical terms interpretations canonical texts:4 moreover rise pose significant challenges teacher relation knowledge:5 deserves attention respect practice:2 gains extra relevance:2 integrated:2 specific curricular:3 contexts:5 mere driven:2 suffice depth role requires:2 particularly light current turn genres forms:2 traditions needed improve understanding fully scholars considerable expertise:2 serve pedagogical purposes close book analysis interpretation translation theories methods convinced applied:2 deep indeed matter school wide cross:2 collaboration essential seeks related questions:2 variety educational:2 language arts curriculum tertiary topics limited following different:3 evaluated national:2 impact regulations part competence aesthetic differ common modes informational involved rereading sustained aloud justice art:2 sometimes called adapted changed digital era consequences",
+      "sw": "different:2 forms reading:7 constitute higher:2 level:2 skills:3 taught:3 evaluated literary:3 national contexts practices:2 involved approach full justice literature art form"
     },
     {
       "id": "6724d4aef487",
@@ -26873,6 +31295,93 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "ленты анонсов rsep:12 universidade:16 autonoma:16 lisboa:17 international:7 economics:22 finance:14 business:12 review socio economic:3 perspectives attendance:2 site:3 type:2 cfp:2 posted:2 december:2 start:2 date:5 march:18 end:2 participant:2 applications:2 open:2 contact:3 information:3 name:2 email:2 aw5mb0byc2vwy29uzmvyzw5jzxmuy29t:2 lisbon:9 portugal:7 location format:2 person:3 online:2 scholars:2 researchers:3 phd:2 students:3 practitioners:2 thematic:2 presentations:2 held:2 proceedings:7 included:2 web:2 science:3 core:2 collection:2 citation:2 index:2 clarivate:2 analytics:2 indexed:2 google:3 scholar:3 repec:3 econlit:3 keynote:6 speakers:2 speaker:4 sandra:2 ribeiro:2 assistant:4 professor:4 departments:2 sciences:4 deputy:2 director:2 ana:2 quaresma:2 department:3 scientific:3 coordinator degree member committee topics:2 main focused limited following areas macroeconomics microeconomics monetary public trade labor growth development:2 political economy:3 regional banking:2 financial corporate governance behavioral investment risk management:3 fintech digital marketing accounting entrepreneurship human resources smes industrial organization tourism hospitality sustainability energy:2 environmental climate green esg sustainable quantitative methods econometrics forecasting data ai machine learning society policy education health gender innovation knowledge tax policies emerging economies important dates:2 early:2 january:2 25th:2 5th payment:2 8th:2 12th 13th full:2 optional 19th miss mail regular participants cannot attend connect room live zoom:2 venue rua:3 santa:2 marta:2 located central short walk avenida liberdade marques pombal metro station see join around world visit website turn reminders follow 20de 20santa 20marta 20lisbon 20portugal текст саита конференции indexing book isbn remote presenters poster:2 download:3 share:2 feel free print colleagues pdf jpg ir coo"
+    },
+    {
+      "id": "5395f33e6d8a",
+      "title": "8th Summer School on Theory, Mechanisms and Hierarchical Modelling of Climate Dynamics: Global Waves, Local Extremes",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Earth and related environmental sciences"
+      ],
+      "event_start": "2027-07-12",
+      "event_end": "2027-07-23",
+      "submission_deadline": "2027-03-05",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11444",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Fundamentals of extratropical and tropical waves",
+        "Rossby wave breaking",
+        "Blocking",
+        "Wave resonance",
+        "Compound extremes",
+        "Tropical-extratropical teleconnections",
+        "Atmospheric waves and extreme events",
+        "Heavy rainfall",
+        "Droughts",
+        "Heatwaves",
+        "Wave dynamics in a changing climate",
+        "Idealized theory",
+        "Complex climate models"
+      ],
+      "keywords": [
+        "climate dynamics",
+        "tropical waves",
+        "extratropical waves",
+        "rossby waves",
+        "wave breaking",
+        "blocking",
+        "teleconnections",
+        "extreme events",
+        "heavy rainfall",
+        "drought",
+        "heatwave",
+        "climate change",
+        "atmospheric science",
+        "dynamical systems",
+        "meteorology"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов jul:4 mar school:6 ictp:5 giambiagi:2 lecture:4 hall:4 agh:4 kastler:2 search:2 overview scientific programme:2 list:2 author apply secretariat home 8th:2 summer:2 theory:4 mechanisms:3 hierarchical:2 modelling:2 climate:7 dynamics:8 global:4 waves:10 local:2 extremes:6 smr starts ends central:2 european time adriatico guest house riva massimiliano carlotta grignano trieste italy:4 applications:2 open:2 soon meeting focus tropical:4 extratropical:3 links changing:2 combining fundamental perspectives predictability societal:2 impacts:3 rossby:4 play role weather tropics:2 extra yet key questions response change remain introduce fundamentals:2 atmospheric:3 wave:5 influence extreme:3 lectures complemented hands training tools analyzing group projects applying approaches selected:2 problems participants:3 attend 3rd:2 compound:3 impact held engage latest research consequences health economy topics breaking blocking resonance teleconnections heavy rainfall droughts heatwaves idealized complex models speakers vikki thomson university:6 edinburgh uk emanuele bevacqua ufz germany marco gaetani iuss pragallva barpanda bergen norway olivia romppainen martius bern switzerland:3 sara shamekh nyu united states gabriele messori uppsala sweden applicants wishing present poster talk must separate parallel application:2 upload form grants:2 limited number available support attendance priority given developing countries fee organizers simona bordoni trento daniela domeisen lausanne vera melinda galfi amsterdam netherlands valerio lembo isac jacopo riboldi eth zurich organiser adrian mark tompkins"
     },
     {
       "id": "c1bde1f36811",
@@ -27198,6 +31707,87 @@ window.CONF_DATA = {
       ],
       "event_kind": "Workshop",
       "tw": "дата календаре источника начало события или срок подачи corpes:2 international:2 strong correlations:2 angle resolved:2 photoemission:2 spectroscopy:3 july:7 eth:2 zurich:4 join leading theorists experimentalists premier gathering dedicated intersection electronic novel quantum:2 materials:2 brings together world condensed matter:2 community discuss cutting edge advances unraveling complex band structures spectral:2 functions ultrafast dynamics correlated:2 electron systems:2 key scientific themes strongly unconventional superconductivity heavy fermion mott insulators transition metal oxides topological low dimensional kagome lattices twisted van waals heterostructures dirac weyl semimetals surface states next generation time arpes:4 spin momentum microscopy micro nano strain applied fields body theory:2 function calculations dynamical mean field dmft approximations final state matrix element modeling dates october march early:2 bird:2 april:2 closed program:2 overview consist roughly equal numbers contributed talks evening:2 poster:6 held presenters opportunity highlight work flash:3 wednesday:3 feature:2 excursion:5 psi:3 followed:2 dinner:5 atop uetliberg overlooking:2 monday tuesday thursday friday morning break:3 lunch afternoon reception fees:2 cover lunches transportation local public transit tickets airport downtown coffee breaks aperitifs price chf normal student speaker paul scherrer institute tours sls swissfel facilities uto kulm restaurant"
+    },
+    {
+      "id": "5577f6abcca7",
+      "title": "Conference on Interactions in the Geometry of Moduli Spaces - VBAC 2027",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-05-24",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2027-03-15",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "location",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11430",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Birational geometry of moduli spaces of sheaves",
+        "Wallcrossing",
+        "Brill-Noether theory",
+        "Derived categories of moduli spaces of sheaves",
+        "Geometry of quasimap spaces"
+      ],
+      "keywords": [
+        "moduli spaces",
+        "sheaves",
+        "birational geometry",
+        "wallcrossing",
+        "abelian varieties",
+        "derived categories",
+        "quasimap spaces",
+        "compactifications",
+        "algebraic curves",
+        "vector bundles",
+        "tautological rings",
+        "geometry",
+        "mathematics",
+        "algebraic geometry",
+        "topology"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов jan:2 ictp:6 euler:2 lecture:2 hall:2 search:2 overview scientific programme:2 list:2 author apply support:4 home interactions geometry:4 moduli:5 spaces:5 vbac:3 smr starts ends central:2 european time strada costiera trieste italy:3 application:2 open january financial:2 visa march applications:2 vector bundles algebraic curves held:2 annually institutions around world since played role research:2 directions field purpose bring together leading experts assess recent developments identify emerging trends define priorities future 30th edition series serve closing special program structures invariants february topics birational sheaves:2 wallcrossing brill noether theory derived categories quasimap compactifications tautological rings space principally polarized abelian varieties speakers jarod alper university:12 washington:2 usa:6 vikraman balaji chennai mathematical institute india roya behesti saint louis caucher birkar tsinghua china cinzia casagrande universita:4 torino ana maria castravet versailles france:3 olivier debarre universite:2 paris:2 cite eduardo esteves impa:2 brazil:2 gavril farkas humboldt universitat berlin germany:2 soheyla feyzbakhsh imperial college uk george harry hitching olso metropolitan norway marcos jardim campinas emanuele macri saclay sam molcho sapienza roma:3 dragos oprea california san diego tudor padurariu bonn giulia sacca columbia:2 shubham sinha british canada andrey smirnov north carolina:2 chapel hill jenia tevelev massachusetts amherst grants:2 limited number available attendance selected participants:2 priority given developing countries fee wish accommodated guesthouses mention information comments section requests granted availability apr organizers araujo leticia brambila paz centro investigacion matematicas margherita lelli chiesa tre:2 barbara fantechi sissa alina:2 marian:2 margarida melo local organiser",
+      "sw": "compactifications tautological rings moduli space principally polarized abelian varieties"
     },
     {
       "id": "0082004846de",
@@ -28244,6 +32834,95 @@ window.CONF_DATA = {
       "tw": "4th:2 abs:5 world:5 contact website fri mar details association borderlands:7 portalegre polytechnic university:2 ppu valoriza research:2 center extremadura uex bringing together scholars students:2 practitioners:2 policymakers:2 borders:6 produced experienced transformed different regions:2 scales mobility:2 political authority economic opportunity everyday:2 life sites cooperation:4 conflict:2 cultural exchange environmental:2 interdependence territorial:4 relations change:5 offer critical vantage point:2 unequal access resources:2 rights:2 reconfiguration governance:5 questions:3 sovereignty:3 self:2 determination:2 competing visions futures hosted portugal:3 spain:3 border:8 elvas:3 badajoz:3 dialogue practice:2 experiences worldwide iberian setting provides departure comparative:3 discussion contributions addressing encourage theoretical empirical methodological:2 work humanities social sciences related fields interdisciplinary innovative approaches established early career researchers postgraduate thematic areas:2 theory methodologies ethics perspectives:2 cross institutions multilevel borderland transformations spatial planning cities rural migration citizenship inclusion geopolitics security control economies labor trade infrastructure regional inequalities climate shared ecosystems justice human identities culture heritage memory bordering race gender belonging indigenous territoriality decolonial digital surveillance data technological indicative rather restrictive engaging substantive individual:2 organised:2 roundtables:2 english:2 portuguese:2 spanish:2 open:2 december:2 close:2 march:2 текст саита конференции september:2 motion:2 join read full"
     },
     {
+      "id": "91d2e232214c",
+      "title": "Advances in PDE Modeling of Vehicular Traffic and Its Societal Impact",
+      "organizer": "IMSI",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-05-24",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2027-03-28",
+      "location": null,
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "imsi_activities",
+          "source_name": "IMSI, Chicago (programs and workshops)",
+          "url": "https://www.imsi.institute/activities/advances-in-pde-modeling-of-vehicular-traffic-and-its-societal-impact/",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 25.0,
+      "fee_max": 50.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "PDE Modeling",
+        "Traffic Flow",
+        "Control Traffic Flow",
+        "Ramp-metering",
+        "Variable Speed Limit Signals",
+        "Traffic Light Control",
+        "Partial User Dynamic Rerouting",
+        "Variable Speed Limits Induced by Controlled Automated Vehicles",
+        "Lightning Talks",
+        "Poster Session"
+      ],
+      "keywords": [
+        "pde modeling",
+        "traffic flow",
+        "vehicular traffic",
+        "congestion",
+        "optimization",
+        "rerouting",
+        "automated vehicles",
+        "fluid dynamics",
+        "mathematical models",
+        "control theory",
+        "network modeling",
+        "spatio-temporal dynamics",
+        "transportation systems",
+        "control systems",
+        "numerical methods"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов data information part modeling:3 control:4 vehicular:2 traffic:7 transportation:2 systems view details advances:3 pde:2 societal impact:2 share:4 facebook:2 opens:3 new:5 window:3 linkedin:2 description back:3 top:3 large scale network:2 perspective:2 flow:3 represented fluid flowing road order:3 characterize evolution system considers aggregated quantities density vehicles:2 whose spatio temporal dynamics described partial:2 differential equations macroscopic approach developed several decades engineers applied mathematicians nowadays deployed:2 tool management:2 indeed available:2 analytical numerical tools allow recast problem optimally constrained optimization problems aiming reducing congestion terms time consumptions pollutant emissions negative effects classical regulation actions ramp metering variable:2 speed:2 limit signals light already largely technological open way approaches user dynamic rerouting limits induced controlled automated dig latest perspectives mathematical models needed lightning:3 talks:2 poster:3 early:2 career researchers graduate students:3 accepted:2 asked must:3 register:3 form:3 become page propose talk proposing march plan attend:5 person:9 seats limited venue means capped prior start date capacity reached waitlist imposed reflect strongly encouraged registrants:2 wait receive:2 invitation:2 imsi:4 traveling generally begin sent weeks advance online:2 zoom links fee:4 non:3 refundable:2 payable credit card:2 debit participants:2 agree pay:2 given failure mean revoked current fees organizers alberto:2 bressan:2 pennsylvania:2 state:3 university:15 maria teresa chiri queen paola goatin inria benedetto piccoli rutgers benjamin:2 seibold:2 temple:2 speakers fabio ancona universita:4 degli:4 studi:4 padova:2 andrea bertozzi california:2 los angeles ucla roberta bianchini istituto:2 applicazioni:2 del:2 calcolo:2 mauro:4 picone:2 iac:2 cnr:2 rome:2 maya briani raimund burger universidad concepcion laura caravenna alina chertok north carolina rinaldo colombo brescia garavello milano xiaoqian gong amherst college amaury hayat ecole ponts paristech enpc shi jin shanghai jiao tong thibault liard universite limoges maggioni johns hopkins jingmei qiu delaware elena rossi modena reggio emilia luis miguel villada bio:2 alexander vladimirsky cornell department mathematics michael zhang davis committed making programs inclusive accessible contact email protected request disability related accommodations account:2 logged login create"
+    },
+    {
       "id": "0140b3b36f19",
       "title": "The 9th Nordic Interdisciplinary Conference on Discourse and Interaction",
       "organizer": "Department of Nordic Studies and Linguistics",
@@ -29123,6 +33802,159 @@ window.CONF_DATA = {
       "sw": "missionsfeste jahresfeste konferenzen allianztreffen camp meetings evangelisationen"
     },
     {
+      "id": "d82c31106188",
+      "title": "Essay Competition for New Scholars from the Economic South",
+      "organizer": "Research Committee 32 (RC32) Women and Gender in Society of the International Sociological Association (ISA)",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-03-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format",
+        "official_url",
+        "event_start_not_in_text",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "isa_sociology",
+          "source_name": "International Sociological Association",
+          "url": "https://www.isa-sociology.org/research-networks/research-committees/rc32-women-gender-and-society/essay-competition-for-new-scholars-from-the-economic-south",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Spanish",
+        "English",
+        "French"
+      ],
+      "sections": [
+        "feminist knowledge production",
+        "dismantling inequalities",
+        "feminist organizing",
+        "feminisms and politics of care",
+        "impacts of technology and AI"
+      ],
+      "keywords": [
+        "gender",
+        "feminism",
+        "intersectionality",
+        "inequality",
+        "violence",
+        "authoritarianism",
+        "surveillance",
+        "technology",
+        "artificial intelligence",
+        "global south",
+        "sociology",
+        "social sciences",
+        "political science",
+        "gender studies",
+        "comparative politics"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов march:3 rc32:21 women:10 gender:12 society:8 transforming current sociological:4 paradigms drives development theory:2 practice concerning gendered social:5 institutions worldwide actively champions rights amplifying perspectives:2 subordinate groups:2 fostering global:8 consciousness visit website facebook links statutes past boards newsletters archive essay:7 competition:6 new:4 scholars:5 economic:8 south:9 page:2 established frequency every four:2 years edition research:6 committee:4 international:4 association:3 isa:9 pleased announce seek five:2 axes:2 world:4 congress:4 program theme feminist:5 transformations turbulent times:2 methods praxis knowledge production challenges uncertain dismantling inequalities:2 rebuilding equalities crises:2 organizing resistance authoritarianism surveillance violence feminisms politics care context multipolar impacts technology ai members:2 presidents elect chairs:2 evaluate intersectional eligibility received sociology:9 related:4 science:3 disciplines:3 indigenous graduate:2 students:2 studying:3 north:3 either author:2 allowed language written english french spanish official languages:2 considered:2 ability communicate orally desirable format:2 presentation accompanying information:2 candidates must original previously published elsewhere typed double spaced maximum:3 length words:2 pages:2 text:2 references notes:2 bibliography appear end title top name:2 since judged anonymously mail phone numbers separate brief curriculum vitae confirm rules electronic:2 version doc pdf mailed manisha desai email:2 protected:2 hara bastas indicate subject message acknowledgement sent receipt winner:3 notified april:4 award:2 present webinar sponsored time date decided receive plaque reception july:2 gwangju korea although full funding cannot promised provide partial financial support help attend networks committees complementary interests join:2 community part network access sage journals apply grants participate congresses become member текст саита конференции scroll intersectionality non profit scientific purposes field sciences founded auspices unesco read:2 blog:2 audio:2 recording:2 decolonizing:2 sexualities:2 presented:2 online:2 took place summary apr 5pm 6pm est 8am 9am aedt mar melbourne australia june hybrid details feb:2 series:3 addressing:2 precarious:2 labor:2 academia:2 zoom link building transnational queer intimacies ethnographic:2 conducting insider outsider methodology covid maya bhardwaj dec sister:2 nivedita:2 university:2 lecture department kolkata collaboration nov membership:2 fees renewals"
+    },
+    {
+      "id": "c05e648dea4f",
+      "title": "Asia-Pacific Teaching and Learning in Action Symposium on Language Education",
+      "organizer": "Okinawa JALT in partnership with CJCU",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-04-30",
+      "event_end": "2027-05-02",
+      "submission_deadline": "2027-04-01",
+      "location": "Tainan",
+      "format": "Hybrid",
+      "official_url": "https://2027atlas.netlify.app/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4069/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Taiwan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": 10000.0,
+      "fee_currency": "JPY",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster",
+        "panel",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Language Teaching and Learning"
+      ],
+      "keywords": [
+        "language teaching"
+      ],
+      "event_kind": "Symposium",
+      "tw": "hosted:3 chang:3 jung:3 christian:3 university:6 historic:2 tainan:6 taiwan:9 april:3 japan:9 golden:4 week:4 atlas:8 makes:2 history:3 organized:3 jalt:13 chapter:4 outside:4 presented:2 okinawa:10 partnership:3 cjcu:2 asia:8 pacific:9 teaching:14 learning:12 action:7 symposium:8 language:29 education:13 focuses:2 practical:4 real:4 world:2 classroom:4 impact:2 five:2 strands:3 acquisition:6 applied:6 linguistics:8 cultu linguist:2 list:2 fri dec:3 confs editor issue valeriia:2 vyshnevetska date:3 norman:3 fewell:2 meio subject:2 mail message friend short title theme culture:4 intercultural:4 communication:4 technology:4 ai:4 teacher:4 development:4 educational:4 research:4 apr:2 location meeting url linguistic field english eng:3 stan1293 participants join person:3 pre:2 recorded:3 digital:3 presentation enjoy guided cultural tour peer reviewed:2 journal proceedings venue:2 space limited rolling basis close soon slots filled submitting early:2 gives strongest chance acceptance:2 completing payment guarantees place program:3 bird discounts presenters run february page updated supported following publishers australian society bloomsbury publishing cambridge press:6 cascadilla gruyter brill edinburgh european resources association elra john benjamins science lincom gmbh:2 mdpi languages multilingual matters narr francke attempto verlag netherlands graduate:2 school landelijke lot peter lang sil international:2 publications toronto wiley текст саита конференции presents goes:3 global:3 held:3 tlas sia eaching earning ction ymposium bringing educators:2 beyond:2 shores format multi day live abroad year:2 focus happens:2 classrooms:3 helps:2 students:3 learn:3 work:2 better:2 last four members made trip eta roc hai:2 tan:2 george maclean barry keith turned taiwanese extraordinarily welcoming energizing left strong impression everyone went kept coming conversation temples food people couldn stop talking group returned feeling clear wanted back:2 put thoughts drafting instant hit came landmark moment communities open anyone engaged teachers:2 researchers materials developers coordinators brings ideas together borders wider practice:2 take something genuinely useful presentations shared youtube extending reach contributions walls"
+    },
+    {
       "id": "aa1f3a8eb954",
       "title": "Global Flood Partnership annual meeting 2027",
       "organizer": "RSS-Hydro in collaboration with Luxembourg Institute of Science and Technology (LIST)",
@@ -29199,6 +34031,87 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "ленты анонсов global:2 flood:8 partnership:2 meeting:6 luxembourg:19 june:5 april:2 gfp:3 cooperation framework scientists disaster:2 managers worldwide develop observational modelling:2 infrastructure leveraging existing initiatives predicting managing impacts:2 risk:2 globally brings together researchers operational forecasters humanitarian organizations policymakers industry opens end:2 year details posted delighted announce rss hydro collaboration institute science technology list hosting 16th intelligence:2 changing world:2 anticipating extremes understanding building resilience person limited:2 portions recorded made:2 available open:2 early:2 january stay till 1st venue:5 reaches capacity attendees whichever comes agenda:3 preliminary monday morning:3 plenary:3 keynote:4 speakers:4 afternoon:3 ignite presentations:2 market place tuesday poster:5 break:2 field:2 visit:2 weather allows wednesday ending:2 discussion closing ceremony full published tbd:2 guidelines ensure printed fit display board dimensions height width portrait orientation specific template required responsible displaying according scheduled times:2 removing neimenster:5 rue:3 munster:2 public:4 transport:3 held former abbey:2 grund:3 historic lower town:5 city:6 foot:2 old:3 fortifications:2 unesco heritage site airport:6 central:4 train:5 station:4 good know buses:2 tram:2 trains:3 2nd class free:3 everyone visitors included don need ticket plan trip:2 mobiliteit enter destination air lux findel closest direct:4 flights major european:2 cities intercontinental travellers connect hub runs:2 kirchberg centre:3 hamilius:2 gare:7 trams come every minutes:6 takes:2 bus:3 centrale:3 taxi:2 airports frankfurt fra hours:3 flibco shuttle brussels:3 bru paris:3 charles gaulle cdg take est:2 tgv:2 arrive min germany connections trier koblenz saarbrucken check tickets cfl goes stop:2 short walk:4 upper:2 plateau saint:2 esprit:2 elevator away:5 steep streets stairs scenic involves steps car:4 parking:2 knuedler parks rives clausen park:4 footbridge ride sud howald kockelscheuer continue real time:3 availability website:5 lodging recommendations:2 several hotels choose following walking distance hotel:3 parc:2 belle vue marie:2 therese:2 melia drai eechelen grey joseph junck plaza language english sponsors:2 possible generous geospatial manage wildfire starting mon wed log post comments текст саита конференции plus consultes offres emploi ville:2 cours:2 sports:2 vacances conges scolaires:2 pour adultes skoda tour piscine bonnevoie actualites sport loisirs wanterbesch afin enrichir davantage offre winterlights service foyers capel centr"
+    },
+    {
+      "id": "130f2efb5361",
+      "title": "Joint ICTP-IAEA School on Strategic Planning for Sustainable Nuclear Energy (INPRO School)",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Other natural sciences"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-07-09",
+      "submission_deadline": "2027-04-01",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11441",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Energy planning and strategies for sustainable development",
+        "Planning for nuclear energy sustainability",
+        "INPRO methodology for assessing sustainability of nuclear energy systems",
+        "The role of innovations for sustainability of nuclear energy systems",
+        "Methods and tools for modelling and analysis of nuclear energy systems",
+        "Nuclear reactor technology assessment for near term deployment",
+        "Evolutionary and innovative reactor designs, including SMRs"
+      ],
+      "keywords": [
+        "nuclear energy",
+        "sustainable development",
+        "strategic planning",
+        "energy systems",
+        "innovations",
+        "reactor technology",
+        "smrs",
+        "modelling",
+        "analysis",
+        "assessment",
+        "fuel cycles",
+        "iaea",
+        "inpro",
+        "energy policy",
+        "nuclear engineering"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов jun:2 jul:2 apr school:6 ictp:5 giambiagi:2 lecture:2 hall:2 agh:2 search:2 overview scientific programme:3 list:2 author apply support:3 home joint iaea:8 strategic:3 planning:5 sustainable:6 nuclear:15 energy:15 inpro:7 smr starts ends central european time adriatico guest house riva massimiliano carlotta grignano trieste italy meeting focused brings together international:5 experts share practical:2 insights experience:2 equipping participants:3 core concepts methodologies tools:5 modelling:2 analysis:3 sustainability:5 assessment:3 systems:8 project innovative:2 reactors fuel cycles established goal unsure available:2 manner growing needs current century beyond several key programmes developed set decision developing:2 scenarios conducting formulating national:2 strategies:2 disseminate develop strengthen competencies needed long term:2 regional global levels objective accomplished providing knowledge basic analytical approaches methods:2 focuses following topics related development methodology assessing role innovations reactor:2 technology near deployment evolutionary designs smrs speakers bychkov expert:3 chernyakhovskaya jalal kosilov star net miassoedov austria grants:2 limited number attendance selected priority given countries fee templates organizers gladyshev maxim local organiser nicola seriani"
     },
     {
       "id": "561585b77a62",
@@ -29891,6 +34804,175 @@ window.CONF_DATA = {
       "event_kind": "Conference",
       "tw": "ленты анонсов icfp:40 day acm:5 sigplan:4 international:5 functional:13 programming:19 language:2 sponsored association:2 computing:3 machinery aegis special interest:3 group:2 languages:6 working:2 federation information:3 processing:2 ifip combined former biennial computer architecture fpca lisp lfp provides forum:2 researchers developers hear latest work:3 design:5 implementations principles:2 covers:2 entire spectrum practice:3 theory:3 peripheries page designed permanent home:2 relevant contains pointers journals email suggestions improvement sam:2 westrick:2 scope:2 seeks original art science topics:2 foundations:2 features abstraction application:2 encourage purely applicative imperative objects concurrency:2 particular:2 type:2 systems:3 distribution modules components:2 composition metaprogramming relations object oriented logic interoperability implementation:2 machines compilation compile time:2 run optimization memory management multi threading exploiting parallel hardware:2 interfaces:2 foreign functions services low level machine resources software development techniques algorithms data structures patterns specification verification validation proof:2 assistants debugging testing tracing profiling formal:2 semantics lambda calculus rewriting monads continuations control state effects transformation:2 analysis interpretation partial evaluation program:4 calculation applications:2 domain specific symbolic methods tools ai distributed web databases xml scientific numerical graphical user multimedia scripting system administration security education:2 pearls elegant instructive fun essays solicits experience:2 reports short provide evidence really works describe obstacles kept organisation history affiliated contest related publicity chair текст саита конференции sun september:2 fri:3 october:2 nijmegen:8 netherlands:2 toggle navigation attending venue van valk hotel tracks:2 artifacts:2 organization committees:2 organizing committee:2 track contributors people index search series:2 sign:2 photo:6 michielverbeek:2 skyline:2 sunset:2 waal:4 waterfront:2 city:2 looinl bridges panorama ben bender historic:2 grote:2 markt:2 waagh central roger:2 veringmeier:2 kruittoren:2 kronenburgerpark medieval park floodplain:2 wide view valkhof:2 chapel:2 waalbrug:2 winter main:3 research full range take:3 place:3 sunday:2 friday:2 monday tuesday wednesday located:2 thursday planned person:2 talks recorded placed youtube remote presentations available authors cannot attend due unavoidable reasons travel restrictions plan recordings important:2 dates:2 till thu:4 jul:2 feb mon:2 apr:2 reviews released author response notification:2 conditional acceptance tue:2 jun:2 revised final camera ready dec",
       "sw": "formal semantics lambda calculus rewriting type theory monads continuations control state effects transformation analysis interpretation partial evaluation program transformati"
+    },
+    {
+      "id": "9e4952539aa6",
+      "title": "Non-Archimedean methods in complex geometry",
+      "organizer": "American Institute of Mathematics",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-10-18",
+      "event_end": "2027-10-22",
+      "submission_deadline": "2027-04-22",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aim_workshops",
+          "source_name": "American Institute of Mathematics (workshops)",
+          "url": "https://aimath.org/workshops/nonarchcomplex-1436/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "K-stability and canonical metrics",
+        "Degenerations of Calabi–Yau manifolds and the SYZ Conjecture",
+        "Algebro-geometric and tropical aspects of degenerations"
+      ],
+      "keywords": [
+        "complex geometry",
+        "non-archimedean geometry",
+        "canonical metrics",
+        "k-stability",
+        "yau-tian-donaldson conjecture",
+        "calabi-yau manifolds",
+        "syz conjecture",
+        "monge-ampère equation",
+        "tropical geometry",
+        "logarithmic geometry",
+        "berkovich spaces",
+        "skeleton",
+        "mirror symmetry",
+        "algebraic geometry",
+        "geometry"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов oct:4 organizers mattias:2 jonsson:2 valentino:2 tosatti:2 yueqiao:2 non:6 archimedean:5 methods:2 complex:2 geometry:6 american institute mathematics dates organized applications open:3 apply:2 april sign sponsored nsf devoted main topics stability:3 canonical:3 metrics:3 recent:2 resolution:2 yau:6 tian donaldson conjecture:3 general form:2 reveals deep connections existence:2 various flavors latter typically understood:2 algebro:2 geometric:2 condition valuations trivially valued fields:2 topic understand connection different notions transcendental setting kahler:2 manifolds:5 another circle ideas compact degenerations:3 calabi:4 syz:5 polarized family parametrized punctured unit disc meromorphic puncture powerful conjectures:2 strominger zaslow kontsevich:2 soibelman:2 gross:2 wilson give strong predictions equipped:2 ricci flat metric least maximally:2 degenerate:2 families:3 involve notably monge ampere equation seen great progress:2 work yang weak plan situation part considering special cases looking intermediate degeneration:3 tropical:2 aspects important property berkovich spaces contracted onto subspace piecewise affine:2 structure:2 called skeleton:4 inspired mirror symmetry defined essential varieties nontrivial pluricanonical conjectured topologically equivalent base fibration furthermore wide ranging program siebert reconstructed logarithmic questions:2 remain example determining homeomorphism type hyperkahler run style participants:2 problems:4 begins posted website specific:2 hope making ambitious influence future activity field lectures focused familiarizing background material leading schedule discussion parallel working information email"
+    },
+    {
+      "id": "69552e33e05d",
+      "title": "Conference on Natural Language Processing / Konferenz zur Verarbeitung natürlicher Sprache 2027",
+      "organizer": "German Society for Computational Linguistics and Language Technology (GSCL), Special Interest Group on Computational Linguistics of the German Linguistic Society (DGfS-CL), Austrian Society for Artificial Intelligence (asai), Swiss Association for Natural Language Processing (SwissNLP)",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-09-06",
+      "event_end": "2027-09-09",
+      "submission_deadline": "2027-04-25",
+      "location": "Trier",
+      "format": "In person",
+      "official_url": "https://cl-trier.github.io/konvens-2027",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4072/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Workshops, Tutorials, and Shared Tasks (GermEval)",
+        "Main Conference",
+        "Welcome Reception",
+        "Social Event",
+        "Attribution of text using explainable linguistic measurements",
+        "Describing patterns that set synthetic language apart from human language",
+        "Assessing the impact of generated text on corpora and research instruments",
+        "Linguistic fluency and ecological validity",
+        "Lexical-semantic regularities",
+        "Black-box detectors",
+        "Language models as research instruments",
+        "Minority perspectives",
+        "Smaller language communities",
+        "Orthographic and lexical variation",
+        "Low-resource languages",
+        "Socially loaded discourse"
+      ],
+      "keywords": [
+        "natural language processing",
+        "computational linguistics",
+        "language models",
+        "synthetic text",
+        "linguistic diversity",
+        "machine learning",
+        "artificial intelligence",
+        "text generation",
+        "dialect",
+        "sociolect",
+        "minority languages",
+        "low-resource languages",
+        "lexical semantics",
+        "pragmatics",
+        "morphosyntax"
+      ],
+      "event_kind": "Conference",
+      "tw": "pleased:2 announce:2 edition:2 konferenz:5 zur:5 verarbeitung:5 naturlicher:5 sprache:5 konvens:6 organized:2 auspices:2 german:5 society:6 computational:7 linguistics:7 language:15 technology:2 gscl:2 special:3 interest:2 group:2 linguistic:10 dgfs:2 austrian:2 ai:2 asai:2 swiss:2 association:2 natural:5 processing:5 swissnlp:2 take:2 place:3 trier:4 germ linguist list fri dec:2 confs germany:3 editor issue valeriia:2 vyshnevetska date:3 kai:2 kugler:2 kuglerk subject mail message friend short title theme:3 diversity:6 world:3 synthetic:6 text:8 sep:2 location contact:2 email:2 protected meeting:2 url field:2 september:7 close thematic collaboration university luxembourg scope held amid emergence models:6 ability produce unprecedented scale new category:2 changing analyze patterns:2 novel content provide grounds developing exchanging ideas attribution explainable measurements describing set apart human:3 lexical:4 morphosyntactic semantic:3 pragmatic levels assessing stake generated:2 flows back corpora platforms research:3 instruments:2 relies fluency equal ecological validity tends polished regular normative people actually smooths away abbreviations typos informal constructions discourse:2 instruction tuned instance gravitate informationally dense noun heavy register fail reproduce stylistic variation:2 separates genres even regularities hold narrow:2 training:3 window developed methods describe differences transparently rather:2 leaving distinction machine black box detectors generalize poorly unseen domains generators adversarial rewrites holds annotators simulated social:2 media users survey respondents outputs need:2 benchmarked authentic data:2 stand beyond attributing texts contemporary describes compress dialects sociolects minority perspectives smaller communities fluent homogeneous:2 default:3 becomes reference material recursive model output measurably reduces syntactic erases tails original distribution ways hard see harder reverse orthographic small semi standardised languages:4 systematic structure:2 noise precisely overwrites validation done english carry low resource dedicated resources llms still struggle socially loaded makes multilingual linguistically focused community fitting discussion point luxembourgish walloon french melting pot cultures choice carries questions identity belonging program schedule mon:3 full:2 day:3 tue:3 half:2 tutorials:3 shared:3 tasks:3 germeval thu days main:2 reception wed important dates:2 note times especially central european time:2 europe berlin cet utc:2 winter cest summer unless stated otherwise local given january sun:4 february acceptance:2 notification:2 august camera:2 ready:2 april july:2 detailed"
     },
     {
       "id": "92c178831374",
@@ -31177,6 +36259,106 @@ window.CONF_DATA = {
       "tw": "ленты анонсов type embo:7 date:2 label september:4 city chania:3 crete:3 country greece:2 status open browser support:2 disabling javascript menu speakers:2 programme:4 contact location:2 years:2 sumo:5 discovery:2 translation childcare grants:3 travel:2 accessibility sustainable:2 meeting:2 june:6 chosen:2 participants:4 notified:2 payment:5 july:4 apply:2 embosumo download:2 calendar invitation poster:2 sumoylation:2 central regulator cellular homeostasis key:2 roles gene expression genome:2 stability:2 immunity:2 stress:2 responses cell fate growing relevance:2 cancer:2 neurodegeneration:2 disease processes creating:2 new:3 opportunities:2 translate fundamental insights:2 biology therapeutic strategies marking since bring together:2 leading researchers mammalian plant fields discuss latest advances signalling:2 foster exchange:2 discoveries mechanistic systems cover emerging methods molecular mechanisms transcription chromatin regulation dna repair infection biomolecular condensates approaches target pathways beyond themes:2 provide:2 broad perspective field evolved heading next scientific:6 ideas collaborations career:2 stages hosted center orthodox academy oac:5 situated exceptionally beautiful overlooking mediterranean sea image:2 credits header xxx photo:2 nicolas thoma keystone christian beutler matthias wirth umg frank stefan kimmel courses:2 selected:2 excellent quality:2 timelines provision good networking activities speaker gender:3 diversity:2 least must:2 underrepresented organisers:2 encouraged:2 implement measures make environmentally students:3 postdocs:3 accommodation:9 eur:7 shared:3 double:3 room:7 single:4 academic:3 industry online application:2 regular participation:2 full:4 lunches dinners coffee breaks refreshments scheduled airport:2 shuttle services departure designated times half day organized bus excursion excluding:2 nights:2 limited confirmed following:2 participant:3 selection:3 note fees listed exclude applicable:2 vat:2 final price required:3 communicated successful applicants:5 confirm information short:4 motivation:2 statement:2 regarding wishing considered:3 grant fee:3 waiver asked justification financial reference letter accepted receive instructions system confirmation place:2 package:2 completed according details provided allocated corresponding option included cancellation:2 policy requests submitted:3 writing later refunded:2 less administrative amount cancellations received criteria rolling basis early take:2 account stage development geographical balance:2 overall group talks:2 flash reviewed guidelines longer words title author names affiliations clearly summarize work presented brief background question objective main approach significance relevant"
     },
     {
+      "id": "7ca095662500",
+      "title": "Habiter le geste : le corps narrateur",
+      "organizer": "l’Observatoire des mémoires autobiographiques orales, écrites et iconographiques (Mediapolis.Europa ass. cult.) et Mnemosyne revue scientifique (Presses universitaires de Louvain – UcL)",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": "2027-11-05",
+      "submission_deadline": "2027-06-15",
+      "location": "Rome",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url",
+        "event_start_not_in_text"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138326/habiter-le-geste-le-corps-narrateur.html",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Le corps comme lieu privilégié de la construction de soi",
+        "Pratiques à travers lesquelles le sujet se constitue par le biais du corps",
+        "Body art",
+        "Pratiques sportives",
+        "Méthodologie de l’observation scientifique",
+        "Descriptions littéraires",
+        "Le souci de soi",
+        "L’Herméneutique du sujet",
+        "Discours de la méthode",
+        "Marsile Ficin",
+        "Tommaso Campanella",
+        "Michel de Montaigne",
+        "Baruch Spinoza",
+        "Friedrich Nietzsche",
+        "Phénoménologie de la perception",
+        "La Promenade",
+        "Essai sur la fatigue",
+        "Le Système périodique",
+        "Tentative d’épuisement d’un lieu parisien",
+        "The Philosophy of Andy Warhol",
+        "Journal of Researches",
+        "Éloge de l’imperfection",
+        "Cahiers de laboratoire",
+        "Carnets scientifiques",
+        "Écrits de recherche"
+      ],
+      "keywords": [
+        "embodiment",
+        "narrative",
+        "autobiography",
+        "identity",
+        "subjectivity",
+        "practice",
+        "transformation",
+        "memory",
+        "stoicism",
+        "epicureanism",
+        "phenomenology",
+        "perception",
+        "experience",
+        "self-formation",
+        "introspection"
+      ],
+      "event_kind": "Conference",
+      "tw": "habiter:3 geste:3 corps:15 narrateur:4 colloque:2 novembre:2 organise:2 par:9 observatoire:2 memoires:2 autobiographiques:2 orales:2 ecrites:2 iconographiques:2 mediapolis:2 europa:2 ass:2 cult:2 mnemosyne:2 revue:2 scientifique:3 presses:2 universitaires:2 louvain:2 ucl:2 comme:11 lieu:7 privilegie:5 construction:6 soi:14 dans:14 contemporaneite:2 est:4 progressivement:2 impose:2 lire suite sur:6 fabula rome:2 date tombee juin italie bsmc biblioteca storia moderna contemporanea palazzo mattei giove caetani voir:2 facebook:2 bluesky linkedin publie decembre faculte lettres universite lausanne source beatrice barbalato plus:4 simple:2 support:2 identite:5 objet:2 representation tend configurer espace elaboration experience:7 observation:4 transformation:5 subjective cet appel:3 contributions:2 propose interroger recit autobiographique dimension:3 fondatrice dela conception:4 entendue developpement unitaire recapitulatif oriente maniere:2 teleologique attention:2 portera pratiques:7 travers:5 lesquelles:2 sujet:9 constitue:2 biais dynamique:2 faite exercice:2 repetition reflexion peut:2 manquer evoquer body art orlan marina abramovic autres:2 qui:6 represente expressions radicales cette:3 perspective:2 envisage surtout travail procede moins exposition publique que:2 processus:3 interiorisation pense ici aux:2 sportives methodologie minutie descriptions litteraires:2 font lente accueille issues differents champs disciplinaires traditions:3 recherche importe effet pas:3 particulier:2 mais bien formes discursives construit:2 temps:2 partir propre corporelle:2 cogito:2 hermeneutique cours college france michel:2 foucault:3 montre comment:2 souci:2 tradition greco:2 romaine:2 deploie ensemble techniques visant gouverner esprit contribuant formation:3 individu constitution exercices:2 choix disciplines quotidiennes parallele pierre hadot:2 souligne combien philosophie antique etait indissociable vivre spirituels orientes vers leurs perspectives respectives montrent subjectivite:2 forger technologies profondement enracines stoicienne epicurienne reflexions consacre histoire:2 occidentale moment cartesien signale etape decisive redefinition rapport:2 entre verite discours methode rene descartes confere pensee role fondateur privilegiant conscience:3 pensante res:2 cogitans extensa modele fait rationnelle principe personnelle toutefois coexiste avec:2 philosophiques culturelles ont:2 mis accent vecue vie constante traverse antiquite renaissance jusqu:2 aujourd hui marsile ficin tommaso campanella montaigne baruch spinoza friedrich nietzsche phenomenologie:2 maurice merleau ponty perception:2 emerge:2 etre humain epuise reflexive apparait plutot realite incarnee continuellement faconnee experiences relations entretient monde:2 meme celle prend forme:2 transforme raconte nombreuses uvres artistiques scientifiques xix siecles donne narrative robert walser:2 promenade peter handke essai fatigue passant primo levi systeme:2 periodique entrelacement marchant travaillant observant souvenant enregistrant manifestations infimes centralite substitue ainsi processuelle existence envisagee pratique incessante chez marche portee choses modestes ordinaire constituent moi peri"
+    },
+    {
       "id": "4e266e9b38af",
       "title": "2nd Asia Economics and Policy Forum (AEPF2027)",
       "organizer": "East Asia Research",
@@ -31808,6 +36990,85 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "дата календаре источника начало события или срок подачи 52nd:4 iupac:17 world:7 polymer:18 congress:11 macro:7 take:2 place:3 strasbourg:8 convention:3 center:4 france:5 august:2 organized:4 every:2 years:2 post appeared international:8 union:3 pure:3 applied:5 chemistry:11 contact:2 profile login join iypt shop secretariat:2 box:3 research:3 triangle:2 park:2 usa:2 search year endorses large number independently symposiums cover wide range specialized topics:2 endorsement attests quality scientific:4 program:3 indicates host country assurance scientists countries participate see:2 details addition calendar:3 webinars related:2 specific projects joint activities associated organizations click want:2 past aug:4 navigation:2 16th:2 crop:2 protection:2 auspices division premier dedicated:2 science:6 brings together leading researchers academia industry:2 worldwide share:2 latest advancements innovations:2 provides dynamic:2 platform:3 interdisciplinary collaboration fostering dialogue fundamental sustainable materials:4 circular economy emerging technologies:2 ai:2 plenary keynote lectures parallel symposia poster:4 education:2 inspire new:3 ideas partnerships future:2 polymers:4 society:2 subsections frontiers horizons characterization advances processing composite experimental physics theory modeling progress responsive systems energy applications:3 biological medical environmental challenges industrial chains knowledge advancing key dates january open march oral:3 april:2 notification:2 acceptance:2 presenters:2 early bird regular fee organizers contacts committee:2 chair:2 daniel grande cnrs:3 institut:2 charles:2 sadron:2 email:4 protected:4 local organizing delphine chan seng general inquiries:2 website:4 supported french:3 national group gfp jean marie lehn foundation chemical scf add google:2 icalendar outlook:2 live date time:2 tags venue bordeaux map category rendez vous bioinspiration biobased winter dec:2 blends eurofillers jun:2 jul:2 subscribe newsletter news update follow copyright rights reserved wordpress:2 development:4 custom:4 programming:3 theedigital:2 текст саита конференции shopify another business:2 ecommerce store longer fully meeting needs:2 help:2 understand size fits solution:2 doesn always work application experienced team:2 determine create:2 tailored achieve goals accelerate growth improve:2 productivity efficiency:2 elevate customer experiences stand crowd enhance look completely original design provide visitors:2 elevated experience:3 user eliminate roadblocks portals streamlined need increase:2 internal integrate automation solutions inventory management tracking effi"
+    },
+    {
+      "id": "243d388fd08d",
+      "title": "2027 North American Winter Meeting",
+      "organizer": "Econometric Society",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-01-03",
+      "event_end": "2027-01-05",
+      "submission_deadline": "2026-04-26",
+      "location": "Washington, DC",
+      "format": "In person",
+      "official_url": "https://app.oxfordabstracts.com/stages/78359/submitter",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "econometric_meetings",
+          "source_name": "Econometric Society (meetings and schools)",
+          "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/01/03/2027-North-American-Winter-Meeting-Washington-DC",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "contributed papers",
+        "invited papers",
+        "individual papers"
+      ],
+      "keywords": [
+        "econometrics",
+        "economic theory",
+        "macroeconomics",
+        "microeconomics",
+        "financial economics",
+        "regional activities",
+        "social sciences",
+        "quantitative economics",
+        "political economy",
+        "economic modeling",
+        "econometric society",
+        "north america",
+        "united states",
+        "economic policy",
+        "applied econometrics"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов january:4 marriott marquis pleased announce north:5 american:5 winter:5 meeting:6 take:2 place:2 washington:6 usa jan:2 part:2 allied:2 social:2 science associations assa:2 program:5 chair:2 anna:2 mikusheva:2 united states association:2 sunday:2 monday tuesday econometric:5 society:6 sciences consist contributed committee:3 contributions form individual note:2 submitted:2 listed areas additionally person present author:2 several least included must member:3 yet join prospective contributors april:2 site important dates open march close members vivek bhattacharya northwestern:3 university:19 corina boar new:3 york:3 giulia brancaccio dan cao georgetown arun chandrasekhar stanford:2 denis chetverikov california:2 los angeles gabriel chodorow reich harvard laura doval columbia georgy egorov jesus fernandez villaverde pennsylvania tatiana homonoff pat kline berkeley anton kolotilin unsw sydney amanda kowalski michigan:2 kalina manova college london matthew masten duke andriy norets brown doron ravid paola sapienza frank schilbach david thesmar viktor todorov christian wolf questions support:2 contact ritu johorey email protected general share regional activities follow econtheory:2 ecmaeditors:2 editors:2 econometricsoc theeconometricsociety econometricsociety become"
     },
     {
       "id": "fbd43be16611",
@@ -33536,6 +38797,102 @@ window.CONF_DATA = {
       "tw": "international:2 council:2 central:3 east:3 european inquiry sitemap home australian:6 national:8 university:18 centre:4 arabic:2 islamic:3 held:2 jan:2 canberra:4 australia:3 back list president:3 iccees:3 matthias neumann school history:2 anglia norwich uk icceescouncil information slavic eurasian:2 research:3 center hokkaido sapporo japan:2 slav hokudai copyright текст информационного письма aaeas:8 cfp pdf 18th:2 biennial:2 australasian association euro asian chaos order:2 negotiating multipolarity diversity eurasia:7 hosted arab middle asia january brings together:2 scholars area political:2 science ir:2 economics sociology anthropology cultural linguistics cognate disciplines discuss aspects life supercontinent iteration participants:6 reflect state:4 non:2 actors:2 inside adapted challenging conditions learned survive prosper prominent scientist former security:2 advisor zbigniew brzezinski famously predicted washington leadership bulk indefinitely remain geopolitical black hole mired bloodshed violence failure decades despite american hegemony going relative decline part world:3 defied gloom displayed infinite resourcefulness creativity solutions:2 problems governance economic development identity environment seem loggerheads universal west centric recipes necessarily render ineffective important:3 ways local:2 make sense past present future envision place polycentric roundtables individual related theme topics relevant programme:2 committee:2 consider full encouraged keynote strategic silence subtle resistance reconfiguration power professor:8 timur dadabaev director special:2 program:2 japanese tsukuba swedish guest lund concurrently vice:2 rector innovation economy diplomacy ministry foreign affairs uzbekistan words name title affiliation september:2 organisers expect inform acceptance:2 october:2 dates notification issued names appear december fees standard members:3 students:2 notes exclusively face:2 campus virtual presentations foster academic discussion networking extensive live interactions host cover:2 morning tea:2 lunch afternoon days travelling lodging dinner expressions interest serve chairs send eoi publications authors selected presented publish journal issues edited book phd student awards announced end convenor associate:3 kirill nourzhanov milenko petrovic canterbury:2 alexandr akimov griffith emeritus:2 graeme gill sydney reuel hanks oklahoma evgeny pavlov anna taitslin natasha wilson melbourne administrative support team gulshat rozyyeva otabek akromov"
     },
     {
+      "id": "6091cedab461",
+      "title": "2027 CSW Asia Meeting",
+      "organizer": "Lahore University of Management Sciences",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-01-14",
+      "event_end": "2027-01-17",
+      "submission_deadline": "2026-09-26",
+      "location": "Lahore",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "econometric_meetings",
+          "source_name": "Econometric Society (meetings and schools)",
+          "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/01/14/2027-CSW-Asia-Meeting-Lahore-Pakistan",
+          "published_date": null
+        }
+      ],
+      "country": "Pakistan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Pakistan's development priorities",
+        "Pathways to Development Policy Dialogue",
+        "Evidence-based approaches",
+        "Econometric Society",
+        "Regional Activities",
+        "Paper submission",
+        "Membership",
+        "Share",
+        "Follow Us",
+        "Become A Member",
+        "Paper Presenters to Register",
+        "Release of Preliminary Program",
+        "Decision Notifications & Registration Open",
+        "Submissions Close",
+        "Submissions Open",
+        "Plenary Speakers/Lectures",
+        "Program Committee Members",
+        "Organizing Committee Members",
+        "Econometric Society General Support"
+      ],
+      "keywords": [
+        "econometrics",
+        "development economics",
+        "policy dialogue",
+        "pakistan",
+        "asia",
+        "south asia",
+        "emerging markets",
+        "economic growth",
+        "regional economics",
+        "econometric society",
+        "development",
+        "evidence-based",
+        "policy",
+        "practitioners",
+        "political science"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов january:6 lahore:18 university:55 management:11 sciences:9 pleased:2 announce:2 csw:6 meeting:6 asia:5 region:2 take:3 place:3 pakistan:8 program:4 committee:6 chair:4 atif:2 mian:3 cerp:9 princeton:4 email:2 protected:2 organizing:3 maroof:3 syed:5 econometric:5 society:5 ames:3 central south:2 west lums:6 jan:2 path2dev policy:2 dialogue:2 hosted association pathways:2 development:4 days followed dedicated bringing together researchers policymakers practitioners discuss evidence approaches priorities important dates open:3 july:2 close extended september:2 decision notifications november:2 presenters register release preliminary december plenary speakers lectures asim:3 khwaja:2 harvard:3 imran rasul college:5 london:5 leonard wantchekon host members:2 faisal bari ali:3 cheema uzair junaid sarah khan:7 american:3 shandana:2 mohmand:2 ids hadia majid rabea malik:3 ideas ijaz:3 nabi igc cdpr farah:2 said:2 mhrc mehr tiwana general support scientific farzana afridi indian:2 statistical:2 institute:3 delhi:3 izza aftab government manitoba uzma afzal rmit hamna ahmed:2 school:8 economics:6 tahir andrabi pomona sher afghan asad minahil ottawa ritwik banerjee iim:2 bangalore sheheryar banuri east anglia reza baqir alvarez marsal sabrin beg delaware lorenzo caliendo yale michael callen choudhary loughborough mausumi joyee deb new:5 york:3 tomoki fujii singapore:4 julian giovanni federal:3 reserve:3 bank:2 saad gulzar erum haider wooster hasanain aamir rafique hashmi national:2 calgary iftikhar hussain:2 sussex:2 karrar bulgaria syeda:2 shahbano occidental asadul islam monash:2 saqib jafarey city george tarun jain ahmedabad amen jalal daiji kawaguchi tokyo:2 adnan qadir muhammad yasir pittsburgh osama shafaat yar syracuse kennedy gizem kosar jing yao amber hong kong science technology haoming liu mahreen mahmud exeter adeel:2 oxford:2 ammar aiddata zahra:2 mansoor bristol:3 sultan mehmood economic moscow shehzad emory rinchan mirza kent abhiroop mukhopadhyay tareena musaddiq michigan:2 hassan naqvi sanval nasim colby jawwad noor boston ahyan panjwani board governors pirzada javaeria qureshi illinois chicago warda riaz nina roussille yasuyuki sawada crepe abu shonchoy florida international siddique cory smith maryland murtaza former sbp imf tariq gabrielle vasey concordia waqar wadho mazhar waseem manchester javed younas sharjah hasin yousaf wales basit zafar process submitted:2 electronically pdf format person:2 present allowed author:2 multiple least must member:2 join renew membership click share regional activities follow econtheory:2 ecmaeditors:2 editors:2 econometricsoc theeconometricsociety econometricsociety become"
+    },
+    {
       "id": "31351a560127",
       "title": "The Public Sphere in the Age of Algorithms -Artificial Intelligence and Political Communication",
       "organizer": "LabCom - University of Beira Interior (UBI)",
@@ -34818,6 +40175,105 @@ window.CONF_DATA = {
       "tw": "ленты анонсов tsinghua:6 pbcsf:4 winter:2 finance:7 forum:5 beijing:3 china:4 december:4 host year focuses research:2 interactions financial:7 markets:2 intermediaries policy:4 macroeconomy evolving global architecture high quality theoretical empirical emerging economies particularly focus required small highly selective parallel ample time:2 discussion separate invitation closed door roundtable held bringing together academic researchers senior participants regulatory community topics:2 interest limited macro:2 asset pricing intermediation stability monetary fiscal international geoeconomics capital real economy digital ai system guidelines complete pdf format must written english fee send subject line title important dates october:2 notification acceptance organizing program committee yan bai university:6 rochester chinese hong kong kaiji chen emory kai pbc:2 school:2 vincenzo quadrini southern california xiaoyan zhang inquiries"
     },
     {
+      "id": "76b26f271959",
+      "title": "2026 Delhi Winter School",
+      "organizer": "Center for Development Economics, Department of Economics, and Delhi School of Economics, University of Delhi",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2026-12-11",
+      "event_end": "2026-12-13",
+      "submission_deadline": "2026-10-18",
+      "location": "New Delhi",
+      "format": "In person",
+      "official_url": "http://econdse.org/winter-school-2026",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "econometric_meetings",
+          "source_name": "Econometric Society (meetings and schools)",
+          "url": "https://www.econometricsociety.org/regional-activities/schedule/2026/12/11/2026-Delhi-Winter-School",
+          "published_date": null
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Empirical Microeconomics",
+        "Micro-econometrics",
+        "Welfare Analysis",
+        "Labor Economics",
+        "International Trade",
+        "Economic Geography",
+        "Macroeconomics",
+        "Political Economy",
+        "Behavioral Economics",
+        "Economic Theory",
+        "Game Theory",
+        "Social Evolution",
+        "Matching",
+        "Monetary Policy Transmission",
+        "Tropical Cyclones",
+        "Learning Outcomes",
+        "Insolvency and Bankruptcy Code",
+        "Denomination-Convertibility Frictions",
+        "Carbon Borders",
+        "Boardroom Networks",
+        "Climate Risk Diffusion",
+        "Capital Flows",
+        "Political Connection",
+        "Public Goods",
+        "Housing Deprivation"
+      ],
+      "keywords": [
+        "economics",
+        "development",
+        "econometrics",
+        "india",
+        "emerging markets",
+        "political economy",
+        "microeconomics",
+        "macroeconomics",
+        "behavioral economics",
+        "game theory",
+        "trade",
+        "labor",
+        "capital flows",
+        "monetary policy",
+        "political science"
+      ],
+      "event_kind": null,
+      "tw": "ленты анонсов december:8 pleased:2 applications:2 attend:2 delhi:18 winter:7 school:16 hosted:2 center:2 development:7 economics:23 department:5 university:14 program:4 bring:2 together:2 leading:2 economists:2 series:2 lectures:3 days:2 feature:2 presentations:3 contributed:5 junior:4 scholars:4 information:4 announced:3 shortly:2 speakers:3 debopam:4 bhattacharya:4 cambridge:3 david:4 dorn:4 unive zurich:2 botond:3 koszegi:3 bonn:2 georg:3 noldeke:3 basel:2 organizing:2 committee:2 anish:2 gupta:4 dharmveer:2 vishruti:2 sourav:2 sarkar:2 chair:2 email:3 protected share meetings schools follow econtheory:2 ecmaeditors:2 editors:2 econometricsoc theeconometricsociety econometricsociety econometric:6 society:7 become member текст саита:2 конференции organized centre:5 home:2 area:4 expertise:4 empirical:2 microeconomics:2 micro:2 econometrics:2 welfare:2 analysis:2 view:5 academic:4 profile:4 labor:2 international:2 trade:2 economic:4 geography:2 macroeconomics political:2 economy:2 behavioral:2 theory:6 microeconomic:2 game:2 social:2 evolution:2 matching:2 association:2 jointly eld held new:2 programme:2 pair set selected graduate students:4 faculty strongly encouraged:2 person present though authorship several permitted must submitted electronically:2 pdf:4 format:2 early:2 details later date:3 submitting ws2026:3 members join visit research india:4 low:2 middle income countries classi cation membership fee:6 nominal usd:3 extended oct decision nov dec forms gle cj9m48jnv4ptn5wa9 category presenting:4 attending:4 overseas:2 equivalent:2 participants:2 payment:2 instructions link pay:4 completing transaction:3 take screenshot confirmation note need complete form:3 unable online enter venue field desk fill last 2nd ist list accepted:3 schedule contact telephone location google maps policies terms conditions presentation jayalakshmi trivandrum rajit biswas srikanta kundu"
+    },
+    {
       "id": "0ff6809be347",
       "title": "Bibliothèques en langues étrangères : histoire(s) d'un phénomène socioculturel (XIXe-XXIe siècle)",
       "organizer": "Jean-Charles Geslot (UVSQ) et Nicolas Pitsos (BULAC)",
@@ -34892,6 +40348,89 @@ window.CONF_DATA = {
       "event_kind": "Conference",
       "tw": "ленты анонсов juin:7 appel:2 communications:4 colloque:5 organise:2 par:5 jean:2 charles:2 geslot:2 uvsq:3 nicolas:2 pitsos:2 bulac:3 vous etes ici chcsc manifestations:2 scientifiques appels mis jour imprimer version pdf bibliotheques:13 langues:7 etrangeres:5 histoire:7 phenomene socioculturel xixe xxie siecle:2 campus guyancourt:2 etude:3 inscrit dans:11 champ disciplinaire situe carrefour culturelle:3 sociale savoirs imaginaires politiques pratiques culturelles ces:14 etablissements:3 projets:2 qui:5 sous tendent leurs:6 usages perceptions ont:4 evolue meme temps que:4 societes naitre fait vivre sein cet ensemble institutionnel representent:2 categorie:2 part entiere tels bibliotheque:6 polonaise universitaire civilisations avant elle biulo orientales centres culturels cervantes camoes institut italien association tourgueniev ukrainienne simon petlura ima contemporaine:2 sont:3 seulement certains exemples illustrant cette:2 consacre pour:2 periode fin xviiie nos jours ainsi:2 collections:7 non specialisees domaine elles:9 soient publiques privees vise contribuer:2 ecriture reconstituant trajectoires acteurs donateurs:2 bibliothecaires bienfaiteurs retracant fondateurs batiments:2 construits deja existants convertis lieux:2 accueil interrogeant outils:2 methodes classification constitution etudiant maniere dont institutions:2 ete:2 implantees tissu urbain social local beneficiant parfois rayonnement echelle:2 plus:3 large propositions:2 pourront:4 aux:3 questionnements suivants sans caractere exclusive comment:4 constituees quel:3 etait role:2 individuels institutionnels quelle:3 mesure peuvent constituer diplomatie fut emigration exil:2 dissidence politique creation:2 est:3 hebergent classement reflete lecture perception monde participent volonte rendre intelligibles enjeux geopolitiques leur:3 epoque notamment:3 contexte colonial:2 post profil sociologique publics:2 frequentent conformite vises initialement place lecteurs lectrices issues:2 immigration personnes:2 refugiees membres communautes:2 enseignants etudiantes sociabilite diverses inserent paysage culturel ville accueille quelles interactions formes:2 dialogue avec societe locale travers actions valorisation autres:2 concerner approche monographique etudes cas bien:2 inscrire petite egalement proposer reflexions type methodologique sur possibilites sources:2 etre:2 presentees historiennes historiens specialistes issus disciplines milieu professionnel benevoles impliquees gestion animation modalites soumission calendrier page maximum indiqueront problematique principales idees propose developper adequation divers axes definis dessous utilisees seront:2 accompagnees breve bio bibliographie contributeur contributrice adresser jusqu octobre conjointement reponses adressees courant mois novembre deroulera universite versailles saint quentin yvelines site partie frais pourra prise charge organisation",
       "sw": "dans:2 quelle:2 mesure ces:3 collections:2 peuvent elles constituer outils diplomatie culturelle quel fut role emigration exil:2 dissidence politique creation etablissements comment classement reflete lecture perception monde est place lecteurs lectrices issues immigration"
+    },
+    {
+      "id": "55f021bfaab9",
+      "title": "Jewish Religious Life During the Holocaust: An Exploration of Essential Primary Sources",
+      "organizer": "The Programs on Religion and the Holocaust at the United States Holocaust Memorial Museum and the Centre for Jewish Studies, University of Manchester, UK",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-05-18",
+      "event_end": "2027-05-20",
+      "submission_deadline": "2026-10-20",
+      "location": "University of Manchester, UK",
+      "format": "In person",
+      "official_url": "https://ushmmfellowships.smapply.io/prog/jewish_religious_life_during_the_holocaust_an_exploration_of_essential_primary_sources_research_workshop_and_edited_volume_/",
+      "site_is_form": true,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ushmm_conferences",
+          "source_name": "USHMM Mandel Center (conferences and workshops)",
+          "url": "https://www.ushmm.org/research/about-the-mandel-center/initiatives/religion-holocaust/jewish-religious-life-primary-sources",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "wartime rabbinic responsa",
+        "Nazi policies",
+        "spiritual resistance",
+        "questions of conversion in wartime",
+        "Jewish religious life in ghettos",
+        "wartime rabbinical networks",
+        "religious identities of those in ‘mixed marriages’",
+        "postwar questions around required death rituals"
+      ],
+      "keywords": [
+        "holocaust",
+        "jewish religious life",
+        "primary sources",
+        "rabbinic responsa",
+        "spiritual resistance",
+        "ghettos",
+        "concentration camps",
+        "conversion",
+        "death rituals",
+        "auschwitz",
+        "auschwitz-birkenau",
+        "auschwitz concentration camp",
+        "religious identity",
+        "political science",
+        "religious studies"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов application:4 october:3 dates:2 location:2 university:8 manchester:7 uk:6 understudied:3 topic:3 jewish:14 religious:14 life:10 holocaust:22 variety:3 perspectives:3 source:6 bases:3 intend:2 publish:2 academic:3 press:2 volume:10 primary:11 sources:10 accompanying:2 essays:2 level:2 classroom:2 translations:2 needed:2 organized centre:3 start main content religion:4 applications:6 exploration:4 essential:4 programs:3 united:3 states:3 memorial:3 museum:3 research:5 intended:2 edited:6 image youth numbered buchenwald children:2 texts ose oeuvre secours aux enfants home:2 france ushmm courtesy claude judith feist hemmendinger share details:2 materials curriculum:2 vitae:2 brief:2 words:2 describing:2 present:3 confirmation:2 willing:3 participate:3 project:3 apply:3 seek:2 range:3 topics:2 wartime:5 rabbinic:2 responsa:2 specific:2 issues:3 nazi:2 policies:2 spiritual:2 resistance:2 questions:4 conversion:2 ghettos:2 concentration:2 camps:2 limitations:2 challenges:2 thereof:2 rabbinical networks identities mixed marriages postwar around:2 required death rituals name overview structured presentation illuminate related:2 immediate aftermath roughly participants:5 cluster contextualizing explaining historical theological linguistic significance:2 broader make scholarly examination accessible non:2 specialists selected expected draft chapters january formal book developed following scholars career levels phd candidates senior faculty accepted must:2 online published previously english another language context evolves travel:2 lodging:2 local mandel:4 center:4 advanced:3 cover cost:2 direct participant institution duration provided defray meals incidentals directed supported lilly endowment inc hoffberger family:2 foundation joseph:2 janeal cannon section jack morton leading generator new knowledge understanding текст саита конференции fellowships opens edt:2 oct description take place wart"
     },
     {
       "id": "64c0619a65bc",
@@ -35176,6 +40715,96 @@ window.CONF_DATA = {
       "tw": "ленты анонсов date:2 january:4 location:2 john:4 college:4 cambridge:6 uk:4 target:2 audience:2 graduate:10 students:7 philosophy:17 mathematics:7 logic:11 wednesday october central:2 foundational:2 sub:2 disciplines:2 working:4 areas:6 struggle:2 access:2 forums:2 discuss:2 work:3 peers:2 provide:2 related:2 forum:2 additionally founded illc luca:3 incurvati:2 unrivalled opportunity interested formal:3 present representative nonexclusive list subdisciplines applications:2 epistemology:2 metaphysics:2 decision theory:4 methods science:2 longer words:2 footnotes appendices excluding references suitable minute presentation accompanied adjusted time:2 information:2 see текст саита конференции search site:4 embedded files skip:2 main:2 content navigation twentieth passed wish attend link register free due course keynote speakers:2 tim:2 button professor:2 ucl books tackled issues relationship model iterative conception set:2 fictionalist institute language:2 computation university amsterdam interest published extensively advocates new meaning called inferential expressivism tbd:6 organisers gratefully acknowledge support following sponsors aristotelian society:2 british:2 colloquium generosity continued existence severe threat thank google:4 sites:2 report:2 abuse:2 page:2 details updated cookies:2 deliver services analyze traffic shared agree learn got"
     },
     {
+      "id": "4a5a17bae9e5",
+      "title": "KIRDSA IV International Conference on Regional Development in South America",
+      "organizer": "KIRDSA",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-03-03",
+      "event_end": "2027-03-05",
+      "submission_deadline": "2026-10-30",
+      "location": "Santiago",
+      "format": "In person",
+      "official_url": "https://forms.gle/ego7J2R25H5cFg5s8",
+      "site_is_form": true,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "rsa_events",
+          "source_name": "Regional Studies Association (events)",
+          "url": "https://www.regionalstudies.org/events/2027kirdsaconf/",
+          "published_date": null
+        }
+      ],
+      "country": "Chile",
+      "region": "Latin America & Caribbean",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Innovation and development in territories specializing in extractive industries",
+        "Interaction and collaboration networks in innovation processes",
+        "Relatedness, productive specialization and technological diversification",
+        "Local development, clusters and industrial districts",
+        "Environmental challenges and green transitions",
+        "Migration, brain drain and brain circulation",
+        "Cities as poles of development, innovation and inequality",
+        "Global Value Chains, knowledge flows and diversification opportunities",
+        "Gender gaps in science in technology and innovation",
+        "Geopolitics, geoeconomics and regional development",
+        "Governance, decentralization and regional development",
+        "Theoretical contributions from the South",
+        "Regional Development and Sustainable Transitions in the Global South",
+        "Ecological Economics in South America – Regional Insights"
+      ],
+      "keywords": [
+        "regional development",
+        "south america",
+        "innovation",
+        "extractive industries",
+        "clusters",
+        "sustainable transitions",
+        "climate change",
+        "migration",
+        "governance",
+        "geopolitics",
+        "knowledge flows",
+        "gender inequality",
+        "ecological economics",
+        "labor markets",
+        "informality"
+      ],
+      "event_kind": "Conference",
+      "tw": "research:2 chile:20 date time start march:3 end international regional:9 development:11 south:7 america:3 held santiago:3 fourth organised kirdsa:4 association:2 network:3 bring:2 together:2 researchers:2 studying:2 creation:2 dissemination:2 knowledge:3 american:3 context:2 processes:4 territorial:2 approach:2 region:2 countries:3 contributions:4 related:2 exclusively:2 following:2 topics:2 innovation:7 territories:2 specializing:2 extractive:2 industries:2 interaction:2 collaboration:2 networks:2 relatedness:2 productive:2 specialization:2 technological:2 diversification:3 local:2 clusters industrial districts environmental challenges green transitions:2 migration brain:2 drain circulation cities poles inequality global:2 value chains flows opportunities gender gaps science technology geopolitics geoeconomics governance decentralization theoretical:2 applied methodological focus implications design public policies october fee attend confirmed activities:3 keynote:2 presentation ron boschma utrecht:3 university:4 anabel marin ids elisa giuliani universita pisa tbd meet:2 editors:2 thematic special:3 ss1 sustainable ss2 ss3 ecological economics insights ss4 climate change resilience latin labour markets informality adaptation information:2 coming soon check linkedin page see updated organisers andrea:2 belmartino:2 pablo:2 galaso:2 sergio:4 palomeque:3 booklet publish rsa:4 membership benefits location facultad:2 gobierno:2 universidad:17 ramon:2 carnicer:2 contact details republic uruguay:4 текст информационного письма pdf contents institutional:2 support:2 sponsorship:2 venue:2 scientific:2 committee:4 organizing:2 applications:2 speaker parallel round table young scholars poster cultural dates:2 important application process contacts concepci:2 cat:5 olica:5 del:3 norte:2 pontificia:2 partially funded anid fondecyt initiation grant carlos:2 bianchi rep:2 ublica:2 daniela cal nacional:3 mar plata argentina:3 univerdidad comillas spain renato garcia universidade estadual campinas brazil:2 andr niembro negro elix modrego valparaiso petralia netherlands igor tupy ipea veronica roberts san martin adri rodr:2 guez:2 miranda benjamin cornejo costas sprint:2 johannes uckler ludwig maximilians universit unchen germany eduardo hern andez sevilla miguel atienza sebastian baeza uniss italy felipe irarrazaval navarrete udelar",
+      "sw": "climate change regional resilience latin america labour markets informality adaptation"
+    },
+    {
       "id": "aab1fd0269fc",
       "title": "Media Theory Conference: Naples 2027",
       "organizer": "Simon Dawes & Tiziana Terranova",
@@ -35389,6 +41018,89 @@ window.CONF_DATA = {
       "tw": "african:5 literatures:3 materialities:2 institutions:2 translations:2 day celebrate launch language translation book series thursday friday march university georgia athens scholars literature:2 long interrogated read post cfp appeared association"
     },
     {
+      "id": "8aa99d09632e",
+      "title": "Witness to the Age of Extremes: The Life and Work of Father Robert Leiber, S.J. (1888-1967)",
+      "organizer": "United States Holocaust Memorial Museum, Pontifical Gregorian University, Yad Vashem",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-03-08",
+      "event_end": "2027-03-09",
+      "submission_deadline": "2026-10-31",
+      "location": "Rome",
+      "format": "In person",
+      "official_url": "https://ushmmfellowships.smapply.io/prog/2027_robert_leiber_conference/",
+      "site_is_form": true,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ushmm_conferences",
+          "source_name": "USHMM Mandel Center (conferences and workshops)",
+          "url": "https://www.ushmm.org/research/about-the-mandel-center/initiatives/religion-holocaust/witness-to-the-age-of-extremes",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The role of the Berlin Nunciature in Weimar Germany",
+        "Leiber’s relationships with other powerful clerics",
+        "Leiber’s role in conveying the details of the Holocaust",
+        "Leiber’s role as a scholar and teacher at the Pontifical Gregorian University",
+        "Reflections on Leiber’s legacy"
+      ],
+      "keywords": [
+        "holocaust",
+        "pope pius xii",
+        "father lieber",
+        "vatican ii",
+        "weimar republic",
+        "world war ii",
+        "political repression",
+        "german resistance",
+        "catholicism",
+        "nunciature",
+        "europe",
+        "papacy",
+        "religious history",
+        "political science",
+        "comparative politics"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов application:4 october:3 dates:2 march:3 location:2 pontifical:8 gregorian:8 university:8 rome:6 rediscover:3 father:14 leiber:24 crucial:3 historical:2 actor:2 deeply:2 spiritual:2 researcher:2 teacher:3 liaison:2 pope:7 pius:5 xii:5 world:6 powerful:3 leaders:3 mirror:2 times:3 lived:2 organized:2 yad:5 vashem:5 start main content religion:3 holocaust:15 witness:6 age:4 extremes:4 life:5 work:5 robert:6 programs:2 united:5 states:5 memorial:5 museum:5 applications:5 share overview details:3 materials curriculum:2 vitae:2 brief:2 words:2 apply:3 eugenio:2 pacelli:4 personal:4 secretary:3 unofficial:2 advisor:3 four:2 decades:2 days apostolic nuncio germany:2 cardinal:3 term holy:2 see:2 state years confidant:2 future:2 establishment:2 soviet:2 union:2 german:3 weimar:3 republic:2 rise:2 benito:2 mussolini:2 fascist:2 party:2 italy:2 spanish:2 civil:2 war:5 aftermath:2 europe:3 restructured:2 course:2 late:2 extraordinary took part privy changed taught:2 history:2 pontificia:2 universita:2 gregoriana:2 throughout:2 time:2 portion:2 housed:2 made:3 publicly:2 available:2 aspect limited role:5 berlin nunciature relationships:2 exchanges key political:2 response requests help victims repression 1930s clerics clandestine rescue jewish catholic groups intermediary resistance british attempted plots overthrow hitler conveying scholar reflections legacy correspondence augustin bea:2 path vatican scholars:2 career levels phd candidates senior online must travel:3 lodging:2 held person non local participants:2 jack:2 joseph:2 morton:2 mandel:3 center:3 advanced:3 cover cost:2 direct participant home institution duration provided defray ground transportation incidentals questions directed possible support centre judaic international institute research:2 israeli embassy текст саита конференции fellowships opens edt:2 oct description take place focuses",
+      "sw": "leiber:5 relationships exchanges key political:2 leaders europe response requests help victims repression 1930s role:2 advisor pacelli clandestine rescue jewish catholic groups world war intermediary german resistance british attempted plots overthrow hitler correspondence cardinal augustin bea path vatican"
+    },
+    {
       "id": "8876a82b7fc4",
       "title": "From America Sent: Reading Henry Miller Today",
       "organizer": "Sorbonne Université, Université Paris Nanterre, Henry Miller Memorial Library",
@@ -35544,6 +41256,100 @@ window.CONF_DATA = {
       "event_kind": "Conference",
       "tw": "ленты анонсов global:10 economy:3 undergoing profound structural change:2 geopolitical conflict shifts trade:11 economic:8 policy:5 technological:2 competition:4 reorganization production:2 supply chains:3 increasingly intertwined relations:2 become:2 closely linked security:4 technology:2 finance:10 geoeconomics:5 essential perspective understanding:2 evolution international:21 mechanisms:2 transmission channels consequences changes critical trajectory world:6 new:6 challenges facing governance:3 hese developments reshaping:5 scope:2 context:2 economics:5 deepening interplay investment growth:3 industrial:3 networks raising set empirical theoretical questions field series:2 disputes:4 globalization:2 held eight:2 consecutive:2 years:2 since broaden trends:3 gnie2026 scheduled december:3 tsinghua:5 university:7 comprise academic:2 presentations teaching:10 research:7 continue engagement frontier topic order:6 patterns emerging geoeconomic discussions:2 focus value:2 addition offer:2 dedicated great:3 power:3 restructuring:5 instructors:2 undergraduate:2 master:2 doctoral:2 levels:2 advance development:2 china:3 independent knowledge system:3 person:5 online:3 participation:2 presenters discussants mainland required attend:2 participants:2 either:2 encourage attendees join receive complimentary textbooks:2 materials places subject:2 meeting capacity limits form:2 early possible topics limited efficiency ai innovation:2 upgrading open:2 economies rebalancing monetary cross border payments digital currencies financial:3 reen transition climate introduced general education course:3 followed level:2 advanced courses offered seven six respectively day draw full:2 suite resources syllabi readings assignments examinations term intended primarily faculty:2 area related subjects interested program combine training discussion exchange practice keynote speakers gene grossman jacob viner professor:4 princeton united:2 states:2 matteo maggiori stanford:2 graduate school:2 business christoph trebesch macroeconomics kiel:2 director:2 center:2 institute germany leader cepr network november:2 sufficient:2 portal:2 scan:2 code:2 english chinese must present original published electronic version email line author name gnie following methods inquiries contact organizing committee chair:2 jiandong pbc cifer members listed alphabetically surname member title affiliation qun bao distingu",
       "sw": "cross border payments digital currencies innovation international financial system"
+    },
+    {
+      "id": "9ba179d2f41e",
+      "title": "Annual Conference: Glasgow 2027",
+      "organizer": "SASE",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-30",
+      "event_end": "2027-07-03",
+      "submission_deadline": "2026-11-01",
+      "location": "Glasgow",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "sase_conferences",
+          "source_name": "SASE (annual conferences)",
+          "url": "https://sase.org/events/2027-glasgow/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Welfare regimes",
+        "Intersectional inequalities",
+        "Political polarization",
+        "Drivers of solidarity versus division",
+        "Precarity",
+        "Insecurity",
+        "Political effects of insecurity",
+        "Status threat anxieties",
+        "Shared insecurity",
+        "Collective reconstruction",
+        "Micro-experiences of insecurity",
+        "Entanglement of objective and subjective boundaries",
+        "Unequal consequences of insecurity",
+        "Everyday manifestations of precarity",
+        "Macro-processes and micro-manifestations of precarity"
+      ],
+      "keywords": [
+        "democracy",
+        "capitalism",
+        "neoliberalism",
+        "climate change",
+        "autocracy",
+        "trade wars",
+        "small business",
+        "labor organizing",
+        "anti-trust",
+        "worker cooperatives",
+        "artificial intelligence",
+        "political economy",
+        "social inequality",
+        "globalization",
+        "development"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов glasgow:5 join sase:10 june:4 july:3 scotland:3 hosted university:2 strathclyde:2 bring together scholars around:2 world:2 interdisciplinary dialogue new:6 research:2 cross disciplinary collaboration uk historic academic cultural cities:2 learn rebuilding:2 foundations:4 hope:2 creative:2 reconstruction:3 moment:5 disruption:3 39th:2 location person virtual:2 general networks:3 mini:3 hotels early career travel grants practical information ghost theme:2 overview challenging democracy:4 capitalisms:2 organized:2 promote:2 shared:3 prosperity:3 even:2 perfect storm disturbingly familiar neoliberalism pressures social:2 protections regulation workers:2 collective rights continues alongside growing concentrations economic:2 power wealthy individuals corporations:2 technology:2 food key:2 sectors:2 fueling political:2 fractures neo populist attacks immigration:2 labor:2 flows lifelines provide global:3 north south financialization promise support:2 consumption copious cheap credit fully bankrupt climate:2 change:2 impacts deepen agriculture insurance finance particularly devastating effects:2 low income communities:4 developing nations:2 come clearly view recent revelations opened windows elites:2 complete disconnection society utter disregard welfare others seek bend politics:2 economics:2 ends autocracy:2 revealed coordinated movement quarters aiming beyond usual targets provision worker:2 right dismantle wider array institutional:3 supports high road elections independent:2 judiciaries rule law central banks science professional journalism universities public:3 health international:2 development:2 aid:2 united states:2 embrace autarky trade:4 wars open warfare wreaking havoc oil:2 gas supplies transnational:2 cooperation:2 dependent industries small:2 businesses rich poor guardrails:2 predatory:2 capitalism:2 constraining least places times weren context easy lose sight resilience ways actors mobilizing meet destruction efforts:3 creatively reconstruct institutions supportive coalitions time:2 struggles revive:2 rebuild:2 civic infrastructures redeploying resources:2 connections solidarities scaling:2 capitalize wealth:2 build regional contesting profoundly pushing:2 back:2 year meeting:2 highlight take stock experiments projects reassembly consider ability analyze conditions realizing possibilities:2 example business micro enterprises leverage embeddedness extended family associations endure sidestep tariffs price shocks cost shifting large firm partners raids achieve rerouting supply chains contracts adopting technologies product mixes organizing:2 mutual schemes innovations:2 anti trust strategies:2 digital titans help activists drag firms court hold responsible environmental harms led:2 unions:2 organize migrant workplaces local make sometimes grassroots organizationally diversify sustaining extending banking promoting cooperatives either combination municipal programs citizen contest ai repair reveal prospects critical:2 perhaps juncture actions lasting sample multitude ongoing facilitate comparison discovery surface accelerate learning avoid balkanization counter framings failure resignation fortunate analytical accumulated knowledge expertise energy task better sort visions addressing conspiracies moral sentiments capitalist economies home adam smith scottish enlightenment president marc schneiberg refer permanent network page see current feature note",
+      "sw": "navigating defying insecurity individual struggle collective resistance amid disruption"
     },
     {
       "id": "cebb88c8b8f8",
@@ -36420,6 +42226,89 @@ window.CONF_DATA = {
       "tw": "ленты анонсов april:2 jena:2 germany:2 title printing:2 publishing:8 posting frequencies:2 materialities:2 imagining:5 crisis:17 type november 15th date location organizer carmen pereyra john norrman description material:2 formats:6 way:3 crises:6 imagined:4 put perception:3 mediation 19th:3 century:3 practices:8 print:6 extensive wood engraving lithography identified:2 walter benjamin art:2 form:3 capable communicating acute present dialogue contemporary:3 marked:2 digital:4 technologies frantic pace polycrises:2 guiding question medium:3 speed production:2 cost intended audience aesthetic conventions visual:5 design:3 paratext political:3 caricature:2 cover:3 dystopian:4 novel:3 influences practice:2 narrating formal imaginary:4 aspects:2 foreboding future:2 advocating invoking action resistance publication temporal:5 published seriality:3 periodicals:3 disruptive exaggeration polycritical urgency:2 never:3 ending:2 feed social:7 media:2 neutral container crucial part already structures creative periods upheaval short:2 circuit array conceivable outcomes revolutionary:2 hope terminal collapse:2 legitimization collective response historical:5 arc begins period revolutions rise serial:3 forms:3 pettitt new:4 regimes imaginaries:4 anderson extends 20th modern:2 today:2 clark key characteristics periodicity:2 newspapers illustrated:2 weeklies rhythm novels pamphlet sticker character post formerly known tweet trace different:2 enabled constrained transformed ways collectives visualize narrate:2 criticize ultimately imagine unites textual:4 interested reveal say reflect:2 perceptions reflections things unceasingly create images:3 figures serve:2 constitution reality castoriadis depict actively:2 foundation barricades example appeared:2 urban made:2 transnational transhistorical ripples:2 impact barricade:2 rippled still felt traverso 193f rather viewing turning point linear progression tradition philosophy approaches temporality intrinsically fragmented stratified desynchronized draw hauntology unresolved:2 pasts derrida fisher ask:2 editorial represent time:3 produce competing non experiences accelerating futures suppressing others:2 allowing:2 return:2 spectres image returned spectre haunting later showing operates:2 logic:2 novelty:2 paratextual:2 elements genette series formatting catalogue rhetoric frame wave distinct critical moment generating unprecedented urgent historically specific aspect particularly visible phenomena cli marketed latin american boom framing produces past sense:2 arrival finally receives recognition differently contexts:2 colonial:3 modernity recently guidelines contributions literary cultural anthropological dealing following topics revolution industrial change community:2 given:2 format space self stickers litfa saule work institute shared opportunity formating weekly monthly booming affect making:2 iterative accelerated identify circuits contested broken open emerge postcolonial:2 produced"
     },
     {
+      "id": "18288e884897",
+      "title": "2027 Africa Meeting",
+      "organizer": "Makerere University",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-06-02",
+      "event_end": "2027-06-05",
+      "submission_deadline": "2026-11-15",
+      "location": "Kampala",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "econometric_meetings",
+          "source_name": "Econometric Society (meetings and schools)",
+          "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/06/02/2027-Africa-Meeting-Kampala-Uganda",
+          "published_date": null
+        }
+      ],
+      "country": "Uganda",
+      "region": "Sub-Saharan Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Plenary Speakers/Lectures",
+        "Presidential Address",
+        "Arthur Lewis Lecture",
+        "Sargan Lecture",
+        "Keynote speaker",
+        "Young Economist Best Paper Award"
+      ],
+      "keywords": [
+        "econometrics",
+        "development economics",
+        "macroeconomics",
+        "africa",
+        "uganda",
+        "economic modeling",
+        "time series",
+        "panel data",
+        "political economy",
+        "economic growth",
+        "applied econometrics",
+        "labor economics",
+        "financial economics",
+        "econometric theory",
+        "economic policy"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов june:8 makerere:6 university:33 pleased:2 announce:2 africa:8 meeting:5 econometric:10 society:10 take:2 place:2 kampala:6 uganda:6 local:3 organizing:4 chair:3 ibrahim:3 okumu:3 program:5 chairs:3 tavneet:3 suri:3 andrew:3 ojede:3 texas:4 state:6 hosted committee:6 important dates open:3 september:2 close november:3 decision notifications january:2 opens presenters register march release preliminary april plenary speakers lectures jean marc robin:2 sciences college:3 london:3 presidential abhijit banerjee arthur lewis lecture:2 francesca molinari johns hopkins sargan burgess school:7 economics:2 keynote:2 speaker:2 vera songwe liquidity sustainability facility host members:2 eria hisali peter babyenda samuel musoke mary teddy nakyejwe general:2 support scientific programme:2 ama baafr abeberese wellesley isaac ahimbisibwe baylor tihitina andarge massachusetts amherst bocar duke martin chegere dar salaam kevin dano princeton taryn dinkelman notre dame binta diop boston prosper dovonon concordia:2 dalia ghanem california davis kareem haggag ucla:2 anderson:2 management:2 aristide houndetougan universite:2 laval ebehi iyoha harvard business:3 harounan kazianga oklahoma marlene koffi toronto:2 marie christelle mabeu metropolitan eric mbakop ohio romuald meango oxford:4 ismael mourifie washington louis amin mugera western australia abdoulaye ndiaye nyu stern kathleen ngangoue arinze nwokolo lagos rosert osei ghana adam osman illinois urbana julius owusu mohamed saleh yassine sbai sassi new york rosnel sessinou erasmus rotterdam firmin doko tchatoka adelaide augustine tarkom chahir zaki orleans format:2 hybrid onsite online participation presentation allowed:2 process:3 submitted:2 electronically pdf person:2 present author:2 multiple least must member:3 join renew membership click submitting email account choose drop menu appropriate field associated topic note details edited throughout young:3 economist:5 best:3 award:4 region:2 recognises outstanding work early career application:2 made website select option long got phd last five years onwards winner announced assembly share regional activities follow econtheory:2 ecmaeditors:2 editors:2 econometricsoc theeconometricsociety econometricsociety become"
+    },
+    {
       "id": "00d3c90dfc35",
       "title": "Eine neue Sprachsoziologie für eine neue Gesellschaft? Zur Revitalisierung der Sprachsoziologie",
       "organizer": "Universität Leipzig",
@@ -36533,13 +42422,19 @@ window.CONF_DATA = {
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "status": "closed",
       "sources": [
         {
           "source": "uaces",
           "source_name": "UACES",
           "url": "https://www.uaces.org/Bordeaux",
+          "published_date": null
+        },
+        {
+          "source": "uaces",
+          "source_name": "UACES",
+          "url": "https://www.uaces.org/index%2ephp/Bordeaux",
           "published_date": null
         }
       ],
@@ -36798,15 +42693,39 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "Italian"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Life Cycle Thinking"
+      ],
+      "keywords": [
+        "life cycle thinking",
+        "waste management",
+        "resource management",
+        "circular economy",
+        "sustainability",
+        "methodology",
+        "case study",
+        "lca",
+        "environmental science",
+        "industrial ecology",
+        "engineering",
+        "environmental policy",
+        "sustainable development",
+        "material science",
+        "urban planning"
+      ],
       "event_kind": "Workshop",
       "tw": "aperta:3 dell:4 ottava:3 giornata:5 studio:5 rifiuti:10 life:8 cycle:8 thinking:8 giovedi febbraio:2 svolgera edizione:3 dedicata:2 alla:2 presentazione:2 discussione lavori sul:2 tema:2 decisioni:2 piu:2 sostenibili:2 nella:2 gestione:4 risorse:2 accettano:2 contributi:2 sia:2 sviluppi:2 metodologici:2 che:2 casi:2 applicazioni:2 delle:2 metodologie:2 lct:3 contesto:2 della:3 dei:2 economia:2 circolare:2 ora clicca qui accedere form:2 inviare:2 tuo contributo scadenza stata prorogata novembre:3 awaredays:2 download autore gaia brussa pubblicato settembre categorie uncategorized текст информационного письма rifiutilct pdf aware:3 days aula magna pesenti campus leonardo celebrare anni del:3 gruppo:2 ricerca:3 invitiamo politecnico:2 milano:2 programma due giorni oltre terranno discussioni:2 altri nostri temi partecipazione evento:3 gratuita direttori scientifici rigamonti grosso dolci organizzato dal dipartimento ingegneria civile ambientale maggiori informazioni scannerizzare qrcode oppure consultare sito alle presentazioni partecipare necessario entro compilando seguente lca social lcalcc fine verra premiata miglior scan con patrocinio sponsor"
     },
@@ -37452,6 +43371,94 @@ window.CONF_DATA = {
       ],
       "event_kind": "Symposium",
       "tw": "ленты анонсов jan:3 location calendar gets:2 dream:8 date time venue postgraduate:3 symposium:3 trinity long:2 room hub irish:2 association american:9 iaas early:2 career:2 researchers:2 humanities join seeks interrogate dark underbelly promise:2 wish structures race:2 class:2 gender:2 sexuality:2 citizenship turn nightmare:6 different communities historically contemporary moment don see experienced malcolm:2 stood foundational mythos united states glittering upward mobility self determination meritocracy:2 yet never universally accessible relentless pursuit ideal led prosperity systemic violence displacement:2 disillusionment:2 exhaustion sharply observed privilege sustained lived marginalized:2 designed supportive constructive collaborative space encourage sumbissions scholars stage phd master journeys themes topics:2 minute:2 disciplines literature history:2 film media cultural geography political science art critical theory potential means limited intersectional critiques cost golden land:2 immigrant migrant refugee experiences exploitation:2 geographies exclusion segregation reservation systems loss capitalist gothic labor physical mental toll hustle illusion cinematic literary nightmares horror noir dystopian representations life popular culture transatlantic gaze european perspectives migrations mirage resisting radical activism civil rights protest movements struggle redefine freedom guidelines individual max words:2 short biography midday sunday november prev december next day week month year filter:2"
+    },
+    {
+      "id": "8e6147c77248",
+      "title": "20 Years of Mean-Field Games",
+      "organizer": "IMSI",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Economics and business"
+      ],
+      "event_start": "2027-02-22",
+      "event_end": "2027-02-26",
+      "submission_deadline": "2026-11-29",
+      "location": "Chicago",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "imsi_activities",
+          "source_name": "IMSI, Chicago (programs and workshops)",
+          "url": "https://www.imsi.institute/activities/20-years-of-mean-field-games/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 25.0,
+      "fee_max": 50.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Data & Information",
+        "Health Care & Medicine",
+        "Macroeconomics",
+        "Finance",
+        "Engineering",
+        "Crowd analysis",
+        "Smart cities",
+        "Self-driving vehicles",
+        "Energy markets",
+        "Epidemic modeling",
+        "Poster Session"
+      ],
+      "keywords": [
+        "mean-field games",
+        "mean-field control",
+        "dynamic interactions",
+        "rational agents",
+        "macroeconomics",
+        "finance",
+        "epidemic modeling",
+        "agent-based models",
+        "mathematical modeling",
+        "control theory",
+        "game theory",
+        "optimization",
+        "systems",
+        "interactions",
+        "equilibrium"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов february:2 data information health care medicine years:3 mean:4 field:4 games:2 david rubenstein forum 60th chicago:3 share:4 facebook:2 opens:3 new:5 window:3 linkedin:2 description back:3 top:3 occasion twenty research:2 mfg:2 control mfc:2 bring together:2 leading:2 specialists:2 topic applications introduced pioneering work lasry lions:2 independently caines huang:2 malhame models:3 describe problems:2 dynamic interactions large number rational agents family ubiquitous modern scientific activity systematically appear macroeconomics heterogeneous agent finance price formation limit order:3 books systemic risk engineering crowd analysis smart cities self driving vehicles energy markets epidemic modeling etc opportunity take stock topics bringing identify main open questions methodologies tackling complex propose:3 avenues application poster:4 early:2 career researchers graduate students:3 must:3 register:3 form:3 become available page proposing sunday november accepted plan attend:5 person:9 seats limited venue means capped prior start date capacity reached waitlist imposed reflect strongly encouraged registrants:2 wait receive:2 invitation:2 imsi:4 traveling generally begin sent weeks advance online:2 zoom links fee:4 non:3 refundable:2 payable credit card:2 debit participants:2 agree pay:2 given failure revoked current fees organizers pierre:2 cardaliaguet paris:3 dauphine:2 university:17 charles:2 bertucci gokce dayan illinois urbana champaign uiuc daniel lacker columbia louis college france speakers haoyang cao johns hopkins rene carmona princeton:3 alekos cecchin universita:5 padova:3 marco cirant samuel daudin cite francois delarue universite:2 nice:2 fabrice djete ecole polytechnique daria ghilli pavia megan griffin pickering universitat zurich minyi carleton joe jackson mathieu lauriere nyu:2 shanghai alpar meszaros durham meynard sebastian munoz california:2 los angeles ucla alessio porretta degli:2 studi:2 roma tor vergata mete soner takis souganidis ludovic tangpi daniela tonon nizar touzi york thaleia zariphopoulou texas austin jianfeng zhang south committed making programs inclusive accessible contact email protected request disability related accommodations account:2 logged login create"
     },
     {
       "id": "5b5c27d550b5",
@@ -40937,6 +46944,64 @@ window.CONF_DATA = {
       "tw": "register details:2 early:15 china:15 development:13 long:12 term:11 impact:9 university:12 hong:13 kong:13 background past century archaeologists undertaken systematic:2 excavations research:7 prehistoric:4 historical:4 periods:2 producing publishing substantial body high:2 quality archaeological:3 reports scholarly despite richness resources remain underutilised economics:2 social:11 sciences:6 considerable scope interdisciplinary:3 mechanisms:2 chinese:5 quantitative:6 history:6 team committed building:2 database cadb actively promoting dialogue:2 collaboration archaeology october centre:3 institute:4 humanities:4 national school:4 peking renmin:2 economic:6 quarterly jointly hosted inaugural brought together scholars diverse fields:2 depth discussion institutional:2 evolution:2 receiving highly positive feedback success held continuing mission foster deep encourage large:2 scale:2 datasets analysing civilisation:2 consequences themes topics limited origins impacts specific areas structures forms organisation:2 living standards biological animal indicators etc wealth disparities consumption inequality:2 gender warfare violence climate geography political cultural perspectives empirical particularly encourages employing methods non materials:2 requirements must working yet publicly published written english clear orientation firmly grounded data writing style follow conventions level academic journals representative literature relevant funding:2 organised hku:2 business:2 travel expenses hotel accommodation nights presenters accepted covered organisers email:2 subject contact senhao phd candidate april organising committee zhiwu chen:2 zhan lin yuqi february:2 post appeared ihss текст саита конференции home news announcement"
     },
     {
+      "id": "4644a323b4fc",
+      "title": "20th Regional Innovation Policies Conference",
+      "organizer": "City-REDI in collaboration with Local Policy Innovation Partnership (LPIP) Hub",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2026-09-17",
+      "event_end": "2026-09-18",
+      "submission_deadline": "2026-05-10",
+      "location": "Birmingham",
+      "format": "In person",
+      "official_url": "https://uobevents-reginnpol26.eventsair.site/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "past",
+      "sources": [
+        {
+          "source": "rsa_events",
+          "source_name": "Regional Studies Association (events)",
+          "url": "https://www.regionalstudies.org/events/brumconf26/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 280.0,
+      "fee_max": 375.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference",
+      "tw": "partnership:2 england uk:2 click:4 information:2 date time start september:2 end:2 key:2 dates 30th:2 january 10th notification acceptance 08th june early bird 13th july:2 late 20th:2 regional:15 innovation:17 policies:11 milestone edition focuses future:4 oriented:2 approaches:2 ecosystems:2 adapt disruption harness new technologies forms place:6 leadership unlock inclusive:3 sustainable:3 growth:2 important:2 international:2 arena researchers policymakers practitioners exchange insights:3 development:7 debate current challenges reginnopol hosted city redi collaboration local policy:7 lpip hub inspiring keynotes panellists hear thought leaders research:14 global:4 perspectives:2 connect experts europe beyond sharing organising committee related relation:2 limited following themes:2 open:2 special:2 skills education training productivity rethinking industrial roles strategies:2 era disruptive changes economy building:3 actors intermediation networks transitioning resilient resurgent regions:3 evaluating evidence:2 data methodologies imaginaries transitions uneven organised:5 university:11 stavanger universitat bodenkultur wien team:3 creative:2 coastal:2 futures partnerships:2 projects practices:2 industries plymouth procuring birmingham:3 manchester cpc ipec effective support impact venice:2 small marginal resistant change food systems school management cardiff:2 metropolitan northumbria history retrovation temporalities main webpage publish:6 rsa:4 membership benefits privacy media statement location alan walters pritchatts road edgbaston b15 2tt contact details:2 nicola pilling manager текст информационного письма pdf association presenting:2 encourage consider journal:3 publishing platforms overview publications journals:2 area:3 adp:5 publishes original:2 academic multi scalar geographically:2 differentiated relationships:2 economic:2 political:2 organization ways life work context:2 cities rural areas inter concentrates issues relating greater:2 brics:2 emerging countries developed world:2 recognizes cultural geographical plays fundamental role:2 recognises diverse national institutional configurations values exceptional sets reflecting range emerge south east scholars see variety lenses ones frequently reflected mainstream western unique project kind contributing communication dialogue understanding allows authors:2 writing tradition rather conform euro american norms ground breaking respect feature widely welcomed community listed citation databases indexes along standard articles:4 words:4 review:3 notes short:2 briefly situates existing empirical theoretical literature commentaries commenting significant way supplementing arguments submitted subject rigorous peer involving initial editor screening anonymized refereeing least referees instructions found"
+    },
+    {
       "id": "206d8b325d23",
       "title": "Trump/Brexit, dix ans après : les théâtres politiques US/UK à l’épreuve de l’instabilité contemporaine",
       "organizer": "Lisa Bertucco (Sorbonne Université), Agathe Faucourt (Sorbonne Université) et Xavier Lemoine (Université Gustave Eiffel)",
@@ -41042,6 +47107,66 @@ window.CONF_DATA = {
       "keywords": [],
       "event_kind": "Workshop",
       "tw": "ленты анонсов 00pm:2 giving torch:3 humanities:11 division:2 university:4 oxford:8 research:6 centre:3 search:3 site objectivity:7 subjectivity:5 medicine:6 medical:12 dphil:2 ecr:2 tuesday:2 image passed held june interdisciplinary dphils ecrs share ongoing supportive environment work topics:2 concerning health disease perspectives discussion focus problems practice:4 thing objective approach knowledge:2 always:2 situated inevitably forms uncertainty:2 contributions:2 ways clinical scientific:3 practices:2 reproduce structural biases:3 engage:2 key aspects human experience:2 resist quantification pain fatigue emotional distress context:2 increasing:2 ai:2 raises questions:2 enhance simply reinforce pre:2 existing:2 patients:2 generates important tensions:2 lived:2 experiences:4 align standardized frameworks instance oversimplified translated categories terminology marginalized fail fit classificatory systems interested initiatives seek incorporate emotions scepticism institutional discourse turn alternative worth asking ideal reconciled acknowledgment subjective disciplines following philosophical ethical dimensions historical construction norms gender race class authority trust words submitted sunday 17th short line bio open researchers beyond unable offer funding travel expenses coorganized eleanor kerfoot charlotte dewarumez hub stephen schwarzman radcliffe observatory quarter woodstock road ox2 6gg join mailing list chevron right news blog threads accessibility statement privacy policy cookies copyright connect visit:3 twitter profile:2 youtube channel bluesky"
+    },
+    {
+      "id": "c76adc38eb76",
+      "title": "Central and Eastern Europe Conference 2026",
+      "organizer": "Regional Studies Association",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)",
+        "Social and economic geography (incl. urban studies)"
+      ],
+      "event_start": "2026-09-14",
+      "event_end": "2026-09-16",
+      "submission_deadline": "2026-05-19",
+      "location": "Poznań",
+      "format": "In person",
+      "official_url": "https://www.regionalstudies.org/events/2026cee/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "past",
+      "sources": [
+        {
+          "source": "rsa_events",
+          "source_name": "Regional Studies Association (events)",
+          "url": "https://www.regionalstudies.org/events/2026cee/",
+          "published_date": null
+        }
+      ],
+      "country": "Poland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference",
+      "tw": "rsa:2 poland:2 view:3 photos:2 facebook flickr programme date time:2 start september:2 end regional:21 association fifth central:6 eastern:6 europe:6 took place:3 partnership:2 poznan university:2 economics:2 business:2 day brought together academics policymakers:2 researchers share insights:2 perspectives latest economic:7 development:5 policy:7 planning navigate geopolitical:3 turbulence realignment national:2 level recognising operating complex:2 mosaic subnational:2 regions:7 deeply varied prospects vulnerabilities opportunities current developments political demographic environmental producing highly differentiated territorial:2 impacts:3 sustained focus:2 dynamics:2 reveals persistence old divides emergence new:3 growth:2 poles lagging peripheries calling truly:2 strategies:2 eve budgetary shifts:2 eu:6 understanding:2 role:4 transforming cee:2 going become important:3 legacies past policies:2 sectoral specialization historic divisions resulted profound spatial differentiation today external shocks:2 climate:2 digital change:2 migration play differently resilient:2 city rural hinterlands thriving industrial:2 towns recognizing disparities:2 focusing empowerment innovation:6 solutions crucial fostering inclusive presented opportunity champion positive agenda deep knowledge:2 learn knowing pasts presents provided platform discuss:2 debate futures:2 establish connections assess:2 options practitioners working:2 brighter special ss01 multiannual financial framework impact:3 cohesion:8 competitiveness:5 european:5 commission july mff totalling nearly trillion gni implications key:2 changes plans streamline funds like:3 erdf fund:2 aiming reduce prioritising billion strategic technologies funding dropping commitments alignment twin:2 transitions:2 balance convergence driven limited evidence reforms simpler impactful budget supporting resilience:4 ss02 polycrisis:2 context:2 measuring vulnerability:2 exposure:2 outcomes:2 amid overlapping crises tensions disruptions health emergencies focuses:2 frameworks:2 measure inherent sensitivities risk intensity recovery trajectories empirical:2 methods capacities scenarios drawing evaluations propose:2 tools enhance:2 early warning systems:3 targeted investments vulnerable areas:2 ss03 bordering:2 integrated:2 lens assessing function determinants involved synchronisation cycles structural interlinkages cross border labour markets supply chains shared infrastructure networks drive analyses cycle correlation indices input output linkages gravity models evaluate integration:2 levels barriers regulatory divergences frictions leveraging interreg programs functional transnational zones ss04 universities:4 fair societies:2 ecosystems especially alliances:2 traditional transfer difficult transition revolution reshaping actively increase discussions provide extra collaboration stakeholders quadruple helix ss05 pathways:2 actors:2 intermediaries:2 interactions diverse agency processes path:2 dependence particularly post socialist institutional transformations contributions inv"
     },
     {
       "id": "18186a58a454",
@@ -41671,6 +47796,63 @@ window.CONF_DATA = {
       "keywords": [],
       "event_kind": "Conference",
       "tw": "дата календаре источника начало события или срок подачи 39th rhine:3 knee:2 regiomeeting:2 quarten switzerland date october structural:2 biology:2 long standing scientific forum dedicated fostering exchange:2 young researchers upper region beyond founded informal platform discussion meeting:2 evolved high level showcasing advances experimental methodological innovation integrative promotes academia industry research infrastructures strong focus early career scientists encouraged present international audience supportive interactive environment august fees food accommodation student phd postdoc chf:2 senior"
+    },
+    {
+      "id": "d239c8fe8cbe",
+      "title": "2026 European Winter Meeting of the Econometric Society",
+      "organizer": "University of Warsaw",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2026-12-02",
+      "event_end": "2026-12-04",
+      "submission_deadline": "2026-09-04",
+      "location": "Warsaw",
+      "format": "In person",
+      "official_url": "https://ewmes2026.pl/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "past",
+      "sources": [
+        {
+          "source": "econometric_meetings",
+          "source_name": "Econometric Society (meetings and schools)",
+          "url": "https://www.econometricsociety.org/regional-activities/schedule/2026/12/02/2026-European-Winter-Meeting-Warsaw-Poland",
+          "published_date": null
+        }
+      ],
+      "country": "Poland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов december:13 pleased:2 announce:2 university:29 warsaw:12 host:2 european:9 winter:6 meeting:6 econometric:7 society:7 program:5 chair:5 kalina:3 manova:3 college:7 london:11 local:2 organizer piotr:3 zoch:3 keynotes delivered:2 andreas:3 moxnes:3 norwegian:2 business:3 school:10 oslo:2 mar:3 reguant:3 iae csic barcelona:3 ecb:3 economic:5 policy:2 lecture:5 beata:3 javorcik:3 oxford:5 bank reconstruction development:2 poland:7 ewmes2026:2 hosted:2 take place scientific:3 organizing:2 committee:4 important dates open:2 july close september decision:2 notifications:2 october:4 opens presenters:2 register:2 release preliminary november link:2 website:2 plenary:3 speakers lectures ebrd friday:2 thursday:2 economics:13 northwestern wednesday:2 general support behavioral experimental pedro rey biel esade ramon llull:2 severine toussaert gharad bryan gianmarco leon ciliotta universitat:4 pompeu fabra pauline rossi ecole polytechnique crest econometrics:2 applied:2 tatiana komarova cambridge dennis kristensen liyang sun daniel wilhelm ludwig:3 maximilians:3 munich:3 history claudia steinwender financial ian martin:2 political science julien sauvagnat bocconi:2 ansgar walther industrial organization marleen marra leuven department mathias reynaert toulouse:2 international:2 trade urban isabela manelici yuan geneva:2 graduate:2 institute:3 labor public areas microeconomics manudeep bhuller julia cajal grassi davide cantoni joan analysis suphanit piyapromdee dominik sachs gallen macroeconomics:2 christian bayer bonn:2 luca fornaro centre:2 recerca:2 economia:2 internacional:2 katja mann copenhagen alberto marta morazzoni dmitry mukhin evi pappa universidad carlos iii madrid federica romei theory sarah auster daniele condorelli warwick nenad kos alex smolin kindly note 20th process closed sent oct visit details programme:2 overview draft parallel:8 coffee:5 break:8 lunch:3 pii piii campus guided:2 tour:2 reception piv pvi:2 private royal castle gala dinner pvii end share regional activities follow econtheory:2 ecmaeditors:2 editors:2 econometricsoc theeconometricsociety econometricsociety become member текст саита конференции ewmes:3 great like bypass central eastern europe altogether bringing change scenery step improving environment research country yes:2 weather character building lack sunshine make festive charm bring:2 coat brilliance let ideas glow even skies don"
     },
     {
       "id": "d1514b15ea15",

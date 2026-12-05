@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-05cac7935f85@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Der Krieg in Afghanistan wird Geschichte
+DESCRIPTION:Event: 28–30 September 2027\nCity: Berlin\nFormat: In person\
+ nhttps://www.hsozkult.de/event/id/event-166049\nAlways check the details o
+ n the organizer's website.
+URL:https://www.hsozkult.de/event/id/event-166049
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Der Krieg in Afghanistan wird Geschichte
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Der Krieg in Afghanistan wird Geschichte
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Der Krieg in Afghanistan wird Geschichte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

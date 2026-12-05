@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e3830e457042@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: ECER 2027 - Call for Proposals & Network Calls
+DESCRIPTION:Event: 31 August – 3 September 2027\nCity: Debrecen\nFormat: 
+ In person\nhttps://eera-ecer.de/conferences/ecer-2027-debrecen/ecer-2027-c
+ all-for-proposals-network-calls\nAlways check the details on the organizer
+ 's website.
+URL:https://eera-ecer.de/conferences/ecer-2027-debrecen/ecer-2027-call-for-
+ proposals-network-calls
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ECER 2027 - Call for Proposals & Network Ca
+ lls
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ECER 2027 - Call for Proposals & Network Ca
+ lls
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ECER 2027 - Call for Proposals & Network Cal
+ ls
+END:VALARM
+END:VEVENT
+END:VCALENDAR

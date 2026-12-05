@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-db1bb3eb5400@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Wilson College Humanities Conference: The Human in the Hu
+ manities
+DESCRIPTION:Event: 20 February 2027\nCity: Chambersburg\nFormat: Hybrid\nht
+ tps://networks.h-net.org/group/announcements/20171711/wilson-college-human
+ ities-conference-human-humanities\nAlways check the details on the organiz
+ er's website.
+URL:https://networks.h-net.org/group/announcements/20171711/wilson-college-
+ humanities-conference-human-humanities
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Wilson College Humanities Conference: The H
+ uman in the Humanities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Wilson College Humanities Conference: The H
+ uman in the Humanities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Wilson College Humanities Conference: The Hu
+ man in the Humanities
+END:VALARM
+END:VEVENT
+END:VCALENDAR

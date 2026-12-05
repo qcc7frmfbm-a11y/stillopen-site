@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-02c8f59167f8@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Interdisziplinäres Monatskolloquium des International Ce
+ ntre for War Crimes Trials (ICWC)
+DESCRIPTION:City: Marburg\nFormat: In person\nhttps://www.uni-marburg.de/de
+ /icwc/veranstaltungen/zentrumskolloquien\nAlways check the details on the 
+ organizer's website.
+URL:https://www.uni-marburg.de/de/icwc/veranstaltungen/zentrumskolloquien
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Interdisziplinäres Monatskolloquium des In
+ ternational Centre for War Crimes Trials (ICWC)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Interdisziplinäres Monatskolloquium des In
+ ternational Centre for War Crimes Trials (ICWC)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Interdisziplinäres Monatskolloquium des Int
+ ernational Centre for War Crimes Trials (ICWC)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

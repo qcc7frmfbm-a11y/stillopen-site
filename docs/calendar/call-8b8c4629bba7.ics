@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8b8c4629bba7@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: 10th Nordic Regional Studies Association (NoRSA) Conferen
+ ce
+DESCRIPTION:Event: 22–23 April 2027\nCity: Aalborg\nFormat: In person\nht
+ tps://www.norsa2027.aau.dk/\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://www.norsa2027.aau.dk/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 10th Nordic Regional Studies Association (N
+ oRSA) Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 10th Nordic Regional Studies Association (N
+ oRSA) Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 10th Nordic Regional Studies Association (No
+ RSA) Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

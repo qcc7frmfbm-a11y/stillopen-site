@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-53bc966c7a13@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Workshop on Non-crystalline and Correlated Topological Ma
+ terials
+DESCRIPTION:Event: 10–14 May 2027\nCity: Trieste\nFormat: In person\nhttp
+ s://indico.ictp.it/event/11427\nAlways check the details on the organizer'
+ s website.
+URL:https://indico.ictp.it/event/11427
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Non-crystalline and Correlated 
+ Topological Materials
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Non-crystalline and Correlated 
+ Topological Materials
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Non-crystalline and Correlated T
+ opological Materials
+END:VALARM
+END:VEVENT
+END:VCALENDAR

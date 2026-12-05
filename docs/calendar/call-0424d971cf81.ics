@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0424d971cf81@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Cycle Brecht / Brecht-Reihe
+DESCRIPTION:Format: Online\nhttps://www.fabula.org/actualites/138322/cycle-
+ brecht-brecht-reihe.html\nAlways check the details on the organizer's webs
+ ite.
+URL:https://www.fabula.org/actualites/138322/cycle-brecht-brecht-reihe.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Cycle Brecht / Brecht-Reihe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Cycle Brecht / Brecht-Reihe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Cycle Brecht / Brecht-Reihe
+END:VALARM
+END:VEVENT
+END:VCALENDAR

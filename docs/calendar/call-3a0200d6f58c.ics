@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3a0200d6f58c@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Combating Harmful Stereotyping: A Cross-Disciplinary Appr
+ oach
+DESCRIPTION:Event: 17–18 June 2027\nCity: Grenoble\nFormat: In person\nht
+ tps://combatstereo.sciencesconf.org/\nAlways check the details on the orga
+ nizer's website.
+URL:https://combatstereo.sciencesconf.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Combating Harmful Stereotyping: A Cross-Dis
+ ciplinary Approach
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Combating Harmful Stereotyping: A Cross-Dis
+ ciplinary Approach
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Combating Harmful Stereotyping: A Cross-Disc
+ iplinary Approach
+END:VALARM
+END:VEVENT
+END:VCALENDAR

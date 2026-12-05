@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9e4952539aa6@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Deadline: Non-Archimedean methods in complex geometry
+DESCRIPTION:Event: 18–22 October 2027\nhttps://aimath.org/workshops/nonar
+ chcomplex-1436/\nAlways check the details on the organizer's website.
+URL:https://aimath.org/workshops/nonarchcomplex-1436/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Non-Archimedean methods in complex geometry
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Non-Archimedean methods in complex geometry
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Non-Archimedean methods in complex geometry
+END:VALARM
+END:VEVENT
+END:VCALENDAR

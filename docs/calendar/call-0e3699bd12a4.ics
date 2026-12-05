@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0e3699bd12a4@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: ifo Dresden Workshop on Labor Economics and Social Policy
+DESCRIPTION:Event: 10–11 June 2027\nCity: Dresden\nFormat: In person\nhtt
+ ps://www.ifo.de/veranstaltung/2027-06-10/16th-ifo-dresden-workshop-labor-e
+ conomics-and-social-policy\nAlways check the details on the organizer's we
+ bsite.
+URL:https://www.ifo.de/veranstaltung/2027-06-10/16th-ifo-dresden-workshop-l
+ abor-economics-and-social-policy
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ifo Dresden Workshop on Labor Economics and
+  Social Policy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ifo Dresden Workshop on Labor Economics and
+  Social Policy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ifo Dresden Workshop on Labor Economics and 
+ Social Policy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

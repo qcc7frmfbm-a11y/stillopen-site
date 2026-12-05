@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-be78b8b454cc@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Boulder Summer Conference on Consumer Financial Decision 
+ Making
+DESCRIPTION:Event: 26–28 May 2027\nCity: Boulder\nFormat: In person\nhttp
+ s://www.colorado.edu/business/centers/center-research-consumer-financial-d
+ ecision-making/boulder-summer-conference\nAlways check the details on the 
+ organizer's website.
+URL:https://www.colorado.edu/business/centers/center-research-consumer-fina
+ ncial-decision-making/boulder-summer-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Boulder Summer Conference on Consumer Finan
+ cial Decision Making
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Boulder Summer Conference on Consumer Finan
+ cial Decision Making
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Boulder Summer Conference on Consumer Financ
+ ial Decision Making
+END:VALARM
+END:VEVENT
+END:VCALENDAR

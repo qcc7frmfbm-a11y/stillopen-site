@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9dfe4b3a5dd9@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: La maternité comme fardeau : maternités subies\, souffr
+ ances psychiques et figures des "mauvaises mères malgré elles"
+DESCRIPTION:Event: 18–19 March 2027\nCity: Urbino\nFormat: In person\nhtt
+ ps://www.geku.uni-passau.de/romanistik-frankreich/aktuelles/tagungen\nAlwa
+ ys check the details on the organizer's website.
+URL:https://www.geku.uni-passau.de/romanistik-frankreich/aktuelles/tagungen
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La maternité comme fardeau : maternités s
+ ubies\, souffrances psychiques et figures des "mauvaises mères malgré el
+ les"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La maternité comme fardeau : maternités s
+ ubies\, souffrances psychiques et figures des "mauvaises mères malgré el
+ les"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La maternité comme fardeau : maternités su
+ bies\, souffrances psychiques et figures des "mauvaises mères malgré ell
+ es"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

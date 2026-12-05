@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-933d4bea7e75@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: 2027 North American Summer Meeting
+DESCRIPTION:Event: 10–13 June 2027\nCity: Baltimore\nFormat: In person\nh
+ ttps://www.jhu.edu/conferences/2027-north-american-summer-meeting/\nAlways
+  check the details on the organizer's website.
+URL:https://www.jhu.edu/conferences/2027-north-american-summer-meeting/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 North American Summer Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 North American Summer Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 North American Summer Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5577f6abcca7@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Conference on Interactions in the Geometry of Moduli Spac
+ es - VBAC 2027
+DESCRIPTION:Event: 24–28 May 2027\nCity: Trieste\nFormat: In person\nhttp
+ s://indico.ictp.it/event/11430\nAlways check the details on the organizer'
+ s website.
+URL:https://indico.ictp.it/event/11430
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Conference on Interactions in the Geometry 
+ of Moduli Spaces - VBAC 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Conference on Interactions in the Geometry 
+ of Moduli Spaces - VBAC 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Conference on Interactions in the Geometry o
+ f Moduli Spaces - VBAC 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

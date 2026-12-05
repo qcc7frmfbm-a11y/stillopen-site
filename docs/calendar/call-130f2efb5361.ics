@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-130f2efb5361@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Joint ICTP-IAEA School on Strategic Planning for Sustaina
+ ble Nuclear Energy (INPRO School)
+DESCRIPTION:Event: 28 June – 9 July 2027\nCity: Trieste\nFormat: In perso
+ n\nhttps://indico.ictp.it/event/11441\nAlways check the details on the org
+ anizer's website.
+URL:https://indico.ictp.it/event/11441
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint ICTP-IAEA School on Strategic Plannin
+ g for Sustainable Nuclear Energy (INPRO School)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint ICTP-IAEA School on Strategic Plannin
+ g for Sustainable Nuclear Energy (INPRO School)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint ICTP-IAEA School on Strategic Planning
+  for Sustainable Nuclear Energy (INPRO School)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

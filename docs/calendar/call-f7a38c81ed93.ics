@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f7a38c81ed93@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: School and Workshop on Birational and Enumerative Geometr
+ y of Moduli Spaces
+DESCRIPTION:Event: 15–26 February 2027\nCity: Trieste\nFormat: In person\
+ nhttps://indico.ictp.it/event/11413\nAlways check the details on the organ
+ izer's website.
+URL:https://indico.ictp.it/event/11413
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: School and Workshop on Birational and Enume
+ rative Geometry of Moduli Spaces
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: School and Workshop on Birational and Enume
+ rative Geometry of Moduli Spaces
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: School and Workshop on Birational and Enumer
+ ative Geometry of Moduli Spaces
+END:VALARM
+END:VEVENT
+END:VCALENDAR

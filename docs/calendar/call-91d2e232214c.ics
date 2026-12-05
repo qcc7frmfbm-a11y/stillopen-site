@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-91d2e232214c@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Deadline: Advances in PDE Modeling of Vehicular Traffic and Its Soc
+ ietal Impact
+DESCRIPTION:Event: 24–28 May 2027\nFormat: Hybrid\nhttps://www.imsi.insti
+ tute/activities/advances-in-pde-modeling-of-vehicular-traffic-and-its-soci
+ etal-impact/\nAlways check the details on the organizer's website.
+URL:https://www.imsi.institute/activities/advances-in-pde-modeling-of-vehic
+ ular-traffic-and-its-societal-impact/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Advances in PDE Modeling of Vehicular Traff
+ ic and Its Societal Impact
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Advances in PDE Modeling of Vehicular Traff
+ ic and Its Societal Impact
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Advances in PDE Modeling of Vehicular Traffi
+ c and Its Societal Impact
+END:VALARM
+END:VEVENT
+END:VCALENDAR

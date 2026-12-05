@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-609dbd4b6989@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Bilkent History Graduate Symposium
+DESCRIPTION:Event: 8–9 April 2027\nCity: Ankara\nFormat: In person\nhttps
+ ://lucazavagno.wordpress.com/\nAlways check the details on the organizer's
+  website.
+URL:https://lucazavagno.wordpress.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Bilkent History Graduate Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Bilkent History Graduate Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Bilkent History Graduate Symposium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

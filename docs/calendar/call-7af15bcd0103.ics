@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7af15bcd0103@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Postgraduate Network (PGN) Conference 2027: Emerging voic
+ es in International Studies: Rethinking global politics
+DESCRIPTION:Event: 1–2 March 2027\nCity: King's College London\nFormat: I
+ n person\nhttps://www.bisa.ac.uk/news/call-papers-bisa-postgraduate-networ
+ k-pgn-annual-conference-2027-emerging-voices-international\nAlways check t
+ he details on the organizer's website.
+URL:https://www.bisa.ac.uk/news/call-papers-bisa-postgraduate-network-pgn-a
+ nnual-conference-2027-emerging-voices-international
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Postgraduate Network (PGN) Conference 2027:
+  Emerging voices in International Studies: Rethinking global politics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Postgraduate Network (PGN) Conference 2027:
+  Emerging voices in International Studies: Rethinking global politics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Postgraduate Network (PGN) Conference 2027: 
+ Emerging voices in International Studies: Rethinking global politics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

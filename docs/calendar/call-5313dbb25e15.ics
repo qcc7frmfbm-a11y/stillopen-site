@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5313dbb25e15@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Futures Research Best Graduate Student Paper Award
+DESCRIPTION:Event: 4–10 July 2027\nCity: Gwangju\nFormat: In person\nhttp
+ s://www.isa-sociology.org/research-networks/research-committees/rc07-futur
+ es-research/award-for-best-graduate-student-paper\nAlways check the detail
+ s on the organizer's website.
+URL:https://www.isa-sociology.org/research-networks/research-committees/rc0
+ 7-futures-research/award-for-best-graduate-student-paper
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Futures Research Best Graduate Student Pape
+ r Award
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Futures Research Best Graduate Student Pape
+ r Award
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Futures Research Best Graduate Student Paper
+  Award
+END:VALARM
+END:VEVENT
+END:VCALENDAR

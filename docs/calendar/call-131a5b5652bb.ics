@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-131a5b5652bb@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Joint ICTP-IAEA Workshop on Dose Management Systems: from
+  Setting Up to Quality Assurance
+DESCRIPTION:Event: 12–16 April 2027\nCity: Trieste\nFormat: In person\nht
+ tps://indico.ictp.it/event/11421\nAlways check the details on the organize
+ r's website.
+URL:https://indico.ictp.it/event/11421
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint ICTP-IAEA Workshop on Dose Management
+  Systems: from Setting Up to Quality Assurance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint ICTP-IAEA Workshop on Dose Management
+  Systems: from Setting Up to Quality Assurance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint ICTP-IAEA Workshop on Dose Management 
+ Systems: from Setting Up to Quality Assurance
+END:VALARM
+END:VEVENT
+END:VCALENDAR

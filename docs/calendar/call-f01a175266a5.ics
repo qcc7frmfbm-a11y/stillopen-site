@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f01a175266a5@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Workshop on Scientific Computing and AI
+DESCRIPTION:Event: 3–5 April 2027\nCity: Kuwait City\nFormat: In person\n
+ https://indico.ictp.it/event/11558\nAlways check the details on the organi
+ zer's website.
+URL:https://indico.ictp.it/event/11558
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Scientific Computing and AI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Scientific Computing and AI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Scientific Computing and AI
+END:VALARM
+END:VEVENT
+END:VCALENDAR

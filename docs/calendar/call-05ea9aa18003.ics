@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-05ea9aa18003@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Deadline: RSA Annual Conference 2027
+DESCRIPTION:Event: 8–11 June 2027\nCity: Madrid\nFormat: In person\nhttps
+ ://www.regionalstudies.org/events/2027ac/\nAlways check the details on the
+  organizer's website.
+URL:https://www.regionalstudies.org/events/2027ac/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: RSA Annual Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: RSA Annual Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: RSA Annual Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

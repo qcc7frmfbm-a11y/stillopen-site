@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0684833b2f5b@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Les iconomythes : imaginaires de l’altérité et rappor
+ ts de domination dans la bande dessinée
+DESCRIPTION:Event: 22 April 2027\nCity: Montpellier\nFormat: In person\nhtt
+ ps://rirra21.www.umpv.fr/fr/news/aac-je-les-iconomythes-imaginaires-de-lal
+ terite-et-rapports-de-domination-dans-la-bande\nAlways check the details o
+ n the organizer's website.
+URL:https://rirra21.www.umpv.fr/fr/news/aac-je-les-iconomythes-imaginaires-
+ de-lalterite-et-rapports-de-domination-dans-la-bande
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les iconomythes : imaginaires de l’altér
+ ité et rapports de domination dans la bande dessinée
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les iconomythes : imaginaires de l’altér
+ ité et rapports de domination dans la bande dessinée
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les iconomythes : imaginaires de l’altéri
+ té et rapports de domination dans la bande dessinée
+END:VALARM
+END:VEVENT
+END:VCALENDAR

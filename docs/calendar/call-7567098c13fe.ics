@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7567098c13fe@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Surfaces in Trieste\, Workshop on Two-Dimensional Dynamic
+ s
+DESCRIPTION:Event: 26 April – 7 May 2027\nCity: Trieste\nFormat: In perso
+ n\nhttps://indico.ictp.it/event/11423\nAlways check the details on the org
+ anizer's website.
+URL:https://indico.ictp.it/event/11423
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Surfaces in Trieste\, Workshop on Two-Dimen
+ sional Dynamics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Surfaces in Trieste\, Workshop on Two-Dimen
+ sional Dynamics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Surfaces in Trieste\, Workshop on Two-Dimens
+ ional Dynamics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

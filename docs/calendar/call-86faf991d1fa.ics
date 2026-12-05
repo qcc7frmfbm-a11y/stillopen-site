@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-86faf991d1fa@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: QCSC Workshop 2027
+DESCRIPTION:Event: 19–30 April 2027\nCity: Trieste\nFormat: In person\nht
+ tps://indico.ictp.it/event/11422\nAlways check the details on the organize
+ r's website.
+URL:https://indico.ictp.it/event/11422
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: QCSC Workshop 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: QCSC Workshop 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: QCSC Workshop 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

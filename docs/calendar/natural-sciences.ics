@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open – deadlines: Natural sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-b703acf11569@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Seventeenth ACM Conference on Data and Application Securi
@@ -20,8 +20,21 @@ TRANSP:TRANSPARENT
 URL:https://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-66d9d4cf6532@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: TGA - Toward General Autoformalization at AAAI-27 Bridge
+DESCRIPTION:Submission deadline: TGA - Toward General Autoformalization at 
+ AAAI-27 Bridge\nEvent: 16–17 February 2027\nCity: Montréal\nFormat: In 
+ person\nhttps://openreview.net/group?id=AAAI.org/2027/Bridge/TGA\nAlways c
+ heck the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://openreview.net/group?id=AAAI.org/2027/Bridge/TGA
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-b3bb26ff7815@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: FEBS Young Scientists’ Forum 2027
@@ -33,7 +46,7 @@ URL:https://febscongress.org/ysf-welcome/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-1b34d97366f9@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Ovarian biology
@@ -45,7 +58,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bcc650510c82@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Comparative (neuro)science in insects
@@ -57,7 +70,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5872f136dc14@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: EMBO Workshop Cilia
@@ -71,7 +84,7 @@ URL:https://secure.onlinecongress.it/SemWeb/V1/Achelois/010001_CILIA2027/Co
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-fa1991c13e0d@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
@@ -83,8 +96,34 @@ TRANSP:TRANSPARENT
 URL:http://rtg2413.med.ovgu.de/isync2
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-7567098c13fe@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Surfaces in Trieste\, Workshop on Two-Dimensional Dynamic
+ s
+DESCRIPTION:Submission deadline: Surfaces in Trieste\, Workshop on Two-Dime
+ nsional Dynamics\nEvent: 26 April – 7 May 2027\nCity: Trieste\nFormat: I
+ n person\nhttps://indico.ictp.it/event/11423\nAlways check the details on 
+ the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11423
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-6159e69137a2@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: New frontiers in dispersive integrable equations
+DESCRIPTION:Submission deadline: New frontiers in dispersive integrable equ
+ ations\nEvent: 10–14 May 2027\nhttps://aimath.org/workshops/dispersivein
+ t/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://aimath.org/workshops/dispersiveint/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-e612d89b3b33@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 19th ACM Web Science Conference
@@ -96,7 +135,7 @@ URL:https://websci27.webscience.org
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-012f68364eb4@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: NASSLLI 2027
@@ -109,7 +148,7 @@ URL:https://resources.illc.uva.nl/LogicList/newsitem.php?id=12686
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d05c00a93a5a@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
@@ -122,8 +161,22 @@ TRANSP:TRANSPARENT
 URL:https://salogan.github.io/nasslli2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-f7a38c81ed93@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: School and Workshop on Birational and Enumerative Geometr
+ y of Moduli Spaces
+DESCRIPTION:Submission deadline: School and Workshop on Birational and Enum
+ erative Geometry of Moduli Spaces\nEvent: 15–26 February 2027\nCity: Tri
+ este\nFormat: In person\nhttps://indico.ictp.it/event/11413\nAlways check 
+ the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11413
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-5dc0ef6df8e8@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 6th Workshop on AI & Epistemology
@@ -135,7 +188,7 @@ URL:https://icr.uni.lu/workshop.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-606f88c3ee82@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Zagreb Logic Conference 2027
@@ -146,8 +199,21 @@ TRANSP:TRANSPARENT
 URL:https://zlc.math.hr/zlc2027
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-f01a175266a5@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Workshop on Scientific Computing and AI
+DESCRIPTION:Submission deadline: Workshop on Scientific Computing and AI\nE
+ vent: 3–5 April 2027\nCity: Kuwait City\nFormat: In person\nhttps://indi
+ co.ictp.it/event/11558\nAlways check the details on the organizer's websit
+ e.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11558
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-50b52b3609d3@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: XXVIe colloque d'archéométrie du GMPCA
@@ -159,7 +225,7 @@ URL:https://calenda.org/1449609
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9b95c496c86e@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: Bacterial and archaeal cell division: diverse mechanisms 
@@ -173,7 +239,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-1839bb204b64@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: RAMiCS 2027: Relational and Algebraic Methods in Computer
@@ -186,8 +252,20 @@ TRANSP:TRANSPARENT
 URL:https://ramics-conf.github.io/2027
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-86faf991d1fa@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: QCSC Workshop 2027
+DESCRIPTION:Submission deadline: QCSC Workshop 2027\nEvent: 19–30 April 2
+ 027\nCity: Trieste\nFormat: In person\nhttps://indico.ictp.it/event/11422\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11422
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-16c5efa52824@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: CiE 2027 – Computability in Europe
@@ -200,7 +278,7 @@ URL:https://www.acie.eu/cie-conference-series/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-952ee4342584@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
@@ -214,7 +292,7 @@ URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a40df1c05b7d@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: EGU General Assembly 2027
@@ -226,7 +304,7 @@ URL:https://www.egu27.eu/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-52a77b29223e@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Targeting proteolysis at the membrane: mechanisms\, funct
@@ -240,7 +318,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-eb2202ada1aa@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Insect hormones
@@ -252,7 +330,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5f5b598f7a46@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Cellular Matters: self-organization from molecules to fun
@@ -265,8 +343,22 @@ TRANSP:TRANSPARENT
 URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-53bc966c7a13@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Workshop on Non-crystalline and Correlated Topological Ma
+ terials
+DESCRIPTION:Submission deadline: Workshop on Non-crystalline and Correlated
+  Topological Materials\nEvent: 10–14 May 2027\nCity: Trieste\nFormat: In
+  person\nhttps://indico.ictp.it/event/11427\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11427
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-dd11adafcc7b@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: River Rhine Basin Conference 2027
@@ -278,7 +370,7 @@ URL:https://rhineriverbasinconference.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-42b135d7e61a@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Biennial European Astrobiology Conference (BEACON)
@@ -291,7 +383,7 @@ URL:https://europeanastrobiology.eu/beacon-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d5a39d5f896a@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Tableaux 2027
@@ -304,7 +396,7 @@ URL:https://tableaux-frocos27.lis-lab.fr/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-84d2a2947ba8@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Workshop on Efficient NLP for Low-Resource Languages
@@ -317,7 +409,7 @@ URL:https://flores-workshop.github.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-edb5b0d0f5ee@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: 1st Speech and Language Technologies Evaluation Workshop
@@ -330,7 +422,7 @@ URL:https://linguistlist.org/issues/37/3984/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bcdf095186c0@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Protein quality control across compartments
@@ -342,7 +434,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2e594fcedf5e@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline: COORDINATION 2027: 28th International Conference on Coord
@@ -360,7 +452,7 @@ URL:https://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16461
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aaed7af7509f@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 110th Workshop on General Algebra
@@ -374,7 +466,7 @@ URL:https://tu-dresden.de/mn/math/algebra/forschung/tagungen/aaaseries/aaa1
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-fff7c474318a@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 39th ACM Symposium on Parallelism in Algorithms and Archi
@@ -388,7 +480,7 @@ URL:https://spaa.acm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-97198549c3a8@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Logic Algebra and Truth Degrees 2027
@@ -400,7 +492,7 @@ URL:https://latd2027.uni-eszterhazy.hu
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0dbadf03670f@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Mechano-Genomics and AI
@@ -412,7 +504,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-727758444b65@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Cycling towards fate: cell-cycle control in development
@@ -424,8 +516,36 @@ TRANSP:TRANSPARENT
 URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-332d64d6f908@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: 3rd Workshop on Dynamics of Tropical and Extratropical Ro
+ ssby Waves\, Compound Extremes and Their Impacts
+DESCRIPTION:Submission deadline: 3rd Workshop on Dynamics of Tropical and E
+ xtratropical Rossby Waves\, Compound Extremes and Their Impacts\nEvent: 14
+ –16 July 2027\nCity: Trieste\nFormat: In person\nhttps://indico.ictp.it/
+ event/11445\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11445
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-07893ff17a2a@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Deadline: Interactions between discrete and large topological group
+ s
+DESCRIPTION:Submission deadline: Interactions between discrete and large to
+ pological groups\nEvent: 19–23 July 2027\nCity: American Institute of Ma
+ thematics\nFormat: In person\nhttps://aimath.org/workshops/discreteandlarg
+ e-1435/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://aimath.org/workshops/discreteandlarge-1435/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-c434d65f36cc@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Cell biology of the nervous system: development\, degener
@@ -439,7 +559,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9a0cf07f4a7e@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: 20th ACM Conference on Security and Privacy in Wireless a
@@ -453,7 +573,7 @@ URL:https://ntu-dtc.github.io/wisec2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-839bdf074987@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: IUPAC World Chemistry Congress 2027
@@ -465,7 +585,7 @@ URL:https://iupac2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-538f455793c7@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Deadline: Ireland Spring Conference 2027
@@ -477,8 +597,34 @@ TRANSP:TRANSPARENT
 URL:https://iopireland-isc2027.eventsairsite.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-5d9ca309c5a8@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Deadline: Graph homomorphism inequalities
+DESCRIPTION:Submission deadline: Graph homomorphism inequalities\nEvent: 21
+ –25 June 2027\nCity: No location specified\nhttps://aimath.org/workshops
+ /graphinequalities/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://aimath.org/workshops/graphinequalities/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-3fb59738632c@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Deadline: Analytic and Geometric approaches to the Bhargava-Malle a
+ nd Batyrev-Manin conjectures
+DESCRIPTION:Submission deadline: Analytic and Geometric approaches to the B
+ hargava-Malle and Batyrev-Manin conjectures\nEvent: 2–6 August 2027\nCit
+ y: Santa Cruz\nFormat: In person\nhttps://aimath.org/workshops/bmsquared/\
+ nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://aimath.org/workshops/bmsquared/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-252b2e6cb304@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Cell polarity and membrane dynamics
@@ -490,7 +636,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-1097fccf869e@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: RNA meets protein decay
@@ -501,8 +647,23 @@ TRANSP:TRANSPARENT
 URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-5395f33e6d8a@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: 8th Summer School on Theory\, Mechanisms and Hierarchical
+  Modelling of Climate Dynamics: Global Waves\, Local Extremes
+DESCRIPTION:Submission deadline: 8th Summer School on Theory\, Mechanisms a
+ nd Hierarchical Modelling of Climate Dynamics: Global Waves\, Local Extrem
+ es\nEvent: 12–23 July 2027\nCity: Trieste\nFormat: In person\nhttps://in
+ dico.ictp.it/event/11444\nAlways check the details on the organizer's webs
+ ite.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11444
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-c1bde1f36811@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
@@ -516,7 +677,7 @@ URL:http://www.senc.es
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3fb7961560e0@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: Theoretical Aspects of Rationality & Knowledge (TARK 2027
@@ -530,7 +691,7 @@ URL:https://www.cs.cas.cz/tark2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f235da0b2c09@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Deadline: CORPES 2027
@@ -541,8 +702,22 @@ TRANSP:TRANSPARENT
 URL:https://indico.psi.ch/event/19306/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-5577f6abcca7@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Conference on Interactions in the Geometry of Moduli Spac
+ es - VBAC 2027
+DESCRIPTION:Submission deadline: Conference on Interactions in the Geometry
+  of Moduli Spaces - VBAC 2027\nEvent: 24–28 May 2027\nCity: Trieste\nFor
+ mat: In person\nhttps://indico.ictp.it/event/11430\nAlways check the detai
+ ls on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11430
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-2cc2741dd9cd@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Deadline: Condensed Matter and Quantum Materials (CMQM) 2027
@@ -555,7 +730,7 @@ URL:https://iop-cmqm2027.eventsairsite.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-07a86b9b4ec9@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline: 40th International Workshop on Description Logics
@@ -567,8 +742,24 @@ TRANSP:TRANSPARENT
 URL:https://dl-2027.github.io
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-91d2e232214c@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Deadline: Advances in PDE Modeling of Vehicular Traffic and Its Soc
+ ietal Impact
+DESCRIPTION:Submission deadline: Advances in PDE Modeling of Vehicular Traf
+ fic and Its Societal Impact\nEvent: 24–28 May 2027\nFormat: Hybrid\nhttp
+ s://www.imsi.institute/activities/advances-in-pde-modeling-of-vehicular-tr
+ affic-and-its-societal-impact/\nAlways check the details on the organizer'
+ s website.
+TRANSP:TRANSPARENT
+URL:https://www.imsi.institute/activities/advances-in-pde-modeling-of-vehic
+ ular-traffic-and-its-societal-impact/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-183e2e9b4471@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Physiology in Focus 2027
@@ -580,7 +771,7 @@ URL:https://www.physiologyinfocus2027.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7047f708f144@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: 16th IUPAC International Congress of Crop Protection Chem
@@ -594,7 +785,7 @@ URL:https://iupac2027.gr/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aa1f3a8eb954@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: Global Flood Partnership annual meeting 2027
@@ -605,8 +796,22 @@ TRANSP:TRANSPARENT
 URL:https://www.globalfloo
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-130f2efb5361@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Joint ICTP-IAEA School on Strategic Planning for Sustaina
+ ble Nuclear Energy (INPRO School)
+DESCRIPTION:Submission deadline: Joint ICTP-IAEA School on Strategic Planni
+ ng for Sustainable Nuclear Energy (INPRO School)\nEvent: 28 June – 9 Jul
+ y 2027\nCity: Trieste\nFormat: In person\nhttps://indico.ictp.it/event/114
+ 41\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://indico.ictp.it/event/11441
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-4e7864cc2ded@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline: AI x BIO
@@ -619,7 +824,7 @@ URL:https://eventswcs.eventsair.com/ai-x-bio-2027/registration
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aea7b4320eba@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Deadline: Applied Bioinformatics and Public Health Microbiology
@@ -634,7 +839,7 @@ URL:https://eventswcs.eventsair.com/applied-bioinformatics-and-public-healt
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b5e39db77a9f@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Deadline: ACM SIGPLAN International Conference on Functional Progra
@@ -647,8 +852,34 @@ TRANSP:TRANSPARENT
 URL:https://icfp27.sigplan.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-9e4952539aa6@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Deadline: Non-Archimedean methods in complex geometry
+DESCRIPTION:Submission deadline: Non-Archimedean methods in complex geometr
+ y\nEvent: 18–22 October 2027\nhttps://aimath.org/workshops/nonarchcomple
+ x-1436/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://aimath.org/workshops/nonarchcomplex-1436/
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-69552e33e05d@still-open
+DTSTAMP:20261205T150429Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Deadline: Conference on Natural Language Processing / Konferenz zur
+  Verarbeitung natürlicher Sprache 2027
+DESCRIPTION:Submission deadline: Conference on Natural Language Processing 
+ / Konferenz zur Verarbeitung natürlicher Sprache 2027\nEvent: 6–9 Septe
+ mber 2027\nCity: Trier\nFormat: In person\nhttps://cl-trier.github.io/konv
+ ens-2027\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://cl-trier.github.io/konvens-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-92c178831374@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Deadline: International Conference on Formal Structures for Computa
@@ -662,7 +893,7 @@ URL:https://easychair.org/conferences/?conf=fscd2027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d0a8ad76332a@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline: Endocytosis: from mechanisms and functions to evolution
@@ -675,7 +906,7 @@ URL:https://meetings.embo.org/event/27-endocytosis
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7fe84717d041@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Deadline: Evolving plant body plans: from cellular toolkits to terr
@@ -689,7 +920,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-259c68834505@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Deadline: Lipid droplets and metabolism: from cell physiology to di
@@ -703,7 +934,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ad33b5bf5550@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Deadline: Chromatin evolution from molecules to genomes
@@ -715,7 +946,7 @@ URL:http://events.embo.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-52c48b2a1a00@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Deadline: 30 Years of SUMO: from discovery to translation
@@ -728,7 +959,7 @@ URL:https://meetings.embo.org/event/27-sumo
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0d064e414af9@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
@@ -744,7 +975,7 @@ URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-98db24500c3b@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Deadline: Organoids and Beyond: From Development to Disease
@@ -759,7 +990,7 @@ URL:https://eventswcs.eventsair.com/organoids-and-beyond-from-development-t
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4b0e5180f7ea@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function
@@ -774,7 +1005,7 @@ URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5e2a5969d11b@still-open
-DTSTAMP:20261205T035002Z
+DTSTAMP:20261205T150429Z
 DTSTART;VALUE=DATE:20280430
 DTEND;VALUE=DATE:20280501
 SUMMARY:Deadline: 52nd IUPAC World Polymer Congress (MACRO 2028)

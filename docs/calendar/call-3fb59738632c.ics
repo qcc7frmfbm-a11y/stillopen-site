@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3fb59738632c@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Deadline: Analytic and Geometric approaches to the Bhargava-Malle a
+ nd Batyrev-Manin conjectures
+DESCRIPTION:Event: 2–6 August 2027\nCity: Santa Cruz\nFormat: In person\n
+ https://aimath.org/workshops/bmsquared/\nAlways check the details on the o
+ rganizer's website.
+URL:https://aimath.org/workshops/bmsquared/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Analytic and Geometric approaches to the Bh
+ argava-Malle and Batyrev-Manin conjectures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Analytic and Geometric approaches to the Bh
+ argava-Malle and Batyrev-Manin conjectures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Analytic and Geometric approaches to the Bha
+ rgava-Malle and Batyrev-Manin conjectures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

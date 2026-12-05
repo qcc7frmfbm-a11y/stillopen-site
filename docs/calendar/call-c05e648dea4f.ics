@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c05e648dea4f@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Asia-Pacific Teaching and Learning in Action Symposium on
+  Language Education
+DESCRIPTION:Event: 30 April – 2 May 2027\nCity: Tainan\nFormat: Hybrid\nh
+ ttps://2027atlas.netlify.app/\nAlways check the details on the organizer's
+  website.
+URL:https://2027atlas.netlify.app/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Asia-Pacific Teaching and Learning in Actio
+ n Symposium on Language Education
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Asia-Pacific Teaching and Learning in Actio
+ n Symposium on Language Education
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Asia-Pacific Teaching and Learning in Action
+  Symposium on Language Education
+END:VALARM
+END:VEVENT
+END:VCALENDAR

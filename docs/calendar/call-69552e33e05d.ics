@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-69552e33e05d@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Deadline: Conference on Natural Language Processing / Konferenz zur
+  Verarbeitung natürlicher Sprache 2027
+DESCRIPTION:Event: 6–9 September 2027\nCity: Trier\nFormat: In person\nht
+ tps://cl-trier.github.io/konvens-2027\nAlways check the details on the org
+ anizer's website.
+URL:https://cl-trier.github.io/konvens-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Conference on Natural Language Processing /
+  Konferenz zur Verarbeitung natürlicher Sprache 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Conference on Natural Language Processing /
+  Konferenz zur Verarbeitung natürlicher Sprache 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Conference on Natural Language Processing / 
+ Konferenz zur Verarbeitung natürlicher Sprache 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

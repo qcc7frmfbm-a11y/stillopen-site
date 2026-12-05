@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-06042bfe59af@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Modernisms Transgressing Identities and Borders
+DESCRIPTION:Event: 7–8 June 2027\nCity: Berlin\nFormat: In person\nhttps:
+ //arthist.net/archive/58086\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://arthist.net/archive/58086
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Modernisms Transgressing Identities and Bor
+ ders
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Modernisms Transgressing Identities and Bor
+ ders
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Modernisms Transgressing Identities and Bord
+ ers
+END:VALARM
+END:VEVENT
+END:VCALENDAR

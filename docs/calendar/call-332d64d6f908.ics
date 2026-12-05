@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-332d64d6f908@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: 3rd Workshop on Dynamics of Tropical and Extratropical Ro
+ ssby Waves\, Compound Extremes and Their Impacts
+DESCRIPTION:Event: 14–16 July 2027\nCity: Trieste\nFormat: In person\nhtt
+ ps://indico.ictp.it/event/11445\nAlways check the details on the organizer
+ 's website.
+URL:https://indico.ictp.it/event/11445
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 3rd Workshop on Dynamics of Tropical and Ex
+ tratropical Rossby Waves\, Compound Extremes and Their Impacts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 3rd Workshop on Dynamics of Tropical and Ex
+ tratropical Rossby Waves\, Compound Extremes and Their Impacts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 3rd Workshop on Dynamics of Tropical and Ext
+ ratropical Rossby Waves\, Compound Extremes and Their Impacts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

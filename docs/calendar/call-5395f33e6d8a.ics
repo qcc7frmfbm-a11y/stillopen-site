@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5395f33e6d8a@still-open
+DTSTAMP:20261205T150445Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: 8th Summer School on Theory\, Mechanisms and Hierarchical
+  Modelling of Climate Dynamics: Global Waves\, Local Extremes
+DESCRIPTION:Event: 12–23 July 2027\nCity: Trieste\nFormat: In person\nhtt
+ ps://indico.ictp.it/event/11444\nAlways check the details on the organizer
+ 's website.
+URL:https://indico.ictp.it/event/11444
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 8th Summer School on Theory\, Mechanisms an
+ d Hierarchical Modelling of Climate Dynamics: Global Waves\, Local Extreme
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 8th Summer School on Theory\, Mechanisms an
+ d Hierarchical Modelling of Climate Dynamics: Global Waves\, Local Extreme
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 8th Summer School on Theory\, Mechanisms and
+  Hierarchical Modelling of Climate Dynamics: Global Waves\, Local Extremes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
