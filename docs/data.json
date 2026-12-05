@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T02:04:43+00:00",
+  "generated_at": "2026-12-05T02:17:06+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
   "today": "2026-12-05",
   "license": {
@@ -493,6 +493,22 @@
     {
       "name": "IPPP, Durham (Indico: workshops and conferences)",
       "url": "https://conference.ippp.dur.ac.uk/category/1/"
+    },
+    {
+      "name": "Isaac Newton Institute, Cambridge (workshops)",
+      "url": "https://www.newton.ac.uk/events/workshops/"
+    },
+    {
+      "name": "KITP, UC Santa Barbara (conferences)",
+      "url": "https://www.kitp.ucsb.edu/scientific-activities/visit/conferences"
+    },
+    {
+      "name": "Fields Institute, Toronto (workshops and conferences)",
+      "url": "https://www.fields.utoronto.ca/activities/workshops"
+    },
+    {
+      "name": "EvolDir (Conferences)",
+      "url": "https://evoldir.net/django/posts/conferences/"
     }
   ],
   "discipline_groups": [

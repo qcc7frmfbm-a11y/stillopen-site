@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=ded1fbe0ea"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=42ff80dc57"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Physical sciences conferences 2027: calls for papers", "url": "https://stillopen.org/calls-physical-sciences", "description": "3 open calls for papers in physical sciences (incl. astronomy): 2027 conferences and workshops with submission deadlines from 18 Feb 2027 to 25 Mar 2027. Collected daily from association, university and aggregator announcements.", "mainEntity": {"@type": "ItemList", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://stillopen.org/call-538f455793c7", "name": "Ireland Spring Conference 2027"}, {"@type": "ListItem", "position": 2, "url": "https://stillopen.org/call-f235da0b2c09", "name": "CORPES 2027"}, {"@type": "ListItem", "position": 3, "url": "https://stillopen.org/call-2cc2741dd9cd", "name": "Condensed Matter and Quantum Materials (CMQM) 2027"}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -546,8 +546,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   var sortSel = document.getElementById("ff-sort"), regSel = document.getElementById("ff-reg");
   var chips = Array.prototype.slice.call(bar.querySelectorAll(".ffc"));
   var count = document.getElementById("ff-count"), clear = document.getElementById("ff-clear");
-  var empty = document.getElementById("ff-empty");
+  var empty = document.getElementById("ff-empty"), tog = document.getElementById("ff-tog");
   items.forEach(function (a, i) { a.dataset.i = i; });
+  if (tog) tog.addEventListener("click", function () {  // телефон: регион и кнопки – по нажатию
+    var open = !bar.classList.contains("open");
+    bar.classList.toggle("open", open);
+    tog.setAttribute("aria-expanded", String(open));
+  });
   function pressed(k) {
     return chips.filter(function (b) { return b.dataset.k === k && b.getAttribute("aria-pressed") === "true"; })
                 .map(function (b) { return b.dataset.v; });
@@ -571,7 +576,35 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       }
       return x.dataset.i - y.dataset.i;
     }).forEach(function (a) { list.appendChild(a); });
+    // заголовки месяцев дедлайна – при сортировке по дедлайну, по видимым карточкам; карточки месяца –
+    // в своём блоке (.mgroup), чтобы заголовок прилипал только в пределах месяца. Сортировка выше уже
+    // вынула карточки из прошлых блоков (appendChild), пустые блоки убираются
+    Array.prototype.slice.call(list.querySelectorAll(".mgroup")).forEach(function (g) { g.remove(); });
+    if (s === "dl") {
+      var vis = items.filter(function (a) { return !a.hidden; }).sort(function (x, y) {
+        return Array.prototype.indexOf.call(list.children, x) - Array.prototype.indexOf.call(list.children, y);
+      });
+      var MON = ["January", "February", "March", "April", "May", "June", "July", "August",
+                 "September", "October", "November", "December"];
+      var i = 0;
+      while (i < vis.length) {
+        var k = (vis[i].dataset.dl || "").slice(0, 7), j = i;
+        while (j < vis.length && (vis[j].dataset.dl || "").slice(0, 7) === k) j++;
+        var hg = document.createElement("div"), hh = document.createElement("div");
+        var ht = document.createElement("h2"), hc = document.createElement("span");
+        hg.className = "mgroup"; hh.className = "mhead"; hc.className = "mn";
+        ht.textContent = k ? MON[+k.slice(5) - 1] + " " + k.slice(0, 4) : "No deadline given";
+        hc.textContent = (j - i) + (j - i === 1 ? " call" : " calls");
+        hh.appendChild(ht); hh.appendChild(hc);
+        list.insertBefore(hg, vis[i]);
+        hg.appendChild(hh);
+        for (var q = i; q < j; q++) hg.appendChild(vis[q]);
+        i = j;
+      }
+    }
     var active = fs.length || ms.length || r;
+    var nAct = fs.length + ms.length + (r ? 1 : 0);
+    if (tog) tog.textContent = "Filters" + (nAct ? " (" + nAct + ")" : "");
     count.textContent = active ? "Showing " + shown + " of " + total : total + " open calls";
     clear.hidden = !active;
     empty.hidden = shown > 0;

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-c109ab290712@still-open
-DTSTAMP:20261205T020456Z
+DTSTAMP:20261205T021720Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: ifo Dresden Workshop on Macroeconomics and International 

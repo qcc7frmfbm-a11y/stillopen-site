@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=ded1fbe0ea"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=42ff80dc57"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -662,7 +662,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     versions of the topics of calls in other languages; they are used only for matching. It runs
     entirely in your browser: your text is never sent anywhere.</p>
 
-    <p>Sources: <a href="stats#sources">121 so far, listed on the Statistics page</a>.
+    <p>Sources: <a href="stats#sources">125 so far, listed on the Statistics page</a>.
     The list keeps growing.</p>
   <p id="about-generated" class="muted">539 conferences in the database. Data updated 4 December 2026, 04:12 UTC.</p>
   </div>
@@ -819,7 +819,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=d55aad6974"></script>
+<script src="data.js?v=ec7d5f2e62"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1398,11 +1398,29 @@ function render(items, help) {
     }
     return;
   }
+  // заголовки месяцев дедлайна (05.12): только при сортировке по дедлайну, не в подборе под доклад
+  const MONTH_HEADS = PAGE === "main" && !MATCH.active && sortValue() === "deadline";
+  const MON_LONG = ["January", "February", "March", "April", "May", "June", "July", "August",
+                    "September", "October", "November", "December"];
+  const monKey = c => (c.submission_deadline || "").slice(0, 7);
+  let prevMon = null, grp = null;  // карточки месяца – в своём блоке: заголовок липнет только в нём
   let rank = 0;  // место карточки в выдаче (для подписи подбора под доклад)
   // место по совпадению: при другой сортировке «Best match» – всё равно лучшая по совпадению
   const mrank = MATCH.active ? new Map([...items].sort(MATCH.byScore).map((c, i) => [c.id, i + 1])) : null;
   for (const c of items) {
     rank++;
+    if (MONTH_HEADS && monKey(c) !== prevMon) {
+      prevMon = monKey(c);
+      let n = 0;  // сколько подряд в этом месяце
+      for (let i = rank - 1; i < items.length && monKey(items[i]) === prevMon; i++) n++;
+      const h = el("div", "mhead");
+      h.appendChild(el("h2", null, prevMon ? MON_LONG[+prevMon.slice(5) - 1] + " " + prevMon.slice(0, 4)
+                                           : "No deadline given"));
+      h.appendChild(el("span", "mn", n + (n === 1 ? " call" : " calls")));
+      grp = el("div", "mgroup");
+      grp.appendChild(h);
+      list.appendChild(grp);
+    }
     const card = el("article", "entry" + (status(c) === "past" ? " is-past" : ""));
     card.id = "c-" + c.id;
     card.appendChild(dateBlock(c));
@@ -1448,7 +1466,7 @@ function render(items, help) {
     body.appendChild(cardDetails(c));
     card.appendChild(body);
     card.appendChild(starButton(c));  // закладка – в правом верхнем углу плитки
-    list.appendChild(card);
+    (grp || list).appendChild(card);
   }
 }
 
@@ -2691,13 +2709,24 @@ if (aboutGen) aboutGen.textContent =
   b.setAttribute("aria-label", "About, how it works, feedback");
   b.type = "button";
   b.setAttribute("aria-expanded", "false");
+  // закрытая плашка – в колонке фильтров над ними (05.12), раскрытая – на всю ширину над колонками
+  const side = PAGE === "main" ? document.querySelector(".layout > .sidebar") : null;
+  const home = group.parentNode, homeNext = group.nextSibling;
+  function place(open) {
+    if (!side) return;
+    if (open) home.insertBefore(group, homeNext);
+    else side.insertBefore(group, side.firstChild);
+  }
   b.addEventListener("click", () => {
     const show = group.classList.contains("closed");
+    place(show);
     group.classList.toggle("closed", !show);
     b.setAttribute("aria-expanded", String(show));
+    b.focus();  // после переноса в другое место страницы фокус остаётся на кнопке
   });
   group.classList.add("closed");
   group.insertBefore(b, group.firstChild);
+  place(false);
 })();
 // аккордеон: открытие одного раздела «о проекте» сворачивает остальные
 document.querySelectorAll(".about-group .about").forEach(d => {

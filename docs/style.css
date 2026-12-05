@@ -602,7 +602,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 }
 .dgroup-toggle { flex: 1; min-width: 0; padding: 0; border: 0; background: none; font: inherit;
   font-weight: var(--w-name, 600); color: var(--text); text-align: left; cursor: pointer; }
-.dgroup-toggle::after { content: " ▸"; color: var(--muted); font-weight: 400; }
+.dgroup-toggle::after { content: " ▸"; color: var(--muted); font-weight: 400; white-space: nowrap; }  /* переносится вместе с «(N)» */
 .dgroup-toggle[aria-expanded="true"]::after { content: " ▾"; }
 .dgroup-toggle:hover { color: var(--accent); }
 .dgroup-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
@@ -897,6 +897,46 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .ff-end { display: inline-flex; gap: 12px; align-items: center; margin-left: auto; color: var(--muted); }
 .ff-clear { font: inherit; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
 .ff-empty { margin: 0 0 16px; color: var(--muted); }
+/* 05.12: контурные кнопки (спокойнее серых), своя стрелка у списков, на телефоне – кнопка Filters */
+.ffc { background: transparent; border-color: var(--border); font-size: .88rem; padding: 4px 12px; }
+.ffc:hover { border-color: var(--muted); }
+.ff-sel { position: relative; }
+.ff-sel select { -webkit-appearance: none; appearance: none; padding: 5px 34px 5px 13px; line-height: 1.35; }
+.ff-sel::after {
+  content: ""; position: absolute; right: 13px; top: 50%; width: 10px; height: 10px; margin-top: -5px;
+  background: var(--muted); pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.ff-tog { display: none; }
+.ff-panel { display: contents; }
+@media (max-width: 640px) {
+  .ffbar { gap: 8px 10px; padding: 10px 12px; }
+  .ff-tog {
+    display: inline-flex; align-items: center; font: inherit; padding: 5px 13px; border-radius: 999px;
+    border: 1px solid var(--border); background: transparent; color: var(--text); cursor: pointer;
+  }
+  .ff-tog::after { content: " ▾"; color: var(--muted); white-space: pre; }
+  .ffbar.open .ff-tog::after { content: " ▴"; }
+  .ff-panel { display: none; }
+  .ffbar.open .ff-panel { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+  .ff-end { width: 100%; margin-left: 0; justify-content: space-between; }
+}
+/* заголовки месяцев дедлайна: при прокрутке держатся под панелью вкладок */
+.mhead {
+  position: sticky; top: 64px; z-index: 6; display: flex; align-items: baseline; gap: 10px;
+  width: fit-content; margin: 22px 0 10px; padding: 5px 14px; border-radius: 999px;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  -webkit-backdrop-filter: blur(10px) saturate(160%); backdrop-filter: blur(10px) saturate(160%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 4px 14px rgba(0, 0, 0, .06);
+}
+#list > .mgroup:first-child > .mhead { margin-top: 0; }
+.mhead h2 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--text); white-space: nowrap; }
+.mhead .mn { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+@media (max-width: 480px) { .mhead { top: 8px; } }
+/* закрытая плашка «About | How it works | Feedback» в колонке фильтров */
+.sidebar > .about-group { margin: 0 0 12px; border-radius: 999px; }
+.sidebar > .about-group .about-toggle { padding: 10px 16px; }
 .ff-more { color: var(--accent); text-decoration: none; }
 .ff-more:hover { text-decoration: underline; }
 .fieldpage .field-h1 { margin-bottom: 16px; }
