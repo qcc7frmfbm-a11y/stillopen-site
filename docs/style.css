@@ -595,7 +595,10 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 /* дисциплины: область OECD (1-й уровень) и её поля (2-й уровень) */
 .dgroup { margin: 0 0 6px; }
 .dgroup-head { display: flex; align-items: flex-start; padding: 3px 0; }
-.dgroup-head input { margin-top: 3px; flex: none; }
+.dgroup-head input {
+  flex: none; width: 13px; height: 13px; font: inherit;  /* font: inherit – чтобы 1lh была высотой строки названия */
+  margin: calc((1lh - 13px) / 2) 7px 0 2px;
+}
 .dgroup-toggle { flex: 1; min-width: 0; padding: 0; border: 0; background: none; font: inherit;
   font-weight: 600; color: var(--text); text-align: left; cursor: pointer; }
 .dgroup-toggle::after { content: " ▸"; color: var(--muted); font-weight: 400; }

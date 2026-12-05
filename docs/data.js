@@ -1,8 +1,8 @@
 window.CONF_DATA = {
   "version": "0.24.0",
-  "generated_at": "2026-12-04T23:55:58+00:00",
+  "generated_at": "2026-12-05T00:01:32+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
-  "today": "2026-12-04",
+  "today": "2026-12-05",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -633,12 +633,12 @@ window.CONF_DATA = {
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 400
+      "n": 395
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 62
+      "n": 60
     },
     {
       "name": "Engineering and technology",
@@ -658,7 +658,7 @@ window.CONF_DATA = {
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 213
+      "n": 210
     }
   ],
   "feeds": [
@@ -688,395 +688,6 @@ window.CONF_DATA = {
     }
   ],
   "conferences": [
-    {
-      "id": "1f679cf9435a",
-      "title": "Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027",
-      "organizer": "Institute for the History and Philosophy of Science and Technology, University of Toronto",
-      "disciplines": [
-        "History and archaeology",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-04-02",
-      "event_end": "2027-04-03",
-      "submission_deadline": "2026-12-04",
-      "location": "Toronto",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154185",
-          "published_date": null
-        },
-        {
-          "source": "philsci_calendar_rss",
-          "source_name": "Philosophy of Science Association: calendar RSS",
-          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=283327711",
-          "published_date": "2026-10-26"
-        },
-        {
-          "source": "shot",
-          "source_name": "Society for the History of Technology",
-          "url": "https://www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-in-history-and-philosophy-of-science-and-technology-at-the-university-of-toronto-janus-faced-science-models-metaphors-and-misrepresentations/",
-          "published_date": "2026-10-02"
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": false,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "eligibility": null,
-      "submission_types": [
-        "abstract",
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "General Philosophy of Science",
-        "Philosophy of Science, Miscellaneous",
-        "Models, metaphors, and (mis)representations",
-        "Non-Human Agents and Objects in Science",
-        "Dementia Measurement",
-        "Biosecurity",
-        "Conversational AI Testimony"
-      ],
-      "keywords": [
-        "models",
-        "metaphors",
-        "misrepresentation",
-        "idealization",
-        "science communication",
-        "biosecurity",
-        "dementia",
-        "ai testimony",
-        "non-human agents",
-        "scientific knowledge",
-        "zoonotic outbreaks",
-        "epistemology",
-        "material affordances",
-        "post-humanism",
-        "science studies"
-      ],
-      "event_kind": "Conference",
-      "tw": "cfp graduate:6 university:7 toronto:9 history:5 philosophy:7 science:14 technology:4 december:3 date april:3 available online person:2 venue institute:2 canada topic areas general miscellaneous details:2 ihpst:2 pleased announce year theme:2 janus:2 faced:2 models:3 metaphors:3 mis:3 representations:4 see due:2 roman god taken symbolize opposites contrasts similar kind duality search truth:2 sometimes requires turning blind eye false:2 assumptions:3 made process ways:2 practices facilitate distort scientific:4 understanding:2 related early career scholars broader humanistic questions:2 interested idealizations:2 stepping stones themselves ever end goal acknowledging change viewed practiced scientists explicitly decided make work justify decisions measurements invisible phenomena:2 influence processes cannot directly observe think critically relationship theoretical idealized constructs reality specific communities differentially impacted benefits harms idealisation impact communication funding policy take place accepted:3 matched faculty:2 commentator provide:3 feedback presentation:2 option publish proceedings alongside commentary journal spontaneous generations application instructions submitted form intend respond january words:2 references excluded clearly state main argument connects participants must full max february hybrid format specify like attend virtually zoom site:2 prioritize fee unable cover travel accommodation costs reach email:2 protected hongyu:2 chen:2 rebecca muscant kye palider luna wang organization team supporting:2 material:3 add:3 slides programs etc reminders outlook google calendar day:2 contacting enter message:2 sent close:2 report reason reporting:2 thank administrator review philpapers foundation terms conditions privacy page:4 generated philevents web 58d8844b6d x5w2k текст саита конференции current issue:6 volume beyond anthropocentrism non:2 human:3 agents:2 objects:2 participate produce knowledge read:2 browse archive published articles:2 open access free inside complete table contents mediating draper:2 tithonic:2 rays:2 lunar:2 photography:2 giulio galimberti john william practice called emerge operational affordances technical media rather merely recorded offers dimensions value ladenness dementia:4 measurement isabella braga staging:2 tracking progression become crucial exercise meeting healthcare needs aging global population unprecedentedly high life expectancies instruments tests interviews assess severity hamsters:2 pet:2 trade biosecurity:2 covid:2 outbreaks:2 hong:2 kong:2 rachel yang mass culling logics guide responses zoonotic drawing post humanist perspectives infrastructure demonstrates disease transmission emerges epistemically:2 trust conversational:2 ai:2 testimony parker duvall distrust cai:2 testifiers say intuition less trustworthy standard testifie",
-      "sw": "idealizations:2 stepping stones truth themselves ever end goal acknowledging false assumptions:2 change ways science:3 viewed practiced scientists explicitly decided make work justify decisions measurements representations invisible phenomena influence understanding processes cannot directly observe think critically relationship theoretical idealized constructs reality specific communities differentially impacted benefits harms scientific idealisation impact communication funding policy"
-    },
-    {
-      "id": "9c081a5c3758",
-      "title": "Janus-Faced Science — Toronto Graduate Conference 2027",
-      "organizer": "Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto",
-      "disciplines": [
-        "History and archaeology"
-      ],
-      "event_start": "2027-04-02",
-      "event_end": "2027-04-03",
-      "submission_deadline": "2026-12-04",
-      "location": "Toronto",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "title",
-        "disciplines",
-        "submission_deadline"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
-      "status": "open",
-      "sources": [
-        {
-          "source": "icohtec_cfp",
-          "source_name": "ICOHTEC: CFP",
-          "url": "https://www.icohtec.org/2026/11/23/call-for-papers-janus-faced-science-toronto-graduate-conference-2027/",
-          "published_date": "2026-11-23"
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "early_career",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [],
-      "sections": [],
-      "keywords": [
-        "science",
-        "philosophy of science",
-        "history of science",
-        "models",
-        "metaphors",
-        "misrepresentation",
-        "technology",
-        "graduate studies",
-        "early career",
-        "hybrid format",
-        "representations",
-        "science and technology studies",
-        "intellectual history",
-        "epistemology",
-        "history of technology"
-      ],
-      "event_kind": "Conference",
-      "tw": "institute history philosophy science:3 technology ihpst university toronto:2 graduate:3 janus:2 faced:2 models metaphors mis representations april held hybrid format person presentations prioritised early career scholars continue reading"
-    },
-    {
-      "id": "c25e6763f041",
-      "title": "Immunobiophysics: from fundamental physics to understanding the immune response",
-      "organizer": "EMBO",
-      "disciplines": [
-        "Physical sciences (incl. astronomy)",
-        "Biological sciences"
-      ],
-      "event_start": "2027-04-12",
-      "event_end": "2027-04-17",
-      "submission_deadline": "2026-12-04",
-      "location": "Oxford",
-      "format": "Hybrid",
-      "official_url": "http://events.embo.org/",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_events",
-          "source_name": "EMBO (workshops and symposia)",
-          "url": "https://meetings.embo.org/event/27-immunobiophysics",
-          "published_date": null
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": 1400.0,
-      "fee_currency": "GBP",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Immune cells respond to pathogens",
-        "Immune recognition and effector mechanisms",
-        "Mechanical force in shaping immune cell behaviour",
-        "Immune cell activation, differentiation, and effector functions",
-        "Immune cell regulation from a physical/mechanical and chemical perspective",
-        "Translational impact in human health and disease",
-        "Speakers",
-        "Organizers and Co-organizers"
-      ],
-      "keywords": [
-        "immunophysics",
-        "immune response",
-        "mechanotransduction",
-        "cell-cell contacts",
-        "biochemical signaling",
-        "mechanical force",
-        "immune cell activation",
-        "human health",
-        "physics",
-        "biophysics",
-        "immunology",
-        "cell biology",
-        "mechanics",
-        "signaling",
-        "disease"
-      ],
-      "event_kind": "Workshop",
-      "tw": "ленты анонсов type embo:6 date:2 label april:2 city oxford:5 country uk:4 status closing soon browser support disabling javascript menu speakers:2 programme:2 contact location:2 immunobiophysics:3 fundamental:2 physics:2 understanding:3 immune:9 response:2 childcare grants:5 travel:3 accessibility hybrid:3 sustainable:2 meeting:3 december:7 chosen:2 participants:14 notified:2 payment:5 february:2 apply:2 emboimmunobiophysics download:2 calendar invitation poster:4 cells:2 respond coordinated way protect pathogens like:2 viruses bacteria maintain health:3 surveying dysregulated cellular:2 responses occurs diseases cancer autoimmunity recognition effector:2 mechanisms largely mediated direct cell:6 contacts elicit biochemical:3 mechanical:4 signaling progress made reactions triggered communication role force behaviour termed mechanotransduction recently emerged complexity signals:2 intersect coordinate activation differentiation functions fascinating area research:3 physicists biologists immunologists must:2 integrate varied spatial nano tissue organism temporal milliseconds weeks scales building highly successful virtual:7 fourth edition focus regulation physical chemical perspective advancing opportunities translational:2 impact:2 human:2 disease:2 take place pembroke college university:3 venue details feature global hubs:2 institut curie paris:2 indian institute science bengaluru india:2 toronto:2 canada:2 universidad nacional autonoma mexico:3 allow able join:2 site:3 gather locally person synchronous asynchronous participation:2 participate local:5 talks:2 hub:3 free charge indicate preferred online:3 application:2 form image credits anna schepers marco fritzche courses:2 selected:3 excellent scientific quality timelines provision good networking activities speaker:2 gender:3 diversity:2 least:2 underrepresented organisers encouraged implement measures make environmentally students:3 postdocs gbp:7 posdocs academic:2 industry:2 excludes accomodation accommodations nights breakfast meals:2 day:2 except:2 evening:2 coffee:2 breaks:2 registrations connection video system:2 offline viewing recorded subject agreement information registering need specify link available:2 confirmed cancellation policy refunded fees minus administrative fee:3 cancelled days advance:2 selection:3 criteria:2 attendees competitive review submitted onsite:2 expected presentations researchers:2 career:2 stages graduate postdoctoral fellows early mid senior principal investigators geographical ensure inclusion female cover breadth relevant transdisciplinary topic roughly even numbers four broad areas mathematical theoretical biophysics:2 experimental biophysical chemistry biology bioengineering clinical translation goal foster discussions disparate fields generating synergies beyond capabilities individual teams paradigm give rise new possibilities guidelines min words max:2 possibility figure references specifications 841mm portrait vertical waivers:2"
-    },
-    {
-      "id": "338f474d361a",
-      "title": "28th International Middleware Conference",
-      "organizer": "ACM/IFIP",
-      "disciplines": [
-        "Computer and information sciences"
-      ],
-      "event_start": "2027-12-13",
-      "event_end": "2027-12-17",
-      "submission_deadline": "2026-12-04",
-      "location": "Kyoto",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "acm_deadlines",
-          "source_name": "ACM (upcoming submission deadlines)",
-          "url": "https://middleware-conf.github.io/2027/",
-          "published_date": null
-        }
-      ],
-      "country": "Japan",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract",
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "design, implementation, deployment, and evaluation",
-        "distributed systems",
-        "platforms",
-        "architectures",
-        "computing",
-        "storage",
-        "communication"
-      ],
-      "keywords": [
-        "middleware",
-        "distributed systems",
-        "architectures",
-        "platforms",
-        "communication",
-        "computing",
-        "deployment",
-        "evaluation",
-        "systems",
-        "performance",
-        "scalability",
-        "reliability",
-        "fault tolerance",
-        "cyber-physical systems",
-        "cloud computing"
-      ],
-      "event_kind": "Conference",
-      "tw": "ленты анонсов middleware:7 day 28th acm:2 ifip:2 international kyoto:2 japan:8 december:2 site:4 replaced complete winter:2 major forum discussing innovations recent scientific advances systems:2 focus design implementation deployment evaluation distributed platforms architectures computing storage communication cycles cycle:2 november full:2 firm:2 summer june see topics guidelines policies general chair kazuyuki shudo university:51 program:2 committee:2 chairs:2 klara nahrstedt illinois:2 urbana:2 champaign:2 usa:17 etienne riviere uclouvain belgium:2 publicity takahiro:3 hirofuchi:2 national:4 institute:5 advanced:2 industrial:2 science:5 technology:8 aist:2 rafael:2 pires:2 epfl:3 switzerland:5 lishan yang george:2 mason cristina abad escuela superior:2 politecnica:3 del litoral espol ecuador tarek abdelzaher onur ascigil lancaster uk:6 saurabh bagchi oregon state:3 antonio barbalace edinburgh paolo bellavista bologna italy:5 nawel benarba mcgill canada:5 christian berger fau erlangen nurnberg germany:8 david:3 bermbach berlin alysson bessani faculdade ciencias universidade:3 lisboa:2 portugal:4 sukanya bhowmik potsdam stella bitchebe sydney australia yerom bromberg univ rennes irisa inria:5 france:9 abhishek chandra minnesota chen sjtu china:4 fabio costa federal goias brazil:2 dilma silva texas martijn vos jeremie decouchant delft:2 netherlands:2 xavier defago tokyo:2 aditya dhakal hpe labs:3 aaron ding fernando dotti pucrs schahram dustdar wien austria:2 yehia elkhatib glasgow tania esteves inesc:3 tec minho patrick eugster universita della svizzera italiana eyers otago new zealand francescomaria faticanti christof fetzer dresden roy friedman technion israel pedro garcia:2 lopez universitat:3 rovira:2 virgili:2 spain:5 marisol valls universidad:2 valencia aniruddha gokhale vanderbilt paul grace aston raul gracia tinedo dell technologies helen north carolina vincenzo gulisano chalmers:2 sweden:3 rui han beijing ahmed hassan lehigh wenbo mcmaster teruo higashino osaka volker hilt nokia bell cheng hsin hsu tsing hua:2 taiwan huazhong hanen idoudi king faisal saudi arabia kenta ishiguro hans arno jacobsen toronto:2 jayaram ibm watson research center haiming jin shanghai jiao tong christine julien virginia:2 tech:2 vana kalogeraki athens economics business greece gyuyeong kim yonsei south:2 korea:2 boris:2 koldehofe marburg micha krol city london purushottam kulkarni indian bombay india:2 bert lagaisse leuven adrien lebre kyungyong lee hanyang baochun jianshu liu san diego wes lloyd washington manisha luthra ruhr bochum fumio machida tsukuba mohamed maouche alessandro margara politecnico:2 milano miguel matos ist lisbon ruben mayer bayreuth andrea michienzi pisa:2 simin nadjm tehrani linkoping bogdan nicolae argonne laboratory emanuel onica alexandru ioan cuza iasi romania marina papatriantafilou marta patino martinez madrid radu prodan innsbruck laurent reveillere bordeaux laura ricci fulvio risso torino luis rodrigues instituto tecnico romain rouvoy lille marc sanchez artigas smruti ranjan sarangi iit delhi valerio schiavoni neuchatel shinagawa alberto sonnino mysten ucl abel souza california santa cruz pierre sutra institut polytechnique paris chamseddine talhi ecole technologie superieure ets teabe toulouse eli tilevich hai anh tran hanoi"
-    },
-    {
-      "id": "4d3397df24fa",
-      "title": "Assembling the Ancient World: Comparative Approaches to Urbanism and Colonization",
-      "organizer": "Institute for the Study of the Ancient World",
-      "disciplines": [
-        "History and archaeology"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2026-12-04",
-      "location": "New York City",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "event_start_not_in_text",
-        "event_end_not_in_text"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "brown_archaeology_cfp",
-          "source_name": "Brown University, Joukowsky Institute (archaeology CFPs)",
-          "url": "https://sites.brown.edu/archaeologynews/2026/11/30/extended-deadline-call-for-papers-for-isaw-graduate-student-conference-2027/",
-          "published_date": "2026-11-30"
-        },
-        {
-          "source": "brown_archaeology_cfp",
-          "source_name": "Brown University, Joukowsky Institute (archaeology CFPs)",
-          "url": "https://sites.brown.edu/archaeologynews/2026/11/04/call-for-papers-isaw-graduate-student-conference-2027-2/",
-          "published_date": "2026-11-04"
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Urbanism",
-        "Colonization"
-      ],
-      "keywords": [
-        "ancient world",
-        "urbanism",
-        "colonization",
-        "comparative approaches",
-        "ancient studies",
-        "graduate students",
-        "archaeology",
-        "history",
-        "new york city",
-        "ancient mediterranean",
-        "ancient near east",
-        "material culture",
-        "settlement",
-        "migration",
-        "cultural exchange"
-      ],
-      "event_kind": "Conference",
-      "tw": "isaw:3 student:3 team extended upcoming graduate:4 institute ancient:3 world:2 new york city assembling comparative approaches urbanism colonization part series saw future past held person march bring together voices expansive range backgrounds open students level attached pdf link emailed pdfs december 4th"
-    },
     {
       "id": "2ae285032f34",
       "title": "BUILT ENVIRONMENT PEDAGOGY - Embedding Conservation Values",
@@ -32501,159 +32112,6 @@ window.CONF_DATA = {
       "tw": "american dialect society:2 ads hold meeting:2 conjunction linguistic america lsa wednesday:2 january:2 saturday:2 san:2 francisco:2 california note shift start end held marriott marquis friday july source"
     },
     {
-      "id": "49f212f20c8f",
-      "title": "Women’s Education, Careers, and Social Change in the Russian & Ottoman Empires & Beyond, 1860s-1920s",
-      "organizer": "Max Weber Network Eastern Europe (MWNO) Georgia branch office, Turpanjian Institute of Social Sciences (TISS) at the American University of Armenia (AUA)",
-      "disciplines": [
-        "Other social sciences",
-        "History and archaeology"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-04",
-      "submission_deadline": "2026-08-10",
-      "location": "YEREVAN",
-      "format": "In person",
-      "official_url": "https://newsroom.aua.am/2026/07/02/call-for-papers-womens-education-careers-and-social-change-in-russian-and-ottoman-empires-and-beyond-1860s-1920s",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "creees_cfp",
-          "source_name": "CREEES, UT Austin (calls for papers)",
-          "url": "https://sites.utexas.edu/creees/2026/07/14/cfp-womens-education-careers-and-social-change-in-the-russian-ottoman-empires-beyond-1860s-1920s/",
-          "published_date": "2026-07-14"
-        }
-      ],
-      "country": "Armenia",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Access and Restrictions",
-        "Mobility and Transimperial Networks",
-        "Everyday Experiences Abroad",
-        "Discrimination and Exclusion",
-        "Methodological Approaches",
-        "Knowledge Transfer and Intellectual Exchange",
-        "Professionalization and Careers",
-        "Political and Civic Engagement",
-        "Public Debates"
-      ],
-      "keywords": [
-        "women's education",
-        "educational mobility",
-        "russian empire",
-        "ottoman empire",
-        "minority groups",
-        "social change",
-        "gender history",
-        "intellectual history",
-        "migration studies",
-        "transimperialism",
-        "confessional identity",
-        "empire",
-        "social networks",
-        "biography",
-        "knowledge transfer"
-      ],
-      "event_kind": "Conference",
-      "tw": "august:3 max:2 weber:2 network:2 eastern:2 europe:4 mwno georgia:2 branch:2 office:2 cooperation turpanjian institute social:11 sciences tiss:2 american:3 university:3 armenia:3 aua:2 hosting international calling women:14 education:10 careers:3 change:2 russian:5 ottoman:5 empires:6 beyond:2 topic late nineteenth early twentieth centuries access:3 professional:8 opportunities:8 remained uneven time growing abroad:2 created new pathways mobility:14 linking minority communities educational:12 centers switzerland germany france elsewhere western:2 debates:3 surrounding processes focusing national:7 confessional:4 minorities:4 armenian georgian jewish polish groups covers period 1860s:2 1920s:2 encompassing final decades:2 profound political:4 transformations followed world war historiography increasingly approached socially embedded process networks:5 linguistic cultural adaptation:3 admission regulations circulation ideas practices models although field expanded considerably recent subsumed broader imperial:3 categories leaving group specific patterns:2 participation:3 public:4 life:2 insufficiently differentiated adopting cross regional comparative:2 perspective seeks visibility invisibility female actors addressing ethnic religious:3 boundaries transimperial:2 perspectives biographical:3 microhistorical:2 prosopographical:2 approaches:2 especially ego documents correspondence autobiographical writings institutional:2 records student:3 publications periodicals quantitative sources bringing dialogue research:3 knowledge:4 transfer:2 gender:3 history:4 migration:2 intellectual:6 possible topics limited restrictions role girls schools:2 teacher seminaries denominational advanced courses philanthropic:2 familial facilitating everyday experiences:2 interactions sociability associations:2 formation discrimination:2 exclusion:2 antisemitism forms:2 influence career methodological statistical analyses distribution fields agency exchange:2 mediators translation dissemination transnational contextsprofessionalization entry academic:2 non professions teaching medicine journalism publishing work civic:2 engagement:2 movements reform circles socialist organizations initiatives discussions roles morality family identity tradition respectability guidelines minute words:2 short note important dates notification acceptance take place december send applications organizational questions contact concept organization arpine:2 maniero:2 associate:3 collegium:2 carolinum:2 munich:2 organizing committee members moritz florin deputy director:2 head tigran matosyan assistant professor:2 naira sahakyan interim language:2 working english"
-    },
-    {
-      "id": "14d1119720ad",
-      "title": "Parties as Gatekeepers or Facilitators of Change? The Representation of Women in Politics",
-      "organizer": "University of Luxembourg",
-      "disciplines": [
-        "Political science (incl. international relations and public administration)"
-      ],
-      "event_start": "2026-12-03",
-      "event_end": "2026-12-04",
-      "submission_deadline": "2026-08-19",
-      "location": "Esch-Belval",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "ipsa_events",
-          "source_name": "IPSA (Events)",
-          "url": "https://www.ipsa.org/na/event/workshop-parties-gatekeepers-or-facilitators-change-representation-women-politics",
-          "published_date": null
-        }
-      ],
-      "country": "Luxembourg",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "early_career",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [],
-      "sections": [
-        "candidate recruitment and selection",
-        "gender quotas and parity measures",
-        "women’s access to party leadership",
-        "informal institutions and party culture",
-        "party ideology and representation",
-        "intersectionality",
-        "youth wings and intra-party organizations"
-      ],
-      "keywords": [
-        "political parties",
-        "women's representation",
-        "gender equality",
-        "europe",
-        "candidate selection",
-        "party leadership",
-        "party culture",
-        "ideology",
-        "intersectionality",
-        "democratic inclusion",
-        "political equality",
-        "institutional change",
-        "political science",
-        "comparative politics",
-        "gender studies"
-      ],
-      "event_kind": "Workshop",
-      "tw": "parties:7 gatekeepers facilitators change:2 representation:4 women:6 politics:2 thu dec:2 fri esch belval luxembourg:2 view organized university contact:3 political:11 remain central institutions:3 representative democracy recruit candidates careers formulate policy agendas determine gains access:3 elected office positions leadership:2 actively promoted gender:3 equality:3 quotas:2 parity:2 measures:2 mentorship schemes organizational reforms others continue reproduce barriers limit participation:2 advancement seeks:2 bring together:2 scholars:2 investigating complex relationship europe:2 foster dialogue different theoretical:2 traditions methodological approaches order better understand conditions act obstacles engines opportunities broader debates democratic inclusion institutional contributions role power local regional national supranational levels possible themes candidate recruitment selection party:4 informal culture ideology intersectionality youth wings intra organizations encourage early career researchers alongside established able reimburse limited accommodation travel expenses givers exact ceilings communicated time acceptance:2 guidelines words short bibliographical note clearly outline research question framework methodology expected important dates august notification mid september date december enquiries"
-    },
-    {
       "id": "02b0cb843a3c",
       "title": "Indian Conference on Logic and its Applications (ICLA 2027)",
       "organizer": "Association for Logic in India (ALI)",
@@ -34636,59 +34094,6 @@ window.CONF_DATA = {
       "tw": "excited announce preliminary details:2 6th:2 middle:3 ages:3 modern:2 world mamo:3 save date tuesday 22nd thursday 24th june location lincoln:15 college:5 oxford:5 uk:2 international ways imagined invoked forged refashioned abused modernity take place aspects entire questions:2 periodisation consider limited topics media:2 literature films theatre visual art games podcasts etc translations creative:2 adaptations retellings criticism editions printing material text history scholarship pedagogy teaching medievalism:2 performance enactment medieval local national global medievalisms:2 built environment inclusive ethics morals responsibilities medievalist activism september send words brief author bio confirmed plenaries special film screening conversation robert eggers director witch northman nosferatu werwulf keynote:2 speakers professors carolyne larrington elaine treharne stanford roundtable translation adaptation matthew francis bernard donoghue professor eva contzen freiburg suggestions:2 larger scale need early planning stages touch email organising committee rachel burns rebecca menmuir marion turner laura varnam visit website:2 текст саита конференции stop automatic slide:5 undergraduate:3 graduate:3 celebrating years small friendly dynamic student:3 body supportive staff fellows education research heart reflected thriving academic community life:2 working schools:2 alumni:2 unlocked:2 archives books collections virtual:2 tour:3 main site:2 launch latest connect follow social channels facebook instagram linkedin youtube news:2 dec jane mcadam awarded gerda henkel prize nov:2 new:2 approach recovery common fractures blog:2 head gardener iconic boston ivy oct black exhibition cookies ensure give best experience continue assume happy found privacy policy accept"
     },
     {
-      "id": "a3f3c826f26c",
-      "title": "Genome Informatics",
-      "organizer": "Wellcome Connecting Science",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2026-12-02",
-      "event_end": "2026-12-04",
-      "submission_deadline": "2026-10-05",
-      "location": "Wellcome Genome Campus, UK",
-      "format": "Hybrid",
-      "official_url": "https://www.hinxtonhall.org/",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "submission_deadline",
-        "official_url"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "wellcome_conferences",
-          "source_name": "Wellcome Connecting Science (conferences)",
-          "url": "https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/",
-          "published_date": null
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "event_kind": "Conference",
-      "tw": "ленты анонсов genome:9 informatics:5 december:4 closed home wellcome:3 campus:4 uk:4 virtual:6 methods:2 analysis:2 large:2 data sets summary:2 hosted 26th meeting:2 series alternates cold spring harbor laboratory year focus:2 algorithmic:2 approaches:2 understanding structure biology:3 application:2 human:2 health disease showcase range genomic:2 dataset assembly:2 sequence algorithms:2 variant discovery functional genomics:3 key themes pangenomes:2 evolutionary:3 single:2 cell:2 spatial:2 omics:2 microbial:2 methodologies insights cancer:2 complex diseases:2 thematic areas machine learning ai driven selection chosen short talks:2 poster:3 presentations:2 pitch provide:2 additional opportunities:2 share new highlight work progress engage discussion peers bring together computational biologists geneticists researchers comparative fostering highly interdisciplinary environment shared meals informal discussions:3 generous networking:3 actively promote:2 collaboration exchange programme:6 start approximately:2 wednesday close friday times gmt see:2 time:2 variety exciting topics sequencing updated october:4 organisers:3 speakers:3 scientific:3 committee zamin iqbal university:10 bath ben langmead johns:2 hopkins:2 usa:4 camille marchet universite:2 lille france:3 confirmed:2 date chirag jain keynote:2 speaker:2 indian institute:2 science:2 india tandy warnow illinois urbana champaign ana conesa spanish national research council spain christophe dessimoz lausanne sib swiss bioinformatics switzerland jana ebler heinrich heine dusseldorf germany:2 nadege guiglielmoni libre bruxelles belgium rachel karchin heng harvard vijini mallawaarachchi flinders australia jean monlong inserm irsd nikolaus rajewsky max delbruck center molecular medicine eduardo rocha institut pasteur leena salmela helsinki:2 finland:2 alexandru tomescu connecting nagehan ramazanoglu bahadir developer jemma hume organiser:2 accommodation:10 early:3 bird:2 person:5 september:2 standard:2 late:2 november:4 fees student:2 academics healthcare:2 professionals non:2 profit:4 commercial:2 organisation:3 onsite:4 fee:4 full access:3 oral online:3 portal:2 network participants recordings:2 live:3 stream:3 available:2 demand:2 four:2 weeks:2 ends:2 lunch refreshments note:2 breakfast dinner:2 provided delegates:4 booked:2 staying purchase cost meal lmics free:2 trainee academic professional log details emailed days starts posters channels inclusive international colleagues lower middle income countries:2 register list editor journalist contact:2 information:2 discounted media pass nights limited allocated come served basis recommended wish book either side dates hinxton hall centre directly services phishing scam vigilant travel:2 visas check government website advice need visa:2 electronic authorisation obtain attendees requiring letter support"
-    },
-    {
       "id": "20c0280a53f8",
       "title": "The 2027 William & Louise Greaves Filmmaker Seminar",
       "organizer": "Institute for Diversity in the Arts (IDA)",
@@ -35999,80 +35404,6 @@ window.CONF_DATA = {
       ],
       "event_kind": "Conference",
       "tw": "association:3 asian:5 aas:8 sunway:9 university:5 pleased announce host 12th asia:8 campus greater kuala:2 lumpur:2 malaysia:5 take place july theme currents:3 shifting:2 tides recasting terrains:2 highlighting location:2 nexus networks historical:2 contemporary organizers scholars:4 engage region:2 recast influential global:2 futures open due:2 october 00pm eastern time program committee organized roundtables:2 individual considered information travel lodging posted website course founded years leading:2 organization around world held:2 feature keynote cultural exhibit hall receptions smaller size north america offers opportunity present work network colleagues intimate setting profit institution:2 part education:2 group owned governed jeffrey cheah foundation jcf largest focused social:2 enterprise established located bandar private committed academic excellence sustainability engagement evolved origins college full fledged offering wide range programs disciplines arts humanities sciences look forward welcoming public intellectuals beyond celebrate connected forging new directions featured image square post appeared"
-    },
-    {
-      "id": "92bba0d35cdb",
-      "title": "2026 CenSoc Users Conference",
-      "organizer": "Population Sciences",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2026-12-04",
-      "event_end": "2026-12-04",
-      "submission_deadline": "2026-10-31",
-      "location": "Berkeley",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "berkeley_popsci_conferences",
-          "source_name": "Berkeley Population Sciences (conferences)",
-          "url": "https://populationsciences.berkeley.edu/conferences/call-for-submissions-2026-censoc-users-conference/",
-          "published_date": "2026-10-28"
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "old-age mortality",
-        "geography",
-        "race",
-        "socioeconomic status",
-        "United States"
-      ],
-      "keywords": [
-        "mortality",
-        "disparities",
-        "geography",
-        "race",
-        "socioeconomic status",
-        "census data",
-        "social security",
-        "united states",
-        "demography",
-        "public health",
-        "social stratification",
-        "historical demography",
-        "epidemiology",
-        "population sciences",
-        "gerontology"
-      ],
-      "event_kind": "Conference",
-      "tw": "researchers:2 work censoc:4 users:2 taking place virtually december option attend person berkeley california brings together interdisciplinary data old age mortality:2 disparities geography race socioeconomic status united states datasets link census social security records freely available october rsvp interested attending wish present send rsvps post appeared population sciences"
     },
     {
       "id": "240de87b0e41",
@@ -40320,6 +39651,317 @@ window.CONF_DATA = {
       "sw": "wie:5 lassen:2 sich:3 privilegierte:2 soziale:2 lagen:6 relation anderen konzepten oben abgrenzen:2 sind:2 sinnvolle grenzziehungen zwischen:3 wohlhabenheit reichtum oder:6 eliten brauchen wir eine neue charakterisierung bzw:3 differenzierte hierarchisierung innerhalb:2 herrschenden klassen nicht:2 privilegierten:4 sozialen:3 welche:5 formen dynamiken nehmen ungleichheiten benachteiligten privilegierter:2 rolle spielen dabei weitere sozialstrukturelle merkmale geschlechtliche ethnische zuordnungen aber auch lebensfuhrungen wechselwirkungen gibt positionen entwicklungen gesellschaftlichen bereichen wirtschaft politik recht medien kunst kultur welchen einfluss haben:2 bestehende diskurse zur legitimation ererbten reichtums spaltungen auf:2 wahrnehmung konkrete handlungszusammenhange subjektiven wahrnehmungen:2 bilder privilegierung existieren bevolkerung unterschiedlichen bevolkerungsgruppen welchem verhaltnis stehen solche gerechtigkeitsvorstellungen vermogens machtungleichheiten zeitverlauf entwickelt methoden daten geeignet erforderlich method olog ischen herausforderungen themas umzugehen"
     },
     {
+      "id": "1f679cf9435a",
+      "title": "Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology 2027",
+      "organizer": "Institute for the History and Philosophy of Science and Technology, University of Toronto",
+      "disciplines": [
+        "History and archaeology",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-02",
+      "event_end": "2027-04-03",
+      "submission_deadline": "2026-12-04",
+      "location": "Toronto",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154185",
+          "published_date": null
+        },
+        {
+          "source": "philsci_calendar_rss",
+          "source_name": "Philosophy of Science Association: calendar RSS",
+          "url": "http://mms.philsci.org/members/calendar/calendar_detail.php?eid=283327711",
+          "published_date": "2026-10-26"
+        },
+        {
+          "source": "shot",
+          "source_name": "Society for the History of Technology",
+          "url": "https://www.historyoftechnology.org/2026/10/02/cfp-graduate-conference-in-history-and-philosophy-of-science-and-technology-at-the-university-of-toronto-janus-faced-science-models-metaphors-and-misrepresentations/",
+          "published_date": "2026-10-02"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": false,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "General Philosophy of Science",
+        "Philosophy of Science, Miscellaneous",
+        "Models, metaphors, and (mis)representations",
+        "Non-Human Agents and Objects in Science",
+        "Dementia Measurement",
+        "Biosecurity",
+        "Conversational AI Testimony"
+      ],
+      "keywords": [
+        "models",
+        "metaphors",
+        "misrepresentation",
+        "idealization",
+        "science communication",
+        "biosecurity",
+        "dementia",
+        "ai testimony",
+        "non-human agents",
+        "scientific knowledge",
+        "zoonotic outbreaks",
+        "epistemology",
+        "material affordances",
+        "post-humanism",
+        "science studies"
+      ],
+      "event_kind": "Conference",
+      "tw": "cfp graduate:6 university:7 toronto:9 history:5 philosophy:7 science:14 technology:4 december:3 date april:3 available online person:2 venue institute:2 canada topic areas general miscellaneous details:2 ihpst:2 pleased announce year theme:2 janus:2 faced:2 models:3 metaphors:3 mis:3 representations:4 see due:2 roman god taken symbolize opposites contrasts similar kind duality search truth:2 sometimes requires turning blind eye false:2 assumptions:3 made process ways:2 practices facilitate distort scientific:4 understanding:2 related early career scholars broader humanistic questions:2 interested idealizations:2 stepping stones themselves ever end goal acknowledging change viewed practiced scientists explicitly decided make work justify decisions measurements invisible phenomena:2 influence processes cannot directly observe think critically relationship theoretical idealized constructs reality specific communities differentially impacted benefits harms idealisation impact communication funding policy take place accepted:3 matched faculty:2 commentator provide:3 feedback presentation:2 option publish proceedings alongside commentary journal spontaneous generations application instructions submitted form intend respond january words:2 references excluded clearly state main argument connects participants must full max february hybrid format specify like attend virtually zoom site:2 prioritize fee unable cover travel accommodation costs reach email:2 protected hongyu:2 chen:2 rebecca muscant kye palider luna wang organization team supporting:2 material:3 add:3 slides programs etc reminders outlook google calendar day:2 contacting enter message:2 sent close:2 report reason reporting:2 thank administrator review philpapers foundation terms conditions privacy page:4 generated philevents web 58d8844b6d x5w2k текст саита конференции current issue:6 volume beyond anthropocentrism non:2 human:3 agents:2 objects:2 participate produce knowledge read:2 browse archive published articles:2 open access free inside complete table contents mediating draper:2 tithonic:2 rays:2 lunar:2 photography:2 giulio galimberti john william practice called emerge operational affordances technical media rather merely recorded offers dimensions value ladenness dementia:4 measurement isabella braga staging:2 tracking progression become crucial exercise meeting healthcare needs aging global population unprecedentedly high life expectancies instruments tests interviews assess severity hamsters:2 pet:2 trade biosecurity:2 covid:2 outbreaks:2 hong:2 kong:2 rachel yang mass culling logics guide responses zoonotic drawing post humanist perspectives infrastructure demonstrates disease transmission emerges epistemically:2 trust conversational:2 ai:2 testimony parker duvall distrust cai:2 testifiers say intuition less trustworthy standard testifie",
+      "sw": "idealizations:2 stepping stones truth themselves ever end goal acknowledging false assumptions:2 change ways science:3 viewed practiced scientists explicitly decided make work justify decisions measurements representations invisible phenomena influence understanding processes cannot directly observe think critically relationship theoretical idealized constructs reality specific communities differentially impacted benefits harms scientific idealisation impact communication funding policy"
+    },
+    {
+      "id": "9c081a5c3758",
+      "title": "Janus-Faced Science — Toronto Graduate Conference 2027",
+      "organizer": "Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-04-02",
+      "event_end": "2027-04-03",
+      "submission_deadline": "2026-12-04",
+      "location": "Toronto",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "icohtec_cfp",
+          "source_name": "ICOHTEC: CFP",
+          "url": "https://www.icohtec.org/2026/11/23/call-for-papers-janus-faced-science-toronto-graduate-conference-2027/",
+          "published_date": "2026-11-23"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [],
+      "keywords": [
+        "science",
+        "philosophy of science",
+        "history of science",
+        "models",
+        "metaphors",
+        "misrepresentation",
+        "technology",
+        "graduate studies",
+        "early career",
+        "hybrid format",
+        "representations",
+        "science and technology studies",
+        "intellectual history",
+        "epistemology",
+        "history of technology"
+      ],
+      "event_kind": "Conference",
+      "tw": "institute history philosophy science:3 technology ihpst university toronto:2 graduate:3 janus:2 faced:2 models metaphors mis representations april held hybrid format person presentations prioritised early career scholars continue reading"
+    },
+    {
+      "id": "c25e6763f041",
+      "title": "Immunobiophysics: from fundamental physics to understanding the immune response",
+      "organizer": "EMBO",
+      "disciplines": [
+        "Physical sciences (incl. astronomy)",
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-12",
+      "event_end": "2027-04-17",
+      "submission_deadline": "2026-12-04",
+      "location": "Oxford",
+      "format": "Hybrid",
+      "official_url": "http://events.embo.org/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "embo_events",
+          "source_name": "EMBO (workshops and symposia)",
+          "url": "https://meetings.embo.org/event/27-immunobiophysics",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": 1400.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Immune cells respond to pathogens",
+        "Immune recognition and effector mechanisms",
+        "Mechanical force in shaping immune cell behaviour",
+        "Immune cell activation, differentiation, and effector functions",
+        "Immune cell regulation from a physical/mechanical and chemical perspective",
+        "Translational impact in human health and disease",
+        "Speakers",
+        "Organizers and Co-organizers"
+      ],
+      "keywords": [
+        "immunophysics",
+        "immune response",
+        "mechanotransduction",
+        "cell-cell contacts",
+        "biochemical signaling",
+        "mechanical force",
+        "immune cell activation",
+        "human health",
+        "physics",
+        "biophysics",
+        "immunology",
+        "cell biology",
+        "mechanics",
+        "signaling",
+        "disease"
+      ],
+      "event_kind": "Workshop",
+      "tw": "ленты анонсов type embo:6 date:2 label april:2 city oxford:5 country uk:4 status closing soon browser support disabling javascript menu speakers:2 programme:2 contact location:2 immunobiophysics:3 fundamental:2 physics:2 understanding:3 immune:9 response:2 childcare grants:5 travel:3 accessibility hybrid:3 sustainable:2 meeting:3 december:7 chosen:2 participants:14 notified:2 payment:5 february:2 apply:2 emboimmunobiophysics download:2 calendar invitation poster:4 cells:2 respond coordinated way protect pathogens like:2 viruses bacteria maintain health:3 surveying dysregulated cellular:2 responses occurs diseases cancer autoimmunity recognition effector:2 mechanisms largely mediated direct cell:6 contacts elicit biochemical:3 mechanical:4 signaling progress made reactions triggered communication role force behaviour termed mechanotransduction recently emerged complexity signals:2 intersect coordinate activation differentiation functions fascinating area research:3 physicists biologists immunologists must:2 integrate varied spatial nano tissue organism temporal milliseconds weeks scales building highly successful virtual:7 fourth edition focus regulation physical chemical perspective advancing opportunities translational:2 impact:2 human:2 disease:2 take place pembroke college university:3 venue details feature global hubs:2 institut curie paris:2 indian institute science bengaluru india:2 toronto:2 canada:2 universidad nacional autonoma mexico:3 allow able join:2 site:3 gather locally person synchronous asynchronous participation:2 participate local:5 talks:2 hub:3 free charge indicate preferred online:3 application:2 form image credits anna schepers marco fritzche courses:2 selected:3 excellent scientific quality timelines provision good networking activities speaker:2 gender:3 diversity:2 least:2 underrepresented organisers encouraged implement measures make environmentally students:3 postdocs gbp:7 posdocs academic:2 industry:2 excludes accomodation accommodations nights breakfast meals:2 day:2 except:2 evening:2 coffee:2 breaks:2 registrations connection video system:2 offline viewing recorded subject agreement information registering need specify link available:2 confirmed cancellation policy refunded fees minus administrative fee:3 cancelled days advance:2 selection:3 criteria:2 attendees competitive review submitted onsite:2 expected presentations researchers:2 career:2 stages graduate postdoctoral fellows early mid senior principal investigators geographical ensure inclusion female cover breadth relevant transdisciplinary topic roughly even numbers four broad areas mathematical theoretical biophysics:2 experimental biophysical chemistry biology bioengineering clinical translation goal foster discussions disparate fields generating synergies beyond capabilities individual teams paradigm give rise new possibilities guidelines min words max:2 possibility figure references specifications 841mm portrait vertical waivers:2"
+    },
+    {
+      "id": "338f474d361a",
+      "title": "28th International Middleware Conference",
+      "organizer": "ACM/IFIP",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-12-13",
+      "event_end": "2027-12-17",
+      "submission_deadline": "2026-12-04",
+      "location": "Kyoto",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "acm_deadlines",
+          "source_name": "ACM (upcoming submission deadlines)",
+          "url": "https://middleware-conf.github.io/2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Japan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "design, implementation, deployment, and evaluation",
+        "distributed systems",
+        "platforms",
+        "architectures",
+        "computing",
+        "storage",
+        "communication"
+      ],
+      "keywords": [
+        "middleware",
+        "distributed systems",
+        "architectures",
+        "platforms",
+        "communication",
+        "computing",
+        "deployment",
+        "evaluation",
+        "systems",
+        "performance",
+        "scalability",
+        "reliability",
+        "fault tolerance",
+        "cyber-physical systems",
+        "cloud computing"
+      ],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов middleware:7 day 28th acm:2 ifip:2 international kyoto:2 japan:8 december:2 site:4 replaced complete winter:2 major forum discussing innovations recent scientific advances systems:2 focus design implementation deployment evaluation distributed platforms architectures computing storage communication cycles cycle:2 november full:2 firm:2 summer june see topics guidelines policies general chair kazuyuki shudo university:51 program:2 committee:2 chairs:2 klara nahrstedt illinois:2 urbana:2 champaign:2 usa:17 etienne riviere uclouvain belgium:2 publicity takahiro:3 hirofuchi:2 national:4 institute:5 advanced:2 industrial:2 science:5 technology:8 aist:2 rafael:2 pires:2 epfl:3 switzerland:5 lishan yang george:2 mason cristina abad escuela superior:2 politecnica:3 del litoral espol ecuador tarek abdelzaher onur ascigil lancaster uk:6 saurabh bagchi oregon state:3 antonio barbalace edinburgh paolo bellavista bologna italy:5 nawel benarba mcgill canada:5 christian berger fau erlangen nurnberg germany:8 david:3 bermbach berlin alysson bessani faculdade ciencias universidade:3 lisboa:2 portugal:4 sukanya bhowmik potsdam stella bitchebe sydney australia yerom bromberg univ rennes irisa inria:5 france:9 abhishek chandra minnesota chen sjtu china:4 fabio costa federal goias brazil:2 dilma silva texas martijn vos jeremie decouchant delft:2 netherlands:2 xavier defago tokyo:2 aditya dhakal hpe labs:3 aaron ding fernando dotti pucrs schahram dustdar wien austria:2 yehia elkhatib glasgow tania esteves inesc:3 tec minho patrick eugster universita della svizzera italiana eyers otago new zealand francescomaria faticanti christof fetzer dresden roy friedman technion israel pedro garcia:2 lopez universitat:3 rovira:2 virgili:2 spain:5 marisol valls universidad:2 valencia aniruddha gokhale vanderbilt paul grace aston raul gracia tinedo dell technologies helen north carolina vincenzo gulisano chalmers:2 sweden:3 rui han beijing ahmed hassan lehigh wenbo mcmaster teruo higashino osaka volker hilt nokia bell cheng hsin hsu tsing hua:2 taiwan huazhong hanen idoudi king faisal saudi arabia kenta ishiguro hans arno jacobsen toronto:2 jayaram ibm watson research center haiming jin shanghai jiao tong christine julien virginia:2 tech:2 vana kalogeraki athens economics business greece gyuyeong kim yonsei south:2 korea:2 boris:2 koldehofe marburg micha krol city london purushottam kulkarni indian bombay india:2 bert lagaisse leuven adrien lebre kyungyong lee hanyang baochun jianshu liu san diego wes lloyd washington manisha luthra ruhr bochum fumio machida tsukuba mohamed maouche alessandro margara politecnico:2 milano miguel matos ist lisbon ruben mayer bayreuth andrea michienzi pisa:2 simin nadjm tehrani linkoping bogdan nicolae argonne laboratory emanuel onica alexandru ioan cuza iasi romania marina papatriantafilou marta patino martinez madrid radu prodan innsbruck laurent reveillere bordeaux laura ricci fulvio risso torino luis rodrigues instituto tecnico romain rouvoy lille marc sanchez artigas smruti ranjan sarangi iit delhi valerio schiavoni neuchatel shinagawa alberto sonnino mysten ucl abel souza california santa cruz pierre sutra institut polytechnique paris chamseddine talhi ecole technologie superieure ets teabe toulouse eli tilevich hai anh tran hanoi"
+    },
+    {
       "id": "0ea18209938f",
       "title": "Les bibliothèques religieuses face aux défis du monde contemporain, entre déclin et renouveau (XIXe-XXIe siècle)",
       "organizer": "Jean-Charles Geslot et Jean Gatien Gilbert",
@@ -41875,6 +41517,159 @@ window.CONF_DATA = {
       "tw": "keynote speaker sebastian gil riano associate professor history:5 sociology science:6 university:3 pennsylvania november centre:2 philosophy:2 leeds:2 uk organisers elisabeth yang franziska kohlt elizabeth hoiem modality person:2 online:2 presentation:5 option day symposium:3 bring together international muti disciplinary group scholars:2 work interface histories:3 medicine:5 technology:4 childhood:3 participants:2 humanities whose research:3 concerns child:2 health psy sciences:2 applied fields education public:5 policy:2 information:2 reflective current trends signify entangled scientific cultures knowledge technologies childhoods childism promote innovative area practice supporting dialogue different theoretical approaches methodologies opportunity:2 present projects form lighting talks presentations writing:2 propose designed organize participation collaborative:3 project:4 engagement:3 museum community outreach:2 primarily options depending legacy organizers:2 establish global:2 network purpose facilitating future collaborations publications management platform july asked provide contact:2 short biography words:4 page specify want participate lightning:2 talk:2 etc explain kind book:4 chapter:3 dissertation:2 thesis piece clarify stage hope accomplish lengths citations word:3 description:3 single:2 scholar presenters submitted chair document queries following email limited number travel:3 bursaries available assist costs priority given phd candidates early career researchers access funds cover expenses interested applying bursary upload statement max explaining needs post appeared american association"
     },
     {
+      "id": "49f212f20c8f",
+      "title": "Women’s Education, Careers, and Social Change in the Russian & Ottoman Empires & Beyond, 1860s-1920s",
+      "organizer": "Max Weber Network Eastern Europe (MWNO) Georgia branch office, Turpanjian Institute of Social Sciences (TISS) at the American University of Armenia (AUA)",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-04",
+      "submission_deadline": "2026-08-10",
+      "location": "YEREVAN",
+      "format": "In person",
+      "official_url": "https://newsroom.aua.am/2026/07/02/call-for-papers-womens-education-careers-and-social-change-in-russian-and-ottoman-empires-and-beyond-1860s-1920s",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "creees_cfp",
+          "source_name": "CREEES, UT Austin (calls for papers)",
+          "url": "https://sites.utexas.edu/creees/2026/07/14/cfp-womens-education-careers-and-social-change-in-the-russian-ottoman-empires-beyond-1860s-1920s/",
+          "published_date": "2026-07-14"
+        }
+      ],
+      "country": "Armenia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Access and Restrictions",
+        "Mobility and Transimperial Networks",
+        "Everyday Experiences Abroad",
+        "Discrimination and Exclusion",
+        "Methodological Approaches",
+        "Knowledge Transfer and Intellectual Exchange",
+        "Professionalization and Careers",
+        "Political and Civic Engagement",
+        "Public Debates"
+      ],
+      "keywords": [
+        "women's education",
+        "educational mobility",
+        "russian empire",
+        "ottoman empire",
+        "minority groups",
+        "social change",
+        "gender history",
+        "intellectual history",
+        "migration studies",
+        "transimperialism",
+        "confessional identity",
+        "empire",
+        "social networks",
+        "biography",
+        "knowledge transfer"
+      ],
+      "event_kind": "Conference",
+      "tw": "august:3 max:2 weber:2 network:2 eastern:2 europe:4 mwno georgia:2 branch:2 office:2 cooperation turpanjian institute social:11 sciences tiss:2 american:3 university:3 armenia:3 aua:2 hosting international calling women:14 education:10 careers:3 change:2 russian:5 ottoman:5 empires:6 beyond:2 topic late nineteenth early twentieth centuries access:3 professional:8 opportunities:8 remained uneven time growing abroad:2 created new pathways mobility:14 linking minority communities educational:12 centers switzerland germany france elsewhere western:2 debates:3 surrounding processes focusing national:7 confessional:4 minorities:4 armenian georgian jewish polish groups covers period 1860s:2 1920s:2 encompassing final decades:2 profound political:4 transformations followed world war historiography increasingly approached socially embedded process networks:5 linguistic cultural adaptation:3 admission regulations circulation ideas practices models although field expanded considerably recent subsumed broader imperial:3 categories leaving group specific patterns:2 participation:3 public:4 life:2 insufficiently differentiated adopting cross regional comparative:2 perspective seeks visibility invisibility female actors addressing ethnic religious:3 boundaries transimperial:2 perspectives biographical:3 microhistorical:2 prosopographical:2 approaches:2 especially ego documents correspondence autobiographical writings institutional:2 records student:3 publications periodicals quantitative sources bringing dialogue research:3 knowledge:4 transfer:2 gender:3 history:4 migration:2 intellectual:6 possible topics limited restrictions role girls schools:2 teacher seminaries denominational advanced courses philanthropic:2 familial facilitating everyday experiences:2 interactions sociability associations:2 formation discrimination:2 exclusion:2 antisemitism forms:2 influence career methodological statistical analyses distribution fields agency exchange:2 mediators translation dissemination transnational contextsprofessionalization entry academic:2 non professions teaching medicine journalism publishing work civic:2 engagement:2 movements reform circles socialist organizations initiatives discussions roles morality family identity tradition respectability guidelines minute words:2 short note important dates notification acceptance take place december send applications organizational questions contact concept organization arpine:2 maniero:2 associate:3 collegium:2 carolinum:2 munich:2 organizing committee members moritz florin deputy director:2 head tigran matosyan assistant professor:2 naira sahakyan interim language:2 working english"
+    },
+    {
+      "id": "14d1119720ad",
+      "title": "Parties as Gatekeepers or Facilitators of Change? The Representation of Women in Politics",
+      "organizer": "University of Luxembourg",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-04",
+      "submission_deadline": "2026-08-19",
+      "location": "Esch-Belval",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "past",
+      "sources": [
+        {
+          "source": "ipsa_events",
+          "source_name": "IPSA (Events)",
+          "url": "https://www.ipsa.org/na/event/workshop-parties-gatekeepers-or-facilitators-change-representation-women-politics",
+          "published_date": null
+        }
+      ],
+      "country": "Luxembourg",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [],
+      "sections": [
+        "candidate recruitment and selection",
+        "gender quotas and parity measures",
+        "women’s access to party leadership",
+        "informal institutions and party culture",
+        "party ideology and representation",
+        "intersectionality",
+        "youth wings and intra-party organizations"
+      ],
+      "keywords": [
+        "political parties",
+        "women's representation",
+        "gender equality",
+        "europe",
+        "candidate selection",
+        "party leadership",
+        "party culture",
+        "ideology",
+        "intersectionality",
+        "democratic inclusion",
+        "political equality",
+        "institutional change",
+        "political science",
+        "comparative politics",
+        "gender studies"
+      ],
+      "event_kind": "Workshop",
+      "tw": "parties:7 gatekeepers facilitators change:2 representation:4 women:6 politics:2 thu dec:2 fri esch belval luxembourg:2 view organized university contact:3 political:11 remain central institutions:3 representative democracy recruit candidates careers formulate policy agendas determine gains access:3 elected office positions leadership:2 actively promoted gender:3 equality:3 quotas:2 parity:2 measures:2 mentorship schemes organizational reforms others continue reproduce barriers limit participation:2 advancement seeks:2 bring together:2 scholars:2 investigating complex relationship europe:2 foster dialogue different theoretical:2 traditions methodological approaches order better understand conditions act obstacles engines opportunities broader debates democratic inclusion institutional contributions role power local regional national supranational levels possible themes candidate recruitment selection party:4 informal culture ideology intersectionality youth wings intra organizations encourage early career researchers alongside established able reimburse limited accommodation travel expenses givers exact ceilings communicated time acceptance:2 guidelines words short bibliographical note clearly outline research question framework methodology expected important dates august notification mid september date december enquiries"
+    },
+    {
       "id": "8d34df872734",
       "title": "American Dialect Society Research Incubator",
       "organizer": "American Dialect Society",
@@ -42168,6 +41963,59 @@ window.CONF_DATA = {
       "tw": "ленты анонсов octobre:5 faculty:4 european:4 babes:2 bolyai:2 university:4 cluj:4 napoca:4 centre:5 african:2 bbu:11 uottawa:3 ibm:3 cyber:3 range:3 universite:2 versailles:2 saint:2 quentin:2 yvelines:2 foreurope warsaw:2 border:2 regional:2 network:3 ceepus:3 andeuroniumbrussels pleasure:2 announcing:2 organization:2 6th:2 edition:3 theinternational disinformation:5 resilience:5 crisis:6 communication:9 conflictresolution held:3 october:2 22nd:2 23rd:2 vous etes ici chcsc manifestations scientifiques appels communications publie aout imprimer version pdf conflict:4 resolution:4 europe:2 euroniumbrussels international:2 martonne:2 romania:2 context growing polarization complex crises strengthening effective become important:2 ever order challenges support academics researchers phd postgraduate students offering opportunity present latest research fields risk transformation political institutional corporate journalism media literacy misinformation fake news information warfare hybrid:2 threats civic engagement democratic social cohesion cybersecurity ai environmental climate change discourse analysis education learning format onsite online participation free charge accepted published post volume book isbn supporting journals synergies roumanie studia europaea ubb languages english french italian venue september:2 15th title 17th notice acceptance november 10th optional forms submitted mail click download informations complementaires organizing committee delia pop flanja laura maria:2 herta adrian gabriel corpadean iosif viorel onut sophie croisy uvsq:2 alexandra boudet brugal dorota jurkiewicz eckert bartosz czepil dan ionescu euronium sergiu miscoiu paula muresan elena grad rusu roxana nistor gianina joldescu stan andreea bianca urs"
     },
     {
+      "id": "a3f3c826f26c",
+      "title": "Genome Informatics",
+      "organizer": "Wellcome Connecting Science",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-12-02",
+      "event_end": "2026-12-04",
+      "submission_deadline": "2026-10-05",
+      "location": "Wellcome Genome Campus, UK",
+      "format": "Hybrid",
+      "official_url": "https://www.hinxtonhall.org/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-04",
+      "status": "past",
+      "sources": [
+        {
+          "source": "wellcome_conferences",
+          "source_name": "Wellcome Connecting Science (conferences)",
+          "url": "https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference",
+      "tw": "ленты анонсов genome:9 informatics:5 december:4 closed home wellcome:3 campus:4 uk:4 virtual:6 methods:2 analysis:2 large:2 data sets summary:2 hosted 26th meeting:2 series alternates cold spring harbor laboratory year focus:2 algorithmic:2 approaches:2 understanding structure biology:3 application:2 human:2 health disease showcase range genomic:2 dataset assembly:2 sequence algorithms:2 variant discovery functional genomics:3 key themes pangenomes:2 evolutionary:3 single:2 cell:2 spatial:2 omics:2 microbial:2 methodologies insights cancer:2 complex diseases:2 thematic areas machine learning ai driven selection chosen short talks:2 poster:3 presentations:2 pitch provide:2 additional opportunities:2 share new highlight work progress engage discussion peers bring together computational biologists geneticists researchers comparative fostering highly interdisciplinary environment shared meals informal discussions:3 generous networking:3 actively promote:2 collaboration exchange programme:6 start approximately:2 wednesday close friday times gmt see:2 time:2 variety exciting topics sequencing updated october:4 organisers:3 speakers:3 scientific:3 committee zamin iqbal university:10 bath ben langmead johns:2 hopkins:2 usa:4 camille marchet universite:2 lille france:3 confirmed:2 date chirag jain keynote:2 speaker:2 indian institute:2 science:2 india tandy warnow illinois urbana champaign ana conesa spanish national research council spain christophe dessimoz lausanne sib swiss bioinformatics switzerland jana ebler heinrich heine dusseldorf germany:2 nadege guiglielmoni libre bruxelles belgium rachel karchin heng harvard vijini mallawaarachchi flinders australia jean monlong inserm irsd nikolaus rajewsky max delbruck center molecular medicine eduardo rocha institut pasteur leena salmela helsinki:2 finland:2 alexandru tomescu connecting nagehan ramazanoglu bahadir developer jemma hume organiser:2 accommodation:10 early:3 bird:2 person:5 september:2 standard:2 late:2 november:4 fees student:2 academics healthcare:2 professionals non:2 profit:4 commercial:2 organisation:3 onsite:4 fee:4 full access:3 oral online:3 portal:2 network participants recordings:2 live:3 stream:3 available:2 demand:2 four:2 weeks:2 ends:2 lunch refreshments note:2 breakfast dinner:2 provided delegates:4 booked:2 staying purchase cost meal lmics free:2 trainee academic professional log details emailed days starts posters channels inclusive international colleagues lower middle income countries:2 register list editor journalist contact:2 information:2 discounted media pass nights limited allocated come served basis recommended wish book either side dates hinxton hall centre directly services phishing scam vigilant travel:2 visas check government website advice need visa:2 electronic authorisation obtain attendees requiring letter support"
+    },
+    {
       "id": "0902c1565c1a",
       "title": "XVI Portuguese Category Seminar",
       "organizer": "Centre for Mathematics, University of Coimbra",
@@ -42217,6 +42065,80 @@ window.CONF_DATA = {
       "keywords": [],
       "event_kind": null,
       "tw": "logic:3 list:2 mailing:2 archive cfp pcs:2 xvi:2 portuguese:2 category:3 seminar:2 november:4 coimbra:4 portugal october:2 dear colleagues:2 pleased announce take place centre mathematics university contributions theory connections algebra topology computer science free key dates notification acceptance time required participants:2 attending:2 giving talk:4 form:3 template details available website register propose email:2 maria manuel clementino subject completed:2 body latex source compiled pdf attachments proposing need send grateful circulate announcement students interested look forward welcoming best regards fernando lucatelli nunes behalf organising committee provided dlmpst information:2 subscription management found"
+    },
+    {
+      "id": "92bba0d35cdb",
+      "title": "2026 CenSoc Users Conference",
+      "organizer": "Population Sciences",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2026-12-04",
+      "event_end": "2026-12-04",
+      "submission_deadline": "2026-10-31",
+      "location": "Berkeley",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "berkeley_popsci_conferences",
+          "source_name": "Berkeley Population Sciences (conferences)",
+          "url": "https://populationsciences.berkeley.edu/conferences/call-for-submissions-2026-censoc-users-conference/",
+          "published_date": "2026-10-28"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "old-age mortality",
+        "geography",
+        "race",
+        "socioeconomic status",
+        "United States"
+      ],
+      "keywords": [
+        "mortality",
+        "disparities",
+        "geography",
+        "race",
+        "socioeconomic status",
+        "census data",
+        "social security",
+        "united states",
+        "demography",
+        "public health",
+        "social stratification",
+        "historical demography",
+        "epidemiology",
+        "population sciences",
+        "gerontology"
+      ],
+      "event_kind": "Conference",
+      "tw": "researchers:2 work censoc:4 users:2 taking place virtually december option attend person berkeley california brings together interdisciplinary data old age mortality:2 disparities geography race socioeconomic status united states datasets link census social security records freely available october rsvp interested attending wish present send rsvps post appeared population sciences"
     },
     {
       "id": "5c6c87180072",
