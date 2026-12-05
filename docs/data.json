@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T20:39:37+00:00",
+  "generated_at": "2026-12-05T23:22:47+00:00",
   "crawled_at": "2026-12-05T04:26:19+00:00",
   "today": "2026-12-05",
   "license": {
@@ -601,6 +601,70 @@
     {
       "name": "Gordon Research Conferences (2027)",
       "url": "https://www.grc.org/find-a-conference/"
+    },
+    {
+      "name": "Engineering Conferences International",
+      "url": "https://engconf.org/conferences/"
+    },
+    {
+      "name": "ASME (conferences)",
+      "url": "https://www.asme.org/conferences-events/events"
+    },
+    {
+      "name": "IOM3 (conferences)",
+      "url": "https://www.iom3.org/events-awards/ems-event-calendar.html?type=conference"
+    },
+    {
+      "name": "European Federation of Chemical Engineering (events)",
+      "url": "https://efce.info/events_overview.html"
+    },
+    {
+      "name": "SEFI, European Society for Engineering Education (news)",
+      "url": "https://www.sefi.be/activities/events/"
+    },
+    {
+      "name": "E-MRS, European Materials Research Society (news)",
+      "url": "https://www.european-mrs.com/news/news-events"
+    },
+    {
+      "name": "E-MRS, European Materials Research Society (other events)",
+      "url": "https://www.european-mrs.com/news/other-events"
+    },
+    {
+      "name": "nanoGe conferences",
+      "url": "https://www.nanoge.org/nanoGe-scientific-conferences"
+    },
+    {
+      "name": "ISSMGE, International Society for Soil Mechanics and Geotechnical Engineering (events)",
+      "url": "https://www.issmge.org/events"
+    },
+    {
+      "name": "The Electrochemical Society (meetings)",
+      "url": "https://www.electrochem.org/upcoming-meetings"
+    },
+    {
+      "name": "AACR, American Association for Cancer Research (meetings)",
+      "url": "https://www.aacr.org/professionals/meetings/meetings-and-workshops-calendar/"
+    },
+    {
+      "name": "EMBL (conferences)",
+      "url": "https://www.embl.org/events/"
+    },
+    {
+      "name": "British Society for Immunology (events)",
+      "url": "https://www.immunology.org/events"
+    },
+    {
+      "name": "British Pharmacological Society (events)",
+      "url": "https://www.bps.ac.uk/events/events-calendar/"
+    },
+    {
+      "name": "iHEA, International Health Economics Association (events)",
+      "url": "https://www.healtheconomics.org/events/"
+    },
+    {
+      "name": "EUPHA, European Public Health Association (events)",
+      "url": "https://eupha.org/events/"
     }
   ],
   "discipline_groups": [
@@ -757,7 +821,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 444
+      "n": 441
     },
     {
       "name": "Natural sciences",
@@ -777,12 +841,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 226
+      "n": 223
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 223
+      "n": 222
     }
   ],
   "feeds": [
@@ -953,7 +1017,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -1650,8 +1714,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -2668,7 +2732,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -3812,8 +3876,8 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -4635,7 +4699,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -6174,7 +6238,7 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -7757,7 +7821,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -11007,7 +11071,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -11682,7 +11746,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -11993,7 +12057,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "not_stated",
         "members_only": false,
@@ -12213,7 +12277,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -14826,7 +14890,7 @@
       "audience": "early_career",
       "eligibility": {
         "undergraduate": "no",
-        "masters": "not_stated",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -15567,8 +15631,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -16845,8 +16909,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -16926,8 +16990,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -17186,7 +17250,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -18990,7 +19054,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -21269,7 +21333,7 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -22050,8 +22114,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -23063,7 +23127,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -25803,8 +25867,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -27503,7 +27567,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -29606,7 +29670,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "not_stated",
         "members_only": false,
@@ -29753,10 +29817,10 @@
       ],
       "country": "Singapore",
       "region": "Asia",
-      "fee_min": 575.0,
-      "fee_max": 825.0,
-      "fee_currency": "EUR",
-      "fee_source_url": "http://wisec26.events.cispa.de/attending-registration/",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
@@ -32538,109 +32602,6 @@
       "tw": "wien:7 arbeitsgemeinschaft:5 germanistische:6 editionen:4 bewerbungsschluss synergien:7 editorik:13 termine info drucken veranstalter ausrichter prof:6 gabriel:3 viehhauser:3 ass:4 thomas:2 wallning kateryna:2 schoning:2 philipp:2 pilhofer:2 veranstaltungsort universitat:4 plz ort land austria findet:2 statt:3 prasenz vom:2 bis:4 website institut:5 europaische:2 vergleichende:2 sprach:2 literaturwissenschaft:3 vortragsvorschlage interdisziplinar:2 ausgerichtete plenartagung:2 zum:5 thema:2 werden:2 erbeten marz:2 edition:2 zweiundzwanzigste internationale tagung:3 februar osterreich mitbeteiligt sind:3 fachgruppe freie forschungsinstitute gesellschaft musikforschung philosophischer ist:2 sowohl international wie:3 ausgerichtet ihrem breiten wendet sie:4 sich:12 daher editorisch:3 interessierte aus literatur musik:2 kultur:3 geschichts bild film medienwissenschaften philosophie theologie:2 digital humanities vorbereitet durchgefuhrt wird:3 wallnig osterreichische geschichtsforschung musikwissenschaft:2 christentumsgeschichte protestantismusgeschichte osterreichs editionswissenschaft:4 bewegt vielfaltigen:2 disziplinaren spannungsfeldern einen:2 stellt eine querschnittsdisziplin dar aufgabe:2 quellen:3 erschlie:3 wohl jedes geisteswissenschaftliche fach daruber hinaus grundlegenden aufgaben:3 forschung gehort anderen:2 hat stets auch:9 disziplinar:2 gebunden herausgebildet geschichtswissenschaft viele andere facher:2 haben:3 spezifische fachtraditionen ausgebildet:2 deren:2 differenzen nicht:5 nur:4 auf:7 unterschiedlichen:2 quellenlagen sondern disziplin zuletzt:2 nationalgeschichtliche entwicklungen:3 zuruckzufuhren sogar innerhalb:2 einzelner kommt vielfachen aufspaltungen beispielsweise hebt derjenigen anderer literaturwissenschaften germanistik wiederum mittelalter neuere philologie unterschiedliche:2 traditionen teil vollig:2 unverbunden nebeneinanderstehen ein:2 ahnliches spannungsfeld:2 zwischen:2 ausgliederung lasst jedoch bezug verhaltnis disziplinen konstatieren ihre bereitstellt seite:2 eines letzten felder ganz:2 zugangsweisen integriert erscheinen palaographie kodikologie textkritik buchwissenschaft text:4 literaturtheorie geschichtswissenschaften hilfswissenschaften scheint einer immer:2 starkeren entfremdung jenen:2 kommen aufarbeiten interpretieren etwas uberspitzt lie negativszenario beschreiben interpretinnen interpreten beginnen philologische arbeit:3 erst herausgegebenen kummern oder:4 sto gar komplexitaten bei ung:2 quelle editorinnen:2 editoren:2 lernen vollziehen ihr handwerk ohne langer uber interpretationen nachzudenken gemeinsame textualitat medien:2 medialitat steht mehr fokus zudem noch weiter durch:3 vielschichtigkeit verstarkt:2 fast notwendigerweise neben:2 fragen:2 visualisierung darstellung materials auseinanderzusetzen ebenso:2 nachnutzungsszenarien lizenz sowie rechtefragen publikationsmodi medialen umbruch:2 ins digitale:2 intensiviert dieses crossover philologischen modellierung nachhaltige datenhaltung zahlen hilfsmittel methoden automatische normalisierung named entity recognition jungster zeit schlie lich large language models bereich computerlinguistik information retrieval hineinreichen rezenten informatik geradezu zur data:2 science gerat dadurch neue:2 beziehungsgeflechte querverbindungen synergieeffekte eroffnen sciences art wir zukunft generell daten umgehen gebiet zurzeit selbst begriffen transformation aber schon angelegte blick multimodale grenzuberschreitungen visuelles edieren eroffnet diese integrativ zusammenzubringen eventuell performativen aspekten verbindung setzen"
     },
     {
-      "id": "4e07c8df3455",
-      "title": "RSEP & Universidade Autónoma de Lisboa International Conference on Economics, Finance and Business",
-      "organizer": "RSEP & Universidade Autónoma de Lisboa",
-      "disciplines": [
-        "Economics and business"
-      ],
-      "event_start": "2027-03-12",
-      "event_end": "2027-03-13",
-      "submission_deadline": "2027-03-05",
-      "location": "Lisbon",
-      "format": "Hybrid",
-      "official_url": "https://rsepconferences.com/conferences/lizbon/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "inomics_cfp",
-          "source_name": "INOMICS (calls for papers)",
-          "url": "https://inomics.com/conference/rsep-universidade-autonoma-de-lisboa-international-conference-on-economics-finance-and-business-1556068",
-          "published_date": null
-        }
-      ],
-      "country": "Portugal",
-      "region": "Europe",
-      "fee_min": 290.0,
-      "fee_max": 390.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Macroeconomics",
-        "Microeconomics",
-        "Monetary Economics",
-        "Public Economics",
-        "International Economics & Trade",
-        "Labor Economics",
-        "Growth & Development",
-        "Political Economy",
-        "Regional Studies",
-        "Financial Economics",
-        "Corporate Finance & Governance",
-        "Behavioral Finance",
-        "International Finance",
-        "Banking",
-        "Investment",
-        "Risk Management",
-        "Fintech & Digital Finance",
-        "Management",
-        "Marketing",
-        "Accounting",
-        "Entrepreneurship",
-        "Human Resources",
-        "SMEs",
-        "Industrial Organization",
-        "Tourism & Hospitality"
-      ],
-      "keywords": [
-        "economics",
-        "finance",
-        "business",
-        "macroeconomics",
-        "microeconomics",
-        "banking",
-        "investment",
-        "sustainability",
-        "energy",
-        "econometrics",
-        "artificial intelligence",
-        "political economy",
-        "emerging economies",
-        "regional studies",
-        "behavioral finance"
-      ],
-      "event_kind": "Conference",
-      "tw": "ленты анонсов rsep:12 universidade:16 autonoma:16 lisboa:17 international:7 economics:22 finance:14 business:12 review socio economic:3 perspectives attendance:2 site:3 type:2 cfp:2 posted:2 december:2 start:2 date:5 march:18 end:2 participant:2 applications:2 open:2 contact:3 information:3 name:2 email:2 aw5mb0byc2vwy29uzmvyzw5jzxmuy29t:2 lisbon:9 portugal:7 location format:2 person:3 online:2 scholars:2 researchers:3 phd:2 students:3 practitioners:2 thematic:2 presentations:2 held:2 proceedings:7 included:2 web:2 science:3 core:2 collection:2 citation:2 index:2 clarivate:2 analytics:2 indexed:2 google:3 scholar:3 repec:3 econlit:3 keynote:6 speakers:2 speaker:4 sandra:2 ribeiro:2 assistant:4 professor:4 departments:2 sciences:4 deputy:2 director:2 ana:2 quaresma:2 department:3 scientific:3 coordinator degree member committee topics:2 main focused limited following areas macroeconomics microeconomics monetary public trade labor growth development:2 political economy:3 regional banking:2 financial corporate governance behavioral investment risk management:3 fintech digital marketing accounting entrepreneurship human resources smes industrial organization tourism hospitality sustainability energy:2 environmental climate green esg sustainable quantitative methods econometrics forecasting data ai machine learning society policy education health gender innovation knowledge tax policies emerging economies important dates:2 early:2 january:2 25th:2 5th payment:2 8th:2 12th 13th full:2 optional 19th miss mail regular participants cannot attend connect room live zoom:2 venue rua:3 santa:2 marta:2 located central short walk avenida liberdade marques pombal metro station see join around world visit website turn reminders follow 20de 20santa 20marta 20lisbon 20portugal текст саита конференции indexing book isbn remote presenters poster:2 download:3 share:2 feel free print colleagues pdf jpg ir coo"
-    },
-    {
       "id": "5395f33e6d8a",
       "title": "8th Summer School on Theory, Mechanisms and Hierarchical Modelling of Climate Dynamics: Global Waves, Local Extremes",
       "organizer": "ICTP",
@@ -33355,101 +33316,6 @@
       ],
       "event_kind": "Conference",
       "tw": "society:3 caribbean:16 pentecostal:12 theology:5 interdisciplinary:3 international journals collections essays online religion march:8 theme:3 spirit:6 missio:6 dei:6 continuities:5 discontinuities:5 pentecostalism:8 dates:2 august:5 location person:5 venue:2 announced:2 virtual:4 zoom:3 time ast:5 languages:2 spanish:2 english:2 due:3 relationship:3 constitutes important dimension christian theological:7 reflection:2 traditions work holy:2 historically understandings evangelism ecclesial:4 life spiritual empowerment social:2 engagement:2 church participation:5 god mission:2 world yet neither static homogeneous phenomenon historical:4 development characterized tensions transformations reflect changing:2 commitments cultural:2 encounters institutional structures transnational relationships emergence missionary trajectories:2 contemporary expressions:2 diaspora continually negotiated:2 identity scpt scholars researchers:3 theologians:3 educators graduate students:3 practitioners participate:2 academic:3 seeks critically communities understood embodied transformed particular attention given pneumatology:2 missiology networks:2 ideas practices:2 circulate rather presupposing uniform understanding critical biblical:2 approaches identities particularly encourage contributions formation intercultural education:3 configurations beyond intended audience faculty:2 members:2 ministers:2 professionals:2 related:3 fields:2 interested presenting words:3 requirements research:3 objective question theoretical framework methodology sources consulted summary main expected achieved five keywords thematic areas:2 short wide range topics limited hebrew bible old testament:2 new systematic practical pastoral missions history global christianity interdenominational interreligious dialogue reception dissemination media:2 radio television etc women men public policy economics disability sexuality gender leadership presentation:2 format:2 allotted minutes:4 followed:2 questions:3 discussion:2 publication opportunity selected inclusion edited volume issue journal additional:3 information:3 provided:3 early:2 bird:2 regular:2 june:4 late:2 fees:2 apply:2 regarding:2 attendance:2 process:2 register текст саита конференции upcoming download pdf usd:3 shou"
-    },
-    {
-      "id": "dd1952225299",
-      "title": "GLOCAL 2027 Conference on Linguistic SocioCultural Anthropology: AI, Anthropological Intelligence",
-      "organizer": "The Global Council for Anthropological Linguistics (GLOCAL)",
-      "disciplines": [
-        "Psychology",
-        "Sociology (incl. demography, anthropology and gender studies)",
-        "Media and communications"
-      ],
-      "event_start": "2027-09-22",
-      "event_end": "2027-09-25",
-      "submission_deadline": "2027-03-15",
-      "location": "United Kingdom",
-      "format": "Hybrid",
-      "official_url": "https://glocal-consortium.link/theglocal2027/cfp/",
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "hnet_announce",
-          "source_name": "H-Net (H-Announce)",
-          "url": "https://networks.h-net.org/group/announcements/20171002/glocal-2027-conference-linguistic-sociocultural-anthropology-ai",
-          "published_date": null
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Reactions have been complex",
-        "Rethinking human evolution and its ontology",
-        "Classical linguistic sociocultural anthropology",
-        "Language documentation",
-        "Semiotic practices and structures",
-        "Gregory Bateson's work",
-        "Human sentience and sapience",
-        "The human subject's agency",
-        "The tension between artificial and anthropological intelligence",
-        "Human communication with and through intelligent technologies",
-        "The appropriation of such classical linguistic anthropology",
-        "The multiple intelligences of the human",
-        "The growth of multiple intelligences",
-        "The infinity of time, space, social interaction, and environmental factors",
-        "The semiotics of interaction, communication, and mediation",
-        "The global expansion of soft and hard technologies",
-        "The ontological realities of humanity"
-      ],
-      "keywords": [
-        "artificial intelligence",
-        "anthropological intelligence",
-        "human-technology interaction",
-        "semiotics",
-        "communication",
-        "linguistics",
-        "sociolinguistics",
-        "cultural psychology",
-        "digital anthropology",
-        "technology mediation",
-        "human evolution",
-        "ontological realities",
-        "socialization",
-        "globalization",
-        "sapience"
-      ],
-      "event_kind": "Conference",
-      "tw": "glocal:8 linguistic:6 sociocultural:6 anthropology:6 ai:10 anthropological:15 intelligence:7 nhan:2 huynh:2 announcement date september:6 location:2 uk:2 subject:3 fields communication:5 digital humanities linguistics:4 sociology:2 global:4 council:2 themed:2 hybrid:2 online university:4 cambridge:2 expansion:2 soft:2 hard:2 technologies:17 central:3 raises question:5 human:18 shall:2 communicatively:2 position:2 themselves:2 relation:3 tension:2 artificial:2 centrally organised colloquia:2 posters:2 facets sociolinguistics language:3 society keynote speakers:2 pia pichler goldsmiths london serge sharoff leeds amongst:3 others run time:2 bst utc optional excursion general words:2 titles march strands:2 full portal contact:3 information head communications email:2 form url attachments image текст саита конференции theme:2 dates citations publications chronology presentations fees scopus:2 wos:2 isi:2 timely problematised ontological realities humanity:7 increasing socialisation mechanised subjugations generative:2 automation capacity beyond:2 inside outside realm unprecedented technological eruption engulfment forced attention:2 humans:2 must negotiate discursive:3 interactive capacities:2 reactions complex fear uncertainty trepidation attempts align yet:2 capitalise new:4 concern current future securities deliberation survival retraining compete hence ameliorate fears redundancy rethinking evolution ontology vis:2 intelligent:4 efforts ensure continue exceed response patent shift processes:2 core:2 linkages technology:3 social:2 cultural:2 psychologies overlap pathways following understanding interactions:3 intersubjectivities emerging describing purposes legitimacies interaction:4 defining purpose:2 devices mediate:2 functional existence envisaging possibilities chatgpt least maintenance semiotics:3 negotiating post structural investigating technologically mediated potentialities sentient sapient beings factors crucially respond communicate present inadequately mediation relevance universal evidencing machine:2 ground resolutions significant issue modern history subjugation replacement bring together anthropologists scholars experts planning philosophy critical theorists governments industry forerunners order deliberate intelligenc",
-      "sw": "understanding interactions:2 intersubjectivities human:9 emerging technologies:5 describing purposes legitimacies interaction:3 defining purpose:2 devices mediate:2 functional existence envisaging new:2 possibilities chatgpt negotiating semiotics post structural relation investigating technologically mediated potentialities humans efforts ensure capacities continue exceed ai subjugation replacement intelligent machine"
     },
     {
       "id": "979207dde009",
@@ -38278,90 +38144,6 @@
       "tw": "ленты анонсов organoids:8 beyond:4 development:5 disease:4 september:6 bursary june:4 early:4 bird:3 person:8 july:5 virtual:7 home wellcome:3 genome campus:3 uk:6 advancing:2 models:5 biology:3 application summary:2 dimensional tissue:3 engineered:2 tissues organ chip systems:3 synthetic biological platforms transforming ability human:2 creating new:2 opportunities discovery:4 translational research:3 building success previous meetings year goes bring together researchers working complementary stem cell showcasing increasingly:2 sophisticated understanding therapeutic addition presentations:3 global leaders field discussion:3 industry representatives challenges automation scale:3 reproducibility standardisation regulatory:2 acceptance adoption relevant vitro drug:3 regulators embrace approach methodologies improving predictions safety efficacy supporting decision making accelerating preclinical reducing reliance animal testing programme:8 feature selected talks:2 submitted poster:3 pitch places participation limited:2 meeting offers highly interactive setting fosters meaningful networking:3 depth cross disciplinary collaboration start approximately:2 monday close wednesday times british summer time:2 bst discussions:2 focus variety exciting topics imaging large profiling morphogenesis ai enabled complex integrating engineering enhancing organoid complexity ready draft available:3 soon organisers:3 speakers:3 scientific:3 committee mathew garnett sanger institute:4 madeline lancaster mrc laboratory molecular:2 jason spence university:4 michigan usa:4 margherita yayoi turco friedrich:2 miescher:2 biomedical:2 switzerland:2 confirmed prisca liberali keynote:2 james wells cincinnati children hospital zev gartner california:2 san francisco mingxia los angeles bon kyoung koo basic science:2 south korea laura pellegrini king college london nikolaus rajewsky max delbruck center medicine germany:2 anne rios princess maxima centrum netherlands colinda scheele leuven belgium sarah teichmann cambridge fabian theis helmholtz munich connecting lia barbara arruda developer:2 nagehan ramazanoglu bahadir karon chappell organiser:2 accommodation:9 standard:2 late:2 august:2 fees student:2 academics healthcare:2 professionals non:2 profit:4 commercial:2 organisation:3 onsite:4 fee:4 full access:3 oral online:3 portal:2 network participants recordings:2 live:3 stream:3 demand:2 four:2 weeks:2 ends:2 lunch refreshments note:2 breakfast dinner:2 provided delegates:4 booked:2 staying purchase cost meal lmics free:2 trainee academic professional log details emailed days starts posters channels promote inclusive international colleagues lower middle income countries:2 register see list editor journalist contact information discounted media pass nights march allocated come served basis recommended wish book either side dates"
     },
     {
-      "id": "f4d2ef9041b6",
-      "title": "ISCSS + ISCAH 2027: International Scientific Conferences on Social Sciences and on Arts & Humanities",
-      "organizer": "SWS Scholarly Society / Secretariat Bureau",
-      "disciplines": [
-        "Other social sciences",
-        "Other humanities"
-      ],
-      "event_start": "2027-08-25",
-      "event_end": "2027-08-30",
-      "submission_deadline": "2027-08-03",
-      "location": "Albena",
-      "format": "In person",
-      "official_url": "https://www.sgemsocial.org/",
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ica_cfp",
-          "source_name": "ICA (calls for papers)",
-          "url": "https://www.icahdq.org/mpage/CFP-ISCSS",
-          "published_date": null
-        }
-      ],
-      "country": "Bulgaria",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract",
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Media, Communications, and Misinformation in the Digital Age",
-        "education and digital learning",
-        "sociology and digital societies",
-        "psychology",
-        "cultural studies",
-        "information/data science",
-        "social sciences",
-        "arts"
-      ],
-      "keywords": [
-        "digital communication",
-        "misinformation",
-        "social media",
-        "journalism",
-        "cultural studies",
-        "arts & humanities",
-        "digital ethics",
-        "media studies",
-        "artificial intelligence",
-        "global changes",
-        "social sciences",
-        "peer review",
-        "manuscript"
-      ],
-      "event_kind": "Conference",
-      "tw": "ленты анонсов august:7 flamingo:2 grand:2 congress:2 centre:2 albena:4 bulgaria:4 title:2 iscss:4 iscah:4 international:4 scientific:7 social:7 sciences:5 arts:5 humanities:4 type:2 date location organizer:2 sws:10 scholarly:2 society:2 secretariat:2 bureau:2 description joint:2 held together multidisciplinary covering official:4 media:4 communications misinformation:2 digital:6 age section:2 communication:3 journalism:2 television cinema screen public relations advertising internet rights games culture disinformation ai ethics related:2 sections:2 education learning sociology societies psychology cultural information data science:5 full:8 scope:2 participation:5 options available guidelines:2 process:3 consult instructions fees:2 applying index:2 php:2 dates:4 contact announcement share venue submitted:5 editorial consideration ica external apply:2 request unpaid calendar cfp listing текст саита:2 конференции review:5 committee:2 awaits theoretical methodological conceptual reports:2 presenting contemporary development problems solving ideas:2 fields special attention given proposing decision:2 making:2 adaptation new reality global changes key:2 steps successful step:4 step1 choose:2 topic:2 must:3 topics:3 early bird step2 register:5 participate:2 every author:2 himself several forms yours online:3 step3 ems:2 platform:2 amms system keep:2 required:3 format:2 step4 mind follow reviewers:3 recommendations:2 order yourself manuscript:5 due:2 time:3 registering articles pass high criteria peer:2 double blind independent:2 stage combines initial assessment thorough acceptance:2 allows proceed final:2 depends:3 provide weeks receiving materials timeframe subject area complexity reviewer availability requested revisions handled separately guarantee work accepted scores received sole competent authority decisions regarding selection rejection manuscripts:2 check status regularly authors approved informed mail keeping requirements:4 main preparation poster:5 easily prepare:3 catching material points speaker important know preparing oral presentation:2 chairperson chairman watch plenary download:5 template:5 accordance:2 insert:2 text:2 send:3 back:3 email:3 protected:3 thank:4 art:2 talent:3 fill:2 application form:3 ready artistic project peers appreciated honored featured scientist artist make faster pdf doc"
-    },
-    {
       "id": "4b0e5180f7ea",
       "title": "The Making of Brain Circuits: From Cell Types to Function",
       "organizer": "FENS",
@@ -38855,93 +38637,6 @@
       ],
       "event_kind": "Conference",
       "tw": "ленты анонсов date:2 april:3 location:2 copenhagen:3 etaps:5 30th international joint theory practice software:5 thursday established confederation four satellite world leading fora research:2 science:3 addition unites community activities blog sciences phd mentoring diversity equity inclusion ask anything primary forum academic industrial researchers working topics relating proceedings appear gold open access processing charge authors:2 specifically submitted:2 must:2 english presenting original unpublished publication elsewhere asked omit names institutions refer prior:2 work:2 third person others acknowledgments identify see:2 website instructions information"
-    },
-    {
-      "id": "2085f20a7559",
-      "title": "the 8th International Conference on Soft Computing and its Engineering Applications",
-      "organizer": "icSoftComp2026",
-      "disciplines": [
-        "Computer and information sciences",
-        "Other engineering and technologies"
-      ],
-      "event_start": "2026-12-08",
-      "event_end": "2026-12-10",
-      "submission_deadline": "2026-06-30",
-      "location": "Singapore",
-      "format": "Hybrid",
-      "official_url": "https://icsoftcomp.org/index.php",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "uva_illc_conferences",
-          "source_name": "ILLC, University of Amsterdam (conferences and calls)",
-          "url": "https://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16219/8---10-December-2026-icSoftComp2026-the-8th-International-Conference-on-Soft-Computing-and-its-Engineering-Applications-Singapore-SG-",
-          "published_date": null
-        }
-      ],
-      "country": "Singapore",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Theory and methods",
-        "Systems and applications",
-        "Hybrid techniques",
-        "Soft computing for smart sustainable world",
-        "Panel discussions",
-        "Poster presentations",
-        "Research presentations",
-        "Keynote lectures",
-        "Invited presentations",
-        "Tutorials",
-        "Artificial Intelligence Techniques for Smart Cities"
-      ],
-      "keywords": [
-        "soft computing",
-        "artificial intelligence",
-        "engineering applications",
-        "smart cities",
-        "hybrid techniques",
-        "sustainable world",
-        "machine learning",
-        "optimization",
-        "fuzzy logic",
-        "neural networks",
-        "data mining",
-        "computer science",
-        "systems engineering",
-        "automation",
-        "algorithms"
-      ],
-      "event_kind": "Conference",
-      "tw": "ленты анонсов date:4 december:4 location:2 singapore:6 icsoftcomp2026:8 8th:5 international:7 soft:14 computing:14 engineering:5 applications:5 tuesday june comprehensive:2 dealing:2 aspects:5 leading:2 opportunity:2 ai:3 general:2 particular:2 professionals:3 users:2 innovative:2 ideas:3 outcomes:2 exchange:2 experiences:2 various:2 solicits smart:2 better world:2 topics spread four tracks theory methods systems:2 hybrid:2 techniques sustainable visit website detailed information:4 see contact patel kkpatel7 текст саита конференции program:3 schedule:2 list:2 accpted marina:2 bay:2 sands:2 welome provide excellent forum researchers academicians students areas:2 computer:3 science:3 present:2 research:5 knowledge new innovations exhibit exciting technical:2 composed presentations:3 keynote lectures tutorials:2 discussions poster novel practical sought academia government industry encouraged open:2 special venue bayfront ave publication:3 planned publish peer:2 reviewed accepted:4 proceedings:4 springer:4 prestigious communications ccis:2 series:2 included following:2 icsoftcomp guidelines:3 must:4 submitted electronically pdf format:2 meteor:2 links:3 author:3 instructions:2 refer authors:6 published advised prepare according formatting word:2 document latex:2 template downloaded download microsoft:2 zip:2 294kb manuscript column page:4 full:3 pages:5 figures:2 tables:2 short last:2 follows double blind review:2 system initial:2 phase names affiliations acknowledgements omit disguise details disclose identity rejected sending extra:5 length charges:2 strictly applicable beyond make combined payment:3 case normal maximum allowed charge indian usd foreign title readable stand alone contain references unexplained acronyms least register:2 rate publishing every separate wants attend:2 require certificate need attendee category requested oral presentation:2 uploaded unless receive complete teams meeting indexing scopus indexed 1st:2 iwaiis2026:3 intelligent mode access conjunction important dates:2 jul aug:2 sep:2 firm closed acceptance notification oct:3 camera ready due dec awards:2 best:3 award:2 student announced bestowed"
     },
     {
       "id": "7eb65467fc88",
@@ -40091,7 +39786,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -42334,8 +42029,8 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -43046,8 +42741,8 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -45299,7 +44994,7 @@
       "audience": "early_career",
       "eligibility": {
         "undergraduate": "no",
-        "masters": "not_stated",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -47903,7 +47598,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -47987,7 +47682,7 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -48938,7 +48633,7 @@
       "panel_deadline": null,
       "audience": "graduate",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -48997,8 +48692,8 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
+        "undergraduate": "no",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -49056,7 +48751,7 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "yes",
         "phd": "yes",
         "members_only": false,
@@ -49539,7 +49234,7 @@
       "panel_deadline": null,
       "audience": "early_career",
       "eligibility": {
-        "undergraduate": "not_stated",
+        "undergraduate": "no",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
