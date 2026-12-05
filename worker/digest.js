@@ -289,10 +289,22 @@ function prefsLines(p) {
   if (p.more.length) out.push(["Also", p.more.map(k => MORE[k]).join(", ")]);
   return out.length ? out : [["Choices", "all open calls"]];
 }
-const WRAP = body => `<!doctype html><html><body style="margin:0;padding:0;background:#f5f5f7">
-<div style="max-width:620px;margin:0 auto;padding:24px 20px;font:15px/1.5 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1d1d1f">
-<p style="margin:0 0 18px;font-weight:700;font-size:17px;color:#0066cc">Still Open</p>${body}</div></body></html>`;
-const BTN = (href, label) => `<p style="margin:22px 0"><a href="${esc(href)}" style="display:inline-block;padding:11px 20px;border-radius:999px;background:#0066cc;color:#fff;text-decoration:none;font-weight:600">${esc(label)}</a></p>`;
+// Email layout (05.12): the logo and the name above a white card, a quiet line under it. Tables, not divs:
+// Outlook for Windows lays out only tables. The logo is a PNG from the site (mail programs do not show
+// SVG); the name next to it is text, so with images turned off the email still says who it is from.
+const FONT = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+const WRAP = (cfg, body) => `<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light"></head>
+<body style="margin:0;padding:0;background:#f5f5f7">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#f5f5f7"><tr><td align="center" style="padding:28px 12px 32px">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:600px">
+<tr><td style="padding:0 4px 16px"><a href="${esc(cfg.site)}" style="text-decoration:none;color:#1d1d1f"><img src="${esc(cfg.site)}/email-logo.png" width="32" height="32" alt="" style="display:inline-block;vertical-align:middle;border:0;outline:none"><span style="display:inline-block;vertical-align:middle;margin-left:10px;font:700 21px/32px ${FONT};letter-spacing:-0.01em;color:#1d1d1f">Still Open</span></a></td></tr>
+<tr><td style="background:#ffffff;border-radius:18px;padding:26px 24px 22px;font:15px/1.55 ${FONT};color:#1d1d1f">${body}</td></tr>
+<tr><td style="padding:14px 4px 0;font:12px/1.5 ${FONT};color:#6e6e73">Open calls for papers across disciplines, collected daily. <a href="${esc(cfg.site)}" style="color:#6e6e73">stillopen.org</a></td></tr>
+</table></td></tr></table></body></html>`;
+const H1 = t => `<h1 style="margin:0 0 12px;font:700 22px/1.25 ${FONT};letter-spacing:-0.01em;color:#1d1d1f">${esc(t)}</h1>`;
+const BTN = (href, label) => `<p style="margin:22px 0 18px"><a href="${esc(href)}" style="display:inline-block;padding:12px 22px;border-radius:999px;background:#0066cc;color:#ffffff;text-decoration:none;font-weight:600">${esc(label)}</a></p>`;
 
 export function confirmEmail(cfg, to, prefs, code, change) {
   const link = `${cfg.site}/alerts?confirm=${code}`;
@@ -307,9 +319,11 @@ export function confirmEmail(cfg, to, prefs, code, change) {
   return {
     to,
     subject: change ? "Confirm the changes to your Still Open digest" : "Confirm your Still Open email digest",
-    html: WRAP(`<p>${esc(intro)}</p><table style="border-collapse:collapse">${lines.map(([k, v]) =>
-      `<tr><td style="padding:2px 14px 2px 0;color:#6e6e73;vertical-align:top">${esc(k)}</td><td style="padding:2px 0">${esc(v)}</td></tr>`).join("")}</table>
-${BTN(link, label)}<p style="color:#6e6e73;font-size:13px">${esc(ignore)}</p>`),
+    html: WRAP(cfg, `${H1(change ? "Confirm the changes" : "Confirm your email digest")}<p style="margin:0 0 16px">${esc(intro)}</p>` +
+      `<table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse:separate;width:100%;background:#f5f5f7;border-radius:12px"><tr><td style="padding:12px 16px">` +
+      `<table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse">${lines.map(([k, v]) =>
+      `<tr><td style="padding:3px 16px 3px 0;color:#6e6e73;vertical-align:top;white-space:nowrap">${esc(k)}</td><td style="padding:3px 0">${esc(v)}</td></tr>`).join("")}</table></td></tr></table>
+${BTN(link, label)}<p style="margin:0;color:#6e6e73;font-size:13px">${esc(ignore)}</p>`),
     text: `${intro}\n\n${lines.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\n${label}: ${link}\n\n${ignore}\n`,
   };
 }
@@ -331,9 +345,9 @@ function googleCal(cfg, c) {
 function itemHtml(cfg, c) {
   const meta = [c.dl ? `Deadline ${shortDate(c.dl)}` : "Deadline not given", c.ww].filter(Boolean).join(" · ");
   const cal = c.dl ? `<br><span style="font-size:13px;color:#6e6e73">Add the deadline to your calendar: ` +
-    `<a href="${esc(`${cfg.site}/calendar/call-${c.id}.ics`)}" style="color:#0066cc">Apple / Outlook</a> · ` +
+    `<a href="${esc(`${cfg.site}/calendar/call-${c.id}.ics`)}" style="color:#0066cc;white-space:nowrap">Apple / Outlook</a> · ` +
     `<a href="${esc(googleCal(cfg, c))}" style="color:#0066cc">Google</a></span>` : "";
-  return `<li style="margin:0 0 14px"><a href="${esc(`${cfg.site}/call-${c.id}`)}" style="color:#0066cc;font-weight:600;text-decoration:none">${esc(c.t)}</a><br>` +
+  return `<li style="margin:0;padding:12px 0;border-top:1px solid #e5e5ea"><a href="${esc(`${cfg.site}/call-${c.id}`)}" style="color:#0066cc;font-weight:600;text-decoration:none">${esc(c.t)}</a><br>` +
     `<span style="color:#3a3a3c">${esc(meta)}</span>${cal}</li>`;
 }
 const itemText = (cfg, c) => `- ${c.t}\n  ${[c.dl ? `Deadline ${shortDate(c.dl)}` : "Deadline not given", c.ww].filter(Boolean).join(" · ")}\n  ${cfg.site}/call-${c.id}`;
@@ -360,10 +374,10 @@ export function digestEmail(cfg, row, prefs, d) {
   const fresh = d.fresh.slice(0, cfg.maxNew), soon = d.soon.slice(0, cfg.maxSoon);
   const more = nf - fresh.length;
   const all = siteFilterUrl(cfg, prefs);
-  const head = (t) => `<h2 style="font-size:17px;margin:26px 0 12px">${esc(t)}</h2>`;
-  let html = "", text = "";
+  const head = (t) => `<h2 style="margin:24px 0 4px;font:700 17px/1.3 ${FONT};color:#1d1d1f">${esc(t)}</h2>`;
+  let html = H1(subject.replace(/^Still Open: /, "").replace(/^./, ch => ch.toUpperCase())), text = "";
   if (nf) {
-    html += head(`New calls ${since}`) + `<ul style="padding-left:18px;margin:0">${fresh.map(c => itemHtml(cfg, c)).join("")}</ul>`;
+    html += head(`New calls ${since}`) + `<ul style="list-style:none;padding:0;margin:0">${fresh.map(c => itemHtml(cfg, c)).join("")}</ul>`;
     text += `NEW CALLS ${since.toUpperCase()}\n\n${fresh.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
     if (more > 0) {
       html += `<p>And ${more} more: <a href="${esc(all)}" style="color:#0066cc">see them on Still Open</a>.</p>`;
@@ -371,18 +385,18 @@ export function digestEmail(cfg, row, prefs, d) {
     }
   }
   if (ns) {
-    html += head("Deadlines before your next email") + `<ul style="padding-left:18px;margin:0">${soon.map(c => itemHtml(cfg, c)).join("")}</ul>`;
+    html += head("Deadlines before your next email") + `<ul style="list-style:none;padding:0;margin:0">${soon.map(c => itemHtml(cfg, c)).join("")}</ul>`;
     text += `DEADLINES BEFORE YOUR NEXT EMAIL\n\n${soon.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
   }
   const foot = `Calls on Still Open are collected automatically and screened for predatory conferences. ` +
     `Always check the details on the organizer’s website.`;
-  html += `<p style="margin-top:28px;color:#6e6e73;font-size:13px">${esc(foot)}<br>` +
+  html += `<p style="margin:22px 0 0;padding-top:16px;border-top:1px solid #e5e5ea;color:#6e6e73;font-size:13px">${esc(foot)}<br>` +
     `You get this email every two weeks from stillopen.org. ` +
     `<a href="${esc(manage)}" style="color:#6e6e73">Change your choices</a> · ` +
     `<a href="${esc(unsub)}" style="color:#6e6e73">Unsubscribe</a></p>`;
   text += `${foot}\nChange your choices: ${manage}\nUnsubscribe: ${unsub}\n`;
   return {
-    to: row.email, subject, html: WRAP(html), text,
+    to: row.email, subject, html: WRAP(cfg, html), text,
     headers: { "List-Unsubscribe": `<${cfg.site}/api/digest/unsubscribe?t=${row.token}>`,
                "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
   };
