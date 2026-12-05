@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=4aba01dc88"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=5aa0b72e4b"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="alerts">
@@ -547,6 +547,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <form class="chart method al-form" id="al-form" hidden>
     <h2>Your filters</h2>
     <p class="muted">Leave a group empty to keep everything in it. The numbers show how many open calls fit right now.</p>
+    <p class="al-clear-row"><button type="button" class="pill" id="al-clear" hidden>Clear all filters</button></p>
     <fieldset class="al-g" id="al-topics"><legend>Topics</legend><div class="al-areas"></div></fieldset>
     <fieldset class="al-g">
       <legend>Keywords</legend>
@@ -590,12 +591,12 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <p id="al-mail-lead">New calls that fit since the last email, and those whose deadline comes before the next
       one. If nothing fits, there is no email.</p>
     <div class="al-mailrow" id="al-new">
-      <input id="al-email" type="email" autocomplete="email" inputmode="email" placeholder="you@university.edu"
+      <input id="al-email" type="email" autocomplete="email" inputmode="email" placeholder="name@example.com"
              aria-label="Your email address">
-      <button type="button" class="ck-btn" id="al-sub">Subscribe</button>
+      <button type="button" class="pill" id="al-sub">Subscribe</button>
     </div>
     <div class="al-mailrow" id="al-manage" hidden>
-      <button type="button" class="ck-btn" id="al-save">Save changes</button>
+      <button type="button" class="pill" id="al-save">Save changes</button>
       <button type="button" class="pill" id="al-unsub">Unsubscribe</button>
     </div>
     <div id="al-captcha"></div>
@@ -951,6 +952,8 @@ function dgSelect(index, prefs, today) {
     }
     updateCounts(p);
     calLinks(p);
+    $("al-clear").hidden = !(p.disc.length || p.fmt.length || p.kind.length || p.region.length ||
+                             p.more.length || p.kw.length);
   }
   // ссылки страниц: на сайте без .html (как у кнопки «+»)
   var plus = document.querySelector("a.add-call");
@@ -984,6 +987,18 @@ function dgSelect(index, prefs, today) {
     };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, pick);
     else pick();
+  });
+
+  // все фильтры сразу: галочки, ключевые слова, отметки у подсказанных слов
+  $("al-clear").addEventListener("click", function () {
+    form.querySelectorAll("input[type=checkbox]").forEach(function (i) { i.checked = false; i.indeterminate = false; });
+    kwBox.value = "";
+    $("al-abs-out").querySelectorAll(".al-chip").forEach(function (b) {
+      b.textContent = "+ " + b.textContent.replace(/^. /, "");
+      b.setAttribute("aria-pressed", "false");
+    });
+    update();
+    form.querySelector("legend").scrollIntoView({block: "nearest"});
   });
 
   // ---------- ключевые слова из аннотации (в браузере, никуда не отправляется) ----------

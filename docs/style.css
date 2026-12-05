@@ -696,6 +696,14 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .alerts .al-sum li { margin: 4px 0; }
 .alerts .al-side .acts { flex-direction: column; align-items: stretch; }
 .alerts .al-side .acts .pill { justify-content: center; }
+/* письма не громче календаря (Дан, 05.12): поле и кнопки как кнопки календаря, в столбик */
+.alerts .al-side .al-mailrow { flex-direction: column; align-items: stretch; }
+.alerts .al-side .al-mailrow input[type="email"] { flex: none; max-width: none; padding: 6px 13px; }
+.alerts .al-side .al-mailrow .pill { justify-content: center; }
+.alerts .al-mailrow .pill:disabled { opacity: .55; cursor: default; }
+/* подписка на календарь и на письма – с обводкой (Дан, 05.12); Copy link и Unsubscribe – без */
+.alerts #al-cal-apple, .alerts #al-cal-google, .alerts #al-sub, .alerts #al-save { border: 1.5px solid color-mix(in srgb, var(--accent) 75%, transparent); }
+.alerts #al-cal-apple:hover, .alerts #al-cal-google:hover, .alerts #al-sub:hover, .alerts #al-save:hover { border-color: var(--accent); }
 .alerts .al-soon { font-size: .92rem; color: var(--muted); }
 .alerts .al-soon[hidden] { display: none; }
 .alerts .al-soon b { color: var(--text); font-weight: 600; }
