@@ -392,14 +392,15 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   // обычный filter: url(); пока капсула едет, подписи под ней увеличиваются и гнутся у края,
   // в покое капсула как прежде. Пока по флагу: ?glass=lens – запоминается в этом браузере,
   // ?glass=nolens – выключить; ?glass=clear / ?glass=frosted – прозрачное стекло панели (ниже) ---
-  var lensOn = false, clearOn = false, slowOn = false;
+  var lensOn = false, clearOn = true, slowOn = false;
   try {
     if (/(^|[?&])glass=lens(&|$)/.test(q)) localStorage.setItem("so-glass-lens", "1");
     if (/(^|[?&])glass=nolens(&|$)/.test(q)) localStorage.removeItem("so-glass-lens");
-    if (/(^|[?&])glass=clear(&|$)/.test(q)) localStorage.setItem("so-glass-clear", "1");
-    if (/(^|[?&])glass=frosted(&|$)/.test(q)) localStorage.removeItem("so-glass-clear");
+    // прозрачное стекло – по умолчанию (05.12); ?glass=frosted – матовое, ?glass=clear – снова прозрачное
+    if (/(^|[?&])glass=frosted(&|$)/.test(q)) localStorage.setItem("so-glass-frosted", "1");
+    if (/(^|[?&])glass=clear(&|$)/.test(q)) localStorage.removeItem("so-glass-frosted");
     lensOn = localStorage.getItem("so-glass-lens") === "1";
-    clearOn = localStorage.getItem("so-glass-clear") === "1";
+    clearOn = localStorage.getItem("so-glass-frosted") !== "1";
     if (/(^|[?&])glass=slow(&|$)/.test(q)) localStorage.setItem("so-glass-slow", "1");
     if (/(^|[?&])glass=fast(&|$)/.test(q)) localStorage.removeItem("so-glass-slow");
     slowOn = localStorage.getItem("so-glass-slow") === "1";
