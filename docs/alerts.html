@@ -577,7 +577,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <div class="acts">
       <a class="pill" id="al-cal-apple">📅 Apple Calendar / Outlook</a>
       <a class="pill" id="al-cal-google" target="_blank" rel="noopener">Google Calendar</a>
-      <button type="button" class="pill" id="al-cal-copy">Copy link</button>
+      <button type="button" class="pill" id="al-cal-copy">🔗 Copy link</button>
     </div>
     <details class="al-urlbox"><summary>Show the link</summary><p class="muted al-url" id="al-cal-url"></p></details>
     <p class="muted al-later">To change the filters later, subscribe again with new ones.</p>
@@ -978,7 +978,7 @@ function dgSelect(index, prefs, today) {
   }
   $("al-cal-copy").addEventListener("click", function () {
     var b = this, url = b.dataset.url || "";
-    var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy link"; }, 1600); };
+    var done = function () { b.textContent = "Link copied"; setTimeout(function () { b.textContent = "🔗 Copy link"; }, 2000); };
     var pick = function () {
       $("al-cal-url").closest("details").open = true;
       var r = document.createRange();
