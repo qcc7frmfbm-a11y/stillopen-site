@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T15:04:29+00:00",
+  "generated_at": "2026-12-05T20:39:37+00:00",
   "crawled_at": "2026-12-05T04:26:19+00:00",
   "today": "2026-12-05",
   "license": {
@@ -4147,7 +4147,7 @@ window.CONF_DATA = {
       "audience": "graduate",
       "eligibility": {
         "undergraduate": "no",
-        "masters": "no",
+        "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -5278,10 +5278,10 @@ window.CONF_DATA = {
       ],
       "country": "United States",
       "region": "North America",
-      "fee_min": 240.0,
-      "fee_max": 530.0,
-      "fee_currency": "USD",
-      "fee_source_url": "https://www.vafweb.org/2023-Conference-Costs",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
@@ -5641,7 +5641,7 @@ window.CONF_DATA = {
       "audience": "early_career",
       "eligibility": {
         "undergraduate": "not_stated",
-        "masters": "poster_only",
+        "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -5973,7 +5973,7 @@ window.CONF_DATA = {
       "eligibility": {
         "undergraduate": "no",
         "masters": "not_stated",
-        "phd": "no",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -9941,7 +9941,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10107,7 +10113,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10282,7 +10294,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -10359,7 +10377,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10521,7 +10545,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -10613,7 +10643,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10686,7 +10722,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10964,7 +11006,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11059,7 +11107,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11137,7 +11191,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11206,7 +11266,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11281,7 +11347,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -11352,7 +11424,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11436,7 +11514,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11597,7 +11681,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -11674,7 +11764,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -11746,7 +11842,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -11814,7 +11916,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -11884,7 +11992,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -11953,7 +12067,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12030,7 +12150,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12168,7 +12294,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12320,7 +12452,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12398,7 +12536,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12473,7 +12617,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12553,7 +12703,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12718,7 +12874,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12787,7 +12949,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -12855,7 +13023,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract",
@@ -12938,7 +13112,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -13013,7 +13193,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -13090,7 +13276,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "panel",
@@ -13167,7 +13359,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -13234,7 +13432,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -13400,7 +13604,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -13474,7 +13684,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -13562,7 +13778,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "French"
@@ -13652,7 +13874,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -13724,7 +13952,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -13799,7 +14033,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -13874,7 +14114,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -13953,7 +14199,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -14116,7 +14368,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -14285,7 +14543,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -14381,7 +14645,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -14453,7 +14723,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -14548,7 +14824,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -14612,7 +14894,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -14680,7 +14968,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -14756,7 +15050,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -14904,7 +15204,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -14993,7 +15299,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -15073,7 +15385,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15165,7 +15483,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15242,7 +15566,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15319,7 +15649,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -15400,7 +15736,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15468,7 +15810,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15539,7 +15887,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract",
@@ -15636,7 +15990,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -15713,7 +16073,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15792,7 +16158,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15885,7 +16257,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15963,7 +16341,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16034,7 +16418,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -16195,7 +16585,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16275,7 +16671,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16353,7 +16755,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16436,7 +16844,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16595,7 +17009,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16681,7 +17101,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -16759,7 +17185,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16918,7 +17350,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -16990,7 +17428,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -17070,7 +17514,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17143,7 +17593,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17225,7 +17681,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17309,7 +17771,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17403,7 +17871,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -17498,7 +17972,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -17576,7 +18056,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17734,7 +18220,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -17812,7 +18304,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17893,7 +18391,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -17973,7 +18477,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18052,7 +18562,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18131,7 +18647,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -18209,7 +18731,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18283,7 +18811,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18375,7 +18909,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18449,7 +18989,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18532,7 +19078,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -18618,7 +19170,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -18696,7 +19254,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -18772,7 +19336,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -18835,7 +19405,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": "2027-06-11",
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18922,7 +19498,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -19000,7 +19582,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19074,7 +19662,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -19142,7 +19736,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19220,7 +19820,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19301,7 +19907,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -19380,7 +19992,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19452,7 +20070,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -19532,7 +20156,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -19603,7 +20233,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "poster",
@@ -19688,7 +20324,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19766,7 +20408,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract",
@@ -19854,7 +20502,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -19922,7 +20576,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -20004,7 +20664,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20076,7 +20742,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -20254,7 +20926,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20330,7 +21008,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20414,7 +21098,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20484,14 +21174,20 @@ window.CONF_DATA = {
       ],
       "country": "Turkey",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 175.0,
+      "fee_max": 700.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://frm2027.org/registration",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20572,7 +21268,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20658,7 +21360,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20741,7 +21449,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -20814,7 +21528,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -20894,7 +21614,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21055,7 +21781,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21137,7 +21869,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21229,7 +21967,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -21305,7 +22049,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21494,7 +22244,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -21588,7 +22344,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21663,7 +22425,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21739,7 +22507,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -21814,7 +22588,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -21884,14 +22664,20 @@ window.CONF_DATA = {
       ],
       "country": "Spain",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 25.0,
+      "fee_max": 150.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://icpc2027.uafg.ua.es/en/registration",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -21964,7 +22750,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -22028,7 +22820,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -22096,14 +22894,20 @@ window.CONF_DATA = {
       ],
       "country": "France",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 190.0,
+      "fee_max": 720.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/conferenceFees/29",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -22176,7 +22980,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -22252,7 +23062,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -22324,7 +23140,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -22398,7 +23220,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -22652,7 +23480,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -22814,7 +23648,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -22892,7 +23732,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -22968,7 +23814,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23055,7 +23907,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23135,7 +23993,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23223,7 +24087,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -23294,7 +24164,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23470,7 +24346,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23548,7 +24430,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -23627,7 +24515,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23901,7 +24795,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -23983,7 +24883,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24062,7 +24968,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24141,14 +25053,20 @@ window.CONF_DATA = {
       ],
       "country": "China",
       "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 200.0,
+      "fee_max": 350.0,
+      "fee_currency": "USD",
+      "fee_source_url": "https://ichsea2027.com/registration.html",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24304,14 +25222,20 @@ window.CONF_DATA = {
       ],
       "country": "Czechia",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 100.0,
+      "fee_max": 420.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://eahmh2027.org/registration/",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -24375,7 +25299,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -24448,7 +25378,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24530,7 +25466,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24617,7 +25559,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24692,7 +25640,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -24848,7 +25802,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -24926,7 +25886,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -25014,7 +25980,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -25099,7 +26071,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -25183,7 +26161,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster"
       ],
@@ -25255,7 +26239,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -25351,7 +26341,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -25431,7 +26427,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -25507,8 +26509,8 @@ window.CONF_DATA = {
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "no",
-        "masters": "no",
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
         "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
@@ -25588,7 +26590,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -25654,7 +26662,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -25737,7 +26751,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -25823,7 +26843,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -25890,14 +26916,20 @@ window.CONF_DATA = {
       ],
       "country": "France",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
+      "fee_min": 0.0,
+      "fee_max": 0.0,
       "fee_currency": null,
-      "fee_source_url": null,
+      "fee_source_url": "https://textesetcultures.univ-artois.fr/",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -25964,7 +26996,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26034,7 +27072,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -26119,7 +27163,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -26202,7 +27252,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -26283,7 +27339,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26367,7 +27429,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26434,7 +27502,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -26506,7 +27580,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26583,7 +27663,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -26736,7 +27822,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26819,7 +27911,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26911,7 +28009,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -26987,7 +28091,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27065,7 +28175,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27221,7 +28337,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27306,7 +28428,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27473,7 +28601,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27726,7 +28860,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27881,7 +29021,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27954,7 +29100,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "panel",
@@ -28042,7 +29194,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -28120,7 +29278,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -28272,7 +29436,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -28350,7 +29520,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -28429,7 +29605,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -28502,7 +29684,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -28565,14 +29753,20 @@ window.CONF_DATA = {
       ],
       "country": "Singapore",
       "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 575.0,
+      "fee_max": 825.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "http://wisec26.events.cispa.de/attending-registration/",
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -28650,7 +29844,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -28723,7 +29923,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -28897,7 +30103,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -28978,7 +30190,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "English"
@@ -29069,7 +30287,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -29219,7 +30443,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -29303,7 +30533,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -29558,7 +30794,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -29628,7 +30870,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -29791,7 +31039,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -29873,7 +31127,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -29953,7 +31213,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -30036,7 +31302,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -30116,7 +31388,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -30212,7 +31490,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -30266,7 +31550,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -30426,7 +31716,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -30496,7 +31792,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract",
@@ -30581,7 +31883,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -30665,7 +31973,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -30749,7 +32063,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -30914,7 +32234,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -31079,7 +32405,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "French",
@@ -31148,7 +32480,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -31241,7 +32579,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -31416,14 +32760,20 @@ window.CONF_DATA = {
       ],
       "country": "Spain",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 250.0,
+      "fee_max": 720.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://congresosenc.es/registration/",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -31505,7 +32855,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -31577,7 +32933,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -31659,7 +33021,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -31829,7 +33197,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -31922,7 +33296,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32017,7 +33397,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -32098,14 +33484,20 @@ window.CONF_DATA = {
       ],
       "country": "Slovakia",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 80.0,
+      "fee_max": 180.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://www.tic-conference.eu/en/aims-and-purpose-2/",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32187,7 +33579,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32285,7 +33683,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper",
@@ -32372,7 +33776,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "poster",
@@ -32462,7 +33872,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32539,7 +33955,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32614,7 +34036,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32696,7 +34124,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -32790,7 +34224,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -32961,7 +34401,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33041,7 +34487,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -33105,7 +34557,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33199,7 +34657,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33276,7 +34740,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33358,7 +34828,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33434,7 +34910,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33515,7 +34997,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33591,7 +35079,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33681,7 +35175,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33754,7 +35254,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -33994,7 +35500,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -34153,7 +35665,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -34223,7 +35741,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -34294,7 +35818,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "full_paper",
@@ -34383,7 +35913,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -34459,7 +35995,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -34536,7 +36078,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -34603,7 +36151,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "French"
@@ -34670,7 +36224,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -34750,7 +36310,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -35015,7 +36581,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -35109,7 +36681,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -35171,7 +36749,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -35246,7 +36830,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -35325,7 +36915,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -35408,7 +37004,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -35501,7 +37103,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -35577,7 +37185,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -35670,7 +37284,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -35738,7 +37358,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -35812,7 +37438,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -35885,7 +37517,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -35951,7 +37589,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -36034,7 +37678,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -36117,7 +37767,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -36203,7 +37859,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -36291,10 +37953,10 @@ window.CONF_DATA = {
       ],
       "country": "Italy",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 60.0,
+      "fee_max": 180.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "http://mediapoliseuropa.com/index.php/conference-registration-it",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
@@ -36400,7 +38062,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -36486,7 +38154,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -36562,7 +38236,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -36638,7 +38318,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract",
@@ -36715,7 +38401,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -36798,7 +38490,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -36879,7 +38577,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": "2027-02-28",
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel"
       ],
@@ -36949,7 +38653,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -37108,7 +38818,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -37180,7 +38896,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "panel"
@@ -37260,7 +38982,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37329,7 +39057,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -37406,7 +39140,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -37494,7 +39234,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37577,7 +39323,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37656,7 +39408,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37736,7 +39494,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37809,7 +39573,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37893,7 +39663,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -37959,7 +39735,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38031,7 +39813,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38120,7 +39908,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38194,7 +39988,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -38290,7 +40090,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -38384,7 +40190,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38436,7 +40248,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -38508,7 +40326,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38596,7 +40420,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -38674,7 +40504,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38751,7 +40587,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -38932,7 +40774,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39020,7 +40868,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -39103,7 +40957,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39174,7 +41034,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39246,7 +41112,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39324,7 +41196,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -39407,7 +41285,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [
@@ -39486,7 +41370,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39567,7 +41457,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39650,7 +41546,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -39743,7 +41645,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39815,7 +41723,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -39885,7 +41799,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39969,7 +41889,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -40049,7 +41975,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -40139,7 +42071,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -40313,7 +42251,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -40475,7 +42419,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -40543,7 +42493,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -40610,7 +42566,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -40678,7 +42640,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -40844,7 +42812,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -40919,7 +42893,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel"
       ],
@@ -40993,7 +42973,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -41140,7 +43126,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -41218,7 +43210,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -41391,7 +43389,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -41481,7 +43485,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -41552,7 +43562,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -41627,7 +43643,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -41702,7 +43724,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper",
@@ -41793,7 +43821,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel",
         "abstract"
@@ -41868,7 +43902,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -41959,7 +43999,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "other",
         "poster",
@@ -42046,7 +44092,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42118,7 +44170,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42191,7 +44249,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42349,7 +44413,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42447,7 +44517,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "English"
@@ -42524,7 +44600,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42614,7 +44696,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42768,7 +44856,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -42850,7 +44944,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -42926,7 +45026,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43000,7 +45106,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43093,7 +45205,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -43179,7 +45297,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43259,7 +45383,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -43336,7 +45466,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43500,7 +45636,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -43581,7 +45723,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43664,7 +45812,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43738,7 +45892,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43820,7 +45980,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43894,7 +46060,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43972,7 +46144,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44067,7 +46245,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44153,7 +46337,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44237,7 +46427,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44312,7 +46508,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -44396,7 +46598,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44464,7 +46672,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44543,7 +46757,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44621,7 +46841,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44710,7 +46936,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44786,7 +47018,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44864,7 +47102,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster"
@@ -44942,7 +47186,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -45023,7 +47273,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -45104,7 +47360,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -45201,7 +47463,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -45296,7 +47564,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "panel",
@@ -45391,7 +47665,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel"
       ],
@@ -45460,7 +47740,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [],
       "sections": [],
@@ -45524,7 +47810,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -45610,7 +47902,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -45688,7 +47986,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -45755,7 +48059,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -45831,7 +48141,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -45908,7 +48224,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -45962,7 +48284,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -46015,7 +48343,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -46070,7 +48404,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -46125,7 +48465,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46178,7 +48524,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46232,7 +48584,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46285,7 +48643,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "panel"
       ],
@@ -46338,7 +48702,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46390,7 +48760,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46440,7 +48816,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -46495,7 +48877,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46549,7 +48937,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46602,7 +48996,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46655,7 +49055,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46709,7 +49115,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46767,7 +49179,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46820,7 +49238,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -46874,7 +49298,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -46929,7 +49359,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -47041,7 +49477,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47096,7 +49538,13 @@ window.CONF_DATA = {
       "travel_support": false,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47207,7 +49655,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -47262,7 +49716,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47315,7 +49775,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47369,7 +49835,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47421,7 +49893,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47474,7 +49952,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
@@ -47527,7 +50011,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "poster",
@@ -47583,7 +50073,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47660,7 +50156,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47735,7 +50237,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": true,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47785,7 +50293,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47895,7 +50409,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -47979,7 +50499,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48030,7 +50556,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48085,7 +50617,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48136,7 +50674,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48188,7 +50732,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48262,7 +50812,13 @@ window.CONF_DATA = {
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -48317,7 +50873,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48371,7 +50933,13 @@ window.CONF_DATA = {
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],

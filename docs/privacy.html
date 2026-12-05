@@ -7,7 +7,7 @@
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
 try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
 <title>Privacy | Still Open</title>
-<meta name="description" content="What Still Open keeps in your browser, what reaches our server, and what we do not collect: no accounts, no ads, no analytics scripts.">
+<meta name="description" content="What Still Open keeps in your browser, what reaches our server, and what we do not collect: no accounts, no ads, no cookies.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -537,8 +537,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <main class="stats guide privacy">
   <section class="chart method">
     <h2>Privacy</h2>
-    <p>Still Open has no accounts, no ads and no analytics scripts. We don't set cookies and don't track you
-      across pages or sites. Here is everything the site keeps or sends.</p>
+    <p>Still Open has no accounts and no ads. We don't set cookies and don't follow you across other sites.
+      Here is everything the site keeps or sends.</p>
   </section>
 
   <section class="chart method">
@@ -563,6 +563,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         page and protect the site from abuse. We don't keep these logs ourselves; Cloudflare handles them
         under its own privacy policy. Cloudflare shows us aggregate counts (requests, visits, countries),
         never individual visitors.</li>
+      <li><b>Visit counts.</b> Cloudflare Web Analytics counts page views: which page, the site you came from,
+        your country, browser and type of device, and how fast the page loaded. It sets no cookies, stores
+        nothing in your browser and does not identify you; we see only totals.</li>
       <li><b>Check a call</b> (on Spot predatory calls). The link you paste goes to our server, which
         opens that page once and sends you the result. We don't store the link or the page. Before the
         check, Cloudflare Turnstile confirms that you are not a robot; it loads from Cloudflare and may
@@ -630,5 +633,6 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     The site's texts, design and code: all rights reserved.
     Call titles and announcement texts belong to their organizers.</p>
 </footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
