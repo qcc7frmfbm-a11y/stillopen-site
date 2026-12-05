@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T02:17:06+00:00",
+  "generated_at": "2026-12-05T02:40:23+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
   "today": "2026-12-05",
   "license": {
@@ -509,6 +509,66 @@
     {
       "name": "EvolDir (Conferences)",
       "url": "https://evoldir.net/django/posts/conferences/"
+    },
+    {
+      "name": "Regional Studies Association (events)",
+      "url": "https://www.regionalstudies.org/events-and-webinars/"
+    },
+    {
+      "name": "Econometric Society (meetings and schools)",
+      "url": "https://www.econometricsociety.org/regional-activities"
+    },
+    {
+      "name": "ICTP, Trieste (schools, workshops, conferences)",
+      "url": "https://www.ictp.it/home/scientific-calendar"
+    },
+    {
+      "name": "Institute of Mathematics and its Applications (events)",
+      "url": "https://ima.org.uk/events/ems-event-calendar.html"
+    },
+    {
+      "name": "British Sociological Association (events)",
+      "url": "https://www.britsoc.co.uk/events/"
+    },
+    {
+      "name": "SASE (annual conferences)",
+      "url": "https://sase.org/events/"
+    },
+    {
+      "name": "Royal Astronomical Society (RAS Meetings)",
+      "url": "https://ras.ac.uk/events-and-meetings/RAS-Meetings"
+    },
+    {
+      "name": "British Society for the History of Science (news)",
+      "url": "https://bshs.org.uk/conferences/"
+    },
+    {
+      "name": "American Institute of Mathematics (workshops)",
+      "url": "https://aimath.org/workshops/upcoming/"
+    },
+    {
+      "name": "IMSI, Chicago (programs and workshops)",
+      "url": "https://www.imsi.institute/activities/"
+    },
+    {
+      "name": "Royal Society (scientific meetings)",
+      "url": "https://royalsociety.org/science-events-and-lectures/scientific/"
+    },
+    {
+      "name": "Perimeter Institute (Indico: conferences)",
+      "url": "https://events.perimeterinstitute.ca/category/2/"
+    },
+    {
+      "name": "IAMCR (news)",
+      "url": "https://iamcr.org/"
+    },
+    {
+      "name": "Genetics Society (events)",
+      "url": "https://genetics.org.uk/event/"
+    },
+    {
+      "name": "EERA (ECER call for proposals)",
+      "url": "https://eera-ecer.de/"
     }
   ],
   "discipline_groups": [

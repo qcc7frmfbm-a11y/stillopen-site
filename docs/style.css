@@ -936,10 +936,64 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 @media (max-width: 480px) { .mhead { top: 8px; } }
 /* закрытая плашка «About | How it works | Feedback» в колонке фильтров */
 .sidebar > .about-group { margin: 0 0 12px; border-radius: 999px; }
-.sidebar > .about-group .about-toggle { padding: 10px 16px; }
+.sidebar > .about-group .about-toggle { padding: 10px 14px; font-size: .92rem; }
+.sidebar > .about-group .about-sep { margin: 0 9px; }
 .ff-more { color: var(--accent); text-decoration: none; }
 .ff-more:hover { text-decoration: underline; }
 .fieldpage .field-h1 { margin-bottom: 16px; }
+/* 05.12: «More filters» – строка остальных фильтров под панелью */
+.ff-xbtn { font: inherit; padding: 4px 2px; border: 0; background: none; color: var(--accent); cursor: pointer; white-space: nowrap; }
+.ff-xbtn::after { content: " ▾"; }
+.ff-xbtn[aria-expanded="true"]::after { content: " ▴"; }
+.ff-x {
+  flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+  padding-top: 12px; border-top: 1px solid var(--border);
+}
+.ff-x[hidden] { display: none; }
+.ff-q { flex: 1 1 100%; display: flex; }
+.ff-grp { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ff-lab { color: var(--muted); margin-right: 2px; }
+/* Region и Country: кнопка-список с галочками */
+.ff-dd { position: relative; }
+.ff-dd > summary { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; list-style: none; }
+.ff-dd > summary::-webkit-details-marker { display: none; }
+.ff-ddv {
+  position: relative; display: inline-block; max-width: 240px; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; color: var(--text); background: var(--gray-bg); border: 1px solid transparent;
+  border-radius: 999px; padding: 5px 34px 5px 13px; line-height: 1.35;
+}
+.ff-ddv::after {
+  content: ""; position: absolute; right: 13px; top: 50%; width: 10px; height: 10px; margin-top: -5px;
+  background: var(--muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 5 6.5 8 3.5' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.ff-dd > summary:hover .ff-ddv, .ff-dd[open] .ff-ddv { border-color: var(--border); }
+.ff-dd > summary:focus-visible { outline: none; }
+.ff-dd > summary:focus-visible .ff-ddv { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ff-ddp {
+  position: absolute; z-index: 40; top: calc(100% + 6px); left: 0; min-width: 230px; max-height: 320px;
+  overflow-y: auto; display: flex; flex-direction: column; gap: 7px; padding: 10px 14px;
+  background: var(--card); border: 1px solid var(--tile-edge); border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .16);
+}
+.ff-ddp label { display: flex; align-items: baseline; gap: 6px; cursor: pointer; white-space: nowrap; color: var(--text); }
+.ff-ddp input { accent-color: var(--accent); margin: 0; }
+.ff-ddp .n { color: var(--muted); font-size: .85rem; }
+@media (max-width: 640px) { .ffbar:not(.open) .ff-x { display: none; } }
+/* поле поиска (главная и страницы дисциплин): лупа, синяя кайма и мягкий ореол – его видно сразу */
+.topbar input[type="search"], .ff-q input {
+  flex: 1 1 220px; min-width: 0; font: inherit; color: var(--text);
+  padding: 10px 16px 10px 42px; border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--accent) 60%, var(--tile-edge));
+  background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e8e93' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.6-3.6'/%3E%3C/svg%3E") no-repeat 15px center / 18px 18px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.ff-q input { padding-top: 8px; padding-bottom: 8px; }
+.topbar input[type="search"]:focus, .ff-q input:focus {
+  outline: none; border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 24%, transparent);
+}
 .field-about { margin: 28px 0 0; max-width: 72ch; color: var(--muted); font-size: .92rem; }
 .field-about h2 { margin: 0 0 6px; font-size: 1rem; color: var(--text); }
 .field-about p { margin: 0; }

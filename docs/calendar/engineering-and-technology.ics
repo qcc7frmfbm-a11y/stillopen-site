@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open – deadlines: Engineering and technology
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-2ae285032f34@still-open
-DTSTAMP:20261205T021706Z
+DTSTAMP:20261205T024023Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Deadline: BUILT ENVIRONMENT PEDAGOGY - Embedding Conservation Value
@@ -21,7 +21,7 @@ URL:https://amps-research.com/dublin-design-education/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-29605edc9a9d@still-open
-DTSTAMP:20261205T021706Z
+DTSTAMP:20261205T024023Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: Rethink Church Space
@@ -33,7 +33,7 @@ URL:https://arthist.net/archive/58061
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e993beddd7d1@still-open
-DTSTAMP:20261205T021706Z
+DTSTAMP:20261205T024023Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Berkeley/Stanford Computational Mechanics Festival (CompF
@@ -47,7 +47,7 @@ URL:https://compfest.stanford.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-952ee4342584@still-open
-DTSTAMP:20261205T021706Z
+DTSTAMP:20261205T024023Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
@@ -61,7 +61,7 @@ URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2ee187208a7e@still-open
-DTSTAMP:20261205T021706Z
+DTSTAMP:20261205T024023Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Geschichte der Luftrüstung in Deutschland von 1920 bis 1
