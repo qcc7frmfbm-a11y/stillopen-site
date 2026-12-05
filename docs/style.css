@@ -7,18 +7,19 @@
    яркие, главная кнопка синяя с белым текстом; контраст текста везде не ниже 4.5:1. */
 :root {
   color-scheme: light;
-  --bg: #e7eef8; --card: #ffffff; --text: #2b2b2f; --muted: #6e6e73;
+  --bg: #e7eef8; --card: #ffffff; --text: #2b2b2f; --muted: #5f6067;
   --w-title: 600; --w-name: 500; --wash-top: #d3e0f3;
-  --accent: #0066cc; --accent-strong: #0066cc; --border: #e1e1e6; --chip: #eef2fb;
+  --w-head: 650; --w-strong: 600; --w-q: 550;
+  --accent: #0066cc; --accent-strong: #0066cc; --border: #d9e0ea; --chip: #eef2fb;
   --green-bg: #e6f4e6; --green-tx: #1a7f37;
   --orange-bg: #fff1df; --orange-tx: #b25e00;
   --red-bg: #fdeaea; --red-tx: #c0392b;
   --ring-orange: #ea580c; --ring-red: #dc2626;
-  --gray-bg: #e9e9ee; --gray-tx: #6e6e73; --btn-hover: #e1e1e6;
+  --gray-bg: #e2e8f1; --gray-tx: #5f6067; --btn-hover: #d6deea;
   --primary-bg: #0071e3; --primary-hover: #0068d1; --primary-tx: #ffffff;
-  --viz-1: #257de0; --viz-2: #1f9d55; --viz-grid: #e9e9ee; --viz-axis: #c7c7cc;
+  --viz-1: #257de0; --viz-2: #1f9d55; --viz-grid: #e2e8f1; --viz-axis: #c7c7cc;
   --viz-bar: #c4cedb;
-  --map-land: #e6e6eb;
+  --map-land: #dde4ee;
   --tile-edge: rgba(0, 0, 0, .05);
   --glass-bg: rgba(255, 255, 255, .76); --glass-edge: rgba(255, 255, 255, .8);
   --glass-hi: rgba(255, 255, 255, .95);
@@ -29,7 +30,7 @@
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --bg: #131b25; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
-    --w-title: 650; --w-name: 600; --wash-top: #1a2a3c;
+    --w-title: 650; --w-name: 600; --wash-top: #1a2a3c; --w-head: 700; --w-strong: 700; --w-q: 600;
     --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
     --green-bg: #143820; --green-tx: #30d158;
     --orange-bg: #3c2a10; --orange-tx: #ff9f0a;
@@ -50,7 +51,7 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #131b25; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
-  --w-title: 650; --w-name: 600; --wash-top: #1a2a3c;
+  --w-title: 650; --w-name: 600; --wash-top: #1a2a3c; --w-head: 700; --w-strong: 700; --w-q: 600;
   --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
   --green-bg: #143820; --green-tx: #30d158;
   --orange-bg: #3c2a10; --orange-tx: #ff9f0a;
@@ -362,7 +363,7 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .checklist .q { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 4px 24px;
                 padding: 12px 0; border-top: 1px solid var(--border); }
 .checklist h2 + .q { border-top: none; }
-.checklist h3 { grid-row: span 2; margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.checklist h3 { grid-row: span 2; margin: 0; font-size: 1rem; font-weight: var(--w-q, 600); line-height: 1.4; }
 .checklist .q p { margin: 0; }
 .ok, .flag { position: relative; padding-left: 1.5em; }
 .ok::before, .flag::before { position: absolute; left: 0; font-weight: 600; }
@@ -849,7 +850,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 }
 .similar h2 { font-size: 1.05rem; margin: 0 0 10px; }
 .similar ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
-.similar li a { font-weight: 600; color: var(--text); text-decoration: none; }
+.similar li a { font-weight: var(--w-name, 600); color: var(--text); text-decoration: none; }
 .similar li a:hover { color: var(--accent); }
 .similar .sim-meta { display: block; color: var(--muted); font-size: .88rem; }
 .similar .sim-all { margin: 12px 0 0; font-size: .9rem; }
@@ -931,7 +932,11 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 4px 14px rgba(0, 0, 0, .06);
 }
 #list > .mgroup:first-child > .mhead { margin-top: 0; }
-.mhead h2 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--text); white-space: nowrap; }
+.mhead h2 { margin: 0; font-size: 1rem; font-weight: var(--w-head, 700); color: var(--text); white-space: nowrap; }
+/* светлая тема легче на всех страницах (05.12): заголовки разделов, выделенные слова, заголовки таблиц.
+   :where() – вес селектора нулевой, свои правила (названия призывов, «When», плашки) сильнее */
+:where(main) :where(h1, h2) { font-weight: var(--w-head, 700); }
+:where(main) :where(b, strong, th) { font-weight: var(--w-strong, 700); }
 .mhead .mn { color: var(--muted); font-size: .85rem; white-space: nowrap; }
 @media (max-width: 480px) { .mhead { top: 8px; } }
 /* закрытая плашка «About | How it works | Feedback» в колонке фильтров */
