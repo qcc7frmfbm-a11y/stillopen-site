@@ -10,5 +10,16 @@
     "directory": "./docs",
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
+  },
+  // email digest (worker/digest.js): subscribers in D1, one due subscriber every 5 minutes
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "stillopen-digest",
+      "database_id": "8f70864a-74b1-420f-a122-8f46ce13799c"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/5 * * * *"]
   }
 }
