@@ -1777,3 +1777,24 @@ body[data-page="guide"] { --orange-tx: var(--red-tx); }
   .ck-seg label:active, .ck-btn:active { transform: none; }
   .ck-out .ck-wait::before { animation-duration: 2.4s; }
 }
+/* 05.12 (Дан, фото с телефона): шапка – строка названия не ниже круглых кнопок справа,
+   иначе подзаголовок заходит под них (на страницах областей название ниже, чем h1 главной) */
+@media (max-width: 480px) {
+  header h1, header .site-name { min-height: 44px; display: flex; align-items: center; }
+}
+@media (max-width: 374px) {
+  header h1, header .site-name { min-height: 40px; }
+}
+/* 05.12 (Дан): на телефоне фильтры – под поиском, в строке сортировки; «showing N of M» –
+   строкой ниже; открытые фильтры – на всю ширину между этой строкой и счётчиком.
+   Колонку .sidebar переносит в .topbar скрипт (только при одной колонке) */
+@media (max-width: 760px) {
+  .topbar #q { order: 0; flex-basis: 100%; }
+  .topbar .sort { order: 1; }
+  .topbar > .sidebar { order: 2; flex: 0 0 auto; }
+  .topbar > .sidebar.f-open { flex-basis: 100%; }
+  .topbar .counter { order: 3; flex-basis: 100%; margin-top: -4px; font-size: .85rem; }
+  .topbar > .sidebar .filters:not([open]) { padding: 0 15px; border-radius: 999px; }
+  .topbar > .sidebar .filters:not([open]) > summary { padding: 7px 0; line-height: 1.35; font-size: .9rem; }
+}
+.subsbar a.pill { white-space: nowrap; }
