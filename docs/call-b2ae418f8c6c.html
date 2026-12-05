@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=7d672a9207"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=4ba7701a92"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "2027 Druze Conference: “Druze in the Levant and the Diaspora – Challenges, Opportunities, and Global Connections”", "startDate": "2027-10-21", "endDate": "2027-10-22", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Lawrence, Kansas", "addressCountry": "United States"}}, "description": "Deadline 28 Feb 2027. 21–22 October 2027 in Lawrence, Kansas, United States and online. Organizer: Druze Studies Journal (DSJ) and the Druze Studies Project at the University of Kansas (KU).", "url": "https://stillopen.org/call-b2ae418f8c6c", "organizer": {"@type": "Organization", "name": "Druze Studies Journal (DSJ) and the Druze Studies Project at the University of Kansas (KU)"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -78,17 +78,37 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   function barColor() {
     if (!root.dataset.theme) return;
     document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
-      m.setAttribute("content", isDark() ? '#1a2a3c' : '#d3e0f3');
+      m.setAttribute("content", isDark() ? '#172536' : '#d3e0f3');
       m.removeAttribute("media");
     });
   }
   barColor();
   // «край прокрутки», как у Apple: пока панель прилипла к верху окна, полоса над ней
   // гасит уезжающий вверх текст (класс bar-stuck на body, стиль – body::before)
+  // кнопка «наверх» (05.12): видна, когда пролистано больше полутора экранов
+  var up = document.createElement("button"), upOn = null;
+  up.type = "button"; up.className = "to-top";
+  up.setAttribute("aria-label", "Back to top"); up.title = "Back to top";
+  up.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" ' +
+                 'stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+  document.body.appendChild(up);
+  up.addEventListener("click", function () {
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({top: 0, behavior: still ? "auto" : "smooth"});
+  });
+  function upShow() {
+    var on = window.scrollY > window.innerHeight * 1.5;
+    if (on === upOn) return;
+    upOn = on;
+    up.classList.toggle("show", on);
+    up.tabIndex = on ? 0 : -1;
+    up.setAttribute("aria-hidden", String(!on));
+  }
   var bar = document.querySelector(".glassbar"), queued = false;
   function check() {
     queued = false;
     document.body.classList.toggle("bar-stuck", window.scrollY > 0 && bar.getBoundingClientRect().top <= 10.5);
+    upShow();
   }
   window.addEventListener("scroll", function () {
     if (!queued) { queued = true; requestAnimationFrame(check); }
@@ -529,7 +549,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <main class="callpage">
   <p class="call-back"><a href="./">All open calls</a></p>
   <div id="list">
-<article class="entry" id="c-b2ae418f8c6c"><div class="when u-open"><span class="ring" role="img" aria-label="85 days left"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/><circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="8.43 100.53"/></svg><span class="ring-n" aria-hidden="true">85</span></span><span class="date">28 Feb 2027</span></div><div class="body"><h1>2027 Druze Conference: “Druze in the Levant and the Diaspora – Challenges, Opportunities, and Global Connections” <a class="permalink" href="https://stillopen.org/call-b2ae418f8c6c" title="Link to this call" aria-label="Link to this call">🔗</a></h1><p class="ww"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy">21–22 October 2027 in Lawrence, Kansas, United States <span class="fmtb fmtb-hybrid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 8.5a5.5 5.5 0 0 1 6 0"/><path d="M17.2 11.7a2.6 2.6 0 0 1 2.6 0"/></svg>Hybrid</span></p><p class="facts"><span>Free to attend</span></p><p class="fields" title="Other social sciences"><span class="dfield ar-social">Other social sciences</span></p><details class="more" open><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Organizer</span><span class="value">Druze Studies Journal (DSJ) and the Druze Studies Project at the University of Kansas (KU)</span></div><div class="row"><span class="label">Submit</span><span class="value">Abstract, full paper, panel proposal</span></div><div class="row"><span class="label">Language</span><span class="value">Arabic, English</span></div><div class="row fin"><span class="label"><span class="fin-ico" aria-hidden="true"></span>Financial support</span><span class="value">Not stated in the call</span></div></div><div class="acts"><a class="pill" href="https://druze.ku.edu/2027druzeconference" target="_blank" rel="noopener">🌐 Conference website</a><details class="calmenu"><summary class="pill" title="Add the submission deadline to your calendar">📅 Add to calendar</summary><p class="calchoices"><a href="calendar/call-b2ae418f8c6c.ics" download="deadline-b2ae418f8c6c.ics" title="Download an .ics file with the deadline and reminders 7, 3 and 1 day before">Apple Calendar / Outlook</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Deadline%3A%202027%20Druze%20Conference%3A%20%E2%80%9CDruze%20in%20the%20Levant%20and%20the%20Diaspora%20%E2%80%93%20Challenges%2C%20Opportunities%2C%20and%20Global%20Connections%E2%80%9D&amp;dates=20270228/20270301&amp;details=Event%3A%2021%E2%80%9322%20October%202027%0ACity%3A%20Lawrence%2C%20Kansas%0AFormat%3A%20Hybrid%0Ahttps%3A//druze.ku.edu/2027druzeconference%0AAlways%20check%20the%20details%20on%20the%20organizer%27s%20website." target="_blank" rel="noopener">Google Calendar</a></p><p class="calnote">The file for Apple Calendar and Outlook reminds you 7, 3 and 1 day before the deadline. Google Calendar uses your usual reminder.</p></details></div><p class="src-line">Source: <a href="https://www.ipsa.org/na/call-for-papers/2027-druze-conference-druze-levant-and-diaspora-challenges-opportunities-and" target="_blank" rel="noopener">IPSA (Call for Proposals)</a>. Always check the details on the organizer’s website. <a class="report" href="#" data-report="1">Report a problem with this card</a></p></details></div></article>
+<article class="entry" id="c-b2ae418f8c6c"><div class="when u-open"><span class="ring" role="img" aria-label="85 days left"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/><circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="8.43 100.53"/></svg><span class="ring-n" aria-hidden="true">85</span></span><span class="date">28 Feb 2027</span></div><div class="body"><h1>2027 Druze Conference: “Druze in the Levant and the Diaspora – Challenges, Opportunities, and Global Connections” <a class="permalink" href="https://stillopen.org/call-b2ae418f8c6c" title="Link to this call" aria-label="Link to this call">🔗</a></h1><p class="ww"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy">21–22 October 2027 in Lawrence, Kansas, United States <span class="fmtb fmtb-hybrid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M15.5 8.5a5.5 5.5 0 0 1 6 0"/><path d="M17.2 11.7a2.6 2.6 0 0 1 2.6 0"/></svg><span class="fmtl">Hybrid</span></span></p><p class="facts"><span>Free to attend</span></p><p class="fields" title="Other social sciences"><span class="dfield ar-social">Other social sciences</span></p><details class="more" open><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Organizer</span><span class="value">Druze Studies Journal (DSJ) and the Druze Studies Project at the University of Kansas (KU)</span></div><div class="row"><span class="label">Submit</span><span class="value">Abstract, full paper, panel proposal</span></div><div class="row"><span class="label">Language</span><span class="value">Arabic, English</span></div><div class="row fin"><span class="label"><span class="fin-ico" aria-hidden="true"></span>Financial support</span><span class="value">Not stated in the call</span></div></div><div class="acts"><a class="pill" href="https://druze.ku.edu/2027druzeconference" target="_blank" rel="noopener">🌐 Conference website</a><details class="calmenu"><summary class="pill" title="Add the submission deadline to your calendar">📅 Add to calendar</summary><p class="calchoices"><a href="calendar/call-b2ae418f8c6c.ics" download="deadline-b2ae418f8c6c.ics" title="Download an .ics file with the deadline and reminders 7, 3 and 1 day before">Apple Calendar / Outlook</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Deadline%3A%202027%20Druze%20Conference%3A%20%E2%80%9CDruze%20in%20the%20Levant%20and%20the%20Diaspora%20%E2%80%93%20Challenges%2C%20Opportunities%2C%20and%20Global%20Connections%E2%80%9D&amp;dates=20270228/20270301&amp;details=Event%3A%2021%E2%80%9322%20October%202027%0ACity%3A%20Lawrence%2C%20Kansas%0AFormat%3A%20Hybrid%0Ahttps%3A//druze.ku.edu/2027druzeconference%0AAlways%20check%20the%20details%20on%20the%20organizer%27s%20website." target="_blank" rel="noopener">Google Calendar</a></p><p class="calnote">The file for Apple Calendar and Outlook reminds you 7, 3 and 1 day before the deadline. Google Calendar uses your usual reminder.</p></details></div><p class="src-line">Source: <a href="https://www.ipsa.org/na/call-for-papers/2027-druze-conference-druze-levant-and-diaspora-challenges-opportunities-and" target="_blank" rel="noopener">IPSA (Call for Proposals)</a>. Always check the details on the organizer’s website. <a class="report" href="#" data-report="1">Report a problem with this card</a></p></details></div></article>
   </div>
 <section class="similar" aria-labelledby="sim-h">
   <h2 id="sim-h">Similar open calls</h2>

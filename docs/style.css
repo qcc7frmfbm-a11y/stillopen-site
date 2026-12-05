@@ -29,8 +29,8 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: #131b25; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
-    --w-title: 650; --w-name: 600; --wash-top: #1a2a3c; --w-head: 700; --w-strong: 700; --w-q: 600;
+    --bg: #0f1620; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
+    --w-title: 650; --w-name: 600; --wash-top: #172536; --w-head: 700; --w-strong: 700; --w-q: 600;
     --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
     --green-bg: #143820; --green-tx: #30d158;
     --orange-bg: #3c2a10; --orange-tx: #ff9f0a;
@@ -50,8 +50,8 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #131b25; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
-  --w-title: 650; --w-name: 600; --wash-top: #1a2a3c; --w-head: 700; --w-strong: 700; --w-q: 600;
+  --bg: #0f1620; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
+  --w-title: 650; --w-name: 600; --wash-top: #172536; --w-head: 700; --w-strong: 700; --w-q: 600;
   --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
   --green-bg: #143820; --green-tx: #30d158;
   --orange-bg: #3c2a10; --orange-tx: #ff9f0a;
@@ -140,6 +140,23 @@ header .site-name a { color: inherit; text-decoration: none; }
 .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .theme-toggle svg { width: 18px; height: 18px; }
 .theme-toggle .icon-sun { display: none; }
+/* кнопка «наверх» (05.12): стеклянный круг справа внизу, появляется после полутора экранов */
+.to-top {
+  position: fixed; z-index: 25; right: max(16px, calc((100vw - 1080px) / 2 - 62px)); bottom: 24px;
+  width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; color: var(--text);
+  background: var(--glass-bg); -webkit-backdrop-filter: blur(14px) saturate(190%); backdrop-filter: blur(14px) saturate(190%);
+  box-shadow: inset 0 1px 0 var(--glass-hi), var(--glass-shadow);
+  opacity: 0; transform: translateY(14px) scale(.9); pointer-events: none;
+  transition: opacity .25s ease, transform .3s ease;
+}
+.to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+.to-top:hover { color: var(--accent); }
+.to-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.to-top svg { width: 20px; height: 20px; }
+@media (max-width: 480px) { .to-top { right: 16px; bottom: calc(92px + env(safe-area-inset-bottom, 0px)); } }
+@media (prefers-reduced-motion: reduce) { .to-top { transition: opacity .2s ease; transform: none; } }
+@media print { .to-top { display: none; } }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
   :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
@@ -1041,11 +1058,13 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .dgroup-fields label .cflag { width: 16px; height: 12px; margin: 0 2px 0 0; align-self: center; }
 /* метка формата: Online – зелёная, Hybrid – синяя (по образцу PhilEvents) */
 .fmtb {
-  display: inline-flex; align-items: center; gap: 4px; margin-left: 4px; padding: 1px 8px 1px 6px;
-  border-radius: 999px; font-size: .78rem; font-weight: 600; line-height: 1.5; vertical-align: .08em;
+  display: inline-flex; align-items: center; gap: 4px; margin-left: 4px; padding: 3px 8px 3px 6px;
+  border-radius: 999px; font-size: .78rem; font-weight: 600; line-height: 1.2; vertical-align: .08em;
   white-space: nowrap; color: var(--fc); background: color-mix(in srgb, var(--fc) 13%, transparent);
 }
 .fmtb svg { width: 1.1em; height: 1.1em; flex: none; }
+/* по центру метки – прописные буквы, а не вся строка шрифта с местом под выносные (05.12) */
+.fmtb .fmtl { display: block; text-box: trim-both cap alphabetic; }
 .fmtb-online { --fc: var(--green-tx); }
 .fmtb-hybrid {  /* 05.12: зелёный контур вместо синей заливки – меньше синего на странице */
   --fc: var(--green-tx); background: transparent;

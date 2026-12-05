@@ -1,6 +1,6 @@
 window.CONF_DATA = {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T02:55:13+00:00",
+  "generated_at": "2026-12-05T03:10:22+00:00",
   "crawled_at": "2026-12-04T04:12:57+00:00",
   "today": "2026-12-05",
   "license": {
@@ -569,6 +569,38 @@ window.CONF_DATA = {
     {
       "name": "EERA (ECER call for proposals)",
       "url": "https://eera-ecer.de/"
+    },
+    {
+      "name": "Microbiology Society (events and meetings)",
+      "url": "https://microbiologysociety.org/events/society-events-and-meetings.html"
+    },
+    {
+      "name": "Society for Experimental Biology (events)",
+      "url": "https://www.sebiology.org/events/ems-event-calendar.html"
+    },
+    {
+      "name": "Keystone Symposia (conferences)",
+      "url": "https://www.keystonesymposia.org/conferences/conference-listing"
+    },
+    {
+      "name": "EARLI (conferences and events)",
+      "url": "https://www.earli.org/"
+    },
+    {
+      "name": "Association of Applied Biologists (events)",
+      "url": "https://www.aab.org.uk/events/"
+    },
+    {
+      "name": "ECCOMAS (thematic conferences 2027)",
+      "url": "https://eccomas.org/2026/07/14/2027-thematic-conferences/"
+    },
+    {
+      "name": "Royal Musical Association (news)",
+      "url": "https://www.rma.ac.uk/"
+    },
+    {
+      "name": "Gordon Research Conferences (2027)",
+      "url": "https://www.grc.org/find-a-conference/"
     }
   ],
   "discipline_groups": [

@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=7d672a9207"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1a2a3c" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=4ba7701a92"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "26th Annual Czech and Slovak Studies Workshop", "startDate": "2027-04-16", "endDate": "2027-04-17", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "New York", "addressCountry": "United States"}}, "description": "Deadline 14 Dec 2026. 16–17 April 2027 in New York, United States, in person. Organizer: Harriman Institute of Columbia University.", "url": "https://stillopen.org/call-41f4fef899e4", "organizer": {"@type": "Organization", "name": "Harriman Institute of Columbia University"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -78,17 +78,37 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   function barColor() {
     if (!root.dataset.theme) return;
     document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
-      m.setAttribute("content", isDark() ? '#1a2a3c' : '#d3e0f3');
+      m.setAttribute("content", isDark() ? '#172536' : '#d3e0f3');
       m.removeAttribute("media");
     });
   }
   barColor();
   // «край прокрутки», как у Apple: пока панель прилипла к верху окна, полоса над ней
   // гасит уезжающий вверх текст (класс bar-stuck на body, стиль – body::before)
+  // кнопка «наверх» (05.12): видна, когда пролистано больше полутора экранов
+  var up = document.createElement("button"), upOn = null;
+  up.type = "button"; up.className = "to-top";
+  up.setAttribute("aria-label", "Back to top"); up.title = "Back to top";
+  up.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" ' +
+                 'stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+  document.body.appendChild(up);
+  up.addEventListener("click", function () {
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({top: 0, behavior: still ? "auto" : "smooth"});
+  });
+  function upShow() {
+    var on = window.scrollY > window.innerHeight * 1.5;
+    if (on === upOn) return;
+    upOn = on;
+    up.classList.toggle("show", on);
+    up.tabIndex = on ? 0 : -1;
+    up.setAttribute("aria-hidden", String(!on));
+  }
   var bar = document.querySelector(".glassbar"), queued = false;
   function check() {
     queued = false;
     document.body.classList.toggle("bar-stuck", window.scrollY > 0 && bar.getBoundingClientRect().top <= 10.5);
+    upShow();
   }
   window.addEventListener("scroll", function () {
     if (!queued) { queued = true; requestAnimationFrame(check); }
