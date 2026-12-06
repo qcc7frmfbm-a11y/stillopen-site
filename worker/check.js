@@ -23,6 +23,7 @@
 // yourself ("a committee is named: look up two or three of its members").
 
 import { handleDigest, runDigestCron } from "./digest.js";  // digest and calendar with filters (02.12)
+import { analyseJournal, journalLookups, pickSignals, journalHomeSignal } from "./journal.js";  // journals (06.12)
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const MAX_BYTES = 300 * 1024;   // parsing 300 KB takes about 6 ms of CPU (the Free limit is 10 ms)
@@ -92,6 +93,9 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   }
   if (!page.readable) return json({ ok: true, readable: false, reason: page.reason, url: page.url });
 
+  // the Red flags page for journals (06.12.2026): journal questions, OpenAlex, doi.org and Crossref, Internet Archive
+  if (String((body && body.k) || "") === "journals")
+    return json(await journalCheck(page, homeP, Number(body && body.v) >= 2, fetchImpl));
   const result = analyse(page.html, page.url, { info: Number(body && body.v) >= 2 });
   // 10. the site's home page is a catalogue of conferences in many unrelated fields (WASET, OMICS brands);
   // only if the page was read, question 10 is not yet flagged on the page itself, and it is not the home page
@@ -105,6 +109,29 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   }
   return json({ ok: true, readable: result.readable, reason: result.reason || null, url: page.url,
                 host: new URL(page.url).hostname, title: result.title, signals: result.signals });
+}
+
+// a journal page: signs of worker/journal.js, the three lookups, the publisher's home page
+async function journalCheck(page, homeP, info, fetchImpl) {
+  const tm = /<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(page.html);
+  const title = tm ? decodeEntities(tm[1]).replace(/\s+/g, " ").trim() : "";
+  const text = htmlToText(page.html).slice(0, 60000);
+  const host = new URL(page.url).hostname.replace(/^www\./, "");
+  if (text.length < 300)
+    return { ok: true, readable: false, reason: /<script\b/i.test(page.html) ? "script_only" : "little_text",
+             url: page.url, set: "journals" };
+  const a = analyseJournal(page.html, text, page.url, quoteAt, title);
+  const platform = PLATFORM.test(host) || ACADEMIC.test(host);
+  const [extra, home] = await Promise.all([journalLookups(a.found, fetchImpl, undefined, { platform }),
+                                           homeP || Promise.resolve(null)]);
+  const signals = a.signals.concat(extra);
+  if (ACADEMIC.test(host))
+    signals.push({ q: 3, kind: "ok", note: "The page is on a university or research institute website", quote: "", detail: host });
+  const hs = home && home.readable && new URL(home.url).hostname.replace(/^www\./, "") === host
+    ? journalHomeSignal(home.html, host, htmlToText) : null;
+  if (hs) signals.push(hs);
+  return { ok: true, readable: true, reason: null, url: page.url, host, title, set: "journals",
+           signals: pickSignals(signals, info) };
 }
 
 async function verifyTurnstile(secret, token, ip, fetchImpl) {
