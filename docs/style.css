@@ -466,6 +466,8 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 /* phone: the filter column waits for the script that moves it into the search row (before, an empty
    filter panel filled the first screen for a moment); without JavaScript the filters do not work anyway */
 @media (max-width: 760px) { .layout > .sidebar { display: none; } }
+/* the filter column is shown once, built: before that only empty group headings (06.12.2026) */
+body:not(.ready) .layout > .sidebar { visibility: hidden; }
 .about-body ul.features li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: .9rem; }
 

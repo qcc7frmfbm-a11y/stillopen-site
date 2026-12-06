@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-06T00:46:08+00:00",
+  "generated_at": "2026-12-06T01:12:57+00:00",
   "crawled_at": "2026-12-05T04:26:19+00:00",
   "today": "2026-12-06",
   "license": {
@@ -1605,8 +1605,8 @@
       ],
       "country": "Estonia",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -1705,7 +1705,9 @@
         "full_paper",
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Philosophy",
         "Logic",
@@ -3014,7 +3016,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "social resilience",
@@ -4375,7 +4379,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "topics in ancient Greek or Roman philosophy"
       ],
@@ -4696,7 +4702,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Meta-Ethics",
         "Moral thought-experiments",
@@ -5680,8 +5688,8 @@
       ],
       "country": "Netherlands",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -5866,7 +5874,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [],
       "keywords": [
         "women's football",
@@ -6576,7 +6586,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "history of knowledge",
@@ -6648,7 +6660,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "What makes something funny or unfunny",
         "Dispositionalism about humor",
@@ -6905,7 +6919,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "German"
+      ],
       "sections": [
         "Politische Ideen und Philosophien",
         "Politische Ökonomie, Umwelt und Arbeit",
@@ -7241,7 +7257,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [],
       "event_kind": "Conference",
@@ -7463,8 +7481,8 @@
       ],
       "country": "United States",
       "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -7730,7 +7748,9 @@
         "full_paper",
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Metaphysics",
         "Philosophy of Language",
@@ -8190,7 +8210,9 @@
         "full_paper",
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Epistemology",
         "Philosophy of Gender, Race, and Sexuality",
@@ -8444,7 +8466,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "considerations of money",
         "economic exchange",
@@ -8699,7 +8723,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Korean perceptions of European countries",
         "Representations of Europe in Korea",
@@ -9382,8 +9408,8 @@
       ],
       "country": "Germany",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -10616,7 +10642,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Archives, Oral Histories, and the Production of Historical Knowledge",
         "Digital and Analogue Approaches to Provenance Research",
@@ -11318,7 +11346,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "florilegia",
         "chronographic collections",
@@ -11578,7 +11608,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [
         "évolution de la discipline",
         "perspectives scientifiques",
@@ -13560,8 +13592,8 @@
       ],
       "country": "Germany",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -14941,7 +14973,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "ancient journeys",
         "pilgrimages",
@@ -17384,8 +17418,8 @@
       ],
       "country": "United States",
       "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -18882,7 +18916,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "German"
+      ],
       "sections": [
         "Environmental issues",
         "Climate-related issues",
@@ -19307,7 +19343,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [],
       "keywords": [
         "war",
@@ -19633,7 +19671,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "historical processes",
         "extraction",
@@ -20127,7 +20167,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [
         "accès et l'exercice de la parentalité",
         "transformations de la médecine reproductive",
@@ -22005,8 +22047,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -22642,7 +22684,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "children's speech",
         "phonological acquisition",
@@ -22721,7 +22765,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "parallelism",
@@ -23018,8 +23064,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -23176,8 +23222,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": false,
@@ -23863,8 +23909,8 @@
       ],
       "country": "Germany",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -25033,7 +25079,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "history of science",
@@ -25200,7 +25248,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "medicine",
@@ -25439,7 +25489,10 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English",
+        "French"
+      ],
       "sections": [
         "climate change",
         "financial capitalism",
@@ -25611,7 +25664,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Invisible Technologies"
       ],
@@ -25775,7 +25830,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "ethnography",
         "discourse analysis",
@@ -25936,8 +25993,8 @@
       ],
       "country": "United States",
       "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -26561,7 +26618,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "minor finnic languages"
       ],
@@ -26894,7 +26953,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [
         "normes sociales",
         "droit"
@@ -27402,7 +27463,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [
         "cahiers de doléances"
       ],
@@ -27980,7 +28043,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [
         "l’histoire de l’égyptologie",
         "l’histoire du département des antiquités égyptiennes",
@@ -29249,7 +29314,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "French"
+      ],
       "sections": [],
       "keywords": [
         "infra-ordinary",
@@ -29493,7 +29560,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Lexical-Functional Grammar",
         "typological work",
@@ -29970,8 +30039,8 @@
       ],
       "country": "Germany",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -30074,7 +30143,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "mobility of theological knowledge",
         "vertical and horizontal circulation",
@@ -32104,8 +32175,8 @@
       ],
       "country": "Germany",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": false,
@@ -32723,7 +32794,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "historical significance",
         "cultural significance",
@@ -34260,7 +34333,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "ballads",
@@ -35112,8 +35187,8 @@
       ],
       "country": null,
       "region": null,
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -35438,7 +35513,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Gender",
         "Class",
@@ -36454,7 +36531,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "romanticism",
@@ -36762,8 +36841,8 @@
       ],
       "country": "Denmark",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -37057,7 +37136,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "collecting",
         "hoarding",
@@ -37116,8 +37197,8 @@
       ],
       "country": "Belgium",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -37133,7 +37214,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "scientific sessions",
         "interactive workshops",
@@ -37290,7 +37373,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Urban Mobilities and Infrastructures for Just Futures"
       ],
@@ -37820,8 +37905,8 @@
       ],
       "country": "Singapore",
       "region": "Asia",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -38075,8 +38160,8 @@
       ],
       "country": "Denmark",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -38303,7 +38388,7 @@
       ],
       "event_start": "2028-08-28",
       "event_end": "2028-08-31",
-      "submission_deadline": "2028-04-30",
+      "submission_deadline": "2028-03-30",
       "location": "Strasbourg",
       "format": "In person",
       "official_url": "https://www.macro2028.org",
@@ -38315,7 +38400,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "status": "open",
       "sources": [
         {
@@ -39267,7 +39352,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "peace",
@@ -39339,7 +39426,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Main Conference",
         "Artifact Evaluation",
@@ -40887,7 +40976,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Technical and creative aspects of media-making",
         "Connecting with one another",
@@ -41249,7 +41340,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Queer Translation(s) in/of African Literature & Culture",
         "Queer African Studies",
@@ -41325,7 +41418,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "queer african lives",
@@ -42575,7 +42670,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "african literatures",
@@ -42632,8 +42729,8 @@
       ],
       "country": "Italy",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -43091,7 +43188,7 @@
         "panel"
       ],
       "languages": [
-        "English"
+        "Italian"
       ],
       "sections": [
         "panel",
@@ -43696,7 +43793,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "learning and reasoning in humans",
         "learning and reasoning in animals",
@@ -44204,7 +44303,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Globalisation and legal practice",
         "Legal professionalism and professional identity",
@@ -44693,8 +44794,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -46202,7 +46303,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Aesthetics",
         "Philosophy of art"
@@ -46540,7 +46643,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "Hermeneutics",
         "Phenomenologies of reading",
@@ -47342,7 +47447,9 @@
         "asks_degree": false
       },
       "submission_types": [],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "digital history",
@@ -47590,7 +47697,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [
         "science",
@@ -47990,7 +48099,9 @@
         "abstract",
         "panel"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [],
       "keywords": [],
       "event_kind": "Conference",
@@ -48407,7 +48518,10 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English",
+        "French"
+      ],
       "sections": [],
       "keywords": [],
       "event_kind": "Workshop",
@@ -48803,8 +48917,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -48986,8 +49100,8 @@
       ],
       "country": "Poland",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
@@ -49226,8 +49340,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": false,
@@ -49250,6 +49364,66 @@
       "keywords": [],
       "event_kind": "Workshop",
       "tw": "ленты анонсов 00pm:2 giving torch:3 humanities:11 division:2 university:4 oxford:8 research:6 centre:3 search:3 site objectivity:7 subjectivity:5 medicine:6 medical:12 dphil:2 ecr:2 tuesday:2 image passed held june interdisciplinary dphils ecrs share ongoing supportive environment work topics:2 concerning health disease perspectives discussion focus problems practice:4 thing objective approach knowledge:2 always:2 situated inevitably forms uncertainty:2 contributions:2 ways clinical scientific:3 practices:2 reproduce structural biases:3 engage:2 key aspects human experience:2 resist quantification pain fatigue emotional distress context:2 increasing:2 ai:2 raises questions:2 enhance simply reinforce pre:2 existing:2 patients:2 generates important tensions:2 lived:2 experiences:4 align standardized frameworks instance oversimplified translated categories terminology marginalized fail fit classificatory systems interested initiatives seek incorporate emotions scepticism institutional discourse turn alternative worth asking ideal reconciled acknowledgment subjective disciplines following philosophical ethical dimensions historical construction norms gender race class authority trust words submitted sunday 17th short line bio open researchers beyond unable offer funding travel expenses coorganized eleanor kerfoot charlotte dewarumez hub stephen schwarzman radcliffe observatory quarter woodstock road ox2 6gg join mailing list chevron right news blog threads accessibility statement privacy policy cookies copyright connect visit:3 twitter profile:2 youtube channel bluesky"
+    },
+    {
+      "id": "7268616f13f2",
+      "title": "24th ESPAnet Annual Conference",
+      "organizer": "Institute of Public Policy – Lisbon (IPP)",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2026-08-26",
+      "event_end": "2026-08-28",
+      "submission_deadline": "2026-05-17",
+      "location": "Lisbon",
+      "format": "In person",
+      "official_url": "https://www.iseg.ulisboa.pt/en/event/24th-espanet-annual-conference/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-06",
+      "status": "past",
+      "sources": [
+        {
+          "source": "espanet",
+          "source_name": "ESPAnet",
+          "url": "https://espanet.org/24th-espanet-annual-conference-call-for-papers/",
+          "published_date": "2026-02-20"
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference",
+      "tw": "espanet:3 held lisbon:5 august:3 school economics:2 management:2 iseg:4 university organised institute public policy:18 ipp link:3 support:3 research:6 european:5 social:22 model:4 faces growing pressure:4 global:2 economic:4 tensions:2 rising military:2 threats climate:3 change:4 technological:2 transformation ai:4 time:4 rise radical right wing populist movements reshaping:2 welfare:16 politics:4 influencing protection:2 priorities changes redefining state:5 europe:4 purpose scope:2 methods:2 delivering mind warmly colleagues:2 fit streams:4 listed states:4 demography bodies related policies:6 world work care providing security older people interactions different drivers outcomes:2 disability citizenship future:3 education:2 matthew effect educational intergenerational transmission disadvantages life:3 course:3 employment quest labour market families transition:2 rethinking design role eu caregiving parenting direction family taking new perspectives:3 poverty:3 inequality:2 pensions 21st century challenges:2 feedback political:4 dynamics context transitions standardization retirement pathways conceptual institutional migration attitudes access transformative times sustainable eco scarring effects pandemic covid food:2 insecurity assistance need reconfiguring triple comparative east asia southern revisited years legitimacy economy:2 space reform restructuring juridification fragmentation wrong pocket dilemmas territorial inequalities spatial service delivery data digital infrastructure moral deserves deservingness activation contemporary representation poor engagement knowledge exchange impact strengthening evidence workers takers makers causal inference analysis:2 teaching higher open:2 stream:7 pitch book full description content available 24th made:3 website:2 page must cover following items title author:3 details affiliation mail words ideally covering gap problem question methodological:2 approach adopted expected main type topic empirical:3 quantitative qualitative mixed theoretical note fall beyond sent ordo platform accessible requires authors:2 create account submitted multiple:2 selection:2 process conducted way maximize possibility participate possible organizers allowed present procedure assessed ranked organisers logistic reasons final:4 decision consensus local organising:2 committee:2 key dates milestone date 17th notification 31st opens june 1st closes 10th program:2 15th look forward receiving behalf текст саита конференции resize restructure check click:3 instructions:2 uploading:2 presentation files external sources today geo strategic environment commercial heightening threat conflicts imposed structural processes innovation increased popularity"
     },
     {
       "id": "c76adc38eb76",
@@ -49370,66 +49544,6 @@
       "tw": "ленты анонсов future:3 scholars:8 finance:12 forum:4 july:2 beijing:2 support growth:2 young:4 broaden academic:3 perspectives fresh insights:2 reform innovation china:2 financial system tsinghua:4 university:4 pbc:4 school:4 host 2nd provide high level platform global present research:3 exchange ideas focus development plans senior share experience held requirement areas either english:2 chinese:2 primary author presenter must scholar students postdoctoral researchers junior faculty members yet obtained tenured position follow standard international:2 format:2 presentations conducted organizer:2 asian bureau economic abfer ommittee xiaoyan zhang associate:2 dean chair professor:2 clark liu authors:2 full pdf selected program:2 committee:2 consisting submitting expected notified decision june inquiries contact"
     },
     {
-      "id": "7268616f13f2",
-      "title": "24th ESPAnet Annual Conference",
-      "organizer": "Institute of Public Policy – Lisbon (IPP)",
-      "disciplines": [
-        "Economics and business",
-        "Political science (incl. international relations and public administration)"
-      ],
-      "event_start": "2026-08-26",
-      "event_end": "2026-08-28",
-      "submission_deadline": "2026-05-31",
-      "location": "Lisbon",
-      "format": "In person",
-      "official_url": "https://www.iseg.ulisboa.pt/en/event/24th-espanet-annual-conference/",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "submission_deadline",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "past",
-      "sources": [
-        {
-          "source": "espanet",
-          "source_name": "ESPAnet",
-          "url": "https://espanet.org/24th-espanet-annual-conference-call-for-papers/",
-          "published_date": "2026-02-20"
-        }
-      ],
-      "country": "Portugal",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "event_kind": "Conference",
-      "tw": "espanet:3 held lisbon:5 august:3 school economics:2 management:2 iseg:4 university organised institute public policy:18 ipp link:3 support:3 research:6 european:5 social:22 model:4 faces growing pressure:4 global:2 economic:4 tensions:2 rising military:2 threats climate:3 change:4 technological:2 transformation ai:4 time:4 rise radical right wing populist movements reshaping:2 welfare:16 politics:4 influencing protection:2 priorities changes redefining state:5 europe:4 purpose scope:2 methods:2 delivering mind warmly colleagues:2 fit streams:4 listed states:4 demography bodies related policies:6 world work care providing security older people interactions different drivers outcomes:2 disability citizenship future:3 education:2 matthew effect educational intergenerational transmission disadvantages life:3 course:3 employment quest labour market families transition:2 rethinking design role eu caregiving parenting direction family taking new perspectives:3 poverty:3 inequality:2 pensions 21st century challenges:2 feedback political:4 dynamics context transitions standardization retirement pathways conceptual institutional migration attitudes access transformative times sustainable eco scarring effects pandemic covid food:2 insecurity assistance need reconfiguring triple comparative east asia southern revisited years legitimacy economy:2 space reform restructuring juridification fragmentation wrong pocket dilemmas territorial inequalities spatial service delivery data digital infrastructure moral deserves deservingness activation contemporary representation poor engagement knowledge exchange impact strengthening evidence workers takers makers causal inference analysis:2 teaching higher open:2 stream:7 pitch book full description content available 24th made:3 website:2 page must cover following items title author:3 details affiliation mail words ideally covering gap problem question methodological:2 approach adopted expected main type topic empirical:3 quantitative qualitative mixed theoretical note fall beyond sent ordo platform accessible requires authors:2 create account submitted multiple:2 selection:2 process conducted way maximize possibility participate possible organizers allowed present procedure assessed ranked organisers logistic reasons final:4 decision consensus local organising:2 committee:2 key dates milestone date 17th notification 31st opens june 1st closes 10th program:2 15th look forward receiving behalf текст саита конференции resize restructure check click:3 instructions:2 uploading:2 presentation files external sources today geo strategic environment commercial heightening threat conflicts imposed structural processes innovation increased popularity"
-    },
-    {
       "id": "b1131b775ff9",
       "title": "Forecasting the weather, between divination and science",
       "organizer": "University of Oxford",
@@ -49523,8 +49637,8 @@
       ],
       "country": null,
       "region": null,
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
@@ -49861,7 +49975,9 @@
       "submission_types": [
         "abstract"
       ],
-      "languages": [],
+      "languages": [
+        "English"
+      ],
       "sections": [
         "candidate recruitment and selection",
         "gender quotas and parity measures",
@@ -50305,8 +50421,8 @@
       ],
       "country": "United Kingdom",
       "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
       "travel_support": null,
