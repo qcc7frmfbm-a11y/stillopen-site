@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=cc526f94f6"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=f887d3f03f"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -547,6 +547,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 })();
 </script>
 
+<noscript><style>.about-group:not(.ready) { display: block; }</style></noscript>
 <div class="about-group">
 
 <details class="about">
@@ -842,7 +843,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=2d756555ab"></script>
+<script src="data.js?v=566caf3819"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1350,7 +1351,31 @@ function updateViewBar() {
 
 // поиск и фильтры – в адресе страницы (?q=…&disc=…): ссылку можно сохранить или переслать
 const URL_LISTS = ["kind", "fmt", "disc", "region", "country", "more"];
+// фильтры переходят между вкладками Open calls, Match и Alerts (Дан, 06.12): sessionStorage этой
+// вкладки браузера, пока она открыта; адрес со своими фильтрами (ссылка) главнее. Поиск – только
+// Open calls и Alerts (на Match – свой), Archive – отдельно
+const SHARE_KEY = "so-filters";
+const SHARE_KEYS = ["kind", "fmt", "disc", "region", "country", "more", "q", "deadline", "dates"];
+function loadShared() {
+  try { return JSON.parse(sessionStorage.getItem(SHARE_KEY) || "{}") || {}; } catch (e) { return {}; }
+}
+function saveShared() {
+  if ((PAGE !== "main" && PAGE !== "match") || VIEW.shared) return;
+  const o = loadShared();
+  for (const k of URL_LISTS) {
+    const v = checked(k).filter(x => k !== "country" || !regionFull(x));
+    if (v.length) o[k] = v; else delete o[k];
+  }
+  if (PAGE === "main") {
+    const q = document.getElementById("q").value.trim();
+    if (q) o.q = q; else delete o.q;
+  }
+  if (dlRange) o.deadline = dlRange.join(".."); else delete o.deadline;
+  if (evRange) o.dates = evRange.join(".."); else delete o.dates;
+  try { sessionStorage.setItem(SHARE_KEY, JSON.stringify(o)); } catch (e) {}
+}
 function writeURL() {
+  saveShared();
   if (PAGE === "match") return;  // текст доклада в адрес не пишем
   const p = new URLSearchParams();
   const q = document.getElementById("q").value.trim();
@@ -1370,9 +1395,17 @@ function writeURL() {
   }
 }
 function readURL() {
-  if (PAGE === "match") return;
-  const p = new URLSearchParams(location.search);
-  if (p.has("q")) document.getElementById("q").value = p.get("q");
+  if (PAGE !== "main" && PAGE !== "match" && PAGE !== "archive") return;
+  // Match свой адрес не читает (текст доклада в адрес не пишем), но фильтры других вкладок берёт
+  const p = PAGE === "match" ? new URLSearchParams() : new URLSearchParams(location.search);
+  if (PAGE !== "archive" && !SHARE_KEYS.some(k => p.has(k)) && !p.has("calls")) {
+    const s = loadShared();
+    for (const k of SHARE_KEYS) {
+      if (k === "q" && PAGE === "match") continue;
+      for (const v of [].concat(s[k] || [])) p.append(k, v);
+    }
+  }
+  if (PAGE !== "match" && p.has("q")) document.getElementById("q").value = p.get("q");
   if (PAGE === "archive" && p.get("part") === "past") setPart("past");
   if (PAGE === "main" && p.get("open") === "no") {
     const r = document.querySelector('input[name="open"][value="no"]');
@@ -2596,6 +2629,7 @@ function apply() {
     const n = VIEWALL.filter(c => passStatus(c)).length;
     document.getElementById("counter").textContent = `${n} ${n === 1 ? "call" : "calls"} to match against`;
     MATCH.hint([]);
+    saveShared();  // до первого запроса writeURL не вызывается
     render([], {text: "Paste the title and keywords of your paper above (they work best; the abstract " +
                       "works too) and press “Find matching calls”. Use the filters to narrow the results."});
     return;
@@ -2803,6 +2837,7 @@ if (aboutGen) aboutGen.textContent =
   group.classList.add("closed");
   group.insertBefore(b, group.firstChild);
   place(false);
+  group.classList.add("ready");  // placed and folded: show it (hidden until now, no flash)
 })();
 // аккордеон: открытие одного раздела «о проекте» сворачивает остальные
 document.querySelectorAll(".about-group .about").forEach(d => {

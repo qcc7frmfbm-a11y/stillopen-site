@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=cc526f94f6"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=f887d3f03f"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="alerts">
@@ -783,6 +783,29 @@ function dgSelect(index, prefs, today) {
   var today = new Date().toISOString().slice(0, 10);
   var index = null, manageToken = null, status = null;
   var params = new URLSearchParams(location.search);
+  // фильтры вкладок Open calls и Match (Дан, 06.12): sessionStorage этой вкладки, как на главной.
+  // Пришли по ссылке из письма (?t=, ?confirm=, ?unsub=) – выбор подписчика, общие фильтры не трогаем
+  var SHARE_KEY = "so-filters";
+  var fromMail = !!(params.get("t") || params.get("confirm") || params.get("unsub"));
+  function loadShared() {
+    try { return JSON.parse(sessionStorage.getItem(SHARE_KEY) || "{}") || {}; } catch (e) { return {}; }
+  }
+  function saveShared(p) {
+    if (fromMail || manageToken || !index) return;
+    var o = loadShared(), areas = {}, disc = [];
+    (index.groups || []).forEach(function (g) { areas[g.name] = g.fields || []; });
+    p.disc.forEach(function (d) { (areas[d] || [d]).forEach(function (f) { disc.push(f); }); });
+    var now = {disc: disc, fmt: p.fmt, kind: p.kind, region: p.region, more: p.more};
+    Object.keys(now).forEach(function (k) {
+      // значения, которых на Alerts нет (страны, тип «Not stated»), остаются как были
+      var shown = {};
+      form.querySelectorAll("input[name=" + k + "]").forEach(function (i) { shown[i.value] = true; });
+      var v = now[k].concat([].concat(o[k] || []).filter(function (x) { return !shown[x]; }));
+      if (v.length) o[k] = v; else delete o[k];
+    });
+    if (p.kw.length) o.q = p.kw[0]; else delete o.q;
+    try { sessionStorage.setItem(SHARE_KEY, JSON.stringify(o)); } catch (e) {}
+  }
 
   function say(el, text, kind) {
     el.textContent = text;
@@ -965,6 +988,7 @@ function dgSelect(index, prefs, today) {
     }
     updateCounts(p);
     calLinks(p);
+    saveShared(p);
     $("al-clear").hidden = !(p.disc.length || p.fmt.length || p.kind.length || p.region.length ||
                              p.more.length || p.kw.length);
   }
@@ -1006,6 +1030,7 @@ function dgSelect(index, prefs, today) {
   $("al-clear").addEventListener("click", function () {
     form.querySelectorAll("input[type=checkbox]").forEach(function (i) { i.checked = false; i.indeterminate = false; });
     kwBox.value = "";
+    try { sessionStorage.removeItem(SHARE_KEY); } catch (e) {}  // и то, чего на Alerts не видно
     $("al-abs-out").querySelectorAll(".al-chip").forEach(function (b) {
       b.textContent = "+ " + b.textContent.replace(/^. /, "");
       b.setAttribute("aria-pressed", "false");
@@ -1205,6 +1230,11 @@ function dgSelect(index, prefs, today) {
     $("al-mail").hidden = !mailOn;
     $("al-soon").hidden = EMAIL_ON;  // рассылка выключена в сборке – «coming soon»
     if (!api_ok) say(state, "Calendars with filters are not available right now. Please try again later.", "bad");
+    if (!fromMail) {
+      var s = loadShared(), L = function (k) { return [].concat(s[k] || []); };
+      setPrefs({disc: L("disc"), fmt: L("fmt"), kind: L("kind"), region: L("region"), more: L("more"),
+                kw: s.q ? [String(s.q)] : []});
+    }
     render();
     if (!mailOn) return;
     var c = params.get("confirm"), u = params.get("unsub"), t = params.get("t");

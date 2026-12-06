@@ -455,6 +455,11 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .about-toggle[aria-expanded="true"]::after { content: " ▾"; }
 .about-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 18px; }
 .about-group.closed > details { display: none; }
+/* hidden until the script has folded and placed it (else the open block flashes above the list) */
+.about-group:not(.ready) { display: none; }
+/* phone: the filter column waits for the script that moves it into the search row (before, an empty
+   filter panel filled the first screen for a moment); without JavaScript the filters do not work anyway */
+@media (max-width: 760px) { .layout > .sidebar { display: none; } }
 .about-body ul.features li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: .9rem; }
 
@@ -969,8 +974,11 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .mhead .mn { color: var(--muted); font-size: .85rem; white-space: nowrap; }
 @media (max-width: 480px) { .mhead { top: 8px; } }
 /* закрытая плашка «About | How it works | Feedback» в колонке фильтров */
+/* closed About pill anywhere (above the list on a phone too): round and 40 px, like the switchers */
+.about-group.closed { border-radius: 999px; }
+.about-group.closed > .about-toggle { padding: 0 16px; line-height: 38px; }
 .sidebar > .about-group { margin: 0 0 12px; border-radius: 999px; }
-.sidebar > .about-group .about-toggle { padding: 10px 14px; font-size: .92rem; }
+.sidebar > .about-group .about-toggle { padding: 0 14px; line-height: 38px; font-size: .92rem; }
 .sidebar > .about-group .about-sep { margin: 0 9px; }
 .ff-more { color: var(--accent); text-decoration: none; }
 .ff-more:hover { text-decoration: underline; }
@@ -1496,8 +1504,9 @@ body.bar-mini .glassbar .theme-toggle { width: 40px; height: 40px; }
 @media (max-width: 480px) { .sect-nav { width: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); } .sect-nav a { padding: 0; } }
 /* разделы по видам призывов: Conferences · Journals · Funding · Schools (05.12); на телефоне первому пункту – больше места */
 .sect-nav.kinds-nav { grid-template-columns: repeat(4, auto); }
-.layout > main > .kinds-nav { margin: 3px 0 14px; }  /* centred on the About pill (45 px vs 40 px) */
-@media (max-width: 480px) { .sect-nav.kinds-nav { grid-template-columns: 1.3fr 1fr 1fr 1fr; } .sect-nav.kinds-nav a { font-size: .84rem; } }
+.layout > main > .kinds-nav { margin: 0 0 14px; }  /* 40 px, as high as the closed About pill */
+@media (max-width: 480px) { .sect-nav.kinds-nav { grid-template-columns: 1.3fr 1fr 1fr 1fr; } }
+@media (max-width: 360px) { .sect-nav.kinds-nav a { font-size: .84rem; } }
 /* архив – страница раздела Statistics: без блока «о проекте», как Match */
 body[data-page="archive"] .about-group { display: none; }
 /* страница датасета */
