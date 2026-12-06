@@ -1,4 +1,4 @@
-// Still Open: the "Email digest" mailing: every day, week, two weeks or month (the subscriber's choice),
+// Still Open: the "Email digest" mailing: every week, two weeks or month (the subscriber's choice),
 // an email with open calls matching the subscriber's choice (topics, keywords, format, type, region).
 //
 // What is where:
@@ -37,8 +37,8 @@ const KINDS = ["Conference", "Workshop", "Symposium"];
 const MORE = { travel: "Travel support offered", free: "No registration fee",
                junior: "Only for students / early-career" };
 // how often (06.12): prefs.every; subscriptions made before have none and get an email every two weeks
-const EVERY = { day: 1, week: 7, "2weeks": 14, month: 30 };
-const EVERY_TEXT = { day: "every day", week: "every week", "2weeks": "every two weeks", month: "every month" };
+const EVERY = { week: 7, "2weeks": 14, month: 30 };  // no "day": the Resend limit (06.12)
+const EVERY_TEXT = { week: "every week", "2weeks": "every two weeks", month: "every month" };
 const own = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
 const everyOf = p => (p && own(EVERY, p.every) ? p.every : "2weeks");
 const everyMs = p => EVERY[everyOf(p)] * DAY_MS;
