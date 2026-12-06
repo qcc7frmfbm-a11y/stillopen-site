@@ -8,10 +8,10 @@
 try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
 <title>Statistics and sources | Still Open</title>
 <meta name="description" content="How many calls Still Open has collected, from which sources, and how each card is made.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=f887d3f03f"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
+<link rel="stylesheet" href="style.css?v=487b564bd0"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://stillopen.org/stats">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -638,7 +638,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     The site's texts, design and code: all rights reserved.
     Call titles and announcement texts belong to their organizers.</p>
 </footer>
-<script src="data.js?v=566caf3819"></script>
+<script src="data.js?v=41fc930bed"></script>
 <script>
 (() => {
 "use strict";
@@ -714,7 +714,7 @@ function showTip(rows, x, y) {
   tip.style.left = Math.max(8, left) + "px";
   tip.style.top = Math.max(8, top) + "px";
 }
-function hideTip() { tip.hidden = true; }
+function hideTip() { tip.hidden = true; tip.classList.remove("pinned"); }
 // на телефоне подсказка после касания оставалась и при прокрутке висела над другими графиками
 addEventListener("scroll", () => { if (!tip.hidden) hideTip(); }, { passive: true });
 function tipRow(value, label, key) {
@@ -1073,7 +1073,8 @@ function countBy2(list, key) {
 function where() {
   const total = ALL.length;
   const sec = chartCard("viz-where", "Where the conferences take place",
-    "Country of the venue: the larger the circle, the more calls. Each circle sits in the " +
+    "Country of the venue: the larger the circle, the more calls. Circles count all calls, " +
+    "closed and past ones included; tap or click one for its open calls. Each circle sits in the " +
     "middle of its country. Events held only online have no country.");
   if (!total) { emptyNote(sec, "No calls yet."); return; }
   const m = new Map();
@@ -1083,6 +1084,8 @@ function where() {
     else if (c.format === "Online") online++;
     else none++;
   }
+  MAP_OPEN = new Map();
+  for (const c of ALL) if (c.country && status(c) === "open") MAP_OPEN.set(c.country, (MAP_OPEN.get(c.country) || 0) + 1);
   const rows = topRows(m, 10, x => x);
   if (online) rows.push({label: "Online only", full: "Held only online", value: online});
   if (none) rows.push({label: "Not stated", full: "Country not stated", value: none});
@@ -1145,6 +1148,15 @@ let MAP_LAND = null;
 // MAP_PIN = {gs: [g…], show()}: на телефоне кружки Европы лежат друг на друге, и
 // нажатие показывает все страны под пальцем
 let MAP_PIN = null, MAP_PIN_Y = 0;
+// открытые призывы по странам (считает where()): ссылка в закреплённой подсказке карты
+let MAP_OPEN = new Map();
+function openLink(country) {
+  const n = MAP_OPEN.get(country) || 0;
+  if (!n) return h("div", "tip-open muted", "No open calls now");
+  const a = h("a", "tip-open", "Show " + plural(n, "open call", "open calls"));
+  a.href = "index.html?country=" + encodeURIComponent(country);
+  return a;
+}
 // приближение карты: {cx, cy, z} – центр в единицах карты и масштаб; переживает перерисовку
 let MAP_VIEW = null;
 const MAP_ZMAX = 8;
@@ -1155,17 +1167,18 @@ function mapPin(pin) {
   if (pin) {
     for (const g of pin.gs) { g.classList.add("on"); g.setAttribute("aria-pressed", "true"); }
     pin.show();
+    tip.classList.add("pinned");  // по ссылке в подсказке можно нажать
   } else hideTip();
 }
 const samePin = gs => !!MAP_PIN && MAP_PIN.gs.length === gs.length && gs.every(g => MAP_PIN.gs.includes(g));
 function countryRow(country, n) {
   const r = h("div", "tip-row");
   r.appendChild(h("b", null, country));
-  r.appendChild(h("span", null, " " + plural(n, "call", "calls")));
+  r.appendChild(h("span", null, " " + plural(n, "call", "calls") + " overall"));
   return r;
 }
 document.addEventListener("pointerdown", e => {
-  if (MAP_PIN && !(e.target.closest && e.target.closest("#viz-where svg.map"))) mapPin(null);
+  if (MAP_PIN && !(e.target.closest && e.target.closest("#viz-where svg.map, #viz-tip"))) mapPin(null);
 });
 // прокрутка снимает подсказку (она закреплена на экране, а не на карте); мелкий сдвиг –
 // браузер подкручивает к кружку при нажатии – не считается
@@ -1217,9 +1230,11 @@ function drawMap(world, counts, total, W) {
     const dot = svg("circle", {cx: x.toFixed(1), cy: y.toFixed(1), r: (rpx / k).toFixed(2),
       class: "map-dot", "vector-effect": "non-scaling-stroke"}, g);
     items.push({g, dot, country, n, r0: rpx / k});
-    const show = (cx, cy) => showTip([h("div", "tip-title", country),
-      tipRow(fmt(n), `${n === 1 ? "call" : "calls"} · ${pct(n, total)} of all`)], cx, cy);
-    g._showAt = () => { const b = dot.getBoundingClientRect(); show(b.right, b.top); };
+    // pinned – закреплённая подсказка: со ссылкой на открытые призывы страны
+    const show = (cx, cy, pinned) => showTip([h("div", "tip-title", country),
+      tipRow(fmt(n), `${n === 1 ? "call" : "calls"} overall (${pct(n, total)})`),
+      ...(pinned ? [openLink(country)] : [])], cx, cy);
+    g._showAt = pinned => { const b = dot.getBoundingClientRect(); show(b.right, b.top, pinned); };
     // мышь: подсказка у курсора; ушла – снова подсказка закреплённого кружка (если есть)
     g.addEventListener("pointermove", e => { if (e.pointerType === "mouse") show(e.clientX, e.clientY); });
     g.addEventListener("pointerleave", e => {
@@ -1230,7 +1245,7 @@ function drawMap(world, counts, total, W) {
     g.addEventListener("keydown", e => {
       if (e.key !== "Enter" && e.key !== " ") return;
       e.preventDefault();
-      mapPin(samePin([g]) ? null : {gs: [g], show: g._showAt});
+      mapPin(samePin([g]) ? null : {gs: [g], show: () => g._showAt(true)});
     });
     g.addEventListener("focus", () => { if (!MAP_PIN) g._showAt(); });
     g.addEventListener("blur", () => { if (!MAP_PIN) hideTip(); });
@@ -1412,8 +1427,8 @@ function drawMap(world, counts, total, W) {
     if (!hit.length || (hit.length === 1 && samePin([hit[0].g]))) { mapPin(null); return; }
     hit.sort((a, b) => b.n - a.n || a.country.localeCompare(b.country));
     const x0 = e.clientX, y0 = e.clientY;
-    mapPin({gs: hit.map(x => x.g), show: hit.length === 1 ? hit[0].g._showAt
-      : () => showTip(hit.map(x => countryRow(x.country, x.n)), x0, y0)});
+    mapPin({gs: hit.map(x => x.g), show: hit.length === 1 ? () => hit[0].g._showAt(true)
+      : () => showTip(hit.flatMap(x => [countryRow(x.country, x.n), openLink(x.country)]), x0, y0)});
   });
   return {svg: stage, missing, rpx: n => mapRadius(n, W, maxN)};
 }

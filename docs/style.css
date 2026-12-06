@@ -364,6 +364,12 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
   box-shadow: 0 4px 16px rgba(0, 0, 0, .18);
 }
 .tip-title { color: var(--muted); margin-bottom: 2px; }
+/* карта: закреплённая подсказка со ссылкой «Show N open calls» (06.12) */
+.viz-tip.pinned { pointer-events: auto; }
+.viz-tip .tip-open { display: block; margin: 3px 0 0; }
+.viz-tip a.tip-open { color: var(--accent); font-weight: 600; text-decoration: none; }
+.viz-tip a.tip-open:hover { text-decoration: underline; }
+.viz-tip .tip-open + .tip-row { margin-top: 7px; }
 .tip-row { display: flex; align-items: center; gap: 6px; }
 .tip-row .tip-key { margin-right: 2px; }
 .viz-table { margin-top: 8px; font-size: .88rem; }
