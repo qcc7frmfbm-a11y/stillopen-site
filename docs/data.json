@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-06T01:35:30+00:00",
+  "generated_at": "2026-12-06T09:34:51+00:00",
   "crawled_at": "2026-12-05T04:26:19+00:00",
   "today": "2026-12-06",
   "license": {
@@ -44515,6 +44515,55 @@
         "democracy"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "c5fba884b895",
+      "title": "Sophomore Career Bootcamp",
+      "organizer": "Women in Science and Engineering (WISE) Program",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-01-11",
+      "event_end": "2027-01-12",
+      "submission_deadline": "2026-11-29",
+      "location": "Michigan Union",
+      "format": "In person",
+      "official_url": "https://forms.fillout.com/t/xcmk6hCHttus",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "call_type",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-06",
+      "updated": "2026-12-06",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "umich_conferences",
+          "source_name": "University of Michigan events (conferences and symposia)",
+          "url": "http://events.umich.edu/event/154964",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "undergraduate",
+      "eligibility": null,
+      "submission_types": [],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
     },
     {
       "id": "20a694916ee2",

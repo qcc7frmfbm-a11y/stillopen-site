@@ -685,7 +685,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
     <p>Sources: <a href="stats#sources">164 so far, listed on the Statistics page</a>.
     The list keeps growing.</p>
-  <p id="about-generated" class="muted">596 conferences in the database. Data updated 5 December 2026, 04:26 UTC.</p>
+  <p id="about-generated" class="muted">597 conferences in the database. Data updated 5 December 2026, 04:26 UTC.</p>
   </div>
 </details>
 
@@ -780,7 +780,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <div class="topbar">
     <input id="q" type="search" placeholder="Search by title or organizer…"
            autocomplete="off">
-    <span id="counter" class="counter">showing 440 of 551</span>
+    <span id="counter" class="counter">showing 440 of 552</span>
     <label class="sort" id="sort-wrap">Sort
       <select id="sort">
         <option value="deadline">Deadline</option>
@@ -1282,7 +1282,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=f3c8affd1a"></script>
+<script src="data.js?v=08a2e819c2"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -2532,7 +2532,9 @@ const MATCH = (() => {
 
   // текст объявления весит меньше сжатых полей: длинная аннотация делит с длинным
   // призывом много общих слов (замер 01.12: аннотации 73% -> 85% «лучший в пятёрке»)
-  const W = {title: 3, sec: 2, kw: 2, disc: 2, org: 1, text: 0.5, textBare: 1};
+  // tp: search topics v2 (match_topics.py). Measured 06.12.2026 on 78 test queries: the right call
+  // in the first five 86% -> 96%, nDCG@10 0.626 -> 0.712 (+0.087, 95% interval +0.040..+0.138)
+  const W = {title: 3, sec: 2, kw: 2, tp: 2, disc: 2, org: 1, text: 0.5, textBare: 1};
   const QTF = 2;            // вес повторов слова в запросе: 1 раз – 1, 2 – 1.5, 3 – 1.8
   const PREFIX = 7;        // общее начало основ, по которому формы считаются одним словом
   const FAMILY = 0.6;      // совпадение по «родственной» форме весит меньше точного
@@ -2571,6 +2573,8 @@ const MATCH = (() => {
       // у карточки без ключевых тем и секций текст – единственное описание темы
       // tw and sw come from match-words.js (window.MATCH_WORDS, by card id) since 06.12.2026
       const mw = (window.MATCH_WORDS || {})[card.id] || {};
+      // search topics v2, each topic separately (as key topics): tp comes from match-words.js
+      for (const tp of mw.tp || []) add(tp, W.tp);
       const tw = card.tw !== undefined ? card.tw : mw.tw, sw = card.sw !== undefined ? card.sw : mw.sw;
       const bare = !(card.keywords || []).length && !(card.sections || []).length && sw === undefined;
       if (tw !== undefined) addBag(tw, bare ? W.textBare : W.text);
