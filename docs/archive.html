@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=cd30b6209c"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=25c338867a"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/archive">
@@ -547,7 +547,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 })();
 </script>
 
-<noscript><style>.about-group:not(.ready) { display: block; }</style></noscript>
+<noscript><style>.about-group:not(.ready) { display: block; visibility: visible; height: auto; overflow: visible; }</style></noscript>
 <div class="about-group">
 
 <details class="about">
@@ -1000,7 +1000,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=f3c304fdf2"></script>
+<script src="data.js?v=f3c8affd1a"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -2287,10 +2287,13 @@ const MATCH = (() => {
         }
       };
       // у карточки без ключевых тем и секций текст – единственное описание темы
-      const bare = !(card.keywords || []).length && !(card.sections || []).length && card.sw === undefined;
-      if (card.tw !== undefined) addBag(card.tw, bare ? W.textBare : W.text);
+      // tw and sw come from match-words.js (window.MATCH_WORDS, by card id) since 06.12.2026
+      const mw = (window.MATCH_WORDS || {})[card.id] || {};
+      const tw = card.tw !== undefined ? card.tw : mw.tw, sw = card.sw !== undefined ? card.sw : mw.sw;
+      const bare = !(card.keywords || []).length && !(card.sections || []).length && sw === undefined;
+      if (tw !== undefined) addBag(tw, bare ? W.textBare : W.text);
       else add(card.text || "", bare ? W.textBare : W.text);
-      if (card.sw !== undefined) addBag(card.sw, W.sec);
+      if (sw !== undefined) addBag(sw, W.sec);
       for (const t of tf.keys()) df.set(t, (df.get(t) || 0) + 1);
       docs.push({card, tf, len, bi});
       total += len;

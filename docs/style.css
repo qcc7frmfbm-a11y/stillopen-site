@@ -463,11 +463,14 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
 .about-group.closed > details { display: none; }
 /* hidden until the script has folded and placed it (else the open block flashes above the list) */
 .about-group:not(.ready) { display: none; }
+/* phone: the pill stands above the list; keep its place (40 px) until the script has folded it */
+@media (max-width: 760px) { .about-group:not(.ready) { display: block; visibility: hidden; height: 40px; box-sizing: border-box; overflow: hidden; } }
 /* phone: the filter column waits for the script that moves it into the search row (before, an empty
    filter panel filled the first screen for a moment); without JavaScript the filters do not work anyway */
 @media (max-width: 760px) { .layout > .sidebar { display: none; } }
 /* the filter column is shown once, built: before that only empty group headings (06.12.2026) */
 body:not(.ready) .layout > .sidebar { visibility: hidden; }
+body:not(.ready) #sort-wrap { visibility: hidden; }  /* its place kept: the search field does not narrow */
 .about-body ul.features li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: .9rem; }
 
