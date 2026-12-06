@@ -1,8 +1,8 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-05T23:54:36+00:00",
+  "generated_at": "2026-12-06T00:00:13+00:00",
   "crawled_at": "2026-12-05T04:26:19+00:00",
-  "today": "2026-12-05",
+  "today": "2026-12-06",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -821,7 +821,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 441
+      "n": 440
     },
     {
       "name": "Natural sciences",
@@ -831,7 +831,7 @@
     {
       "name": "Engineering and technology",
       "file": "calendar/engineering-and-technology.ics",
-      "n": 5
+      "n": 4
     },
     {
       "name": "Medical and health sciences",
@@ -841,12 +841,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 223
+      "n": 222
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 222
+      "n": 221
     }
   ],
   "feeds": [
@@ -876,107 +876,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "2ae285032f34",
-      "title": "BUILT ENVIRONMENT PEDAGOGY - Embedding Conservation Values",
-      "organizer": "University College Dublin, AMPS, Cambridge Scholars Publishing",
-      "disciplines": [
-        "Other engineering and technologies",
-        "Other social sciences",
-        "Other humanities"
-      ],
-      "event_start": "2027-06-28",
-      "event_end": "2027-06-30",
-      "submission_deadline": "2026-12-05",
-      "location": "Dublin",
-      "format": "Hybrid",
-      "official_url": "https://amps-research.com/dublin-design-education/",
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "submission_deadline"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mail",
-          "source_name": "Mailing lists",
-          "url": "https://networks.h-net.org/group/announcements/20171336/cfp-built-environment-pedagogy-embedding-conservation-values",
-          "published_date": "2026-12-02"
-        }
-      ],
-      "country": "Ireland",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "stewardship",
-        "adaptive reuse",
-        "material responsibility",
-        "circularity",
-        "long-term thinking",
-        "historic preservation",
-        "climate pressures",
-        "resource constraints",
-        "social change",
-        "cultural value",
-        "community engagement",
-        "collaborative learning",
-        "reuse and conservation",
-        "AI and technologies",
-        "urban planning",
-        "sustainable future",
-        "public health",
-        "urban regeneration",
-        "integrated transportation",
-        "net zero energy buildings",
-        "carbon footprint",
-        "architectural design",
-        "public space design",
-        "smart cities",
-        "digital infrastructures"
-      ],
-      "keywords": [
-        "built environment",
-        "conservation",
-        "stewardship",
-        "climate change",
-        "circularity",
-        "urban design",
-        "architecture",
-        "planning",
-        "communities",
-        "heritage",
-        "resilience",
-        "sustainability",
-        "pedagogy",
-        "adaptive reuse",
-        "material responsibility"
-      ],
-      "event_kind": "Conference",
-      "tw": "письмо рассылки net:2 notifications:2 тема commons дата письма cfp:2 built:11 environment:10 pedagogy:5 embedding:8 conservation:11 values:5 announcement claire:2 short:2 location:2 ireland:4 architects:5 urban:7 designers:5 planners:5 dec:5 round:6 april:2 pressing:3 problems:3 face:3 society:3 climate:7 change:7 argument:2 preparing:5 students:5 uncertainty:3 brings:3 requires:6 understood:3 specialist:3 concern:3 core:3 design:8 planning:6 value:6 predicated:3 minimizing:3 resource:6 strand:8 principles:3 stewardship:3 adaption:2 material:3 responsibility:4 circularity:3 long:3 term:3 thinking:3 curricula:3 essential:3 understanding:2 beyond:2 limited:2 framing:2 historic:2 preservation:2 view:2 help:3 future:11 engineers:3 respond:4 pressures:4 constraints:3 social:5 sustaining:3 cultural:3 environmental:5 existing:4 places:3 time:3 part:2 education:6 uncertain:5 livable:3 towns:4 cities:4 regions:4 dates:3 june:5 pla date subject fields architecture architectural history:3 geography rural place:2 dublin:3 virtual orgainsers university college amps cambridge scholars publishing contact:2 information amany maray rachel isaac menard merlo kelly email url текст саита конференции communities:4 contributions disciplines particular interest:2 collaborative:4 learning:4 community:2 engagement reuse:2 increasingly today course role ai technologies split broad areas current adaptive several things environments:2 reflect nature practice working peers professionals external partners helps negotiate different:2 perspectives share knowledge:2 collectively complex spatial:2 challenges develops communication adaptability graduates participate effectively interdisciplinary teams distributed contested continually evolving seeks examples type sand levels involvement internationally overall summary around world confronting profound transformation population growth housing infrastructural demands reshaping envisaged developed governed sustainability resilience reframing think turn fabrics inherit"
-    },
     {
       "id": "bffaa938093b",
       "title": "2027 GSCOPE (Graduate Student Conference on Philosophy and Education)",
@@ -47878,6 +47777,107 @@
       ],
       "event_kind": "Conference",
       "tw": "ленты анонсов middleware:7 day 28th acm:2 ifip:2 international kyoto:2 japan:8 december:2 site:4 replaced complete winter:2 major forum discussing innovations recent scientific advances systems:2 focus design implementation deployment evaluation distributed platforms architectures computing storage communication cycles cycle:2 november full:2 firm:2 summer june see topics guidelines policies general chair kazuyuki shudo university:51 program:2 committee:2 chairs:2 klara nahrstedt illinois:2 urbana:2 champaign:2 usa:17 etienne riviere uclouvain belgium:2 publicity takahiro:3 hirofuchi:2 national:4 institute:5 advanced:2 industrial:2 science:5 technology:8 aist:2 rafael:2 pires:2 epfl:3 switzerland:5 lishan yang george:2 mason cristina abad escuela superior:2 politecnica:3 del litoral espol ecuador tarek abdelzaher onur ascigil lancaster uk:6 saurabh bagchi oregon state:3 antonio barbalace edinburgh paolo bellavista bologna italy:5 nawel benarba mcgill canada:5 christian berger fau erlangen nurnberg germany:8 david:3 bermbach berlin alysson bessani faculdade ciencias universidade:3 lisboa:2 portugal:4 sukanya bhowmik potsdam stella bitchebe sydney australia yerom bromberg univ rennes irisa inria:5 france:9 abhishek chandra minnesota chen sjtu china:4 fabio costa federal goias brazil:2 dilma silva texas martijn vos jeremie decouchant delft:2 netherlands:2 xavier defago tokyo:2 aditya dhakal hpe labs:3 aaron ding fernando dotti pucrs schahram dustdar wien austria:2 yehia elkhatib glasgow tania esteves inesc:3 tec minho patrick eugster universita della svizzera italiana eyers otago new zealand francescomaria faticanti christof fetzer dresden roy friedman technion israel pedro garcia:2 lopez universitat:3 rovira:2 virgili:2 spain:5 marisol valls universidad:2 valencia aniruddha gokhale vanderbilt paul grace aston raul gracia tinedo dell technologies helen north carolina vincenzo gulisano chalmers:2 sweden:3 rui han beijing ahmed hassan lehigh wenbo mcmaster teruo higashino osaka volker hilt nokia bell cheng hsin hsu tsing hua:2 taiwan huazhong hanen idoudi king faisal saudi arabia kenta ishiguro hans arno jacobsen toronto:2 jayaram ibm watson research center haiming jin shanghai jiao tong christine julien virginia:2 tech:2 vana kalogeraki athens economics business greece gyuyeong kim yonsei south:2 korea:2 boris:2 koldehofe marburg micha krol city london purushottam kulkarni indian bombay india:2 bert lagaisse leuven adrien lebre kyungyong lee hanyang baochun jianshu liu san diego wes lloyd washington manisha luthra ruhr bochum fumio machida tsukuba mohamed maouche alessandro margara politecnico:2 milano miguel matos ist lisbon ruben mayer bayreuth andrea michienzi pisa:2 simin nadjm tehrani linkoping bogdan nicolae argonne laboratory emanuel onica alexandru ioan cuza iasi romania marina papatriantafilou marta patino martinez madrid radu prodan innsbruck laurent reveillere bordeaux laura ricci fulvio risso torino luis rodrigues instituto tecnico romain rouvoy lille marc sanchez artigas smruti ranjan sarangi iit delhi valerio schiavoni neuchatel shinagawa alberto sonnino mysten ucl abel souza california santa cruz pierre sutra institut polytechnique paris chamseddine talhi ecole technologie superieure ets teabe toulouse eli tilevich hai anh tran hanoi"
+    },
+    {
+      "id": "2ae285032f34",
+      "title": "BUILT ENVIRONMENT PEDAGOGY - Embedding Conservation Values",
+      "organizer": "University College Dublin, AMPS, Cambridge Scholars Publishing",
+      "disciplines": [
+        "Other engineering and technologies",
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2026-12-05",
+      "location": "Dublin",
+      "format": "Hybrid",
+      "official_url": "https://amps-research.com/dublin-design-education/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171336/cfp-built-environment-pedagogy-embedding-conservation-values",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "Ireland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "stewardship",
+        "adaptive reuse",
+        "material responsibility",
+        "circularity",
+        "long-term thinking",
+        "historic preservation",
+        "climate pressures",
+        "resource constraints",
+        "social change",
+        "cultural value",
+        "community engagement",
+        "collaborative learning",
+        "reuse and conservation",
+        "AI and technologies",
+        "urban planning",
+        "sustainable future",
+        "public health",
+        "urban regeneration",
+        "integrated transportation",
+        "net zero energy buildings",
+        "carbon footprint",
+        "architectural design",
+        "public space design",
+        "smart cities",
+        "digital infrastructures"
+      ],
+      "keywords": [
+        "built environment",
+        "conservation",
+        "stewardship",
+        "climate change",
+        "circularity",
+        "urban design",
+        "architecture",
+        "planning",
+        "communities",
+        "heritage",
+        "resilience",
+        "sustainability",
+        "pedagogy",
+        "adaptive reuse",
+        "material responsibility"
+      ],
+      "event_kind": "Conference",
+      "tw": "письмо рассылки net:2 notifications:2 тема commons дата письма cfp:2 built:11 environment:10 pedagogy:5 embedding:8 conservation:11 values:5 announcement claire:2 short:2 location:2 ireland:4 architects:5 urban:7 designers:5 planners:5 dec:5 round:6 april:2 pressing:3 problems:3 face:3 society:3 climate:7 change:7 argument:2 preparing:5 students:5 uncertainty:3 brings:3 requires:6 understood:3 specialist:3 concern:3 core:3 design:8 planning:6 value:6 predicated:3 minimizing:3 resource:6 strand:8 principles:3 stewardship:3 adaption:2 material:3 responsibility:4 circularity:3 long:3 term:3 thinking:3 curricula:3 essential:3 understanding:2 beyond:2 limited:2 framing:2 historic:2 preservation:2 view:2 help:3 future:11 engineers:3 respond:4 pressures:4 constraints:3 social:5 sustaining:3 cultural:3 environmental:5 existing:4 places:3 time:3 part:2 education:6 uncertain:5 livable:3 towns:4 cities:4 regions:4 dates:3 june:5 pla date subject fields architecture architectural history:3 geography rural place:2 dublin:3 virtual orgainsers university college amps cambridge scholars publishing contact:2 information amany maray rachel isaac menard merlo kelly email url текст саита конференции communities:4 contributions disciplines particular interest:2 collaborative:4 learning:4 community:2 engagement reuse:2 increasingly today course role ai technologies split broad areas current adaptive several things environments:2 reflect nature practice working peers professionals external partners helps negotiate different:2 perspectives share knowledge:2 collectively complex spatial:2 challenges develops communication adaptability graduates participate effectively interdisciplinary teams distributed contested continually evolving seeks examples type sand levels involvement internationally overall summary around world confronting profound transformation population growth housing infrastructural demands reshaping envisaged developed governed sustainability resilience reframing think turn fabrics inherit"
     },
     {
       "id": "0ea18209938f",

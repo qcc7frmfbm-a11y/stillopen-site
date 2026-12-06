@@ -336,3 +336,21 @@
   });
   window.addEventListener("pageshow", function (e) { if (e.persisted) close(); });
 })();
+// Плитка призыва нажимается целиком (05.12, Дан): открывает страницу призыва, как и его название.
+// Ссылки, кнопки, «Details and sources», закладка и выделение текста работают как раньше;
+// с Cmd/Ctrl – в новой вкладке. С клавиатуры – Tab до названия и Enter.
+(function () {
+  var down = null;  // где нажали: если указатель сдвинулся (выделение, перетаскивание), это не нажатие
+  document.addEventListener("pointerdown", function (ev) { down = [ev.clientX, ev.clientY]; }, true);
+  document.addEventListener("click", function (ev) {
+    if (ev.defaultPrevented || ev.button !== 0 || !ev.target.closest) return;
+    if (down && Math.abs(ev.clientX - down[0]) + Math.abs(ev.clientY - down[1]) > 8) return;
+    var card = ev.target.closest("article.entry");
+    var a = card && card.querySelector("h2 > a.ttl");
+    if (!a) return;
+    if (ev.target.closest("a, button, input, select, textarea, label, summary, details, [role=button]")) return;
+    if (String(window.getSelection ? window.getSelection() : "")) return;  // выделяли текст
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey) window.open(a.href, "_blank", "noopener");
+    else location.href = a.href;
+  });
+})();
