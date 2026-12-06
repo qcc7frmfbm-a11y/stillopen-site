@@ -685,6 +685,10 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .subsbar a.pill { color: var(--text); }
 /* --- страница Alerts: календарь дедлайнов с фильтрами и рассылка --- */
 .alerts .al-form fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+/* 06.12: «How often» в блоке письма */
+.alerts .al-every { border: 0; margin: 12px 0 4px; padding: 0; min-width: 0; }
+.alerts .al-every legend { padding: 0; margin: 0 0 6px; font-weight: 600; }
+.alerts .al-every .al-opts { gap: 6px 16px; }
 /* Alerts (05.12): фильтры слева, итог и календарь справа, колонка прилипает под панелью вкладок */
 .alerts .al-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, 340px); gap: 0 16px; align-items: start; }
 .alerts .al-side { position: sticky; top: 72px; }
@@ -1492,6 +1496,7 @@ body.bar-mini .glassbar .theme-toggle { width: 40px; height: 40px; }
 @media (max-width: 480px) { .sect-nav { width: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); } .sect-nav a { padding: 0; } }
 /* разделы по видам призывов: Conferences · Journals · Funding · Schools (05.12); на телефоне первому пункту – больше места */
 .sect-nav.kinds-nav { grid-template-columns: repeat(4, auto); }
+.layout > main > .kinds-nav { margin: 3px 0 14px; }  /* centred on the About pill (45 px vs 40 px) */
 @media (max-width: 480px) { .sect-nav.kinds-nav { grid-template-columns: 1.3fr 1fr 1fr 1fr; } .sect-nav.kinds-nav a { font-size: .84rem; } }
 /* архив – страница раздела Statistics: без блока «о проекте», как Match */
 body[data-page="archive"] .about-group { display: none; }

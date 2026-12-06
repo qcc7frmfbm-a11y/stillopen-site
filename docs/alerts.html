@@ -7,11 +7,11 @@
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
 try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
 <title>Alerts | Still Open</title>
-<meta name="description" content="Get new calls for papers that fit your topics and keywords by email every two weeks, or subscribe to a calendar of their deadlines.">
+<meta name="description" content="Get new calls for papers that fit your topics and keywords by email, as often as you choose, or subscribe to a calendar of their deadlines.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=c7b26fca7f"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css?v=cc526f94f6"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="alerts">
@@ -537,7 +537,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <main class="stats guide alerts">
   <section class="chart method al-intro">
     <h2>New calls by email or in your calendar</h2>
-    <p>Pick topics, keywords, format or region. Get the open calls that fit by email every two weeks, or subscribe to a calendar of their deadlines.</p>
+    <p>Pick topics, keywords, format or region. Get the open calls that fit by email, every week, two weeks or month, or subscribe to a calendar of their deadlines.</p>
     <p class="al-state" id="al-state" role="status" hidden></p>
     <noscript><p class="muted">This page needs JavaScript. You can still add a single deadline to your
       calendar from its card, or subscribe to a whole area below.</p></noscript>
@@ -587,9 +587,14 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     above updates itself, and every area has an RSS feed below.</p>
 
   <section class="chart method al-out" id="al-mail" hidden>
-    <h2 id="al-mail-h">Email every two weeks</h2>
+    <h2 id="al-mail-h">New calls by email</h2>
     <p id="al-mail-lead">New calls that fit since the last email, and those whose deadline comes before the next
       one. If nothing fits, there is no email.</p>
+    <fieldset class="al-every" id="al-every"><legend>How often</legend><div class="al-opts">
+      <label><input type="radio" name="every" value="week"> Every week</label>
+      <label><input type="radio" name="every" value="2weeks" checked> Every two weeks</label>
+      <label><input type="radio" name="every" value="month"> Every month</label>
+    </div></fieldset>
     <div class="al-mailrow" id="al-new">
       <input id="al-email" type="email" autocomplete="email" inputmode="email" placeholder="name@example.com"
              aria-label="Your email address">
@@ -769,6 +774,12 @@ function dgSelect(index, prefs, today) {
   var FMT = ["In person", "Hybrid", "Online"], KINDS = ["Conference", "Workshop", "Symposium"];
   var $ = function (id) { return document.getElementById(id); };
   var form = $("al-form"), state = $("al-state"), kwBox = $("al-kw");
+  var EVERY_TEXT = {week: "every week", "2weeks": "every two weeks", month: "every month"};
+  function every() {
+    var r = document.querySelector("#al-every input:checked");
+    return r ? r.value : "2weeks";
+  }
+  function mailPrefs() { return Object.assign(prefs(), {every: every()}); }
   var today = new Date().toISOString().slice(0, 10);
   var index = null, manageToken = null, status = null;
   var params = new URLSearchParams(location.search);
@@ -831,6 +842,8 @@ function dgSelect(index, prefs, today) {
       i.checked = list.indexOf(i.value) >= 0;
     });
     kwBox.value = (p.kw || []).join(String.fromCharCode(10));
+    var ev = EVERY_TEXT[p.every] ? p.every : "2weeks";  // старые подписки – каждые две недели
+    document.querySelectorAll("#al-every input").forEach(function (i) { i.checked = i.value === ev; });
     syncAreas();
   }
   function buildTopics() {
@@ -1124,10 +1137,16 @@ function dgSelect(index, prefs, today) {
     btn.disabled = true;
     say(msg, "Sending…");
     captchaToken().then(function (token) {
-      return api("subscribe", {email: email, prefs: prefs(), token: token});
+      return api("subscribe", {email: email, prefs: mailPrefs(), token: token});
     }).then(function (j) {
       btn.disabled = false;
-      if (j.ok) say(msg, "Almost done: we have sent a confirmation link to " + email +
+      // один адрес – одна подписка (в базе email уникален): повторное нажатие говорит, что произошло
+      if (j.ok && j.state === "active") say(msg, email + " is already subscribed. " + (j.again
+          ? "We sent a link to confirm new choices a few minutes ago: it will save the choices you see now."
+          : "We have sent a link to confirm the new choices. Until you open it, your emails stay as they are."), "good");
+      else if (j.ok && j.again) say(msg, "We sent a confirmation link to " + email + " a few minutes ago. " +
+          "Open it to start the digest with the choices you see now. If it is not in your inbox, look in spam.", "good");
+      else if (j.ok) say(msg, "Almost done: we have sent a confirmation link to " + email +
                     ". Open it to start the digest. Nothing comes until you do.", "good");
       else say(msg, errText(j), "bad");
     });
@@ -1135,9 +1154,10 @@ function dgSelect(index, prefs, today) {
   $("al-save").addEventListener("click", function () {
     var btn = this, msg = $("al-msg");
     btn.disabled = true;
-    api("prefs", {t: manageToken, prefs: prefs()}).then(function (j) {
+    api("prefs", {t: manageToken, prefs: mailPrefs()}).then(function (j) {
       btn.disabled = false;
-      say(msg, j.ok ? "Saved. The next email uses these filters." : errText(j), j.ok ? "good" : "bad");
+      say(msg, j.ok ? "Saved. You get emails " + EVERY_TEXT[every()] + (j.next ? ", the next one on " +
+          fmtDate(String(j.next).slice(0, 10)) : "") + "." : errText(j), j.ok ? "good" : "bad");
     });
   });
   $("al-unsub").addEventListener("click", function () {
@@ -1157,8 +1177,9 @@ function dgSelect(index, prefs, today) {
   function mailMode(manage, email) {
     $("al-new").hidden = !!manage;
     $("al-manage").hidden = !manage;
-    $("al-mail-h").textContent = manage ? "Your email digest" : "Email every two weeks";
-    if (manage && email) $("al-mail-lead").textContent = "Emails go to " + email + ". Change the filters above and save them here.";
+    $("al-mail-h").textContent = manage ? "Your email digest" : "New calls by email";
+    if (manage && email) $("al-mail-lead").textContent = "Emails go to " + email + ". Change how often here " +
+      "or the filters, then save.";
     say($("al-msg"), "");
   }
 
@@ -1192,7 +1213,8 @@ function dgSelect(index, prefs, today) {
         history.replaceState(null, "", location.pathname + (j.ok ? "?t=" + j.t : ""));
         if (!j.ok) { say(state, ERR.invalid + " Subscribe again below.", "bad"); return; }
         say(state, j.state === "confirmed"
-          ? "You are subscribed. Your first email comes within the hour, then every two weeks."
+          ? "You are subscribed. Your first email comes within the hour, then " +
+            (EVERY_TEXT[j.every] || "every two weeks") + "."
           : "Your new filters are saved.", "good");
         openManage(j.t);
       });

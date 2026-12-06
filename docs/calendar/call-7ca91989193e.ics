@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-7ca91989193e@still-open
-DTSTAMP:20261206T000028Z
+DTSTAMP:20261206T001404Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: Lives in Transition. Rethinking Biographic Approaches to 
