@@ -1,5 +1,5 @@
-// Still Open: the "Email digest" mailing: every two weeks, an email with open calls matching the
-// subscriber's choice (topics, keywords, format, type, region).
+// Still Open: the "Email digest" mailing: every day, week, two weeks or month (the subscriber's choice),
+// an email with open calls matching the subscriber's choice (topics, keywords, format, type, region).
 //
 // What is where:
 //   - the alerts.html page (build_site.py): the choice, live count, captcha, changes and unsubscribing;
@@ -36,6 +36,12 @@ const FMT = ["In person", "Hybrid", "Online"];
 const KINDS = ["Conference", "Workshop", "Symposium"];
 const MORE = { travel: "Travel support offered", free: "No registration fee",
                junior: "Only for students / early-career" };
+// how often (06.12): prefs.every; subscriptions made before have none and get an email every two weeks
+const EVERY = { day: 1, week: 7, "2weeks": 14, month: 30 };
+const EVERY_TEXT = { day: "every day", week: "every week", "2weeks": "every two weeks", month: "every month" };
+const own = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
+const everyOf = p => (p && own(EVERY, p.every) ? p.every : "2weeks");
+const everyMs = p => EVERY[everyOf(p)] * DAY_MS;
 
 function config(env) {
   const num = (v, d) => { const n = parseInt(v, 10); return Number.isFinite(n) && n > 0 ? n : d; };
@@ -215,8 +221,9 @@ export function cleanPrefs(p) {
     fmt: strList(p.fmt, 3, 20).filter(x => FMT.includes(x)),
     kind: strList(p.kind, 3, 20).filter(x => KINDS.includes(x)),
     region: strList(p.region, 10, 40),
-    more: strList(p.more, 3, 10).filter(x => x in MORE),
+    more: strList(p.more, 3, 10).filter(x => own(MORE, x)),
     kw: strList(p.kw, 20, 60),
+    every: everyOf(p),
   };
 }
 function maskEmail(e) {
@@ -287,7 +294,10 @@ function prefsLines(p) {
   if (p.kind.length) out.push(["Type", p.kind.join(", ")]);
   if (p.region.length) out.push(["Region", p.region.join(", ")]);
   if (p.more.length) out.push(["Also", p.more.map(k => MORE[k]).join(", ")]);
-  return out.length ? out : [["Choices", "all open calls"]];
+  if (!out.length) out.push(["Choices", "All open calls"]);
+  const often = EVERY_TEXT[everyOf(p)];
+  out.push(["How often", often[0].toUpperCase() + often.slice(1)]);
+  return out;
 }
 // Email layout (05.12): the logo and the name above a white card, a quiet line under it. Tables, not divs:
 // Outlook for Windows lays out only tables. The logo is a PNG from the site (mail programs do not show
@@ -311,7 +321,7 @@ export function confirmEmail(cfg, to, prefs, code, change) {
   const lines = prefsLines(prefs);
   const intro = change
     ? "Someone, hopefully you, asked to change the choices for your Still Open email digest to these:"
-    : `Someone, hopefully you, asked to get new calls for papers from Still Open by email every ${cfg.days === 14 ? "two weeks" : cfg.days + " days"}, with these choices:`;
+    : "Someone, hopefully you, asked to get new calls for papers from Still Open by email, with these choices:";
   const ignore = change
     ? "If it wasn’t you, ignore this email: your digest stays as it was."
     : "If it wasn’t you, ignore this email: without confirmation we delete the address within a week.";
@@ -355,7 +365,7 @@ const itemText = (cfg, c) => `- ${c.t}\n  ${[c.dl ? `Deadline ${shortDate(c.dl)}
 export function buildDigest(index, prefs, sentIds, today, cfg) {
   const sel = dgSelect(index, prefs, today);
   const seen = new Set(sentIds || []);
-  const horizon = new Date(Date.parse(today + "T00:00:00Z") + cfg.days * DAY_MS).toISOString().slice(0, 10);
+  const horizon = new Date(Date.parse(today + "T00:00:00Z") + everyMs(prefs)).toISOString().slice(0, 10);
   // plain string comparison: the first localeCompare in a new process takes about 8 ms (collation rules),
   // and the free Cloudflare limit is 10 ms per invocation
   const byDl = (a, b) => cmp(a.dl || "9999", b.dl || "9999") || cmp(a.t, b.t);
@@ -391,7 +401,7 @@ export function digestEmail(cfg, row, prefs, d) {
   const foot = `Calls on Still Open are collected automatically and screened for predatory conferences. ` +
     `Always check the details on the organizer’s website.`;
   html += `<p style="margin:22px 0 0;padding-top:16px;border-top:1px solid #e5e5ea;color:#6e6e73;font-size:13px">${esc(foot)}<br>` +
-    `You get this email every two weeks from stillopen.org. ` +
+    `You get this email ${EVERY_TEXT[everyOf(prefs)]} from stillopen.org. ` +
     `<a href="${esc(manage)}" style="color:#6e6e73">Change your choices</a> · ` +
     `<a href="${esc(unsub)}" style="color:#6e6e73">Unsubscribe</a></p>`;
   text += `${foot}\nChange your choices: ${manage}\nUnsubscribe: ${unsub}\n`;
@@ -474,6 +484,16 @@ async function calendar(request, env, cfg, deps) {
   });
 }
 
+// the next email after the choice (or how often) changed: counted from the last email (or from the
+// confirmation, if none was sent yet), never in the past; the first email, 10 minutes after
+// confirmation, keeps its time
+function rescheduled(row, prefs, now) {
+  const first = row.confirmed ? plusMs(row.confirmed, FIRST_DELAY_MS) : null;
+  if (!row.last_sent && row.next_send && first && row.next_send <= first) return row.next_send;
+  const t = plusMs(row.last_sent || row.confirmed || now, everyMs(prefs));
+  return t < now ? now : t;
+}
+
 // ---------- /api/digest/* handlers ----------
 export async function handleDigest(request, env, deps = {}) {
   const url = new URL(request.url);
@@ -516,14 +536,17 @@ export async function handleDigest(request, env, deps = {}) {
       await db.prepare("UPDATE digest_subs SET prefs = ?, confirm = ? WHERE email = ?")
         .bind(JSON.stringify(prefs), code, email).run();
     }
+    // the page says what happened (06.12): a new address, one waiting for confirmation, one already
+    // subscribed. There is one record per address (email UNIQUE), so subscribing again never duplicates
+    const state = change ? "active" : row ? "pending" : "new";
     // a confirmation email has just been sent: do not send a new one; its link will apply the new choice
-    if (recent) return json({ ok: true });
+    if (recent) return json({ ok: true, state, again: true });
     if (!(await canSend(db, now, cfg))) return json({ ok: false, error: "busy" }, 429);
     const sent = await sendMail(env, cfg, confirmEmail(cfg, email, prefs, code, change), deps);
     if (!sent) return json({ ok: false, error: "send" }, 502);
     await countSent(db, now);
     await db.prepare("UPDATE digest_subs SET confirm_sent = ? WHERE email = ?").bind(now, email).run();
-    return json({ ok: true });
+    return json({ ok: true, state });
   }
 
   if (path === "/api/digest/confirm") {
@@ -540,10 +563,19 @@ export async function handleDigest(request, env, deps = {}) {
       await db.prepare("UPDATE digest_subs SET status = 'active', confirm = NULL, confirmed = ?, " +
                        "next_send = ?, sent_ids = '[]' WHERE token = ?")
         .bind(now, plusMs(now, FIRST_DELAY_MS), row.token).run();
-      return json({ ok: true, state: "confirmed", t: row.token });
+      let p0 = {};
+      try { p0 = JSON.parse(row.prefs); } catch (e) { p0 = {}; }
+      return json({ ok: true, state: "confirmed", t: row.token, every: everyOf(p0) });
     }
-    await db.prepare("UPDATE digest_subs SET prefs = COALESCE(pending_prefs, prefs), pending_prefs = NULL, " +
-                     "confirm = NULL WHERE token = ?").bind(row.token).run();
+    let p1 = null;
+    try { p1 = row.pending_prefs ? cleanPrefs(JSON.parse(row.pending_prefs)) : null; } catch (e) { p1 = null; }
+    if (p1) {
+      await db.prepare("UPDATE digest_subs SET prefs = ?, pending_prefs = NULL, confirm = NULL, next_send = ? " +
+                       "WHERE token = ?").bind(JSON.stringify(p1), rescheduled(row, p1, now), row.token).run();
+    } else {
+      await db.prepare("UPDATE digest_subs SET pending_prefs = NULL, confirm = NULL WHERE token = ?")
+        .bind(row.token).run();
+    }
     return json({ ok: true, state: "updated", t: row.token });
   }
 
@@ -561,10 +593,13 @@ export async function handleDigest(request, env, deps = {}) {
     const body = await readJson(request);
     const t = body && String(body.t || "");
     if (!t || !TOKEN_RE.test(t)) return json({ ok: false, error: "invalid" }, 400);
-    const r = await db.prepare("UPDATE digest_subs SET prefs = ? WHERE token = ? AND status = 'active'")
-      .bind(JSON.stringify(cleanPrefs(body.prefs)), t).run();
-    if (!(r && r.meta && r.meta.changes)) return json({ ok: false, error: "invalid" }, 404);
-    return json({ ok: true });
+    const row = await db.prepare("SELECT * FROM digest_subs WHERE token = ? AND status = 'active'").bind(t).first();
+    if (!row) return json({ ok: false, error: "invalid" }, 404);
+    const p = cleanPrefs(body.prefs);
+    const next = rescheduled(row, p, now);
+    await db.prepare("UPDATE digest_subs SET prefs = ?, next_send = ? WHERE token = ?")
+      .bind(JSON.stringify(p), next, t).run();
+    return json({ ok: true, next });
   }
 
   if (path === "/api/digest/unsubscribe") {
@@ -614,7 +649,7 @@ export async function runDigestCron(env, deps = {}) {
     try { prefs = cleanPrefs(JSON.parse(row.prefs)); } catch (e) { prefs = cleanPrefs({}); }
     try { ids = JSON.parse(row.sent_ids || "[]"); } catch (e) { ids = []; }
     const d = buildDigest(index, prefs, ids, today, cfg);
-    const next = plusMs(now, cfg.days * DAY_MS);
+    const next = plusMs(now, everyMs(prefs));
     if (!d.fresh.length && !d.soon.length) {  // nothing new and no deadlines: no email
       await db.prepare("UPDATE digest_subs SET next_send = ? WHERE token = ?").bind(next, row.token).run();
       skipped++;
