@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-64d8fc387203@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Traduire Ovide aujourd’hui
+DESCRIPTION:Event: 10–12 March 2027\nCity: Clermont-Ferrand\nFormat: In p
+ erson\nhttps://celis.uca.fr/\nAlways check the details on the organizer's 
+ website.
+URL:https://celis.uca.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Traduire Ovide aujourd’hui
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Traduire Ovide aujourd’hui
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Traduire Ovide aujourd’hui
+END:VALARM
+END:VEVENT
+END:VCALENDAR

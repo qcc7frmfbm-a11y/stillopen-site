@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8a456442b053@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 6th IMA–OR Society Conference on Management Mathematics
+DESCRIPTION:Event: 29–30 April 2027\nCity: Manchester\nFormat: In person\
+ nhttps://www.theorsociety.com/ORS/Event_Display.aspx?EventKey=IMA26&Websit
+ eKey=c1745213-aec0-45e5-a960-0ec98ebabd4e\nAlways check the details on the
+  organizer's website.
+URL:https://www.theorsociety.com/ORS/Event_Display.aspx?EventKey=IMA26&Webs
+ iteKey=c1745213-aec0-45e5-a960-0ec98ebabd4e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 6th IMA–OR Society Conference on Manageme
+ nt Mathematics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 6th IMA–OR Society Conference on Manageme
+ nt Mathematics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 6th IMA–OR Society Conference on Managemen
+ t Mathematics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

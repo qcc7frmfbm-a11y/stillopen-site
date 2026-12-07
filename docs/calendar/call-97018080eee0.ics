@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-97018080eee0@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Deadline: Workshop on Mathematical Aspects of Holography
+DESCRIPTION:Event: 25–29 October 2027\nCity: Fields Institute\, Room 230\
+ nFormat: In person\nhttps://survey.alchemer.com/s3/8898426/27-10-October-2
+ 5-29-2027-Workshop-on-Mathematical-Aspects-of-Holography\nAlways check the
+  details on the organizer's website.
+URL:https://survey.alchemer.com/s3/8898426/27-10-October-25-29-2027-Worksho
+ p-on-Mathematical-Aspects-of-Holography
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Mathematical Aspects of Hologra
+ phy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Mathematical Aspects of Hologra
+ phy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Mathematical Aspects of Holograp
+ hy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-873fdc68810b@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Building Bridges Between Massive Stars and Supernovae
+DESCRIPTION:Event: 8–11 March 2027\nFormat: In person\nhttps://forms.gle/
+ oBEHrJT1VeUimAi27\nAlways check the details on the organizer's website.
+URL:https://forms.gle/oBEHrJT1VeUimAi27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Building Bridges Between Massive Stars and 
+ Supernovae
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Building Bridges Between Massive Stars and 
+ Supernovae
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Building Bridges Between Massive Stars and S
+ upernovae
+END:VALARM
+END:VEVENT
+END:VCALENDAR

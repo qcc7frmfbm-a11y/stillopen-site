@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-73eb25b1c4d2@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Joint Sessions of Workshops
+DESCRIPTION:Event: 1–4 June 2027\nCity: Trieste\nFormat: In person\nhttps
+ ://r.pr.ecpr.eu/mk/mr/sh/WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9PKEK\nAl
+ ways check the details on the organizer's website.
+URL:https://r.pr.ecpr.eu/mk/mr/sh/WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9
+ PKEK
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint Sessions of Workshops
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint Sessions of Workshops
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint Sessions of Workshops
+END:VALARM
+END:VEVENT
+END:VCALENDAR

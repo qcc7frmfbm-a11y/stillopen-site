@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1948db3f400c@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Deadline: Distinct and Common Challenges in Numerical Methods for D
+ eterministic and Stochastic PDEs
+DESCRIPTION:Event: 12–16 July 2027\nFormat: Hybrid\nhttps://www.imsi.inst
+ itute/activities/distinct-and-common-challenges-in-numerical-methods-for-d
+ eterministic-and-stochastic-pdes/\nAlways check the details on the organiz
+ er's website.
+URL:https://www.imsi.institute/activities/distinct-and-common-challenges-in
+ -numerical-methods-for-deterministic-and-stochastic-pdes/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Distinct and Common Challenges in Numerical
+  Methods for Deterministic and Stochastic PDEs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Distinct and Common Challenges in Numerical
+  Methods for Deterministic and Stochastic PDEs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Distinct and Common Challenges in Numerical 
+ Methods for Deterministic and Stochastic PDEs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

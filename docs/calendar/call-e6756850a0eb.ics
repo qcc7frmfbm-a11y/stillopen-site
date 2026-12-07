@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e6756850a0eb@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Deadline: Dark Matter in the Era of Precision Astrophysics
+DESCRIPTION:Event: 23–26 August 2027\nFormat: In person\nhttps://www.kitp
+ .ucsb.edu/activities/dmprobes-c27\nAlways check the details on the organiz
+ er's website.
+URL:https://www.kitp.ucsb.edu/activities/dmprobes-c27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Dark Matter in the Era of Precision Astroph
+ ysics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Dark Matter in the Era of Precision Astroph
+ ysics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Dark Matter in the Era of Precision Astrophy
+ sics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

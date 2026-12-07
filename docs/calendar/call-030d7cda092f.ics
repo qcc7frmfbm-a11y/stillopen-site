@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-030d7cda092f@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Deadline: 14th IMA International Conference on Modelling in Industr
+ ial Maintenance and Reliability MIMAR2027
+DESCRIPTION:Event: 6–8 July 2027\nCity: Canterbury\nFormat: In person\nht
+ tps://ima.org.uk/events/ems-event-calendar/14th-ima-international-conferen
+ ce-on-modelling-in-industrial-maintenance-and-reliability-mimar2027.html\n
+ Always check the details on the organizer's website.
+URL:https://ima.org.uk/events/ems-event-calendar/14th-ima-international-con
+ ference-on-modelling-in-industrial-maintenance-and-reliability-mimar2027.h
+ tml
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 14th IMA International Conference on Modell
+ ing in Industrial Maintenance and Reliability MIMAR2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 14th IMA International Conference on Modell
+ ing in Industrial Maintenance and Reliability MIMAR2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 14th IMA International Conference on Modelli
+ ng in Industrial Maintenance and Reliability MIMAR2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

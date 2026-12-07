@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5619e0b1b22e@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: AI and Sovereignty
+DESCRIPTION:https://callsforpapers.exetasis.net/\nAlways check the details 
+ on the organizer's website.
+URL:https://callsforpapers.exetasis.net/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: AI and Sovereignty
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: AI and Sovereignty
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: AI and Sovereignty
+END:VALARM
+END:VEVENT
+END:VCALENDAR

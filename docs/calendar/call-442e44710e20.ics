@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-442e44710e20@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Numerical optimal transport
+DESCRIPTION:Event: 15–19 March 2027\nCity: Cambridge\nFormat: In person\n
+ https://www.newton.ac.uk/event/optw02/\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.newton.ac.uk/event/optw02/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Numerical optimal transport
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Numerical optimal transport
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Numerical optimal transport
+END:VALARM
+END:VEVENT
+END:VCALENDAR

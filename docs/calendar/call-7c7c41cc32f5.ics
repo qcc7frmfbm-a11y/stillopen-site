@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7c7c41cc32f5@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: New Topics in the Philosophy of QFT
+DESCRIPTION:Event: 3–4 April 2027\nCity: Pittsburgh\, PA\nFormat: In pers
+ on\nhttps://www.centerphilsci.pitt.edu/event/new-topics-in-the-philosophy-
+ of-qft/\nAlways check the details on the organizer's website.
+URL:https://www.centerphilsci.pitt.edu/event/new-topics-in-the-philosophy-o
+ f-qft/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: New Topics in the Philosophy of QFT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: New Topics in the Philosophy of QFT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: New Topics in the Philosophy of QFT
+END:VALARM
+END:VEVENT
+END:VCALENDAR

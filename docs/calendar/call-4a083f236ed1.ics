@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4a083f236ed1@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Deadline: Next generation cancer immunotherapy targets
+DESCRIPTION:Event: 13 April 2027\nCity: Cardiff\nFormat: In person\nhttps:/
+ /docs.google.com/forms/d/e/1FAIpQLSehwEBH8grbMK9t0PbXcx8j3w3jJmBDRTv5RbgzQ
+ zAoKhM1Sw/viewform\nAlways check the details on the organizer's website.
+URL:https://docs.google.com/forms/d/e/1FAIpQLSehwEBH8grbMK9t0PbXcx8j3w3jJmB
+ DRTv5RbgzQzAoKhM1Sw/viewform
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Next generation cancer immunotherapy target
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Next generation cancer immunotherapy target
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Next generation cancer immunotherapy targets
+END:VALARM
+END:VEVENT
+END:VCALENDAR

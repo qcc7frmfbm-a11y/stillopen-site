@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-75c972547b66@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: En faire trop : l’excès en littérature
+DESCRIPTION:Event: 17–18 June 2027\nCity: Paris\nFormat: In person\nhttps
+ ://www.fabula.org/actualites/138366/en-faire-trop-l-exces-en-litterature.h
+ tml\nAlways check the details on the organizer's website.
+URL:https://www.fabula.org/actualites/138366/en-faire-trop-l-exces-en-litte
+ rature.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: En faire trop : l’excès en littérature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: En faire trop : l’excès en littérature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: En faire trop : l’excès en littérature
+END:VALARM
+END:VEVENT
+END:VCALENDAR

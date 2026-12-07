@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-fe43f60bad64@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Unrest and violence in the Netherlands and northern Germa
+ ny at the beginning of the 13th century
+DESCRIPTION:Event: 12–13 November 2027\nCity: Coevorden\nFormat: In perso
+ n\nhttps://onsridderspoor.nl/\nAlways check the details on the organizer's
+  website.
+URL:https://onsridderspoor.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Unrest and violence in the Netherlands and 
+ northern Germany at the beginning of the 13th century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Unrest and violence in the Netherlands and 
+ northern Germany at the beginning of the 13th century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Unrest and violence in the Netherlands and n
+ orthern Germany at the beginning of the 13th century
+END:VALARM
+END:VEVENT
+END:VCALENDAR

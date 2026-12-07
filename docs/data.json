@@ -1,8 +1,8 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-06T09:34:51+00:00",
-  "crawled_at": "2026-12-05T04:26:19+00:00",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T05:34:40+00:00",
+  "crawled_at": "2026-12-06T21:43:52+00:00",
+  "today": "2026-12-07",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -16,6 +16,10 @@
     },
     {
       "name": "UPenn CFP (interdisciplinary)",
+      "url": "https://call-for-papers.sas.upenn.edu/"
+    },
+    {
+      "name": "UPenn CFP (journals and collections of essays)",
       "url": "https://call-for-papers.sas.upenn.edu/"
     },
     {
@@ -61,6 +65,14 @@
     {
       "name": "PhilEvents (CFPs)",
       "url": "https://philevents.org/conferenceCfps?max=60"
+    },
+    {
+      "name": "PhilEvents (publication CFPs)",
+      "url": "https://philevents.org/publicationCfps?max=60"
+    },
+    {
+      "name": "Taylor & Francis (calls for special issues)",
+      "url": "https://callforpapers.taylorandfrancis.com/"
     },
     {
       "name": "H-Net (H-Announce)",
@@ -821,32 +833,32 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 440
+      "n": 461
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 76
+      "n": 90
     },
     {
       "name": "Engineering and technology",
       "file": "calendar/engineering-and-technology.ics",
-      "n": 4
+      "n": 6
     },
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 21
+      "n": 26
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 222
+      "n": 224
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 221
+      "n": 225
     }
   ],
   "feeds": [
@@ -877,122 +889,34 @@
   ],
   "conferences": [
     {
-      "id": "bffaa938093b",
-      "title": "2027 GSCOPE (Graduate Student Conference on Philosophy and Education)",
-      "organizer": "Teachers College, Columbia University",
+      "id": "8d58f9c24205",
+      "title": "Immuno-Oncology (AACR IO)",
+      "organizer": "AACR",
       "disciplines": [
-        "Philosophy, ethics and religion"
+        "Biological sciences",
+        "Other medical sciences"
       ],
-      "event_start": "2027-02-05",
-      "event_end": "2027-02-05",
-      "submission_deadline": "2026-12-06",
-      "location": "New York",
-      "format": "In person",
-      "official_url": "https://sites.google.com/view/gscope-2027/home?authuser=5",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154593",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": "https://sites.google.com/view/gscope-2027/registration",
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Epistemology",
-        "Applied Ethics",
-        "Social and Political Philosophy",
-        "purpose of education",
-        "educational aims",
-        "what counts as knowledge",
-        "what counts as teaching",
-        "boundaries of individual academic disciplines",
-        "academic/non-academic distinction",
-        "curriculum",
-        "pedagogy",
-        "educational policy",
-        "nature of education",
-        "value of transcending disciplinary boundaries",
-        "disciplinary-specific assumptions"
-      ],
-      "keywords": [
-        "education",
-        "philosophy",
-        "interdisciplinarity",
-        "pedagogy",
-        "knowledge",
-        "ethics",
-        "curriculum",
-        "policy",
-        "boundaries",
-        "disciplines",
-        "teaching",
-        "learning",
-        "epistemology",
-        "social justice",
-        "political theory"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "66859b06676a",
-      "title": "Insurgent Worlds, Speculative Fiction, Black Geographies",
-      "organizer": "MELUS 2027",
-      "disciplines": [
-        "Media and communications",
-        "Other humanities"
-      ],
-      "event_start": "2027-04-08",
-      "event_end": "2027-04-11",
-      "submission_deadline": "2026-12-06",
-      "location": "Albuquerque",
+      "event_start": "2027-02-28",
+      "event_end": "2027-03-03",
+      "submission_deadline": "2026-12-07",
+      "location": "Los Angeles",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
-      "confidence": 0.9,
+      "confidence": 1.0,
       "field_flags": [
-        "disciplines",
-        "format"
+        "title",
+        "disciplines"
       ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
-          "source": "upenn_cfp_interdisc",
-          "source_name": "UPenn CFP (interdisciplinary)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110555",
-          "published_date": "2026-11-22"
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/aacr-io-2027/",
+          "published_date": null
         }
       ],
       "country": "United States",
@@ -1018,76 +942,74 @@
         "English"
       ],
       "sections": [
-        "Afrofuturism and Black speculative traditions in the wake",
-        "The ship, the hold, the weather",
-        "Speculative figurations of the Middle Passage",
-        "Carceral geographies",
-        "Speculative form as insurgent method",
-        "Black geographies and abolitionist placemaking",
-        "Memory, the archive, and critical fabulation",
-        "Horror, the gothic, and racial terror",
-        "Abolitionist futures and freedom dreams",
-        "Embodiment and the making of Black bodies"
+        "keynote lectures",
+        "major symposia",
+        "spotlight sessions",
+        "educational sessions",
+        "poster sessions with exhibits",
+        "late-breaking clinical trials sessions",
+        "clinical trial and late-breaking abstracts"
       ],
       "keywords": [
-        "speculative fiction",
-        "black geographies",
-        "afrofuturism",
-        "slavery",
-        "carceral studies",
-        "middle passage",
-        "abolitionism",
-        "memory studies",
-        "racial terror",
-        "geographies",
-        "performance",
-        "comics",
-        "film",
-        "literature",
-        "critical race theory"
+        "immunology",
+        "immunotherapy",
+        "cancer",
+        "inflammation",
+        "clinical trials",
+        "cellular therapies",
+        "vaccines",
+        "io drugs",
+        "tumor microenvironment",
+        "immune checkpoint",
+        "translational research",
+        "oncology",
+        "immunoinformatics",
+        "cancer immunology",
+        "precision medicine"
       ],
-      "event_kind": null
+      "event_kind": "Conference"
     },
     {
-      "id": "0cd6dd4d888f",
-      "title": "Ethics Beyond Action",
-      "organizer": "University of Notre Dame",
+      "id": "b90033bdef54",
+      "title": "Aneuploidy in Cancer",
+      "organizer": "AACR",
       "disciplines": [
-        "Other social sciences",
-        "Philosophy, ethics and religion"
+        "Biological sciences"
       ],
-      "event_start": "2027-04-30",
-      "event_end": "2027-05-01",
-      "submission_deadline": "2026-12-06",
-      "location": "Notre Dame",
+      "event_start": "2027-03-01",
+      "event_end": "2027-03-03",
+      "submission_deadline": "2026-12-07",
+      "location": "Vancouver",
       "format": "In person",
-      "official_url": "http://ethics.nd.edu/ends",
+      "official_url": "https://www.aacrmeetingnews.org/?utm_source=aacr.org&utm_medium=association-website&utm_campaign=AACR-2026-TAP-footer-menu&utm_content=navigation-item",
       "site_is_form": false,
-      "confidence": 1.0,
+      "confidence": 0.983,
       "field_flags": [
+        "title",
+        "organizer",
         "disciplines",
         "official_url"
       ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/155729",
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-aneuploidy-chromosomally-complex-cancers/",
           "published_date": null
         }
       ],
-      "country": "United States",
+      "country": "Canada",
       "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
+      "fee_min": null,
+      "fee_max": null,
       "fee_currency": null,
       "fee_source_url": null,
-      "travel_support": true,
+      "travel_support": null,
       "panel_deadline": null,
-      "audience": "early_career",
+      "audience": "open",
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
@@ -1102,32 +1024,41 @@
         "English"
       ],
       "sections": [
-        "moral education",
-        "moral perception",
-        "moral virtues and vices",
-        "morally relevant feelings, attitudes, and emotions",
-        "moral ideals and individual and cultural moral improvement",
-        "whether things besides actions can be right or wrong",
-        "whether it’s important that a moral theory not be exclusively act-oriented"
+        "Mechanisms of chromosome instability",
+        "DNA damage and replication stress responses",
+        "Mutational processes",
+        "Mitotic DNA repair",
+        "ATM-mediated genome protection",
+        "APOBEC-driven mutagenesis",
+        "Ubiquitin signaling",
+        "Extrachromosomal DNA (ecDNA)",
+        "Repeat stability",
+        "Heterochromatin repair",
+        "Genome instability and the immune system",
+        "Diagnostics",
+        "Biomarker development",
+        "Therapies targeting genomically unstable cancers",
+        "Drug development",
+        "Precision oncology"
       ],
       "keywords": [
-        "normative ethics",
-        "moral philosophy",
-        "action",
-        "motivation",
-        "responsibility",
-        "emotions",
-        "virtue ethics",
-        "deontology",
-        "moral improvement",
-        "beliefs",
-        "biases",
-        "dispositions",
-        "political science",
-        "ethics",
-        "moral psychology"
+        "aneuploidy",
+        "cancer",
+        "genomics",
+        "chromosome instability",
+        "mutagenesis",
+        "immunotherapy",
+        "oncology",
+        "therapy",
+        "dna repair",
+        "ubiquitin",
+        "ecdna",
+        "heterochromatin",
+        "tumorigenesis",
+        "molecular biology",
+        "translational research"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Conference"
     },
     {
       "id": "d93ac5436f7a",
@@ -1491,6 +1422,92 @@
       "event_kind": "Conference"
     },
     {
+      "id": "64fba2f7fdc3",
+      "title": "Data Science and Artificial Intelligence in Oncology Conference",
+      "organizer": "AACR Cancer Data Science Task Force",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-04",
+      "event_end": "2027-03-07",
+      "submission_deadline": "2026-12-08",
+      "location": "San Francisco",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/data-science/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "AI applications in oncology",
+        "Real-world data analytics",
+        "Systems biology",
+        "AI-driven imaging",
+        "Causal dynamic models",
+        "Computational approaches for modeling cell plasticity",
+        "Disease trajectories",
+        "Big data integration",
+        "Benchmarking",
+        "Clinical trials",
+        "Functional precision medicine",
+        "Translation of AI-driven discoveries"
+      ],
+      "keywords": [
+        "oncology",
+        "data science",
+        "artificial intelligence",
+        "cancer research",
+        "clinical care",
+        "imaging",
+        "modeling",
+        "prediction",
+        "precision medicine",
+        "machine learning",
+        "bioinformatics",
+        "genomics",
+        "algorithms",
+        "statistics",
+        "computational biology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "f8ca19caa9dc",
       "title": "British Society for Ethical Theory",
       "organizer": "British Society for Ethical Theory",
@@ -1595,10 +1612,10 @@
       ],
       "country": "Estonia",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 375.0,
+      "fee_max": 1260.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://febscongress.org/registration/",
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
@@ -2218,6 +2235,88 @@
         "translational impact"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "873fdc68810b",
+      "title": "Building Bridges Between Massive Stars and Supernovae",
+      "organizer": "Jared Goldberg, Ylva Götberg, Andy Howell, Tomer Shenar, and Lieke van Son",
+      "disciplines": [
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-03-08",
+      "event_end": "2027-03-11",
+      "submission_deadline": "2026-12-11",
+      "location": null,
+      "format": "In person",
+      "official_url": "https://forms.gle/oBEHrJT1VeUimAi27",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "kitp_conferences",
+          "source_name": "KITP, UC Santa Barbara (conferences)",
+          "url": "https://www.kitp.ucsb.edu/activities/massivestars-c27",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 430.0,
+      "fee_max": 480.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": true
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "massive stars",
+        "supernovae",
+        "stellar evolution",
+        "mass loss",
+        "remnant formation",
+        "transients",
+        "progenitor stars",
+        "core-collapse",
+        "compact remnants",
+        "gravitational-wave events"
+      ],
+      "keywords": [
+        "massive stars",
+        "supernovae",
+        "stellar evolution",
+        "black holes",
+        "remnants",
+        "transients",
+        "core collapse",
+        "gravitational waves",
+        "time-domain astronomy",
+        "mass loss",
+        "initial conditions",
+        "interstellar medium",
+        "high-energy phenomena",
+        "astrophysics",
+        "stellar physics"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "6827e1a60da4",
@@ -3014,6 +3113,96 @@
       "event_kind": null
     },
     {
+      "id": "5a4dcc83bd6f",
+      "title": "Kinds of Intelligence Online Graduate Conference",
+      "organizer": "The PhilPapers Foundation",
+      "disciplines": [
+        "Computer and information sciences",
+        "Biological sciences",
+        "Psychology",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-20",
+      "event_end": "2027-02-20",
+      "submission_deadline": "2026-12-14",
+      "location": null,
+      "format": "Online",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/155021",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Philosophy of Action",
+        "Philosophy of Language",
+        "Philosophy of Mind",
+        "General versus domain specific intelligence",
+        "Measuring intelligence",
+        "Artificial intelligence and large language models",
+        "Animal and plant intelligence",
+        "Collective, distributed, and swarm intelligence",
+        "Embodied and situated intelligence",
+        "Social, emotional, and practical intelligence",
+        "Intelligence, rationality, and understanding",
+        "Developmental and evolutionary origins of intelligence",
+        "Intelligence, goals, and values"
+      ],
+      "keywords": [
+        "intelligence",
+        "cognition",
+        "artificial intelligence",
+        "animal intelligence",
+        "language",
+        "mind",
+        "psychometrics",
+        "evolution",
+        "development",
+        "rationality",
+        "values",
+        "embodiment",
+        "swarm intelligence",
+        "philosophy",
+        "cognitive science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "41f4fef899e4",
       "title": "26th Annual Czech and Slovak Studies Workshop",
       "organizer": "Harriman Institute of Columbia University",
@@ -3417,6 +3606,81 @@
         "european studies",
         "global governance",
         "research methods"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "73eb25b1c4d2",
+      "title": "Joint Sessions of Workshops",
+      "organizer": "University of Trieste",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-06-01",
+      "event_end": "2027-06-04",
+      "submission_deadline": "2026-12-14",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://r.pr.ecpr.eu/mk/mr/sh/WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9PKEK",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Varieties of Religion in the Age of Populist Politics"
+      ],
+      "keywords": [
+        "public opinion",
+        "affective polarization",
+        "southern europe",
+        "religion",
+        "populist politics",
+        "political legitimacy",
+        "consent",
+        "political representation",
+        "parliament",
+        "young adults",
+        "political science",
+        "comparative politics",
+        "political theory",
+        "european politics",
+        "representation"
       ],
       "event_kind": "Workshop"
     },
@@ -4285,6 +4549,87 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "7c7c41cc32f5",
+      "title": "New Topics in the Philosophy of QFT",
+      "organizer": "Center for Philosophy of Science, University of Pittsburgh",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-03",
+      "event_end": "2027-04-04",
+      "submission_deadline": "2026-12-15",
+      "location": "Pittsburgh, PA",
+      "format": "In person",
+      "official_url": "https://www.centerphilsci.pitt.edu/event/new-topics-in-the-philosophy-of-qft/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/155453",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The interpretation of symmetry in gauge quantization",
+        "Locality and tensor product structure in gauge quantization",
+        "Experimental testing of QFT",
+        "Coherent states in QFT",
+        "Decoherence in QFT",
+        "The meaning and role of anomalies in QFT",
+        "The interpretation of lattice QFT",
+        "Bohmian, collapse, etc formulations of realistic, renormalizable QFTs"
+      ],
+      "keywords": [
+        "quantum field theory",
+        "gauge quantization",
+        "tensor product",
+        "locality",
+        "anomalies",
+        "lattice qft",
+        "decoherence",
+        "symmetry",
+        "renormalization",
+        "bohmian mechanics",
+        "measurement theory",
+        "effective field theories",
+        "philosophy of physics",
+        "quantum mechanics",
+        "particle physics"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "bb4b1b998e21",
       "title": "50th Annual Ancient Philosophy Workshop",
       "organizer": "University of Texas at Austin",
@@ -4556,7 +4901,7 @@
       "eligibility": {
         "undergraduate": "no",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -5832,110 +6177,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "5313dbb25e15",
-      "title": "Futures Research Best Graduate Student Paper Award",
-      "organizer": "International Sociological Association Research Committee on Futures Research (ISARC07)",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-07-04",
-      "event_end": "2027-07-10",
-      "submission_deadline": "2026-12-15",
-      "location": "Gwangju",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.9,
-      "field_flags": [
-        "title",
-        "location",
-        "disciplines",
-        "call_type",
-        "event_start",
-        "event_end",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "isa_sociology",
-          "source_name": "International Sociological Association",
-          "url": "https://www.isa-sociology.org/research-networks/research-committees/rc07-futures-research/award-for-best-graduate-student-paper",
-          "published_date": null
-        }
-      ],
-      "country": "South Korea",
-      "region": "Asia",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Possible, probable, preventable, and preferable futures",
-        "Sociological futures research",
-        "Futures in Turbulence",
-        "Erosion of democratic institutions",
-        "Concentration of power and wealth",
-        "Rise of expulsion, militarism and warfare",
-        "Lack of concerted global action on climate change and environmental degradation",
-        "Conceptualizing futures",
-        "Courageous resistance against oppression",
-        "Creative seizure of opportunities",
-        "Imagination and anticipation in the construction of futures",
-        "Generative Artificial Intelligence (GenAI) in the social research process",
-        "Media Sociology: Inequalities in Emergent Global Contexts",
-        "Multipolar Globalization",
-        "Civic Innovation and Social Movements",
-        "Futures of the Anthropocene",
-        "Democratic institutions",
-        "Technological transformation",
-        "Human rights",
-        "International norms",
-        "Climate change",
-        "Environmental degradation",
-        "Social Sciences",
-        "Globalization",
-        "Social movements"
-      ],
-      "keywords": [
-        "futures",
-        "sociology",
-        "turbulence",
-        "democracy",
-        "technology",
-        "climate",
-        "environment",
-        "artificial intelligence",
-        "globalization",
-        "social change",
-        "inequality",
-        "anthropocene",
-        "political science",
-        "comparative politics",
-        "social research"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "e57d403ac99f",
       "title": "AI, Digital Media, Art and Creative Education",
       "organizer": "OXFORD BROOKES UNIVERSITY",
@@ -6079,7 +6320,7 @@
       "audience": "early_career",
       "eligibility": {
         "undergraduate": "no",
-        "masters": "not_stated",
+        "masters": "no",
         "phd": "yes",
         "members_only": false,
         "asks_degree": false
@@ -6630,6 +6871,90 @@
       "event_kind": "Conference"
     },
     {
+      "id": "1f4db24a66b6",
+      "title": "Targeting RAS",
+      "organizer": "AACR",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-01-28",
+      "event_end": "2027-01-31",
+      "submission_deadline": "2026-12-17",
+      "location": "San Diego",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-targeting-ras-mechanisms-novel-therapeutics-and-clinical-impact/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "direct RAS inhibitors",
+        "RAS signaling networks",
+        "structural biology",
+        "chemical biology",
+        "omics",
+        "immunology",
+        "therapeutic vulnerabilities",
+        "mechanisms of response and resistance",
+        "tumor heterogeneity",
+        "therapeutic combinations",
+        "clinical trial discoveries"
+      ],
+      "keywords": [
+        "cancer biology",
+        "ras signaling",
+        "therapeutic targets",
+        "structural biology",
+        "chemical biology",
+        "immunology",
+        "tumor heterogeneity",
+        "drug resistance",
+        "clinical trials",
+        "oncology",
+        "pancreatic cancer",
+        "colorectal cancer",
+        "lung cancer",
+        "melanoma",
+        "hematologic malignancies"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "a427b36e3058",
       "title": "Machines à croire / Machines à créer: Pratiques créatives et enjeux culturels de l’intelligence artificielle",
       "organizer": "Université de Montréal, Université du Québec à Montréal",
@@ -6868,6 +7193,87 @@
         "neoliberalism"
       ],
       "event_kind": null
+    },
+    {
+      "id": "64d8fc387203",
+      "title": "Traduire Ovide aujourd’hui",
+      "organizer": "CELIS (Centre de recherches sur les Littératures et la Sociopoétique, UR 4280)",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-03-10",
+      "event_end": "2027-03-12",
+      "submission_deadline": "2026-12-18",
+      "location": "Clermont-Ferrand",
+      "format": "In person",
+      "official_url": "https://celis.uca.fr/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138371/colloque-traduire-ovide-aujourd-hui-clermont-ferrand-10-12-mars-2027.html",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "La poétique de la traduction",
+        "La diversité générique de l’œuvre ovidienne à l’épreuve de la traduction",
+        "Traduire les voix ovidiennes",
+        "Les enjeux culturels et idéologiques de la traduction",
+        "L’histoire des traductions d’Ovide",
+        "La lecture comparée des traductions",
+        "Les pratiques et les conditions de la traduction"
+      ],
+      "keywords": [
+        "ovid",
+        "translation",
+        "poetry",
+        "metamorphosis",
+        "latin literature",
+        "ancient world",
+        "philology",
+        "retranslation",
+        "literary theory",
+        "cultural studies",
+        "classical reception",
+        "genre",
+        "rhetoric",
+        "identity",
+        "textual analysis"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "2e367bfd5468",
@@ -8200,7 +8606,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "not_stated",
+        "phd": "yes",
         "members_only": false,
         "asks_degree": false
       },
@@ -8570,6 +8976,102 @@
         "political economy"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "5619e0b1b22e",
+      "title": "AI and Sovereignty",
+      "organizer": "Exetasis",
+      "disciplines": [
+        "Law (incl. criminology)",
+        "Political science (incl. international relations and public administration)",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-20",
+      "location": null,
+      "format": null,
+      "official_url": "https://callsforpapers.exetasis.net/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/154909",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Political Sovereignty and AI Infrastructures",
+        "AI, Authority, and Decision-Making",
+        "AI, Autonomy, and Individual Sovereignty",
+        "Rethinking Sovereignty in the Age of AI",
+        "AI and the Philosophy of Sovereign",
+        "AI and the transformation of sovereignty",
+        "AI and the relationship between power, autonomy, and control",
+        "AI and the production of subjects and apparatuses",
+        "AI and the transformation of existing forms of sovereignty",
+        "AI and the transformation of markets",
+        "AI and the transformation of production",
+        "AI and the transformation of labor",
+        "AI and the transformation of competition",
+        "AI and the transformation of language",
+        "AI and the transformation of linguistic practices"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "sovereignty",
+        "autonomy",
+        "authority",
+        "power",
+        "algorithms",
+        "data",
+        "infrastructures",
+        "jurisdiction",
+        "responsibility",
+        "language",
+        "markets",
+        "digital governance",
+        "political theory",
+        "philosophy of technology"
+      ],
+      "event_kind": null
     },
     {
       "id": "6545abc9bd56",
@@ -9769,6 +10271,109 @@
         "second language acquisition",
         "applied linguistics",
         "educational psychology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "5599091631ea",
+      "title": "2nd international conference on Mathematical Optimization Theory and Applications",
+      "organizer": "Department of Mathematical Sciences, IIT (BHU) Varanasi",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Other engineering and technologies"
+      ],
+      "event_start": "2027-02-19",
+      "event_end": "2027-02-21",
+      "submission_deadline": "2026-12-31",
+      "location": "Varanasi",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ems_events",
+          "source_name": "European Mathematical Society (events)",
+          "url": "https://conferences.iitbhu.ac.in/ICMOTA-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Fundamentals of Optimization",
+        "Convex and nonconvex optimization",
+        "Variational analysis",
+        "Duality theory",
+        "Optimality conditions",
+        "Approximation methods",
+        "Global optimization",
+        "Robust optimization",
+        "Algorithmic Developments",
+        "Descent methods",
+        "Interior-point methods",
+        "Proximal algorithms",
+        "First-order and second-order methods",
+        "Stochastic and randomized algorithms",
+        "Large-scale optimization techniques",
+        "Specialized Frameworks",
+        "Integer and combinatorial optimization",
+        "Conic optimization",
+        "Semidefinite and polynomial optimization",
+        "Bilevel and hierarchical optimization",
+        "Equilibrium problems",
+        "Engineering Applications",
+        "Optimization in data science",
+        "Machine learning",
+        "Operations research"
+      ],
+      "keywords": [
+        "optimization",
+        "algorithms",
+        "convexity",
+        "variational analysis",
+        "stochastic",
+        "combinatorial",
+        "quantum",
+        "engineering",
+        "aerospace",
+        "defense",
+        "energy",
+        "machine learning",
+        "statistical modeling",
+        "sustainable development",
+        "mathematical modeling"
       ],
       "event_kind": "Conference"
     },
@@ -12746,6 +13351,87 @@
       "event_kind": "Conference"
     },
     {
+      "id": "442e44710e20",
+      "title": "Numerical optimal transport",
+      "organizer": "Isaac Newton Institute for Mathematical Sciences",
+      "disciplines": [
+        "Mathematics"
+      ],
+      "event_start": "2027-03-15",
+      "event_end": "2027-03-19",
+      "submission_deadline": "2027-01-04",
+      "location": "Cambridge",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "newton_workshops",
+          "source_name": "Isaac Newton Institute, Cambridge (workshops)",
+          "url": "https://www.newton.ac.uk/event/optw02/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 201.0,
+      "fee_max": 251.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "optimal transport theory",
+        "numerical optimal transport",
+        "Sinkhorn’s algorithm",
+        "damped Newton method",
+        "numerical analysis of optimal transport algorithms",
+        "data science",
+        "natural sciences"
+      ],
+      "keywords": [
+        "optimal transport",
+        "numerical methods",
+        "sinkhorn",
+        "newton",
+        "convergence",
+        "stability",
+        "error estimates",
+        "data analysis",
+        "machine learning",
+        "mathematical modeling",
+        "computational mathematics",
+        "geometry",
+        "optimization",
+        "algorithms",
+        "statistics"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "664ad6aea80f",
       "title": "18th European Graduate Network Conference",
       "organizer": "The LSE European Institute",
@@ -14493,6 +15179,98 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "bd8e2809b3df",
+      "title": "One Health Connected: mathematics and AI for sustainable disease prevention",
+      "organizer": "Isaac Newton Institute",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Biological sciences"
+      ],
+      "event_start": "2027-02-08",
+      "event_end": "2027-02-11",
+      "submission_deadline": "2027-01-10",
+      "location": "Cambridge",
+      "format": "In person",
+      "official_url": "https://cam.eventsair.com/ooew13/application",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "newton_workshops",
+          "source_name": "Isaac Newton Institute, Cambridge (workshops)",
+          "url": "https://www.newton.ac.uk/event/ooew13/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 30.0,
+      "fee_max": 60.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Climate change",
+        "Biodiversity loss",
+        "Changes to food systems",
+        "Human health and disease risk",
+        "Network methods",
+        "Hypergraph methods",
+        "Causal inference",
+        "Complex systems modelling",
+        "Machine learning",
+        "Molecular processes",
+        "Biological processes",
+        "Diet",
+        "Human health",
+        "Food systems",
+        "Ecosystems"
+      ],
+      "keywords": [
+        "disease prevention",
+        "mathematics",
+        "artificial intelligence",
+        "climate change",
+        "food systems",
+        "network analysis",
+        "causal inference",
+        "complex systems",
+        "biodiversity",
+        "human health",
+        "ecosystems",
+        "modeling",
+        "machine learning",
+        "data integration",
+        "sustainability"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "09b4c19e99ae",
       "title": "International Conference DICAS 2027",
       "organizer": "Faculty of Arts and Humanities, University of Porto (FLUP)",
@@ -15786,10 +16564,10 @@
       "audience": "graduate",
       "eligibility": {
         "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
         "members_only": false,
-        "asks_degree": false
+        "asks_degree": true
       },
       "submission_types": [
         "full_paper",
@@ -16710,7 +17488,7 @@
         "masters": "no",
         "phd": "yes",
         "members_only": false,
-        "asks_degree": false
+        "asks_degree": true
       },
       "submission_types": [
         "abstract"
@@ -21728,6 +22506,82 @@
       "event_kind": "Conference"
     },
     {
+      "id": "968ef1b4a596",
+      "title": "Scottish Immunology Groups Network (SIGNET) 2027",
+      "organizer": "BSI Aberdeen , Edinburgh , Tayside , and West of Scotland Immunology Groups",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-10",
+      "event_end": "2027-03-10",
+      "submission_deadline": "2027-01-28",
+      "location": "Perth",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bsi_events",
+          "source_name": "British Society for Immunology (events)",
+          "url": "https://www.immunology.org/events/scottish-immunology-groups-network-signet-2027",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 20.0,
+      "fee_max": 120.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "oral presentations",
+        "poster session",
+        "new collaborations",
+        "connections across the immunology community"
+      ],
+      "keywords": [
+        "immunology",
+        "collaboration",
+        "scotland",
+        "postdoc",
+        "phd",
+        "early career",
+        "keynote speakers",
+        "regional groups",
+        "cytokines",
+        "autoimmunity",
+        "inflammation",
+        "immune response",
+        "molecular biology",
+        "cell biology",
+        "comparative immunology"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "1635af1cb634",
       "title": "Europe in the World",
       "organizer": "University of Edinburgh’s Europa Institute",
@@ -22930,9 +23784,9 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "not_stated",
+        "phd": "yes",
         "members_only": false,
-        "asks_degree": false
+        "asks_degree": true
       },
       "submission_types": [
         "abstract",
@@ -23467,6 +24321,86 @@
         "immunology"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "8a456442b053",
+      "title": "6th IMA–OR Society Conference on Management Mathematics",
+      "organizer": "IMA–OR Society",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-04-29",
+      "event_end": "2027-04-30",
+      "submission_deadline": "2027-01-31",
+      "location": "Manchester",
+      "format": "In person",
+      "official_url": "https://www.theorsociety.com/ORS/Event_Display.aspx?EventKey=IMA26&WebsiteKey=c1745213-aec0-45e5-a960-0ec98ebabd4e",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ima_calendar",
+          "source_name": "Institute of Mathematics and its Applications (events)",
+          "url": "https://ima.org.uk/events/ems-event-calendar/the-6th-ima-or-society-conference-on-management-mathematics.html",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 280.0,
+      "fee_max": 475.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "poster_only",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Decision Analysis",
+        "Finance",
+        "Health and Society",
+        "Multidisciplinary management mathematics",
+        "Operations",
+        "Sport"
+      ],
+      "keywords": [
+        "management mathematics",
+        "operational research",
+        "business analytics",
+        "decision making",
+        "finance models",
+        "health systems",
+        "optimization",
+        "algorithms",
+        "mathematical modeling",
+        "data analysis",
+        "machine learning",
+        "statistics",
+        "political science",
+        "comparative politics",
+        "game theory"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "842c372f8674",
@@ -26738,8 +27672,8 @@
       "audience": "open",
       "eligibility": {
         "undergraduate": "yes",
-        "masters": "yes",
-        "phd": "yes",
+        "masters": "not_stated",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": true
       },
@@ -29201,6 +30135,85 @@
       "event_kind": "Conference"
     },
     {
+      "id": "75c972547b66",
+      "title": "En faire trop : l’excès en littérature",
+      "organizer": "Sorbonne Université – Doctorales de l’ED 019",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-06-17",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2027-02-15",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138366/en-faire-trop-l-exces-en-litterature.html",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "La définition de l’excès : qu’est-ce qui le distingue de la simple intensité ?",
+        "La représentation littéraire d’actes ou de pensées excessifs",
+        "Les œuvres trop longues ou trop courtes",
+        "Les styles excessifs : comment les définir ?",
+        "La réception de l’excès : comment y réagit-on à travers les époques ?"
+      ],
+      "keywords": [
+        "excess",
+        "transgression",
+        "grotesque",
+        "hubris",
+        "rhetoric",
+        "satire",
+        "manifesto",
+        "rabelais",
+        "baroque",
+        "romanticism",
+        "dadaism",
+        "literature",
+        "philosophy",
+        "sociology",
+        "french literature"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "6502f1fbf752",
       "title": "2027 Cambridge Graduate Conference in Political Thought and Intellectual History",
       "organizer": "University of Cambridge, Department of History",
@@ -29510,6 +30523,90 @@
         "event management",
         "information architecture",
         "scalable"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "e397510f371f",
+      "title": "Empire in the Making. Materiality, Meaning and (anti-)Imperial Production",
+      "organizer": "Research Training Group 2571 \"Empires. Dynamic Change, Temporality and Post-Imperial Orders\"",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-09-30",
+      "event_end": "2027-10-02",
+      "submission_deadline": "2027-02-15",
+      "location": "Freiburg im Breisgau",
+      "format": "In person",
+      "official_url": "https://uni-freiburg.de/empires/annual-conference-2027/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166082",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Materiality of cultural production",
+        "Imperial conditions of production",
+        "Ideological construction of empire",
+        "Resistance and underground activity",
+        "(Un-)becoming Empire through Material Production",
+        "Rhythms and Sequences of Imperial Production",
+        "Imperial Afterlives and Futures of Material Production",
+        "Social Hierarchies and Material Production within Empire",
+        "Material Production and Imperial Economies",
+        "Legal Structures and Material Production within Empire"
+      ],
+      "keywords": [
+        "empire",
+        "materiality",
+        "production",
+        "culture",
+        "imperialism",
+        "global power",
+        "temporality",
+        "text",
+        "commodities",
+        "labor",
+        "infrastructure",
+        "networks",
+        "legal structures",
+        "colonialism",
+        "political science"
       ],
       "event_kind": "Conference"
     },
@@ -30113,6 +31210,79 @@
         "financial stability",
         "political science",
         "economics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "030d7cda092f",
+      "title": "14th IMA International Conference on Modelling in Industrial Maintenance and Reliability MIMAR2027",
+      "organizer": "IMA",
+      "disciplines": [
+        "Other engineering and technologies"
+      ],
+      "event_start": "2027-07-06",
+      "event_end": "2027-07-08",
+      "submission_deadline": "2027-02-19",
+      "location": "Canterbury",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ima_calendar",
+          "source_name": "Institute of Mathematics and its Applications (events)",
+          "url": "https://ima.org.uk/events/ems-event-calendar/14th-ima-international-conference-on-modelling-in-industrial-maintenance-and-reliability-mimar2027.html",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 240.0,
+      "fee_max": 530.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [
+        "maintenance",
+        "reliability",
+        "modelling",
+        "industrial",
+        "risk management",
+        "asset management",
+        "predictive maintenance",
+        "condition monitoring",
+        "fault diagnosis",
+        "systems engineering",
+        "optimization",
+        "machine learning",
+        "data analysis",
+        "engineering",
+        "operations research"
       ],
       "event_kind": "Conference"
     },
@@ -31884,6 +33054,89 @@
       "event_kind": "Conference"
     },
     {
+      "id": "fe43f60bad64",
+      "title": "Unrest and violence in the Netherlands and northern Germany at the beginning of the 13th century",
+      "organizer": "Stichting Overstichtse Oorlogen",
+      "disciplines": [
+        "Social and economic geography (incl. urban studies)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-11-12",
+      "event_end": "2027-11-13",
+      "submission_deadline": "2027-03-01",
+      "location": "Coevorden",
+      "format": "In person",
+      "official_url": "https://onsridderspoor.nl/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166086",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Which farmers revolted and what were their motives?",
+        "What role did the social and legal situation of the farmers play?",
+        "What role did non-farmers play on the side of the rebels?",
+        "Studies of the combatant noble families",
+        "What role did the family network and the power position of the Lippes play?",
+        "which other family or feudal networks are represented within the armies",
+        "What role does prior participation in the fourth or fifth crusades play?",
+        "Were there similar conflicts elsewhere in Europe during the same period?",
+        "Which controversies do not escalate to a level of violence?",
+        "In what way was care taken for the memory of the fallen?"
+      ],
+      "keywords": [
+        "peasant revolts",
+        "violence",
+        "northern germany",
+        "netherlands",
+        "lippe family",
+        "bishopric",
+        "feudalism",
+        "social unrest",
+        "land ownership",
+        "crusades",
+        "folk culture",
+        "historiography",
+        "memory",
+        "revenge"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "aa99b838f2db",
       "title": "Literary Reading and Reading Literacy: New Perspectives for Education",
       "organizer": "KU Leuven",
@@ -32130,6 +33383,82 @@
         "medieval studies",
         "text theory",
         "philosophy of language"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "4a083f236ed1",
+      "title": "Next generation cancer immunotherapy targets",
+      "organizer": "BSI Tumour Immunology Affinity Group",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-04-13",
+      "event_end": "2027-04-13",
+      "submission_deadline": "2027-03-02",
+      "location": "Cardiff",
+      "format": "In person",
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSehwEBH8grbMK9t0PbXcx8j3w3jJmBDRTv5RbgzQzAoKhM1Sw/viewform",
+      "site_is_form": true,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bsi_events",
+          "source_name": "British Society for Immunology (events)",
+          "url": "https://www.immunology.org/events/next-generation-cancer-immunotherapy-targets-0",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 20.0,
+      "fee_max": 120.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "emerging cancer antigens",
+        "HLA-restricted antigens",
+        "unrestricted antigens",
+        "antigen processing and presentation pathways",
+        "immunotherapeutic approaches",
+        "therapeutic development",
+        "discovery science"
+      ],
+      "keywords": [
+        "cancer immunology",
+        "immunotherapy",
+        "antigens",
+        "hla",
+        "antigen processing",
+        "therapeutic development",
+        "discovery science",
+        "molecular biology",
+        "oncology",
+        "immunology",
+        "translational medicine"
       ],
       "event_kind": "Conference"
     },
@@ -33220,6 +34549,86 @@
       "event_kind": "Conference"
     },
     {
+      "id": "e4b694ede3f1",
+      "title": "In vitro immunology: Advanced multicellular models across human and veterinary species",
+      "organizer": "BSI Comparative and Veterinary Immunology Group",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-05-05",
+      "event_end": "2027-05-05",
+      "submission_deadline": "2027-03-24",
+      "location": null,
+      "format": null,
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSe5ka2UvBklFThud96izlp9qvA2S-t_NWcwjCxxmQ0En0L7wQ/viewform",
+      "site_is_form": true,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bsi_events",
+          "source_name": "British Society for Immunology (events)",
+          "url": "https://www.immunology.org/events/vitro-immunology-advanced-multicellular-models-across-human-and-veterinary-species-0",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 20.0,
+      "fee_max": 120.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "infection biology",
+        "vaccinology",
+        "mucosal immunology",
+        "translational immunology",
+        "tissue environments"
+      ],
+      "keywords": [
+        "in vitro models",
+        "organoids",
+        "organ-on-chip",
+        "precision-cut tissue",
+        "immune responses",
+        "veterinary immunology",
+        "human immunology",
+        "multicellular models",
+        "infection",
+        "vaccine development",
+        "mucosal immunity",
+        "translational research",
+        "immunology",
+        "comparative immunology",
+        "cell biology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "bcc8c418ef75",
       "title": "Antifeminismus als Demokratiehindernis. Antidemokratische Narrative in Geschichte und Gegenwart",
       "organizer": "Frauen&Geschichte Baden-Württemberg e.V.; Landeszentrale für politische Bildung Baden-Württemberg; Akademie der Diözese Rottenburg-Stuttgart; Evangelische Akademie Bad Boll; GEW-Baden-Württemberg",
@@ -33586,13 +34995,19 @@
         "format"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
           "source": "ipsa_cfp",
           "source_name": "IPSA (Call for Proposals)",
           "url": "https://www.ipsa.org/na/call-for-papers/4th-abs-world-conference",
+          "published_date": null
+        },
+        {
+          "source": "ipsa_events",
+          "source_name": "IPSA (Events)",
+          "url": "https://www.ipsa.org/na/event/4th-abs-world-conference",
           "published_date": null
         }
       ],
@@ -33738,6 +35153,93 @@
         "transportation systems",
         "control systems",
         "numerical methods"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "2535f1267fd0",
+      "title": "Optimal transport: applications and statistical modelling",
+      "organizer": "Isaac Newton Institute for Mathematical Sciences",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-06-07",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-03-28",
+      "location": "Cambridge",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "newton_workshops",
+          "source_name": "Isaac Newton Institute, Cambridge (workshops)",
+          "url": "https://www.newton.ac.uk/event/optw04/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 201.0,
+      "fee_max": 251.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "comparing and analyzing probability distributions",
+        "machine learning",
+        "imaging",
+        "analysis of complex scientific data",
+        "generative modelling",
+        "domain adaptation",
+        "clustering",
+        "distributional robustness",
+        "interpolation between datasets",
+        "data alignment",
+        "data generation",
+        "shared structures and challenges across application domains"
+      ],
+      "keywords": [
+        "optimal transport",
+        "probability distributions",
+        "machine learning",
+        "statistical modelling",
+        "generative models",
+        "data alignment",
+        "geometry",
+        "interpolation",
+        "mathematics",
+        "statistics",
+        "data science",
+        "computational challenges",
+        "scientific data",
+        "high-dimensional data",
+        "large-scale data"
       ],
       "event_kind": "Workshop"
     },
@@ -34676,94 +36178,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "d82c31106188",
-      "title": "Essay Competition for New Scholars from the Economic South",
-      "organizer": "Research Committee 32 (RC32) Women and Gender in Society of the International Sociological Association (ISA)",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2027-03-31",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "event_start",
-        "event_end",
-        "submission_deadline",
-        "format",
-        "official_url",
-        "event_start_not_in_text",
-        "event_end_not_in_text"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "isa_sociology",
-          "source_name": "International Sociological Association",
-          "url": "https://www.isa-sociology.org/research-networks/research-committees/rc32-women-gender-and-society/essay-competition-for-new-scholars-from-the-economic-south",
-          "published_date": null
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "Spanish",
-        "English",
-        "French"
-      ],
-      "sections": [
-        "feminist knowledge production",
-        "dismantling inequalities",
-        "feminist organizing",
-        "feminisms and politics of care",
-        "impacts of technology and AI"
-      ],
-      "keywords": [
-        "gender",
-        "feminism",
-        "intersectionality",
-        "inequality",
-        "violence",
-        "authoritarianism",
-        "surveillance",
-        "technology",
-        "artificial intelligence",
-        "global south",
-        "sociology",
-        "social sciences",
-        "political science",
-        "gender studies",
-        "comparative politics"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "c05e648dea4f",
       "title": "Asia-Pacific Teaching and Learning in Action Symposium on Language Education",
       "organizer": "Okinawa JALT in partnership with CJCU",
@@ -35231,6 +36645,82 @@
         "bioethics",
         "ecological responsibility",
         "digital methods"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "a1a96e394d82",
+      "title": "Bridging the gap between clinical and academic immunologists in the Midlands",
+      "organizer": "BSI Midlands Immunology Group",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-27",
+      "submission_deadline": "2027-04-12",
+      "location": "Birmingham",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bsi_events",
+          "source_name": "British Society for Immunology (events)",
+          "url": "https://www.immunology.org/events/bridging-gap-between-clinical-and-academic-immunologists-midlands-1",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 30.0,
+      "fee_max": 195.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Translation of new immunological discoveries",
+        "Short talks",
+        "Poster presentations"
+      ],
+      "keywords": [
+        "immunology",
+        "translational research",
+        "clinical immunology",
+        "basic immunology",
+        "networking",
+        "collaboration",
+        "midlands",
+        "discoveries",
+        "advancing medicine",
+        "immunological",
+        "medicine",
+        "science",
+        "biology",
+        "health"
       ],
       "event_kind": "Conference"
     },
@@ -36494,6 +37984,179 @@
       "event_kind": "Conference"
     },
     {
+      "id": "1948db3f400c",
+      "title": "Distinct and Common Challenges in Numerical Methods for Deterministic and Stochastic PDEs",
+      "organizer": "IMSI",
+      "disciplines": [
+        "Computer and information sciences",
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-07-12",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2027-05-16",
+      "location": null,
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "imsi_activities",
+          "source_name": "IMSI, Chicago (programs and workshops)",
+          "url": "https://www.imsi.institute/activities/distinct-and-common-challenges-in-numerical-methods-for-deterministic-and-stochastic-pdes/",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 25.0,
+      "fee_max": 50.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "numerical methods for stochastic partial differential equations (SPDEs)",
+        "computational approaches for deterministic PDEs",
+        "general principles",
+        "advanced techniques tailored to specific applications",
+        "lightning talks",
+        "poster session"
+      ],
+      "keywords": [
+        "pdes",
+        "stochastic",
+        "numerical methods",
+        "computational",
+        "engineering",
+        "life sciences",
+        "modeling",
+        "algorithms",
+        "mathematics",
+        "partial differential equations",
+        "scientific computing",
+        "applied mathematics",
+        "fluid dynamics",
+        "optimization",
+        "machine learning"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "e6756850a0eb",
+      "title": "Dark Matter in the Era of Precision Astrophysics",
+      "organizer": "KITP",
+      "disciplines": [
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-08-23",
+      "event_end": "2027-08-26",
+      "submission_deadline": "2027-05-16",
+      "location": null,
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "kitp_conferences",
+          "source_name": "KITP, UC Santa Barbara (conferences)",
+          "url": "https://www.kitp.ucsb.edu/activities/dmprobes-c27",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 430.0,
+      "fee_max": 480.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "direct acceleration measurements",
+        "stellar stream dynamics",
+        "non-cold dark matter simulations",
+        "observational constraints on dark matter models",
+        "pulsar timing",
+        "eclipsing binaries",
+        "extreme-precision radial velocities",
+        "stream perturbations",
+        "dark matter substructure",
+        "self-interacting dark matter",
+        "fuzzy dark matter",
+        "dissipative dark matter",
+        "dynamical inference",
+        "machine-learning approaches"
+      ],
+      "keywords": [
+        "dark matter",
+        "astrophysics",
+        "gravity",
+        "particle phenomenology",
+        "stellar dynamics",
+        "galaxy simulations",
+        "pulsar timing",
+        "radial velocities",
+        "dynamical inference",
+        "substructure",
+        "simulations",
+        "precision measurements",
+        "galactic accelerations",
+        "time-series",
+        "machine learning"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "91cee54adc77",
       "title": "Collected, Hoarded, Displayed - Haunted: Objects & Materials Culture in Victorian Horror and Gothic Fiction",
       "organizer": "Victorian Popular Fiction Association",
@@ -36988,6 +38651,86 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "97018080eee0",
+      "title": "Workshop on Mathematical Aspects of Holography",
+      "organizer": "The Fields Institute",
+      "disciplines": [
+        "Mathematics",
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2027-10-25",
+      "event_end": "2027-10-29",
+      "submission_deadline": "2027-06-01",
+      "location": "Fields Institute, Room 230",
+      "format": "In person",
+      "official_url": "https://survey.alchemer.com/s3/8898426/27-10-October-25-29-2027-Workshop-on-Mathematical-Aspects-of-Holography",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fields_workshops",
+          "source_name": "Fields Institute, Toronto (workshops and conferences)",
+          "url": "https://www.fields.utoronto.ca/activities/27-28/GA-MP-holography",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "AdS/CFT correspondence",
+        "AdS3/CFT2 correspondence",
+        "Topological twists of AdS/CFT",
+        "Quiver gauge theories",
+        "Calabi-Yau cones"
+      ],
+      "keywords": [
+        "mathematical physics",
+        "holography",
+        "ads/cft",
+        "topological twists",
+        "quiver gauge theory",
+        "calabi-yau",
+        "string theory",
+        "geometric analysis",
+        "mathematics",
+        "physics",
+        "theoretical physics",
+        "quantum field theory",
+        "geometry",
+        "algebraic geometry",
+        "topology"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "259c68834505",
       "title": "Lipid droplets and metabolism: from cell physiology to disease",
       "organizer": "EMBO",
@@ -37399,10 +39142,10 @@
       ],
       "country": "Singapore",
       "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 30.0,
+      "fee_max": 880.0,
+      "fee_currency": "SGD",
+      "fee_source_url": "https://aepf.ear.com.sg/register-now/",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
@@ -41583,6 +43326,92 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "f1d45a4ae446",
+      "title": "Revealing Galaxies' Chemical Evolution with JWST: From the Milky Way to Distant Galaxies - Celebrating Five Years of JWST Science",
+      "organizer": "Royal Astronomical Society",
+      "disciplines": [
+        "Physical sciences (incl. astronomy)"
+      ],
+      "event_start": "2026-12-11",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-10-23",
+      "location": "London",
+      "format": "Hybrid",
+      "official_url": "https://www.roe.ac.uk/workshop/chemical-evolution-jwst/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "location",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ras_meetings",
+          "source_name": "Royal Astronomical Society (RAS Meetings)",
+          "url": "https://ras.ac.uk/events-and-meetings/ras-meetings/revealing-galaxies-chemical-evolution-jwst-milky-way-distant",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Galactic chemical evolution",
+        "Abundance measurements",
+        "Dust",
+        "The interstellar medium (ISM)",
+        "Stellar populations",
+        "Related JWST science topics",
+        "Chemical enrichment in the first billion years with JWST",
+        "Chemical evolution in the early Universe with JWST",
+        "Chemical enrichment in early massive quiescent galaxies",
+        "Origins of nitrogen enhancement in high-redshift galaxies",
+        "A chemical perspective on galaxy evolution in the JWST era",
+        "Illuminating dust in the first galaxies with JWST, ALMA, and FIRE"
+      ],
+      "keywords": [
+        "galactic chemical evolution",
+        "abundance measurements",
+        "dust emission",
+        "interstellar medium",
+        "stellar populations",
+        "high redshift",
+        "infrared diagnostics",
+        "elemental abundances",
+        "cosmic time",
+        "galaxy evolution",
+        "jwst observations",
+        "early universe",
+        "metal-poor galaxies",
+        "astrophysics",
+        "cosmology"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "60027604322e",
       "title": "17th Annual African, African American, and Diaspora Studies (AAAD) Interdisciplinary Conference",
       "organizer": "James Madison University",
@@ -42285,89 +44114,6 @@
         "censorship",
         "reception",
         "american literature"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "8e3f3667ae36",
-      "title": "2026 Conference on Geoeconomics and New Trends in International Economics",
-      "organizer": "PBC School of Finance, Tsinghua University; Center for International Finance and Economic Research (CIFER)",
-      "disciplines": [
-        "Economics and business",
-        "Political science (incl. international relations and public administration)"
-      ],
-      "event_start": "2026-12-04",
-      "event_end": "2026-12-06",
-      "submission_deadline": "2026-11-01",
-      "location": "Tsinghua University",
-      "format": "Hybrid",
-      "official_url": "http://china-us.events.pbcsf.tsinghua.edu.cn/",
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "tsinghua_pbcsf_events",
-          "source_name": "Tsinghua PBC School of Finance (other events)",
-          "url": "https://eng.pbcsf.tsinghua.edu.cn/info/1344/3053.htm",
-          "published_date": null
-        }
-      ],
-      "country": "China",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Geoeconomics, efficiency and security, and the reshaping of the world order",
-        "Industrial policy",
-        "Artificial intelligence, economic development, and the global order",
-        "New trends in international trade and international finance",
-        "Innovation, industrial upgrading, and growth in open economies",
-        "Restructuring of global value chains",
-        "Global rebalancing and the restructuring of the international monetary system",
-        "Green transition, climate policy, and international trade",
-        "Great-Power Competition and the Restructuring of the World Order"
-      ],
-      "keywords": [
-        "geoeconomics",
-        "international trade",
-        "global value chains",
-        "economic security",
-        "technological change",
-        "global governance",
-        "industrial policy",
-        "economic development",
-        "international finance",
-        "global order",
-        "restructuring",
-        "digital currencies",
-        "climate policy",
-        "growth",
-        "innovation"
       ],
       "event_kind": "Conference"
     },
@@ -44161,6 +45907,80 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "c1d0615d5b38",
+      "title": "MathEd Forum: January 2027 - Research Day",
+      "organizer": "The Fields Institute",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-01-30",
+      "event_end": "2027-01-30",
+      "submission_deadline": "2026-11-23",
+      "location": "Fields Institute, Room 230",
+      "format": "Hybrid",
+      "official_url": "https://forms.gle/E5H63rgLuygPy5zAA",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "fields_workshops",
+          "source_name": "Fields Institute, Toronto (workshops and conferences)",
+          "url": "https://www.fields.utoronto.ca/activities/26-27/meforum-Jan",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "research presentations",
+        "posters"
+      ],
+      "keywords": [
+        "mathematics education",
+        "emerging scholars",
+        "graduate students",
+        "hybrid audience",
+        "early form",
+        "pedagogy",
+        "learning",
+        "assessment",
+        "curriculum",
+        "didactics",
+        "higher education",
+        "mathematical modeling",
+        "cognitive science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "bfa5d90de0f9",
       "title": "Resilient Societies: shocks adaptation, and the persistence of inequality in historical perspective",
       "organizer": "Department of Economic History, LSE",
@@ -44556,13 +46376,45 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "undergraduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "career search",
+        "networking",
+        "elevator pitch",
+        "linkedin profile",
+        "resume bullets",
+        "star method interviews",
+        "strengths",
+        "values",
+        "hiring managers"
+      ],
+      "keywords": [
+        "career",
+        "internship",
+        "stem",
+        "networking",
+        "linkedin",
+        "resume",
+        "interview",
+        "engineering",
+        "skills",
+        "values",
+        "recruitment",
+        "job search",
+        "undergraduate",
+        "michigan",
+        "career development"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -47394,6 +49246,259 @@
       "event_kind": "Conference"
     },
     {
+      "id": "bffaa938093b",
+      "title": "2027 GSCOPE (Graduate Student Conference on Philosophy and Education)",
+      "organizer": "Teachers College, Columbia University",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-05",
+      "event_end": "2027-02-05",
+      "submission_deadline": "2026-12-06",
+      "location": "New York",
+      "format": "In person",
+      "official_url": "https://sites.google.com/view/gscope-2027/home?authuser=5",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154593",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": "https://sites.google.com/view/gscope-2027/registration",
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Epistemology",
+        "Applied Ethics",
+        "Social and Political Philosophy",
+        "purpose of education",
+        "educational aims",
+        "what counts as knowledge",
+        "what counts as teaching",
+        "boundaries of individual academic disciplines",
+        "academic/non-academic distinction",
+        "curriculum",
+        "pedagogy",
+        "educational policy",
+        "nature of education",
+        "value of transcending disciplinary boundaries",
+        "disciplinary-specific assumptions"
+      ],
+      "keywords": [
+        "education",
+        "philosophy",
+        "interdisciplinarity",
+        "pedagogy",
+        "knowledge",
+        "ethics",
+        "curriculum",
+        "policy",
+        "boundaries",
+        "disciplines",
+        "teaching",
+        "learning",
+        "epistemology",
+        "social justice",
+        "political theory"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "66859b06676a",
+      "title": "Insurgent Worlds, Speculative Fiction, Black Geographies",
+      "organizer": "MELUS 2027",
+      "disciplines": [
+        "Media and communications",
+        "Other humanities"
+      ],
+      "event_start": "2027-04-08",
+      "event_end": "2027-04-11",
+      "submission_deadline": "2026-12-06",
+      "location": "Albuquerque",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110555",
+          "published_date": "2026-11-22"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Afrofuturism and Black speculative traditions in the wake",
+        "The ship, the hold, the weather",
+        "Speculative figurations of the Middle Passage",
+        "Carceral geographies",
+        "Speculative form as insurgent method",
+        "Black geographies and abolitionist placemaking",
+        "Memory, the archive, and critical fabulation",
+        "Horror, the gothic, and racial terror",
+        "Abolitionist futures and freedom dreams",
+        "Embodiment and the making of Black bodies"
+      ],
+      "keywords": [
+        "speculative fiction",
+        "black geographies",
+        "afrofuturism",
+        "slavery",
+        "carceral studies",
+        "middle passage",
+        "abolitionism",
+        "memory studies",
+        "racial terror",
+        "geographies",
+        "performance",
+        "comics",
+        "film",
+        "literature",
+        "critical race theory"
+      ],
+      "event_kind": null
+    },
+    {
+      "id": "0cd6dd4d888f",
+      "title": "Ethics Beyond Action",
+      "organizer": "University of Notre Dame",
+      "disciplines": [
+        "Other social sciences",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-30",
+      "event_end": "2027-05-01",
+      "submission_deadline": "2026-12-06",
+      "location": "Notre Dame",
+      "format": "In person",
+      "official_url": "http://ethics.nd.edu/ends",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/155729",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "moral education",
+        "moral perception",
+        "moral virtues and vices",
+        "morally relevant feelings, attitudes, and emotions",
+        "moral ideals and individual and cultural moral improvement",
+        "whether things besides actions can be right or wrong",
+        "whether it’s important that a moral theory not be exclusively act-oriented"
+      ],
+      "keywords": [
+        "normative ethics",
+        "moral philosophy",
+        "action",
+        "motivation",
+        "responsibility",
+        "emotions",
+        "virtue ethics",
+        "deontology",
+        "moral improvement",
+        "beliefs",
+        "biases",
+        "dispositions",
+        "political science",
+        "ethics",
+        "moral psychology"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "0ea18209938f",
       "title": "Les bibliothèques religieuses face aux défis du monde contemporain, entre déclin et renouveau (XIXe-XXIe siècle)",
       "organizer": "Jean-Charles Geslot et Jean Gatien Gilbert",
@@ -49943,6 +52048,89 @@
         "epidemiology",
         "population sciences",
         "gerontology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "8e3f3667ae36",
+      "title": "2026 Conference on Geoeconomics and New Trends in International Economics",
+      "organizer": "PBC School of Finance, Tsinghua University; Center for International Finance and Economic Research (CIFER)",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2026-12-04",
+      "event_end": "2026-12-06",
+      "submission_deadline": "2026-11-01",
+      "location": "Tsinghua University",
+      "format": "Hybrid",
+      "official_url": "http://china-us.events.pbcsf.tsinghua.edu.cn/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "tsinghua_pbcsf_events",
+          "source_name": "Tsinghua PBC School of Finance (other events)",
+          "url": "https://eng.pbcsf.tsinghua.edu.cn/info/1344/3053.htm",
+          "published_date": null
+        }
+      ],
+      "country": "China",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Geoeconomics, efficiency and security, and the reshaping of the world order",
+        "Industrial policy",
+        "Artificial intelligence, economic development, and the global order",
+        "New trends in international trade and international finance",
+        "Innovation, industrial upgrading, and growth in open economies",
+        "Restructuring of global value chains",
+        "Global rebalancing and the restructuring of the international monetary system",
+        "Green transition, climate policy, and international trade",
+        "Great-Power Competition and the Restructuring of the World Order"
+      ],
+      "keywords": [
+        "geoeconomics",
+        "international trade",
+        "global value chains",
+        "economic security",
+        "technological change",
+        "global governance",
+        "industrial policy",
+        "economic development",
+        "international finance",
+        "global order",
+        "restructuring",
+        "digital currencies",
+        "climate policy",
+        "growth",
+        "innovation"
       ],
       "event_kind": "Conference"
     },

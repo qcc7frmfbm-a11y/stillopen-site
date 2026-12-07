@@ -6,34 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Still Open – deadlines: Social sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-UID:deadline-66859b06676a@still-open
-DTSTAMP:20261206T093451Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Deadline: Insurgent Worlds\, Speculative Fiction\, Black Geographie
- s
-DESCRIPTION:Submission deadline: Insurgent Worlds\, Speculative Fiction\, B
- lack Geographies\nEvent: 8–11 April 2027\nCity: Albuquerque\nFormat: In 
- person\nhttps://call-for-papers.sas.upenn.edu/node/110555\nAlways check th
- e details on the organizer's website.
-TRANSP:TRANSPARENT
-URL:https://call-for-papers.sas.upenn.edu/node/110555
-END:VEVENT
-BEGIN:VEVENT
-UID:deadline-0cd6dd4d888f@still-open
-DTSTAMP:20261206T093451Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Deadline: Ethics Beyond Action
-DESCRIPTION:Submission deadline: Ethics Beyond Action\nEvent: 30 April – 
- 1 May 2027\nCity: Notre Dame\nFormat: In person\nhttp://ethics.nd.edu/ends
- \nAlways check the details on the organizer's website.
-TRANSP:TRANSPARENT
-URL:http://ethics.nd.edu/ends
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-0d1d41f5caf5@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Coping with Affective Polarization
@@ -46,7 +20,7 @@ URL:https://affective-polarization.hu-berlin.de/call-for-contributions.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-66d9d4cf6532@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: TGA - Toward General Autoformalization at AAAI-27 Bridge
@@ -59,7 +33,7 @@ URL:https://openreview.net/group?id=AAAI.org/2027/Bridge/TGA
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a4ed96a2ee29@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Environmental Ethics: Justice\, Sustainability\, and Eco(
@@ -73,7 +47,7 @@ URL:https://www.societasethica.info/2027-call-for-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d0a0f4696ce4@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: 2027 Duke Graduate Conference in Political Theory
@@ -86,7 +60,7 @@ URL:https://duke.qualtrics.com/jfe/form/SV_6LsgRFULsOnPVvE
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -102,7 +76,7 @@ URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7665e2905773@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Hannah Arendt Circle 2027
@@ -114,7 +88,7 @@ URL:https://www.thearendtcircle.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a8996819e15c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: EuroSLA 36
@@ -126,7 +100,7 @@ URL:https://eurosla36.ugent.be/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-62f3bfe1e68e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deadline: Artistic Research Exhibition (ARE 2027) — OFF GRID
@@ -139,7 +113,7 @@ URL:https://are.filmeu.eu
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a2a01c2f7662@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Social Resilience in Times of Polycrisis and Ongoing Ineq
@@ -152,8 +126,20 @@ TRANSP:TRANSPARENT
 URL:https://forms.cloud.microsoft/e/E6r7tBQHg8
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-5a4dcc83bd6f@still-open
+DTSTAMP:20261207T053440Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Kinds of Intelligence Online Graduate Conference
+DESCRIPTION:Submission deadline: Kinds of Intelligence Online Graduate Conf
+ erence\nEvent: 20 February 2027\nFormat: Online\nhttps://philevents.org/ev
+ ent/show/155021\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://philevents.org/event/show/155021
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-332598344cad@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Doing the Sciences of the Democracies: Evidences\, Interl
@@ -167,7 +153,7 @@ URL:https://ecpr.eu/Events/Event/WorkshopDetails/18128
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f0921ddbf85a@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: ECPR Joint Sessions of Workshops 2027
@@ -178,8 +164,22 @@ TRANSP:TRANSPARENT
 URL:https://ecpr.eu/JointSessions
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-73eb25b1c4d2@still-open
+DTSTAMP:20261207T053440Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Joint Sessions of Workshops
+DESCRIPTION:Submission deadline: Joint Sessions of Workshops\nEvent: 1–4 
+ June 2027\nCity: Trieste\nFormat: In person\nhttps://r.pr.ecpr.eu/mk/mr/sh
+ /WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9PKEK\nAlways check the details o
+ n the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://r.pr.ecpr.eu/mk/mr/sh/WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9
+ PKEK
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-db53979e2d86@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Transatlantic Slavery and the Archive Conference
@@ -193,7 +193,7 @@ URL:https://royalhistsoc.org/calendar/transatlantic-slavery-and-the-archive
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2588c4a873b9@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Love\, Actually? Eros and Intimacy in Arts-Based Research
@@ -206,7 +206,7 @@ URL:https://labrc.co.uk/2026/11/19/love-actually/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6fbe8921c2a1@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Nagoya Forum on the Philosophy of Engineering 2027: Engin
@@ -222,7 +222,7 @@ URL:https://x.gd/ryKdH
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-650411283869@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Postcolonial\, decolonial\, authentic? (Re-)imagining tou
@@ -238,7 +238,7 @@ URL:https://www.uni-potsdam.de/en/romanistik-uth/1/projekte/language-and-to
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-16d94b3479c0@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Graduate Workshop in the Political Philosophy of Work
@@ -251,7 +251,7 @@ URL:https://www.upf.edu/web/philwork/graduateworkshop
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-43ba30b6bf12@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Vienna Spring Symposium 2027
@@ -265,7 +265,7 @@ URL:https://militarysociety.org/news/call-for-papers-icmh-anda-vienna-sprin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-edbde09d151e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 7th Annual NYU Philosophical Bioethics Workshop
@@ -278,7 +278,7 @@ URL:https://forms.gle/iuVc697bzhqCSmQj8
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2262846f26c6@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Lust auf Zerstörung? Wurzeln menschlicher Destruktivitä
@@ -294,7 +294,7 @@ URL:https://soziologie.de/call-for-papers/news/article/default-06186eeea2d9
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7e4231872bf4@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 2027 Nordic Association for American Studies
@@ -307,7 +307,7 @@ URL:https://sites.google.com/view/daasdk/events/upcoming-events?authuser=0
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-819d1b9520b7@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Recentering the Margins of the World Economy in Past and 
@@ -325,7 +325,7 @@ URL:https://leibniz-ios.de/wissen-vermitteln/aktuelles/newsdetail/ios-jahre
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-60141c58b229@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: For a Global Intellectual History of Education
@@ -340,7 +340,7 @@ URL:https://www.geschkult.fu-berlin.de/e/fmi/bereiche/global_history/news/2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-720cbf94728b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Annual Graduate Workshop: Historical Study of States and 
@@ -356,7 +356,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLScFiUY-pnrf4FZACZMc7X4TouXJwyn
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-38d7e97afe3f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Gossip: A Multidisciplinary Conference
@@ -371,7 +371,7 @@ URL:https://royalhistsoc.org/calendar/gossip-a-multidisciplinary-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b5c9634afd07@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Femmes et football France 2019–Brésil 2027 : progressi
@@ -384,23 +384,8 @@ TRANSP:TRANSPARENT
 URL:https://calenda.org/1446432
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-5313dbb25e15@still-open
-DTSTAMP:20261206T093451Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: Futures Research Best Graduate Student Paper Award
-DESCRIPTION:Submission deadline: Futures Research Best Graduate Student Pap
- er Award\nEvent: 4–10 July 2027\nCity: Gwangju\nFormat: In person\nhttps
- ://www.isa-sociology.org/research-networks/research-committees/rc07-future
- s-research/award-for-best-graduate-student-paper\nAlways check the details
-  on the organizer's website.
-TRANSP:TRANSPARENT
-URL:https://www.isa-sociology.org/research-networks/research-committees/rc0
- 7-futures-research/award-for-best-graduate-student-paper
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-e57d403ac99f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: AI\, Digital Media\, Art and Creative Education
@@ -413,7 +398,7 @@ URL:https://amps-research.com/conference/teaching-research-oxford/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-41160db275a5@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: TOMATO²
@@ -425,7 +410,7 @@ URL:https://davidfaraci.com/tomato2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-178b844e2e6e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 2027 Congress of Logic\, Methodology and Philosophy of Sc
@@ -439,7 +424,7 @@ URL:https://clmpst2027.org/call-for-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c4afb57facf9@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: CLMPST 2027: The 18th edition of the International Congre
@@ -453,7 +438,7 @@ URL:https://clmpst2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e24b8ee5e4cb@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: 2027 Injury Prevention Research Summit
@@ -466,7 +451,7 @@ URL:https://injurycenter.umich.edu/2027-injury-prevention-research-summit/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b6144f50c37e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Technologischer Autoritarismus Analysen\, Kritik\, Altern
@@ -480,7 +465,7 @@ URL:https://emancipatory.technology/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2e367bfd5468@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Active learning and foreign policy: Games\, pedagogy\, an
@@ -496,7 +481,7 @@ URL:https://www.bisa.ac.uk/news/call-workshop-participants-active-learning-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-71f0e778eb0b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Digital BAAS 2027 Conference Call for Papers
@@ -511,7 +496,7 @@ URL:https://networks.h-net.org/group/announcements/20171039/digital-baas-20
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bb5fcd7545b2@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Difficult Dialogues National Resource Center Biennial Con
@@ -525,7 +510,7 @@ URL:https://www.difficultdialogues.org/2027-biennial-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0487f5263f56@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: AI/Technology for Democratic Information-Flows Workshop (
@@ -539,7 +524,7 @@ URL:https://forms.gle/KYdzasuE8UhJNEsr6
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d05c00a93a5a@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: North American Summer School in Logic\, Language\, and In
@@ -553,7 +538,7 @@ URL:https://salogan.github.io/nasslli2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-18542273f3b6@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Écrire depuis l’exil\, dire la blessure : l’œuvre t
@@ -569,7 +554,7 @@ URL:https://africanlit.org/cfp-ecrire-depuis-lexil-dire-la-blessure-loeuvre
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-95db52cac866@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: The Function of Humour: A Transdisciplinary Conference
@@ -581,7 +566,7 @@ URL:https://forms.gle/6maWcUFRybavEZYb7
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-70cbf6c716fc@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Destination Management and Mobility Justice for Sustainab
@@ -599,7 +584,7 @@ URL:https://www.gonzaga.edu/gonzaga-in-florence/public-events/conferences/d
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d36cdc53c86f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: 45th West Coast Conference on Formal Linguistics
@@ -612,7 +597,7 @@ URL:https://wccfl45.github.io/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3636f41268b9@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: 4° International Conference Renaissance in Economics 202
@@ -627,8 +612,19 @@ URL:https://festivalnazionaleconomiacivile.it/renaissance-in-economics/home
  -renaissance-in-economics/
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-5619e0b1b22e@still-open
+DTSTAMP:20261207T053440Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: AI and Sovereignty
+DESCRIPTION:Submission deadline: AI and Sovereignty\nhttps://callsforpapers
+ .exetasis.net/\nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://callsforpapers.exetasis.net/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-6545abc9bd56@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Imagining Europe: Representations of European Countries i
@@ -641,7 +637,7 @@ URL:https://calenda.org/1448653
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-02e45dec2d04@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Journée d’étude : Appréhender les enjeux relatifs à
@@ -657,7 +653,7 @@ URL:https://marronnages.org/index.php/revue/issue/view/3
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a0fb3eaf3ddb@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Property\, Capital\, and the Making of Class in African A
@@ -675,7 +671,7 @@ URL:https://www.uni-erfurt.de/en/philosophische-fakultaet/seminare-professu
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-364d8acceb04@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: ESPAnet 2027 – Celebrating 25 Years of Social Policy Re
@@ -689,7 +685,7 @@ URL:https://app.oxfordabstracts.com/stages/84219/submitter
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-789227cf06fe@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Economic Policy in an Era of Compounded Climatic\, Geopol
@@ -705,7 +701,7 @@ URL:https://editorialexpress.com/cgi-bin/conference/conference.cgi?action=l
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-29605edc9a9d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: Rethink Church Space
@@ -717,7 +713,7 @@ URL:https://arthist.net/archive/58061
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8d476e9d8068@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Navigating Systemic Chaos: Hegemony\, Crises and the Tran
@@ -733,7 +729,7 @@ URL:https://forms.gle/jzTe9MTKLeK59cr58
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8400788793c8@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: 1st Annual Conference on Serious Games for Language Learn
@@ -747,7 +743,7 @@ URL:https://depts.washington.edu/nwallt/conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-870d51f2926b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Serious Games for Language Learning in Educational Contex
@@ -761,7 +757,7 @@ URL:https://depts.washington.edu/nwallt/conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5b79bc6197e3@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Vital Frontiers: Political Myth and Apocalyptic Imaginari
@@ -777,7 +773,7 @@ URL:https://www.ru.nl/en/about-us/events/vital-frontiers-political-myth-and
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-df4b8538d9ad@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Social Norms: Ontology\, Applications and Critique
@@ -790,7 +786,7 @@ URL:https://philevents.org/event/show/155445
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-78d3c06ee350@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: 8th International Young Finance Scholars Conference 2027
@@ -804,7 +800,7 @@ URL:https://www.sussex.ac.uk/collaborate/events/iyfs-conference/submit-pape
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c1485f758202@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Methods Matter! Methodological Perspectives on Postcoloni
@@ -818,7 +814,7 @@ URL:https://www.hsozkult.de/event/id/event-165921
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c1d11f8ea676@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Objectivity across the Sciences
@@ -830,7 +826,7 @@ URL:https://www.shanyafeng.com/obj27
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ae5caa5a1f44@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: The Biennial Conference of the Asian Network for the Phil
@@ -845,7 +841,7 @@ URL:https://app.oxfordabstracts.com/stages/83237/submitter
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7354a5f6ab15@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Economic Cosmologies and Ethics in Islamic Scholarship
@@ -860,7 +856,7 @@ URL:https://www.cilecenter.org/public-outreach/announcements/call-papers-re
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a24c20ebb3a7@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Linguistic Variation in Romance-based Creole Languages
@@ -875,7 +871,7 @@ URL:https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/C
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8ead1e53956d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Florida State University's Minorities and Philosophy Annu
@@ -889,7 +885,7 @@ URL:https://fsu.qualtrics.com/jfe/form/SV_dd0zXHYpBX0VFL8
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3a7d5b51b7ee@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: LSA 2027
@@ -901,7 +897,7 @@ URL:https://www.lagosstudies.org/lsa-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-31e6b4e95443@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Deadline: 3. und 4. Generation von Nachkommen nationalsozialistisch
@@ -917,7 +913,7 @@ URL:https://www.hsozkult.de/event/id/event-165998
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b8a91e472c46@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: L’Union européenne et le développement du droit inter
@@ -931,7 +927,7 @@ URL:https://calenda.org/1448921
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e895798dee7e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: The European Union and the development of international l
@@ -947,7 +943,7 @@ URL:https://cedin.parisnanterre.fr/index.php/2026/11/26/septieme-journee-da
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f608745b6b48@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Shared Society in the Post-Ottoman World
@@ -962,7 +958,7 @@ URL:https://networks.h-net.org/group/announcements/20171181/call-presentati
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e1fa30d11256@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Mit Widersprüchen forschen. Potentiale der Dialektik fü
@@ -979,7 +975,7 @@ URL:https://soziologie.de/call-for-papers/news/article/mit-widerspruechen-f
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3bc8a593044d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Intelligence artificielle : style(s)\, langue(s) et langa
@@ -993,7 +989,7 @@ URL:https://linguistlist.org/issues/37/4071/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-017a742b6c11@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: West Indies Economic Conference
@@ -1006,7 +1002,7 @@ URL:https://inomics.com/conference/west-indies-economic-conference-1555399
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-664ad6aea80f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: 18th European Graduate Network Conference
@@ -1021,7 +1017,7 @@ URL:https://www.lse.ac.uk/european-institute/news/2026-27/the-european-inst
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5b98feef6d82@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Welfare & Policy Conference #3
@@ -1033,7 +1029,7 @@ URL:https://wapsociety.org/event/wap3
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4e9b218b0f28@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Contested Healthcare: Actors\, Negotiations\, and Medical
@@ -1047,7 +1043,7 @@ URL:https://nomadit.co.uk/conference/ecas2027/p/20884
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d0b6bfc53413@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: 2027 Symposium of the Applied Rhetoric Collaborative
@@ -1060,7 +1056,7 @@ URL:https://call-for-papers.sas.upenn.edu/node/110662
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-19b5fb77c420@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: re:publica 27
@@ -1074,7 +1070,7 @@ URL:https://www.re-publica.com/de/news/der-call-participation-zur-republica
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3a0200d6f58c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Combating Harmful Stereotyping: A Cross-Disciplinary Appr
@@ -1088,7 +1084,7 @@ URL:https://combatstereo.sciencesconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6b15f1b85798@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Last Seen: Visual Histories of Deportation Across Europe
@@ -1103,7 +1099,7 @@ URL:https://ushmmfellowships.smapply.io/prog/last_seen_visual_histories_of_
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2248367ca678@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: 2027 on-line CHORD seminars on ‘Retailing and Distribut
@@ -1117,7 +1113,7 @@ URL:https://retailhistory.wordpress.com/2026/10/07/cfp2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f917882c7ef3@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Workshop in Empirical Macroeconomics
@@ -1131,7 +1127,7 @@ URL:https://liechtenstein-institut.li/en/news/call-for-papers-workshop-empi
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b3c027fb05bb@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Beyond the Monument: The 70th Anniversary of the Auschwit
@@ -1147,7 +1143,7 @@ URL:https://berlin.instytutpileckiego.pl/de/news/call-for-papers-beyond-the
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8b8c4629bba7@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: 10th Nordic Regional Studies Association (NoRSA) Conferen
@@ -1161,7 +1157,7 @@ URL:https://www.norsa2027.aau.dk/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-be78b8b454cc@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Boulder Summer Conference on Consumer Financial Decision 
@@ -1177,7 +1173,7 @@ URL:https://www.colorado.edu/business/centers/center-research-consumer-fina
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5477502ce24a@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Gender\, Corporeality & Disembodiment in the Online Lingu
@@ -1190,7 +1186,7 @@ URL:https://sites.google.com/v
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-09b4c19e99ae@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: International Conference DICAS 2027
@@ -1202,7 +1198,7 @@ URL:https://id.letras.up.pt/dicas/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7e96fce65fc7@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: 20th RGS Doctoral Conference 2027
@@ -1215,7 +1211,7 @@ URL:https://conference.rgs-econ.org/program.html?edition=3
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9b7d7c467f4e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: ICon-MaSTEd 2027
@@ -1227,7 +1223,7 @@ URL:https://icon-masted.easyscience.education/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bdb16c503a1c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Crafting Judaism. Production\, Trade\, and Styles of Jewi
@@ -1241,7 +1237,7 @@ URL:http://www.injoest.ac.at/en
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-41790010097b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Digital Parenting: Governing Children\, Governing Parents
@@ -1254,7 +1250,7 @@ URL:https://tcc2027.care-taiwan.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bdde29aa3e9c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Düsseldorfer Forum Politische Kommunikation (DFPK)
@@ -1272,7 +1268,7 @@ URL:https://www.dvpw.de/informationen/call-papers/details?tx_bcacademiceven
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-568e1e295df5@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Düsseldorfer Forum für Politische Kommunikation
@@ -1287,7 +1283,7 @@ URL:https://soziologie.de/call-for-papers/news/article/duesseldorfer-forum-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-952ee4342584@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: ACM Multimedia Systems Conference 2027
@@ -1301,7 +1297,7 @@ URL:https://creativetechnologieslab.xyz/workshops/human-centered-multimedia
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8a60f2fb8810@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Mediating New Worlds: The Transformative Power of Theory 
@@ -1315,7 +1311,7 @@ URL:https://forms.gle/qfkr7NLc2RGZhTqG6
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-46966064fde8@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: University:Future Festivals 2027
@@ -1329,7 +1325,7 @@ URL:https://festival.hfd.digital/de/universityfuture-festival-2027_call-for
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-cb0f13234b59@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Teaching and taking action in rural areas
@@ -1342,7 +1338,7 @@ URL:https://symposium-rural.sciencesconf.org/?lang=en
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ef57251c5e26@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: 3rd Workshop on Ecology\, Environment\, and Natural Langu
@@ -1356,7 +1352,7 @@ URL:https://nlp4ecology2027.di.unito.it/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-fbe61dbe9d40@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Sorties de guerre en Océanie\, 1767-1945
@@ -1369,7 +1365,7 @@ URL:https://calenda.org/1446689
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d77d8670ba15@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Deadline: ECREA OSC Conference 2027: From the Ground Up – How Com
@@ -1384,7 +1380,7 @@ URL:https://www.comunicacio.urv.cat/en/research/ecrea-osc/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7af15bcd0103@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Postgraduate Network (PGN) Conference 2027: Emerging voic
@@ -1401,7 +1397,7 @@ URL:https://www.bisa.ac.uk/news/call-papers-bisa-postgraduate-network-pgn-a
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-cb235373586b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Conversations 2027
@@ -1415,7 +1411,7 @@ URL:https://www.dal.ca/faculty/health/socialwork/news-events/conversations-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-31b096cf0d4d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: In the Works: Emerging Scholars on Technology and Society
@@ -1430,7 +1426,7 @@ URL:https://forms.gle/fc6fbXsZmeMw6WAu7
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-96aaf97e4d4a@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: The 69th Annual Conference of the World Social Science As
@@ -1444,7 +1440,7 @@ URL:https://www.wssaconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7b9182c1aa55@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Evaluating Labor Market Policies: Methods and Results
@@ -1459,7 +1455,7 @@ URL:https://crest.science/call-for-papers-3rd-crest-ifau-workshop-evaluatin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d23b13f00efa@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Objects of knowledge
@@ -1474,7 +1470,7 @@ URL:https://comm.ku.dk/research/information-technology-and-connections/even
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-092070df550b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: PARISHES & COUNCILS IN EUROPE AND BEYOND: Twenty-Fifth Wa
@@ -1488,7 +1484,7 @@ URL:http://go.warwick.ac.uk/my-parish/parishsymposia/councils/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3485f9fcd621@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Twenty-Fifth Warwick Symposium on Parish Research
@@ -1501,7 +1497,7 @@ URL:https://warwick.ac.uk/fac/cross_fac/myparish/parishsymposia/councils/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-06bd7d150467@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Emerging Technologies and Environmental Politics: Re-Imag
@@ -1515,7 +1511,7 @@ URL:https://www.ecrea.eu/event-6939403
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-29cdcacd7461@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: 1. Internationale Nutzerkonferenz der GLEN Studie
@@ -1528,7 +1524,7 @@ URL:http://www.glen-studie.de/events
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-55b792eca19a@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Biennial International Conference of the Society for Phil
@@ -1544,7 +1540,7 @@ URL:https://www.4tu.nl/ethics/news/biennial-international-conference-of-the
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-48b201795717@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Huitième congrès de l’Association pour les études su
@@ -1558,7 +1554,7 @@ URL:https://calenda.org/1446143
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-05eebd52bede@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: La guerre en archéologie\, l’archéologie en guerre : 
@@ -1573,7 +1569,7 @@ URL:https://www.aeges.fr/congres-2027-lille/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0de805836541@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Social Policy in an Age of Uncertainty: European and Glob
@@ -1587,7 +1583,7 @@ URL:https://socialpol2027.sciencesconf.org/resource/page/id/1
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-275c3684556b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Resources and Their Histories
@@ -1601,7 +1597,7 @@ URL:https://www.icohtec.org/2026/11/29/call-for-papers-resources-and-their-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-63fbf11b1f91@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Global Histories of Working Women. Gender\, Labor and the
@@ -1615,7 +1611,7 @@ URL:https://www.hsozkult.de/event/id/event-165989
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-11d7dc873051@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: AAC – Congrès de Tours – 2027 – Surveillances et 
@@ -1631,7 +1627,7 @@ URL:https://afs-socio.fr/aac-congres-de-tours-2027-surveillances-et-emancip
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-65f34af4e6ae@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Libertés et émancipations des individus au sein de la f
@@ -1644,7 +1640,7 @@ URL:https://calenda.org/1447792
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-131108e87a65@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Deadline: 12th LEER Conference Education Economics
@@ -1658,7 +1654,7 @@ URL:https://feb.kuleuven.be/drc/LEER/leer-conference-2027/abstract-submissi
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aa0c6b6217be@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Deadline: Ozarks Studies Association Annual Meeting
@@ -1672,7 +1668,7 @@ URL:https://networks.h-net.org/group/announcements/20171296/ozarks-studies-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6255a8f6381d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Deadline: La police camerounaise hier\, aujourd’hui et demain
@@ -1685,7 +1681,7 @@ URL:https://calenda.org/1447627
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f513ad4a9c92@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Deadline: Femmes en mouvement : réseaux interurbains et enjeux pol
@@ -1703,7 +1699,7 @@ URL:https://www.fabula.org/actualites/138311/femmes-en-mouvement-reseaux-in
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2d7d6385b317@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Deadline: Revolution and Empire in the 1830s: The Adriatic\, the Me
@@ -1719,7 +1715,7 @@ URL:https://royalhistsoc.org/calendar/cfp-revolution-and-empire-in-the-1830
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-20734a0730a6@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Imaginaires contemporains de la route. Arts\, littératur
@@ -1735,7 +1731,7 @@ URL:https://www.fabula.org/actualites/138262/imaginaires-contemporains-de-l
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7a80016a7600@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: ‘Watchful’ Women: Transnational Right-Wing and Social
@@ -1753,7 +1749,7 @@ URL:https://royalhistsoc.org/calendar/call-for-papers-watchful-women-transn
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4113cad88755@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Centering the Human in Networked Activism: Care\, Vulnera
@@ -1769,7 +1765,7 @@ URL:https://cts.ku.dk/projects/to-use-or-not-to-use/events/ica-2027-preconf
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-83b4d3373ce2@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: Growth\, Innovation and Geopolitics in Competition Law
@@ -1783,7 +1779,7 @@ URL:https://www.tickettailor.com/events/schooloflawuniversityofleeds/253490
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-28ecdb1ba0dd@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Eleventh Annual Mergers and Acquisitions Research Centre 
@@ -1799,7 +1795,7 @@ URL:https://inomics.com/conference/eleventh-annual-mergers-and-acquisitions
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c518bc200a33@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Fair Share? Intergenerational Justice in Transnational Pe
@@ -1815,7 +1811,7 @@ URL:https://www.ghi-dc.org/events/event/date/fair-share-intergenerational-j
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e3bcd12cd799@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Movement / Mouvement / Bewegung / Movimento—University 
@@ -1832,7 +1828,7 @@ URL:https://networks.h-net.org/group/announcements/20171353/cfp-movement-mo
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a69875abeadf@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Performance\, Mutating Archives and Fugitive Museographie
@@ -1846,7 +1842,7 @@ URL:https://curadoriayperformance.com/cfp-desviar-la-atencion/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-1635af1cb634@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline: Europe in the World
@@ -1861,7 +1857,7 @@ URL:https://councilforeuropeanstudies.org/opportunities/call-for-papers-ecr
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-05ea9aa18003@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline: RSA Annual Conference 2027
@@ -1873,7 +1869,7 @@ URL:https://www.regionalstudies.org/events/2027ac/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3f19a3eac305@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 2027 Conference on the Economics of Crime and Justice
@@ -1888,7 +1884,7 @@ URL:https://bfi.uchicago.edu/events/event/2027-conference-on-the-economics-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e22d6c0481e7@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 22nd International Conference on Pensions\, Insurance\, a
@@ -1902,7 +1898,7 @@ URL:https://international-pension-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-de66260c1c57@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 48th International Child Phonology Conference
@@ -1915,7 +1911,7 @@ URL:https://linguistlist.org/issues/37/4010/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ce4681da83a6@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Voices and Silences in the Lives and Histories of Women R
@@ -1929,7 +1925,7 @@ URL:https://historyofwomenreligious.org/call-for-papers-2025/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3dba3e637df0@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: 8th International Conference on Public Policy
@@ -1942,7 +1938,7 @@ URL:https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2e93fb979589@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Configurational and Mechanistic Public Policy Analysis
@@ -1957,7 +1953,7 @@ URL:https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/panel-lis
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bda3a76da48e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Muslims of the UK and Europe Symposium 2027
@@ -1971,7 +1967,7 @@ URL:https://www.cis.cam.ac.uk/homepage/muslims-of-the-uk-and-europe-2027-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c2aa07601073@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Deadline: The Problem of Piracy V: An Interdisciplinary Conference 
@@ -1986,7 +1982,7 @@ URL:https://www.problemofpiracy.com
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e9e02690217b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: CERNAI Workshop on Normative Generics
@@ -1998,7 +1994,7 @@ URL:https://linguistlist.org/issues/37/3985/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-609dbd4b6989@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Bilkent History Graduate Symposium
@@ -2010,7 +2006,7 @@ URL:https://lucazavagno.wordpress.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0684833b2f5b@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Les iconomythes : imaginaires de l’altérité et rappor
@@ -2026,7 +2022,7 @@ URL:https://rirra21.www.umpv.fr/fr/news/aac-je-les-iconomythes-imaginaires-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c109ab290712@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: ifo Dresden Workshop on Macroeconomics and International 
@@ -2041,8 +2037,23 @@ URL:https://www.ifo.de/veranstaltung/2027-04-22/ifo-dresden-workshop-macroe
  conomics-international-finance-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-8a456442b053@still-open
+DTSTAMP:20261207T053440Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 6th IMA–OR Society Conference on Management Mathematics
+DESCRIPTION:Submission deadline: 6th IMA–OR Society Conference on Managem
+ ent Mathematics\nEvent: 29–30 April 2027\nCity: Manchester\nFormat: In p
+ erson\nhttps://www.theorsociety.com/ORS/Event_Display.aspx?EventKey=IMA26&
+ WebsiteKey=c1745213-aec0-45e5-a960-0ec98ebabd4e\nAlways check the details 
+ on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://www.theorsociety.com/ORS/Event_Display.aspx?EventKey=IMA26&Webs
+ iteKey=c1745213-aec0-45e5-a960-0ec98ebabd4e
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-842c372f8674@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 7th International Conference on the Entrepreneurial Ecosy
@@ -2056,7 +2067,7 @@ URL:https://calenda.org/1446591
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-89d041ef90c5@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 14. Workshop zur Jugendbewegungsforschung
@@ -2070,7 +2081,7 @@ URL:https://www.burgludwigstein.de/forschen/veranstaltungen/workshop-jugend
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-26f30a6ec656@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: The Future of Recovery Studies
@@ -2082,7 +2093,7 @@ URL:https://sites.utu.fi/readingrecovery/workshop/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6199b82e1d2c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Great Expectations
@@ -2096,7 +2107,7 @@ URL:https://www.lse.ac.uk/economic-history/seminars/workshops/2026-27/great
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b032849f9b09@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Workshop Liberalismus im Konflikt. Konstellationen der Li
@@ -2110,7 +2121,7 @@ URL:https://www.hsozkult.de/event/id/event-165930
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4e9b47fa0703@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 2nd Piraeus International Economics Conference (PIEC)
@@ -2122,7 +2133,7 @@ URL:https://piec.gr/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-cec9f23474c9@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Rechtsautoritäre Zukunftsentwürfe zwischen Technofuturi
@@ -2138,7 +2149,7 @@ URL:https://soziologie.de/call-for-papers/news/article/rechtsautoritaere-zu
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-10f8e9d35ecb@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Linguistics Prague 2027: Corpus Section
@@ -2151,7 +2162,7 @@ URL:https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e33fd32ff7f8@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Linguistics Prague 2027: Psycholinguistics Section
@@ -2164,7 +2175,7 @@ URL:https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9344a5e92154@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Military Welfare History Network conference
@@ -2177,7 +2188,7 @@ URL:https://militarywelfarehistory.com/2027-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e3830e457042@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: ECER 2027 - Call for Proposals & Network Calls
@@ -2192,7 +2203,7 @@ URL:https://eera-ecer.de/conferences/ecer-2027-debrecen/ecer-2027-call-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4c0e295f2c7e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 2027 ESIL Annual Conference on "International Law and Fut
@@ -2206,7 +2217,7 @@ URL:https://esil2027.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3ee8ff14060e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Intersecting Inequalities: Race\, Gender\, and Neoliberal
@@ -2222,7 +2233,7 @@ URL:https://www.intersectional-inequalities.de/english/migration-governance
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a7e78afafe07@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Vive la crise?! Autonomy and Heterodoxy in and of the Soc
@@ -2238,7 +2249,7 @@ URL:https://cmb.hu-berlin.de/meldungen/vive-la-crise-autonomy-and-heterodox
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-fe2bea63583e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 2nd International Health Humanities Conference
@@ -2251,7 +2262,7 @@ URL:https://indico.xjtlu.edu.cn/e/ihhc2027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6797a3f8e6bd@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Borders Under the Microscope: Methodologies in Border Stu
@@ -2264,7 +2275,7 @@ URL:https://calenda.org/1446951
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ae0f9c867078@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Language Assessment Research Conference 2027
@@ -2277,7 +2288,7 @@ URL:https://sites.google.com/hawaii.edu/larc2027/call-for-proposals
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ef50746a6495@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: International Scientific Conference - Political Socializa
@@ -2294,7 +2305,7 @@ URL:https://www.ipsa.org/na/event/international-scientific-conference-polit
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7b6b3d6f5dfc@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Workshop on High-Frequency Financial Econometrics
@@ -2307,7 +2318,7 @@ URL:https://uni-freiburg.de/econ-econometrics/workshop-spring-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ce32a144ac3f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Comprendre l’ironie : entre psycholinguistique et didac
@@ -2321,7 +2332,7 @@ URL:https://calenda.org/1447731
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-933d4bea7e75@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: 2027 North American Summer Meeting
@@ -2334,7 +2345,7 @@ URL:https://www.jhu.edu/conferences/2027-north-american-summer-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-db7c71a03c3a@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Minor Finnic Languages
@@ -2346,7 +2357,7 @@ URL:https://linguistlist.org/issues/37/4018/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d8f89e62f056@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Writing Scottish Japan
@@ -2358,7 +2369,7 @@ URL:https://forms.gle/VZtVprbGTt5vQR8Z7
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-31dd47cddf7c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Conservation and Contagion: Nature Protection\, Biodivers
@@ -2373,7 +2384,7 @@ URL:https://conserveglobalhealth.org/s/conserving-global-health/page/home
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-dcbe6cb17451@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Les mondes imaginaires\, des outils pour questionner les 
@@ -2390,7 +2401,7 @@ URL:https://www.fabula.org/actualites/138122/les-mondes-imaginaires-des-out
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f95db035ec7f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Cold Wars\, Old and New: Taiwan\, the PRC\, the US and th
@@ -2406,7 +2417,7 @@ URL:https://www.nottingham.ac.uk/research/groups/taiwan-research-hub/events
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b48c01e362f5@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Lavender Languages and Linguistics 33
@@ -2419,7 +2430,7 @@ URL:https://www.lavlang33.uni-hamburg.de/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ad622a029c8c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Rethinking Latin America and the Caribbean in the Light o
@@ -2435,7 +2446,7 @@ URL:https://lascasianstudies.org/conference
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8cd4b1250e32@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Deadline: 11th Annual Conference on the History of Recent Social Sc
@@ -2449,7 +2460,7 @@ URL:https://hisress.org/cfp
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f8957eac782c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Deadline: The Twenty-Eighth ACM Conference on Economics and Computa
@@ -2463,7 +2474,7 @@ URL:https://ec27.sigecom.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f266ff0a2b5d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Deutsche Aufrüstung
@@ -2475,7 +2486,7 @@ URL:https://www.prokla.de/index.php/PROKLA/de/callforpapers
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7ca91989193e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: Lives in Transition. Rethinking Biographic Approaches to 
@@ -2489,7 +2500,7 @@ URL:https://forms.gle/tXmZ4BQPeNCfAUmB8
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-789d63c4194d@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Deadline: 14th European Workshops in International Studies
@@ -2502,7 +2513,7 @@ URL:https://eisa-net.org/ewis-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f6102cf92727@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: 7th Benjamin V. Cohen Peace Conference
@@ -2515,7 +2526,7 @@ URL:https://www.ipsa.org/na/event/7th-benjamin-v-cohen-peace-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3a2f3ad20290@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Sociology of Religion Annual Conference 2027
@@ -2529,7 +2540,7 @@ URL:https://www.britsoc.co.uk/events/key-bsa-events/sociology-of-religion-a
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-05cac7935f85@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Der Krieg in Afghanistan wird Geschichte
@@ -2542,7 +2553,7 @@ URL:https://www.hsozkult.de/event/id/event-166049
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-683f31805b52@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Active Territories: Sport and Leisure Conference 2027
@@ -2555,7 +2566,7 @@ URL:https://atsl-eklore.sciencesconf.org/?lang=en
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-400be148998c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: International Workshop on Empirical and Psycholinguistic 
@@ -2569,7 +2580,7 @@ URL:https://linguistlist.org/issues/37/3941/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6502f1fbf752@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: 2027 Cambridge Graduate Conference in Political Thought a
@@ -2586,7 +2597,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLScUtei3mGpuPpMFELiOPZYSutdl4Cw
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-731814320dae@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Social Norms Conference 2027
@@ -2598,8 +2609,23 @@ TRANSP:TRANSPARENT
 URL:https://www.suz.uzh.ch/en/SocialNorms_MonteVerita.html
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-e397510f371f@still-open
+DTSTAMP:20261207T053440Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Empire in the Making. Materiality\, Meaning and (anti-)Im
+ perial Production
+DESCRIPTION:Submission deadline: Empire in the Making. Materiality\, Meanin
+ g and (anti-)Imperial Production\nEvent: 30 September – 2 October 2027\n
+ City: Freiburg im Breisgau\nFormat: In person\nhttps://uni-freiburg.de/emp
+ ires/annual-conference-2027/\nAlways check the details on the organizer's 
+ website.
+TRANSP:TRANSPARENT
+URL:https://uni-freiburg.de/empires/annual-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-02c8f59167f8@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Interdisziplinäres Monatskolloquium des International Ce
@@ -2613,7 +2639,7 @@ URL:https://www.uni-marburg.de/de/icwc/veranstaltungen/zentrumskolloquien
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-81b3c6fa942e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Wandering Theologies
@@ -2624,7 +2650,7 @@ URL:https://calenda.org/1447657
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8f66025678da@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Deadline: 20th Pan-European Conference on International Relations
@@ -2637,7 +2663,7 @@ URL:https://eisa-net.org/pec-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a49827625670@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Deadline: Parallel (Hi)Stories? Memory Activism among Jewish and No
@@ -2653,7 +2679,7 @@ URL:https://www.hsozkult.de/event/id/event-166074
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9fc1ffc790c4@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Deadline: Crypto Asset Lab Conference 2027 – Living in hybrid fin
@@ -2667,7 +2693,7 @@ URL:https://cryptoassetlab.unimib.it/cal-conference/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-18ba98043ec6@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Deadline: Sacred Arts 2027: Exploring the Spiritual Dimensions of A
@@ -2681,7 +2707,7 @@ URL:https://forms.gle/1zcmr3koS2Gq4T5c6
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7bd38120ef92@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Future of Journalism Conference 2027
@@ -2693,7 +2719,7 @@ URL:https://lnkd.in/eXQXHpsj
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-23902e0e82e4@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: When Firms Train: Workshop on Effects of Apprenticeship a
@@ -2709,7 +2735,7 @@ URL:https://www.business.uzh.ch/en/research/professorships/personneleconomi
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6b141722bee8@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: (Re)Making the (Art) World: Contemporary Fiction and Cult
@@ -2724,7 +2750,7 @@ URL:https://call-for-papers.sas.upenn.edu/node/110625
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2ee187208a7e@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Geschichte der Luftrüstung in Deutschland von 1920 bis 1
@@ -2738,7 +2764,7 @@ URL:https://www.hsozkult.de/event/id/event-166020
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-da3a2d510edd@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Workshop on the Effects of Multilingualism on Language Le
@@ -2752,7 +2778,7 @@ URL:https://linguistlist.org/issues/37/4073/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b2ae418f8c6c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: 2027 Druze Conference: “Druze in the Levant and the Dia
@@ -2767,7 +2793,7 @@ URL:https://druze.ku.edu/2027druzeconference
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-45bc10731698@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: 16th PhD Student Conference in Macroeconomics
@@ -2781,7 +2807,7 @@ URL:https://economix.fr/fr/colloques-et-workshops/16th-phd-student-conferen
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0e3699bd12a4@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: ifo Dresden Workshop on Labor Economics and Social Policy
@@ -2795,8 +2821,22 @@ URL:https://www.ifo.de/veranstaltung/2027-06-10/16th-ifo-dresden-workshop-l
  abor-economics-and-social-policy
 END:VEVENT
 BEGIN:VEVENT
+UID:deadline-fe43f60bad64@still-open
+DTSTAMP:20261207T053440Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Unrest and violence in the Netherlands and northern Germa
+ ny at the beginning of the 13th century
+DESCRIPTION:Submission deadline: Unrest and violence in the Netherlands and
+  northern Germany at the beginning of the 13th century\nEvent: 12–13 Nov
+ ember 2027\nCity: Coevorden\nFormat: In person\nhttps://onsridderspoor.nl/
+ \nAlways check the details on the organizer's website.
+TRANSP:TRANSPARENT
+URL:https://onsridderspoor.nl/
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-1f69082f6537@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Deadline: MINE STORY — Mining and Industrial Heritage
@@ -2811,7 +2851,7 @@ URL:https://www.icohtec.org/2026/11/15/call-for-papers-mine-story-mining-an
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3fb7961560e0@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: Theoretical Aspects of Rationality & Knowledge (TARK 2027
@@ -2825,7 +2865,7 @@ URL:https://www.cs.cas.cz/tark2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-979207dde009@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Translation\, Interpreting & Culture 2027 – Diversity\,
@@ -2839,7 +2879,7 @@ URL:https://www.tic-conference.eu/en/aims-and-purpose/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-797d8c47d79c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: 'Gay Paree' in Print: The Transnational Production and Ci
@@ -2855,7 +2895,7 @@ URL:https://corpus.u-picardie.fr/actualites-corpus/cfp-vie-parisienne-mondi
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-bcc8c418ef75@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Deadline: Antifeminismus als Demokratiehindernis. Antidemokratische
@@ -2869,7 +2909,7 @@ URL:https://frauen-und-geschichte.de/website.php
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-69547d8e85e0@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline: 11. Dortmunder Symposium der Empirischen Bildungsforschun
@@ -2883,7 +2923,7 @@ URL:https://ifs.ep.tu-dortmund.de/symposium
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7c52be0535b8@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline: 4th ABS World Conference
@@ -2895,7 +2935,7 @@ URL:https://absworld2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0140b3b36f19@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Deadline: The 9th Nordic Interdisciplinary Conference on Discourse 
@@ -2909,7 +2949,7 @@ URL:https://nors.ku.dk/english/calendar/2026/nordisco/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9c8611b826e2@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Zagreb Applied Ethics Conference (ZAEC) 2027: Artificial 
@@ -2923,7 +2963,7 @@ URL:https://aiaj.ifzg.hr/index.php/conferences/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-3b6df5f0d33c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Economic Warfare\, Sanctions\, Blockades\, and Enemy Prop
@@ -2940,7 +2980,7 @@ URL:https://networks.h-net.org/group/announcements/20170986/economic-warfar
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a6c69ce4f277@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Männlichkeit und Vaterschaft: Aktuelle Forschungsperspek
@@ -2956,7 +2996,7 @@ URL:https://soziologie.de/call-for-papers/news/article/default-be886a49ffba
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-505c859519bc@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: HAP’27 - Humanities at Play: 1st International Conferen
@@ -2970,7 +3010,7 @@ URL:https://questhumanitiesatplay.hcommons.org/hap27/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f78286aeb055@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Coulisses rédactionnelles et éditoriales. Fabriquer\, f
@@ -2986,25 +3026,8 @@ URL:https://www.fabula.org/actualites/138201/coulisses-redactionnelles-et-e
  ditoriales-fabriquer-faire-vivre-un-periodique-1920-1980.html
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-d82c31106188@still-open
-DTSTAMP:20261206T093451Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:Deadline: Essay Competition for New Scholars from the Economic Sout
- h
-DESCRIPTION:Submission deadline: Essay Competition for New Scholars from th
- e Economic South\nhttps://www.isa-sociology.org/research-networks/research
- -committees/rc32-women-gender-and-society/essay-competition-for-new-schola
- rs-from-the-economic-south\nAlways check the details on the organizer's we
- bsite.
-TRANSP:TRANSPARENT
-URL:https://www.isa-sociology.org/research-networks/research-committees/rc3
- 2-women-gender-and-society/essay-competition-for-new-scholars-from-the-eco
- nomic-south
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-c05e648dea4f@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: Asia-Pacific Teaching and Learning in Action Symposium on
@@ -3018,7 +3041,7 @@ URL:https://2027atlas.netlify.app/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-561585b77a62@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: Douglas Stuart: Gender\, Class and Culture in Contemporar
@@ -3033,7 +3056,7 @@ URL:https://www.fabula.org/actualites/138258/douglas-stuart-gender-class-an
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-824ad82fdecf@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Deadline: Fifth World Conference for Religious Dialogue and Coopera
@@ -3049,7 +3072,7 @@ URL:https://soziologie.de/call-for-papers/news/article/default-2bc4b8a9936f
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-21f543e9be81@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Deadline: 7th International Baltic Symposium on Science and Technol
@@ -3063,7 +3086,7 @@ URL:http://balticste.com
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aea7b4320eba@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Deadline: Applied Bioinformatics and Public Health Microbiology
@@ -3078,7 +3101,7 @@ URL:https://eventswcs.eventsair.com/applied-bioinformatics-and-public-healt
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-92c178831374@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Deadline: International Conference on Formal Structures for Computa
@@ -3092,7 +3115,7 @@ URL:https://easychair.org/conferences/?conf=fscd2027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-192394d92287@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline: Rethinking the Global Order – JAGR Annual Conference 20
@@ -3106,7 +3129,7 @@ URL:https://www.jagr.jp/2027-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-91cee54adc77@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Deadline: Collected\, Hoarded\, Displayed - Haunted: Objects & Mate
@@ -3120,7 +3143,7 @@ URL:https://call-for-papers.sas.upenn.edu/node/110713
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d3e7211484b0@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Deadline: 15th UECE Conference on Economic and Financial Adjustment
@@ -3134,7 +3157,7 @@ URL:https://uece2.rc.iseg.ulisboa.pt/events/2027/efae/conf2027.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4e266e9b38af@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Deadline: 2nd Asia Economics and Policy Forum (AEPF2027)
@@ -3146,7 +3169,7 @@ URL:https://aepf.ear.com.sg/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b4510f90199c@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Deadline: Ecoterrorism: Discourses\, Fictions\, Representations
@@ -3158,7 +3181,7 @@ URL:https://calenda.org/1447943
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c5a6b7051917@still-open
-DTSTAMP:20261206T093451Z
+DTSTAMP:20261207T053440Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Deadline: XXIst Congress of the International Association of Buddhi

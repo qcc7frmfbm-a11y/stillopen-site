@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2535f1267fd0@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Deadline: Optimal transport: applications and statistical modelling
+DESCRIPTION:Event: 7–11 June 2027\nCity: Cambridge\nFormat: In person\nht
+ tps://www.newton.ac.uk/event/optw04/\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.newton.ac.uk/event/optw04/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Optimal transport: applications and statist
+ ical modelling
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Optimal transport: applications and statist
+ ical modelling
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Optimal transport: applications and statisti
+ cal modelling
+END:VALARM
+END:VEVENT
+END:VCALENDAR

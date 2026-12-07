@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a1a96e394d82@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Deadline: Bridging the gap between clinical and academic immunologi
+ sts in the Midlands
+DESCRIPTION:Event: 26–27 May 2027\nCity: Birmingham\nFormat: In person\nh
+ ttps://www.immunology.org/events/bridging-gap-between-clinical-and-academi
+ c-immunologists-midlands-1\nAlways check the details on the organizer's we
+ bsite.
+URL:https://www.immunology.org/events/bridging-gap-between-clinical-and-aca
+ demic-immunologists-midlands-1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Bridging the gap between clinical and acade
+ mic immunologists in the Midlands
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Bridging the gap between clinical and acade
+ mic immunologists in the Midlands
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Bridging the gap between clinical and academ
+ ic immunologists in the Midlands
+END:VALARM
+END:VEVENT
+END:VCALENDAR

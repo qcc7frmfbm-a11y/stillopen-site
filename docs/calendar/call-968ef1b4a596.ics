@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-968ef1b4a596@still-open
+DTSTAMP:20261207T053455Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Deadline: Scottish Immunology Groups Network (SIGNET) 2027
+DESCRIPTION:Event: 10 March 2027\nCity: Perth\nFormat: In person\nhttps://w
+ ww.immunology.org/events/scottish-immunology-groups-network-signet-2027\nA
+ lways check the details on the organizer's website.
+URL:https://www.immunology.org/events/scottish-immunology-groups-network-si
+ gnet-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Scottish Immunology Groups Network (SIGNET)
+  2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Scottish Immunology Groups Network (SIGNET)
+  2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Scottish Immunology Groups Network (SIGNET) 
+ 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
