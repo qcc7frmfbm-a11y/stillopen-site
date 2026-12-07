@@ -20,6 +20,8 @@
     ["Journal calls", "journals" + ext, "journals journal special issues calls for chapters edited volumes"],
     ["Check a journal", "guide-journals" + ext,
      "predatory journals hijacked journal check a journal issn doaj red flags"],
+    ["Journal alerts", "alerts-journals" + ext,
+     "journal alerts calendar deadlines special issues calls for chapters subscribe notify"],
     ["Archive", "archive" + ext, "archive past closed old calls"],
     ["Alerts: email digest and calendar", "alerts" + ext,
      "alerts calendar deadlines filters subscribe email digest newsletter mailing list notify"],
