@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-eeaf03eb97d7@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: IAMCR 2027 Call for Proposals
+DESCRIPTION:Event: 18–22 July 2027\nCity: São Paulo\nFormat: In person\n
+ https://iamcr.org/saopaulo2027/cfp\nAlways check the details on the organi
+ zer's website.
+URL:https://iamcr.org/saopaulo2027/cfp
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: IAMCR 2027 Call for Proposals
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: IAMCR 2027 Call for Proposals
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: IAMCR 2027 Call for Proposals
+END:VALARM
+END:VEVENT
+END:VCALENDAR

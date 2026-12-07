@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dba8e2ea1d4f@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Deadline: The 6th International Symposium on Frontiers in Molecular
+  Science (ISFMS2027)
+DESCRIPTION:Event: 14–17 September 2027\nCity: Barcelona\nFormat: In pers
+ on\nhttps://sciforum.net/event/ISFMS2027\nAlways check the details on the 
+ organizer's website.
+URL:https://sciforum.net/event/ISFMS2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The 6th International Symposium on Frontier
+ s in Molecular Science (ISFMS2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The 6th International Symposium on Frontier
+ s in Molecular Science (ISFMS2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The 6th International Symposium on Frontiers
+  in Molecular Science (ISFMS2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

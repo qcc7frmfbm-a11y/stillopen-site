@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-43b20f75665a@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Deadline: 12th Brno Conference on Linguistics Studies in English 20
+ 27
+DESCRIPTION:Event: 6–7 September 2027\nCity: Brno\nFormat: In person\nhtt
+ ps://bclse.ped.muni.cz/\nAlways check the details on the organizer's websi
+ te.
+URL:https://bclse.ped.muni.cz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 12th Brno Conference on Linguistics Studies
+  in English 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 12th Brno Conference on Linguistics Studies
+  in English 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 12th Brno Conference on Linguistics Studies 
+ in English 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

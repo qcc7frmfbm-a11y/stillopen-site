@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3fe34fbb2593@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Deadline: Workshop on Style in GenAI Translated Content
+DESCRIPTION:Event: 3–6 May 2027\nCity: Barcelona\nFormat: In person\nhttp
+ s://sites.google.com/mail.dcu.ie/workshop-stygenai27\nAlways check the det
+ ails on the organizer's website.
+URL:https://sites.google.com/mail.dcu.ie/workshop-stygenai27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Style in GenAI Translated Conte
+ nt
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Style in GenAI Translated Conte
+ nt
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Style in GenAI Translated Conten
+ t
+END:VALARM
+END:VEVENT
+END:VCALENDAR

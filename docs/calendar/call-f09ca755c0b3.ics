@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f09ca755c0b3@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Proposals for Virtual Symposia at the ASN\, SSB\, SSE Joi
+ nt Meeting
+DESCRIPTION:Event: 1–4 June 2027\nFormat: Online\nhttps://evoldir.net/dja
+ ngo/posts/conferences/1420-onlineamericansocietynaturalistsproposalsjan15/
+ #site-nav\nAlways check the details on the organizer's website.
+URL:https://evoldir.net/django/posts/conferences/1420-onlineamericansociety
+ naturalistsproposalsjan15/#site-nav
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Proposals for Virtual Symposia at the ASN\,
+  SSB\, SSE Joint Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Proposals for Virtual Symposia at the ASN\,
+  SSB\, SSE Joint Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Proposals for Virtual Symposia at the ASN\, 
+ SSB\, SSE Joint Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

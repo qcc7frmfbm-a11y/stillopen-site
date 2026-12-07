@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-304f8fd17271@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Mind Style: 50 Years On
+DESCRIPTION:Event: 20 May 2027\nCity: Belfast\nFormat: Hybrid\nhttps://ling
+ uistlist.org/issues/37/4093/\nAlways check the details on the organizer's 
+ website.
+URL:https://linguistlist.org/issues/37/4093/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mind Style: 50 Years On
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mind Style: 50 Years On
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mind Style: 50 Years On
+END:VALARM
+END:VEVENT
+END:VCALENDAR

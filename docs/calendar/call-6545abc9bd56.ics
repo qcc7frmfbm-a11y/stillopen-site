@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6545abc9bd56@still-open
-DTSTAMP:20261207T053455Z
+DTSTAMP:20261207T115100Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Imagining Europe: Representations of European Countries i

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5b4e65643217@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: ESEB 2027 Hub Congress Call for abstracts
+DESCRIPTION:Event: 16–20 August 2027\nCity: Munich (Germany)\, London (UK
+ )\, Göteborg (Sweden)\, Istanbul (Turkey)\nFormat: Hybrid\nhttps://eseb20
+ 27.org/abstracts/\nAlways check the details on the organizer's website.
+URL:https://eseb2027.org/abstracts/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ESEB 2027 Hub Congress Call for abstracts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ESEB 2027 Hub Congress Call for abstracts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ESEB 2027 Hub Congress Call for abstracts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-fa688b0168a9@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Second Language Acquisition and Teaching Interdisciplinar
+ y Roundtable Conference
+DESCRIPTION:Event: 19–20 February 2027\nCity: Tucson\nFormat: In person\n
+ https://docs.google.com/forms/d/e/1FAIpQLSdjclDFiN29_Cc1xANiYYvJC_A3KKXtaa
+ p2SqpFdC_auSxtJw/viewform\nAlways check the details on the organizer's web
+ site.
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdjclDFiN29_Cc1xANiYYvJC_A3KKX
+ taap2SqpFdC_auSxtJw/viewform
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Second Language Acquisition and Teaching In
+ terdisciplinary Roundtable Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Second Language Acquisition and Teaching In
+ terdisciplinary Roundtable Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Second Language Acquisition and Teaching Int
+ erdisciplinary Roundtable Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

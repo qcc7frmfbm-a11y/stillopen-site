@@ -1,7 +1,7 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-07T05:34:40+00:00",
-  "crawled_at": "2026-12-06T21:43:52+00:00",
+  "generated_at": "2026-12-07T11:50:44+00:00",
+  "crawled_at": "2026-12-07T05:57:46+00:00",
   "today": "2026-12-07",
   "license": {
     "data": "CC BY-NC-SA 4.0",
@@ -812,6 +812,7 @@
     "Qatar": "qa",
     "Romania": "ro",
     "Rwanda": "rw",
+    "Serbia": "rs",
     "Singapore": "sg",
     "Slovakia": "sk",
     "Slovenia": "si",
@@ -833,12 +834,12 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 461
+      "n": 487
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 90
+      "n": 104
     },
     {
       "name": "Engineering and technology",
@@ -853,12 +854,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 224
+      "n": 232
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 225
+      "n": 232
     }
   ],
   "feeds": [
@@ -1578,6 +1579,110 @@
         "political philosophy",
         "social ethics",
         "contemporary ethics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "01a516f0974a",
+      "title": "PopGroup60",
+      "organizer": "Population Genetics Group",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-01-06",
+      "event_end": "2027-01-08",
+      "submission_deadline": "2026-12-09",
+      "location": "Glasgow",
+      "format": "In person",
+      "official_url": "https://popgroup60.exordo.com/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1384-popgroup60-uglasgow-registration-open-repost/#site-nav",
+          "published_date": null
+        },
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/popgroup60popgroup60/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Population Genetics",
+        "Evolutionary Genetics",
+        "Molecular Science",
+        "RNA Splicing",
+        "JBS Haldane Lecture",
+        "Talk Slots",
+        "Poster Slots",
+        "Fisher Memorial Trust",
+        "Genetics Society",
+        "Carer’s Award",
+        "Code of Conduct",
+        "GDPR Privacy Statement",
+        "Photography and Recording",
+        "Accessibility",
+        "Health & Safety",
+        "Venue Requirements",
+        "Attendance Certificates",
+        "Receipts",
+        "Event Administration",
+        "Communication",
+        "Scheduling",
+        "Programme Materials",
+        "Dietary Requirements",
+        "Data Sharing",
+        "Data Storage and Retention"
+      ],
+      "keywords": [
+        "population genetics",
+        "evolutionary genetics",
+        "genomes",
+        "molecular science",
+        "rna splicing",
+        "haldane",
+        "bursaries",
+        "travel grant",
+        "genetics society",
+        "carer's award",
+        "data privacy",
+        "event administration",
+        "molecular biology",
+        "phylogenetics",
+        "genetic variation"
       ],
       "event_kind": "Conference"
     },
@@ -2938,6 +3043,104 @@
       "event_kind": "Conference"
     },
     {
+      "id": "324adec83734",
+      "title": "ERA2027 – Evolutionary Responses to Anthropogenic Drivers",
+      "organizer": "ERA2027 organizing committee",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-20",
+      "event_end": "2027-04-21",
+      "submission_deadline": "2026-12-13",
+      "location": "Nantes",
+      "format": "In person",
+      "official_url": "https://era2027.sciencesconf.org",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1333-nantes-era202720-21april2027/#site-nav",
+          "published_date": null
+        },
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/81-nantes-france-era2027-evolutionary-responses-to-anthropogenic-20-21apr2027/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": 120.0,
+      "fee_max": 120.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Evolution of cheese molds in response to anthropogenic pressures",
+        "Mechanisms dominating under anthropogenic pressure",
+        "Acceleration of pre-existing mechanisms vs. triggering new ones",
+        "Dependence of evolutionary responses on ecological context",
+        "Adaptation to environmental change and evolutionary traps",
+        "Evolutionary biology",
+        "Genetics",
+        "Ecology",
+        "Conservation science",
+        "Marine sciences",
+        "Terrestrial sciences",
+        "Theoretical advances and modelling",
+        "Empirical studies",
+        "Experimental approaches",
+        "Genomics",
+        "Eco-evolutionary interactions",
+        "Biodiversity conservation",
+        "Ecosystem transformation",
+        "Management"
+      ],
+      "keywords": [
+        "evolution",
+        "anthropogenic drivers",
+        "genetic diversity",
+        "gene flow",
+        "selective pressures",
+        "ecological interactions",
+        "adaptation",
+        "extinction",
+        "marine ecosystems",
+        "terrestrial ecosystems",
+        "biodiversity",
+        "conservation",
+        "genomics",
+        "eco-evolutionary",
+        "population genetics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "1e37286099b5",
       "title": "2027 FLS Annual Conference “Folklore and the Natural World”",
       "organizer": "The Folklore Society (FLS)",
@@ -3877,6 +4080,86 @@
         "ethics",
         "transformation",
         "relationships"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "fa688b0168a9",
+      "title": "Second Language Acquisition and Teaching Interdisciplinary Roundtable Conference",
+      "organizer": "SLAT graduate students",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-02-19",
+      "event_end": "2027-02-20",
+      "submission_deadline": "2026-12-15",
+      "location": "Tucson",
+      "format": "In person",
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSdjclDFiN29_Cc1xANiYYvJC_A3KKXtaap2SqpFdC_auSxtJw/viewform",
+      "site_is_form": true,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4100/",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Education, Language, and Society",
+        "Community-Engaged Research",
+        "Interdisciplinary Approaches",
+        "Technology, AI, and Digital Literacies",
+        "Critical Literacies",
+        "Social Justice Practices",
+        "L2 Language Processing"
+      ],
+      "keywords": [
+        "second language acquisition",
+        "language teaching",
+        "linguistics",
+        "cognitive processes",
+        "instructional design",
+        "sociocultural factors",
+        "digital literacies",
+        "artificial intelligence",
+        "critical pedagogy",
+        "language processing",
+        "community engagement",
+        "language technology",
+        "social justice",
+        "language learning",
+        "applied linguistics"
       ],
       "event_kind": "Conference"
     },
@@ -7587,6 +7870,90 @@
       "event_kind": "Conference"
     },
     {
+      "id": "167963818d65",
+      "title": "BSCB / GenSoc 2027 Conference",
+      "organizer": "British Society for Cell Biology and The Genetics Society",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-19",
+      "event_end": "2027-04-22",
+      "submission_deadline": "2026-12-18",
+      "location": "The Octagon, Queen Mary University of London",
+      "format": "In person",
+      "official_url": "https://www.eventsforce.net/hg3/frontend/reg/tOtherPage.csp?pageID=152795&ef_sel_menu=2834&eventID=369",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/bscb-gensoc-2027-conference/",
+          "published_date": "2026-07-14"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "RNA Splicing Workshop",
+        "Frontiers in Molecular Science",
+        "Cellular and subcellular processes",
+        "Genetic mechanisms",
+        "Epigenetic mechanisms",
+        "Molecular mechanisms",
+        "Model systems",
+        "Genome function",
+        "Systems-level behaviour",
+        "Cell biology",
+        "Genetics"
+      ],
+      "keywords": [
+        "cell biology",
+        "genetics",
+        "genome function",
+        "molecular mechanisms",
+        "epigenetics",
+        "rna splicing",
+        "subcellular organization",
+        "systems biology",
+        "model organisms",
+        "dynamic processes",
+        "molecular science",
+        "cell dynamics",
+        "genetic mechanisms",
+        "molecular genetics",
+        "comparative biology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "bb5fcd7545b2",
       "title": "Difficult Dialogues National Resource Center Biennial Conference",
       "organizer": "The Program on Intergroup Relations (IGR)",
@@ -9012,6 +9379,12 @@
           "source": "philevents_pubcfp",
           "source_name": "PhilEvents (publication CFPs)",
           "url": "https://philevents.org/event/show/154909",
+          "published_date": null
+        },
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/153753",
           "published_date": null
         }
       ],
@@ -10457,6 +10830,82 @@
         "formal systems",
         "philosophy",
         "theoretical computer science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "5429621c6ddf",
+      "title": "German Evolution Meeting",
+      "organizer": "Johannes Gutenberg University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-01",
+      "event_end": "2027-03-04",
+      "submission_deadline": "2026-12-31",
+      "location": "Mainz",
+      "format": "In person",
+      "official_url": "https://gem.uni-mainz.de/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1264-mainz-germany-german-evolution-meeting-mar1-4/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "evolutionary biology",
+        "networking",
+        "discussion",
+        "public lecture"
+      ],
+      "keywords": [
+        "evolutionary biology",
+        "genetics",
+        "population genetics",
+        "phylogeny",
+        "natural selection",
+        "adaptation",
+        "biodiversity",
+        "germany",
+        "neighboring countries",
+        "networking",
+        "discussion",
+        "models",
+        "behavior",
+        "ecology",
+        "political science"
       ],
       "event_kind": "Conference"
     },
@@ -12022,6 +12471,201 @@
       "event_kind": null
     },
     {
+      "id": "59835cccd1f5",
+      "title": "Rilke and Philosophy – Historical and Systematic Analyses",
+      "organizer": "Edited by Moritz R. Pretzsch and Jan Kerkmann",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_end",
+        "format",
+        "official_url",
+        "event_start_not_in_text",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/152537",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "20th Century Philosophy",
+        "History of Western Philosophy",
+        "Miscellaneous Aesthetics",
+        "Being",
+        "World",
+        "Language",
+        "Time",
+        "Death",
+        "Love",
+        "Subjectivity",
+        "Transcendence",
+        "Form",
+        "Perception",
+        "Existence",
+        "Arthur Schopenhauer",
+        "Søren Kierkegaard",
+        "Friedrich Nietzsche",
+        "Christian mysticism",
+        "Meister Eckhart",
+        "Biblical and patristic traditions",
+        "Orthodox spirituality",
+        "Russian religious philosophy",
+        "Life and work",
+        "Self-transformation"
+      ],
+      "keywords": [
+        "being",
+        "world",
+        "language",
+        "art",
+        "time",
+        "death",
+        "form",
+        "perception",
+        "existence",
+        "transformation",
+        "solitude",
+        "silence",
+        "modernism",
+        "phenomenology",
+        "spirituality"
+      ],
+      "event_kind": null
+    },
+    {
+      "id": "153002ffe032",
+      "title": "Wittgenstein on Ethics and Aesthetics: Historical, Systematic, and Contemporary Perspectives",
+      "organizer": "The PhilPapers Foundation",
+      "disciplines": [
+        "Philosophy, ethics and religion",
+        "Arts (incl. art history, performing arts and music)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/154225",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Philosophy of Language",
+        "Aesthetics",
+        "Meta-Ethics",
+        "The unity of ethics and aesthetics in the Tractatus",
+        "The Lecture on Ethics and the limits of language",
+        "Value, meaning, the mystical, and ineffability",
+        "Ethics and aesthetics in Wittgenstein’s later philosophy",
+        "Aesthetic judgment, aspect perception, and attention",
+        "Forms of life, moral education, and cultural practice",
+        "Wittgenstein in dialogue with other philosophical and artistic traditions",
+        "Philosophy, poetry, music, architecture, visual art, and film",
+        "Wittgensteinian ethics and aesthetics in contemporary debates",
+        "Artificial intelligence, digital forms of life",
+        "Environmental ethics",
+        "Political ethics"
+      ],
+      "keywords": [
+        "ethics",
+        "aesthetics",
+        "language",
+        "value",
+        "meaning",
+        "mysticism",
+        "art",
+        "judgment",
+        "religion",
+        "culture",
+        "artificial intelligence",
+        "environmental ethics",
+        "political philosophy",
+        "moral philosophy",
+        "philosophy of mind"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "50b52b3609d3",
       "title": "XXVIe colloque d'archéométrie du GMPCA",
       "organizer": "Groupe des méthodes pluridisciplinaires contribuant à l’archéologie",
@@ -12097,6 +12741,176 @@
         "archaeological science",
         "historical archaeology",
         "anthropology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "742b453f2a33",
+      "title": "2027 Political Concepts Graduate Conference",
+      "organizer": "The New School for Social Research",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-03-12",
+      "event_end": "2027-03-13",
+      "submission_deadline": "2027-01-01",
+      "location": "New York",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/156329",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Social and Political Philosophy",
+        "abolition",
+        "survival",
+        "catastrophe",
+        "resentment",
+        "money",
+        "dependence",
+        "trans",
+        "imaginary",
+        "solidarity",
+        "complicity",
+        "democratization",
+        "spiritual democracy",
+        "statistics",
+        "cunning",
+        "consciousness-raising",
+        "dandyism",
+        "time"
+      ],
+      "keywords": [
+        "political concepts",
+        "political discourse",
+        "power",
+        "structures",
+        "methodology",
+        "abolition",
+        "resentment",
+        "solidarity",
+        "democracy",
+        "complicity",
+        "statistics",
+        "identity",
+        "marginalization",
+        "colonialism",
+        "political philosophy"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "f175be473660",
+      "title": "EHBEA2027",
+      "organizer": "European Human Behaviour and Evolution Association",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-03-30",
+      "event_end": "2027-04-02",
+      "submission_deadline": "2027-01-01",
+      "location": "Zurich",
+      "format": "In person",
+      "official_url": "www.ehbea2027.com",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1334-zurich-ch-ehbea2027/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": 250.0,
+      "fee_max": 250.0,
+      "fee_currency": "CHF",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "human behavioral ecology",
+        "evolutionary psychology",
+        "cultural evolution",
+        "animal behavior",
+        "behavioral economics"
+      ],
+      "keywords": [
+        "human behavior",
+        "evolutionary perspective",
+        "behavioral ecology",
+        "evolutionary psychology",
+        "cultural evolution",
+        "animal behavior",
+        "behavioral economics",
+        "social sciences",
+        "evolutionary biology",
+        "cognitive science",
+        "human ecology",
+        "cultural studies",
+        "behavioral science",
+        "comparative psychology",
+        "social behavior"
       ],
       "event_kind": "Conference"
     },
@@ -12938,6 +13752,96 @@
         "comparative politics"
       ],
       "event_kind": "Symposium"
+    },
+    {
+      "id": "47302d26526b",
+      "title": "28th Workshop on Structure and Constituency in Languages of the Americas",
+      "organizer": "University of California, Berkeley",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-04-16",
+      "event_end": "2027-04-18",
+      "submission_deadline": "2027-01-03",
+      "location": "Berkeley",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4096/",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "sections": [
+        "Phonetics",
+        "Phonology",
+        "Morphology",
+        "Syntax",
+        "Semantics",
+        "Pragmatics",
+        "Historical linguistics",
+        "Experimental topics",
+        "Indigenous languages of Mexico",
+        "Documentation",
+        "Revitalization",
+        "Lexicography",
+        "Description and analysis of grammatical structures",
+        "Formal linguistic research",
+        "Language maintenance"
+      ],
+      "keywords": [
+        "phonetics",
+        "phonology",
+        "morphology",
+        "syntax",
+        "semantics",
+        "pragmatics",
+        "historical linguistics",
+        "sociolinguistics",
+        "indigenous languages",
+        "mexico",
+        "revitalization",
+        "documentation",
+        "grammar",
+        "formal linguistics",
+        "linguistic theories"
+      ],
+      "event_kind": "Workshop"
     },
     {
       "id": "f608745b6b48",
@@ -16021,6 +16925,97 @@
         "industrialization"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "0e777c101f2e",
+      "title": "Expectations, Emotions and Evaluations in Language",
+      "organizer": "Ivica Bakmaz & Yannick Piechotta",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-01-10",
+      "location": "Tübingen",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "call_type",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4098/",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Mirativity/unexpectedness",
+        "Expressivity",
+        "Evaluativity",
+        "Interaction of expectations, emotions and evaluations",
+        "Historical development of markers or constructions",
+        "Diasystematic variation",
+        "Different discourse traditions",
+        "Theoretical approaches",
+        "Empirical methods",
+        "Phonetics/phonology",
+        "Morphology",
+        "Syntax",
+        "Semantics",
+        "Pragmatics",
+        "Subjective meaning in discourse",
+        "Stance and Common Ground issues"
+      ],
+      "keywords": [
+        "expectations",
+        "emotions",
+        "evaluations",
+        "mirativity",
+        "expressivity",
+        "evaluativity",
+        "modal particles",
+        "dialogic-interactional contexts",
+        "linguistic levels",
+        "historical linguistics",
+        "discourse traditions",
+        "empirical approaches",
+        "formal perspective",
+        "functional perspective",
+        "stance"
+      ],
+      "event_kind": "Workshop"
     },
     {
       "id": "41790010097b",
@@ -19303,6 +20298,88 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "f09ca755c0b3",
+      "title": "Proposals for Virtual Symposia at the ASN, SSB, SSE Joint Meeting",
+      "organizer": "American Society of Naturalists",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-06-01",
+      "event_end": "2027-06-04",
+      "submission_deadline": "2027-01-15",
+      "location": null,
+      "format": "Online",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1420-onlineamericansocietynaturalistsproposalsjan15/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "evolution",
+        "ecology",
+        "behavior",
+        "organismal biology",
+        "emerging issues in evolution",
+        "pivotal historical paper"
+      ],
+      "keywords": [
+        "evolution",
+        "ecology",
+        "behavior",
+        "organismal biology",
+        "biological sciences",
+        "historical papers",
+        "emerging issues",
+        "stem",
+        "diversity",
+        "scientific networks",
+        "leadership",
+        "audience engagement",
+        "comparative biology",
+        "systematics",
+        "biodiversity"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "06bd7d150467",
       "title": "Emerging Technologies and Environmental Politics: Re-Imaging Democratic Futures",
       "organizer": "ECREA Communication & Democracy Section",
@@ -20144,6 +21221,177 @@
         "public policy",
         "political economy",
         "comparative politics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "98f1c7e5a327",
+      "title": "BSHS Conference 2027",
+      "organizer": "British Society for the History of Science",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-07-13",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2027-01-15",
+      "location": "Durham University",
+      "format": "In person",
+      "official_url": "conference.bshs.org.uk/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bshs_news",
+          "source_name": "British Society for the History of Science (news)",
+          "url": "https://bshs.org.uk/call-for-papers-bshs-conference-2027/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "individual papers",
+        "panels",
+        "alternative-format sessions",
+        "workshops",
+        "roundtables"
+      ],
+      "keywords": [
+        "history of science",
+        "history of technology",
+        "history of medicine",
+        "science",
+        "technology",
+        "medicine",
+        "scholarship",
+        "diversity",
+        "equality",
+        "archives",
+        "museums",
+        "libraries",
+        "british history",
+        "intellectual history",
+        "cultural history"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "5b4e65643217",
+      "title": "ESEB 2027 Hub Congress Call for abstracts",
+      "organizer": "European Society for Evolutionary Biology (ESEB)",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-08-16",
+      "event_end": "2027-08-20",
+      "submission_deadline": "2027-01-15",
+      "location": "Munich (Germany), London (UK), Göteborg (Sweden), Istanbul (Turkey)",
+      "format": "Hybrid",
+      "official_url": "https://eseb2027.org/abstracts/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1383-eseb-2027-hub-congress-call-for-abstracts/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": true
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Inter-species coevolution",
+        "Paleogenomics and paleobiology",
+        "Speciation and hybrid zones",
+        "Evolution of behaviors",
+        "Methods in Evolutionary Genomics",
+        "Host-pathogen interactions & symbiosis",
+        "Evolution of genome architecture and structure",
+        "Evolution of plasticity / epigenetics",
+        "Evo-devo",
+        "Ecology and Evolution of species ranges (incl. urban)",
+        "Rapid Adaptation",
+        "Life-history evolution (e.g. aging)",
+        "Sensory evolution",
+        "Evolution of reproductive systems",
+        "Conservation biology",
+        "Open Session"
+      ],
+      "keywords": [
+        "evolution",
+        "genomics",
+        "paleobiology",
+        "speciation",
+        "behaviors",
+        "symbiosis",
+        "epigenetics",
+        "evo-devo",
+        "adaptation",
+        "conservation",
+        "ecology",
+        "genome",
+        "coevolution",
+        "biodiversity",
+        "phylogeny"
       ],
       "event_kind": "Conference"
     },
@@ -21991,6 +23239,83 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "60037b8bbcb6",
+      "title": "13th IRDES-LIRAES WORKSHOP ON APPLIED HEALTH ECONOMICS AND POLICY EVALUATION",
+      "organizer": "IRDES Institut de Recherche et Documentation en Economie de la Santé and the Interdisciplinary Laboratory for Applied Research in Health Economics & Management (LIRAES (URP 4470))",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-01-22",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": "https://www.irdes.fr/recherche/colloques-et-workshops/13th-irdes-liraes-workshop-on-applied-health-economics-and-policy-evaluation/presentation.html",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ihea_events",
+          "source_name": "iHEA, International Health Economics Association (events)",
+          "url": "https://www.healtheconomics.org/event/13th-irdes-liraes-workshop-on-applied-health-economics-and-policy-evaluation/",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 300.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "equity in health and healthcare",
+        "health and disability insurance",
+        "healthcare financing and payment mechanisms",
+        "implications of variations in medical practice",
+        "supply and organisation of care"
+      ],
+      "keywords": [
+        "health economics",
+        "policy evaluation",
+        "healthcare financing",
+        "medical practice",
+        "insurance",
+        "equity",
+        "disability",
+        "care organization",
+        "public policy",
+        "empirical research",
+        "health systems",
+        "payment mechanisms",
+        "health services",
+        "economics",
+        "health policy"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "28ecdb1ba0dd",
       "title": "Eleventh Annual Mergers and Acquisitions Research Centre Conference",
       "organizer": "Mergers and Acquisitions Research Centre (MARC)",
@@ -23030,6 +24355,99 @@
         "economics"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "304f8fd17271",
+      "title": "Mind Style: 50 Years On",
+      "organizer": "Queen’s University Belfast",
+      "disciplines": [
+        "Psychology"
+      ],
+      "event_start": "2027-05-20",
+      "event_end": "2027-05-20",
+      "submission_deadline": "2027-01-29",
+      "location": "Belfast",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4093/",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "mind style",
+        "narrative",
+        "cognitive literary studies",
+        "stylistics",
+        "poetics",
+        "linguistic presentation",
+        "reading experience",
+        "enactment",
+        "reader responses",
+        "linguistic approaches",
+        "cognitive approaches",
+        "corpus approaches",
+        "literary texts",
+        "non-literary texts",
+        "multimodal texts",
+        "characterisation",
+        "pragmatic failure",
+        "autism",
+        "language and cognition",
+        "text analysis"
+      ],
+      "keywords": [
+        "mind style",
+        "narrative",
+        "cognitive linguistics",
+        "stylistics",
+        "pragmatics",
+        "discourse analysis",
+        "corpus linguistics",
+        "literary linguistics",
+        "cognitive poetics",
+        "reader response",
+        "character",
+        "autism",
+        "linguistic analysis",
+        "textual analysis",
+        "narratology"
+      ],
+      "event_kind": "Symposium"
     },
     {
       "id": "e22d6c0481e7",
@@ -27721,6 +29139,94 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "bcd149fa0faa",
+      "title": "6th European Conference on Physical Chemistry",
+      "organizer": "Research Dissemination Center of Aristotle University of Thessaloniki",
+      "disciplines": [
+        "Chemical sciences"
+      ],
+      "event_start": "2027-08-29",
+      "event_end": "2027-09-03",
+      "submission_deadline": "2027-02-01",
+      "location": "Thessaloniki",
+      "format": "In person",
+      "official_url": "https://euchems-ecpc.eu/registration/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "euchems_events",
+          "source_name": "EuChemS (events calendar)",
+          "url": "https://www.euchems.eu/events/6th-european-conference-on-physical-chemistry/",
+          "published_date": null
+        }
+      ],
+      "country": "Greece",
+      "region": "Europe",
+      "fee_min": 290.0,
+      "fee_max": 550.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Theory, Simulation and Machine Learning",
+        "Molecular Spectroscopy, Photochemistry and Ultrafast Processes",
+        "Surfaces, Interfaces and Nanomaterials",
+        "Colloids, Soft Matter, Biophysical Chemistry and Self-Assembly",
+        "Electrochemistry",
+        "Energy",
+        "Green Chemistry and Sustainable Processes",
+        "Photocatalysis, Catalysis and Sonocatalysis",
+        "Polymers",
+        "Analytical and industrial applications",
+        "Atmospheric chemistry",
+        "Astrochemistry",
+        "Prebiotic chemistry",
+        "Physical chemistry under extreme and reduced-gravity conditions",
+        "Round Table about “Recent trends in Publicying”"
+      ],
+      "keywords": [
+        "physical chemistry",
+        "spectroscopy",
+        "nanomaterials",
+        "electrochemistry",
+        "catalysis",
+        "polymers",
+        "astrophysics",
+        "biophysics",
+        "green chemistry",
+        "simulation",
+        "machine learning",
+        "interfaces",
+        "soft matter",
+        "ultrafast processes",
+        "sustainable processes"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "b48c01e362f5",
       "title": "Lavender Languages and Linguistics 33",
       "organizer": "Queerlinguistik research network",
@@ -29311,6 +30817,103 @@
       "event_kind": "Conference"
     },
     {
+      "id": "eeaf03eb97d7",
+      "title": "IAMCR 2027 Call for Proposals",
+      "organizer": "International Association for Media and Communication Research (IAMCR)",
+      "disciplines": [
+        "Media and communications"
+      ],
+      "event_start": "2027-07-18",
+      "event_end": "2027-07-22",
+      "submission_deadline": "2027-02-12",
+      "location": "São Paulo",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "iamcr_news",
+          "source_name": "IAMCR (news)",
+          "url": "https://iamcr.org/saopaulo2027/cfp",
+          "published_date": "2026-11-26"
+        }
+      ],
+      "country": "Brazil",
+      "region": "Latin America & Caribbean",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Multilateralism",
+        "Democracy",
+        "Diversity",
+        "Digital Sovereignty",
+        "Algorithmic Colonialism",
+        "Fair Global Resource Distribution",
+        "Disinformation",
+        "Authoritarian Populism",
+        "Media Systems",
+        "Technological Infrastructures",
+        "Social Inequality",
+        "Public Trust",
+        "Decolonisation of Media Studies",
+        "Communication for Social Justice",
+        "Global Dialogue",
+        "International Cooperation",
+        "Policy Frameworks",
+        "Data Governance",
+        "Artificial Intelligence",
+        "Geopolitical Tensions",
+        "Nationalist Agendas",
+        "International Dialogue",
+        "Policymaking",
+        "Public Sphere"
+      ],
+      "keywords": [
+        "multilateralism",
+        "democracy",
+        "diversity",
+        "digital sovereignty",
+        "algorithmic colonialism",
+        "global governance",
+        "disinformation",
+        "polarization",
+        "media systems",
+        "technology",
+        "social justice",
+        "public sphere",
+        "communication",
+        "inequality",
+        "artificial intelligence"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "05cac7935f85",
       "title": "Der Krieg in Afghanistan wird Geschichte",
       "organizer": "Zentrum für Militärgeschichte und Sozialwissenschaften der Bundeswehr; Lehrstuhl für Militärgeschichte / Kulturgeschichte der Gewalt, Universität Potsdam",
@@ -30523,6 +32126,89 @@
         "event management",
         "information architecture",
         "scalable"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "c16c5e13a59a",
+      "title": "ESEB 2027 Hub Congress",
+      "organizer": "European Society for Evolutionary Biology (ESEB)",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-08-16",
+      "event_end": "2027-08-20",
+      "submission_deadline": "2027-02-15",
+      "location": "Gothenburg, Istanbul, London, Munich",
+      "format": "Hybrid",
+      "official_url": "https://eseb2027.org/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "location",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1332-munich-london-gothenburg-istanbul-eseb-2027-hub-congress-aug2027/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "keynote talks",
+        "parallel sessions",
+        "local in-person sessions",
+        "poster sessions",
+        "shared sessions",
+        "evolutionary biology",
+        "biological scales",
+        "temporal scales"
+      ],
+      "keywords": [
+        "evolutionary biology",
+        "ecosystems",
+        "climate change",
+        "biological scales",
+        "temporal scales",
+        "local travel",
+        "scientific exchange",
+        "shared sessions",
+        "parallel sessions",
+        "keynote addresses",
+        "poster sessions",
+        "oral presentations",
+        "european science",
+        "biodiversity",
+        "comparative biology"
       ],
       "event_kind": "Conference"
     },
@@ -33635,6 +35321,96 @@
       "event_kind": "Conference"
     },
     {
+      "id": "3fe34fbb2593",
+      "title": "Workshop on Style in GenAI Translated Content",
+      "organizer": "European Association for Machine Translation (EAMT)",
+      "disciplines": [
+        "Computer and information sciences",
+        "Other social sciences"
+      ],
+      "event_start": "2027-05-03",
+      "event_end": "2027-05-06",
+      "submission_deadline": "2027-03-07",
+      "location": "Barcelona",
+      "format": "In person",
+      "official_url": "https://sites.google.com/mail.dcu.ie/workshop-stygenai27",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4095/",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Stylistic fingerprints of LLM-based translation",
+        "The influence of prompting strategies",
+        "Cross-genre analyses of AI translation style",
+        "Comparisons of authorial voice and style preservation",
+        "Language-specific manifestations of machine-like patterns",
+        "Methodologies for evaluating stylistic adequacy",
+        "Cognitive effort and decision-making in post-editing",
+        "Cultural, pragmatic, or discourse-level mismatches",
+        "The handling of irony, humour, voice",
+        "Human–AI hybrid workflows",
+        "Pedagogical approaches to training translators",
+        "Diachronic or longitudinal analyses of stylistic change",
+        "How interaction with machine translation systems affects translators’ style",
+        "Factors which may modulate style in machine-translated texts"
+      ],
+      "keywords": [
+        "machine translation",
+        "generative ai",
+        "stylistics",
+        "translation",
+        "llms",
+        "prompting",
+        "genre",
+        "language pair",
+        "evaluation",
+        "post-editing",
+        "cognitive effort",
+        "cultural mismatches",
+        "human-ai interaction",
+        "computational linguistics",
+        "natural language processing"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "1f69082f6537",
       "title": "MINE STORY — Mining and Industrial Heritage",
       "organizer": "Juraj Dobrila University of Pula",
@@ -33894,6 +35670,95 @@
         "materials science"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "857e31c2fdd6",
+      "title": "Natural Sciences in the Bible",
+      "organizer": "The European Hebrew Journal and the Institute for Hebrew Language and Literature",
+      "disciplines": [
+        "Other natural sciences",
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-03-25",
+      "event_end": "2027-03-28",
+      "submission_deadline": "2027-03-15",
+      "location": null,
+      "format": "Online",
+      "official_url": "https://natural-sciences.hebrew.edu.rs/call-for-papers/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4097/",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "Serbia",
+      "region": "Europe",
+      "fee_min": 49.0,
+      "fee_max": 89.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "New linguistic insights into biblical medical and biological terminology",
+        "Disease, health and healing in the biblical world",
+        "Anatomy, physiology and the life cycle in biblical texts",
+        "Medicinal plants and substances mentioned in the Bible",
+        "Plants and agriculture in the biblical world",
+        "Animals in the Bible",
+        "Diet and food preparation",
+        "Climate, drought, rainfall and famine in biblical accounts",
+        "Water and biblical landscapes",
+        "Geology, ecology and natural disasters in the biblical world",
+        "Astronomical phenomena and timekeeping in the Bible",
+        "Natural-science methods in research on the biblical world",
+        "Biological and chemical study of biblical manuscripts",
+        "New translation and interpretative insights informed by natural-science findings"
+      ],
+      "keywords": [
+        "archaeology",
+        "linguistics",
+        "biblical studies",
+        "paleopathology",
+        "zoarchaeology",
+        "archaeobotany",
+        "paleoclimate",
+        "manuscripts",
+        "ancient hebrew",
+        "disease",
+        "plants",
+        "animals",
+        "food",
+        "astronomy",
+        "dating methods"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "5577f6abcca7",
@@ -36404,6 +38269,85 @@
       "event_kind": "Conference"
     },
     {
+      "id": "4b1c081bf5fa",
+      "title": "Mechanisms of Adaptive Radiation: Linking Genomes to Traits and Ecology",
+      "organizer": "Swedish Museum of Natural History",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-08-24",
+      "event_end": "2027-08-26",
+      "submission_deadline": "2027-04-01",
+      "location": "Stockholm",
+      "format": "In person",
+      "official_url": "https://www.nrm.se/mar",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1412-swedish-museum-of-natural-historystockholmmechanisms-of-adaptive-radiation-swedi/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Sweden",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "adaptive radiation",
+        "genomic variation",
+        "phenotypic traits",
+        "ecological diversification",
+        "evolutionary biology",
+        "genomics",
+        "ecology"
+      ],
+      "keywords": [
+        "adaptive radiation",
+        "genomics",
+        "ecology",
+        "phenotypes",
+        "evolution",
+        "variation",
+        "biodiversity",
+        "traits",
+        "genomes",
+        "speciation",
+        "natural selection",
+        "phylogeny",
+        "population genetics",
+        "comparative biology",
+        "macroevolution"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "561585b77a62",
       "title": "Douglas Stuart: Gender, Class and Culture in Contemporary Scotland",
       "organizer": "Université Sorbonne Nouvelle",
@@ -36889,6 +38833,95 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "0c345a7a5b4a",
+      "title": "Formula XIII",
+      "organizer": "Faculty of Chemistry and Pharmacy, Regensburg University",
+      "disciplines": [
+        "Chemical sciences"
+      ],
+      "event_start": "2027-10-10",
+      "event_end": "2027-10-13",
+      "submission_deadline": "2027-04-15",
+      "location": "Regensburg",
+      "format": "In person",
+      "official_url": "https://formula13.org",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "euchems_events",
+          "source_name": "EuChemS (events calendar)",
+          "url": "https://www.euchems.eu/events/formula-xiii/",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 330.0,
+      "fee_max": 800.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Low energy and low-CO2 formulations",
+        "Safety, lifecycle, regulations and clean labels",
+        "Removing PFAS in formulations",
+        "Price and performance vs sustainability",
+        "Minimization of solvent dependency",
+        "Formulation of and with biologics, bio-based materials and other bio-actives",
+        "Challenges in the formulation of concentrates",
+        "New solubilization strategies",
+        "Fundamental science: mechanisms, structure-function relationship",
+        "Process and scale-up optimization",
+        "Coatings for defence",
+        "Sensoriality and surface performance",
+        "New analytical methods",
+        "Scale up challenges from laboratory to industry",
+        "From physicochemical characterization to end use properties"
+      ],
+      "keywords": [
+        "formulation chemistry",
+        "sustainability",
+        "ecodesign",
+        "bio-actives",
+        "pfas removal",
+        "solvents",
+        "surfactants",
+        "scale-up",
+        "analytical methods",
+        "structure-function",
+        "coatings",
+        "solubilization",
+        "data handling",
+        "artificial intelligence",
+        "polymer chemistry"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "9551db85992f",
       "title": "Usages (inter)disciplinaires des littératures de jeunesse : que deviennent les objets culturels d’enfance et de jeunesse en classe ?",
       "organizer": "INSPE Nord de France",
@@ -37218,6 +39251,90 @@
       "event_kind": "Conference"
     },
     {
+      "id": "43b20f75665a",
+      "title": "12th Brno Conference on Linguistics Studies in English 2027",
+      "organizer": "Department of English Language and Literature, Faculty of Education, Masaryk University",
+      "disciplines": [
+        "Psychology",
+        "Economics and business",
+        "Educational sciences"
+      ],
+      "event_start": "2027-09-06",
+      "event_end": "2027-09-07",
+      "submission_deadline": "2027-04-20",
+      "location": "Brno",
+      "format": "In person",
+      "official_url": "https://bclse.ped.muni.cz/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4094/",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "Czechia",
+      "region": "Europe",
+      "fee_min": 100.0,
+      "fee_max": 130.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "recontextualisation in scientific, academic and professional discourse",
+        "science and knowledge communication",
+        "discourse, genre and register studies",
+        "multimedia genres",
+        "multimodality and digital discourse",
+        "corpus-based and corpus-assisted approaches",
+        "cross-cultural, cross-linguistic perspectives",
+        "linguistic variation across disciplines",
+        "english for specific and academic purposes",
+        "pedagogical applications of linguistic research"
+      ],
+      "keywords": [
+        "applied linguistics",
+        "discourse analysis",
+        "pragmatics",
+        "sociolinguistics",
+        "text linguistics",
+        "corpus linguistics",
+        "digital discourse",
+        "genre studies",
+        "recontextualization",
+        "multimodality",
+        "academic literacy",
+        "professional communication",
+        "language variation",
+        "english language teaching",
+        "cognitive linguistics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "9e4952539aa6",
       "title": "Non-Archimedean methods in complex geometry",
       "organizer": "American Institute of Mathematics",
@@ -37482,6 +39599,95 @@
         "neuro-symbolic",
         "quantum computing",
         "proof assistants"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "49c2cba81cf4",
+      "title": "EuroFoodChem XXIV",
+      "organizer": "Division of Food Chemistry of the European Chemical Society (DFC-EuChemS) and the Food Chemistry Division of the Italian Chemical Society (SCI), University of Parma, University of Eastern Piedmont \"A. Avogadro\", University of Florence",
+      "disciplines": [
+        "Chemical sciences"
+      ],
+      "event_start": "2027-06-15",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2027-04-30",
+      "location": "Parma",
+      "format": "In person",
+      "official_url": "https://www.eurofoodchem2027.unipr.it/registration/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "euchems_events",
+          "source_name": "EuChemS (events calendar)",
+          "url": "https://www.euchems.eu/events/eurofoodchem-xxiv/",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 320.0,
+      "fee_max": 800.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Food composition and quality",
+        "Residues and Contaminants in Food",
+        "Traceability, Food Fraud and Food Integrity",
+        "AI and Food Chemistry",
+        "Food Supplements and Botanicals: Integrity and Quality",
+        "Food Chemistry and Technology",
+        "Food Chemistry and Nutrition",
+        "Chemical Reactions in Food",
+        "Upacycling",
+        "Novel Ingredients and Novel Food",
+        "Food Flavor and Sensomics",
+        "New Food Additives: Quality and Safety",
+        "Future of Food and Space Food",
+        "Food stability and shelf-life"
+      ],
+      "keywords": [
+        "food chemistry",
+        "food quality",
+        "food safety",
+        "food fraud",
+        "traceability",
+        "novel food",
+        "food additives",
+        "space food",
+        "food processing",
+        "food technology",
+        "sensomics",
+        "artificial intelligence",
+        "food composition",
+        "food supplements",
+        "food stability"
       ],
       "event_kind": "Conference"
     },
@@ -37903,6 +40109,88 @@
         "neuropathic pain"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "dba8e2ea1d4f",
+      "title": "The 6th International Symposium on Frontiers in Molecular Science (ISFMS2027)",
+      "organizer": "ISFMS 2027 Organizing Committee",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-09-14",
+      "event_end": "2027-09-17",
+      "submission_deadline": "2027-05-14",
+      "location": "Barcelona",
+      "format": "In person",
+      "official_url": "https://sciforum.net/event/ISFMS2027",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/the-6th-international-symposium-on-frontiers-in-molecular-science-isfms2027/",
+          "published_date": "2026-09-22"
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "protein structure",
+        "enzyme mechanisms",
+        "ai-driven drug discovery",
+        "precision medicine",
+        "genetics",
+        "genomics",
+        "molecular biology",
+        "cancer immunotherapy",
+        "neurodegenerative disease research",
+        "molecular nutrition"
+      ],
+      "keywords": [
+        "molecular science",
+        "biochemistry",
+        "genetics",
+        "genomics",
+        "drug discovery",
+        "precision medicine",
+        "immunotherapy",
+        "neurodegeneration",
+        "molecular nutrition",
+        "protein structure",
+        "enzyme mechanisms",
+        "rna splicing",
+        "genomes",
+        "translational medicine",
+        "molecular biology"
+      ],
+      "event_kind": "Symposium"
     },
     {
       "id": "2297538a6195",
@@ -39776,6 +42064,81 @@
       "event_kind": "Conference"
     },
     {
+      "id": "06b7a9e03505",
+      "title": "ASHEcon 2027 Annual Conference",
+      "organizer": "American Society of Health Economists (ASHEcon), Health Economics Research Organization (HERO), International Health Economics Association (IHEA)",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-01-03",
+      "event_end": "2027-01-05",
+      "submission_deadline": "2026-04-30",
+      "location": "Washington, D.C.",
+      "format": "In person",
+      "official_url": "https://www.ashecon.org/conferences/ashecon-at-assa/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ihea_events",
+          "source_name": "iHEA, International Health Economics Association (events)",
+          "url": "https://www.healtheconomics.org/event/ashecon-2027-annual-conference-copy/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "US-focused health economics topics",
+        "health economics field",
+        "internationally relevant topics in health economics"
+      ],
+      "keywords": [
+        "health economics",
+        "us health economics",
+        "international health economics",
+        "research in progress",
+        "recently completed research",
+        "health policy",
+        "economics",
+        "social science",
+        "health outcomes",
+        "econometrics",
+        "public health",
+        "behavioral economics",
+        "healthcare",
+        "medical economics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "fbd43be16611",
       "title": "30th International Joint Conferences on Theory and Practice of Software",
       "organizer": "ETAPS",
@@ -39921,6 +42284,82 @@
         "linguistic theory"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "2422416028c3",
+      "title": "Meeting of the Asian Workshop on Econometrics and Health Economics (AWEHE)",
+      "organizer": "Asian Workshop on Econometrics and Health Economics",
+      "disciplines": [
+        "Health sciences (incl. public health)",
+        "Economics and business"
+      ],
+      "event_start": "2026-12-13",
+      "event_end": "2026-12-16",
+      "submission_deadline": "2026-08-13",
+      "location": "Seoul",
+      "format": "In person",
+      "official_url": "https://prj-wishproject.w.waseda.jp/asian-wehe/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ihea_events",
+          "source_name": "iHEA, International Health Economics Association (events)",
+          "url": "https://www.healtheconomics.org/event/meeting-of-the-asian-workshop-on-econometrics-and-health-economics-awehe/",
+          "published_date": null
+        }
+      ],
+      "country": "South Korea",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Applied microeconomics focus",
+        "Health economics research",
+        "Promote health economics research",
+        "Strengthen research network within the region",
+        "Strengthen research network with other regions"
+      ],
+      "keywords": [
+        "econometrics",
+        "health economics",
+        "microeconomics",
+        "asia",
+        "applied research",
+        "modeling",
+        "policy",
+        "data",
+        "health policy",
+        "political science",
+        "comparative politics",
+        "development economics",
+        "public health"
+      ],
+      "event_kind": "Workshop"
     },
     {
       "id": "02b0cb843a3c",
@@ -42296,6 +44735,85 @@
       "event_kind": "Conference"
     },
     {
+      "id": "c33c13cd4abf",
+      "title": "PAG 34",
+      "organizer": "International Society for Plant Genetic and Genomic Research (or similar, as per the website's context)",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-01-08",
+      "event_end": "2027-01-12",
+      "submission_deadline": "2026-10-09",
+      "location": "San Diego",
+      "format": "In person",
+      "official_url": "https://forms.gle/EgwFCVyxaf7RcKBF7",
+      "site_is_form": true,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/122-sandiego-pag34-january-8-12-2027/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Domestication Genomics",
+        "Ancient DNA",
+        "Comparative Genomics",
+        "Animals",
+        "One Health",
+        "Hologenomics",
+        "Wildlife Genomics"
+      ],
+      "keywords": [
+        "domestication",
+        "genomics",
+        "ancient dna",
+        "comparative biology",
+        "animals",
+        "one health",
+        "hologenomics",
+        "wildlife",
+        "evolution",
+        "biodiversity",
+        "genetics",
+        "ecology",
+        "zoology",
+        "biology",
+        "veterinary medicine"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "023cffaaafea",
       "title": "Constructed Meanings: The Challenge of Artificial Intelligence",
       "organizer": "ozsw",
@@ -43326,6 +45844,93 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "a89d65925e11",
+      "title": "Life As It Could Be: Interdisciplinary Perspectives on Artificial Life",
+      "organizer": "KU Leuven",
+      "disciplines": [
+        "Computer and information sciences",
+        "Biological sciences",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-08",
+      "submission_deadline": "2026-10-23",
+      "location": "Leuven",
+      "format": "In person",
+      "official_url": "https://hiw.kuleuven.be/clps/events/symposium-lifeasitcouldbe/home",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/54-kuleuven-be-cfa-life-as-it-could-be-interdisciplinary-perspectives-on-artificial/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Belgium",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Objectives of A-Life",
+        "History of A-Life",
+        "A-Life and philosophy of science",
+        "Self-organization in artificial life",
+        "Strong vs weak A-Life",
+        "Evidence of life-as-it-could-be",
+        "Conceptual frameworks in A-Life",
+        "Successes of A-Life",
+        "A-Life's contribution to adjacent disciplines",
+        "Empirical findings defying theoretical frameworks",
+        "Empirical challenges in A-Life",
+        "Future trajectories of A-Life research"
+      ],
+      "keywords": [
+        "artificial life",
+        "self-organization",
+        "philosophy of science",
+        "simulation",
+        "modeling",
+        "evolutionary biology",
+        "cognitive science",
+        "origins of life",
+        "astrobiology",
+        "artificial intelligence",
+        "theoretical frameworks",
+        "empirical challenges",
+        "silicon",
+        "laboratories",
+        "beyond earth"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "f1d45a4ae446",
       "title": "Revealing Galaxies' Chemical Evolution with JWST: From the Milky Way to Distant Galaxies - Celebrating Five Years of JWST Science",
       "organizer": "Royal Astronomical Society",
@@ -43408,6 +46013,79 @@
         "metal-poor galaxies",
         "astrophysics",
         "cosmology"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "9ad1252480df",
+      "title": "10th UK RNA Splicing Workshop",
+      "organizer": "Genetics Society",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-01-22",
+      "event_end": "2027-01-24",
+      "submission_deadline": "2026-10-23",
+      "location": "Ambleside",
+      "format": "In person",
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSeOBMHQcSnw5i1fGx1IreGeuETAY4W-63inUUboS8zNa4B9AQ/viewform?usp=dialog",
+      "site_is_form": true,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/10th-uk-rna-splicing-workshop/",
+          "published_date": "2026-10-12"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "RNA splicing",
+        "genomes"
+      ],
+      "keywords": [
+        "rna splicing",
+        "genomes",
+        "molecular science",
+        "genetics",
+        "phd students",
+        "early career researchers",
+        "molecular biology",
+        "frontiers",
+        "science",
+        "biology",
+        "genomics",
+        "transcriptomics",
+        "systems biology"
       ],
       "event_kind": "Workshop"
     },
@@ -43552,6 +46230,97 @@
         "social justice",
         "comparative law",
         "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "991419a7ecba",
+      "title": "14th Annual Conference – IHEPA",
+      "organizer": "Indian Health Economics and Policy Association (IHEPA), National and Thematic Mapping Organisation (NATMO), Kolkata, Population Studies Unit (PSU), Indian Statistical Institute (ISI), Kolkata",
+      "disciplines": [
+        "Other medical sciences",
+        "Economics and business"
+      ],
+      "event_start": "2026-12-08",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-10-28",
+      "location": "Kolkata",
+      "format": "In person",
+      "official_url": "https://ihepa.org",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ihea_events",
+          "source_name": "iHEA, International Health Economics Association (events)",
+          "url": "https://www.healtheconomics.org/event/14th-annual-conference-ihepa/",
+          "published_date": null
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": 5000.0,
+      "fee_currency": "INR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Health Financing, UHC and Strategic Purchasing",
+        "Demographic Transition, Aging and Silver Economy",
+        "Disabilities, Mental Health and Wellbeing",
+        "Digital Health, AI and Data Governance",
+        "Human Resources for Health and Workforce",
+        "Gender, Women and Adolescent Health",
+        "Climate Change and Resilient Health Systems",
+        "NCDs, Nutrition and Lifestyle Economics",
+        "HTA, Economic Evaluation and Value-for-Money in Healthcare",
+        "Background/Rationale",
+        "Objective/Research Questions",
+        "Data and Methodology",
+        "Key Findings/Results",
+        "Research Policy Implications",
+        "AI, Machine Learning and Mapping for Health Economics",
+        "Advanced Econometrics and Causal Inference"
+      ],
+      "keywords": [
+        "health economics",
+        "health policy",
+        "uhc",
+        "equity",
+        "efficiency",
+        "financing",
+        "demographics",
+        "aging",
+        "digital health",
+        "climate change",
+        "ncds",
+        "nutrition",
+        "hta",
+        "economic evaluation",
+        "health systems"
       ],
       "event_kind": "Conference"
     },
@@ -43880,6 +46649,164 @@
       "event_kind": "Conference"
     },
     {
+      "id": "8c19fe22f36c",
+      "title": "Evolution in Sweden",
+      "organizer": "Karlstad University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-01-11",
+      "event_end": "2027-01-13",
+      "submission_deadline": "2026-10-31",
+      "location": "Karlstad",
+      "format": "In person",
+      "official_url": "https://sola.kau.se/evolutioninsweden2027/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/55-karlstadu-evolutioninsweden-11-13jan2027/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Sweden",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "every aspect of evolutionary biology",
+        "all forms of life on earth"
+      ],
+      "keywords": [
+        "evolutionary biology",
+        "swedish academia",
+        "young researchers",
+        "life sciences",
+        "biodiversity",
+        "ecology",
+        "population genetics",
+        "adaptation",
+        "phylogeny",
+        "speciation",
+        "behavioral ecology",
+        "conservation biology",
+        "molecular evolution",
+        "systematics",
+        "zoology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "05c542d28eae",
+      "title": "Research in Progress",
+      "organizer": "British Society for the History of Mathematics",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-02-27",
+      "event_end": "2027-02-27",
+      "submission_deadline": "2026-10-31",
+      "location": "Oxford",
+      "format": "In person",
+      "official_url": "https://bshm.ac.uk/event/research-in-progress-2/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "bshs_news",
+          "source_name": "British Society for the History of Science (news)",
+          "url": "https://bshs.org.uk/bshm-cfp-research-students/",
+          "published_date": "2026-09-09"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The Expansion of the Mathematical Community in the United States, 1946– 1992",
+        "Mathematical Collaboration Amidst Political Tensions",
+        "The Foundational Crisis of Mathematics as a Crisis of German Intellectual Life",
+        "Understanding the Mathematical Education of Women in the Early 19th-Century",
+        "The Quest for Fermat’s Last Theorem",
+        "Taq ī al-D ī n’s Adaptation of Decimal Fractions to Astronomical Practice",
+        "Assaying Calculations in English Mathematical Textbooks",
+        "Consistency in Victorian Maths and Science",
+        "Mathematical Examinations Available to Women at Cambridge University",
+        "Hilbert’s Sixth Problem: Bridging Fields, Spanning Centuries",
+        "Making Euclid Teachable",
+        "Geometric and Colonial Practices in 18th c. Brazil",
+        "Elements I.1 in Scholastic Thought"
+      ],
+      "keywords": [
+        "mathematics",
+        "history",
+        "community",
+        "correspondence",
+        "crisis",
+        "education",
+        "theorem",
+        "fractions",
+        "textbooks",
+        "science",
+        "examinations",
+        "geometry",
+        "colonialism",
+        "scholasticism",
+        "intellectual history"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "240de87b0e41",
       "title": "African Literatures: Materialities, Institutions, Translations",
       "organizer": "The African Literature Association",
@@ -44114,6 +47041,95 @@
         "censorship",
         "reception",
         "american literature"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "7f819b4aef02",
+      "title": "International Human Rights Conference 2026",
+      "organizer": "Human Rights Chair, University of the Punjab",
+      "disciplines": [
+        "Media and communications"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-07",
+      "submission_deadline": "2026-11-01",
+      "location": "Lahore",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "iamcr_news",
+          "source_name": "IAMCR (news)",
+          "url": "https://iamcr.org/ism-humanrights_conference26",
+          "published_date": "2026-10-21"
+        }
+      ],
+      "country": "Pakistan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The Politics of Othering",
+        "Media",
+        "Shared Values",
+        "Human Dignity",
+        "Migration",
+        "Marginalisation",
+        "Conflict Transformation",
+        "Peacebuilding",
+        "Social Cohesion",
+        "Visual Representations of Exclusion",
+        "Identity",
+        "Belonging"
+      ],
+      "keywords": [
+        "human rights",
+        "othering",
+        "media",
+        "artificial intelligence",
+        "islam",
+        "migration",
+        "conflict",
+        "digital technologies",
+        "empathy",
+        "dialogue",
+        "identity",
+        "belonging",
+        "politics",
+        "culture",
+        "society"
       ],
       "event_kind": "Conference"
     },
@@ -45405,6 +48421,93 @@
         "international relations"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "be9a453ca40c",
+      "title": "Transposable Elements: From Evolution to Engineering",
+      "organizer": "Keystone Symposia",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-03-15",
+      "event_end": "2027-03-18",
+      "submission_deadline": "2026-11-17",
+      "location": "Breckenridge",
+      "format": "In person",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/C22027",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/20-breckenridge-co-us-keystone-symposia-conference-transposable-elements-from-evolu/#site-nav",
+          "published_date": null
+        },
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1263-breckenridge-co-keystonesymposia-transposable-elements-from-evolution-to-enginee/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 50.0,
+      "fee_max": 1395.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "evolutionary comparative genomics and epigenomics",
+        "structural and mechanistic aspects of transposition and genome defense",
+        "interactions with the host under normal and pathological conditions",
+        "applications in genome editing and engineering",
+        "Symposia Spotlight sessions",
+        "TE Evolution"
+      ],
+      "keywords": [
+        "transposable elements",
+        "genome editing",
+        "genome engineering",
+        "evolution",
+        "epigenomics",
+        "comparative genomics",
+        "rna interference",
+        "crispr-cas",
+        "mobile dna",
+        "genome defense",
+        "retrotransposons",
+        "dna methylation",
+        "oncogenesis",
+        "rnai",
+        "molecular parasites"
+      ],
+      "event_kind": "Symposium"
     },
     {
       "id": "f497ab01479a",
@@ -50203,6 +53306,61 @@
       "event_kind": "Conference"
     },
     {
+      "id": "d0c10f6e8c67",
+      "title": "UK C. elegans Meeting 2026",
+      "organizer": "Genetics Society",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-04-15",
+      "event_end": "2026-04-17",
+      "submission_deadline": "2026-03-10",
+      "location": "Highfield Campus, University of Southampton",
+      "format": "In person",
+      "official_url": "https://genetics.org.uk/events/uk-c-elegans-meeting-2026/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "location"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/uk-c-elegans-meeting-2026/",
+          "published_date": "2025-11-19"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "b977697eb4b8",
       "title": "SPATIAL HISTORY WORKSHOP | SPACES AND IDENTITY",
       "organizer": "Spatial Methodologies Network",
@@ -50677,6 +53835,61 @@
       "sections": [],
       "keywords": [],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "d3b3686ff409",
+      "title": "Norwich single-cell and spatial symposium",
+      "organizer": "Earlham Institute",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-07-08",
+      "event_end": "2026-07-09",
+      "submission_deadline": "2026-05-10",
+      "location": "Norwich",
+      "format": "In person",
+      "official_url": "https://www.earlham.ac.uk/events/norwich-single-cell-and-spatial-symposium-2026",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/norwich-single-cell-and-spatial-symposium-2norwich-single-cell-and-spatial-symposium/",
+          "published_date": "2026-01-29"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
     },
     {
       "id": "4644a323b4fc",
@@ -51202,6 +54415,63 @@
       "event_kind": null
     },
     {
+      "id": "909d84995810",
+      "title": "BioFAIR Data to Discovery",
+      "organizer": "Genetics Society",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-07-06",
+      "event_end": "2026-09-17",
+      "submission_deadline": "2026-07-05",
+      "location": "Milton Keynes",
+      "format": "Hybrid",
+      "official_url": "https://training.galaxyproject.org/training-material/events/2026-07-06-biofair.html",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "call_type",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/biofair-data-to-discovery/",
+          "published_date": "2026-06-18"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "997deb1f6566",
       "title": "FLAUC Annual Meeting 2026",
       "organizer": "Fudan–Latin America University Consortium (FLAUC)",
@@ -51255,6 +54525,63 @@
       "languages": [
         "Spanish",
         "Portuguese",
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "bbfbc6f8f7bf",
+      "title": "Great Lakes Annual Meeting of Evolutionary Genomics (GLAM-EvoGen) 2026",
+      "organizer": "Buffalo Evolutionary and Anthropological Genomics Lab (BEAGL)",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-08-15",
+      "event_end": "2026-08-15",
+      "submission_deadline": "2026-07-24",
+      "location": "Buffalo",
+      "format": "In person",
+      "official_url": "https://gokcumenlab.org/glam2026/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/51-great-lakes-annual-meeting-of-evolutionary-genomics-glam-evogen-2026/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
         "English"
       ],
       "sections": [],
@@ -51318,6 +54645,63 @@
       "sections": [],
       "keywords": [],
       "event_kind": "Symposium"
+    },
+    {
+      "id": "635feb943354",
+      "title": "SEPEEG2026",
+      "organizer": "Auburn University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-10-23",
+      "event_end": "2026-10-25",
+      "submission_deadline": "2026-08-01",
+      "location": "Columbiana",
+      "format": "In person",
+      "official_url": "https://webhome.auburn.edu/~lss0021/sepeeg26/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/116-sepeeg2026-auburn-university-oct23-25-registration-now-open/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 225.0,
+      "fee_max": 225.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
     },
     {
       "id": "49f212f20c8f",
@@ -51485,6 +54869,61 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "e6d15c13b527",
+      "title": "Gene Regulation and Nuclear Function Symposium",
+      "organizer": "Genetics Society",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-09-17",
+      "event_end": "2026-09-18",
+      "submission_deadline": "2026-08-21",
+      "location": "Leicester",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/gene-regulation-and-nuclear-function-symposium/",
+          "published_date": "2026-08-10"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "8d34df872734",
       "title": "American Dialect Society Research Incubator",
       "organizer": "American Dialect Society",
@@ -51580,6 +55019,61 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "9c4748929c7d",
+      "title": "XLIII ANNUAL MEETING OF THE WILLI HENNIG SOCIETY",
+      "organizer": "Willi Hennig Society",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-11-09",
+      "event_end": "2026-11-13",
+      "submission_deadline": "2026-08-31",
+      "location": "Bogotá",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/17-bogotacolombia-hennigxliii-willihennigsociety-nov9-13-workshop-and-award-deadlin/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Colombia",
+      "region": "Latin America & Caribbean",
+      "fee_min": 100.0,
+      "fee_max": 100.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
@@ -51859,6 +55353,120 @@
       "event_kind": "Conference"
     },
     {
+      "id": "e047ee6820d2",
+      "title": "Science and Sensibility: Method Meets Art",
+      "organizer": "LabRC",
+      "disciplines": [
+        "Other medical sciences",
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2026-10-17",
+      "event_end": "2026-10-18",
+      "submission_deadline": "2026-09-18",
+      "location": "Oxford",
+      "format": "Hybrid",
+      "official_url": "https://labrc.co.uk/science-and-sensibility-2026/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "bshs_news",
+          "source_name": "British Society for the History of Science (news)",
+          "url": "https://bshs.org.uk/cfp-science-and-sensibility-method-meets-art/",
+          "published_date": "2026-09-09"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 100.0,
+      "fee_max": 180.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "8b188effd315",
+      "title": "PlasmoGen26",
+      "organizer": "The Linnean Society London",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-11-06",
+      "event_end": "2026-11-06",
+      "submission_deadline": "2026-09-25",
+      "location": "London",
+      "format": "In person",
+      "official_url": "https://bit.ly/4harilz",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/133-thelinneansociety-london-plasmogen26-6november2026/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "a3f3c826f26c",
       "title": "Genome Informatics",
       "organizer": "Wellcome Connecting Science",
@@ -51903,6 +55511,229 @@
         "undergraduate": "not_stated",
         "masters": "not_stated",
         "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "131a7a92a4a0",
+      "title": "Complexity of Neural Function –the Brain in Charge",
+      "organizer": "Genetics Society",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2026-10-22",
+      "event_end": "2026-10-22",
+      "submission_deadline": "2026-10-12",
+      "location": "London",
+      "format": "In person",
+      "official_url": "https://adelphigenetics.org/events/annual-conference-2026/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/complexity-of-neural-function-the-brain-in-charge/",
+          "published_date": "2026-05-27"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "fdf6dc2c5c74",
+      "title": "Online Young Systematists Forum Nov 13th 2026",
+      "organizer": "Systematics Association",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-11-13",
+      "event_end": "2026-11-13",
+      "submission_deadline": "2026-10-24",
+      "location": null,
+      "format": "Online",
+      "official_url": "https://tinyurl.com/bdzxt2ht",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/103-online-young-systematists-forum-nov-13th-2026/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "c3fc1ba56813",
+      "title": "Online Young Systematists Forum Nov13th2026",
+      "organizer": "The YSF Organising Committee",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-11-13",
+      "event_end": "2026-11-13",
+      "submission_deadline": "2026-10-24",
+      "location": null,
+      "format": "Online",
+      "official_url": "https://tinyurl.com/bdzxt2ht",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/102-online-young-systematists-forum-nov13th2026/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "ecefa9ee5ef0",
+      "title": "Young Systematists' Forum",
+      "organizer": "Systematics Association",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-11-13",
+      "event_end": "2026-11-13",
+      "submission_deadline": "2026-10-26",
+      "location": null,
+      "format": "Online",
+      "official_url": "https://systass.org/young-systematists-forum/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/104-online-young-systematists-forum-nov-13th-2026-repost/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
         "members_only": false,
         "asks_degree": false
       },

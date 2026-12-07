@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bcd149fa0faa@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: 6th European Conference on Physical Chemistry
+DESCRIPTION:Event: 29 August – 3 September 2027\nCity: Thessaloniki\nForm
+ at: In person\nhttps://euchems-ecpc.eu/registration/\nAlways check the det
+ ails on the organizer's website.
+URL:https://euchems-ecpc.eu/registration/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 6th European Conference on Physical Chemist
+ ry
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 6th European Conference on Physical Chemist
+ ry
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 6th European Conference on Physical Chemistr
+ y
+END:VALARM
+END:VEVENT
+END:VCALENDAR

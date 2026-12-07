@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c16c5e13a59a@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: ESEB 2027 Hub Congress
+DESCRIPTION:Event: 16–20 August 2027\nCity: Gothenburg\, Istanbul\, Londo
+ n\, Munich\nFormat: Hybrid\nhttps://eseb2027.org/\nAlways check the detail
+ s on the organizer's website.
+URL:https://eseb2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ESEB 2027 Hub Congress
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ESEB 2027 Hub Congress
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ESEB 2027 Hub Congress
+END:VALARM
+END:VEVENT
+END:VCALENDAR

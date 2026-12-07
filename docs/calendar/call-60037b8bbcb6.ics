@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-60037b8bbcb6@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: 13th IRDES-LIRAES WORKSHOP ON APPLIED HEALTH ECONOMICS AN
+ D POLICY EVALUATION
+DESCRIPTION:Event: 10–11 June 2027\nCity: Paris\nFormat: In person\nhttps
+ ://www.irdes.fr/recherche/colloques-et-workshops/13th-irdes-liraes-worksho
+ p-on-applied-health-economics-and-policy-evaluation/presentation.html\nAlw
+ ays check the details on the organizer's website.
+URL:https://www.irdes.fr/recherche/colloques-et-workshops/13th-irdes-liraes
+ -workshop-on-applied-health-economics-and-policy-evaluation/presentation.h
+ tml
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 13th IRDES-LIRAES WORKSHOP ON APPLIED HEALT
+ H ECONOMICS AND POLICY EVALUATION
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 13th IRDES-LIRAES WORKSHOP ON APPLIED HEALT
+ H ECONOMICS AND POLICY EVALUATION
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 13th IRDES-LIRAES WORKSHOP ON APPLIED HEALTH
+  ECONOMICS AND POLICY EVALUATION
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4b1c081bf5fa@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Mechanisms of Adaptive Radiation: Linking Genomes to Trai
+ ts and Ecology
+DESCRIPTION:Event: 24–26 August 2027\nCity: Stockholm\nFormat: In person\
+ nhttps://www.nrm.se/mar\nAlways check the details on the organizer's websi
+ te.
+URL:https://www.nrm.se/mar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mechanisms of Adaptive Radiation: Linking G
+ enomes to Traits and Ecology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mechanisms of Adaptive Radiation: Linking G
+ enomes to Traits and Ecology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mechanisms of Adaptive Radiation: Linking Ge
+ nomes to Traits and Ecology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

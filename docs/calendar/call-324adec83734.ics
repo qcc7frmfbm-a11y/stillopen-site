@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-324adec83734@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: ERA2027 – Evolutionary Responses to Anthropogenic Drive
+ rs
+DESCRIPTION:Event: 20–21 April 2027\nCity: Nantes\nFormat: In person\nhtt
+ ps://era2027.sciencesconf.org\nAlways check the details on the organizer's
+  website.
+URL:https://era2027.sciencesconf.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ERA2027 – Evolutionary Responses to Anthr
+ opogenic Drivers
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ERA2027 – Evolutionary Responses to Anthr
+ opogenic Drivers
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ERA2027 – Evolutionary Responses to Anthro
+ pogenic Drivers
+END:VALARM
+END:VEVENT
+END:VCALENDAR

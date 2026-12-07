@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5429621c6ddf@still-open
+DTSTAMP:20261207T115100Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: German Evolution Meeting
+DESCRIPTION:Event: 1–4 March 2027\nCity: Mainz\nFormat: In person\nhttps:
+ //gem.uni-mainz.de/\nAlways check the details on the organizer's website.
+URL:https://gem.uni-mainz.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: German Evolution Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: German Evolution Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: German Evolution Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR
