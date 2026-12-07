@@ -34,6 +34,17 @@ const UA = "Mozilla/5.0 (compatible; StillOpenCheck/1.0; +https://stillopen.org/
 // page, with its own time limit and a smaller size; parsing the home page takes 0.5-2 ms of CPU
 const HOME_TIMEOUT_MS = 4000;
 const HOME_MAX_BYTES = 150 * 1024;
+// other pages of the same site (07.12.2026): the first link of each kind on the call page, in parallel with the
+// home page; smaller than the call page so that parsing stays inside the CPU limit: on the 01.12 sample pages
+// cut to 60 KB parsing takes 0.55 ms on average, 0.9 ms for 9 pages in 10, 3.4 ms at most (node)
+const SUB_TIMEOUT_MS = 3500;
+const SUB_MAX_BYTES = 60 * 1024;
+const SUB_KINDS = [
+  ["registration", /\b(?:registration|register|fees?|pricing|prices|tickets?)\b/i],
+  ["committee", /\b(?:committees?|organi[sz]ers|organi[sz]ing|scientific board|advisory board)\b/i],
+  ["about", /\b(?:about(?:\s+us)?|who we are)\b/i],
+];
+const SUB_LABEL = { registration: "registration page", committee: "committee page", about: "About page" };
 // the home page of these sites is not the organiser: site builders, social networks, submission systems, event platforms
 const PLATFORM = /(?:^|\.)(?:google\.com|wordpress\.com|blogspot\.com|wixsite\.com|github\.io|medium\.com|substack\.com|eventbrite\.[a-z.]+|meetup\.com|linkedin\.com|facebook\.com|x\.com|twitter\.com|instagram\.com|youtube\.com|easychair\.org|conftool\.(?:net|org|pro)|openreview\.net|softconf\.com|indico\.[a-z.]+|sciencesconf\.org|researchgate\.net|academia\.edu|forms\.gle|jotform\.com|typeform\.com|zoom\.us|dropbox\.com|notion\.site|canva\.site|weebly\.com|squarespace\.com|h-net\.org|calenda\.org|philevents\.org|inomics\.com|conference-service\.com)$/i;
 
@@ -100,6 +111,8 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   // 10. the site's home page is a catalogue of conferences in many unrelated fields (WASET, OMICS brands);
   // only if the page was read, question 10 is not yet flagged on the page itself, and it is not the home page
   const final = new URL(page.url);
+  // registration, committee and about pages of the same site (07.12.2026), in parallel with the home page
+  const subsP = result.readable && !PLATFORM.test(final.hostname) ? fetchSubpages(page.html, page.url, fetchImpl) : null;
   if (result.readable && wantHome(final) && !result.signals.some(s => s.q === 10 && s.kind === "flag")) {
     if (final.hostname !== target.hostname)   // redirect to another site: use that site's home page
       homeP = fetchPage(homeOf(final), fetchImpl, HOME_TIMEOUT_MS, HOME_MAX_BYTES).catch(() => null);
@@ -107,6 +120,7 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
     const sig = home && home.readable && new URL(home.url).hostname === final.hostname ? homeSignal(home.html, final.hostname) : null;
     if (sig) { result.signals.push(sig); result.signals.sort((a, b) => a.q - b.q); }
   }
+  if (subsP) addSubpageSignals(result, await subsP);
   return json({ ok: true, readable: result.readable, reason: result.reason || null, url: page.url,
                 host: new URL(page.url).hostname, title: result.title, signals: result.signals });
 }
@@ -132,6 +146,62 @@ async function journalCheck(page, homeP, info, fetchImpl) {
   if (hs) signals.push(hs);
   return { ok: true, readable: true, reason: null, url: page.url, host, title, set: "journals",
            signals: pickSignals(signals, info) };
+}
+
+// links of the call page to other pages of the same site: the first one of each kind (SUB_KINDS)
+export function subpageLinks(html, pageUrl) {
+  let base;
+  try { base = new URL(pageUrl); } catch (e) { return []; }
+  const host = base.hostname.replace(/^www\./, "");
+  const here = base.origin + base.pathname.replace(/[/]+$/, "");
+  const out = [], seen = new Set([here]);
+  const re = /<a\b[^>]*?\bhref\s*=\s*["']([^"'#][^"']*)["'][^>]*>([\s\S]{0,300}?)<\/a>/gi;
+  let m, n = 0;
+  while ((m = re.exec(html)) && n++ < 800 && out.length < SUB_KINDS.length) {
+    let u;
+    try { u = new URL(decodeEntities(m[1]).trim(), base); } catch (e) { continue; }
+    if ((u.protocol !== "https:" && u.protocol !== "http:") || u.hostname.replace(/^www\./, "") !== host) continue;
+    u.hash = "";
+    const key = u.origin + u.pathname.replace(/[/]+$/, "");
+    if (seen.has(key) || /\.(?:pdf|docx?|xlsx?|pptx?|jpe?g|png|gif|zip|ics)$/i.test(u.pathname) || !checkUrl(u.href)) continue;
+    const label = decodeEntities(m[2].replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+    let path;
+    try { path = decodeURIComponent(u.pathname); } catch (e) { path = u.pathname; }
+    path = path.replace(/[-_/.]+/g, " ");
+    for (const [kind, rx] of SUB_KINDS) {
+      if (out.some(x => x.kind === kind)) continue;
+      if (rx.test(label) || rx.test(path)) { out.push({ kind, url: u.href }); seen.add(key); break; }
+    }
+  }
+  return out;
+}
+
+async function fetchSubpages(html, pageUrl, fetchImpl) {
+  const links = subpageLinks(html, pageUrl);
+  const host = new URL(pageUrl).hostname.replace(/^www\./, "");
+  return Promise.all(links.map(l => fetchPage(new URL(l.url), fetchImpl, SUB_TIMEOUT_MS, SUB_MAX_BYTES)
+    .then(p => (p && p.readable && new URL(p.url).hostname.replace(/^www\./, "") === host ? { ...l, page: p } : null))
+    .catch(() => null)));
+}
+
+// flags of the other pages that the call page does not already have; good signs and "only a web form" are not taken
+export function addSubpageSignals(result, subs) {
+  if (!result.readable) return;
+  for (const s of subs || []) {
+    if (!s) continue;
+    const r = analyse(s.page.html, s.page.url);
+    if (!r.readable) continue;
+    const path = new URL(s.page.url).pathname;
+    for (const sig of r.signals) {
+      // only the review process, money and "many conferences" (7, 8, 10): an About page of a research centre that
+      // names its Scopus-indexed journal is not a warning sign (01.12 samples, 07.12.2026)
+      if (sig.kind !== "flag" || ![7, 8, 10].includes(sig.q)) continue;
+      if (result.signals.some(x => x.q === sig.q && x.note === sig.note)) continue;
+      const where = "On the " + SUB_LABEL[s.kind] + " (" + (path.length > 60 ? path.slice(0, 57) + "..." : path) + ")";
+      result.signals.push({ ...sig, detail: where + (sig.detail ? ": " + sig.detail : ".") });
+    }
+  }
+  result.signals.sort((a, b) => a.q - b.q);
 }
 
 async function verifyTurnstile(secret, token, ip, fetchImpl) {
