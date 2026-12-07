@@ -4,7 +4,8 @@
 
 ## Data: CC BY-NC-SA 4.0
 
-The data published on Still Open (https://stillopen.org) – `docs/dataset.csv`, `docs/data.json`
+The data published on Still Open (https://stillopen.org) – `docs/dataset-conferences.csv` (also at its
+old address `docs/dataset.csv`), `docs/dataset-journals.csv`, `docs/data.json`
 and the fields of each call card (dates, deadlines, place, format, organizer, disciplines, fees and
 the other structured fields) – is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
 International License (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
