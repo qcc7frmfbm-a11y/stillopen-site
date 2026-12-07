@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=0d7ddde713"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=38f0da4ebd"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -547,7 +547,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 })();
 </script>
 
-<noscript><style>.about-group:not(.ready) { display: block; visibility: visible; height: auto; overflow: visible; }</style></noscript>
+<noscript><style>.about-group:not(.ready) { display: block; visibility: visible; height: auto; overflow: visible; } .layout > .sidebar { visibility: hidden; }</style></noscript>
 <div class="about-group">
 
 <details class="about">
@@ -721,25 +721,25 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <p class="open-note" id="open-note" hidden>Closed and past calls are also in the
       <a href="archive">Archive</a>, newest first.</p>
 
-    <section class="fgroup" id="g-disc"><h3>Disciplines</h3></section>
+    <section class="fgroup" id="g-disc"><h3>Disciplines</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Natural sciences" aria-label="All of Natural sciences" title="Select all of Natural sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-0" title="Show the fields of Natural sciences"><i class="adot ar-natural"></i>Natural sciences <span class="fcount">(102)</span></button></div><div class="dgroup-fields" id="dg-0" hidden><label><input type="checkbox" name="disc" value="Mathematics"><span class="flabel"> Mathematics <span class="fcount">(20)</span></span></label><label><input type="checkbox" name="disc" value="Computer and information sciences"><span class="flabel"> Computer and information sciences <span class="fcount">(32)</span></span></label><label title="Physical sciences (incl. astronomy)"><input type="checkbox" name="disc" value="Physical sciences (incl. astronomy)"><span class="flabel"> Physical sciences <span class="fcount">(10)</span></span><small class="fnote">incl. astronomy</small></label><label><input type="checkbox" name="disc" value="Chemical sciences"><span class="flabel"> Chemical sciences <span class="fcount">(6)</span></span></label><label><input type="checkbox" name="disc" value="Earth and related environmental sciences"><span class="flabel"> Earth and related environmental sciences <span class="fcount">(5)</span></span></label><label><input type="checkbox" name="disc" value="Biological sciences"><span class="flabel"> Biological sciences <span class="fcount">(43)</span></span></label><label><input type="checkbox" name="disc" value="Other natural sciences"><span class="flabel"> Other natural sciences <span class="fcount">(4)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Engineering and technology" aria-label="All of Engineering and technology" title="Select all of Engineering and technology"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-1" title="Show the fields of Engineering and technology"><i class="adot ar-engineering"></i>Engineering and technology <span class="fcount">(6)</span></button></div><div class="dgroup-fields" id="dg-1" hidden><label><input type="checkbox" name="disc" value="Electrical, electronic and information engineering"><span class="flabel"> Electrical, electronic and information engineering <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="disc" value="Materials engineering"><span class="flabel"> Materials engineering <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="disc" value="Environmental engineering"><span class="flabel"> Environmental engineering <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="disc" value="Environmental biotechnology"><span class="flabel"> Environmental biotechnology <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="disc" value="Industrial biotechnology"><span class="flabel"> Industrial biotechnology <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="disc" value="Other engineering and technologies"><span class="flabel"> Other engineering and technologies <span class="fcount">(4)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Medical and health sciences" aria-label="All of Medical and health sciences" title="Select all of Medical and health sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-2" title="Show the fields of Medical and health sciences"><i class="adot ar-medical"></i>Medical and health sciences <span class="fcount">(26)</span></button></div><div class="dgroup-fields" id="dg-2" hidden><label title="Basic medicine (incl. neuroscience and pharmacology)"><input type="checkbox" name="disc" value="Basic medicine (incl. neuroscience and pharmacology)"><span class="flabel"> Basic medicine <span class="fcount">(0)</span></span><small class="fnote">incl. neuroscience and pharmacology</small></label><label><input type="checkbox" name="disc" value="Clinical medicine"><span class="flabel"> Clinical medicine <span class="fcount">(0)</span></span></label><label title="Health sciences (incl. public health)"><input type="checkbox" name="disc" value="Health sciences (incl. public health)"><span class="flabel"> Health sciences <span class="fcount">(0)</span></span><small class="fnote">incl. public health</small></label><label><input type="checkbox" name="disc" value="Medical biotechnology"><span class="flabel"> Medical biotechnology <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="disc" value="Other medical sciences"><span class="flabel"> Other medical sciences <span class="fcount">(26)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Social sciences" aria-label="All of Social sciences" title="Select all of Social sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-3" title="Show the fields of Social sciences"><i class="adot ar-social"></i>Social sciences <span class="fcount">(226)</span></button></div><div class="dgroup-fields" id="dg-3" hidden><label><input type="checkbox" name="disc" value="Psychology"><span class="flabel"> Psychology <span class="fcount">(23)</span></span></label><label><input type="checkbox" name="disc" value="Economics and business"><span class="flabel"> Economics and business <span class="fcount">(53)</span></span></label><label><input type="checkbox" name="disc" value="Educational sciences"><span class="flabel"> Educational sciences <span class="fcount">(11)</span></span></label><label title="Sociology (incl. demography, anthropology and gender studies)"><input type="checkbox" name="disc" value="Sociology (incl. demography, anthropology and gender studies)"><span class="flabel"> Sociology <span class="fcount">(19)</span></span><small class="fnote">incl. demography, anthropology and gender studies</small></label><label title="Law (incl. criminology)"><input type="checkbox" name="disc" value="Law (incl. criminology)"><span class="flabel"> Law <span class="fcount">(10)</span></span><small class="fnote">incl. criminology</small></label><label title="Political science (incl. international relations and public administration)"><input type="checkbox" name="disc" value="Political science (incl. international relations and public administration)"><span class="flabel"> Political science <span class="fcount">(71)</span></span><small class="fnote">incl. international relations and public administration</small></label><label title="Social and economic geography (incl. urban studies)"><input type="checkbox" name="disc" value="Social and economic geography (incl. urban studies)"><span class="flabel"> Social and economic geography <span class="fcount">(10)</span></span><small class="fnote">incl. urban studies</small></label><label><input type="checkbox" name="disc" value="Media and communications"><span class="flabel"> Media and communications <span class="fcount">(19)</span></span></label><label><input type="checkbox" name="disc" value="Other social sciences"><span class="flabel"> Other social sciences <span class="fcount">(80)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Humanities and the arts" aria-label="All of Humanities and the arts" title="Select all of Humanities and the arts"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-4" title="Show the fields of Humanities and the arts"><i class="adot ar-humanities"></i>Humanities and the arts <span class="fcount">(225)</span></button></div><div class="dgroup-fields" id="dg-4" hidden><label><input type="checkbox" name="disc" value="History and archaeology"><span class="flabel"> History and archaeology <span class="fcount">(81)</span></span></label><label title="Languages and literature (incl. linguistics)"><input type="checkbox" name="disc" value="Languages and literature (incl. linguistics)"><span class="flabel"> Languages and literature <span class="fcount">(49)</span></span><small class="fnote">incl. linguistics</small></label><label><input type="checkbox" name="disc" value="Philosophy, ethics and religion"><span class="flabel"> Philosophy, ethics and religion <span class="fcount">(46)</span></span></label><label title="Arts (incl. art history, performing arts and music)"><input type="checkbox" name="disc" value="Arts (incl. art history, performing arts and music)"><span class="flabel"> Arts <span class="fcount">(6)</span></span><small class="fnote">incl. art history, performing arts and music</small></label><label><input type="checkbox" name="disc" value="Other humanities"><span class="flabel"> Other humanities <span class="fcount">(78)</span></span></label></div></div></section>
 
     <section class="fgroup" id="g-deadline">
       <h3>Deadline</h3>
-      <div id="dl-slider" class="range-slider"></div>
-      <div id="dl-label" class="range-label"></div>
+      <div id="dl-slider" class="range-slider noUi-target noUi-ltr noUi-horizontal noUi-txt-dir-ltr"><div class="noUi-base"><div class="noUi-connects"><div class="noUi-connect" style="transform: translate(0%, 0px) scale(1, 1);"></div></div><div class="noUi-origin" style="transform: translate(-100%, 0px); z-index: 5;"><div class="noUi-handle noUi-handle-lower" data-handle="0" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1777161600000.0" aria-valuemax="1837987200000.0" aria-valuenow="1777161600000.0" aria-valuetext="1777161600000.00"><div class="noUi-touch-area"></div></div></div><div class="noUi-origin" style="transform: translate(0%, 0px); z-index: 4;"><div class="noUi-handle noUi-handle-upper" data-handle="1" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1777161600000.0" aria-valuemax="1837987200000.0" aria-valuenow="1837987200000.0" aria-valuetext="1837987200000.00"><div class="noUi-touch-area"></div></div></div></div></div>
+      <div id="dl-label" class="range-label">26 April 2026 – 30 March 2028</div>
     </section>
 
     <section class="fgroup" id="g-event">
       <h3>Event dates</h3>
-      <div id="ev-slider" class="range-slider"></div>
-      <div id="ev-label" class="range-label"></div>
+      <div id="ev-slider" class="range-slider noUi-target noUi-ltr noUi-horizontal noUi-txt-dir-ltr"><div class="noUi-base"><div class="noUi-connects"><div class="noUi-connect" style="transform: translate(0%, 0px) scale(1, 1);"></div></div><div class="noUi-origin" style="transform: translate(-100%, 0px); z-index: 5;"><div class="noUi-handle noUi-handle-lower" data-handle="0" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1796601600000.0" aria-valuemax="1851033600000.0" aria-valuenow="1796601600000.0" aria-valuetext="1796601600000.00"><div class="noUi-touch-area"></div></div></div><div class="noUi-origin" style="transform: translate(0%, 0px); z-index: 4;"><div class="noUi-handle noUi-handle-upper" data-handle="1" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1796601600000.0" aria-valuemax="1851033600000.0" aria-valuenow="1851033600000.0" aria-valuetext="1851033600000.00"><div class="noUi-touch-area"></div></div></div></div></div>
+      <div id="ev-label" class="range-label">7 December 2026 – 28 August 2028</div>
     </section>
 
-    <section class="fgroup" id="g-kind"><h3>Type</h3></section>
-    <section class="fgroup" id="g-fmt"><h3>Format</h3></section>
-    <section class="fgroup" id="g-region"><h3>Region</h3></section>
-    <section class="fgroup" id="g-access"><h3>Who can apply</h3></section>
-    <section class="fgroup" id="g-more"><h3>Fees and funding</h3></section>
+    <section class="fgroup" id="g-kind"><h3>Type</h3><label><input type="checkbox" name="kind" value="Conference"><span class="flabel"> Conference <span class="fcount">(300)</span></span></label><label><input type="checkbox" name="kind" value="Workshop"><span class="flabel"> Workshop <span class="fcount">(110)</span></span></label><label><input type="checkbox" name="kind" value="Symposium"><span class="flabel"> Symposium <span class="fcount">(33)</span></span></label><label><input type="checkbox" name="kind" value="Not stated"><span class="flabel"> Not stated <span class="fcount">(35)</span></span></label></section>
+    <section class="fgroup" id="g-fmt"><h3>Format</h3><label><input type="checkbox" name="fmt" value="Hybrid"><span class="flabel"> Hybrid <span class="fcount">(40)</span></span></label><label><input type="checkbox" name="fmt" value="In person"><span class="flabel"> In person <span class="fcount">(381)</span></span></label><label><input type="checkbox" name="fmt" value="Online"><span class="flabel"> Online <span class="fcount">(18)</span></span></label></section>
+    <section class="fgroup" id="g-region"><h3>Region</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Europe" aria-label="All of Europe" title="Select all of Europe"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-0" title="Show the countries of Europe">Europe <span class="fcount">(308)</span></button></div><div class="dgroup-fields" id="rg-0" hidden><label><input type="checkbox" name="country" value="Albania"><img class="cflag" src="flags/al.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Albania <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Austria"><img class="cflag" src="flags/at.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Austria <span class="fcount">(9)</span></span></label><label><input type="checkbox" name="country" value="Belgium"><img class="cflag" src="flags/be.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Belgium <span class="fcount">(10)</span></span></label><label><input type="checkbox" name="country" value="Bosnia and Herzegovina"><img class="cflag" src="flags/ba.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Bosnia and Herzegovina <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Bulgaria"><img class="cflag" src="flags/bg.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Bulgaria <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Croatia"><img class="cflag" src="flags/hr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Croatia <span class="fcount">(4)</span></span></label><label><input type="checkbox" name="country" value="Czechia"><img class="cflag" src="flags/cz.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Czechia <span class="fcount">(5)</span></span></label><label><input type="checkbox" name="country" value="Denmark"><img class="cflag" src="flags/dk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Denmark <span class="fcount">(7)</span></span></label><label><input type="checkbox" name="country" value="Estonia"><img class="cflag" src="flags/ee.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Estonia <span class="fcount">(4)</span></span></label><label><input type="checkbox" name="country" value="France"><img class="cflag" src="flags/fr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> France <span class="fcount">(44)</span></span></label><label><input type="checkbox" name="country" value="Germany"><img class="cflag" src="flags/de.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Germany <span class="fcount">(60)</span></span></label><label><input type="checkbox" name="country" value="Greece"><img class="cflag" src="flags/gr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Greece <span class="fcount">(5)</span></span></label><label><input type="checkbox" name="country" value="Hungary"><img class="cflag" src="flags/hu.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Hungary <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Ireland"><img class="cflag" src="flags/ie.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Ireland <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Italy"><img class="cflag" src="flags/it.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Italy <span class="fcount">(31)</span></span></label><label><input type="checkbox" name="country" value="Liechtenstein"><img class="cflag" src="flags/li.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Liechtenstein <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Lithuania"><img class="cflag" src="flags/lt.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Lithuania <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Luxembourg"><img class="cflag" src="flags/lu.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Luxembourg <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Netherlands"><img class="cflag" src="flags/nl.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Netherlands <span class="fcount">(11)</span></span></label><label><input type="checkbox" name="country" value="North Macedonia"><img class="cflag" src="flags/mk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> North Macedonia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Poland"><img class="cflag" src="flags/pl.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Poland <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Portugal"><img class="cflag" src="flags/pt.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Portugal <span class="fcount">(9)</span></span></label><label><input type="checkbox" name="country" value="Romania"><img class="cflag" src="flags/ro.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Romania <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Serbia"><img class="cflag" src="flags/rs.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Serbia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Slovakia"><img class="cflag" src="flags/sk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Slovakia <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Slovenia"><img class="cflag" src="flags/si.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Slovenia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Spain"><img class="cflag" src="flags/es.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Spain <span class="fcount">(13)</span></span></label><label><input type="checkbox" name="country" value="Sweden"><img class="cflag" src="flags/se.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Sweden <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Switzerland"><img class="cflag" src="flags/ch.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Switzerland <span class="fcount">(10)</span></span></label><label><input type="checkbox" name="country" value="Turkey"><img class="cflag" src="flags/tr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Turkey <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Ukraine"><img class="cflag" src="flags/ua.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Ukraine <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="United Kingdom"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United Kingdom <span class="fcount">(61)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="North America" aria-label="All of North America" title="Select all of North America"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-1" title="Show the countries of North America">North America <span class="fcount">(88)</span></button></div><div class="dgroup-fields" id="rg-1" hidden><label><input type="checkbox" name="country" value="Canada"><img class="cflag" src="flags/ca.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Canada <span class="fcount">(17)</span></span></label><label><input type="checkbox" name="country" value="United States"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United States <span class="fcount">(71)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Latin America &amp; Caribbean" aria-label="All of Latin America &amp; Caribbean" title="Select all of Latin America &amp; Caribbean"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-2" title="Show the countries of Latin America &amp; Caribbean">Latin America &amp; Caribbean <span class="fcount">(6)</span></button></div><div class="dgroup-fields" id="rg-2" hidden><label><input type="checkbox" name="country" value="Argentina"><img class="cflag" src="flags/ar.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Argentina <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Brazil"><img class="cflag" src="flags/br.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Brazil <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Chile"><img class="cflag" src="flags/cl.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Chile <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Colombia"><img class="cflag" src="flags/co.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Colombia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Jamaica"><img class="cflag" src="flags/jm.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Jamaica <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Mexico"><img class="cflag" src="flags/mx.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Mexico <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Peru"><img class="cflag" src="flags/pe.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Peru <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Middle East &amp; North Africa" aria-label="All of Middle East &amp; North Africa" title="Select all of Middle East &amp; North Africa"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-3" title="Show the countries of Middle East &amp; North Africa">Middle East &amp; North Africa <span class="fcount">(6)</span></button></div><div class="dgroup-fields" id="rg-3" hidden><label><input type="checkbox" name="country" value="Egypt"><img class="cflag" src="flags/eg.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Egypt <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Iran"><img class="cflag" src="flags/ir.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Iran <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Israel"><img class="cflag" src="flags/il.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Israel <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Kuwait"><img class="cflag" src="flags/kw.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Kuwait <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Morocco"><img class="cflag" src="flags/ma.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Morocco <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Qatar"><img class="cflag" src="flags/qa.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Qatar <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Tunisia"><img class="cflag" src="flags/tn.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Tunisia <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Sub-Saharan Africa" aria-label="All of Sub-Saharan Africa" title="Select all of Sub-Saharan Africa"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-4" title="Show the countries of Sub-Saharan Africa">Sub-Saharan Africa <span class="fcount">(4)</span></button></div><div class="dgroup-fields" id="rg-4" hidden><label><input type="checkbox" name="country" value="Cameroon"><img class="cflag" src="flags/cm.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Cameroon <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Nigeria"><img class="cflag" src="flags/ng.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Nigeria <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Rwanda"><img class="cflag" src="flags/rw.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Rwanda <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="South Africa"><img class="cflag" src="flags/za.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> South Africa <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Uganda"><img class="cflag" src="flags/ug.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Uganda <span class="fcount">(0)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Asia" aria-label="All of Asia" title="Select all of Asia"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-5" title="Show the countries of Asia">Asia <span class="fcount">(23)</span></button></div><div class="dgroup-fields" id="rg-5" hidden><label><input type="checkbox" name="country" value="China"><img class="cflag" src="flags/cn.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> China <span class="fcount">(6)</span></span></label><label><input type="checkbox" name="country" value="Hong Kong"><img class="cflag" src="flags/hk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Hong Kong <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="India"><img class="cflag" src="flags/in.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> India <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Japan"><img class="cflag" src="flags/jp.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Japan <span class="fcount">(5)</span></span></label><label><input type="checkbox" name="country" value="Malaysia"><img class="cflag" src="flags/my.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Malaysia <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Pakistan"><img class="cflag" src="flags/pk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Pakistan <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Singapore"><img class="cflag" src="flags/sg.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Singapore <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="South Korea"><img class="cflag" src="flags/kr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> South Korea <span class="fcount">(4)</span></span></label><label><input type="checkbox" name="country" value="Taiwan"><img class="cflag" src="flags/tw.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Taiwan <span class="fcount">(3)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Oceania" aria-label="All of Oceania" title="Select all of Oceania"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-6" title="Show the countries of Oceania">Oceania <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="rg-6" hidden><label><input type="checkbox" name="country" value="Australia"><img class="cflag" src="flags/au.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Australia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="New Zealand"><img class="cflag" src="flags/nz.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> New Zealand <span class="fcount">(1)</span></span></label></div></div></section>
+    <section class="fgroup" id="g-access"><h3>Who can apply</h3><label><input type="checkbox" name="more" value="junior"><span class="flabel"> Only for students / early-career <span class="fcount">(76)</span></span></label><label><input type="checkbox" name="more" value="open_ug"><span class="flabel"> Hide calls closed to undergraduates <span class="fcount">(398)</span></span></label><label><input type="checkbox" name="more" value="open_ma"><span class="flabel"> Hide calls closed to master&#x27;s students <span class="fcount">(430)</span></span></label></section>
+    <section class="fgroup" id="g-more"><h3>Fees and funding</h3><label><input type="checkbox" name="more" value="travel"><span class="flabel"> Travel support offered <span class="fcount">(131)</span></span></label><label><input type="checkbox" name="more" value="free"><span class="flabel"> No registration fee <span class="fcount">(36)</span></span></label></section>
 
     <button id="reset" type="button">Reset filters</button>
   </details>
@@ -747,17 +747,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <main>
 
-  <p class="match-link">Have a paper in mind? <a href="match">Find calls that fit it</a>
-    by its title, abstract or keywords.</p>
-  <!-- «Never miss a deadline»: страница Alerts – календарь дедлайнов с фильтрами (и рассылка, когда
-       включена, DIGEST_EMAIL). Календари целых областей и RSS – строкой на Statistics → Sources
-       (решение Дана 02.12: 70 чужих сроков в личном календаре – шум) -->
-  <div class="subsbar" id="subsbar">
-    <span class="subs-lead">Never miss a deadline:</span>
-    <a class="pill" href="alerts">✉️ New calls by email</a>
-  </div>
-  <p class="match-link trust-line">Screened for predatory conferences: only sources we know, known predatory
-    organisers left out. <a href="guide">Check a call</a></p>
+  <!-- 07.12 (Dan): one row of short links instead of three paragraphs: Match, Alerts and the guide to
+       checking a call (the screening is explained in About and on the guide page) -->
+  <p class="quick-links"><a class="ql-match" href="match">Match your paper</a><a href="alerts">Email alerts</a><a href="guide">Check a call</a></p>
   <section class="matcher" id="matcher">
     <label for="mq"><b>Find calls for my paper</b> – paste its title and keywords (they work best) or the abstract</label>
     <textarea id="mq" rows="5"
@@ -780,7 +772,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <div class="topbar">
     <input id="q" type="search" placeholder="Search by title or organizer…"
            autocomplete="off">
-    <span id="counter" class="counter"></span>
+    <span id="counter" class="counter">478 calls to match against</span>
     <label class="sort" id="sort-wrap">Sort
       <select id="sort">
         <option value="deadline">Deadline</option>
@@ -795,6 +787,101 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <noscript><p class="muted">Without JavaScript only the list below works
   (conferences open for submissions). For filters and search, open the file
   in a browser – e.g. "Share → Open in Safari/Chrome".</p></noscript>
+  <script>
+// 07.12: phones: the search field shows the number of calls and what it searches by, as much as fits;
+// data-phone holds the hints, longest first, separated by «|» (the last one is used when none fits)
+window.soFitHint = function (q) {
+  if (!q || !q.dataset.phone) return;
+  var all = q.dataset.phone.split("|"), cs = getComputedStyle(q), c = document.createElement("canvas").getContext("2d");
+  var room = q.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  if (c) c.font = cs.fontStyle + " " + cs.fontWeight + " " + cs.fontSize + " " + cs.fontFamily;
+  for (var i = 0; i < all.length; i++)
+    if (i === all.length - 1 || (c && c.measureText(all[i]).width <= room)) { q.placeholder = all[i]; return; }
+};
+  /* 07.12: the filter column (phones: into the search row, folded), the search field and the About pill are
+     put in place here, before the list is parsed, so they show with the first cards */
+  (function () {
+    const side = document.querySelector(".layout > .sidebar"), bar = document.querySelector(".topbar");
+    const phone = window.matchMedia ? matchMedia("(max-width: 760px)") : null;
+    if (side && bar && phone && phone.matches) {
+      bar.appendChild(side);
+      const f = side.querySelector(".filters");
+      if (f) f.open = false;
+    }
+    const q = document.getElementById("q");
+    if (q && q.dataset.phone && phone) {
+      const desk = q.placeholder;
+      const hint = () => { if (phone.matches) soFitHint(q); else q.placeholder = desk; };
+      hint();
+      if (phone.addEventListener) phone.addEventListener("change", hint);
+    }
+  })();
+// «About | How it works | Feedback»: one pill (Dan, 04.12); a click shows the four sections, a second click
+// hides them. Closed, the pill stands at the top of the filter column of Open calls when its labels fit there
+// on one line (05.12), else above the columns; on discipline pages it stands above the list (07.12). Without
+// JavaScript the four sections show, as before. Self-contained, so that it can run before the main script.
+(function () {
+  const group = document.querySelector(".about-group");
+  if (!group || group.querySelector(".about-toggle")) return;
+  const page = document.body.dataset.page || "main";
+  const mk = (tag, cls, text) => {
+    const x = document.createElement(tag);
+    if (cls) x.className = cls;
+    if (text !== undefined) x.textContent = text;
+    return x;
+  };
+  const b = mk("button", "about-toggle");
+  ["About", "How it works", "Feedback"].forEach((t, i) => {
+    if (i) b.appendChild(mk("span", "about-sep"));  // a thin line instead of «|»
+    b.appendChild(document.createTextNode(t));
+  });
+  b.setAttribute("aria-label", "About, how it works, feedback");
+  b.type = "button";
+  b.setAttribute("aria-expanded", "false");
+  const side = page === "main" ? document.querySelector(".sidebar") : null;
+  const layout = document.querySelector(".layout");
+  const home = group.parentNode, homeNext = group.nextSibling;
+  function fits() {  // the labels on one line: the same height as without wrapping
+    const h = b.offsetHeight;
+    b.style.whiteSpace = "nowrap";
+    const one = b.offsetHeight;
+    b.style.whiteSpace = "";
+    return h <= one + 1;
+  }
+  function place(open) {
+    if (!side) return;
+    // phones: the filter column is in the search row, the pill (closed and open) above the list
+    if (layout && side.parentNode !== layout) { layout.before(group); return; }
+    if (open) { home.insertBefore(group, homeNext); return; }
+    side.insertBefore(group, side.firstChild);
+    if (!fits()) home.insertBefore(group, homeNext);  // a narrow column: the pill above the columns
+  }
+  let rt = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => { if (group.classList.contains("closed")) place(false); }, 150);
+  });
+  if (document.fonts && document.fonts.ready)  // a font that arrives later: check again
+    document.fonts.ready.then(() => { if (group.classList.contains("closed")) place(false); });
+  b.addEventListener("click", () => {
+    const show = group.classList.contains("closed");
+    place(show);
+    group.classList.toggle("closed", !show);
+    b.setAttribute("aria-expanded", String(show));
+    b.focus();  // the button keeps the focus after moving
+  });
+  group.classList.add("closed");
+  group.insertBefore(b, group.firstChild);
+  place(false);
+  group.classList.add("ready");  // placed and folded: show it (hidden until now, no flash)
+  // accordion: opening one section folds the others
+  group.querySelectorAll(".about").forEach(d => {
+    d.addEventListener("toggle", () => {
+      if (d.open) group.querySelectorAll(".about[open]").forEach(o => { if (o !== d) o.open = false; });
+    });
+  });
+})();
+  </script>
   <div id="list">
 
   </div>
@@ -843,7 +930,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=ce9b6aacc9"></script>
+<script src="data.js?v=c9e6d110e0"></script>
 <script src="match-words.js?v=5e3f81213a"></script>
 <script>
 "use strict";
@@ -964,9 +1051,11 @@ function submitText(ts) {
   const s = [...new Set(ts || [])].sort((a, b) => k(a) - k(b)).map(t => SUBMIT_LABEL[t] || t).join(", ");
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
+// 07.12: the icon beside the label (r-…, style.css), as the keys in render_static_cards
+const ROW_KEY = {Organizer: "org", Submit: "sub", Language: "lang", "Panel proposals due": "panel"};
 function row(box, label, value) {
   if (!value) return;
-  const r = el("div", "row");
+  const r = el("div", "row" + (ROW_KEY[label] ? " r-" + ROW_KEY[label] : ""));
   r.appendChild(el("span", "label", label));
   r.appendChild(el("span", "value", value));
   box.appendChild(r);
@@ -1141,7 +1230,7 @@ function cardDetails(c) {
   // взнос найден на сайте конференции (fee_check.py) – строка со ссылкой на страницу
   const feeS = fmtFee(c);
   if (feeS && c.fee_source_url && /^https?:/.test(c.fee_source_url)) {
-    const fr = el("div", "row");
+    const fr = el("div", "row r-fee");
     fr.appendChild(el("span", "label", "Fee"));
     const fvv = el("span", "value", (feeS === "free" ? "Free to attend" : feeS) + ", from ");
     const fa = el("a", null, "the conference website");
@@ -1527,7 +1616,11 @@ function render(items, help) {
       body.appendChild(p);
     }
     const fl = flagsText(c);
-    if (fl) body.appendChild(el("p", "flags", fl));
+    if (fl) {  // 07.12: the sentence grey, only the sign orange (style.css)
+      const fp = el("p", "flags");
+      fl.split("⚑").forEach((t, i) => { if (i) fp.appendChild(el("span", "flag-ico", "⚑")); if (t) fp.appendChild(document.createTextNode(t)); });
+      body.appendChild(fp);
+    }
     // подбор под доклад: почему карточка подобрана + отрывок объявления
     if (MATCH.active) {
       const mb = MATCH.block(c, mrank ? mrank.get(c.id) : rank, items.length);
@@ -1569,6 +1662,8 @@ function initSliders() {
       return;
     }
     const min = Date.parse(uniq[0]), max = Date.parse(uniq[uniq.length - 1]);
+    el.replaceChildren();  // 07.12: the slider written by build_site.py (prerender_filters) gives way
+    el.closest(".fgroup").style.display = "";
     noUiSlider.create(el, {
       start: [min, max], connect: true, step: dayMs, range: {min, max},
     });
@@ -1577,6 +1672,7 @@ function initSliders() {
       const a = toISO(vals[0]), b = toISO(vals[1]);
       label.textContent = `${fmtDate(a)} – ${fmtDate(b)}`;
       const full = +vals[0] <= min && +vals[1] >= max;
+      el.classList.toggle("narrowed", !full);  // 07.12: grey for the whole range, blue once narrowed
       setRange(full ? null : [a, b]);
     });
     el.noUiSlider.on("change", apply);   // пересчёт по отпусканию ручки
@@ -1637,6 +1733,14 @@ function addChecks(target, values, name, labelOf) {
   }
 }
 
+// 07.12: build_site.py writes these groups into the page (prerender_filters), so they show with the first
+// cards; here they are built again from the data, in the same form, and wired up
+for (const id of ["g-fmt", "g-kind", "g-region", "g-access", "g-more", "g-disc"]) {
+  const sec = document.getElementById(id);
+  if (!sec) continue;
+  sec.style.display = "";
+  [...sec.children].forEach(n => { if (n.tagName !== "H3") n.remove(); });
+}
 // «не указан» в фильтре не показываем: карточки без формата под фильтр
 // не попадают (он на них просто не действует)
 const formats = [...new Set(ALL.map(c => c.format).filter(Boolean))]
@@ -2646,6 +2750,17 @@ function apply() {
     ? `${items.length} ${items.length === 1 ? "call matches" : "calls match"} your paper (of ${ALL.length})`
     : `showing ${items.length} of ${PAGE === "archive" ? VIEWALL.filter(c => status(c) === archPart()).length : VIEWALL.length}` +
       (VIEW.shared ? " shared calls" : VIEW.saved ? " bookmarked calls" : VIEW.fresh ? " new calls" : "");
+  // 07.12: phones show the number of open calls in the search field, and the counter only with a search or filters
+  const qIn = document.getElementById("q");
+  if (PAGE === "main" && qIn.dataset.phone) {
+    const nOpen = ALL.filter(c => status(c) === "open").length;
+    const calls = `${nOpen} open ${nOpen === 1 ? "call" : "calls"}`;
+    qIn.dataset.phone = `Search ${calls} by title or organizer…|Search by title or organizer…|Search ${calls}…`;
+    if (window.soFitHint && window.matchMedia && matchMedia("(max-width: 760px)").matches) soFitHint(qIn);
+  }
+  document.body.classList.toggle("f-active", !!(needle || !wantOpen || fmtSel.length || discSel.length ||
+    kindSel.length || regSel.length || ctySel.length || moreSel.length || dlRange || evRange ||
+    VIEW.saved || VIEW.fresh || VIEW.shared));
   MATCH.hint(items);
   renderChips(needle);
   writeURL(); updateViewBar();
@@ -2794,68 +2909,7 @@ if (aboutGen) aboutGen.textContent =
   else if (mq.addListener) mq.addListener(put);
 })();
 
-// «о проекте» – одной плашкой «About | How it works | Feedback» (решение Дана 04.12): нажатие
-// показывает прежние четыре раздела (каждый раскрывается как раньше), повторное – прячет.
-// Без JavaScript – четыре раздела, как было
-(function () {
-  const group = document.querySelector(".about-group");
-  if (!group) return;
-  const b = el("button", "about-toggle");
-  ["About", "How it works", "Feedback"].forEach((t, i) => {
-    if (i) b.appendChild(el("span", "about-sep"));  // тонкая линия вместо символа «|»
-    b.appendChild(document.createTextNode(t));
-  });
-  b.setAttribute("aria-label", "About, how it works, feedback");
-  b.type = "button";
-  b.setAttribute("aria-expanded", "false");
-  // закрытая плашка – в колонке фильтров над ними (05.12), раскрытая – на всю ширину над колонками
-  const side = PAGE === "main" ? document.querySelector(".sidebar") : null;
-  const layout = document.querySelector(".layout");
-  const home = group.parentNode, homeNext = group.nextSibling;
-  function fits() {  // подписи плашки в одну строку: высота та же, что без переносов
-    const h = b.offsetHeight;
-    b.style.whiteSpace = "nowrap";
-    const one = b.offsetHeight;
-    b.style.whiteSpace = "";
-    return h <= one + 1;
-  }
-  function place(open) {
-    if (!side) return;
-    // телефон: колонка фильтров – в строке поиска, плашка (закрытая и раскрытая) – над списком
-    if (layout && side.parentNode !== layout) { layout.before(group); return; }
-    if (open) { home.insertBefore(group, homeNext); return; }
-    side.insertBefore(group, side.firstChild);
-    if (!fits()) home.insertBefore(group, homeNext);  // узкая колонка – плашка над колонками, как раньше
-  }
-  let rt = 0;
-  window.addEventListener("resize", () => {
-    clearTimeout(rt);
-    rt = setTimeout(() => { if (group.classList.contains("closed")) place(false); }, 150);
-  });
-  // шрифт сайта может догрузиться позже – тогда проверить ещё раз
-  if (document.fonts && document.fonts.ready)
-    document.fonts.ready.then(() => { if (group.classList.contains("closed")) place(false); });
-  b.addEventListener("click", () => {
-    const show = group.classList.contains("closed");
-    place(show);
-    group.classList.toggle("closed", !show);
-    b.setAttribute("aria-expanded", String(show));
-    b.focus();  // после переноса в другое место страницы фокус остаётся на кнопке
-  });
-  group.classList.add("closed");
-  group.insertBefore(b, group.firstChild);
-  place(false);
-  group.classList.add("ready");  // placed and folded: show it (hidden until now, no flash)
-})();
-// аккордеон: открытие одного раздела «о проекте» сворачивает остальные
-document.querySelectorAll(".about-group .about").forEach(d => {
-  d.addEventListener("toggle", () => {
-    if (d.open)
-      document.querySelectorAll(".about-group .about[open]").forEach(o => {
-        if (o !== d) o.open = false;
-      });
-  });
-});
+// (the About pill script runs earlier, before the list: ABOUT_JS in the script above #list)
 
 // --- якорные ссылки: #c-<id> открывает и подсвечивает карточку ---
 function focusHash() {

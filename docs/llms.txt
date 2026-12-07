@@ -6,7 +6,7 @@ Still Open lists 478 calls for papers whose submission deadline is still ahead, 
 
 What makes it different:
 - Every discipline, not only computer science: social sciences, humanities, natural, medical and engineering sciences, grouped by the OECD Fields of Science.
-- Screened for predatory conferences: calls come only from sources we know, and organisers on our list of predatory publishers are left out. A listing is still not an endorsement.
+- Screened for predatory conferences: calls come only from sources we know, and organizers on our list of predatory publishers are left out. A listing is still not an endorsement.
 - Match: paste a paper title, keywords or abstract to find calls that fit; it runs in the browser.
 - Alerts: a calendar of deadlines with your own topics, keywords, format and region.
 - Spot predatory calls: a checklist and an automatic check of a call's web page.

@@ -11,8 +11,8 @@
   --w-title: 600; --w-name: 500; --wash-top: #d3e0f3;
   --w-head: 650; --w-strong: 600; --w-q: 550;
   --accent: #0066cc; --accent-strong: #0066cc; --border: #d9e0ea; --chip: #eef2fb;
-  --green-bg: #e6f4e6; --green-tx: #1a7f37;
-  --orange-bg: #fff1df; --orange-tx: #b25e00;
+  --green-bg: #e6f4e6; --green-tx: #197a35;
+  --orange-bg: #fff1df; --orange-tx: #ab5a00;
   --red-bg: #fdeaea; --red-tx: #c0392b;
   --ring-orange: #ea580c; --ring-red: #dc2626;
   --gray-bg: #e2e8f1; --gray-tx: #5f6067; --btn-hover: #d6deea;
@@ -484,8 +484,10 @@ body.archive-empty .layout { grid-template-columns: minmax(0, 1fr); }
    filter panel filled the first screen for a moment); without JavaScript the filters do not work anyway */
 @media (max-width: 760px) { .layout > .sidebar { display: none; } }
 /* the filter column is shown once, built: before that only empty group headings (06.12.2026) */
-body:not(.ready) .layout > .sidebar { visibility: hidden; }
-body:not(.ready) #sort-wrap { visibility: hidden; }  /* its place kept: the search field does not narrow */
+/* 07.12: Open calls, Match and Archive: the filter column is written into the page (prerender_filters) and
+   shows with the first cards; other pages with a column (journals) wait for their script as before */
+body:not(.ready):not([data-page="main"]):not([data-page="match"]):not([data-page="archive"]) .layout > .sidebar { visibility: hidden; }
+body[data-page="match"]:not(.ready) #sort-wrap { visibility: hidden; }  /* its place kept: the search field does not narrow */
 .about-body ul.features li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: .9rem; }
 
@@ -1128,7 +1130,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .entry .facts { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; }
 .entry .fields { margin: 4px 0 0; font-size: .88rem; color: var(--muted); }
 /* цвет области знаний: точка у дисциплины на карточке и у области в фильтре */
-.ar-natural { --ac: #13a08f; } .ar-engineering { --ac: #e8820c; } .ar-medical { --ac: #e0486e; }
+.ar-natural { --ac: #13a08f; } .ar-engineering { --ac: #dd7c0b; } .ar-medical { --ac: #e0486e; }
 .ar-agricultural { --ac: #4f9d2d; } .ar-social { --ac: #5b62e0; } .ar-humanities { --ac: #a356d1; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -1879,3 +1881,79 @@ body[data-page="guide"] { --orange-tx: var(--red-tx); }
 .about summary, .filters > summary { position: relative; padding-right: 24px; }
 .about summary::after, .filters > summary::after { content: "▸"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
 .about[open] summary::after, .filters[open] > summary::after { content: "▾"; }
+/* 07.12 (Dan, "design" chat): fixes after the review on the design canvas */
+/* links in a card's details: the site's blue, not the browser's blue and purple */
+.entry .rows .value a:not(.aid) { color: var(--accent); text-decoration: none; }
+.entry .rows .value a:not(.aid):hover { text-decoration: underline; }
+/* one row of short links above the list */
+.quick-links { margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; line-height: 1.5; }
+.quick-links a { color: var(--accent); text-decoration: none; }
+.quick-links a:hover { text-decoration: underline; }
+body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-links .ql-match { display: none; }
+/* phones: the number of open calls is in the search field; the counter shows with a search or filters */
+@media (max-width: 760px) {
+  body[data-page="main"] .topbar .counter { order: 3; flex-basis: auto; margin: 0 0 0 auto; font-size: .85rem; }
+  body[data-page="main"]:not(.f-active) .topbar .counter { display: none; }
+}
+/* phones: the arrow of the folded Filters pill (Open calls) beside the word, not on it */
+.topbar > .sidebar .filters:not([open]) > summary { padding-right: 20px; }
+/* long words in call titles (German compounds) wrap instead of pushing 360 px phones sideways */
+.entry h1, .entry h2 { overflow-wrap: break-word; }
+/* the About pill on discipline pages: first above the list; on a computer as wide as its labels */
+.fieldpage > .about-group { margin: 0 0 14px; }
+@media (min-width: 761px) { .fieldpage > .about-group.closed { width: max-content; max-width: 100%; } }
+/* discipline pages on phones: one Filters button in the Sort row opens the filter buttons; the count
+   shows only with filters (the number of calls is in the search field) */
+.ff-filters { display: none; }
+.ff-arr::before { content: "▸"; font-size: .8em; }
+.ffbar.f-open .ff-arr::before { content: "▾"; }
+@media (max-width: 760px) {
+  .fc3 .ff-drops { display: none; }
+  .ffbar.f-open .ff-drops { display: flex; }
+  .fc3 .ff-top .ff-filters { display: inline-flex; align-items: center; gap: 5px; order: 2; }
+  .fc3 .ff-top .ff-count { order: 3; margin-left: auto; }
+  .ffbar:not(.ff-act) .ff-count { display: none; }
+}
+/* filter checkboxes 18 px (were 13), rows at least 30 px high */
+.fgroup input[type="checkbox"], .dgroup-head input[type="checkbox"], .fd-pop input[type="checkbox"] { width: 18px; height: 18px; }
+.dgroup-head { min-height: 30px; align-items: flex-start; }
+.dgroup-head input[type="checkbox"] { margin-top: 2px; }
+.fgroup > label { padding: 5px 0; }
+/* Online and Hybrid grey, like the other facts of a card (green stays for open and new) */
+.fmtb-online { --fc: var(--muted); }
+.fmtb-hybrid { --fc: var(--muted); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--muted) 45%, transparent); }
+/* red flags: the sentence grey, only the sign orange */
+.flags { color: var(--muted); }
+.flags .flag-ico { color: var(--orange-tx); }
+/* date sliders: grey for the whole range, blue once narrowed */
+.noUi-connect { background: color-mix(in srgb, var(--muted) 45%, transparent); }
+.range-slider.narrowed .noUi-connect { background: var(--accent-strong); }
+/* fewer text sizes */
+.entry .fields, .entry .more > summary, .calnote { font-size: .85rem; }
+.pill, .counter, .sort, .sort select, .calchoices a, .fgroup h3, .sect-nav a, .fd-btn { font-size: .92rem; }
+/* an icon beside every label in a card's details (Lucide, ISC licence), like the financial support one */
+.entry .rows .row[class*=" r-"] > .label { display: inline-flex; align-items: flex-start; gap: 6px; }
+.entry .rows .row[class*=" r-"] > .label::before {
+  content: ""; width: 17px; height: 17px; flex: none; margin-top: 2px; background: var(--muted);
+  -webkit-mask: var(--ri) center / contain no-repeat; mask: var(--ri) center / contain no-repeat;
+}
+.row.r-org { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z'/%3E%3Cpath d='M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2'/%3E%3Cpath d='M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2'/%3E%3Cpath d='M10 6h4'/%3E%3Cpath d='M10 10h4'/%3E%3Cpath d='M10 14h4'/%3E%3Cpath d='M10 18h4'/%3E%3C/svg%3E"); }
+.row.r-sub { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z'/%3E%3Cpath d='M14 2v4a2 2 0 0 0 2 2h4'/%3E%3Cpath d='M10 9H8'/%3E%3Cpath d='M16 13H8'/%3E%3Cpath d='M16 17H8'/%3E%3C/svg%3E"); }
+.row.r-lang { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 6 6'/%3E%3Cpath d='m4 14 6-6 2-3'/%3E%3Cpath d='M2 5h12'/%3E%3Cpath d='M7 2h1'/%3E%3Cpath d='m22 22-5-10-5 10'/%3E%3Cpath d='M14 18h6'/%3E%3C/svg%3E"); }
+.row.r-panel { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5'/%3E%3Cpath d='M16 2v4'/%3E%3Cpath d='M8 2v4'/%3E%3Cpath d='M3 10h5'/%3E%3Cpath d='M17.5 17.5 16 16.3V14'/%3E%3Ccircle cx='16' cy='16' r='6'/%3E%3C/svg%3E"); }
+.row.r-fee { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z'/%3E%3Cpath d='M13 5v2'/%3E%3Cpath d='M13 17v2'/%3E%3Cpath d='M13 11v2'/%3E%3C/svg%3E"); }
+/* dark theme: cards and panels tinted to the page's blue (hue 215) at the same lightness */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --card: #202329; --gray-bg: #2e343b; --border: #353b43; --btn-hover: #373d45; --chip: #2c3138;
+    --map-land: #333941; --viz-grid: #2e343b; --viz-axis: #434b56;
+    --glass-bg: rgba(40, 45, 51, .76); --lg-tint: rgba(35, 39, 44, .6); --lg-tint-panel: rgba(35, 39, 44, .74);
+    --lg-tint-refract: rgba(35, 39, 44, .45); --lg-lens-solid: #414852;
+  }
+}
+:root[data-theme="dark"] {
+  --card: #202329; --gray-bg: #2e343b; --border: #353b43; --btn-hover: #373d45; --chip: #2c3138;
+  --map-land: #333941; --viz-grid: #2e343b; --viz-axis: #434b56;
+  --glass-bg: rgba(40, 45, 51, .76); --lg-tint: rgba(35, 39, 44, .6); --lg-tint-panel: rgba(35, 39, 44, .74);
+  --lg-tint-refract: rgba(35, 39, 44, .45); --lg-lens-solid: #414852;
+}

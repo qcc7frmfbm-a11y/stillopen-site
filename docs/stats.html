@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=0d7ddde713"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=38f0da4ebd"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <link rel="canonical" href="https://stillopen.org/stats">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -551,6 +551,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   if (location.hash === "#dataset") { var dsl = document.querySelector('.sect-nav a[data-sn="dataset"]'); if (dsl) location.replace(dsl.href); }</script>
 
   <section class="tiles" id="viz-tiles" aria-label="Key numbers"></section>
+  <!-- 07.12 (Dan): Where first, with the map -->
+  <h2 class="stats-group">Where</h2>
+  <section class="chart" id="viz-where"></section>
+  <section class="chart" id="viz-src"></section>
   <h2 class="stats-group">When</h2>
   <section class="chart" id="viz-months"></section>
   <section class="chart" id="viz-lead"></section>
@@ -559,11 +563,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <h2 class="stats-group">What and who</h2>
   <section class="chart" id="viz-disc"></section>
   <section class="chart" id="viz-who"></section>
-  <h2 class="stats-group">Where, and what it costs</h2>
-  <section class="chart" id="viz-where"></section>
+  <h2 class="stats-group">What it costs</h2>
   <section class="chart" id="viz-fees"></section>
   <section class="chart" id="viz-feereg"></section>
-  <section class="chart" id="viz-src"></section>
   <noscript><p class="muted">The charts are drawn by JavaScript; all numbers are in dataset.csv.</p></noscript>
 
   <!-- бывшая вкладка Sources: как делается карточка и откуда берутся призывы -->
@@ -638,7 +640,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     The site's texts, design and code: all rights reserved.
     Call titles and announcement texts belong to their organizers.</p>
 </footer>
-<script src="data.js?v=ce9b6aacc9"></script>
+<script src="data.js?v=c9e6d110e0"></script>
 <script>
 (() => {
 "use strict";
