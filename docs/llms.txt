@@ -9,14 +9,14 @@ What makes it different:
 - Screened for predatory conferences: calls come only from sources we know, and organizers on our list of predatory publishers are left out. A listing is still not an endorsement.
 - Match: paste a paper title, keywords or abstract to find calls that fit; it runs in the browser.
 - Alerts: a calendar of deadlines with your own topics, keywords, format and region.
-- Spot predatory calls: a checklist and an automatic check of a call's web page.
+- Check a call: a checklist and an automatic check of a call's web page.
 - Open data: the dataset is a CSV file under CC BY-NC-SA 4.0.
 
 ## Main pages
 - [Open calls](https://stillopen.org/): all open calls, with filters by discipline, deadline, dates, format, region and eligibility
 - [Match my paper](https://stillopen.org/match): calls that fit a paper's title, keywords or abstract
 - [Alerts and calendars](https://stillopen.org/alerts): a calendar of deadlines with your filters
-- [Spot predatory calls](https://stillopen.org/guide): how to check a call before you submit
+- [Check a call](https://stillopen.org/guide): how to check a call before you submit
 - [Statistics](https://stillopen.org/stats): how many calls, from which sources, by field and month
 - [Dataset](https://stillopen.org/dataset): download the data (CSV)
 

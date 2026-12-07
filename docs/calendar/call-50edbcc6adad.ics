@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-50edbcc6adad@still-open
-DTSTAMP:20261207T171733Z
+DTSTAMP:20261207T173142Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Activating Obsolete Technologies & Media Heritage

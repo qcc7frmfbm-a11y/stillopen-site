@@ -1976,3 +1976,13 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
 .about-group.closed { background: color-mix(in srgb, var(--card) 50%, transparent); border-color: color-mix(in srgb, var(--border) 70%, transparent); }
 .viewbar .vb-new { display: inline-block; }  /* plain text flow: the spaces stay, no flex gap */
 @media (max-width: 760px) { .viewbar .vb-long { display: none; } }
+/* 07.12 (Dan, web review): the phone tab bar: «Check a call» (was «Red flags») gets the room it needs */
+@media (max-width: 480px) { .glassbar nav.tabs a[data-tab="guide"] { flex-grow: 1.5; } }
+/* prose no wider than about 72 characters on wide screens: Check a call, Suggest, Statistics, Alerts */
+body[data-page="guide"] main p, body[data-page="guide"] main li, body[data-page="suggest"] main p,
+body[data-page="suggest"] main li, body[data-page="stats"] main p, body[data-page="stats"] main li,
+body[data-page="alerts"] main p { max-width: 72ch; }
+/* Alerts: checkboxes 18 px, as in the filters of the lists */
+body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px; }
+/* the links above the list: a 28 px target for a finger, the row the same height */
+.quick-links a { display: inline-block; padding: 3px 0; margin: -3px 0; }
