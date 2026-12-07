@@ -12,7 +12,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="style.css?v=78d151125a"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
-<style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }</style>
+<style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
+@media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
+@media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style>
 <link rel="canonical" href="https://stillopen.org/guide-journals">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -57,8 +59,11 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var seg = (location.pathname.split("/").pop() || "").replace(/[.]html$/, "") || "index";
   if (seg === "standalone") return;  // the one-file copy has no other pages
-  var page = {"index": "conferences", "guide": "conferences", "journals": "journals",
-              "guide-journals": "journals"}[seg];
+  var JOURNAL_PAGE = {"index": "journals", "guide": "guide-journals", "stats": "stats-journals",
+                      "archive": "archive-journals"};  // Statistics and Archive since 07.12, 17:34
+  var page = {"index": "conferences", "guide": "conferences", "stats": "conferences", "archive": "conferences",
+              "journals": "journals", "guide-journals": "journals", "stats-journals": "journals",
+              "archive-journals": "journals"}[seg];
   if (seg === "index" && document.body.getAttribute("data-page") !== "main") page = null;
   var kind = null, inside = false;
   try { kind = localStorage.getItem("so-kind"); } catch (e) {}
@@ -66,7 +71,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   var gTab = document.querySelector('nav.tabs a[data-tab="guide"]');
   var ext = gTab && /[.]html$/.test(gTab.getAttribute("href") || "") ? ".html" : "";
   if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash) {
-    location.replace((seg === "guide" ? "guide-journals" : "journals") + ext);
+    location.replace(JOURNAL_PAGE[seg] + ext);
     return;
   }
   if (page) { kind = page; try { localStorage.setItem("so-kind", page); } catch (e) {} }
@@ -75,6 +80,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     a.setAttribute("href", "journals" + ext);
   });
   if (gTab) gTab.setAttribute("href", "guide-journals" + ext);
+  var sTab = document.querySelector('nav.tabs a[data-tab="stats"]');
+  if (sTab) sTab.setAttribute("href", "stats-journals" + ext);
 })();
 </script>
 <script>

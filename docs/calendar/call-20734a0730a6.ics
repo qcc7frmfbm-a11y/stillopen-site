@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-20734a0730a6@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Imaginaires contemporains de la route. Arts\, littératur
  es\, cinémas
-DESCRIPTION:Event: 20 January 2027\nCity: Montpellier\nFormat: In person\nh
- ttps://www.fabula.org/actualites/138262/imaginaires-contemporains-de-la-ro
- ute-arts-litteratures-cinemas.html\nAlways check the details on the organi
- zer's website.
+DESCRIPTION:City: Montpellier\nFormat: In person\nhttps://www.fabula.org/ac
+ tualites/138262/imaginaires-contemporains-de-la-route-arts-litteratures-ci
+ nemas.html\nAlways check the details on the organizer's website.
 URL:https://www.fabula.org/actualites/138262/imaginaires-contemporains-de-l
  a-route-arts-litteratures-cinemas.html
 BEGIN:VALARM

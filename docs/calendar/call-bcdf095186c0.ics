@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-bcdf095186c0@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Protein quality control across compartments
-DESCRIPTION:Event: 18–23 April 2027\nCity: Lamandia (Bari)\nhttp://events
- .embo.org/\nAlways check the details on the organizer's website.
-URL:http://events.embo.org/
+DESCRIPTION:Event: 18–23 April 2027\nCity: Lamandia (Bari)\nhttps://meeti
+ ngs.embo.org/event/27-protein-quality-control\nAlways check the details on
+  the organizer's website.
+URL:https://meetings.embo.org/event/27-protein-quality-control
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

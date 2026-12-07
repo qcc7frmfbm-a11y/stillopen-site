@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b863d0889bf1@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Lymphatic tissues and germinal centres in immune reaction
  s
 DESCRIPTION:Event: 15–18 June 2027\nCity: Figueira da Foz\nFormat: In per
- son\nhttp://events.embo.org/\nAlways check the details on the organizer's 
- website.
-URL:http://events.embo.org/
+ son\nhttps://meetings.embo.org/event/27-lymph-tissues\nAlways check the de
+ tails on the organizer's website.
+URL:https://meetings.embo.org/event/27-lymph-tissues
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

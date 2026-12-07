@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-0dbadf03670f@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Mechano-Genomics and AI
-DESCRIPTION:Event: 3–5 May 2027\nCity: Baden\nFormat: In person\nhttp://e
- vents.embo.org/\nAlways check the details on the organizer's website.
-URL:http://events.embo.org/
+DESCRIPTION:Event: 3–5 May 2027\nCity: Baden\nFormat: In person\nhttps://
+ meetings.embo.org/event/27-mechano-genomics\nAlways check the details on t
+ he organizer's website.
+URL:https://meetings.embo.org/event/27-mechano-genomics
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

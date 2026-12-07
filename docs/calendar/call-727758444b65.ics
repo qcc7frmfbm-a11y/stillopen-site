@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-727758444b65@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Cycling towards fate: cell-cycle control in development
 DESCRIPTION:Event: 7–10 June 2027\nCity: Amsterdam\nFormat: In person\nht
- tp://events.embo.org/\nAlways check the details on the organizer's website
- .
-URL:http://events.embo.org/
+ tps://meetings.embo.org/event/27-cell-cycle-control\nAlways check the deta
+ ils on the organizer's website.
+URL:https://meetings.embo.org/event/27-cell-cycle-control
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

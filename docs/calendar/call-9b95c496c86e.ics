@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-9b95c496c86e@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: Bacterial and archaeal cell division: diverse mechanisms 
  and models
 DESCRIPTION:Event: 20–23 April 2027\nCity: Barga (Lucca)\nFormat: In pers
- on\nhttp://events.embo.org/\nAlways check the details on the organizer's w
- ebsite.
-URL:http://events.embo.org/
+ on\nhttps://meetings.embo.org/event/27-cell-division\nAlways check the det
+ ails on the organizer's website.
+URL:https://meetings.embo.org/event/27-cell-division
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

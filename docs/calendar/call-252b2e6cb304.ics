@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-252b2e6cb304@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Cell polarity and membrane dynamics
 DESCRIPTION:Event: 16–21 May 2027\nCity: Sant Feliu de Guíxols (Girona)\
- nhttp://events.embo.org/\nAlways check the details on the organizer's webs
- ite.
-URL:http://events.embo.org/
+ nhttps://meetings.embo.org/event/27-cell-polarity\nAlways check the detail
+ s on the organizer's website.
+URL:https://meetings.embo.org/event/27-cell-polarity
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

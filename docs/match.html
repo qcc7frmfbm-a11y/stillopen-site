@@ -58,8 +58,11 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 (function () {
   var seg = (location.pathname.split("/").pop() || "").replace(/[.]html$/, "") || "index";
   if (seg === "standalone") return;  // the one-file copy has no other pages
-  var page = {"index": "conferences", "guide": "conferences", "journals": "journals",
-              "guide-journals": "journals"}[seg];
+  var JOURNAL_PAGE = {"index": "journals", "guide": "guide-journals", "stats": "stats-journals",
+                      "archive": "archive-journals"};  // Statistics and Archive since 07.12, 17:34
+  var page = {"index": "conferences", "guide": "conferences", "stats": "conferences", "archive": "conferences",
+              "journals": "journals", "guide-journals": "journals", "stats-journals": "journals",
+              "archive-journals": "journals"}[seg];
   if (seg === "index" && document.body.getAttribute("data-page") !== "main") page = null;
   var kind = null, inside = false;
   try { kind = localStorage.getItem("so-kind"); } catch (e) {}
@@ -67,7 +70,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   var gTab = document.querySelector('nav.tabs a[data-tab="guide"]');
   var ext = gTab && /[.]html$/.test(gTab.getAttribute("href") || "") ? ".html" : "";
   if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash) {
-    location.replace((seg === "guide" ? "guide-journals" : "journals") + ext);
+    location.replace(JOURNAL_PAGE[seg] + ext);
     return;
   }
   if (page) { kind = page; try { localStorage.setItem("so-kind", page); } catch (e) {} }
@@ -76,6 +79,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     a.setAttribute("href", "journals" + ext);
   });
   if (gTab) gTab.setAttribute("href", "guide-journals" + ext);
+  var sTab = document.querySelector('nav.tabs a[data-tab="stats"]');
+  if (sTab) sTab.setAttribute("href", "stats-journals" + ext);
 })();
 </script>
 <script>
@@ -709,7 +714,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
     <p>Sources: <a href="stats#sources">175 so far, listed on the Statistics page</a>.
     The list keeps growing.</p>
-  <p id="about-generated" class="muted">660 conferences in the database. Data updated 7 December 2026, 05:57 UTC.</p>
+  <p id="about-generated" class="muted">659 conferences in the database. Data updated 7 December 2026, 05:57 UTC.</p>
   </div>
 </details>
 
@@ -954,8 +959,8 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=059441b94b"></script>
-<script src="match-words.js?v=dd026ad478"></script>
+<script src="data.js?v=80afb12e8b"></script>
+<script src="match-words.js?v=f27b78d1ad"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

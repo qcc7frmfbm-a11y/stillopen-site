@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-1097fccf869e@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: RNA meets protein decay
 DESCRIPTION:Event: 3–6 May 2027\nCity: Fürstenfeldbruck\nFormat: In pers
- on\nhttp://events.embo.org/\nAlways check the details on the organizer's w
- ebsite.
-URL:http://events.embo.org/
+ on\nhttp://meetings.embo.org/event/27-rna-protein-decay\nAlways check the 
+ details on the organizer's website.
+URL:http://meetings.embo.org/event/27-rna-protein-decay
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

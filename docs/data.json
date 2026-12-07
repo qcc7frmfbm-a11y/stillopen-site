@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-07T17:39:39+00:00",
+  "generated_at": "2026-12-07T17:49:12+00:00",
   "crawled_at": "2026-12-07T05:57:46+00:00",
   "today": "2026-12-07",
   "license": {
@@ -2297,7 +2297,7 @@
       "submission_deadline": "2026-12-11",
       "location": "Lloret de Mar",
       "format": null,
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-ovarian-bio",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -2307,7 +2307,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -2552,7 +2552,7 @@
       "submission_deadline": "2026-12-11",
       "location": "Engelberg",
       "format": null,
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-insect-neuroscience",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -2561,7 +2561,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -12511,9 +12511,9 @@
       ],
       "country": "Switzerland",
       "region": "Europe",
-      "fee_min": 250.0,
-      "fee_max": 250.0,
-      "fee_currency": "CHF",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
       "fee_source_url": null,
       "travel_support": true,
       "panel_deadline": null,
@@ -13578,86 +13578,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "3bc8a593044d",
-      "title": "Intelligence artificielle : style(s), langue(s) et langage(s)",
-      "organizer": "Sorbonne-Nouvelle",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-01-04",
-      "event_end": "2027-01-04",
-      "submission_deadline": "2027-01-04",
-      "location": "Paris",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "linguist_confs",
-          "source_name": "LINGUIST List (Conferences)",
-          "url": "https://linguistlist.org/issues/37/4071/",
-          "published_date": "2026-12-04"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "Repérer : détection intuitive et détection outillée",
-        "Expliquer : le style au regard du fonctionnement des modèles",
-        "Anthropomorphiser : ce que la notion de style prête aux machines"
-      ],
-      "keywords": [
-        "large language models",
-        "artificial intelligence",
-        "style detection",
-        "machine translation",
-        "idiolect",
-        "text generation",
-        "algorithmic bias",
-        "digital forensics",
-        "stylistics",
-        "natural language processing",
-        "corpus linguistics",
-        "machine learning",
-        "computational linguistics",
-        "french language",
-        "literary theory"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "017a742b6c11",
       "title": "West Indies Economic Conference",
       "organizer": "University of the West Indies",
@@ -13698,7 +13618,7 @@
       "panel_deadline": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "yes",
+        "undergraduate": "not_stated",
         "masters": "not_stated",
         "phd": "not_stated",
         "members_only": false,
@@ -14138,6 +14058,86 @@
         "cultural heritage"
       ],
       "event_kind": null
+    },
+    {
+      "id": "3bc8a593044d",
+      "title": "Intelligence artificielle : style(s), langue(s) et langage(s)",
+      "organizer": "Sorbonne-Nouvelle",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-04",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4071/",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Repérer : détection intuitive et détection outillée",
+        "Expliquer : le style au regard du fonctionnement des modèles",
+        "Anthropomorphiser : ce que la notion de style prête aux machines"
+      ],
+      "keywords": [
+        "large language models",
+        "artificial intelligence",
+        "style detection",
+        "machine translation",
+        "idiolect",
+        "text generation",
+        "algorithmic bias",
+        "digital forensics",
+        "stylistics",
+        "natural language processing",
+        "corpus linguistics",
+        "machine learning",
+        "computational linguistics",
+        "french language",
+        "literary theory"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "286ae8801f31",
@@ -14633,7 +14633,7 @@
       "submission_deadline": "2027-01-06",
       "location": "Barga (Lucca)",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-cell-division",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -14641,7 +14641,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -17516,7 +17516,7 @@
       "submission_deadline": "2027-01-12",
       "location": "Spa",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-proteolysis",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -17524,7 +17524,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -18947,7 +18947,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Valparaiso",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-insect-hormones",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -18956,7 +18956,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -19129,7 +19129,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Ascona",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-self-organization",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -19139,7 +19139,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -20185,7 +20185,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -20268,7 +20268,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": true,
         "asks_degree": false
       },
@@ -21409,7 +21409,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -21860,109 +21860,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "20734a0730a6",
-      "title": "Imaginaires contemporains de la route. Arts, littératures, cinémas",
-      "organizer": "Université Paul-Valéry Montpellier 3",
-      "disciplines": [
-        "Media and communications",
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-01-20",
-      "event_end": "2027-01-20",
-      "submission_deadline": "2027-01-20",
-      "location": "Montpellier",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "event_start",
-        "event_end",
-        "submission_deadline",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "fabula_appels",
-          "source_name": "Fabula (appels à contribution)",
-          "url": "https://www.fabula.org/actualites/138262/imaginaires-contemporains-de-la-route-arts-litteratures-cinemas.html",
-          "published_date": "2026-12-01"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "modernité occidentale",
-        "roman de Jack Kerouac",
-        "photographies de Robert Frank",
-        "road movie du Nouvel Hollywood",
-        "émancipation individuelle",
-        "mystique de la vitesse",
-        "crise écologique",
-        "critiques féministes et postcoloniales",
-        "souveraineté individuelle",
-        "road movie",
-        "mobilités",
-        "histoire culturelle",
-        "mondes post-apocalyptiques",
-        "migration contrainte",
-        "précarité résidentielle",
-        "ségrégation des années 1950",
-        "villes interdites aux Noirs",
-        "pratiques artistiques",
-        "expérience de la marche",
-        "territoires actuels",
-        "mythogéographie",
-        "jeu vidéo",
-        "adaptation",
-        "pratiques numériques",
-        "culture du vanlife"
-      ],
-      "keywords": [
-        "road",
-        "mobility",
-        "travel",
-        "modernity",
-        "landscape",
-        "identity",
-        "migration",
-        "technology",
-        "narrative",
-        "photography",
-        "cinema",
-        "literature",
-        "post-apocalypse",
-        "digital",
-        "borderlands"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "7a80016a7600",
       "title": "‘Watchful’ Women: Transnational Right-Wing and Socially Conservative Women’s Activism in the Twentieth Century",
       "organizer": "University of Strathclyde",
@@ -22003,7 +21900,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -22125,6 +22022,109 @@
         "digital ethics",
         "embodiment",
         "care work"
+      ],
+      "event_kind": null
+    },
+    {
+      "id": "20734a0730a6",
+      "title": "Imaginaires contemporains de la route. Arts, littératures, cinémas",
+      "organizer": "Université Paul-Valéry Montpellier 3",
+      "disciplines": [
+        "Media and communications",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-20",
+      "location": "Montpellier",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138262/imaginaires-contemporains-de-la-route-arts-litteratures-cinemas.html",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "modernité occidentale",
+        "roman de Jack Kerouac",
+        "photographies de Robert Frank",
+        "road movie du Nouvel Hollywood",
+        "émancipation individuelle",
+        "mystique de la vitesse",
+        "crise écologique",
+        "critiques féministes et postcoloniales",
+        "souveraineté individuelle",
+        "road movie",
+        "mobilités",
+        "histoire culturelle",
+        "mondes post-apocalyptiques",
+        "migration contrainte",
+        "précarité résidentielle",
+        "ségrégation des années 1950",
+        "villes interdites aux Noirs",
+        "pratiques artistiques",
+        "expérience de la marche",
+        "territoires actuels",
+        "mythogéographie",
+        "jeu vidéo",
+        "adaptation",
+        "pratiques numériques",
+        "culture du vanlife"
+      ],
+      "keywords": [
+        "road",
+        "mobility",
+        "travel",
+        "modernity",
+        "landscape",
+        "identity",
+        "migration",
+        "technology",
+        "narrative",
+        "photography",
+        "cinema",
+        "literature",
+        "post-apocalypse",
+        "digital",
+        "borderlands"
       ],
       "event_kind": null
     },
@@ -22979,7 +22979,7 @@
       "submission_deadline": "2027-01-25",
       "location": "Lamandia (Bari)",
       "format": null,
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-protein-quality-control",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -22987,7 +22987,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -27551,7 +27551,7 @@
       "submission_deadline": "2027-02-01",
       "location": "Baden",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-mechano-genomics",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -27559,7 +27559,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -27735,7 +27735,7 @@
       "submission_deadline": "2027-02-01",
       "location": "Amsterdam",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-cell-cycle-control",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -27744,7 +27744,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -28057,7 +28057,7 @@
       "submission_deadline": "2027-02-01",
       "location": "Figueira da Foz",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-lymph-tissues",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -28066,7 +28066,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -29893,7 +29893,7 @@
       "submission_deadline": "2027-02-12",
       "location": "Heraklion",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-nervoussystem",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -29901,7 +29901,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -32726,7 +32726,7 @@
       "submission_deadline": "2027-02-28",
       "location": "Sant Feliu de Guíxols (Girona)",
       "format": null,
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-cell-polarity",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -32734,7 +32734,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -33647,7 +33647,7 @@
       "submission_deadline": "2027-03-01",
       "location": "Fürstenfeldbruck",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "http://meetings.embo.org/event/27-rna-protein-decay",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -33655,7 +33655,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -40168,7 +40168,7 @@
       "submission_deadline": "2027-05-31",
       "location": "Taipei",
       "format": "Hybrid",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-evo-plant-body",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -40177,7 +40177,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -40337,7 +40337,7 @@
       "submission_deadline": "2027-06-10",
       "location": "Sant Feliu de Guixols",
       "format": "In person",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-lipid-droplets",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -40345,7 +40345,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -40425,7 +40425,7 @@
       "submission_deadline": "2027-06-10",
       "location": "Sant Feliu de Guíxols",
       "format": null,
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-chromatin-evo",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -40433,7 +40433,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -41335,7 +41335,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -50380,7 +50380,7 @@
       "submission_deadline": "2026-12-01",
       "location": "Porto",
       "format": null,
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-forces-scales",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -50388,7 +50388,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "closed",
       "sources": [
         {
@@ -51229,7 +51229,7 @@
       "submission_deadline": "2026-12-04",
       "location": "Oxford",
       "format": "Hybrid",
-      "official_url": "http://events.embo.org/",
+      "official_url": "https://meetings.embo.org/event/27-immunobiophysics",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -51238,7 +51238,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "closed",
       "sources": [
         {
@@ -52248,7 +52248,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "yes",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
@@ -52504,7 +52504,7 @@
       "submission_deadline": "2026-03-15",
       "location": "University of Oxford",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.torch.ox.ac.uk/event/call-for-papers-spatial-history-workshop-spaces-and-identity",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -52515,7 +52515,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "past",
       "sources": [
         {
@@ -55164,66 +55164,6 @@
       "sections": [],
       "keywords": [],
       "event_kind": null
-    },
-    {
-      "id": "1202de30041a",
-      "title": "Margin Gatekeepers",
-      "organizer": "Catholic University of Eichstätt-Ingolstadt",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2026-11-30",
-      "event_end": "2026-11-30",
-      "submission_deadline": "2026-11-30",
-      "location": "Eichstätt",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.917,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "past",
-      "sources": [
-        {
-          "source": "upenn_cfp_intl",
-          "source_name": "UPenn CFP (international conferences)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110476",
-          "published_date": "2026-11-18"
-        }
-      ],
-      "country": "Germany",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English",
-        "French"
-      ],
-      "sections": [],
-      "keywords": [],
-      "event_kind": "Conference"
     }
   ]
 }

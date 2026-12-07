@@ -3,14 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-c434d65f36cc@still-open
-DTSTAMP:20261207T173956Z
+DTSTAMP:20261207T174928Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Cell biology of the nervous system: development\, degener
  ation\, and repair
 DESCRIPTION:Event: 3–6 May 2027\nCity: Heraklion\nFormat: In person\nhttp
- ://events.embo.org/\nAlways check the details on the organizer's website.
-URL:http://events.embo.org/
+ s://meetings.embo.org/event/27-nervoussystem\nAlways check the details on 
+ the organizer's website.
+URL:https://meetings.embo.org/event/27-nervoussystem
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H
