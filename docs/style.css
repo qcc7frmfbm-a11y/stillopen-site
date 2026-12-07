@@ -1965,3 +1965,14 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
    come from) do not jump down now that Where is first (layout shift 0.08-0.12 on a computer, now 0) */
 #viz-where { container-type: inline-size; }
 #viz-where .map-holder:empty { height: calc(47cqw + 95px); }
+/* 07.12 (Dan): the view buttons stand just after the first month heading when they fit (placeViewBar), not in a
+   row of their own; on phones «New since your last visit» is «New (50)» */
+.viewbar.vb-over { height: 0; margin: 0; padding-left: var(--vb-left, 0); align-items: flex-start; position: relative; z-index: 7; }
+.viewbar.vb-over > .vb-toggle { pointer-events: auto; }
+/* 07.12 (Dan): About | How it works | Feedback quieter: grey text of normal weight and a see-through pill, so that it
+   does not read as the main control of the page */
+.about-group.closed > .about-toggle { font-weight: 400; color: var(--muted); }
+.about-group.closed > .about-toggle:hover { color: var(--text); }
+.about-group.closed { background: color-mix(in srgb, var(--card) 50%, transparent); border-color: color-mix(in srgb, var(--border) 70%, transparent); }
+.viewbar .vb-new { display: inline-block; }  /* plain text flow: the spaces stay, no flex gap */
+@media (max-width: 760px) { .viewbar .vb-long { display: none; } }
