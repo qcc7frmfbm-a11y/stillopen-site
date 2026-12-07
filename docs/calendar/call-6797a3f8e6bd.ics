@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6797a3f8e6bd@still-open
-DTSTAMP:20261207T162325Z
+DTSTAMP:20261207T163055Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Borders Under the Microscope: Methodologies in Border Stu

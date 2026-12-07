@@ -1957,3 +1957,11 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
   --glass-bg: rgba(40, 45, 51, .76); --lg-tint: rgba(35, 39, 44, .6); --lg-tint-panel: rgba(35, 39, 44, .74);
   --lg-tint-refract: rgba(35, 39, 44, .45); --lg-lens-solid: #414852;
 }
+/* 07.12 (Dan, 16:20): the New pill and the flag start on one line: the flag's outline inside its edge (it stood
+   half a pixel out), the round end of the pill one pixel to the left (a round edge looks set in) */
+.cflag { box-shadow: none; outline: .5px solid color-mix(in srgb, var(--text) 28%, transparent); outline-offset: -.5px; }
+.entry h2 > .newmark:first-child { margin-left: -1px; }
+/* 07.12: Statistics: the map's place is kept while the land outline loads, so the charts under it (Where the calls
+   come from) do not jump down now that Where is first (layout shift 0.08-0.12 on a computer, now 0) */
+#viz-where { container-type: inline-size; }
+#viz-where .map-holder:empty { height: calc(47cqw + 95px); }
