@@ -464,6 +464,21 @@ function dateNear(text, a, b) {   // nearest date: up to 40 characters after the
   }
   return best;
 }
+// 8. words of a commercial event package (07.12.2026): three or more on one page. Found on 10 organisers, checked on
+// 9 others never looked at: 23 -> 36 of 54 pages flagged; real pages 4 of 469 as before (none of 24 big medical,
+// science and engineering congresses). "webinar" was left out: it is common on real pages
+const SHOP = [["book your seat", /\bbook your seat\b/i], ["reserve your slot", /\breserve your (?:slot|seat|spot)\b/i],
+  ["buy tickets", /\bbuy tickets?\b/i], ["premium speakers", /\bpremium speakers?\b/i],
+  ["young investigators forum", /\byoung (?:investigators?|researchers?|scientists?) forum\b/i],
+  ["best poster award", /\bbest poster (?:session|award|presentation)\b/i], ["e-posters", /\be-?posters?\b/i],
+  ["download brochure", /\bdownload (?:the )?brochure\b/i], ["floor plan", /\bfloor plan\b/i],
+  ["student sphere", /\bstudent sphere\b/i], ["media partners", /\bmedia partners?\b/i], ["exhibitor", /\bexhibitors?\b/i],
+  ["sponsorship packages", /\bsponsorship (?:opportunities|packages?)\b/i],
+  ["best speaker award", /\b(?:best|outstanding) (?:speaker|presenter|oral presentation) award\b/i],
+  ["group registration", /\bgroup registration\b/i], ["accommodation booking", /\baccommodation (?:booking|registration)\b/i],
+  ["invitation letter", /\bvisa (?:invitation|support) letter\b|\binvitation letter\b/i],
+  ["testimonials", /\btestimonials?\b/i], ["speaker registration", /\bspeakers? registration\b/i],
+  ["delegate registration", /\bdelegates? registration\b/i]];
 const SELL = [["listener", /\blisteners?\b/i], ["speaker registration", /\bspeakers?\s+registration\b/i],
   ["delegate registration", /\bdelegates?\s+registration\b/i], ["Young Research Forum", /\byoung\s+research(?:ers?)?\s+forum\b/i],
   ["virtual presentation", /\bvirtual\s+presentation\b|\be-?poster\b/i], ["poster registration", /\bposter\s+(?:registration|presenter)\b/i]];
@@ -604,6 +619,10 @@ export function analyse(html, pageUrl, opts = {}) {
   const cats = SELL.filter(([, re]) => re.test(text)).map(([name]) => name);
   if ((cats.includes("listener") || cats.includes("speaker registration")) && cats.length >= 2)
     add(8, "flag", "Sells places to speak or to listen", null, "registration types on the page: " + cats.join(", ") + ".");
+  // 8. sold like a commercial event package: three or more words of SHOP (07.12.2026)
+  const shop = SHOP.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if (shop.length >= 3)
+    add(8, "flag", "Sold like a commercial event package", null, "words on the page: " + shop.slice(0, 5).join(", ") + ".");
   // 7. submissions accepted right up to the start, with no deadline
   const noDl = find(text, NO_DEADLINE);
   if (noDl) add(7, "flag", "Takes submissions until the event starts, with no deadline", noDl);
