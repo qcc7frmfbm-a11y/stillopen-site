@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-07T11:50:44+00:00",
+  "generated_at": "2026-12-07T15:03:40+00:00",
   "crawled_at": "2026-12-07T05:57:46+00:00",
   "today": "2026-12-07",
   "license": {
@@ -73,6 +73,38 @@
     {
       "name": "Taylor & Francis (calls for special issues)",
       "url": "https://callforpapers.taylorandfrancis.com/"
+    },
+    {
+      "name": "Springer and Palgrave (calls for collections)",
+      "url": "https://link.springer.com/"
+    },
+    {
+      "name": "Nature Portfolio (calls for papers)",
+      "url": "https://www.nature.com/"
+    },
+    {
+      "name": "Cogitatio Press (thematic issues)",
+      "url": "https://www.cogitatiopress.com/"
+    },
+    {
+      "name": "Frontiers (research topics)",
+      "url": "https://www.frontiersin.org/"
+    },
+    {
+      "name": "Cambridge Core (calls for papers)",
+      "url": "https://www.cambridge.org/core/"
+    },
+    {
+      "name": "Academy of Management (journal calls)",
+      "url": "https://www.aom.org/"
+    },
+    {
+      "name": "ISTR (calls for contributions)",
+      "url": "https://www.istr.org/news/default.asp?id=16638"
+    },
+    {
+      "name": "De Gruyter Brill (Open journals, topical issues)",
+      "url": "https://www.degruyterbrill.com/"
     },
     {
       "name": "H-Net (H-Announce)",
@@ -834,12 +866,12 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 487
+      "n": 478
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 104
+      "n": 102
     },
     {
       "name": "Engineering and technology",
@@ -854,12 +886,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 232
+      "n": 226
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 232
+      "n": 225
     }
   ],
   "feeds": [
@@ -3758,7 +3790,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -3766,6 +3798,12 @@
           "source_name": "DVPW (Call for Papers)",
           "url": "https://www.dvpw.de/informationen/call-papers/details?tx_bcacademicevents_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Event&tx_bcacademicevents_events%5Bevent%5D=2555%7D&cHash=4b0cc6992a00ed6716f4dee6c24dd335",
           "published_date": null
+        },
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://r.pr.ecpr.eu/mk/mr/sh/WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9PKEK",
+          "published_date": "2026-12-04"
         }
       ],
       "country": "Italy",
@@ -3809,81 +3847,6 @@
         "european studies",
         "global governance",
         "research methods"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
-      "id": "73eb25b1c4d2",
-      "title": "Joint Sessions of Workshops",
-      "organizer": "University of Trieste",
-      "disciplines": [
-        "Political science (incl. international relations and public administration)"
-      ],
-      "event_start": "2027-06-01",
-      "event_end": "2027-06-04",
-      "submission_deadline": "2026-12-14",
-      "location": "Trieste",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "mail",
-          "source_name": "Mailing lists",
-          "url": "https://r.pr.ecpr.eu/mk/mr/sh/WCPxRrNLV1LtxMrT30vzEe40paALwUvh/DQgK5ns9PKEK",
-          "published_date": "2026-12-04"
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Varieties of Religion in the Age of Populist Politics"
-      ],
-      "keywords": [
-        "public opinion",
-        "affective polarization",
-        "southern europe",
-        "religion",
-        "populist politics",
-        "political legitimacy",
-        "consent",
-        "political representation",
-        "parliament",
-        "young adults",
-        "political science",
-        "comparative politics",
-        "political theory",
-        "european politics",
-        "representation"
       ],
       "event_kind": "Workshop"
     },
@@ -6718,180 +6681,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "8086f0815e99",
-      "title": "18th International Congress of Logic/ Methodology and Philosophy of Science and Technology",
-      "organizer": "IUHPST/DLMPST",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-08-23",
-      "event_end": "2027-08-28",
-      "submission_deadline": "2026-12-15",
-      "location": "Kobe",
-      "format": "In person",
-      "official_url": "https://easychair.org/conferences/?conf=clmpst2027",
-      "site_is_form": true,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "uva_logic_list",
-          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
-          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12681",
-          "published_date": null
-        }
-      ],
-      "country": "Japan",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "panel",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Logic",
-        "Philosophy of Science",
-        "Philosophy of Technology",
-        "related fields"
-      ],
-      "keywords": [
-        "logic",
-        "methodology",
-        "philosophy of science",
-        "philosophy of technology",
-        "science and technology studies",
-        "formal systems",
-        "scientific reasoning",
-        "epistemology",
-        "philosophy of mind",
-        "mathematics",
-        "reasoning",
-        "models",
-        "japan",
-        "history of science",
-        "cognitive science"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "178b844e2e6e",
-      "title": "2027 Congress of Logic, Methodology and Philosophy of Science and Technology",
-      "organizer": "CLMPST",
-      "disciplines": [
-        "Other social sciences",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-08-23",
-      "event_end": "2027-08-28",
-      "submission_deadline": "2026-12-15",
-      "location": "Kobe",
-      "format": "In person",
-      "official_url": "https://clmpst2027.org/call-for-papers/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "uva_illc_conferences",
-          "source_name": "ILLC, University of Amsterdam (conferences and calls)",
-          "url": "https://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16400/23---28-August-2027-2027-Congress-of-Logic-Methodology-and-Philosophy-of-Science-and-Technology-Kobe-JP-",
-          "published_date": null
-        }
-      ],
-      "country": "Japan",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "panel",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Mathematical Logic",
-        "Philosophical Logic",
-        "Computational Logic and Applications of Logic",
-        "Historical Aspects of Logic",
-        "Educational Aspects of Logic",
-        "Methodology",
-        "Formal Philosophy of Science and Formal Epistemology",
-        "Empirical and Experimental Philosophy of Science and Technology",
-        "Metaphysical Issues in the Philosophy of Science and Technology",
-        "Ethical, Social and Political Issues in the Philosophy of Science and Technology",
-        "Historical Aspects in the Philosophy of Science and Technology",
-        "Educational Aspects of Philosophy of Science and Technology",
-        "Philosophy of the Formal Sciences",
-        "Philosophy of the Physical Sciences",
-        "Philosophy of the Biological Sciences",
-        "Philosophy of the Biomedical and Health Sciences",
-        "Philosophy of the Cognitive and Behavioural Sciences",
-        "Philosophy of Computing and Computation",
-        "Philosophy of the Humanities and the Social Sciences",
-        "Philosophy of the Applied Sciences and Technology",
-        "Philosophy of Emerging and Interdisciplinary Sciences"
-      ],
-      "keywords": [
-        "logic",
-        "philosophy of science",
-        "philosophy of technology",
-        "methodology",
-        "epistemology",
-        "mathematics",
-        "ethics",
-        "social implications",
-        "historical perspectives",
-        "cognitive science",
-        "formal sciences",
-        "computational logic",
-        "philosophy of mind",
-        "political philosophy",
-        "science and technology studies"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "c4afb57facf9",
       "title": "CLMPST 2027: The 18th edition of the International Congress of Logic, Methodology and Philosophy of Science and Technology",
       "organizer": "International Union for History and Philosophy of Science and Technology (IUHPST/DLMPST), Japan Association for Philosophy of Science, Kobe University, and others",
@@ -6913,13 +6702,25 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
           "source": "philevents_cfp",
           "source_name": "PhilEvents (CFPs)",
           "url": "https://philevents.org/event/show/151993",
+          "published_date": null
+        },
+        {
+          "source": "uva_illc_conferences",
+          "source_name": "ILLC, University of Amsterdam (conferences and calls)",
+          "url": "https://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16400/23---28-August-2027-2027-Congress-of-Logic-Methodology-and-Philosophy-of-Science-and-Technology-Kobe-JP-",
+          "published_date": null
+        },
+        {
+          "source": "uva_logic_list",
+          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
+          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12681",
           "published_date": null
         }
       ],
@@ -8133,92 +7934,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "012f68364eb4",
-      "title": "NASSLLI 2027",
-      "organizer": "The philosophy department at Kansas State University",
-      "disciplines": [
-        "Mathematics",
-        "Computer and information sciences",
-        "Languages and literature (incl. linguistics)",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-06-21",
-      "event_end": "2027-06-25",
-      "submission_deadline": "2026-12-18",
-      "location": "Manhattan",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "uva_logic_list",
-          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
-          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12686",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "yes",
-        "masters": "yes",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Logic",
-        "Language",
-        "Information",
-        "mathematics",
-        "computer science",
-        "philosophy",
-        "cognitive science",
-        "linguistics",
-        "interdisciplinary topics",
-        "bootcamp tutorials"
-      ],
-      "keywords": [
-        "logic",
-        "language",
-        "information",
-        "computation",
-        "semantics",
-        "reasoning",
-        "formal systems",
-        "cognitive modeling",
-        "linguistics",
-        "philosophy of language",
-        "artificial intelligence",
-        "computational linguistics",
-        "mathematics",
-        "cognitive science",
-        "political science"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "d05c00a93a5a",
       "title": "North American Summer School in Logic, Language, and Information",
       "organizer": "Department of Philosophy, Kansas State University",
@@ -8241,13 +7956,19 @@
         "official_url"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
           "source": "philevents_cfp",
           "source_name": "PhilEvents (CFPs)",
           "url": "https://philevents.org/event/show/155477",
+          "published_date": null
+        },
+        {
+          "source": "uva_logic_list",
+          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
+          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12686",
           "published_date": null
         }
       ],
@@ -10502,13 +10223,19 @@
         "official_url"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
           "source": "linguist_confs",
           "source_name": "LINGUIST List (Conferences)",
           "url": "https://linguistlist.org/issues/37/3939/",
+          "published_date": "2026-11-25"
+        },
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110670",
           "published_date": "2026-11-25"
         }
       ],
@@ -10560,90 +10287,6 @@
         "game-based learning",
         "educational technology",
         "cognitive science"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "870d51f2926b",
-      "title": "Serious Games for Language Learning in Educational Contexts",
-      "organizer": "University of Washington Language Learning Center",
-      "disciplines": [
-        "Media and communications",
-        "Other humanities"
-      ],
-      "event_start": "2027-07-09",
-      "event_end": "2027-07-10",
-      "submission_deadline": "2026-12-30",
-      "location": "Seattle",
-      "format": "Hybrid",
-      "official_url": "https://depts.washington.edu/nwallt/conference/",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "upenn_cfp_interdisc",
-          "source_name": "UPenn CFP (interdisciplinary)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110670",
-          "published_date": "2026-11-25"
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 75.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "serious games",
-        "language learning",
-        "educational context",
-        "digital games",
-        "tabletop games",
-        "language acquisition",
-        "engaging gameplay",
-        "meaningful communication",
-        "meaningful gameplay",
-        "classroom curriculum"
-      ],
-      "keywords": [
-        "serious games",
-        "language learning",
-        "game-based learning",
-        "digital games",
-        "tabletop games",
-        "curriculum",
-        "acquisition",
-        "pedagogy",
-        "gameplay",
-        "communication",
-        "educational technology",
-        "game design",
-        "second language acquisition",
-        "applied linguistics",
-        "educational psychology"
       ],
       "event_kind": "Conference"
     },
@@ -19798,92 +19441,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "092070df550b",
-      "title": "PARISHES & COUNCILS IN EUROPE AND BEYOND: Twenty-Fifth Warwick Symposium on Parish Research",
-      "organizer": "Warwick’s Parish Symposium",
-      "disciplines": [
-        "Other social sciences",
-        "History and archaeology"
-      ],
-      "event_start": "2027-05-13",
-      "event_end": "2027-05-15",
-      "submission_deadline": "2027-01-15",
-      "location": "Trento",
-      "format": "Hybrid",
-      "official_url": "http://go.warwick.ac.uk/my-parish/parishsymposia/councils/",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "rhs_calendar",
-          "source_name": "Royal Historical Society (calendar)",
-          "url": "https://royalhistsoc.org/calendar/parishes-councils-in-europe-and-beyond-twenty-fifth-warwick-symposium-on-parish-research-call-for-papers/",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "relationship between local ecclesiastical communities and councils",
-        "hosting of events",
-        "sending of delegations",
-        "submission of petitions",
-        "communication structures",
-        "contested issues",
-        "implementation of council decrees",
-        "resistance to council decrees",
-        "unintended consequences",
-        "written / visual / material legacies",
-        "financial support",
-        "communal representation"
-      ],
-      "keywords": [
-        "church councils",
-        "parish communities",
-        "religious practices",
-        "power structures",
-        "marburg colloquy",
-        "synod of dort",
-        "lateran iv",
-        "vatican ii",
-        "middle ages",
-        "protestantism",
-        "secular government",
-        "material culture",
-        "doctrinal evolution",
-        "local governance",
-        "religious history"
-      ],
-      "event_kind": "Symposium"
-    },
-    {
       "id": "9fd87e2339a7",
       "title": "Parishes & Councils in Europe and Beyond",
       "organizer": "Warwick Network for Parish Research; FBK-ISIG Trento; MISGLOB Roma Tre",
@@ -19904,7 +19461,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
@@ -19912,6 +19469,18 @@
           "source_name": "H-Soz-Kult",
           "url": "https://www.hsozkult.de/event/id/event-166022",
           "published_date": "2026-12-02"
+        },
+        {
+          "source": "rhs_calendar",
+          "source_name": "Royal Historical Society (calendar)",
+          "url": "https://royalhistsoc.org/calendar/parishes-councils-in-europe-and-beyond-twenty-fifth-warwick-symposium-on-parish-research-call-for-papers/",
+          "published_date": null
+        },
+        {
+          "source": "warwick_hrc_confs",
+          "source_name": "Warwick Humanities Research Centre (conferences)",
+          "url": "https://warwick.ac.uk/fac/cross_fac/myparish/parishsymposia/councils/",
+          "published_date": null
         }
       ],
       "country": "Italy",
@@ -19965,90 +19534,6 @@
         "social history",
         "local governance",
         "material culture"
-      ],
-      "event_kind": "Symposium"
-    },
-    {
-      "id": "3485f9fcd621",
-      "title": "Twenty-Fifth Warwick Symposium on Parish Research",
-      "organizer": "FBK-ISIG Trento, MISGLOB Roma Tre & My-Parish Warwick",
-      "disciplines": [
-        "Other social sciences",
-        "History and archaeology"
-      ],
-      "event_start": "2027-05-13",
-      "event_end": "2027-05-15",
-      "submission_deadline": "2027-01-15",
-      "location": "Trento",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "warwick_hrc_confs",
-          "source_name": "Warwick Humanities Research Centre (conferences)",
-          "url": "https://warwick.ac.uk/fac/cross_fac/myparish/parishsymposia/councils/",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "relationship between local ecclesiastical communities and councils",
-        "hosting of events",
-        "sending of delegations",
-        "submission of petitions",
-        "communication structures",
-        "contested issues",
-        "implementation of council decrees",
-        "resistance to council decrees",
-        "unintended consequences",
-        "written / visual / material legacies"
-      ],
-      "keywords": [
-        "parishes",
-        "councils",
-        "church history",
-        "protestantism",
-        "denominations",
-        "decrees",
-        "power structures",
-        "middle ages",
-        "vatican ii",
-        "europe",
-        "material culture",
-        "religious history",
-        "local communities",
-        "ecclesiastical",
-        "catholic church"
       ],
       "event_kind": "Symposium"
     },
@@ -21301,97 +20786,6 @@
         "british history",
         "intellectual history",
         "cultural history"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "5b4e65643217",
-      "title": "ESEB 2027 Hub Congress Call for abstracts",
-      "organizer": "European Society for Evolutionary Biology (ESEB)",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-08-16",
-      "event_end": "2027-08-20",
-      "submission_deadline": "2027-01-15",
-      "location": "Munich (Germany), London (UK), Göteborg (Sweden), Istanbul (Turkey)",
-      "format": "Hybrid",
-      "official_url": "https://eseb2027.org/abstracts/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "location",
-        "format"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "evoldir_conferences",
-          "source_name": "EvolDir (Conferences)",
-          "url": "https://evoldir.net/django/posts/conferences/1383-eseb-2027-hub-congress-call-for-abstracts/#site-nav",
-          "published_date": null
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": true
-      },
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Inter-species coevolution",
-        "Paleogenomics and paleobiology",
-        "Speciation and hybrid zones",
-        "Evolution of behaviors",
-        "Methods in Evolutionary Genomics",
-        "Host-pathogen interactions & symbiosis",
-        "Evolution of genome architecture and structure",
-        "Evolution of plasticity / epigenetics",
-        "Evo-devo",
-        "Ecology and Evolution of species ranges (incl. urban)",
-        "Rapid Adaptation",
-        "Life-history evolution (e.g. aging)",
-        "Sensory evolution",
-        "Evolution of reproductive systems",
-        "Conservation biology",
-        "Open Session"
-      ],
-      "keywords": [
-        "evolution",
-        "genomics",
-        "paleobiology",
-        "speciation",
-        "behaviors",
-        "symbiosis",
-        "epigenetics",
-        "evo-devo",
-        "adaptation",
-        "conservation",
-        "ecology",
-        "genome",
-        "coevolution",
-        "biodiversity",
-        "phylogeny"
       ],
       "event_kind": "Conference"
     },
@@ -32159,6 +31553,12 @@
           "source_name": "EvolDir (Conferences)",
           "url": "https://evoldir.net/django/posts/conferences/1332-munich-london-gothenburg-istanbul-eseb-2027-hub-congress-aug2027/#site-nav",
           "published_date": null
+        },
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1383-eseb-2027-hub-congress-call-for-abstracts/#site-nav",
+          "published_date": null
         }
       ],
       "country": "Germany",
@@ -40445,105 +39845,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "91cee54adc77",
-      "title": "Collected, Hoarded, Displayed - Haunted: Objects & Materials Culture in Victorian Horror and Gothic Fiction",
-      "organizer": "Victorian Popular Fiction Association",
-      "disciplines": [
-        "Other social sciences",
-        "Other humanities"
-      ],
-      "event_start": "2027-09-17",
-      "event_end": "2027-09-18",
-      "submission_deadline": "2027-05-23",
-      "location": null,
-      "format": "Online",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "upenn_cfp_interdisc",
-          "source_name": "UPenn CFP (interdisciplinary)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110713",
-          "published_date": "2026-11-30"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": 10.0,
-      "fee_max": 20.0,
-      "fee_currency": "GBP",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "materiality and consumer culture",
-        "collecting, hoarding, and displaying",
-        "Dickens’ Old Curiosity Shop",
-        "Lady Lucy Audley’s assortment of luxuries",
-        "Dorian Gray’s hedonistic collection",
-        "ghost stories, Gothic fiction, and horror narratives",
-        "spiritualism",
-        "self-playing organ",
-        "huntsman’s horn",
-        "portraits/miniatures",
-        "vengeful garments",
-        "The Romance of Certain Old Clothes",
-        "The Library Window",
-        "the whistle",
-        "past and present",
-        "real and unreal",
-        "spectral and material",
-        "spirituality and materialism",
-        "culture of shared powerful feeling",
-        "affect",
-        "gender, sexuality, and postcolonial studies",
-        "power dynamics",
-        "silenced voices and processes of erasure",
-        "interdisciplinary relevance",
-        "cultural materialism, affect studies, and intermediality”,"
-      ],
-      "keywords": [
-        "objects",
-        "material culture",
-        "haunting",
-        "gothic",
-        "victorian",
-        "horror",
-        "affect",
-        "collection",
-        "display",
-        "spirituality",
-        "materialism",
-        "consumerism",
-        "paraphernalia",
-        "intermediality",
-        "identity"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
       "id": "bc6bfbdc9748",
       "title": "Collected, Hoarded, Displayed – Haunted: Objects and Material Culture in Victorian Horror and Gothic Fiction",
       "organizer": "Fabula",
@@ -40563,13 +39864,19 @@
         "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "status": "open",
       "sources": [
         {
           "source": "fabula_appels",
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138237/collected-hoarded-displayed-haunted-objects-and-material-culture-in.html",
+          "published_date": "2026-11-30"
+        },
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110713",
           "published_date": "2026-11-30"
         }
       ],
@@ -42625,90 +41932,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "a1e880a3fee3",
-      "title": "CEL/ELC Annual Conference 2026",
-      "organizer": "Università Cattolica del Sacro Cuore",
-      "disciplines": [
-        "Media and communications"
-      ],
-      "event_start": "2026-12-10",
-      "event_end": "2026-12-11",
-      "submission_deadline": "2026-09-01",
-      "location": "Milan",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "celelc",
-          "source_name": "European Language Council",
-          "url": "https://www.celelc.org/call-for-papers-cel-elc-annual-conference-2026-milan-10-11-december-2026/",
-          "published_date": "2026-06-22"
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French",
-        "English"
-      ],
-      "sections": [
-        "multilingualism and linguistic justice",
-        "language policies in higher education",
-        "multilingual publishing",
-        "science communication",
-        "professional communication",
-        "digital transformation",
-        "artificial intelligence",
-        "multilingual approaches to sustainability and social responsibility"
-      ],
-      "keywords": [
-        "multilingualism",
-        "linguistic justice",
-        "higher education",
-        "science communication",
-        "professional communication",
-        "digitalization",
-        "artificial intelligence",
-        "sustainability",
-        "social responsibility",
-        "language policy",
-        "knowledge dissemination",
-        "internationalization",
-        "multiculturalism",
-        "translation studies",
-        "applied linguistics"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "b51cda9e4433",
       "title": "Colloque annuel CEL/ELC 2026",
       "organizer": "CEL/ELC",
@@ -42730,13 +41953,19 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-07",
       "status": "closed",
       "sources": [
         {
           "source": "celelc",
           "source_name": "European Language Council",
           "url": "https://www.celelc.org/appel-a-communications-colloque-annuel-cel-elc-2026-milan-10-11-decembre-2026/",
+          "published_date": "2026-06-22"
+        },
+        {
+          "source": "celelc",
+          "source_name": "European Language Council",
+          "url": "https://www.celelc.org/call-for-papers-cel-elc-annual-conference-2026-milan-10-11-december-2026/",
           "published_date": "2026-06-22"
         }
       ],
@@ -51494,109 +50723,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "c6c14ed02760",
-      "title": "Console-ing Passions",
-      "organizer": "Department of Media Studies / ASCA, University of Amsterdam",
-      "disciplines": [
-        "Media and communications"
-      ],
-      "event_start": "2027-06-28",
-      "event_end": "2027-06-30",
-      "submission_deadline": "2026-12-01",
-      "location": "Amsterdam",
-      "format": "In person",
-      "official_url": "https://forms.gle/1i62NU3NGJ3SYbwJ7",
-      "site_is_form": true,
-      "confidence": 0.967,
-      "field_flags": [
-        "title",
-        "organizer",
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "uva_asca_news",
-          "source_name": "ASCA, University of Amsterdam (news)",
-          "url": "https://aihr.uva.nl/en/news/2026/console-ing-passions",
-          "published_date": null
-        }
-      ],
-      "country": "Netherlands",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "poster",
-        "panel",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "gender in television",
-        "feminist media studies",
-        "television",
-        "culture",
-        "identity",
-        "gender",
-        "sexuality",
-        "race",
-        "class",
-        "disability",
-        "coloniality",
-        "systems of power and inequality",
-        "media practices",
-        "media",
-        "boundaries between media",
-        "archives",
-        "relations",
-        "pleasures",
-        "ways of knowing",
-        "histories of feminist media scholarship",
-        "experimental and original formats",
-        "exchange",
-        "short papers",
-        "wider discussion",
-        "different career stages, institutional locations, and perspectives"
-      ],
-      "keywords": [
-        "gender",
-        "feminism",
-        "media studies",
-        "television",
-        "video",
-        "audio",
-        "new media",
-        "identity",
-        "sexuality",
-        "coloniality",
-        "intersectionality",
-        "archives",
-        "provocation",
-        "culture",
-        "power"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "17878dd76ce9",
       "title": "Console-ing Passions 2027 - International Conference on Television, Video, Audio, New Media, and Feminism",
       "organizer": "Balazs Boross, Misha Kavka, Department of Media Studies / ASCA, University of Amsterdam",
@@ -51616,13 +50742,19 @@
         "disciplines"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "status": "closed",
       "sources": [
         {
           "source": "ica_cfp",
           "source_name": "ICA (calls for papers)",
           "url": "https://www.icahdq.org/mpage/CFP-Console-ing",
+          "published_date": null
+        },
+        {
+          "source": "uva_asca_news",
+          "source_name": "ASCA, University of Amsterdam (news)",
+          "url": "https://aihr.uva.nl/en/news/2026/console-ing-passions",
           "published_date": null
         }
       ],
@@ -55583,61 +54715,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "fdf6dc2c5c74",
-      "title": "Online Young Systematists Forum Nov 13th 2026",
-      "organizer": "Systematics Association",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2026-11-13",
-      "event_end": "2026-11-13",
-      "submission_deadline": "2026-10-24",
-      "location": null,
-      "format": "Online",
-      "official_url": "https://tinyurl.com/bdzxt2ht",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "title"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "past",
-      "sources": [
-        {
-          "source": "evoldir_conferences",
-          "source_name": "EvolDir (Conferences)",
-          "url": "https://evoldir.net/django/posts/conferences/103-online-young-systematists-forum-nov-13th-2026/#site-nav",
-          "published_date": null
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [],
-      "keywords": [],
-      "event_kind": "Conference"
-    },
-    {
       "id": "c3fc1ba56813",
       "title": "Online Young Systematists Forum Nov13th2026",
       "organizer": "The YSF Organising Committee",
@@ -55663,6 +54740,12 @@
           "source": "evoldir_conferences",
           "source_name": "EvolDir (Conferences)",
           "url": "https://evoldir.net/django/posts/conferences/102-online-young-systematists-forum-nov13th2026/#site-nav",
+          "published_date": null
+        },
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/103-online-young-systematists-forum-nov-13th-2026/#site-nav",
           "published_date": null
         }
       ],

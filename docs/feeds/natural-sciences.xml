@@ -5,7 +5,7 @@
 <link>https://stillopen.org/index.html</link>
 <description>New open academic calls (Natural sciences) – Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:50:44 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 15:03:40 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/natural-sciences.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Proposals for Virtual Symposia at the ASN, SSB, SSE Joint Meeting</title>
@@ -103,13 +103,6 @@
 <link>https://www.aacr.org/meeting/data-science/</link>
 <guid isPermaLink="false">still-open-64fba2f7fdc3</guid>
 <description>Submission deadline: 8 December 2026 · Event: 4–7 March 2027 · City: San Francisco · Format: In person · Disciplines: Biological sciences · Organizer: AACR Cancer Data Science Task Force</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>ESEB 2027 Hub Congress Call for abstracts</title>
-<link>https://eseb2027.org/abstracts/</link>
-<guid isPermaLink="false">still-open-5b4e65643217</guid>
-<description>Submission deadline: 15 January 2027 · Event: 16–20 August 2027 · City: Munich (Germany), London (UK), Göteborg (Sweden), Istanbul (Turkey) · Format: Hybrid · Disciplines: Biological sciences · Organizer: European Society for Evolutionary Biology (ESEB)</description>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
@@ -505,13 +498,6 @@
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>NASSLLI 2027</title>
-<link>https://resources.illc.uva.nl/LogicList/newsitem.php?id=12686</link>
-<guid isPermaLink="false">still-open-012f68364eb4</guid>
-<description>Submission deadline: 18 December 2026 · Event: 21–25 June 2027 · City: Manhattan · Format: In person · Disciplines: Mathematics; Computer and information sciences; Languages and literature; Philosophy, ethics and religion · Organizer: The philosophy department at Kansas State University</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>International SynAGE Conference on Healthy Ageing</title>
 <link>http://rtg2413.med.ovgu.de/isync2</link>
 <guid isPermaLink="false">still-open-fa1991c13e0d</guid>
@@ -705,6 +691,20 @@
 <link>http://events.embo.org/</link>
 <guid isPermaLink="false">still-open-1097fccf869e</guid>
 <description>Submission deadline: 1 March 2027 · Event: 3–6 May 2027 · City: Fürstenfeldbruck · Format: In person · Disciplines: Biological sciences · Organizer: EMBO</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Mechano-Genomics and AI</title>
+<link>http://events.embo.org/</link>
+<guid isPermaLink="false">still-open-0dbadf03670f</guid>
+<description>Submission deadline: 1 February 2027 · Event: 3–5 May 2027 · City: Baden · Format: In person · Disciplines: Computer and information sciences; Biological sciences · Organizer: EMBO</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Mitochondria &amp; Brain Energetics in Neurodevelopment &amp; Disorders Conference</title>
+<link>https://fusion-conferences.com/conference/221?tab=synopsis&amp;utm_source=FENS&amp;utm_medium=Event+Listing&amp;utm_campaign=MitoNeuro&amp;utm_id=MitoNeuro</link>
+<guid isPermaLink="false">still-open-0d064e414af9</guid>
+<description>Submission deadline: 28 June 2027 · Event: 24–27 September 2027 · City: Durres · Format: In person · Disciplines: Biological sciences; Other medical sciences · Organizer: Other</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>

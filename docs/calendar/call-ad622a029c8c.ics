@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ad622a029c8c@still-open
-DTSTAMP:20261207T115100Z
+DTSTAMP:20261207T150357Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Rethinking Latin America and the Caribbean in the Light o

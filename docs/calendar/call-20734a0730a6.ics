@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-20734a0730a6@still-open
-DTSTAMP:20261207T115100Z
+DTSTAMP:20261207T150357Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Imaginaires contemporains de la route. Arts\, littératur

@@ -210,6 +210,15 @@
     return arr.map(function (x) { return [score(getF(x), toks), x]; })
       .filter(function (r) { return r[0][0] >= need; });
   }
+  // the typed words as the whole title (+10 a word) or in a row in it (+3 a word, two words or more), 07.12.2026:
+  // "Digital Humanities 2027" typed in full came second after a longer title with the same words
+  function phrase(c, toks) {
+    if (!c._t) c._t = " " + words(c.t).join(" ") + " ";
+    var q = " " + toks.join(" ") + " ";
+    if (c._t === q) return 10 * toks.length;
+    if (toks.length >= 2 && c._t.indexOf(q) >= 0) return 3 * toks.length;
+    return 0;
+  }
   function run() {
     var q = input.value, toks = words(q);
     list.replaceChildren();
@@ -235,6 +244,7 @@
       pages = pages.filter(function (r) { return r[0][2] === 1; });
       fields = fields.filter(function (r) { return r[0][2] === 1; });
     }
+    calls.forEach(function (r) { r[0][1] += phrase(r[1], toks); });
     var byScore = function (a, b) { return b[0][1] - a[0][1]; };
     pages = pages.sort(byScore).slice(0, 3).map(function (r) { return r[1]; });
     fields = fields.sort(byScore).slice(0, 4).map(function (r) { return r[1]; });

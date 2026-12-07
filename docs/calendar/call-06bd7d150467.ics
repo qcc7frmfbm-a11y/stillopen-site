@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-06bd7d150467@still-open
-DTSTAMP:20261207T115100Z
+DTSTAMP:20261207T150357Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Emerging Technologies and Environmental Politics: Re-Imag
