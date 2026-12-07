@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-332d64d6f908@still-open
-DTSTAMP:20261207T173142Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+DTSTAMP:20261207T173956Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
 SUMMARY:Deadline: 3rd Workshop on Dynamics of Tropical and Extratropical Ro
  ssby Waves\, Compound Extremes and Their Impacts
 DESCRIPTION:Event: 14–16 July 2027\nCity: Trieste\nFormat: In person\nhtt

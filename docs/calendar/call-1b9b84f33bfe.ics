@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-1b9b84f33bfe@still-open
-DTSTAMP:20261207T173142Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
+DTSTAMP:20261207T173956Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: The Rolling Traces of War Hungarian Perceptions of the Se
  cond World War
 DESCRIPTION:Event: 15–16 September 2027\nCity: Budapest\nFormat: In perso

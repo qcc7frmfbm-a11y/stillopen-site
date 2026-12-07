@@ -1245,7 +1245,7 @@ function dgSelect(index, prefs, today) {
 
   // ---------- запуск ----------
   // 07.12 (Dan): the filters show as soon as the list of calls is here; the calendar and email parts wait for the server
-  var indexP = fetch("digest-index.json?v=68e13aa5d9").then(function (r) { return r.ok ? r.json() : null; })
+  var indexP = fetch("digest-index.json?v=0009b61df4").then(function (r) { return r.ok ? r.json() : null; })
     .catch(function () { return null; });
   indexP.then(function (ix) {
     index = ix;

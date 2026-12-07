@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-0424d971cf81@still-open
-DTSTAMP:20261207T173142Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTAMP:20261207T173956Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Cycle Brecht / Brecht-Reihe
 DESCRIPTION:Format: Online\nhttps://www.fabula.org/actualites/138322/cycle-
  brecht-brecht-reihe.html\nAlways check the details on the organizer's webs

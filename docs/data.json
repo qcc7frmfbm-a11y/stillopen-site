@@ -1,6 +1,6 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-07T17:31:25+00:00",
+  "generated_at": "2026-12-07T17:39:39+00:00",
   "crawled_at": "2026-12-07T05:57:46+00:00",
   "today": "2026-12-07",
   "license": {
@@ -13077,91 +13077,6 @@
       "event_kind": null
     },
     {
-      "id": "0424d971cf81",
-      "title": "Cycle Brecht / Brecht-Reihe",
-      "organizer": "Réseau Artsceg Arts de la scène & Études germaniques",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2027-01-01",
-      "location": null,
-      "format": "Online",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "title",
-        "location",
-        "disciplines",
-        "event_end",
-        "official_url",
-        "event_start_not_in_text",
-        "event_end_not_in_text"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "fabula_appels",
-          "source_name": "Fabula (appels à contribution)",
-          "url": "https://www.fabula.org/actualites/138322/cycle-brecht-brecht-reihe.html",
-          "published_date": "2026-12-04"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "panel"
-      ],
-      "languages": [
-        "German",
-        "French"
-      ],
-      "sections": [
-        "André Port le roi's work",
-        "Gender studies",
-        "Postcolonial studies",
-        "Environmental turn",
-        "Images of Brecht"
-      ],
-      "keywords": [
-        "brecht",
-        "theater",
-        "german studies",
-        "performance",
-        "dramaturgy",
-        "translation",
-        "europe",
-        "france",
-        "political theater",
-        "modernity",
-        "public domain",
-        "stagings",
-        "adaptation",
-        "contemporary art",
-        "cultural heritage"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "31e6b4e95443",
       "title": "3. und 4. Generation von Nachkommen nationalsozialistischer Verfolgung und Täterschaft – Perspektiven auf Narrative, Partizipation und Formen der Verarbeitung",
       "organizer": "Stiftung niedersächsische Gedenkstätten, Denkort Bunker Valentin / Landeszentrale für politische Bildung Bremen, Stiftung Hamburger Gedenkstätten und Lernorte",
@@ -13568,85 +13483,6 @@
         "political science"
       ],
       "event_kind": "Workshop"
-    },
-    {
-      "id": "1b9b84f33bfe",
-      "title": "The Rolling Traces of War Hungarian Perceptions of the Second World War",
-      "organizer": "Subcommittee for the History of the Second World War - Hungarian Academy of Sciences, Holocaust Memorial Center",
-      "disciplines": [
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-09-15",
-      "event_end": "2027-09-16",
-      "submission_deadline": "2027-01-03",
-      "location": "Budapest",
-      "format": "In person",
-      "official_url": "https://hdke.hu/en/call-for-papers-the-rolling-traces-of-war-perceptions-of-the-second-world-war-in-hungary/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
-      "status": "open",
-      "sources": [
-        {
-          "source": "hsozkult",
-          "source_name": "H-Soz-Kult",
-          "url": "https://www.hsozkult.de/event/id/event-166009",
-          "published_date": "2026-12-03"
-        }
-      ],
-      "country": "Hungary",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English",
-        "Hungarian"
-      ],
-      "sections": [
-        "Memory politics and historiography; historiographical perspectives",
-        "Historical discourses and the heteroglossia of national narratives",
-        "Processing wartime losses; family and community levels of mourning",
-        "Historical experience and everyday routines",
-        "Surviving transgenerational patterns of crisis management"
-      ],
-      "keywords": [
-        "world war ii",
-        "hungary",
-        "memory politics",
-        "historiography",
-        "collective memory",
-        "cultural anthropology",
-        "ethnography",
-        "literary studies",
-        "art history",
-        "gender roles",
-        "kinship systems",
-        "crisis management",
-        "national narratives",
-        "popular culture",
-        "oral history"
-      ],
-      "event_kind": "Conference"
     },
     {
       "id": "e1fa30d11256",
@@ -14217,6 +14053,91 @@
         "medical anthropology"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "0424d971cf81",
+      "title": "Cycle Brecht / Brecht-Reihe",
+      "organizer": "Réseau Artsceg Arts de la scène & Études germaniques",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-04",
+      "location": null,
+      "format": "Online",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "event_end",
+        "official_url",
+        "event_start_not_in_text",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138322/cycle-brecht-brecht-reihe.html",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "German",
+        "French"
+      ],
+      "sections": [
+        "André Port le roi's work",
+        "Gender studies",
+        "Postcolonial studies",
+        "Environmental turn",
+        "Images of Brecht"
+      ],
+      "keywords": [
+        "brecht",
+        "theater",
+        "german studies",
+        "performance",
+        "dramaturgy",
+        "translation",
+        "europe",
+        "france",
+        "political theater",
+        "modernity",
+        "public domain",
+        "stagings",
+        "adaptation",
+        "contemporary art",
+        "cultural heritage"
+      ],
+      "event_kind": null
     },
     {
       "id": "286ae8801f31",
@@ -29189,86 +29110,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "332d64d6f908",
-      "title": "3rd Workshop on Dynamics of Tropical and Extratropical Rossby Waves, Compound Extremes and Their Impacts",
-      "organizer": "ICTP",
-      "disciplines": [
-        "Other natural sciences"
-      ],
-      "event_start": "2027-07-14",
-      "event_end": "2027-07-16",
-      "submission_deadline": "2027-02-04",
-      "location": "Trieste",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ictp_calendar",
-          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
-          "url": "https://indico.ictp.it/event/11445",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Atmospheric drivers of persistent, concurrent, and sequential extremes",
-        "Rossby-wave patterns, blocking, and tropical–extratropical teleconnections",
-        "Predictability, attribution, and future changes in compound extremes",
-        "Compound hazards and their societal and ecosystem impacts"
-      ],
-      "keywords": [
-        "rossby waves",
-        "compound extremes",
-        "atmospheric dynamics",
-        "climate modeling",
-        "teleconnections",
-        "blocking",
-        "moisture transport",
-        "land surface",
-        "predictability",
-        "attribution",
-        "artificial intelligence",
-        "societal impacts",
-        "ecosystem impacts",
-        "tropical meteorology",
-        "extratropical meteorology"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
       "id": "0b892b5405a6",
       "title": "Konstruktionen des Falschen. Fälschung und Fake im Mittelalter",
       "organizer": "Wolfram Drews; Christian Scholl; Marcel Bubert; Centrum für Mittelalter- und Frühneuzeitforschung (CMF), Universität Münster",
@@ -34052,6 +33893,85 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "1b9b84f33bfe",
+      "title": "The Rolling Traces of War Hungarian Perceptions of the Second World War",
+      "organizer": "Subcommittee for the History of the Second World War - Hungarian Academy of Sciences, Holocaust Memorial Center",
+      "disciplines": [
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-15",
+      "event_end": "2027-09-16",
+      "submission_deadline": "2027-03-01",
+      "location": "Budapest",
+      "format": "In person",
+      "official_url": "https://hdke.hu/en/call-for-papers-the-rolling-traces-of-war-perceptions-of-the-second-world-war-in-hungary/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166009",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "country": "Hungary",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "Hungarian"
+      ],
+      "sections": [
+        "Memory politics and historiography; historiographical perspectives",
+        "Historical discourses and the heteroglossia of national narratives",
+        "Processing wartime losses; family and community levels of mourning",
+        "Historical experience and everyday routines",
+        "Surviving transgenerational patterns of crisis management"
+      ],
+      "keywords": [
+        "world war ii",
+        "hungary",
+        "memory politics",
+        "historiography",
+        "collective memory",
+        "cultural anthropology",
+        "ethnography",
+        "literary studies",
+        "art history",
+        "gender roles",
+        "kinship systems",
+        "crisis management",
+        "national narratives",
+        "popular culture",
+        "oral history"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "5997b02a6613",
       "title": "First Andean Congress for Epistemology and Logic",
       "organizer": "Sociedad de Epistemología y Lógica (SEPLO - Perú)",
@@ -37900,6 +37820,86 @@
         "cognitive science"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "332d64d6f908",
+      "title": "3rd Workshop on Dynamics of Tropical and Extratropical Rossby Waves, Compound Extremes and Their Impacts",
+      "organizer": "ICTP",
+      "disciplines": [
+        "Other natural sciences"
+      ],
+      "event_start": "2027-07-14",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2027-04-02",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-07",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ictp_calendar",
+          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
+          "url": "https://indico.ictp.it/event/11445",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Atmospheric drivers of persistent, concurrent, and sequential extremes",
+        "Rossby-wave patterns, blocking, and tropical–extratropical teleconnections",
+        "Predictability, attribution, and future changes in compound extremes",
+        "Compound hazards and their societal and ecosystem impacts"
+      ],
+      "keywords": [
+        "rossby waves",
+        "compound extremes",
+        "atmospheric dynamics",
+        "climate modeling",
+        "teleconnections",
+        "blocking",
+        "moisture transport",
+        "land surface",
+        "predictability",
+        "attribution",
+        "artificial intelligence",
+        "societal impacts",
+        "ecosystem impacts",
+        "tropical meteorology",
+        "extratropical meteorology"
+      ],
+      "event_kind": "Workshop"
     },
     {
       "id": "824ad82fdecf",
