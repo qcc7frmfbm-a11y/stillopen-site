@@ -6,6 +6,8 @@
 //     also the deadline calendar with the same filters (/api/digest/calendar.ics: the choice is in the URL,
 //     nothing is stored; it works without the database and Resend too);
 //   - digest-index.json (build_site.py): open calls with precomputed word stems (field w);
+//   - digest-index-journals.json (build_site.py, 07.12.2026): the same for the journal and book calls, read by
+//     the calendar with ?k=journals (alerts-journals.html); email digests are conference calls only, for now;
 //   - this module: /api/digest/* and scheduled digests (cron, wrangler.jsonc);
 //   - subscriptions: in the Cloudflare D1 database (binding DB), tables are created automatically;
 //   - emails: through Resend (secret RESEND_API_KEY).
@@ -36,6 +38,10 @@ const FMT = ["In person", "Hybrid", "Online"];
 const KINDS = ["Conference", "Workshop", "Symposium"];
 const MORE = { travel: "Travel support offered", free: "No registration fee",
                junior: "Only for students / early-career" };
+// journal and book calls (07.12.2026): the type of call and access, as the filters of /journals
+const JKINDS = ["Special issue", "Topical collection", "Regular issue", "Edited volume", "New journal"];
+const JMORE = { oa: "Open access", nofee: "No publication fee" };
+const INDEX_FILES = { conferences: "digest-index.json", journals: "digest-index-journals.json" };
 // how often (06.12): prefs.every; subscriptions made before have none and get an email every two weeks
 const EVERY = { week: 7, "2weeks": 14, month: 30 };  // no "day": the Resend limit (06.12)
 const EVERY_TEXT = { week: "every week", "2weeks": "every two weeks", month: "every month" };
@@ -222,6 +228,19 @@ export function cleanPrefs(p) {
     kind: strList(p.kind, 3, 20).filter(x => KINDS.includes(x)),
     region: strList(p.region, 10, 40),
     more: strList(p.more, 3, 10).filter(x => own(MORE, x)),
+    kw: strList(p.kw, 20, 60),
+    every: everyOf(p),
+  };
+}
+// the choice for journal calls: no format or region; the type and access of journal calls
+export function cleanJPrefs(p) {
+  p = p && typeof p === "object" ? p : {};
+  return {
+    disc: strList(p.disc, 80, 80),
+    fmt: [],
+    kind: strList(p.kind, 5, 30).filter(x => JKINDS.includes(x)),
+    region: [],
+    more: strList(p.more, 2, 10).filter(x => own(JMORE, x)),
     kw: strList(p.kw, 20, 60),
     every: everyOf(p),
   };
@@ -413,25 +432,26 @@ export function digestEmail(cfg, row, prefs, d) {
 }
 
 // ---------- call index (digest-index.json from the static site) ----------
-let indexCache = null;
-async function loadIndex(env, cfg, deps) {
-  const now = Date.now();
-  if (indexCache && now - indexCache.at < 10 * 60000 && indexCache.env === env) return indexCache.data;
+const indexCache = {};  // by file: conference and journal calls (07.12.2026)
+async function loadIndex(env, cfg, deps, kind = "conferences") {
+  const now = Date.now(), file = INDEX_FILES[kind] || INDEX_FILES.conferences, hit = indexCache[file];
+  if (hit && now - hit.at < 10 * 60000 && hit.env === env) return hit.data;
   try {
-    const r = await env.ASSETS.fetch(new Request(`${cfg.site}/digest-index.json`));
+    const r = await env.ASSETS.fetch(new Request(`${cfg.site}/${file}`));
     if (!r.ok) return null;
     const data = await r.json();
     if (!data || !Array.isArray(data.calls)) return null;
-    indexCache = { at: now, data, env };
+    indexCache[file] = { at: now, data, env };
     return data;
   } catch (e) { return null; }
 }
 
 // ---------- deadline calendar with filters (subscription webcal://.../api/digest/calendar.ics?...) ----------
+export function kindFromQuery(sp) { return sp.get("k") === "journals" ? "journals" : "conferences"; }
 export function prefsFromQuery(sp) {
   const g = k => sp.getAll(k);
-  return cleanPrefs({ disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"),
-                      more: g("more"), kw: g("kw") });
+  const p = { disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"), kw: g("kw") };
+  return kindFromQuery(sp) === "journals" ? cleanJPrefs(p) : cleanPrefs(p);
 }
 function icsText(s) {
   return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,")
@@ -450,18 +470,23 @@ function icsFold(line) {  // lines longer than 75 bytes are folded with a space 
   out.push(cur);
   return out.join("\r\n ");
 }
-export function calendarIcs(cfg, calls, now) {
+export function calendarIcs(cfg, calls, now, kind = "conferences") {
+  const j = kind === "journals";
   const stamp = now.replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
   const ymd = iso => iso.replace(/-/g, "");
   const next = iso => new Date(Date.parse(iso + "T00:00:00Z") + DAY_MS).toISOString().slice(0, 10);
   const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Still Open//Deadlines with filters//EN",
-                 "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Still Open – deadlines",
-                 "X-WR-CALDESC:" + icsText("Deadlines of open calls that match your filters on stillopen.org"),
+                 "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Still Open – " + (j ? "journal deadlines" : "deadlines"),
+                 "X-WR-CALDESC:" + icsText(j ? "Deadlines of open journal and book calls that match your filters "
+                                              + "on stillopen.org"
+                                            : "Deadlines of open calls that match your filters on stillopen.org"),
                  "X-WR-TIMEZONE:UTC", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"];
   for (const c of calls) {
     if (!c.dl) continue;
     const link = `${cfg.site}/call-${c.id}`;
-    const desc = [`Submission deadline: ${c.t}`, c.ww, link, "Always check the details on the organizer's website."]
+    const desc = [`Submission deadline: ${c.t}`, c.ww, link,
+                  j ? "Always check the details on the journal's website."
+                    : "Always check the details on the organizer's website."]
       .filter(Boolean).join("\n");
     lines.push("BEGIN:VEVENT", `UID:deadline-${c.id}@still-open`, `DTSTAMP:${stamp}`,
                `DTSTART;VALUE=DATE:${ymd(c.dl)}`, `DTEND;VALUE=DATE:${ymd(next(c.dl))}`,
@@ -473,14 +498,16 @@ export function calendarIcs(cfg, calls, now) {
 }
 async function calendar(request, env, cfg, deps) {
   if (request.method !== "GET" && request.method !== "HEAD") return json({ ok: false, error: "method" }, 405);
-  const index = await loadIndex(env, cfg, deps);
+  const sp = new URL(request.url).searchParams, kind = kindFromQuery(sp);
+  const index = await loadIndex(env, cfg, deps, kind);
   if (!index) return new Response("Calendar is not available right now", { status: 503 });
   const now = nowIso(deps);
-  const calls = dgSelect(index, prefsFromQuery(new URL(request.url).searchParams), dayOf(now))
+  const calls = dgSelect(index, prefsFromQuery(sp), dayOf(now))
     .filter(c => c.dl).sort((a, b) => cmp(a.dl, b.dl));
-  return new Response(calendarIcs(cfg, calls, now), {
+  const file = kind === "journals" ? "still-open-journal-deadlines.ics" : "still-open-deadlines.ics";
+  return new Response(calendarIcs(cfg, calls, now, kind), {
     headers: { "content-type": "text/calendar; charset=utf-8", "cache-control": "public, max-age=3600",
-               "content-disposition": 'inline; filename="still-open-deadlines.ics"', "x-robots-tag": "noindex" },
+               "content-disposition": `inline; filename="${file}"`, "x-robots-tag": "noindex" },
   });
 }
 
@@ -500,7 +527,9 @@ export async function handleDigest(request, env, deps = {}) {
   const path = url.pathname.replace(/\/+$/, "");
   const cfg = config(env);
   const f = deps.fetchImpl || fetch;
-  if (path === "/api/digest/status") return json({ ok: true, ready: digestReady(env), days: cfg.days });
+  // kinds: the calendars this Worker serves; alerts-journals.html shows its calendar only with "journals"
+  if (path === "/api/digest/status")
+    return json({ ok: true, ready: digestReady(env), days: cfg.days, kinds: Object.keys(INDEX_FILES) });
   if (path === "/api/digest/calendar.ics") return calendar(request, env, cfg, deps);
   if (!digestReady(env)) return json({ ok: false, error: "not_configured" }, 503);
   const db = env.DB;
