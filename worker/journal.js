@@ -31,7 +31,7 @@ const TO_USD = { "$": 1, "usd": 1, "us$": 1, "usdollars": 1, "dollars": 1, "eur"
                  "euros": 1.1, "gbp": 1.3, "£": 1.3, "chf": 1.15, "inr": 1 / 85, "rs": 1 / 85, "rs.": 1 / 85,
                  "₹": 1 / 85, "ngn": 1 / 1500, "₦": 1 / 1500 };
 const NOT_APC = /per\s+page|colou?r|editing|proofreading|translation\s+service|member(?:ship)?|subscription|print\s+cop|registration|conference|prize|award|honorarium|stipend|\bprice\b|hardcover|hardback|paperback|cop(?:y|ies)\b|retail/i;
-const PROMO = /\b(?:special|limited[- ]time|introductory|inaugural|launch)\s+(?:\w+\s+){0,2}(?:offer|discount|price|rate)s?\b|\b(?:\d{2,3}\s?%|full|complete|total)\s+(?:APC|fee|publication\s+fee|article\s+processing\s+charge)\s+(?:waiver|discount)s?\b(?=[^.]{0,90}\b(?:received|submitted|before|until|by\s+\d|by\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)))|\b(?:articles?|papers?|publication|APCs?|fees?)\s+(?:start|starting)\s+(?:at|from)\b|\bfirst\s+\w+\s+(?:authors|papers|articles|submissions)\s+(?:publish|are\s+published|go)\s+(?:free|for\s+free|free\s+of\s+charge)/i;
+const PROMO = /\b(?:special(?!\s+issues?\b)|limited[- ]time|introductory|inaugural|launch)\s+(?:\w+\s+){0,2}(?:offer|discount|price|rate)s?\b|\b(?:\d{2,3}\s?%|full|complete|total)\s+(?:APC|fee|publication\s+fee|article\s+processing\s+charge)\s+(?:waiver|discount)s?\b(?=[^.]{0,90}\b(?:received|submitted|before|until|by\s+\d|by\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)))|\b(?:articles?|papers?|publication|APCs?|fees?)\s+(?:start|starting)\s+(?:at|from)\b|\bfirst\s+\w+\s+(?:authors|papers|articles|submissions)\s+(?:publish|are\s+published|go)\s+(?:free|for\s+free|free\s+of\s+charge)/i;
 const NO_FEE = /\bno\s+(?:article[- ]processing\s+charges?|APCs?|publication\s+(?:fees?|charges?)|(?:submission\s+or\s+publication\s+)?fees?\s+(?:for|to)\s+authors)\b|\bdiamond\s+open[- ]access\b|\bfree\s+(?:of\s+charge\s+)?(?:for|to)\s+(?:authors|publish)\b|\b(?:does|do)\s+not\s+charge\s+(?:authors|any|APCs?|fees?)\b/i;
 const GUARANTEE = /\b(?:guarantee[ds]?|assured)\s+(?:of\s+)?(?:publication|acceptance)\b|\bpublication\s+(?:is\s+)?guaranteed\b|\b(?:review(?:ed)?|peer[- ]review|acceptance|publish(?:ed)?|publication)\s+(?:with)?in\s+(?:24|48|72)\s+hours\b|\b(?:review(?:ed)?|peer[- ]review|acceptance|publish(?:ed)?|publication)\s+(?:with)?in\s+(?:[1-7]|one|two|three|four|five|six|seven)\s+(?:working\s+|business\s+)?days?\b/i;
 const CERTIFICATE = /\b(?:publication|acceptance)\s+certificates?\b|\bcertificates?\s+of\s+(?:publication|acceptance)\b|\be-?certificates?\b/i;
@@ -72,6 +72,21 @@ const FIELDS = [
   ["social sciences", /\b(?:social\s+sciences?|sociology|political\s+science|psychology)\b/i],
   ["arts", /\b(?:arts|music|design|architecture)\b/i], ["environment", /\b(?:environmental|ecology|earth\s+sciences?|geology)\b/i],
 ];
+// 07.12.2026 (Dan, 16:15, after IRP and Child Index Journal): a DOI sold as a benefit, screening by AI, translation
+// or page prices sold with publication, no editorial board yet, every field welcome. Same expressions as journal_check.py.
+const DOI_BENEFIT = /\bDOI\s+(?:assignment|allocation|allotment)\b|\b(?:free|complimentary|permanent|individual)\s+(?:Crossref\s+)?DOIs?\b(?!\s*(?:prefix|link|resolver))|\bunique\s+digital\s+(?:object\s+)?identifier\s+(?:for|to|on)\s+(?:each|every|all)\b|\bDOIs?\s+(?:for|to|on)\s+(?:each|every)\s+(?:published\s+|accepted\s+)?(?:article|paper|manuscript|publication)s?\b(?!\s+(?:cited|referenced|in\s+the\s+reference))|\b(?:each|every)\s+(?:published\s+|accepted\s+)?(?:article|paper|manuscript)s?\s+(?:will\s+)?(?:gets?|receives?|(?:is|be)\s+(?:given|assigned|allotted|provided))\s+(?:with\s+)?(?:a|an|its\s+own)\s+(?:unique\s+|individual\s+)?(?:Crossref\s+)?DOI\b/i;
+// a DOI is "sold" only in a list of selling points; the same words on a real journal's About page are a plain fact
+const SELLING = /\bwhy\s+(?:publish|submit|choose)|\bbenefits?\b|\bhighlights\b|\bfeatures\b|\badvantages\b|\be-?certificates?\b|\bfast[- ]track\b|\brapid\b|\bquick\b|[✔✓☑]|\bvisibility\b|\bimmediate\s+(?:online\s+)?publication\b|\bour\s+services\b|\bguarantee|\bsimple\s+and\s+easy\b|\bwithin\s+\d+\s*(?:-\s*\d+\s*)?days\b|\bindexing\s+support\b/i;
+const AI_SCREEN = /\bAI[- ](?:assisted|powered|driven|based|supported|enabled)\s+(?:manuscript\s+|initial\s+|editorial\s+)?(?:screening|pre-?screening|triage|quality\s+checks?|(?:manuscript\s+)?checks?)\b|\b(?:screening|triage|pre-?screening)\s+(?:by|with|using)\s+(?:an?\s+)?(?:AI|artificial\s+intelligence)\b|\bautomated\s+(?:checks?|screening)\s*\([^)]{0,40}\b(?:scope|completeness|integrity)\b/i;
+// the AI policy of a real journal ("authors must disclose AI-assisted technologies") is not screening by AI
+const AI_POLICY = /\b(?:must\s+not|should\s+not|may\s+not|prohibit|not\s+permitted|not\s+allowed|forbid|disclos|declar|reviewers?\s+(?:must|should|are\s+not)|confidential|upload)/i;
+const MONEY_ANY = "(?:US\\s?\\$|USD|\\$|€|EUR|£|GBP|INR|₹|Rs\\.?)\\s?\\d|\\d+(?:[.,]\\d+)?\\s?(?:USD|EUR|GBP|INR|US dollars|dollars|euros?|rubles?|руб)";
+const TRANSLATION_SOLD = new RegExp("\\btranslation\\s+(?:into|to)\\s+English\\b[^.\\n]{0,80}?(?:" + MONEY_ANY + ")|(?:" + MONEY_ANY +
+  ")[^.\\n]{0,60}?\\btranslation\\s+(?:into|to)\\s+English\\b|\\b(?:English\\s+)?translation\\s+(?:service|fee|charge)s?\\b[^.\\n]{0,60}?(?:" + MONEY_ANY + ")", "i");
+const PAGE_PRICE = new RegExp("(?:" + MONEY_ANY + ")[^.\\n]{0,40}?\\b(?:per|each|every|for\\s+each)\\s+(?:additional\\s+|extra\\s+)?page\\b|\\b(?:per|each|every)\\s+(?:additional\\s+|extra\\s+)?page\\b[^.\\n]{0,40}?(?:" +
+  MONEY_ANY + ")|\\(\\s*up\\s+to\\s+\\d{1,2}\\s+pages?\\s*\\)[^.\\n]{0,30}?(?:" + MONEY_ANY + ")", "i");
+const BOARD_FORMING = /\beditorial\s+(?:board|team|committee)\b[\s\S]{0,160}?\b(?:being\s+formed|under\s+formation|in\s+formation)\b|\beditorial\s+(?:board|team|committee)\b[^.\n]{0,40}?\b(?:under\s+construction|to\s+be\s+(?:announced|formed|appointed)|coming\s+soon)\b|\b(?:appointments?|members)\s+to\s+[^.\n]{0,60}?\beditorial\s+(?:board|bodies|team)[^.\n]{0,30}?\b(?:in\s+progress|being\s+made|under\s+way)\b/i;
+const ALL_AREAS = /\b(?:submissions?|papers?|manuscripts?|articles?|contributions?|research)\s+(?:are\s+|is\s+)?(?:welcome[ds]?|accepted|invited|considered)\s+(?:in|from|on|across)\s+all\s+(?:areas|fields|disciplines|subjects|branches)\b|\ball\s+(?:areas|fields|branches|disciplines)\s+of\s+(?:science|sciences|knowledge|research|academia)\b(?!\s+(?:of|in|within)\s+the\b|\s+and\s+engineering)|\b(?:publishes?|covers?|accepts?)\s+(?:original\s+)?(?:research\s+|papers\s+|articles\s+)?(?:in|across|from)\s+all\s+(?:academic\s+)?(?:disciplines|fields|areas|subjects)\b/i;
 const FREEMAIL = /(?:^|\.)(?:gmail|googlemail|yahoo|hotmail|outlook|live|aol|icloud|163|126|qq|mail\.ru|yandex|proton(?:mail)?|rediffmail)\.[a-z.]+$/i;
 const MAIL_AT = /^[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/;   // the part after "@"
 const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
@@ -86,12 +101,32 @@ function findAt(text, re) {
   return m ? { index: m.index, length: m[0].length, match: m[0], m } : null;
 }
 
-function affirmative(text, re) {
+// a sentence that warns about predatory practices ("be wary of ... the guarantee of acceptance") is not a claim (07.12.2026)
+const CAUTION = /\b(?:wary|beware|avoid|predatory|warning signs?|red flags?|be careful)\b/i;
+// colour pages, figures and reprints priced by the page are ordinary charges of real journals
+const PAGE_PRICE_OK = /colou?r|figure|plate|reprint|offprint|print cop|exceed|beyond|over the|additional|extra|excess/i;
+
+function affirmative(text, re, okNear, needNear) {
   const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
   let m;
   while ((m = g.exec(text))) {
-    if (!NEG.test(text.slice(Math.max(0, m.index - 40), m.index))) return { index: m.index, length: m[0].length, match: m[0] };
+    if (!NEG.test(text.slice(Math.max(0, m.index - 40), m.index)) && !CAUTION.test(text.slice(Math.max(0, m.index - 200), m.index)) &&
+        !(okNear && okNear.test(text.slice(Math.max(0, m.index - 50), m.index + m[0].length))) &&
+        !(needNear && !needNear.test(text.slice(Math.max(0, m.index - 200), m.index + m[0].length + 200))))
+      return { index: m.index, length: m[0].length, match: m[0] };
     if (m[0].length === 0) g.lastIndex++;
+  }
+  return null;
+}
+
+// screening by AI, unless the sentence around it is an AI policy ("authors must disclose ...")
+function aiScreening(text) {
+  const g = new RegExp(AI_SCREEN.source, "gi");
+  let m;
+  while ((m = g.exec(text))) {
+    if (NEG.test(text.slice(Math.max(0, m.index - 40), m.index))) continue;
+    if (AI_POLICY.test(text.slice(Math.max(0, m.index - 120), m.index + m[0].length + 60))) continue;
+    return { index: m.index, length: m[0].length, match: m[0] };
   }
   return null;
 }
@@ -202,9 +237,14 @@ export function analyseJournal(html, text, pageUrl, quoteAt, title) {
   if (list.length && list.every(e => FREEMAIL.test(e.split("@")[1])))
     add(3, "flag", "Only free email addresses (Gmail, Yahoo …) for the journal", null, list.slice(0, 2).join(", "));
 
+  const board = affirmative(text, BOARD_FORMING);
+  if (board) add(3, "flag", "Has no editorial board yet", board);
+
   // 4. scope
   const fields = FIELDS.filter(([, re]) => re.test(text)).map(([n]) => n);
-  if (fields.length >= 7) add(4, "flag", "Publishes across many unrelated fields", null, "fields named on the page: " + fields.join(", ") + ".");
+  const every = affirmative(text, ALL_AREAS);
+  if (every) add(4, "flag", "Takes papers in every field", every);
+  else if (fields.length >= 7) add(4, "flag", "Publishes across many unrelated fields", null, "fields named on the page: " + fields.join(", ") + ".");
   else if (fields.length && fields.length <= 2) add(4, "ok", "Stays within one or two fields", null, "fields named on the page: " + fields.join(", ") + ".");
 
   // 5. marketing addressed to authors: two different phrases
@@ -216,6 +256,8 @@ export function analyseJournal(html, text, pageUrl, quoteAt, title) {
   if (g) add(6, "flag", "Promises acceptance, or a review in a few days", g);
   const cert = affirmative(text, CERTIFICATE);
   if (cert) add(6, "flag", "Offers a publication certificate", cert);
+  const ai = aiScreening(text);
+  if (ai) add(6, "flag", "Says manuscripts are screened by AI", ai);
   const rv = findAt(text, REVIEW_OK);
   if (rv) add(6, "ok", "Describes its peer review", rv);
   const rapid = affirmative(text, RAPID);
@@ -235,6 +277,10 @@ export function analyseJournal(html, text, pageUrl, quoteAt, title) {
   if (fees.length && fees[0].usd < 150 && !noFee)
     add(7, "flag", "Asks for a fee under about USD 150, which is typical of predatory journals", fees[0], "about USD " + fees[0].usd + ".");
   if (promo) add(7, "flag", "Sells the fee as an offer: a time-limited waiver, or prices that “start at”", promo);
+  const tr = affirmative(text, TRANSLATION_SOLD);
+  if (tr) add(7, "flag", "Sells translation into English together with publication", tr);
+  const pp = affirmative(text, PAGE_PRICE, PAGE_PRICE_OK);
+  if (pp) add(7, "flag", "Prices publication by the page", pp);
   if (noFee) add(7, "ok", "Says authors pay no fee", noFee);
   else {
     const anyFee = (() => {
@@ -263,6 +309,8 @@ export function analyseJournal(html, text, pageUrl, quoteAt, title) {
   if (arch) add(9, "ok", "Names an archive that preserves its articles", arch);
   const lic = findAt(text, LICENCE);
   if (lic) add(9, "ok", "States a Creative Commons licence", lic);
+  const doiSold = affirmative(text, DOI_BENEFIT, null, SELLING);
+  if (doiSold) add(9, "flag", "Sells a DOI for every article as a benefit: every real journal gives one", doiSold);
   const bad = BAD_DOI.exec(text);
   if (bad) add(9, "flag", "Shows a “DOI” that does not start with 10.", { index: bad.index, length: bad[0].length });
 

@@ -23,7 +23,8 @@
 // yourself ("a committee is named: look up two or three of its members").
 
 import { handleDigest, runDigestCron } from "./digest.js";  // digest and calendar with filters (02.12)
-import { analyseJournal, journalLookups, pickSignals, journalHomeSignal } from "./journal.js";  // journals (06.12)
+import { analyseJournal, journalLookups, pickSignals, journalHomeSignal, siteOf } from "./journal.js";  // journals (06.12)
+import { pdfText, PDF_MAX_BYTES } from "./pdf.js";  // fees and guidelines in PDF files of journal sites (07.12)
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const MAX_BYTES = 300 * 1024;   // parsing 300 KB takes about 6 ms of CPU (the Free limit is 10 ms)
@@ -45,6 +46,21 @@ const SUB_KINDS = [
   ["about", /\b(?:about(?:\s+us)?|who we are)\b/i],
 ];
 const SUB_LABEL = { registration: "registration page", committee: "committee page", about: "About page" };
+// journal sites (07.12.2026, Dan: IRP lists its prices and "Translation into English + USD 30" only in a PDF):
+// the first link of each kind and up to JOURNAL_MAX_PDFS PDF files of the same site (fees and guidelines first)
+const JOURNAL_SUB_KINDS = [
+  ["fees", /\b(?:fees?|charges?|APCs?|prices?|pricing|payments?|publication\s+costs?)\b/i],
+  ["editorial", /\beditorial\s+(?:board|team|committee)\b|\beditors\b/i],
+  ["authors", /\b(?:guidelines?|instructions?|for\s+authors|author\s+guide)\b/i],
+];
+const JOURNAL_SUB_LABEL = { fees: "fees page", editorial: "editorial board page", authors: "guidelines for authors" };
+const JOURNAL_MAX_PDFS = 1;   // one PDF: reading one takes about 2 ms of CPU (6 ms for one in ten), the limit is 10 ms a request
+const PDF_TIMEOUT_MS = 4000;
+const PDF_PRIORITY = /fee|pric|charge|apc|cost|payment|tariff|guide|instruction|author|template|polic/i;
+// flags taken from the other pages and PDFs: editorial board, scope "every field", AI screening, money, indexing,
+// DOIs; not "only free email addresses" (editors' own addresses on a board page) nor "many fields" (an About text)
+const JOURNAL_SUB_TAKE = new Set([3, 4, 6, 7, 8, 9]);
+const JOURNAL_SUB_SKIP = /free email|many unrelated fields/i;
 // the home page of these sites is not the organiser: site builders, social networks, submission systems, event platforms
 const PLATFORM = /(?:^|\.)(?:google\.com|wordpress\.com|blogspot\.com|wixsite\.com|github\.io|medium\.com|substack\.com|eventbrite\.[a-z.]+|meetup\.com|linkedin\.com|facebook\.com|x\.com|twitter\.com|instagram\.com|youtube\.com|easychair\.org|conftool\.(?:net|org|pro)|openreview\.net|softconf\.com|indico\.[a-z.]+|sciencesconf\.org|researchgate\.net|academia\.edu|forms\.gle|jotform\.com|typeform\.com|zoom\.us|dropbox\.com|notion\.site|canva\.site|weebly\.com|squarespace\.com|h-net\.org|calenda\.org|philevents\.org|inomics\.com|conference-service\.com)$/i;
 
@@ -136,9 +152,12 @@ async function journalCheck(page, homeP, info, fetchImpl) {
              url: page.url, set: "journals" };
   const a = analyseJournal(page.html, text, page.url, quoteAt, title);
   const platform = PLATFORM.test(host) || ACADEMIC.test(host);
-  const [extra, home] = await Promise.all([journalLookups(a.found, fetchImpl, undefined, { platform }),
-                                           homeP || Promise.resolve(null)]);
+  // other pages and PDFs of the journal's own site (not of a platform or a university)
+  const moreP = platform ? Promise.resolve([]) : journalMore(page.html, page.url, fetchImpl).catch(() => []);
+  const [extra, home, more] = await Promise.all([journalLookups(a.found, fetchImpl, undefined, { platform }),
+                                                 homeP || Promise.resolve(null), moreP]);
   const signals = a.signals.concat(extra);
+  addJournalMore(signals, more);
   if (ACADEMIC.test(host))
     signals.push({ q: 3, kind: "ok", note: "The page is on a university or research institute website", quote: "", detail: host });
   const hs = home && home.readable && new URL(home.url).hostname.replace(/^www\./, "") === host
@@ -148,8 +167,65 @@ async function journalCheck(page, homeP, info, fetchImpl) {
            signals: pickSignals(signals, info) };
 }
 
+// links to PDF files of the same site, fees and guidelines first
+export function pdfLinks(html, pageUrl, max = JOURNAL_MAX_PDFS) {
+  let base;
+  try { base = new URL(pageUrl); } catch (e) { return []; }
+  const site = siteOf(base.hostname.replace(/^www\./, ""));
+  const re = /<a\b[^>]*?\bhref\s*=\s*["']([^"'#][^"']*\.pdf(?:\?[^"']*)?)["'][^>]*>([\s\S]{0,300}?)<\/a>/gi;
+  const out = [], seen = new Set();
+  let m, n = 0;
+  while ((m = re.exec(html)) && n++ < 300) {
+    let u;
+    try { u = new URL(decodeEntities(m[1]).trim(), base); } catch (e) { continue; }
+    if ((u.protocol !== "https:" && u.protocol !== "http:") || siteOf(u.hostname.replace(/^www\./, "")) !== site || !checkUrl(u.href)) continue;
+    u.hash = "";
+    if (seen.has(u.href)) continue;
+    seen.add(u.href);
+    const label = decodeEntities(m[2].replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+    out.push({ url: u.href, label, first: PDF_PRIORITY.test(u.pathname + " " + label) });
+  }
+  return out.filter(x => x.first).concat(out.filter(x => !x.first)).slice(0, max);
+}
+
+// the fees, editorial board and guidelines pages of a journal site, and up to two PDFs linked from the journal
+// page or from the fees and guidelines pages: [{kind, url, label, text}]
+async function journalMore(html, pageUrl, fetchImpl) {
+  const host = new URL(pageUrl).hostname.replace(/^www\./, "");
+  const links = subpageLinks(html, pageUrl, JOURNAL_SUB_KINDS);
+  const subs = (await Promise.all(links.map(l => fetchPage(new URL(l.url), fetchImpl, SUB_TIMEOUT_MS, SUB_MAX_BYTES)
+    .then(p => (p && p.readable && new URL(p.url).hostname.replace(/^www\./, "") === host ? { ...l, page: p } : null))
+    .catch(() => null)))).filter(Boolean);
+  let pdfs = pdfLinks(html, pageUrl, 10);
+  for (const s of subs) if (s.kind !== "editorial") pdfs = pdfs.concat(pdfLinks(s.page.html, s.page.url, 10));
+  const seen = new Set();
+  pdfs = pdfs.filter(x => !seen.has(x.url) && seen.add(x.url));
+  pdfs = pdfs.filter(x => x.first).concat(pdfs.filter(x => !x.first)).slice(0, JOURNAL_MAX_PDFS);
+  const files = await Promise.all(pdfs.map(l => fetchPage(new URL(l.url), fetchImpl, PDF_TIMEOUT_MS, PDF_MAX_BYTES, true)
+    .then(async p => (p && p.readable && p.bytes ? { kind: "pdf", url: p.url, label: l.label, text: await pdfText(p.bytes) } : null))
+    .catch(() => null)));
+  return subs.map(s => ({ kind: s.kind, url: s.page.url, label: "", text: htmlToText(s.page.html).slice(0, 60000), html: s.page.html }))
+    .concat(files.filter(f => f && f.text && f.text.length >= 40));
+}
+
+// flags of those pages and PDFs that the journal page does not already have
+export function addJournalMore(signals, more) {
+  for (const x of more || []) {
+    const r = analyseJournal(x.html || "", x.text, x.url, quoteAt, "");
+    let path;
+    try { path = decodeURIComponent(new URL(x.url).pathname); } catch (e) { path = x.url; }
+    if (path.length > 60) path = "..." + path.slice(-57);
+    const where = x.kind === "pdf" ? "In the PDF " + path : "On the " + JOURNAL_SUB_LABEL[x.kind] + " (" + path + ")";
+    for (const sig of r.signals) {
+      if (sig.kind !== "flag" || !JOURNAL_SUB_TAKE.has(sig.q) || JOURNAL_SUB_SKIP.test(sig.note)) continue;
+      if (signals.some(y => y.q === sig.q && y.note === sig.note)) continue;
+      signals.push({ ...sig, detail: where + (sig.detail ? ": " + sig.detail : ".") });
+    }
+  }
+}
+
 // links of the call page to other pages of the same site: the first one of each kind (SUB_KINDS)
-export function subpageLinks(html, pageUrl) {
+export function subpageLinks(html, pageUrl, kinds = SUB_KINDS) {
   let base;
   try { base = new URL(pageUrl); } catch (e) { return []; }
   const host = base.hostname.replace(/^www\./, "");
@@ -157,7 +233,7 @@ export function subpageLinks(html, pageUrl) {
   const out = [], seen = new Set([here]);
   const re = /<a\b[^>]*?\bhref\s*=\s*["']([^"'#][^"']*)["'][^>]*>([\s\S]{0,300}?)<\/a>/gi;
   let m, n = 0;
-  while ((m = re.exec(html)) && n++ < 800 && out.length < SUB_KINDS.length) {
+  while ((m = re.exec(html)) && n++ < 800 && out.length < kinds.length) {
     let u;
     try { u = new URL(decodeEntities(m[1]).trim(), base); } catch (e) { continue; }
     if ((u.protocol !== "https:" && u.protocol !== "http:") || u.hostname.replace(/^www\./, "") !== host) continue;
@@ -168,7 +244,7 @@ export function subpageLinks(html, pageUrl) {
     let path;
     try { path = decodeURIComponent(u.pathname); } catch (e) { path = u.pathname; }
     path = path.replace(/[-_/.]+/g, " ");
-    for (const [kind, rx] of SUB_KINDS) {
+    for (const [kind, rx] of kinds) {
       if (out.some(x => x.kind === kind)) continue;
       if (rx.test(label) || rx.test(path)) { out.push({ kind, url: u.href }); seen.add(key); break; }
     }
@@ -236,7 +312,7 @@ export function checkUrl(raw) {
   return u;
 }
 
-async function fetchPage(target, fetchImpl, timeoutMs = TIMEOUT_MS, maxBytes = MAX_BYTES) {
+async function fetchPage(target, fetchImpl, timeoutMs = TIMEOUT_MS, maxBytes = MAX_BYTES, pdf = false) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), timeoutMs);
   try {
@@ -264,6 +340,11 @@ async function fetchPage(target, fetchImpl, timeoutMs = TIMEOUT_MS, maxBytes = M
         return { readable: false, reason: "blocked", url: url.href };
       if (r.status >= 400) return { readable: false, reason: "http_" + r.status, url: url.href };
       const type = (r.headers.get("content-type") || "").toLowerCase();
+      if (pdf) {   // a PDF of a journal site (07.12.2026): its bytes, at most maxBytes
+        if (type && !/pdf|octet-stream/.test(type)) return { readable: false, reason: "not_pdf", url: url.href };
+        const bytes = await readBytes(r, maxBytes);
+        return { readable: true, bytes, url: url.href };
+      }
       if (type.includes("pdf")) return { readable: false, reason: "pdf", url: url.href };
       if (type && !/text\/html|application\/xhtml|text\/plain/.test(type))
         return { readable: false, reason: "not_html", url: url.href };
@@ -274,6 +355,24 @@ async function fetchPage(target, fetchImpl, timeoutMs = TIMEOUT_MS, maxBytes = M
   } finally {
     clearTimeout(timer);
   }
+}
+
+async function readBytes(r, maxBytes) {
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer()).slice(0, maxBytes);
+  const reader = r.body.getReader();
+  const parts = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    parts.push(value);
+    got += value.byteLength;
+    if (got >= maxBytes) { try { await reader.cancel(); } catch (e) {} break; }
+  }
+  const out = new Uint8Array(Math.min(got, maxBytes));
+  let k = 0;
+  for (const p of parts) { const take = Math.min(p.byteLength, out.length - k); out.set(p.subarray(0, take), k); k += take; if (k >= out.length) break; }
+  return out;
 }
 
 async function readLimited(r, type, maxBytes = MAX_BYTES) {
