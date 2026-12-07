@@ -576,9 +576,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <h2>Checking a journal before you submit</h2>
     <p>Most journal calls are what they look like. A few come from journals that exist mainly to collect
       publication fees, and some copy the name and website of a real journal. A few minutes with the
-      questions below usually tells them apart. They draw on
-      <a href="https://thinkchecksubmit.org/" target="_blank" rel="noopener">Think. Check. Submit.</a> and on
-      research on predatory and hijacked journals. No single sign decides: look at the whole picture.</p>
+      questions below usually tells them apart. They draw on checklists such as Think. Check. Submit.
+      and on research on predatory and hijacked journals. No single sign decides: look at the whole picture.</p>
     <p class="legend-signs"><span class="ok">usually a good sign</span>
       <span class="flag">worth a closer look</span></p>
   </section>
@@ -586,10 +585,6 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <!-- проверка по ссылке: без JavaScript блок скрыт, страница прежняя -->
   <section class="chart checker" id="check" hidden>
     <h2>Check a call</h2>
-    <p>Paste a link to a call or a journal’s website. We read the page once and mark the questions
-      below that it answers, with the words we found; the rest are for you. We also look up the ISSN on the
-      page in OpenAlex, its DOIs at doi.org and Crossref, and since when the Internet Archive has saved the
-      site. We don’t keep the link or the page.</p>
     <form class="ck-form" id="ck-form" novalidate>
       <label class="sr-only" for="ck-url">Link to the call or the journal’s website</label>
       <div class="ck-field">
@@ -600,6 +595,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         <button type="submit" class="ck-btn" id="ck-go">Check</button>
       </div>
     </form>
+    <p class="ck-lead">Paste a link to a call or a journal’s website. We read the page once and mark the questions
+      below that it answers, with the words we found; the rest are for you. We also look up the ISSN on the
+      page in OpenAlex, its DOIs at doi.org and Crossref, and since when the Internet Archive has saved the
+      site. We don’t keep the link or the page.</p>
     <div id="ck-captcha" class="ck-captcha"></div>
     <div id="ck-out" class="ck-out" aria-live="polite"></div>
     <div class="ck-eval">

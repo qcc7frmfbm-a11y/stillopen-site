@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-c4ff33d16c64@still-open
-DTSTAMP:20261207T164742Z
+DTSTAMP:20261207T171733Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Du CECR à la classe : une approche actionnelle équitabl

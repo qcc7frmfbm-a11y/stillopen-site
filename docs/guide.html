@@ -585,9 +585,6 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <!-- проверка по ссылке: без JavaScript блок скрыт, страница прежняя -->
   <section class="chart checker" id="check" hidden>
     <h2>Check a call</h2>
-    <p>Paste a link to a call or a conference website. We read the page once and mark the questions
-      below that it answers, with the words we found; the rest are for you. We don’t keep the link
-      or the page.</p>
     <form class="ck-form" id="ck-form" novalidate>
       <label class="sr-only" for="ck-url">Link to the call or the conference website</label>
       <div class="ck-field">
@@ -598,6 +595,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         <button type="submit" class="ck-btn" id="ck-go">Check</button>
       </div>
     </form>
+    <p class="ck-lead">Paste a link to a call or a conference website. We read the page once and mark the questions
+      below that it answers, with the words we found; the rest are for you. We don’t keep the link
+      or the page.</p>
     <div id="ck-captcha" class="ck-captcha"></div>
     <div id="ck-out" class="ck-out" aria-live="polite"></div>
     <div class="ck-eval">
