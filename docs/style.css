@@ -652,7 +652,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   margin: calc((1lh - 13px) / 2) 7px 0 2px;
 }
 .dgroup-toggle { flex: 1; min-width: 0; padding: 0; border: 0; background: none; font: inherit;
-  font-weight: var(--w-name, 600); color: var(--text); text-align: left; cursor: pointer; }
+  font-weight: 400; color: var(--text); text-align: left; cursor: pointer; }  /* 08.12, Dan: as every option */
 .dgroup-toggle::after { content: " ▸"; color: var(--muted); font-weight: 400; white-space: nowrap; }  /* переносится вместе с «(N)» */
 .dgroup-toggle[aria-expanded="true"]::after { content: " ▾"; }
 .dgroup-toggle:hover { color: var(--accent); }
