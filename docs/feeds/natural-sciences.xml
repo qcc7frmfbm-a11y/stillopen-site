@@ -5,7 +5,7 @@
 <link>https://stillopen.org/index.html</link>
 <description>New open academic calls (Natural sciences) – Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 18:43:34 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:04:20 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/natural-sciences.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Proposals for Virtual Symposia at the ASN, SSB, SSE Joint Meeting</title>
@@ -57,13 +57,6 @@
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Aneuploidy in Cancer</title>
-<link>https://www.aacrmeetingnews.org/?utm_source=aacr.org&amp;utm_medium=association-website&amp;utm_campaign=AACR-2026-TAP-footer-menu&amp;utm_content=navigation-item</link>
-<guid isPermaLink="false">still-open-b90033bdef54</guid>
-<description>Submission deadline: 7 December 2026 · Event: 1–3 March 2027 · City: Vancouver · Format: In person · Disciplines: Biological sciences · Organizer: AACR</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Workshop on Mathematical Aspects of Holography</title>
 <link>https://survey.alchemer.com/s3/8898426/27-10-October-25-29-2027-Workshop-on-Mathematical-Aspects-of-Holography</link>
 <guid isPermaLink="false">still-open-97018080eee0</guid>
@@ -75,13 +68,6 @@
 <link>https://www.immunology.org/events/scottish-immunology-groups-network-signet-2027</link>
 <guid isPermaLink="false">still-open-968ef1b4a596</guid>
 <description>Submission deadline: 28 January 2027 · Event: 10 March 2027 · City: Perth · Format: In person · Disciplines: Biological sciences · Organizer: BSI Aberdeen , Edinburgh , Tayside , and West of Scotland Immunology Groups</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Immuno-Oncology (AACR IO)</title>
-<link>https://www.aacr.org/meeting/aacr-io-2027/</link>
-<guid isPermaLink="false">still-open-8d58f9c24205</guid>
-<description>Submission deadline: 7 December 2026 · Event: 28 February – 3 March 2027 · City: Los Angeles · Format: In person · Disciplines: Biological sciences; Other medical sciences · Organizer: AACR</description>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
@@ -540,13 +526,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Seventeenth ACM Conference on Data and Application Security and Privacy</title>
-<link>https://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0</link>
-<guid isPermaLink="false">still-open-b703acf11569</guid>
-<description>Submission deadline: 7 December 2026 · Event: 17 June 2027 · City: Fort Collins · Disciplines: Computer and information sciences · Organizer: ACM SIGSAC</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>ACM SIGPLAN International Conference on Functional Programming</title>
 <link>https://icfp27.sigplan.org/</link>
 <guid isPermaLink="false">still-open-b5e39db77a9f</guid>
@@ -706,6 +685,20 @@
 <guid isPermaLink="false">still-open-0d064e414af9</guid>
 <description>Submission deadline: 28 June 2027 · Event: 24–27 September 2027 · City: Durres · Format: In person · Disciplines: Biological sciences; Other medical sciences · Organizer: Other</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>North American Summer School in Logic, Language, and Information</title>
+<link>https://salogan.github.io/nasslli2027/</link>
+<guid isPermaLink="false">still-open-d05c00a93a5a</guid>
+<description>Submission deadline: 18 December 2026 · Event: 21–25 June 2027 · City: Manhattan · Format: In person · Disciplines: Computer and information sciences; Other social sciences; Philosophy, ethics and religion · Organizer: Department of Philosophy, Kansas State University</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>6th Workshop on AI &amp; Epistemology</title>
+<link>https://icr.uni.lu/workshop.html</link>
+<guid isPermaLink="false">still-open-5dc0ef6df8e8</guid>
+<description>Submission deadline: 30 December 2026 · Event: 4–5 March 2027 · City: Bochum · Format: In person · Disciplines: Computer and information sciences; Philosophy, ethics and religion · Organizer: Aleks Knoks, Leonard Dung, Albert Newen</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

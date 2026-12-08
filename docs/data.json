@@ -1,8 +1,8 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-07T18:43:34+00:00",
-  "crawled_at": "2026-12-07T05:57:46+00:00",
-  "today": "2026-12-07",
+  "generated_at": "2026-12-08T16:04:20+00:00",
+  "crawled_at": "2026-12-08T12:34:21+00:00",
+  "today": "2026-12-08",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -866,12 +866,12 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 478
+      "n": 473
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 102
+      "n": 99
     },
     {
       "name": "Engineering and technology",
@@ -881,17 +881,17 @@
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 26
+      "n": 25
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 226
+      "n": 225
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 225
+      "n": 224
     }
   ],
   "feeds": [
@@ -921,439 +921,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "8d58f9c24205",
-      "title": "Immuno-Oncology (AACR IO)",
-      "organizer": "AACR",
-      "disciplines": [
-        "Biological sciences",
-        "Other medical sciences"
-      ],
-      "event_start": "2027-02-28",
-      "event_end": "2027-03-03",
-      "submission_deadline": "2026-12-07",
-      "location": "Los Angeles",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "title",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "aacr_meetings",
-          "source_name": "AACR, American Association for Cancer Research (meetings)",
-          "url": "https://www.aacr.org/meeting/aacr-io-2027/",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "keynote lectures",
-        "major symposia",
-        "spotlight sessions",
-        "educational sessions",
-        "poster sessions with exhibits",
-        "late-breaking clinical trials sessions",
-        "clinical trial and late-breaking abstracts"
-      ],
-      "keywords": [
-        "immunology",
-        "immunotherapy",
-        "cancer",
-        "inflammation",
-        "clinical trials",
-        "cellular therapies",
-        "vaccines",
-        "io drugs",
-        "tumor microenvironment",
-        "immune checkpoint",
-        "translational research",
-        "oncology",
-        "immunoinformatics",
-        "cancer immunology",
-        "precision medicine"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "b90033bdef54",
-      "title": "Aneuploidy in Cancer",
-      "organizer": "AACR",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-03-01",
-      "event_end": "2027-03-03",
-      "submission_deadline": "2026-12-07",
-      "location": "Vancouver",
-      "format": "In person",
-      "official_url": "https://www.aacrmeetingnews.org/?utm_source=aacr.org&utm_medium=association-website&utm_campaign=AACR-2026-TAP-footer-menu&utm_content=navigation-item",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "aacr_meetings",
-          "source_name": "AACR, American Association for Cancer Research (meetings)",
-          "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-aneuploidy-chromosomally-complex-cancers/",
-          "published_date": null
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Mechanisms of chromosome instability",
-        "DNA damage and replication stress responses",
-        "Mutational processes",
-        "Mitotic DNA repair",
-        "ATM-mediated genome protection",
-        "APOBEC-driven mutagenesis",
-        "Ubiquitin signaling",
-        "Extrachromosomal DNA (ecDNA)",
-        "Repeat stability",
-        "Heterochromatin repair",
-        "Genome instability and the immune system",
-        "Diagnostics",
-        "Biomarker development",
-        "Therapies targeting genomically unstable cancers",
-        "Drug development",
-        "Precision oncology"
-      ],
-      "keywords": [
-        "aneuploidy",
-        "cancer",
-        "genomics",
-        "chromosome instability",
-        "mutagenesis",
-        "immunotherapy",
-        "oncology",
-        "therapy",
-        "dna repair",
-        "ubiquitin",
-        "ecdna",
-        "heterochromatin",
-        "tumorigenesis",
-        "molecular biology",
-        "translational research"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "d93ac5436f7a",
-      "title": "Slurring Terms Across Languages (STAL-2027)",
-      "organizer": "Institute of Philosophy, Zagreb",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-05-11",
-      "event_end": "2027-05-12",
-      "submission_deadline": "2026-12-07",
-      "location": "Zagreb",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/154621",
-          "published_date": null
-        }
-      ],
-      "country": "Croatia",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "slurs",
-        "pejoratives",
-        "expressive meaning",
-        "crosslinguistic data",
-        "derogatory speech"
-      ],
-      "keywords": [
-        "slurs",
-        "pejoratives",
-        "expressive meaning",
-        "crosslinguistic",
-        "derogatory speech",
-        "linguistics",
-        "philosophy of language",
-        "semantics",
-        "sociolinguistics",
-        "discourse analysis",
-        "marginalization",
-        "discrimination",
-        "language",
-        "identity",
-        "power"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "0d1d41f5caf5",
-      "title": "Coping with Affective Polarization",
-      "organizer": "Einstein Research Unit \"Coping with Affective Polarization – How Civil Society Fosters Social Cohesion\"",
-      "disciplines": [
-        "Psychology",
-        "Political science (incl. international relations and public administration)"
-      ],
-      "event_start": "2027-05-27",
-      "event_end": "2027-05-28",
-      "submission_deadline": "2026-12-07",
-      "location": "Berlin",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "dgs_cfp",
-          "source_name": "Deutsche Gesellschaft für Soziologie (Call for Papers)",
-          "url": "https://affective-polarization.hu-berlin.de/call-for-contributions.pdf",
-          "published_date": "2026-11-19"
-        }
-      ],
-      "country": "Germany",
-      "region": "Europe",
-      "fee_min": 100.0,
-      "fee_max": 100.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "individual differences, emotions and identities",
-        "social media and public discourse",
-        "consequences and correlates of affective polarization",
-        "mental health",
-        "well-being",
-        "social relationships",
-        "social interactions within and between political groups",
-        "the role of parties, elites and civil society actors",
-        "lab or field interventions and training programs",
-        "practical implications for activists and political action",
-        "when affective polarization becomes a problem for democracy",
-        "when it is part of ordinary political conflict"
-      ],
-      "keywords": [
-        "affective polarization",
-        "political conflict",
-        "social cohesion",
-        "emotions",
-        "identities",
-        "political psychology",
-        "social media",
-        "civil society",
-        "political groups",
-        "democratic societies",
-        "political science",
-        "social psychology",
-        "public discourse",
-        "interventions",
-        "well-being"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "b703acf11569",
-      "title": "Seventeenth ACM Conference on Data and Application Security and Privacy",
-      "organizer": "ACM SIGSAC",
-      "disciplines": [
-        "Computer and information sciences"
-      ],
-      "event_start": "2027-06-17",
-      "event_end": "2027-06-17",
-      "submission_deadline": "2026-12-07",
-      "location": "Fort Collins",
-      "format": null,
-      "official_url": "https://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0",
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "event_start",
-        "event_end",
-        "submission_deadline",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "acm_deadlines",
-          "source_name": "ACM (upcoming submission deadlines)",
-          "url": "https://www.codaspy.org/2027/",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Industry Lightning Talks",
-        "IWSPA 2027",
-        "Natural Language Processing for Security/Privacy",
-        "Data Mining Techniques for Security/Privacy",
-        "Machine Learning for Security/Privacy",
-        "Statistics for Security/Privacy",
-        "Cryptographic techniques for Security/Privacy",
-        "Inference Control",
-        "Privacy-Preserving Data Mining",
-        "Security of Machine Learning and Data Mining",
-        "Security and Privacy of AI Systems and Large Language Models",
-        "Security of Natural Language Processing",
-        "Social Network Analysis",
-        "Digital and Multimedia Forensics",
-        "Applications of Blockchain for Security/Privacy",
-        "Case Studies and/or datasets to support security/privacy research",
-        "Educational Topics and Courses",
-        "Tutorials"
-      ],
-      "keywords": [
-        "data security",
-        "application security",
-        "privacy",
-        "cyber infrastructure",
-        "machine learning",
-        "data mining",
-        "natural language processing",
-        "statistics",
-        "cryptography",
-        "blockchain",
-        "artificial intelligence",
-        "digital forensics",
-        "security analytics",
-        "political science",
-        "comparative politics"
-      ],
-      "event_kind": "Conference"
-    },
     {
       "id": "66d9d4cf6532",
       "title": "TGA - Toward General Autoformalization at AAAI-27 Bridge",
@@ -46274,95 +45841,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "7f819b4aef02",
-      "title": "International Human Rights Conference 2026",
-      "organizer": "Human Rights Chair, University of the Punjab",
-      "disciplines": [
-        "Media and communications"
-      ],
-      "event_start": "2026-12-07",
-      "event_end": "2026-12-07",
-      "submission_deadline": "2026-11-01",
-      "location": "Lahore",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "submission_deadline",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "iamcr_news",
-          "source_name": "IAMCR (news)",
-          "url": "https://iamcr.org/ism-humanrights_conference26",
-          "published_date": "2026-10-21"
-        }
-      ],
-      "country": "Pakistan",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "The Politics of Othering",
-        "Media",
-        "Shared Values",
-        "Human Dignity",
-        "Migration",
-        "Marginalisation",
-        "Conflict Transformation",
-        "Peacebuilding",
-        "Social Cohesion",
-        "Visual Representations of Exclusion",
-        "Identity",
-        "Belonging"
-      ],
-      "keywords": [
-        "human rights",
-        "othering",
-        "media",
-        "artificial intelligence",
-        "islam",
-        "migration",
-        "conflict",
-        "digital technologies",
-        "empathy",
-        "dialogue",
-        "identity",
-        "belonging",
-        "politics",
-        "culture",
-        "society"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "9ba179d2f41e",
       "title": "Annual Conference: Glasgow 2027",
       "organizer": "SASE",
@@ -51734,6 +51212,439 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "8d58f9c24205",
+      "title": "Immuno-Oncology (AACR IO)",
+      "organizer": "AACR",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-02-28",
+      "event_end": "2027-03-03",
+      "submission_deadline": "2026-12-07",
+      "location": "Los Angeles",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/aacr-io-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "keynote lectures",
+        "major symposia",
+        "spotlight sessions",
+        "educational sessions",
+        "poster sessions with exhibits",
+        "late-breaking clinical trials sessions",
+        "clinical trial and late-breaking abstracts"
+      ],
+      "keywords": [
+        "immunology",
+        "immunotherapy",
+        "cancer",
+        "inflammation",
+        "clinical trials",
+        "cellular therapies",
+        "vaccines",
+        "io drugs",
+        "tumor microenvironment",
+        "immune checkpoint",
+        "translational research",
+        "oncology",
+        "immunoinformatics",
+        "cancer immunology",
+        "precision medicine"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b90033bdef54",
+      "title": "Aneuploidy in Cancer",
+      "organizer": "AACR",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-01",
+      "event_end": "2027-03-03",
+      "submission_deadline": "2026-12-07",
+      "location": "Vancouver",
+      "format": "In person",
+      "official_url": "https://www.aacrmeetingnews.org/?utm_source=aacr.org&utm_medium=association-website&utm_campaign=AACR-2026-TAP-footer-menu&utm_content=navigation-item",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-aneuploidy-chromosomally-complex-cancers/",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Mechanisms of chromosome instability",
+        "DNA damage and replication stress responses",
+        "Mutational processes",
+        "Mitotic DNA repair",
+        "ATM-mediated genome protection",
+        "APOBEC-driven mutagenesis",
+        "Ubiquitin signaling",
+        "Extrachromosomal DNA (ecDNA)",
+        "Repeat stability",
+        "Heterochromatin repair",
+        "Genome instability and the immune system",
+        "Diagnostics",
+        "Biomarker development",
+        "Therapies targeting genomically unstable cancers",
+        "Drug development",
+        "Precision oncology"
+      ],
+      "keywords": [
+        "aneuploidy",
+        "cancer",
+        "genomics",
+        "chromosome instability",
+        "mutagenesis",
+        "immunotherapy",
+        "oncology",
+        "therapy",
+        "dna repair",
+        "ubiquitin",
+        "ecdna",
+        "heterochromatin",
+        "tumorigenesis",
+        "molecular biology",
+        "translational research"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "d93ac5436f7a",
+      "title": "Slurring Terms Across Languages (STAL-2027)",
+      "organizer": "Institute of Philosophy, Zagreb",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-05-11",
+      "event_end": "2027-05-12",
+      "submission_deadline": "2026-12-07",
+      "location": "Zagreb",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/154621",
+          "published_date": null
+        }
+      ],
+      "country": "Croatia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "slurs",
+        "pejoratives",
+        "expressive meaning",
+        "crosslinguistic data",
+        "derogatory speech"
+      ],
+      "keywords": [
+        "slurs",
+        "pejoratives",
+        "expressive meaning",
+        "crosslinguistic",
+        "derogatory speech",
+        "linguistics",
+        "philosophy of language",
+        "semantics",
+        "sociolinguistics",
+        "discourse analysis",
+        "marginalization",
+        "discrimination",
+        "language",
+        "identity",
+        "power"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "0d1d41f5caf5",
+      "title": "Coping with Affective Polarization",
+      "organizer": "Einstein Research Unit \"Coping with Affective Polarization – How Civil Society Fosters Social Cohesion\"",
+      "disciplines": [
+        "Psychology",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-05-27",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2026-12-07",
+      "location": "Berlin",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "dgs_cfp",
+          "source_name": "Deutsche Gesellschaft für Soziologie (Call for Papers)",
+          "url": "https://affective-polarization.hu-berlin.de/call-for-contributions.pdf",
+          "published_date": "2026-11-19"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 100.0,
+      "fee_max": 100.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "individual differences, emotions and identities",
+        "social media and public discourse",
+        "consequences and correlates of affective polarization",
+        "mental health",
+        "well-being",
+        "social relationships",
+        "social interactions within and between political groups",
+        "the role of parties, elites and civil society actors",
+        "lab or field interventions and training programs",
+        "practical implications for activists and political action",
+        "when affective polarization becomes a problem for democracy",
+        "when it is part of ordinary political conflict"
+      ],
+      "keywords": [
+        "affective polarization",
+        "political conflict",
+        "social cohesion",
+        "emotions",
+        "identities",
+        "political psychology",
+        "social media",
+        "civil society",
+        "political groups",
+        "democratic societies",
+        "political science",
+        "social psychology",
+        "public discourse",
+        "interventions",
+        "well-being"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b703acf11569",
+      "title": "Seventeenth ACM Conference on Data and Application Security and Privacy",
+      "organizer": "ACM SIGSAC",
+      "disciplines": [
+        "Computer and information sciences"
+      ],
+      "event_start": "2027-06-17",
+      "event_end": "2027-06-17",
+      "submission_deadline": "2026-12-07",
+      "location": "Fort Collins",
+      "format": null,
+      "official_url": "https://sites.google.com/view/iwspa-2027/call-for-papers?authuser=0",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "acm_deadlines",
+          "source_name": "ACM (upcoming submission deadlines)",
+          "url": "https://www.codaspy.org/2027/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Industry Lightning Talks",
+        "IWSPA 2027",
+        "Natural Language Processing for Security/Privacy",
+        "Data Mining Techniques for Security/Privacy",
+        "Machine Learning for Security/Privacy",
+        "Statistics for Security/Privacy",
+        "Cryptographic techniques for Security/Privacy",
+        "Inference Control",
+        "Privacy-Preserving Data Mining",
+        "Security of Machine Learning and Data Mining",
+        "Security and Privacy of AI Systems and Large Language Models",
+        "Security of Natural Language Processing",
+        "Social Network Analysis",
+        "Digital and Multimedia Forensics",
+        "Applications of Blockchain for Security/Privacy",
+        "Case Studies and/or datasets to support security/privacy research",
+        "Educational Topics and Courses",
+        "Tutorials"
+      ],
+      "keywords": [
+        "data security",
+        "application security",
+        "privacy",
+        "cyber infrastructure",
+        "machine learning",
+        "data mining",
+        "natural language processing",
+        "statistics",
+        "cryptography",
+        "blockchain",
+        "artificial intelligence",
+        "digital forensics",
+        "security analytics",
+        "political science",
+        "comparative politics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "0ea18209938f",
       "title": "Les bibliothèques religieuses face aux défis du monde contemporain, entre déclin et renouveau (XIXe-XXIe siècle)",
       "organizer": "Jean-Charles Geslot et Jean Gatien Gilbert",
@@ -55045,6 +54956,95 @@
         "climate policy",
         "growth",
         "innovation"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "7f819b4aef02",
+      "title": "International Human Rights Conference 2026",
+      "organizer": "Human Rights Chair, University of the Punjab",
+      "disciplines": [
+        "Media and communications"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-07",
+      "submission_deadline": "2026-11-01",
+      "location": "Lahore",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "iamcr_news",
+          "source_name": "IAMCR (news)",
+          "url": "https://iamcr.org/ism-humanrights_conference26",
+          "published_date": "2026-10-21"
+        }
+      ],
+      "country": "Pakistan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The Politics of Othering",
+        "Media",
+        "Shared Values",
+        "Human Dignity",
+        "Migration",
+        "Marginalisation",
+        "Conflict Transformation",
+        "Peacebuilding",
+        "Social Cohesion",
+        "Visual Representations of Exclusion",
+        "Identity",
+        "Belonging"
+      ],
+      "keywords": [
+        "human rights",
+        "othering",
+        "media",
+        "artificial intelligence",
+        "islam",
+        "migration",
+        "conflict",
+        "digital technologies",
+        "empathy",
+        "dialogue",
+        "identity",
+        "belonging",
+        "politics",
+        "culture",
+        "society"
       ],
       "event_kind": "Conference"
     },

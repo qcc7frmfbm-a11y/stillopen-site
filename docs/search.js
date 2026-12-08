@@ -25,6 +25,8 @@
     ["Archive", "archive" + ext, "archive past closed old calls"],
     ["Alerts: email digest and calendar", "alerts" + ext,
      "alerts calendar deadlines filters subscribe email digest newsletter mailing list notify"],
+    ["About Still Open", "about" + ext,
+     "about who we are team people how it works method models sources screening license contact"],
     ["Suggest a call or a source", "suggest" + ext,
      "suggest submit add call missing send source society centre center aggregator listing network"]
   ];

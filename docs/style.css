@@ -1986,3 +1986,15 @@ body[data-page="alerts"] main p { max-width: 72ch; }
 body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px; }
 /* the links above the list: a 28 px target for a finger, the row the same height */
 .quick-links a { display: inline-block; padding: 3px 0; margin: -3px 0; }
+/* About page (07.12.2026): the About pill in full; prose no wider than about 72 characters, a row of
+   links to its sections (.quick-links is hidden outside the main page), the two of us side by side */
+body[data-page="about"] main p, body[data-page="about"] main li { max-width: 72ch; }
+.about-page section[id] { scroll-margin-top: 16px; }
+.about-page .about-lead { font-size: 1.05rem; margin: 6px 0 4px; }
+.about-toc { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 12px 0 4px; padding-top: 10px;
+             border-top: 1px solid var(--border); font-size: .92rem; line-height: 1.5; }
+.about-toc a { display: inline-block; padding: 3px 0; margin: -3px 0; }
+.about-page .team { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 48px; }
+.about-page .team li { margin: 0; }
+.about-page .letter { max-width: 46rem; }
+.about-page .letter p { max-width: none; }
