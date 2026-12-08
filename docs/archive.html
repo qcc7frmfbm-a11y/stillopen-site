@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=651346b6f3"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=17197a4fe6"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
@@ -765,14 +765,16 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
     <section class="fgroup" id="g-deadline">
       <h3>Deadline</h3>
-      <div id="dl-slider" class="range-slider noUi-target noUi-ltr noUi-horizontal noUi-txt-dir-ltr"><div class="noUi-base"><div class="noUi-connects"><div class="noUi-connect" style="transform: translate(0%, 0px) scale(1, 1);"></div></div><div class="noUi-origin" style="transform: translate(-100%, 0px); z-index: 5;"><div class="noUi-handle noUi-handle-lower" data-handle="0" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1757894400000.0" aria-valuemax="1796601600000.0" aria-valuenow="1757894400000.0" aria-valuetext="1757894400000.00"><div class="noUi-touch-area"></div></div></div><div class="noUi-origin" style="transform: translate(0%, 0px); z-index: 4;"><div class="noUi-handle noUi-handle-upper" data-handle="1" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1757894400000.0" aria-valuemax="1796601600000.0" aria-valuenow="1796601600000.0" aria-valuetext="1796601600000.00"><div class="noUi-touch-area"></div></div></div></div></div>
-      <div id="dl-label" class="range-label">15 September 2025 – 7 December 2026</div>
+      <div id="dl-bars" class="dl-bars" aria-hidden="true"><i style="height: 8%;"></i><i style="height: 8%;"></i><i style="height: 0%;"></i><i style="height: 0%;"></i><i style="height: 8%;"></i><i style="height: 8%;"></i><i style="height: 18%;"></i><i style="height: 0%;"></i><i style="height: 0%;"></i><i style="height: 11%;"></i><i style="height: 8%;"></i><i style="height: 11%;"></i><i style="height: 11%;"></i><i style="height: 8%;"></i><i style="height: 8%;"></i><i style="height: 8%;"></i><i style="height: 21%;"></i><i style="height: 0%;"></i><i style="height: 8%;"></i><i style="height: 8%;"></i><i style="height: 0%;"></i><i style="height: 25%;"></i><i style="height: 8%;"></i><i style="height: 8%;"></i><i style="height: 18%;"></i><i style="height: 8%;"></i><i style="height: 18%;"></i><i style="height: 25%;"></i><i style="height: 0%;"></i><i style="height: 8%;"></i><i style="height: 14%;"></i><i style="height: 8%;"></i><i style="height: 21%;"></i><i style="height: 8%;"></i><i style="height: 18%;"></i><i style="height: 11%;"></i><i style="height: 8%;"></i><i style="height: 100%;"></i><i style="height: 14%;"></i><i style="height: 32%;"></i></div>
+      <div id="dl-slider" class="range-slider noUi-target noUi-ltr noUi-horizontal noUi-txt-dir-ltr"><div class="noUi-base"><div class="noUi-connects"><div class="noUi-connect" style="transform: translate(0%, 0px) scale(1, 1);"></div></div><div class="noUi-origin" style="transform: translate(-100%, 0px); z-index: 5;"><div class="noUi-handle noUi-handle-lower" data-handle="0" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1777161600000.0" aria-valuemax="1796601600000.0" aria-valuenow="1777161600000.0" aria-valuetext="1777161600000.00"><div class="noUi-touch-area"></div></div></div><div class="noUi-origin" style="transform: translate(0%, 0px); z-index: 4;"><div class="noUi-handle noUi-handle-upper" data-handle="1" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1777161600000.0" aria-valuemax="1796601600000.0" aria-valuenow="1796601600000.0" aria-valuetext="1796601600000.00"><div class="noUi-touch-area"></div></div></div></div></div>
+      <div id="dl-label" class="range-label">26 April 2026 – 7 December 2026</div>
+      <div id="dl-quick" class="dl-quick" hidden role="group" aria-label="Quick choices of the deadline"><button type="button" class="ffc" data-days="14" aria-pressed="false">Within 2 weeks</button><button type="button" class="ffc" data-days="31" aria-pressed="false">Within a month</button><button type="button" class="ffc" data-days="92" aria-pressed="false">Within 3 months</button><button type="button" class="ffc" data-days="all" aria-pressed="false">Any time</button></div>
     </section>
 
     <section class="fgroup" id="g-event">
       <h3>Event dates</h3>
-      <div id="ev-slider" class="range-slider noUi-target noUi-ltr noUi-horizontal noUi-txt-dir-ltr"><div class="noUi-base"><div class="noUi-connects"><div class="noUi-connect" style="transform: translate(0%, 0px) scale(1, 1);"></div></div><div class="noUi-origin" style="transform: translate(-100%, 0px); z-index: 5;"><div class="noUi-handle noUi-handle-lower" data-handle="0" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1771977600000.0" aria-valuemax="1828656000000.0" aria-valuenow="1771977600000.0" aria-valuetext="1771977600000.00"><div class="noUi-touch-area"></div></div></div><div class="noUi-origin" style="transform: translate(0%, 0px); z-index: 4;"><div class="noUi-handle noUi-handle-upper" data-handle="1" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1771977600000.0" aria-valuemax="1828656000000.0" aria-valuenow="1828656000000.0" aria-valuetext="1828656000000.00"><div class="noUi-touch-area"></div></div></div></div></div>
-      <div id="ev-label" class="range-label">25 February 2026 – 13 December 2027</div>
+      <div id="ev-slider" class="range-slider noUi-target noUi-ltr noUi-horizontal noUi-txt-dir-ltr"><div class="noUi-base"><div class="noUi-connects"><div class="noUi-connect" style="transform: translate(0%, 0px) scale(1, 1);"></div></div><div class="noUi-origin" style="transform: translate(-100%, 0px); z-index: 5;"><div class="noUi-handle noUi-handle-lower" data-handle="0" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1796601600000.0" aria-valuemax="1828656000000.0" aria-valuenow="1796601600000.0" aria-valuetext="1796601600000.00"><div class="noUi-touch-area"></div></div></div><div class="noUi-origin" style="transform: translate(0%, 0px); z-index: 4;"><div class="noUi-handle noUi-handle-upper" data-handle="1" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="1796601600000.0" aria-valuemax="1828656000000.0" aria-valuenow="1828656000000.0" aria-valuetext="1828656000000.00"><div class="noUi-touch-area"></div></div></div></div></div>
+      <div id="ev-label" class="range-label">7 December 2026 – 13 December 2027</div>
     </section>
 
     <section class="fgroup" id="g-kind"><h3>Type</h3><label><input type="checkbox" name="kind" value="Conference"><span class="flabel"> Conference <span class="fcount">(88)</span></span></label><label><input type="checkbox" name="kind" value="Workshop"><span class="flabel"> Workshop <span class="fcount">(22)</span></span></label><label><input type="checkbox" name="kind" value="Symposium"><span class="flabel"> Symposium <span class="fcount">(15)</span></span></label><label><input type="checkbox" name="kind" value="Not stated"><span class="flabel"> Not stated <span class="fcount">(3)</span></span></label></section>
@@ -1159,7 +1161,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=e27c8aa74d"></script>
+<script src="data.js?v=80619ad18c"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1742,12 +1744,13 @@ function readURL() {
     // set() вызывает событие update, оно и выставляет dlRange / evRange
     if (m && sl && sl.noUiSlider) sl.noUiSlider.set([Date.parse(m[1]), Date.parse(m[2])]);
   };
-  range("deadline", "dl-slider");
-  range("dates", "ev-slider");
   const sortSel = document.getElementById("sort");
   if (PAGE === "main" && sortSel && SORTS[p.get("sort")]) sortSel.value = p.get("sort");
   const ids = (p.get("calls") || "").split(",").filter(x => CALL_ID.test(x));
   if (ids.length) VIEW.shared = new Set(ids);
+  slSync(false);  // 08.12: the sliders of the restored Yes / No or archive part, then the restored dates
+  range("deadline", "dl-slider");
+  range("dates", "ev-slider");
 }
 
 // 07.12 (Dan): the view buttons (New since your last visit, Bookmarks) stand at the right of the first month
@@ -1890,43 +1893,145 @@ function setPart(v) {
   if (r) r.checked = true;
 }
 
-// --- слайдеры диапазона дат (noUiSlider); null-диапазон = фильтр неактивен ---
+// --- date sliders (noUiSlider); a null range = the filter is off ---
+// 08.12 (Dan): a slider spans the calls of the status in view (Open: from today to the last deadline), not all
+// calls; where only the last 5% of the dates are, the track is compressed (slScale); the deadline shows bars of
+// where the deadlines fall and the quick buttons of the field pages. prerender_filters writes the same markup.
 let dlRange = null, evRange = null;
+const SL_DAY = 86400000, SL_BARS = 40;
+const SL = {};
+let slKey = null;
+
+function slPoolKey() {  // the archive part, or Open for submissions? Yes / No
+  if (PAGE === "archive") return "a-" + archPart();
+  return checked("open")[0] === "no" ? "closed" : "open";
+}
+function slPool(key) {
+  if (key.startsWith("a-")) return ALL.filter(c => status(c) === key.slice(2));
+  return ALL.filter(c => (status(c) === "open") === (key === "open"));
+}
+function slDays(list, field) {  // the dates as day numbers, sorted
+  return list.map(c => c[field]).filter(Boolean)
+    .map(d => Date.parse(d.slice(0, 10)) / SL_DAY).sort((x, y) => x - y);
+}
+// the scale in days: {min, max}, and a knee at 15% / 85% of the track where the first / last 5% of the dates
+// begin, when they would take more than 40% of a linear track (_pr_scale in build_site.py does the same)
+function slScale(days, lo, hi) {
+  const n = days.length, span = hi - lo, r = {min: lo, max: hi};
+  if (span > 60 && n >= 20) {
+    const q05 = days[Math.floor(0.05 * (n - 1))], q95 = days[Math.floor(0.95 * (n - 1))];
+    const lowK = q05 > lo && hi - q05 < 0.6 * span, highK = q95 < hi && q95 - lo < 0.6 * span;
+    if (lowK && (!highK || q05 < q95)) r["15%"] = q05;
+    if (highK) r["85%"] = q95;
+  }
+  return r;
+}
+function slDayAt(r, t) {  // the day at the share t (0..1) of the track
+  const pts = Object.keys(r).map(k => [k === "min" ? 0 : k === "max" ? 1 : parseFloat(k) / 100, r[k]])
+    .sort((x, y) => x[0] - y[0]);
+  for (let i = 1; i < pts.length; i++) {
+    if (t <= pts[i][0] || i === pts.length - 1)
+      return pts[i - 1][1] + (t - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0]) * (pts[i][1] - pts[i - 1][1]);
+  }
+  return r.max;
+}
+function slIso(d) { return new Date(d * SL_DAY).toISOString().slice(0, 10); }
 
 function initSliders() {
-  if (!window.noUiSlider) return;  // без JS/библиотеки фильтры дат просто скрыты
-  const dayMs = 86400000;
-  const toISO = ts => new Date(+ts).toISOString().slice(0, 10);
-
-  function make(elId, labelId, dates, setRange) {
-    const el = document.getElementById(elId);
-    if (!el) return;
-    const uniq = [...new Set(dates.filter(Boolean))].sort();
-    if (uniq.length < 2) {                      // не из чего строить диапазон
-      el.closest(".fgroup").style.display = "none";
-      return;
-    }
-    const min = Date.parse(uniq[0]), max = Date.parse(uniq[uniq.length - 1]);
-    el.replaceChildren();  // 07.12: the slider written by build_site.py (prerender_filters) gives way
-    el.closest(".fgroup").style.display = "";
-    noUiSlider.create(el, {
-      start: [min, max], connect: true, step: dayMs, range: {min, max},
-    });
-    const label = document.getElementById(labelId);
-    el.noUiSlider.on("update", vals => {
-      const a = toISO(vals[0]), b = toISO(vals[1]);
-      label.textContent = `${fmtDate(a)} – ${fmtDate(b)}`;
-      const full = +vals[0] <= min && +vals[1] >= max;
-      el.classList.toggle("narrowed", !full);  // 07.12: grey for the whole range, blue once narrowed
-      setRange(full ? null : [a, b]);
-    });
-    el.noUiSlider.on("change", apply);   // пересчёт по отпусканию ручки
+  if (!window.noUiSlider) return;  // without the library the date filters stay as written, inactive
+  for (const [g, field, slId, labId, set] of [
+    ["dl", "submission_deadline", "dl-slider", "dl-label", r => { dlRange = r; }],
+    ["ev", "event_start", "ev-slider", "ev-label", r => { evRange = r; }]]) {
+    const el = document.getElementById(slId);
+    if (!el) continue;
+    SL[g] = {el, field, set, label: document.getElementById(labId),
+             bars: g === "dl" ? document.getElementById("dl-bars") : null,
+             quick: g === "dl" ? document.getElementById("dl-quick") : null};
   }
-
-  make("dl-slider", "dl-label",
-       ALL.map(c => c.submission_deadline), r => dlRange = r);
-  make("ev-slider", "ev-label",
-       ALL.map(c => c.event_start), r => evRange = r);
+  const q = SL.dl && SL.dl.quick;
+  if (q) q.addEventListener("click", ev => {
+    const btn = ev.target.closest("button[data-days]"), s = SL.dl;
+    if (!btn || !s.on) return;
+    const v = btn.dataset.days, b = v === "all" ? s.hi : Math.min(s.lo + (+v), s.hi);
+    s.el.noUiSlider.set([s.lo * SL_DAY, b * SL_DAY]);
+    apply();
+  });
+  slSync(true);
+}
+// the status in view changed (or the first time): each slider takes the dates of its calls, its filter is off
+function slSync(force) {
+  if (!window.noUiSlider) return;
+  const key = slPoolKey();
+  if (key === slKey && !force) return;
+  slKey = key;
+  for (const g in SL) slBuild(g);
+}
+function slBuild(g) {
+  const s = SL[g], days = slDays(slPool(slKey), s.field);
+  const lo = g === "dl" && slKey === "open" ? Date.parse(todayISO) / SL_DAY : days[0];
+  const hi = days[days.length - 1], box = s.el.closest(".fgroup");
+  s.set(null);
+  if (!days.length || !(hi > lo)) {  // nothing to make a range of
+    box.style.display = "none";
+    s.on = false;
+    return;
+  }
+  box.style.display = "";
+  s.lo = lo; s.hi = hi; s.on = true;
+  s.r = g === "dl" ? slScale(days, lo, hi) : {min: lo, max: hi};
+  const ms = {};
+  for (const k in s.r) ms[k] = s.r[k] * SL_DAY;
+  if (s.el.noUiSlider) {
+    s.el.noUiSlider.updateOptions({range: ms, start: [lo * SL_DAY, hi * SL_DAY]}, false);
+  } else {
+    s.el.replaceChildren();  // the slider written by build_site.py (prerender_filters) gives way
+    noUiSlider.create(s.el, {start: [lo * SL_DAY, hi * SL_DAY], connect: true, step: SL_DAY, range: ms});
+    s.el.noUiSlider.on("update", vals => slUpdate(g, vals));
+    s.el.noUiSlider.on("change", apply);  // the list is counted again when the handle is let go
+  }
+  s.edges = null;
+  if (s.quick) s.quick.hidden = slKey !== "open";  // "within 2 weeks" only makes sense from today
+  slUpdate(g, s.el.noUiSlider.get());
+}
+function slUpdate(g, vals) {
+  const s = SL[g];
+  if (!s.on) return;
+  const a = Math.round(+vals[0] / SL_DAY), b = Math.round(+vals[1] / SL_DAY);
+  const full = a <= s.lo && b >= s.hi;
+  s.a = a; s.b = b;
+  s.label.textContent = `${fmtDate(slIso(a))} – ${fmtDate(slIso(b))}`;
+  s.el.classList.toggle("narrowed", !full);  // 07.12: grey for the whole range, blue once narrowed
+  s.set(full ? null : [slIso(a), slIso(b)]);
+  if (s.bars) { s.bars.classList.toggle("narrowed", !full); slMark(g); }
+  if (s.quick) s.quick.querySelectorAll("button[data-days]").forEach(btn => {
+    const v = btn.dataset.days;
+    btn.setAttribute("aria-pressed", String(v !== "all" && !full && a === s.lo && b === Math.min(s.lo + (+v), s.hi)));
+  });
+}
+// the bars: how many deadlines of the calls that pass the other filters fall in each 1/40 of the track
+function slBars(g, list) {
+  const s = SL[g];
+  if (!s || !s.bars || !s.on) return;
+  const edges = [], cnt = new Array(SL_BARS).fill(0);
+  for (let i = 0; i <= SL_BARS; i++) edges.push(slDayAt(s.r, i / SL_BARS));
+  for (const d of slDays(list, s.field)) {
+    if (d < edges[0] || d > edges[SL_BARS]) continue;
+    let i = 0;
+    while (i < SL_BARS - 1 && d >= edges[i + 1]) i++;
+    cnt[i]++;
+  }
+  const top = Math.max(1, ...cnt);
+  if (s.bars.children.length !== SL_BARS)
+    s.bars.replaceChildren(...cnt.map(() => document.createElement("i")));
+  cnt.forEach((c, i) => { s.bars.children[i].style.height = (c ? Math.max(8, Math.round(100 * c / top)) : 0) + "%"; });
+  s.edges = edges;
+  slMark(g);
+}
+function slMark(g) {  // bars outside the chosen dates are paler
+  const s = SL[g];
+  if (!s.edges) return;
+  Array.from(s.bars.children).forEach((b, i) =>
+    b.classList.toggle("out", s.edges[i + 1] <= s.a || s.edges[i] > s.b));
 }
 
 // span'ы счётчиков «(N)» у чекбоксов: {значение: элемент}
@@ -2890,6 +2995,7 @@ const CAL = (() => {
 function apply() {
   syncDiscGroups();  // галочки областей по их полям (в т.ч. после «Reset filters»)
   syncRegionGroups();  // то же для регионов и их стран
+  slSync(false);  // 08.12: Yes / No or the archive part changed: the sliders take its dates
   const needle = document.getElementById("q").value.trim().toLowerCase();
   const wantOpen = checked("open")[0] === "yes";
   // при «No» – подсказка про архив (только на главной: в архиве группы «Open» нет)
@@ -2934,6 +3040,8 @@ function apply() {
   const passing = VIEWALL.filter(c =>
     passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) &&
     passDl(c) && passEv(c) && passRegion(c) && passMore(c) && passKind(c));
+  slBars("dl", VIEWALL.filter(c => passStatus(c) && passSearch(c) && passFmt(c) && passDisc(c) &&
+    passEv(c) && passRegion(c) && passMore(c) && passKind(c)));  // 08.12: the bars over the deadline
 
   passing.sort(MATCH.active ? MATCH.byScore
     : PAGE === "archive" ? (archPart() === "closed" ? byDeadlineDesc : byEventDesc) : SORTS[sortValue()]);

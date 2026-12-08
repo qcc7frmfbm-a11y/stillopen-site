@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=651346b6f3"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=17197a4fe6"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
 @media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
 @media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style>
@@ -583,42 +583,33 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <main class="stats guide">
   <nav class="sect-nav kinds-nav guide-kinds" aria-label="Calls to check"><a href="guide" data-sn="conferences" aria-current="page">Conferences</a><a href="guide-journals" data-sn="journals">Journals</a></nav>
-  <section class="chart method">
+  <!-- 08.12 (Dan): the check first: the title, one line, the field and its answer; the explanation and the
+       questions below. Without JavaScript the field is hidden, as before -->
+  <section class="chart method ck-top">
     <h2>Is this call predatory? Check it before you submit</h2>
-    <p>Most calls are what they look like. A few come from events that exist mainly to collect
-      registration fees, and from the call alone the two can look alike. A few minutes with the
-      questions below usually tells them apart. They draw on checklists that university libraries
-      use. No single sign decides: look at the whole picture.</p>
-    <p class="legend-signs"><span class="ok">usually a good sign</span>
-      <span class="flag">worth a closer look</span></p>
-  </section>
-
-  <!-- проверка по ссылке: без JavaScript блок скрыт, страница прежняя -->
-  <section class="chart checker" id="check" hidden>
-    <h2>Check a call</h2>
-    <form class="ck-form" id="ck-form" novalidate>
-      <label class="sr-only" for="ck-url">Link to the call or the conference website</label>
-      <div class="ck-field">
-        <svg class="ck-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        <input id="ck-url" type="url" inputmode="url" enterkeyhint="go" autocomplete="off"
-               autocapitalize="off" spellcheck="false" placeholder="Paste a link to the call">
-        <button type="button" class="ck-btn ck-paste" id="ck-paste" hidden>Paste</button>
-        <button type="submit" class="ck-btn" id="ck-go">Check</button>
-      </div>
-    </form>
-    <p class="ck-lead">Paste a link to a call or a conference website. We read the page once and mark the questions
-      below that it answers, with the words we found; the rest are for you. We don’t keep the link
-      or the page.</p>
-    <div id="ck-captcha" class="ck-captcha"></div>
-    <div id="ck-out" class="ck-out" aria-live="polite"></div>
-    <div class="ck-eval">
-      <p>Tested in December 2026 on 120 pages of conferences run by two organizers named as
-        predatory, and on 67 genuine calls. On the predatory pages it found a point worth a closer
-        look on 69 and gave the green result once; on the genuine calls it raised no false alarm
-        and gave the green result to 55. A clean result is not a clearance: many well-made
-        predatory pages give a program little to catch.</p>
-      <details>
-        <summary>How we tested</summary>
+    <noscript><p>The questions below help you tell a real call from one that exists to collect fees.</p></noscript>
+    <div class="checker" id="check" hidden>
+      <p class="ck-lead">Paste a link to a call, and we mark which of the questions below its page answers.</p>
+      <form class="ck-form" id="ck-form" novalidate>
+        <label class="sr-only" for="ck-url">Link to the call or the conference website</label>
+        <div class="ck-field">
+          <svg class="ck-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <input id="ck-url" type="url" inputmode="url" enterkeyhint="go" autocomplete="off"
+                 autocapitalize="off" spellcheck="false" placeholder="Paste a link to the call">
+          <button type="button" class="ck-btn ck-paste" id="ck-paste" hidden>Paste</button>
+          <button type="submit" class="ck-btn" id="ck-go">Check</button>
+        </div>
+      </form>
+      <p class="ck-note">We read the page once and keep neither the link nor the page.</p>
+      <div id="ck-captcha" class="ck-captcha"></div>
+      <div id="ck-out" class="ck-out" aria-live="polite"></div>
+      <details class="ck-eval">
+        <summary>How well the check works</summary>
+        <p>Tested in December 2026 on 120 pages of conferences run by two organizers named as
+          predatory, and on 67 genuine calls. On the predatory pages it found a point worth a closer
+          look on 69 and gave the green result once; on the genuine calls it raised no false alarm
+          and gave the green result to 55. A clean result is not a clearance: many well-made
+          predatory pages give a program little to catch.</p>
         <ul>
           <li>Predatory: 120 pages of single conferences, picked at random from the catalogues of
             two organizers named as predatory in a US court ruling and in press investigations.
@@ -637,6 +628,16 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         </ul>
       </details>
     </div>
+  </section>
+
+  <section class="chart method">
+    <h2>Before you submit: eleven questions</h2>
+    <p>Most calls are what they look like. A few come from events that exist mainly to collect
+      registration fees, and from the call alone the two can look alike. A few minutes with the
+      questions below usually tells them apart. They draw on checklists that university libraries
+      use. No single sign decides: look at the whole picture.</p>
+    <p class="legend-signs"><span class="ok">usually a good sign</span>
+      <span class="flag">worth a closer look</span></p>
   </section>
 
   <section class="chart checklist">

@@ -1789,6 +1789,11 @@ body.ck-awake .ck-seg, body.ck-awake .ck-sum { animation: ck-wake .35s ease both
 .ck-eval summary { cursor: pointer; color: var(--accent); width: max-content; max-width: 100%; }
 .ck-eval ul { margin: 6px 0 0; padding-left: 1.2rem; }
 .ck-eval li { margin: 0 0 6px; }
+/* 08.12 (Dan): the check first, in the card of the title; the note under the field, the test results folded */
+.ck-top .ck-lead { margin: 4px 0 0; }
+.ck-note { margin: 8px 0 0; color: var(--muted); font-size: .88rem; }
+details.ck-eval { margin: 14px 0 0; }
+details.ck-eval > p { margin: 8px 0 6px; }
 /* цвет итога: оранжевый – есть что проверить (гуще – если много), зелёный – тревожного нет */
 .ck-res.tone-ok, .ck-result .ck-verdict.tone-ok { background: color-mix(in srgb, var(--green-tx) 13%, var(--card)); }
 .ck-res.tone-some, .ck-result .ck-verdict.tone-some { background: color-mix(in srgb, var(--orange-tx) 11%, var(--card)); }
@@ -1986,6 +1991,27 @@ body[data-page="alerts"] main p { max-width: 72ch; }
 body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px; }
 /* the links above the list: a 28 px target for a finger, the row the same height */
 .quick-links a { display: inline-block; padding: 3px 0; margin: -3px 0; }
+/* 08.12 (Dan): the deadline: bars of where the deadlines fall (grey; once narrowed, blue in the chosen dates),
+   a little above the track so that neither the track nor the handles cover them, and the quick buttons of the
+   field pages under the dates */
+.dl-bars { display: flex; align-items: flex-end; gap: 1px; height: 28px; margin: 12px 8px -4px; }
+.dl-bars i { flex: 1 1 0; min-width: 0; border-radius: 2px 2px 0 0;
+             background: color-mix(in srgb, var(--muted) 45%, transparent); }
+.dl-bars i.out { background: color-mix(in srgb, var(--muted) 16%, transparent); }
+.dl-bars.narrowed i:not(.out) { background: var(--accent-strong); }
+.dl-quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 2px;
+            width: 0; min-width: 100%; }  /* wraps in the column; does not widen the phone panel */
+.dl-quick[hidden] { display: none; }
+/* 08.12: the open Filters panel on a phone kept the width of its longest line and stuck out of the screen by a few
+   pixels (390 px wide: 9 px of sideways scrolling); now it is never wider than the row it is in */
+@media (max-width: 760px) { .topbar > .sidebar { max-width: 100%; min-width: 0; } }
+/* 08.12 (Dan): a smaller deadline ring on phones (46 -> 34 px); the date and the days left stay as they were */
+@media (max-width: 560px) {
+  .ring, .ring svg { width: 34px; height: 34px; }
+  .ring { margin: -2px 0 2px -2px; }
+  .ring-n { font-size: .66rem; }
+  .ring-n.n3 { font-size: .54rem; }
+}
 /* About page (07.12.2026): the About pill in full; prose no wider than about 72 characters, a row of
    links to its sections (.quick-links is hidden outside the main page), the two of us side by side */
 body[data-page="about"] main p, body[data-page="about"] main li { max-width: 72ch; }
