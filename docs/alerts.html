@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=6d06aa0cd4"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=fe87c28be7"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <link rel="canonical" href="https://stillopen.org/alerts">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -634,15 +634,15 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         <div class="al-chips" id="al-abs-out"></div>
       </details>
     </fieldset>
-    <h3 class="al-kind-h" id="al-kh-conferences">Conference calls</h3>
+    <h3 class="al-kind-h" id="al-kh-conferences">Conference calls<span class="al-kfs" id="al-kfs-conferences" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
     <fieldset class="al-g al-row" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-kind"><legend>Type</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-region"><legend>Region</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-more"><legend>More</legend><div class="al-opts"></div></fieldset>
-    <h3 class="al-kind-h" id="al-kh-journals" hidden>Journal and book calls</h3>
+    <h3 class="al-kind-h" id="al-kh-journals" hidden>Journal and book calls<span class="al-kfs" id="al-kfs-journals" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
     <fieldset class="al-g al-row" id="al-jkind" hidden><legend>Type</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-jmore" hidden><legend>Access</legend><div class="al-opts"></div></fieldset>
-    <h3 class="al-kind-h" id="al-kh-schools" hidden>Schools</h3>
+    <h3 class="al-kind-h" id="al-kh-schools" hidden>Schools<span class="al-kfs" id="al-kfs-schools" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
     <fieldset class="al-g al-row" id="al-sfmt" hidden><legend>Format</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-sregion" hidden><legend>Region</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-smore" hidden><legend>More</legend><div class="al-opts"></div></fieldset>
@@ -655,6 +655,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <h2 id="al-mail-h">New calls by email</h2>
     <p id="al-mail-lead">New calls that fit since the last email, and those whose deadline comes before the next
       one. If nothing fits, there is no email.</p>
+    <p class="al-now" id="al-count" aria-live="polite"></p>
     <fieldset class="al-every" id="al-every"><legend>How often</legend><div class="al-opts">
       <label><input type="radio" name="every" value="week"> Every week</label>
       <label><input type="radio" name="every" value="2weeks" checked> Every two weeks</label>
@@ -691,14 +692,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <p class="chart method al-soon" id="al-soon"><b>Email alerts are coming soon.</b> Until then, the calendar
     above updates itself, and every area has an RSS feed below.</p>
 
-  <section class="chart method al-sum" aria-live="polite"><p id="al-count"></p><div id="al-kc"></div><ul id="al-list"></ul></section>
   </aside>
-  </div>
 
-  <section class="chart method">
+  <section class="chart method al-other">
     <h2>Other ways to follow</h2>
     <p>Add a single deadline to Apple Calendar, Outlook or Google Calendar from its card.</p> <p>Calendars of all deadlines in an area, for a department or a research office: <a href="webcal://stillopen.org/deadlines.ics" title="Subscribe in Apple Calendar or Outlook">All disciplines (596)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/deadlines.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/natural-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Natural sciences (134)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/natural-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/engineering-and-technology.ics" title="Subscribe in Apple Calendar or Outlook">Engineering and technology (19)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/engineering-and-technology.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/medical-and-health-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Medical and health sciences (35)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/medical-and-health-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/social-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Social sciences (281)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/social-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/humanities-and-the-arts.ics" title="Subscribe in Apple Calendar or Outlook">Humanities and the arts (281)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/humanities-and-the-arts.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>). Click an area to subscribe in Apple Calendar or Outlook. To pick your own topics, keywords or format, use the filters above.</p><p>Use a feed reader? New open calls are also published as RSS feeds: <a href="feed.xml">All disciplines</a>, <a href="feeds/natural-sciences.xml">Natural sciences</a>, <a href="feeds/engineering-and-technology.xml">Engineering and technology</a>, <a href="feeds/medical-and-health-sciences.xml">Medical and health sciences</a>, <a href="feeds/social-sciences.xml">Social sciences</a>, <a href="feeds/humanities-and-the-arts.xml">Humanities and the arts</a>.</p>
   </section>
+  </div>
 </main>
 
 <footer>
@@ -707,7 +707,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.64.1 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.65.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -898,6 +898,22 @@ function dgSelect(index, prefs, today) {
   var LEAD_KINDS = "One email with a section for each kind you chose: new calls since the last email, and those " +
     "whose deadline comes before the next one. If nothing fits, there is no email.";
   var IX = {conferences: null, journals: null, schools: null}, kindsOn = false;
+  var KIND_ANY = {conferences: "Any format, type, region and more", journals: "Any type and access",
+                  schools: "Any format, region and more"};
+  var FOLD = {};  // a kind the visitor opened (true) or closed (false) with Change
+  function kindChoice(k) {  // the names of what is ticked in the filters of a kind
+    var out = [];
+    KIND_BOX[k].forEach(function (id) {
+      $(id).querySelectorAll("input:checked").forEach(function (i) {
+        out.push(i.nextSibling ? String(i.nextSibling.textContent).trim() : i.value);
+      });
+    });
+    return out;
+  }
+  KIND_KEYS.forEach(function (k) {
+    var b = $("al-kfs-" + k).querySelector("button");
+    b.addEventListener("click", function () { FOLD[k] = b.getAttribute("aria-expanded") !== "true"; render(); });
+  });
   function loadIx(url) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
@@ -924,8 +940,16 @@ function dgSelect(index, prefs, today) {
     KIND_KEYS.forEach(function (k) {
       var show = kindsOn ? on.indexOf(k) >= 0 : k === "conferences";
       $("al-kh-" + k).hidden = !(kindsOn && show);
+      // 09.12 (Dan): the filters of a kind folded into its heading line, open while something in them is chosen
+      // (or as the visitor left them with Change); the line shows the choice
+      var line = $("al-kfs-" + k), set = kindsOn ? kindChoice(k) : [];
+      var open = !kindsOn || (FOLD[k] === undefined ? set.length > 0 : FOLD[k]);
+      line.hidden = !(kindsOn && show);
+      line.classList.toggle("is-set", set.length > 0);
+      line.querySelector(".al-kfs-t").textContent = set.length ? set.join(" · ") : KIND_ANY[k];
+      line.querySelector("button").setAttribute("aria-expanded", String(open));
       if (k !== "conferences" || KINDS_PAGE) KIND_BOX[k].forEach(function (id) {
-        $(id).hidden = !show || !$(id).querySelector("input");
+        $(id).hidden = !show || !open || !$(id).querySelector("input");
       });
     });
   }
@@ -1153,52 +1177,21 @@ function dgSelect(index, prefs, today) {
     var p = prefs(), ks = chosen(p), per = {}, sel = [];
     ks.forEach(function (k) { per[k] = dgSelect(IX[k], kindPrefs(p, k), today); sel = sel.concat(per[k]); });
     var withDl = sel.filter(function (c) { return c.dl; }).length;
-    var kc = $("al-kc");
-    kc.replaceChildren();
-    if (!kindsOn) $("al-count").textContent = sel.length
+    var cnt = $("al-count");
+    cnt.classList.toggle("is-none", kindsOn && !ks.length);
+    if (!kindsOn) cnt.textContent = sel.length
       ? (sel.length === 1 ? "1 open call fits" : sel.length + " open calls fit") + " right now" +
         (withDl < sel.length ? " (" + withDl + " with a deadline for the calendar)." : ".")
       : "No open call fits right now. New calls are added every day, so the calendar and the email may still fill up.";
-    else {  // 09.12: every kind on a line of its own, as the sections of the email
-      $("al-count").textContent = ks.length ? "Right now:"
-        : "Choose what to send: conference calls, journal and book calls or schools.";
-      if (ks.length) KIND_KEYS.forEach(function (k) {
-        if (!IX[k]) return;
-        var line = document.createElement("p"), n = per[k] ? per[k].length : 0;
-        if (per[k]) line.textContent = n + " " + (n === 1 ? KIND_ONE[k] + " fits" : KIND_MANY[k] + " fit");
-        else { line.className = "muted"; line.textContent = KIND_NAME[k] + ": not chosen"; }
-        kc.appendChild(line);
-      });
-      var note = !ks.length ? "" : !sel.length ? "New calls come every day, so your email and calendar may still fill up."
-        : withDl < sel.length ? "With a deadline for the calendar: " + withDl + "." : "";
-      if (note) {
-        var m = document.createElement("p");
-        m.className = "muted al-kc-note"; m.textContent = note;
-        kc.appendChild(m);
-      }
+    else if (!ks.length) cnt.textContent = "Choose what to send in the filters: conference calls, journal and book calls or schools.";
+    else {  // 09.12 (Dan): one line in the email card, the kinds in the order of the sections of the email
+      var parts = ks.map(function (k) { var n = per[k].length; return n + " " + (n === 1 ? KIND_ONE[k] : KIND_MANY[k]); });
+      var last = parts.pop();
+      cnt.textContent = "Right now " + (parts.length ? parts.join(", ") + " and " + last : last) +
+        (sel.length === 1 ? " fits" : " fit") + (sel.length ? "." : ". New calls come every day.");
     }
     $("al-mail").classList.toggle("al-off", kindsOn && !ks.length);
     $("al-cal").classList.toggle("al-off", kindsOn && !ks.length);
-    var list = $("al-list");
-    list.replaceChildren();
-    sel.slice().sort(function (a, b) {
-      var x = a.dl || "9999", y = b.dl || "9999";
-      return x < y ? -1 : x > y ? 1 : 0;
-    }).slice(0, 5).forEach(function (c) {
-      var li = document.createElement("li");
-      var a = document.createElement("a");
-      a.href = "call-" + c.id + ext;
-      a.textContent = c.t;
-      li.appendChild(a);
-      li.appendChild(document.createTextNode(c.dl ? " – deadline " + fmtDate(c.dl) : ""));
-      list.appendChild(li);
-    });
-    if (sel.length > 5) {
-      var more = document.createElement("li");
-      more.className = "muted";
-      more.textContent = "and " + (sel.length - 5) + " more";
-      list.appendChild(more);
-    }
     updateCounts(p);
     calLinks(p);
     saveShared(p);

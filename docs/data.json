@@ -1,6 +1,6 @@
 {
-  "version": "0.64.1",
-  "generated_at": "2026-12-09T20:43:57+00:00",
+  "version": "0.65.0",
+  "generated_at": "2026-12-09T21:20:03+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-09",
   "license": {
@@ -773,6 +773,10 @@
     {
       "name": "Research Council of Finland (calls for applications)",
       "url": "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/"
+    },
+    {
+      "name": "Standing grants and fellowships: the funders' own pages, each read once a week (lists: ECRcentral, EURAXESS, research.fi)",
+      "url": "https://ecrcentral.org/fundings/"
     },
     {
       "name": "Research Ireland (funding programmes)",

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-5599091631ea@still-open
-DTSTAMP:20261209T204420Z
+DTSTAMP:20261209T212026Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: 2nd international conference on Mathematical Optimization

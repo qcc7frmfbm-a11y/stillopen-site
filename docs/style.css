@@ -731,7 +731,14 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .alerts .al-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, 340px); gap: 0 16px; align-items: start; }
 .alerts .al-side { position: sticky; top: 72px; }
 .alerts .al-side[hidden] { display: none; }
-.alerts .al-side .chart { margin-bottom: 12px; }
+.alerts .al-side .chart { margin-bottom: 16px; }  /* 09.12 (Dan): the gap of every card (was 12) */
+/* 09.12 (Dan): Other ways to follow under the filters and as wide as they are, the email and calendar column
+   beside both (it was a card across the page, wider than the filters) */
+@media (min-width: 861px) {
+  .alerts .al-grid > .al-form { grid-column: 1; grid-row: 1; }
+  .alerts .al-grid > .al-other { grid-column: 1; grid-row: 2; }
+  .alerts .al-grid > .al-side { grid-column: 2; grid-row: 1 / span 2; }
+}
 .alerts .al-sum p { margin: 2px 0 6px; font-weight: 600; }
 .alerts .al-sum ul { margin: 0 0 4px; padding-left: 1.1rem; font-size: .88rem; }
 .alerts .al-later { font-size: .85rem; margin: 6px 0 2px; }
@@ -828,9 +835,22 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .alerts .al-kind-h { margin: 22px 0 14px; padding-top: 16px; border-top: 1px solid var(--border);
   font-size: 1rem; font-weight: 600; line-height: 1.35; }
 .alerts .al-kind-h .muted { font-weight: 400; font-size: .88rem; }
+/* 09.12 (Dan): the filters of a kind folded into its heading line: what is chosen (or Any ...) and Change */
+.alerts .al-kind-h .al-kfs { font-weight: 400; font-size: .88rem; color: var(--muted); margin-left: 10px; }
+.alerts .al-kind-h .al-kfs[hidden] { display: none; }
+.alerts .al-kind-h .al-kfs.is-set .al-kfs-t { color: var(--text); }
+.alerts .al-kind-h .al-kfs .al-fbtn { margin-left: 8px; padding: 0 2px; font-size: .88rem; }
+@media (max-width: 560px) {  /* a phone: the choice on its own line under the name of the kind */
+  .alerts .al-kind-h .al-kfs { display: block; margin: 4px 0 0; }
+  .alerts .al-kind-h .al-kfs[hidden] { display: none; }
+}
 .alerts #al-kc p { margin: 2px 0; }
 .alerts #al-kc .al-kc-note { font-weight: 400; font-size: .85rem; margin: 6px 0 2px; }
 .alerts .al-off .acts, .alerts .al-off .al-mailrow { opacity: .45; pointer-events: none; }
+/* 09.12 (Dan): what fits right now, one line in the email card (it was a card of its own) */
+.alerts #al-mail .al-now { margin: 8px 0 2px; font-size: .92rem; color: var(--muted); }
+.alerts #al-mail .al-now:empty { display: none; }
+.alerts #al-mail .al-now.is-none { color: var(--orange-tx); font-weight: 600; }
 /* закладка в правом верхнем углу плитки; «New» – появился после прошлого визита;
    строка вида над списком */
 .entry { position: relative; }
@@ -2045,7 +2065,11 @@ input[type="checkbox"], body[data-page="alerts"] main input[type="radio"] {
   -webkit-appearance: none; appearance: none; box-sizing: border-box; flex: none; width: 15px; height: 15px;
   padding: 0; border: 1.5px solid color-mix(in srgb, var(--muted) 75%, transparent); border-radius: 4px;
   background: var(--card) no-repeat center / 11px 11px; cursor: pointer; vertical-align: -2px;
-  transform: translateY(2px); transition: background-color .12s, border-color .12s;
+  /* 09.12 (Dan): on the middle of the first line of its text in every browser (Safari put a drawn box higher):
+     at the top of the row, moved down by half of what the line is taller than the box (1lh with the font of the
+     label) */
+  align-self: flex-start; position: relative; top: calc((1lh - 15px) / 2); font: inherit;
+  transition: background-color .12s, border-color .12s;
 }
 body[data-page="alerts"] main input[type="radio"] { border-radius: 50%; }
 input[type="checkbox"]:hover, body[data-page="alerts"] main input[type="radio"]:hover { border-color: var(--accent-strong); }
@@ -2059,7 +2083,7 @@ input[type="checkbox"]:focus-visible, body[data-page="alerts"] main input[type="
 input[type="checkbox"]:disabled { opacity: .45; cursor: default; }
 input[type="checkbox"]:disabled:hover { border-color: color-mix(in srgb, var(--muted) 75%, transparent); }
 /* boxes at the top of a row (areas): no shift, their margin centres them on the first line */
-.dgroup-head input[type="checkbox"], .alerts .al-area-row input.al-acb { transform: none; }
+.dgroup-head input[type="checkbox"], .alerts .al-area-row input.al-acb { top: 0; }  /* their margin does it */
 /* the links above the list: a 28 px target for a finger, the row the same height */
 .quick-links a { display: inline-block; padding: 3px 0; margin: -3px 0; }
 /* 08.12 (Dan): the deadline: bars of where the deadlines fall (grey; once narrowed, blue in the chosen dates),

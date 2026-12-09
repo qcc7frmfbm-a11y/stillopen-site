@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=6d06aa0cd4"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=fe87c28be7"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
 @media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
 @media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style><style>main .sect-nav.kinds-nav.guide-kinds.guide-kinds3 { grid-template-columns: repeat(3, auto); }
@@ -904,7 +904,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.64.1 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.65.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1288,6 +1288,120 @@ function normText(s) {
     }
     return prev[b.length] <= (a.length >= 8 ? 2 : 1);
   }
+  // 09.12 (Dan): bookmarks as on the conference and school lists: one list in this browser for every kind
+  // (localStorage "saved-calls", read again before each change, so another tab is not overwritten), the button at
+  // the top right of a card, Bookmarks (N) above the list, a link to the bookmarked calls (?calls=) and such a link
+  // opened here. Without storage (a private window) the buttons work until the page is closed
+  var CALL_ID = /^[0-9a-f]{12}$/, MATCH = !!window.soJM;
+  function loadSaved() {
+    try { return new Set([].concat(JSON.parse(localStorage.getItem("saved-calls") || "[]") || [])
+                          .filter(function (x) { return CALL_ID.test(x); })); }
+    catch (e) { return new Set(SAVED ? Array.from(SAVED) : []); }
+  }
+  var SAVED = null;
+  SAVED = loadSaved();
+  function saveSaved() { try { localStorage.setItem("saved-calls", JSON.stringify(Array.from(SAVED))); } catch (e) {} }
+  var VIEW = {saved: false, shared: null};
+  var sharedIds = (new URLSearchParams(location.search).get("calls") || "").split(",")
+    .filter(function (x) { return CALL_ID.test(x); });
+  if (sharedIds.length && !MATCH) VIEW.shared = new Set(sharedIds);
+  var BM_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg>';
+  function idOf(c) { return (c.id || "").replace(/^c-/, ""); }
+  function syncBm() {
+    cards.forEach(function (c) {
+      var on = SAVED.has(idOf(c)), t = on ? "Remove bookmark" : "Bookmark this call";
+      c._bm.setAttribute("aria-pressed", String(on));
+      c._bm.title = t; c._bm.setAttribute("aria-label", t);
+    });
+  }
+  cards.forEach(function (c) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "bm"; b.innerHTML = BM_SVG;
+    b.addEventListener("click", function () {
+      var id = idOf(c);
+      SAVED = loadSaved();
+      if (SAVED.has(id)) SAVED.delete(id); else SAVED.add(id);
+      saveSaved(); syncBm(); apply();
+    });
+    c._bm = b;
+    c.appendChild(b);
+  });
+  syncBm();
+  var vbar = null;
+  if (!MATCH) {
+    vbar = document.createElement("div");
+    vbar.className = "viewbar"; vbar.id = "viewbar"; vbar.hidden = true;
+    list.parentNode.insertBefore(vbar, none);
+  }
+  function copyLink(url, b, label) {
+    var done = function (ok) {
+      b.textContent = ok ? "Link copied" : "Copy the link from the address bar";
+      if (!ok) history.replaceState(null, "", url);
+      clearTimeout(b._t); b._t = setTimeout(function () { b.textContent = label; }, 2000);
+    };
+    var old = function () {
+      var ta = document.createElement("textarea"), ok = false;
+      ta.value = url; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      ta.remove();
+      return ok;
+    };
+    if (navigator.clipboard && window.isSecureContext)
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(old()); });
+    else done(old());
+  }
+  function updateViewBar() {
+    if (!vbar) return;
+    vbar.replaceChildren();
+    var ids = cards.map(idOf);
+    var pill = function (label, cls) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "pill" + (cls ? " " + cls : ""); b.textContent = label;
+      vbar.appendChild(b);
+      return b;
+    };
+    if (VIEW.shared) {
+      var n = ids.filter(function (x) { return VIEW.shared.has(x); }).length;
+      var note = document.createElement("span");
+      note.className = "vb-note";
+      note.textContent = n ? "A list of " + n + (n === 1 ? " call" : " calls") + " someone shared with you."
+                           : "The calls in this shared link are no longer on this page.";
+      vbar.appendChild(note);
+      if (n) pill("Bookmark them all").addEventListener("click", function () {
+        SAVED = loadSaved();
+        ids.forEach(function (x) { if (VIEW.shared.has(x)) SAVED.add(x); });
+        saveSaved(); syncBm();
+        VIEW.shared = null; VIEW.saved = true;
+        history.replaceState(null, "", location.pathname);
+        apply();
+      });
+      pill("Show all calls").addEventListener("click", function () {
+        VIEW.shared = null;
+        history.replaceState(null, "", location.pathname);
+        apply();
+      });
+    } else {
+      var nSaved = ids.filter(function (x) { return SAVED.has(x); }).length;
+      if (nSaved || VIEW.saved) {
+        var t = pill("", "vb-toggle vb-bm");
+        t.innerHTML = BM_SVG;
+        t.append(" Bookmarks (" + nSaved + ")");
+        t.setAttribute("aria-pressed", String(VIEW.saved));
+        t.title = VIEW.saved ? "Show all calls" : "Show only the calls you bookmarked";
+        t.addEventListener("click", function () { VIEW.saved = !VIEW.saved; apply(); });
+      }
+      if (VIEW.saved && nSaved) {
+        var label = "🔗 Copy a link to these calls", c = pill(label);
+        c.title = "Open the link on another device or send it to a colleague";
+        c.addEventListener("click", function () {
+          copyLink(location.href.split(/[?#]/)[0] + "?calls=" + ids.filter(function (x) { return SAVED.has(x); }).join(","),
+                   c, label);
+        });
+      }
+    }
+    vbar.hidden = !vbar.childNodes.length;
+  }
   cards.forEach(function (c) {
     c._d = (c.dataset.d || "").split("|").filter(Boolean);
     c._t = " " + fold(c.dataset.s) + " ";
@@ -1309,6 +1423,8 @@ function normText(s) {
   }
   function pass(c, s, skip) {
     if (window.soJM && !window.soJM.pass(c)) return false;  // Match (match-journals.html, 09.12.2026)
+    if (VIEW.shared && !VIEW.shared.has(idOf(c))) return false;  // a shared list, the bookmarks (09.12.2026)
+    if (VIEW.saved && !SAVED.has(idOf(c))) return false;
     if (skip !== "disc" && s.disc.length && !c._d.some(function (d) { return s.disc.indexOf(d) >= 0; })) return false;
     if (skip !== "kind" && s.kind.length && s.kind.indexOf(c.dataset.k) < 0) return false;
     for (var i = 0; i < s.more.length; i++) if (!c.hasAttribute("data-" + s.more[i])) return false;
@@ -1366,6 +1482,7 @@ function normText(s) {
     });
     counter.textContent = "showing " + shown + " of " + cards.length;
     none.hidden = !!shown;
+    updateViewBar();
     if (window.soJM) window.soJM.after(list, counter, none, shown, cards.length);
   }
   side.addEventListener("change", apply);
@@ -1374,6 +1491,7 @@ function normText(s) {
   document.getElementById("reset").addEventListener("click", function () {
     side.querySelectorAll("input[type=checkbox]").forEach(function (i) { i.checked = false; i.indeterminate = false; });
     q.value = "";
+    VIEW.saved = false; VIEW.shared = null;  // as Clear all on the conference list
     apply();
   });
   // phone (one column): the filters under the search field, folded, as on the conference list
