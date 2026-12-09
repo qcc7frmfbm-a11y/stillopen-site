@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-68b4b2cf3479@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: AMI Cohort 2027: Prototyping Play
+DESCRIPTION:Event: 1 March – 30 November 2027\nhttps://forms.gle/wYJGY7Ca
+ DAge6w3w8\nAlways check the details on the organizer's website.
+URL:https://forms.gle/wYJGY7CaDAge6w3w8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: AMI Cohort 2027: Prototyping Play
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: AMI Cohort 2027: Prototyping Play
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: AMI Cohort 2027: Prototyping Play
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6108c27f750e@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Joint ICTP-MSA-COMSTECH-SESAME School on AI-Driven Biomat
+ erials Design: from Characterization to Additive Manufacturing - Bringing 
+ Lab to Market
+DESCRIPTION:Event: 14–25 March 2027\nCity: Allan\nFormat: In person\nhttp
+ s://indico.ictp.it/event/11417\nAlways check the details on the organizer'
+ s website.
+URL:https://indico.ictp.it/event/11417
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint ICTP-MSA-COMSTECH-SESAME School on AI
+ -Driven Biomaterials Design: from Characterization to Additive Manufacturi
+ ng - Bringing Lab to Market
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint ICTP-MSA-COMSTECH-SESAME School on AI
+ -Driven Biomaterials Design: from Characterization to Additive Manufacturi
+ ng - Bringing Lab to Market
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint ICTP-MSA-COMSTECH-SESAME School on AI-
+ Driven Biomaterials Design: from Characterization to Additive Manufacturin
+ g - Bringing Lab to Market
+END:VALARM
+END:VEVENT
+END:VCALENDAR

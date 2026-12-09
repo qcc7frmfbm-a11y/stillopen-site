@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0872873bd5e1@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: Amsterdam Complexity School on Climate Change
+DESCRIPTION:Event: 19–23 April 2027\nCity: Amsterdam\nFormat: In person\n
+ https://acscc.nl/\nAlways check the details on the organizer's website.
+URL:https://acscc.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Amsterdam Complexity School on Climate Chan
+ ge
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Amsterdam Complexity School on Climate Chan
+ ge
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Amsterdam Complexity School on Climate Chang
+ e
+END:VALARM
+END:VEVENT
+END:VCALENDAR

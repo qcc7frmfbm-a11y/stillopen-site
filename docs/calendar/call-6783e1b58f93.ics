@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6783e1b58f93@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: IV Young History Researchers Summer School: The History o
+ f the Senses and the Senses of History
+DESCRIPTION:Event: 24–25 June 2027\nCity: Coimbra\nFormat: In person\nhtt
+ ps://docs.google.com/forms/d/e/1FAIpQLSf_t3JQzzsy9-j-30q32yKRMShi9C5iUZQkL
+ vLL8T2QOxCcHA/viewform\nAlways check the details on the organizer's websit
+ e.
+URL:https://docs.google.com/forms/d/e/1FAIpQLSf_t3JQzzsy9-j-30q32yKRMShi9C5
+ iUZQkLvLL8T2QOxCcHA/viewform
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: IV Young History Researchers Summer School:
+  The History of the Senses and the Senses of History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: IV Young History Researchers Summer School:
+  The History of the Senses and the Senses of History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: IV Young History Researchers Summer School: 
+ The History of the Senses and the Senses of History
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9f820a0cf5b8@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Joint IAEA–ICTP Advanced School on Integrated Design\, 
+ Materials and Fuel Chemistry of Molten Salt Reactors
+DESCRIPTION:Event: 12–16 April 2027\nCity: Trieste\nFormat: In person\nht
+ tps://indico.ictp.it/event/11418\nAlways check the details on the organize
+ r's website.
+URL:https://indico.ictp.it/event/11418
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint IAEA–ICTP Advanced School on Integr
+ ated Design\, Materials and Fuel Chemistry of Molten Salt Reactors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint IAEA–ICTP Advanced School on Integr
+ ated Design\, Materials and Fuel Chemistry of Molten Salt Reactors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint IAEA–ICTP Advanced School on Integra
+ ted Design\, Materials and Fuel Chemistry of Molten Salt Reactors
+END:VALARM
+END:VEVENT
+END:VCALENDAR

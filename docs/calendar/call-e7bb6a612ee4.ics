@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e7bb6a612ee4@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Sixième édition de l’école d’été "Esthétique et
+  philosophie de l’art"
+DESCRIPTION:Event: 31 May – 4 June 2027\nCity: Lausanne\nFormat: In perso
+ n\nhttps://www.unil.ch/unil/fr/home/menuinst/etudier/programmes-courts/sum
+ mer-winter-schools/esthetique-et-philosophie-de-l-art.html\nAlways check t
+ he details on the organizer's website.
+URL:https://www.unil.ch/unil/fr/home/menuinst/etudier/programmes-courts/sum
+ mer-winter-schools/esthetique-et-philosophie-de-l-art.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Sixième édition de l’école d’été "
+ Esthétique et philosophie de l’art"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Sixième édition de l’école d’été "
+ Esthétique et philosophie de l’art"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Sixième édition de l’école d’été "E
+ sthétique et philosophie de l’art"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

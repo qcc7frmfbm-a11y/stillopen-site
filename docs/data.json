@@ -1,6 +1,6 @@
 {
   "version": "0.61.3",
-  "generated_at": "2026-12-09T05:03:37+00:00",
+  "generated_at": "2026-12-09T12:32:23+00:00",
   "crawled_at": "2026-12-08T12:34:21+00:00",
   "today": "2026-12-09",
   "license": {
@@ -866,12 +866,12 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 554
+      "n": 550
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 132
+      "n": 128
     },
     {
       "name": "Engineering and technology",
@@ -886,12 +886,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 256
+      "n": 255
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 258
+      "n": 257
     }
   ],
   "feeds": [
@@ -7589,91 +7589,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "d05c00a93a5a",
-      "title": "North American Summer School in Logic, Language, and Information",
-      "organizer": "Department of Philosophy, Kansas State University",
-      "disciplines": [
-        "Computer and information sciences",
-        "Other social sciences",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-06-21",
-      "event_end": "2027-06-25",
-      "submission_deadline": "2026-12-18",
-      "location": "Manhattan",
-      "format": "In person",
-      "official_url": "https://salogan.github.io/nasslli2027/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/155477",
-          "published_date": null
-        },
-        {
-          "source": "uva_logic_list",
-          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
-          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12686",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "yes",
-        "masters": "yes",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Logic and Philosophy of Logic",
-        "Philosophy of Cognitive Science",
-        "Philosophy of Computing and Information",
-        "Interdisciplinary topics",
-        "Single topic areas"
-      ],
-      "keywords": [
-        "logic",
-        "language",
-        "information",
-        "philosophy",
-        "cognitive science",
-        "linguistics",
-        "computer science",
-        "mathematics",
-        "reasoning",
-        "computation",
-        "formal systems",
-        "semantics",
-        "pragmatics",
-        "interdisciplinarity",
-        "philosophy of mind"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "18542273f3b6",
       "title": "Écrire depuis l’exil, dire la blessure : l’œuvre transnationale au miroir des violences congolaises",
       "organizer": "Dr. Joséphine Mulumba Tumba, Ludwig-Maximilians-Universität, Munich (Allemagne)",
@@ -7941,94 +7856,6 @@
         "philosophy"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "f7a38c81ed93",
-      "title": "School and Workshop on Birational and Enumerative Geometry of Moduli Spaces",
-      "organizer": "ICTP",
-      "disciplines": [
-        "Mathematics"
-      ],
-      "event_start": "2027-02-15",
-      "event_end": "2027-02-26",
-      "submission_deadline": "2026-12-20",
-      "location": "Trieste",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ictp_calendar",
-          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
-          "url": "https://indico.ictp.it/event/11413",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "aspects of the birational geometry of moduli spaces of sheaves",
-        "Brill-Noether theory",
-        "geometry of spaces of quasimaps to moduli spaces of sheaves",
-        "quantum cohomology of moduli spaces of sheaves",
-        "derived category",
-        "hyperkähler geometry",
-        "stability conditions",
-        "wallcrossing for moduli spaces of stable objects",
-        "structure of invariants of quasimap spaces",
-        "quiver varieties",
-        "hyperkähler moduli spaces",
-        "hyperholomorphic bundles",
-        "algebraic cycles on hyperkähler varieties",
-        "invariants of moduli spaces of stable sheaves on surfaces",
-        "Vafa-Witten theory"
-      ],
-      "keywords": [
-        "birational geometry",
-        "enumerative geometry",
-        "moduli spaces",
-        "sheaves",
-        "brill-noether theory",
-        "quasimaps",
-        "quantum cohomology",
-        "hyperkähler geometry",
-        "stability conditions",
-        "wallcrossing",
-        "algebraic cycles",
-        "surfaces",
-        "derived category",
-        "quiver varieties",
-        "vafa-witten theory"
-      ],
-      "event_kind": "Workshop"
     },
     {
       "id": "323e6a371fc5",
@@ -38709,92 +38536,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "5395f33e6d8a",
-      "title": "8th Summer School on Theory, Mechanisms and Hierarchical Modelling of Climate Dynamics: Global Waves, Local Extremes",
-      "organizer": "ICTP",
-      "disciplines": [
-        "Earth and related environmental sciences"
-      ],
-      "event_start": "2027-07-12",
-      "event_end": "2027-07-23",
-      "submission_deadline": "2027-03-05",
-      "location": "Trieste",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ictp_calendar",
-          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
-          "url": "https://indico.ictp.it/event/11444",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Fundamentals of extratropical and tropical waves",
-        "Rossby wave breaking",
-        "Blocking",
-        "Wave resonance",
-        "Compound extremes",
-        "Tropical-extratropical teleconnections",
-        "Atmospheric waves and extreme events",
-        "Heavy rainfall",
-        "Droughts",
-        "Heatwaves",
-        "Wave dynamics in a changing climate",
-        "Idealized theory",
-        "Complex climate models"
-      ],
-      "keywords": [
-        "climate dynamics",
-        "tropical waves",
-        "extratropical waves",
-        "rossby waves",
-        "wave breaking",
-        "blocking",
-        "teleconnections",
-        "extreme events",
-        "heavy rainfall",
-        "drought",
-        "heatwave",
-        "climate change",
-        "atmospheric science",
-        "dynamical systems",
-        "meteorology"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "c1bde1f36811",
       "title": "XXI Meeting of the Spanish Society for Neuroscience (SENC)",
       "organizer": "Other",
@@ -42277,86 +42018,6 @@
         "water resources",
         "environmental science",
         "hazard management"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "130f2efb5361",
-      "title": "Joint ICTP-IAEA School on Strategic Planning for Sustainable Nuclear Energy (INPRO School)",
-      "organizer": "ICTP",
-      "disciplines": [
-        "Other natural sciences"
-      ],
-      "event_start": "2027-06-28",
-      "event_end": "2027-07-09",
-      "submission_deadline": "2027-04-01",
-      "location": "Trieste",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ictp_calendar",
-          "source_name": "ICTP, Trieste (schools, workshops, conferences)",
-          "url": "https://indico.ictp.it/event/11441",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Energy planning and strategies for sustainable development",
-        "Planning for nuclear energy sustainability",
-        "INPRO methodology for assessing sustainability of nuclear energy systems",
-        "The role of innovations for sustainability of nuclear energy systems",
-        "Methods and tools for modelling and analysis of nuclear energy systems",
-        "Nuclear reactor technology assessment for near term deployment",
-        "Evolutionary and innovative reactor designs, including SMRs"
-      ],
-      "keywords": [
-        "nuclear energy",
-        "sustainable development",
-        "strategic planning",
-        "energy systems",
-        "innovations",
-        "reactor technology",
-        "smrs",
-        "modelling",
-        "analysis",
-        "assessment",
-        "fuel cycles",
-        "iaea",
-        "inpro",
-        "energy policy",
-        "nuclear engineering"
       ],
       "event_kind": "Conference"
     },
@@ -49028,104 +48689,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "aaa0c4670e91",
-      "title": "Lisbon Winter School | Media and Dignity",
-      "organizer": "Catholic University of Portugal, the Annenberg Schools for Communication at the University of Pennsylvania and the University of Southern California, the Chinese University of Hong Kong’s School of Journalism and Communication, the University of Helsinki’s Institute for Social Sciences and Humanities and The Europaeum",
-      "disciplines": [
-        "Media and communications"
-      ],
-      "event_start": "2027-01-12",
-      "event_end": "2027-01-15",
-      "submission_deadline": "2026-09-15",
-      "location": "Lisbon",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "ica_cfp",
-          "source_name": "ICA (calls for papers)",
-          "url": "https://www.icahdq.org/mpage/CFP-LisbonWinter",
-          "published_date": null
-        }
-      ],
-      "country": "Portugal",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Human dignity in war and tragedy",
-        "Covering loss, suffering and displacement",
-        "Media activism and the promotion of human dignity",
-        "Otherness and dignity",
-        "Loss of reputation",
-        "Us versus Them narratives",
-        "Stereotypes and misrepresentations",
-        "Visibility and invisibility in the media",
-        "Symbolic exclusion versus mutual recognition",
-        "The effect of sensationalism on representation",
-        "Attacks on free speech",
-        "Online harassment and political threats and intimidation",
-        "Digital media and humiliation",
-        "Reality TV",
-        "Cyberbullying, trolling, image based violence and online harassment",
-        "Exclusionary politics and dehumanization",
-        "Discursive eroding of human dignity",
-        "Human rights amidst war and exclusionary politics",
-        "The platformization of news: reducing journalists to content producers",
-        "Media, precarity and professional dignity",
-        "Algorithms, AI and human dignity",
-        "The eroding of human dignity in specific national or regional contexts"
-      ],
-      "keywords": [
-        "dignity",
-        "media",
-        "communication",
-        "human rights",
-        "representation",
-        "stereotypes",
-        "exclusion",
-        "narratives",
-        "activism",
-        "political discourse",
-        "online harassment",
-        "algorithms",
-        "war",
-        "displacement",
-        "dehumanization"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "4bcee2cf092a",
       "title": "Virginia Woolf’s To the Lighthouse at 100",
       "organizer": "Sorbonne Université, Aix Marseille Université, Université de Picardie – Jules Verne, Société d’Études Woolfiennes",
@@ -51394,104 +50957,6 @@
         "macroeconomy"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "76b26f271959",
-      "title": "2026 Delhi Winter School",
-      "organizer": "Center for Development Economics, Department of Economics, and Delhi School of Economics, University of Delhi",
-      "disciplines": [
-        "Economics and business"
-      ],
-      "event_start": "2026-12-11",
-      "event_end": "2026-12-13",
-      "submission_deadline": "2026-10-18",
-      "location": "New Delhi",
-      "format": "In person",
-      "official_url": "http://econdse.org/winter-school-2026",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "econometric_meetings",
-          "source_name": "Econometric Society (meetings and schools)",
-          "url": "https://www.econometricsociety.org/regional-activities/schedule/2026/12/11/2026-Delhi-Winter-School",
-          "published_date": null
-        }
-      ],
-      "country": "India",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "graduate",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "yes",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Empirical Microeconomics",
-        "Micro-econometrics",
-        "Welfare Analysis",
-        "Labor Economics",
-        "International Trade",
-        "Economic Geography",
-        "Macroeconomics",
-        "Political Economy",
-        "Behavioral Economics",
-        "Economic Theory",
-        "Game Theory",
-        "Social Evolution",
-        "Matching",
-        "Monetary Policy Transmission",
-        "Tropical Cyclones",
-        "Learning Outcomes",
-        "Insolvency and Bankruptcy Code",
-        "Denomination-Convertibility Frictions",
-        "Carbon Borders",
-        "Boardroom Networks",
-        "Climate Risk Diffusion",
-        "Capital Flows",
-        "Political Connection",
-        "Public Goods",
-        "Housing Deprivation"
-      ],
-      "keywords": [
-        "economics",
-        "development",
-        "econometrics",
-        "india",
-        "emerging markets",
-        "political economy",
-        "microeconomics",
-        "macroeconomics",
-        "behavioral economics",
-        "game theory",
-        "trade",
-        "labor",
-        "capital flows",
-        "monetary policy",
-        "political science"
-      ],
-      "event_kind": null
     },
     {
       "id": "0ff6809be347",

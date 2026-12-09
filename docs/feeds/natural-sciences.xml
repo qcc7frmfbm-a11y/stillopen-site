@@ -5,7 +5,7 @@
 <link>https://stillopen.org/index.html</link>
 <description>New open academic calls (Natural sciences) – Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:03:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:32:23 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/natural-sciences.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Peroxisomes across eukaryotes: diversity in biogenesis, structure and function</title>
@@ -421,13 +421,6 @@
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>School and Workshop on Birational and Enumerative Geometry of Moduli Spaces</title>
-<link>https://indico.ictp.it/event/11413</link>
-<guid isPermaLink="false">still-open-f7a38c81ed93</guid>
-<description>Submission deadline: 20 December 2026 · Event: 15–26 February 2027 · City: Trieste · Format: In person · Disciplines: Mathematics · Organizer: ICTP</description>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Workshop on Scientific Computing and AI</title>
 <link>https://indico.ictp.it/event/11558</link>
 <guid isPermaLink="false">still-open-f01a175266a5</guid>
@@ -498,13 +491,6 @@
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>8th Summer School on Theory, Mechanisms and Hierarchical Modelling of Climate Dynamics: Global Waves, Local Extremes</title>
-<link>https://indico.ictp.it/event/11444</link>
-<guid isPermaLink="false">still-open-5395f33e6d8a</guid>
-<description>Submission deadline: 5 March 2027 · Event: 12–23 July 2027 · City: Trieste · Format: In person · Disciplines: Earth and related environmental sciences · Organizer: ICTP</description>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Analytic and Geometric approaches to the Bhargava-Malle and Batyrev-Manin conjectures</title>
 <link>https://aimath.org/workshops/bmsquared/</link>
 <guid isPermaLink="false">still-open-3fb59738632c</guid>
@@ -516,13 +502,6 @@
 <link>https://indico.ictp.it/event/11445</link>
 <guid isPermaLink="false">still-open-332d64d6f908</guid>
 <description>Submission deadline: 2 April 2027 · Event: 14–16 July 2027 · City: Trieste · Format: In person · Disciplines: Other natural sciences · Organizer: ICTP</description>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Joint ICTP-IAEA School on Strategic Planning for Sustainable Nuclear Energy (INPRO School)</title>
-<link>https://indico.ictp.it/event/11441</link>
-<guid isPermaLink="false">still-open-130f2efb5361</guid>
-<description>Submission deadline: 1 April 2027 · Event: 28 June – 9 July 2027 · City: Trieste · Format: In person · Disciplines: Other natural sciences · Organizer: ICTP</description>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
@@ -706,6 +685,27 @@
 <guid isPermaLink="false">still-open-16c5efa52824</guid>
 <description>Submission deadline: 10 January 2027 · Event: 7–11 June 2027 · City: Timișoara · Format: In person · Disciplines: Mathematics; Computer and information sciences; Philosophy, ethics and religion · Organizer: Association Computability in Europe</description>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>40th International Workshop on Description Logics</title>
+<link>https://dl-2027.github.io</link>
+<guid isPermaLink="false">still-open-07a86b9b4ec9</guid>
+<description>Submission deadline: 26 March 2027 · Event: 8–11 July 2027 · City: Amsterdam · Format: In person · Disciplines: Computer and information sciences · Organizer: description logic community</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>International SynAGE Conference on Healthy Ageing</title>
+<link>http://rtg2413.med.ovgu.de/isync2</link>
+<guid isPermaLink="false">still-open-fa1991c13e0d</guid>
+<description>Submission deadline: 15 December 2026 · Event: 10–12 March 2027 · City: Magdeburg · Format: In person · Disciplines: Biological sciences; Other medical sciences · Organizer: Other</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>River Rhine Basin Conference 2027</title>
+<link>https://rhineriverbasinconference.org/</link>
+<guid isPermaLink="false">still-open-dd11adafcc7b</guid>
+<description>Submission deadline: 15 January 2027 · Event: 24–26 May 2027 · City: Koblenz · Format: In person · Disciplines: Earth and related environmental sciences · Organizer: Deltares, RWTH Aachen, GFZ Potsdam, VU Amsterdam, TU Delft, LIST, University of Twente and INRAE</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cf00bae68348@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: New Directions in Gender and Religious Thought: Summer Sc
+ hool\, June 2027
+DESCRIPTION:Event: 7–12 June 2027\nCity: Bloomington\nFormat: In person\n
+ https://networks.h-net.org/group/announcements/20171583/new-directions-gen
+ der-and-religious-thought-summer-school-june-2027\nAlways check the detail
+ s on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20171583/new-directions-
+ gender-and-religious-thought-summer-school-june-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: New Directions in Gender and Religious Thou
+ ght: Summer School\, June 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: New Directions in Gender and Religious Thou
+ ght: Summer School\, June 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: New Directions in Gender and Religious Thoug
+ ht: Summer School\, June 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

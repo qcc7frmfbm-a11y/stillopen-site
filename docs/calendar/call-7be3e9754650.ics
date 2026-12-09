@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7be3e9754650@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Summer School on Geometric Analysis in Physics
+DESCRIPTION:Event: 23–27 August 2027\nCity: Fields Institute\, Room 230\n
+ Format: In person\nhttps://www.fields.utoronto.ca/activities/27-28/GA-MP-s
+ ummer\nAlways check the details on the organizer's website.
+URL:https://www.fields.utoronto.ca/activities/27-28/GA-MP-summer
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Summer School on Geometric Analysis in Phys
+ ics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Summer School on Geometric Analysis in Phys
+ ics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Summer School on Geometric Analysis in Physi
+ cs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

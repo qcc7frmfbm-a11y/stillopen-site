@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cb541483227c@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Spring School on Superstring Theory and Related Topics
+DESCRIPTION:Event: 5–9 April 2027\nCity: Trieste\nFormat: In person\nhttp
+ s://indico.ictp.it/event/11419\nAlways check the details on the organizer'
+ s website.
+URL:https://indico.ictp.it/event/11419
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Spring School on Superstring Theory and Rel
+ ated Topics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Spring School on Superstring Theory and Rel
+ ated Topics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Spring School on Superstring Theory and Rela
+ ted Topics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

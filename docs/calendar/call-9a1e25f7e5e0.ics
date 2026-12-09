@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9a1e25f7e5e0@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Wars International: Post-Socialist Conflicts in Perspecti
+ ve
+DESCRIPTION:Event: 1–6 March 2027\nCity: Cologne\nFormat: In person\nhttp
+ s://uni-koeln.de/index.php?id=23757\nAlways check the details on the organ
+ izer's website.
+URL:https://uni-koeln.de/index.php?id=23757
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Wars International: Post-Socialist Conflict
+ s in Perspective
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Wars International: Post-Socialist Conflict
+ s in Perspective
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Wars International: Post-Socialist Conflicts
+  in Perspective
+END:VALARM
+END:VEVENT
+END:VCALENDAR

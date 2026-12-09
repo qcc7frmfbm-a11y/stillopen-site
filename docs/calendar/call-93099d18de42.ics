@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-93099d18de42@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Max and Hilde Kochmann Summer School for PhD Students in 
+ European-Jewish History and Culture
+DESCRIPTION:Event: 25–28 July 2027\nCity: Brighton\nFormat: In person\nht
+ tps://www.sussex.ac.uk/research/centres/jewish-studies/\nAlways check the 
+ details on the organizer's website.
+URL:https://www.sussex.ac.uk/research/centres/jewish-studies/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Max and Hilde Kochmann Summer School for Ph
+ D Students in European-Jewish History and Culture
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Max and Hilde Kochmann Summer School for Ph
+ D Students in European-Jewish History and Culture
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Max and Hilde Kochmann Summer School for PhD
+  Students in European-Jewish History and Culture
+END:VALARM
+END:VEVENT
+END:VCALENDAR

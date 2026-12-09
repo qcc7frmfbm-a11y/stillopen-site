@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-90b1a4ba9bad@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Deadline: Research in Industrial Projects for Students (RIPS) 2027
+DESCRIPTION:Event: 21 June – 20 August 2027\nCity: Los Angeles\nFormat: I
+ n person\nhttps://www.ipam.ucla.edu/programs/student-research-programs/res
+ earch-in-industrial-projects-for-students-rips-2027-los-angeles/\nAlways c
+ heck the details on the organizer's website.
+URL:https://www.ipam.ucla.edu/programs/student-research-programs/research-i
+ n-industrial-projects-for-students-rips-2027-los-angeles/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Research in Industrial Projects for Student
+ s (RIPS) 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Research in Industrial Projects for Student
+ s (RIPS) 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Research in Industrial Projects for Students
+  (RIPS) 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

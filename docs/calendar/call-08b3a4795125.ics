@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-08b3a4795125@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Deadline: Joint ICTP-IAEA School on Nuclear Security
+DESCRIPTION:Event: 5–14 April 2027\nCity: Trieste\nFormat: In person\nhtt
+ ps://indico.ictp.it/event/11420\nAlways check the details on the organizer
+ 's website.
+URL:https://indico.ictp.it/event/11420
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint ICTP-IAEA School on Nuclear Security
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint ICTP-IAEA School on Nuclear Security
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint ICTP-IAEA School on Nuclear Security
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-daac3cf6954b@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Joint ICTP-IAEA Nuclear Energy Management School
+DESCRIPTION:Event: 19–30 July 2027\nCity: Trieste\nFormat: In person\nhtt
+ ps://indico.ictp.it/event/11448\nAlways check the details on the organizer
+ 's website.
+URL:https://indico.ictp.it/event/11448
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint ICTP-IAEA Nuclear Energy Management S
+ chool
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint ICTP-IAEA Nuclear Energy Management S
+ chool
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint ICTP-IAEA Nuclear Energy Management Sc
+ hool
+END:VALARM
+END:VEVENT
+END:VCALENDAR

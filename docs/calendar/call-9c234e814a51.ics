@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9c234e814a51@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Colby Summer Institute in Environmental Humanities
+DESCRIPTION:Event: 18–25 July 2027\nCity: Los Angeles\nFormat: In person\
+ nhttps://cah.colby.edu/initiatives/environmental-humanities/summer-institu
+ te/\nAlways check the details on the organizer's website.
+URL:https://cah.colby.edu/initiatives/environmental-humanities/summer-insti
+ tute/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Colby Summer Institute in Environmental Hum
+ anities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Colby Summer Institute in Environmental Hum
+ anities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Colby Summer Institute in Environmental Huma
+ nities
+END:VALARM
+END:VEVENT
+END:VCALENDAR

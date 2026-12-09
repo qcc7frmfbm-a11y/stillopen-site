@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d02c5d2d4ba2@still-open
+DTSTAMP:20261209T123243Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Summer School on AI-Assisted Research in Chinese Studies
+DESCRIPTION:Event: 7–9 July 2027\nCity: Leuven\nFormat: In person\nhttps:
+ //www.infrastructurelives.eu/events/07-09-07-2027-summer-school-on-ai-assi
+ sted-research-in-chinese-studies/\nAlways check the details on the organiz
+ er's website.
+URL:https://www.infrastructurelives.eu/events/07-09-07-2027-summer-school-o
+ n-ai-assisted-research-in-chinese-studies/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Summer School on AI-Assisted Research in Ch
+ inese Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Summer School on AI-Assisted Research in Ch
+ inese Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Summer School on AI-Assisted Research in Chi
+ nese Studies
+END:VALARM
+END:VEVENT
+END:VCALENDAR
