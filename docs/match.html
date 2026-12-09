@@ -12,7 +12,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=6ce8bc2189"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=90c6e173ce"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers">
 
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
@@ -1003,7 +1003,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=d7e292b7d0"></script>
+<script src="data.js?v=93ebaaef73"></script>
 <script src="match-words.js?v=9087d79a83"></script>
 <script>
 "use strict";
@@ -1293,6 +1293,18 @@ function flagsText(c) {
   if (unseen.length) out.push(`⚑ We left out the ${unseen.join(" and ")}: ` +
                               "the models gave dates that are not in the announcement");
   return out.join(". ") || null;
+}
+// deadline_ext.py (09.12.2026): "Deadline extended from 1 December 2026 (announced on H-Net, 2 December 2026)"
+function extNote(c) {
+  const x = c.deadline_extended;
+  if (!x || x.to !== c.submission_deadline || !/^https?:/.test(x.url || "")) return null;
+  const old = x.from ? fmtDate(x.from) : null, ann = x.announced ? fmtDate(x.announced) : null;
+  const p = el("p", "ext-note", "Deadline extended" + (old ? " from " + old : "") + " (announced on ");
+  const a = el("a", null, x.by);
+  a.href = x.url; a.target = "_blank"; a.rel = "noopener";
+  p.appendChild(a);
+  p.appendChild(document.createTextNode((ann ? ", " + ann : "") + ")"));
+  return p;
 }
 function cardDetails(c) {
   const d = el("details", "more");
@@ -1718,6 +1730,8 @@ function render(items, help) {
       fl.split("⚑").forEach((t, i) => { if (i) fp.appendChild(el("span", "flag-ico", "⚑")); if (t) fp.appendChild(document.createTextNode(t)); });
       body.appendChild(fp);
     }
+    const xn = extNote(c);  // deadline_ext.py
+    if (xn) body.appendChild(xn);
     // подбор под доклад: почему карточка подобрана + отрывок объявления
     if (MATCH.active) {
       const mb = MATCH.block(c, mrank ? mrank.get(c.id) : rank, items.length);

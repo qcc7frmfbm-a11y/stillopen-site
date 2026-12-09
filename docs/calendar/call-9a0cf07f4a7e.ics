@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-9a0cf07f4a7e@still-open
-DTSTAMP:20261209T230321Z
+DTSTAMP:20261209T232101Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: 20th ACM Conference on Security and Privacy in Wireless a
