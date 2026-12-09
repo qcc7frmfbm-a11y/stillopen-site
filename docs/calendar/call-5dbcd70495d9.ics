@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5dbcd70495d9@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Systems Immunology
+DESCRIPTION:Event: 27 April – 1 May 2027\nCity: Cambridge\, UK\nFormat: H
+ ybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=sysimm\nAlways check t
+ he details on the organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=sysimm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Systems Immunology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Systems Immunology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Systems Immunology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

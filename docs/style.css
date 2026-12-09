@@ -1870,7 +1870,7 @@ body[data-page="guide"] { --orange-tx: var(--red-tx); }
 @media (min-width: 761px) {
   :root { --row-w: calc(clamp(250px, 23vw, 325px) + 24px + 444px); }
   .glassbar nav.tabs { min-width: min(var(--row-w), calc(100% - 162px)); }
-  .glassbar nav.tabs a { flex: 1 1 auto; text-align: center; }
+  .glassbar nav.tabs a { flex: 1 1 auto; text-align: center; justify-content: center; }  /* 08.12: icon and label in the middle of the tab, under its lens */
   .layout > main > .kinds-nav { width: 444px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .layout > main > .kinds-nav a { padding: 0 8px; }
   body > .about-group.closed { max-width: var(--row-w); }
@@ -1974,10 +1974,10 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
    row of their own; on phones «New since your last visit» is «New (50)» */
 .viewbar.vb-over { height: 0; margin: 0; padding-left: var(--vb-left, 0); align-items: flex-start; position: relative; z-index: 7; }
 .viewbar.vb-over > .vb-toggle { pointer-events: auto; }
-/* 07.12 (Dan): About | How it works | Feedback quieter: grey text of normal weight and a see-through pill, so that it
-   does not read as the main control of the page */
-.about-group.closed > .about-toggle { font-weight: 400; color: var(--muted); }
-.about-group.closed > .about-toggle:hover { color: var(--text); }
+/* 07.12 (Dan): About | How it works | Feedback quieter: text of normal weight and a see-through pill, so that it
+   does not read as the main control of the page; 08.12 (Dan): the text in the colour of the text again, not grey:
+   the pill matters and was hard to see */
+.about-group.closed > .about-toggle { font-weight: 400; color: var(--text); }
 .about-group.closed { background: color-mix(in srgb, var(--card) 50%, transparent); border-color: color-mix(in srgb, var(--border) 70%, transparent); }
 .viewbar .vb-new { display: inline-block; }  /* plain text flow: the spaces stay, no flex gap */
 @media (max-width: 760px) { .viewbar .vb-long { display: none; } }
@@ -2002,6 +2002,43 @@ body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px
 .dl-quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 2px;
             width: 0; min-width: 100%; }  /* wraps in the column; does not widen the phone panel */
 .dl-quick[hidden] { display: none; }
+/* 08.12 (Dan): phones: quick filters under the search, a row that scrolls sideways */
+.qchips { display: none; }
+@media (max-width: 760px) {
+  .qchips:not([hidden]) { display: flex; flex: 0 0 calc(100% + 32px); min-width: 0; gap: 8px; overflow-x: auto;
+    scrollbar-width: none; margin: 2px -16px 0; padding: 2px 16px 4px; box-sizing: border-box; contain: inline-size; }
+  .qchips::-webkit-scrollbar { display: none; }
+  .qchips .ffc { flex: none; white-space: nowrap; background: var(--card); font-size: .9rem; padding: 6px 14px; }
+  .qchips .ffc[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .qchips .ffc[hidden] { display: none; }
+}
+/* 08.12 (Dan): with filters on, one row under Sort and All filters: Clear all on the left, the number of calls on the
+   right (on wide screens the counter stays where it was: .q-meta takes no box there) */
+.q-meta { display: contents; }
+.topbar .q-clear { display: none; }
+.filters .f-all { display: none; }
+@media (max-width: 760px) {
+  .topbar > .q-meta { order: 3; flex: 1 1 auto; display: flex; align-items: center; gap: 12px; min-width: 0; }
+  body[data-page="main"] .topbar > .q-meta { flex-basis: 100%; }  /* Clear all and the counter: a row of their own */
+  body[data-page="main"]:not(.f-active) .topbar > .q-meta { display: none; }
+  body .topbar .q-meta .counter { flex: 0 1 auto; min-width: 0; margin: 0 0 0 auto; overflow: hidden; text-overflow: ellipsis; }
+  .topbar .q-clear:not([hidden]) { display: inline-flex; padding-left: 0; }
+  body[data-page="main"] .filters .f-all { display: inline; }
+  body[data-page="main"] .filters .f-one { display: none; }
+}
+/* 08.12 (Dan): the short email form in the list (with filters on), finished on Alerts */
+.mailcard { contain: inline-size; margin: 0 0 12px; padding: 14px 16px; border-radius: 16px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border)); }
+.mailcard .mc-h { margin: 0 0 10px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.mailcard .mc-h svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
+.mailcard .mc-row { display: flex; gap: 8px; margin: 0; }
+.mailcard input { flex: 1 1 auto; width: 0; min-width: 0; font: inherit; padding: 8px 14px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--card); color: var(--text); }
+.mailcard .mc-go { flex: none; font: inherit; font-weight: 600; padding: 8px 18px; border-radius: 999px; border: 0;
+  background: var(--accent-strong); color: #fff; cursor: pointer; }
+.mailcard input:focus-visible, .mailcard .mc-go:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mailcard .mc-note { margin: 8px 0 0; font-size: .85rem; color: var(--muted); }
 /* 08.12: the open Filters panel on a phone kept the width of its longest line and stuck out of the screen by a few
    pixels (390 px wide: 9 px of sideways scrolling); now it is never wider than the row it is in */
 @media (max-width: 760px) { .topbar > .sidebar { max-width: 100%; min-width: 0; } }

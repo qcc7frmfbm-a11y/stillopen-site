@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b122bf254910@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Deadline: Asian International Picturebook Research Symposium: An Ev
+ er-expanding Art Form
+DESCRIPTION:Event: 8 August 2027\nCity: Tsukuba City\nFormat: In person\nht
+ tps://picturebookresearchjp.myportfolio.com/\nAlways check the details on 
+ the organizer's website.
+URL:https://picturebookresearchjp.myportfolio.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Asian International Picturebook Research Sy
+ mposium: An Ever-expanding Art Form
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Asian International Picturebook Research Sy
+ mposium: An Ever-expanding Art Form
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Asian International Picturebook Research Sym
+ posium: An Ever-expanding Art Form
+END:VALARM
+END:VEVENT
+END:VCALENDAR

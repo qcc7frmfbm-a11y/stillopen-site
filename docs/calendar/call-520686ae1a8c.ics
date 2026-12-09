@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-520686ae1a8c@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Integrating IPE and FPA: Towards a Joint Research Program
+ me
+DESCRIPTION:Event: 1–4 June 2027\nCity: Trieste\nFormat: In person\nhttps
+ ://ecpr.eu/Events/Event/WorkshopDetails/18142\nAlways check the details on
+  the organizer's website.
+URL:https://ecpr.eu/Events/Event/WorkshopDetails/18142
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Integrating IPE and FPA: Towards a Joint Re
+ search Programme
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Integrating IPE and FPA: Towards a Joint Re
+ search Programme
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Integrating IPE and FPA: Towards a Joint Res
+ earch Programme
+END:VALARM
+END:VEVENT
+END:VCALENDAR

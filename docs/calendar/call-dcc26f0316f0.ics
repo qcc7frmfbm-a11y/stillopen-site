@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dcc26f0316f0@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: 9th IFAC Conference on Nonlinear Model Predictive Control
+DESCRIPTION:Event: 13–16 September 2027\nCity: Hamburg\nFormat: In person
+ \nhttps://ifac-control.org/conferences/nmpc-2027/\nAlways check the detail
+ s on the organizer's website.
+URL:https://ifac-control.org/conferences/nmpc-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 9th IFAC Conference on Nonlinear Model Pred
+ ictive Control
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 9th IFAC Conference on Nonlinear Model Pred
+ ictive Control
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 9th IFAC Conference on Nonlinear Model Predi
+ ctive Control
+END:VALARM
+END:VEVENT
+END:VCALENDAR

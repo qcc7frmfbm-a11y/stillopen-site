@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2745f9f1f702@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: La vie parisienne mondiale : constructions et circulation
+ s transnationales des cultures imprimées du Gai Paris (1860-1960)
+DESCRIPTION:Event: 15 October 2027\nCity: Champs-sur-Marne\nFormat: In pers
+ on\nhttps://corpus.u-picardie.fr/actualites-corpus/cfp-vie-parisienne-mond
+ iale\nAlways check the details on the organizer's website.
+URL:https://corpus.u-picardie.fr/actualites-corpus/cfp-vie-parisienne-mondi
+ ale
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La vie parisienne mondiale : constructions 
+ et circulations transnationales des cultures imprimées du Gai Paris (1860
+ -1960)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La vie parisienne mondiale : constructions 
+ et circulations transnationales des cultures imprimées du Gai Paris (1860
+ -1960)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La vie parisienne mondiale : constructions e
+ t circulations transnationales des cultures imprimées du Gai Paris (1860-
+ 1960)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

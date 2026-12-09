@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-40d92a0788fa@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Network Biology
+DESCRIPTION:Event: 9–13 March 2027\nCity: Cold Spring Harbor Laboratory\n
+ Format: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=network\nAlwa
+ ys check the details on the organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=network
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Network Biology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Network Biology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Network Biology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

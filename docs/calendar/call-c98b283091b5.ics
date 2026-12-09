@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c98b283091b5@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Deadline: Zebrafish Neurobiology
+DESCRIPTION:Event: 17–20 November 2027\nCity: Cold Spring Harbor Laborato
+ ry\, New York\nFormat: In person\nhttps://meetings.cshl.edu/meetings.aspx?
+ meet=zebra\nAlways check the details on the organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=zebra
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Zebrafish Neurobiology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Zebrafish Neurobiology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Zebrafish Neurobiology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

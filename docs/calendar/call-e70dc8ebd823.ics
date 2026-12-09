@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e70dc8ebd823@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Mechanisms of Metabolic Signaling
+DESCRIPTION:Event: 17–21 May 2027\nCity: Switzerland\nhttps://meetings.cs
+ hl.edu/meetings.aspx?meet=metab\nAlways check the details on the organizer
+ 's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=metab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mechanisms of Metabolic Signaling
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mechanisms of Metabolic Signaling
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mechanisms of Metabolic Signaling
+END:VALARM
+END:VEVENT
+END:VCALENDAR

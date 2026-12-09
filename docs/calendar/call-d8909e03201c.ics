@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d8909e03201c@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: The Future of Human Rights\, Racial Justice Within and Am
+ ong Countries\, and Redressing the Lasting Consequences of Enslavement and
+  Colonialism
+DESCRIPTION:Event: 10–11 May 2027\nCity: Paris\nFormat: In person\nhttps:
+ //forms.gle/NA8mH1RUaYehGhbMA\nAlways check the details on the organizer's
+  website.
+URL:https://forms.gle/NA8mH1RUaYehGhbMA
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Future of Human Rights\, Racial Justice
+  Within and Among Countries\, and Redressing the Lasting Consequences of E
+ nslavement and Colonialism
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Future of Human Rights\, Racial Justice
+  Within and Among Countries\, and Redressing the Lasting Consequences of E
+ nslavement and Colonialism
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Future of Human Rights\, Racial Justice 
+ Within and Among Countries\, and Redressing the Lasting Consequences of En
+ slavement and Colonialism
+END:VALARM
+END:VEVENT
+END:VCALENDAR

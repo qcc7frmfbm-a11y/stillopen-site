@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cfb27a7a071b@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Social Insects
+DESCRIPTION:Event: 31 March – 3 April 2027\nCity: Mainz\nhttps://meetings
+ .cshl.edu/meetings.aspx?meet=insect\nAlways check the details on the organ
+ izer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=insect
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Social Insects
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Social Insects
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Social Insects
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e7e0a69f310c@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Kafka’s Visual Afterlives: Text-Image Relations and Tra
+ nscultural Circulation
+DESCRIPTION:Event: 29 September 2027\nCity: Geneva\nFormat: In person\nhttp
+ s://www.unige.ch/lettres/alman/de/recherche/laufende-projekte/kafkaesk-die
+ -visuelle-rezeption-von-franz-kafkas-literarischem-werk-ausserhalb-des-deu
+ tschen-sprachraums-1924-2024\nAlways check the details on the organizer's 
+ website.
+URL:https://www.unige.ch/lettres/alman/de/recherche/laufende-projekte/kafka
+ esk-die-visuelle-rezeption-von-franz-kafkas-literarischem-werk-ausserhalb-
+ des-deutschen-sprachraums-1924-2024
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Kafka’s Visual Afterlives: Text-Image Rel
+ ations and Transcultural Circulation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Kafka’s Visual Afterlives: Text-Image Rel
+ ations and Transcultural Circulation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Kafka’s Visual Afterlives: Text-Image Rela
+ tions and Transcultural Circulation
+END:VALARM
+END:VEVENT
+END:VCALENDAR

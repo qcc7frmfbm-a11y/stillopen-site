@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f21154d88375@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: Retroviruses
+DESCRIPTION:Event: 24–28 May 2027\nCity: Chicago\nFormat: In person\nhttp
+ s://meetings.cshl.edu/meetings.aspx?meet=retro\nAlways check the details o
+ n the organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=retro
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Retroviruses
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Retroviruses
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Retroviruses
+END:VALARM
+END:VEVENT
+END:VCALENDAR

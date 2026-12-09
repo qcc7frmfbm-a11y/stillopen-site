@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8f31fff05949@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Communicating Affective Temporalities: Making and Contest
+ ing Futures (and Pasts)
+DESCRIPTION:Event: 21–23 April 2027\nCity: Bremen\nFormat: In person\nhtt
+ ps://zemki.uni-bremen.de/en/event/communicating-affective-temporalities-ma
+ king-and-contesting-futures-and-pasts-2/\nAlways check the details on the 
+ organizer's website.
+URL:https://zemki.uni-bremen.de/en/event/communicating-affective-temporalit
+ ies-making-and-contesting-futures-and-pasts-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Communicating Affective Temporalities: Maki
+ ng and Contesting Futures (and Pasts)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Communicating Affective Temporalities: Maki
+ ng and Contesting Futures (and Pasts)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Communicating Affective Temporalities: Makin
+ g and Contesting Futures (and Pasts)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

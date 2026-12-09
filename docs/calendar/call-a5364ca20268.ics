@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a5364ca20268@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Time and the History of Philosophy
+DESCRIPTION:Event: 22–24 April 2027\nCity: Coventry\nFormat: In person\nh
+ ttps://bshp.org.uk/events/bshp-annual-conference/\nAlways check the detail
+ s on the organizer's website.
+URL:https://bshp.org.uk/events/bshp-annual-conference/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Time and the History of Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Time and the History of Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Time and the History of Philosophy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

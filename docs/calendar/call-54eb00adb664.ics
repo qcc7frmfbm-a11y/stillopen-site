@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-54eb00adb664@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Neoplatonism and Islamicate Philosophy
+DESCRIPTION:Event: 7–11 July 2027\nCity: Amsterdam\nFormat: In person\nht
+ tps://isnswebsite.wordpress.com/2026/08/24/announcement-for-the-isns-confe
+ rence-in-amsterdam-in-the-beginning-of-july/\nAlways check the details on 
+ the organizer's website.
+URL:https://isnswebsite.wordpress.com/2026/08/24/announcement-for-the-isns-
+ conference-in-amsterdam-in-the-beginning-of-july/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Neoplatonism and Islamicate Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Neoplatonism and Islamicate Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Neoplatonism and Islamicate Philosophy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

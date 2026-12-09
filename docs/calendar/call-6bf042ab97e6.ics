@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6bf042ab97e6@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Fourth annual Astropolitics Working Group workshop
+DESCRIPTION:Event: 15 January 2027\nCity: Milton Keynes\nFormat: In person\
+ nhttps://indico.bisa.ac.uk/event/727/\nAlways check the details on the org
+ anizer's website.
+URL:https://indico.bisa.ac.uk/event/727/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Fourth annual Astropolitics Working Group w
+ orkshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Fourth annual Astropolitics Working Group w
+ orkshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Fourth annual Astropolitics Working Group wo
+ rkshop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

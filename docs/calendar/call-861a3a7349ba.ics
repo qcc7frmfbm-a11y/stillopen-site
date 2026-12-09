@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-861a3a7349ba@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Deadline: Eukaryotic mRNA Processing
+DESCRIPTION:Event: 24–28 August 2027\nCity: Edinburgh\, UK\nhttps://meeti
+ ngs.cshl.edu/meetings.aspx?meet=rnapr\nAlways check the details on the org
+ anizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=rnapr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Eukaryotic mRNA Processing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Eukaryotic mRNA Processing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Eukaryotic mRNA Processing
+END:VALARM
+END:VEVENT
+END:VCALENDAR

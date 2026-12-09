@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-477653d30838@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: American Literature Association Conference
+DESCRIPTION:Event: 26–29 May 2027\nCity: Boston\nFormat: In person\nhttps
+ ://networks.h-net.org/group/announcements/20170607/william-dean-howells-so
+ ciety-american-literature-association\nAlways check the details on the org
+ anizer's website.
+URL:https://networks.h-net.org/group/announcements/20170607/william-dean-ho
+ wells-society-american-literature-association
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: American Literature Association Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: American Literature Association Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: American Literature Association Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

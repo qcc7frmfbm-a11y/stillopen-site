@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ec3dfc772d3b@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: GATHER - A Convening of Patient and Family Engaged Educat
+ ors
+DESCRIPTION:Event: 12 March 2027\nCity: Stanford\nFormat: In person\nhttps:
+ //med.stanford.edu/patientsandfamilies/gather--a-convening-of-patient---fa
+ mily-engaged-educators.html\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://med.stanford.edu/patientsandfamilies/gather--a-convening-of-pat
+ ient---family-engaged-educators.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: GATHER - A Convening of Patient and Family 
+ Engaged Educators
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: GATHER - A Convening of Patient and Family 
+ Engaged Educators
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: GATHER - A Convening of Patient and Family E
+ ngaged Educators
+END:VALARM
+END:VEVENT
+END:VCALENDAR

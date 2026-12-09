@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-38ee921c5446@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Beyond Cacicas: Indigenous\, Afro-Latin and Queer Subject
+ ivities against the Colonial Archive
+DESCRIPTION:Event: 1–3 September 2027\nCity: Leuven\nFormat: In person\nh
+ ttps://www.arts.kuleuven.be/lcla/news/call-for-papers-beyond-cacicas-indig
+ enous-afro-latin-and-queer-subjectivities-against-the-colonial-archive\nAl
+ ways check the details on the organizer's website.
+URL:https://www.arts.kuleuven.be/lcla/news/call-for-papers-beyond-cacicas-i
+ ndigenous-afro-latin-and-queer-subjectivities-against-the-colonial-archive
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Beyond Cacicas: Indigenous\, Afro-Latin and
+  Queer Subjectivities against the Colonial Archive
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Beyond Cacicas: Indigenous\, Afro-Latin and
+  Queer Subjectivities against the Colonial Archive
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Beyond Cacicas: Indigenous\, Afro-Latin and 
+ Queer Subjectivities against the Colonial Archive
+END:VALARM
+END:VEVENT
+END:VCALENDAR

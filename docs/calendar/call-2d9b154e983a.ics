@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2d9b154e983a@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Computational Social Science
+DESCRIPTION:Event: 23–25 June 2027\nCity: Mannheim\nFormat: In person\nht
+ tps://as27.soziologie.mzes.uni-mannheim.de/index.php/call-for-papers-and-r
+ egistration/\nAlways check the details on the organizer's website.
+URL:https://as27.soziologie.mzes.uni-mannheim.de/index.php/call-for-papers-
+ and-registration/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Computational Social Science
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Computational Social Science
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Computational Social Science
+END:VALARM
+END:VEVENT
+END:VCALENDAR

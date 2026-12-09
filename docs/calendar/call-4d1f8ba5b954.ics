@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4d1f8ba5b954@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Brisante Bilder. Perspektiven\, Krise und Potenziale hist
+ orischer Fotobestände aus kolonialen und Besatzungskontexten (1870-1918)
+DESCRIPTION:Event: 22–23 March 2027\nCity: Lübeck\nFormat: In person\nht
+ tps://skw.luebecker-museen.de/\nAlways check the details on the organizer'
+ s website.
+URL:https://skw.luebecker-museen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Brisante Bilder. Perspektiven\, Krise und P
+ otenziale historischer Fotobestände aus kolonialen und Besatzungskontexte
+ n (1870-1918)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Brisante Bilder. Perspektiven\, Krise und P
+ otenziale historischer Fotobestände aus kolonialen und Besatzungskontexte
+ n (1870-1918)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Brisante Bilder. Perspektiven\, Krise und Po
+ tenziale historischer Fotobestände aus kolonialen und Besatzungskontexten
+  (1870-1918)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

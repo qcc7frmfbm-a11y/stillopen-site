@@ -1,8 +1,8 @@
 {
   "version": "0.25.0",
-  "generated_at": "2026-12-08T23:32:22+00:00",
+  "generated_at": "2026-12-09T00:11:29+00:00",
   "crawled_at": "2026-12-08T12:34:21+00:00",
-  "today": "2026-12-08",
+  "today": "2026-12-09",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -866,32 +866,32 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 473
+      "n": 554
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 99
+      "n": 132
     },
     {
       "name": "Engineering and technology",
       "file": "calendar/engineering-and-technology.ics",
-      "n": 6
+      "n": 14
     },
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 25
+      "n": 35
     },
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 225
+      "n": 256
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 224
+      "n": 258
     }
   ],
   "feeds": [
@@ -921,266 +921,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "66d9d4cf6532",
-      "title": "TGA - Toward General Autoformalization at AAAI-27 Bridge",
-      "organizer": "AAAI.org",
-      "disciplines": [
-        "Mathematics",
-        "Computer and information sciences",
-        "Other social sciences"
-      ],
-      "event_start": "2027-02-16",
-      "event_end": "2027-02-17",
-      "submission_deadline": "2026-12-08",
-      "location": "Montréal",
-      "format": "In person",
-      "official_url": "https://openreview.net/group?id=AAAI.org/2027/Bridge/TGA",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
-      "status": "open",
-      "sources": [
-        {
-          "source": "uva_logic_list",
-          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
-          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12697",
-          "published_date": null
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": 750.0,
-      "fee_max": 1250.0,
-      "fee_currency": "USD",
-      "fee_source_url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/",
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Proof assistants",
-        "Logics and verification",
-        "Declarative languages",
-        "Planning",
-        "Ontologies",
-        "LLM-based approaches",
-        "Neuro-symbolic approaches",
-        "Semantic faithfulness",
-        "Evaluation metrics",
-        "Benchmarks",
-        "Interactive autoformalization systems",
-        "Cross-domain transfer",
-        "Cross-formalism transfer",
-        "Trustworthy AI",
-        "Medicine",
-        "Introductory tutorials",
-        "Invited perspectives",
-        "Hands-on activities",
-        "Posters",
-        "Demos",
-        "Lightning talks",
-        "Facilitated cross-community discussions",
-        "Computational Epistemic and Empirical Reasoning"
-      ],
-      "keywords": [
-        "autoformalization",
-        "formal languages",
-        "reasoning",
-        "verification",
-        "trustworthy ai",
-        "large language models",
-        "semantics",
-        "benchmarks",
-        "evaluation",
-        "transfer learning",
-        "knowledge representation",
-        "logic programming",
-        "planning",
-        "artificial intelligence",
-        "mathematics"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "64fba2f7fdc3",
-      "title": "Data Science and Artificial Intelligence in Oncology Conference",
-      "organizer": "AACR Cancer Data Science Task Force",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-03-04",
-      "event_end": "2027-03-07",
-      "submission_deadline": "2026-12-08",
-      "location": "San Francisco",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "title",
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "aacr_meetings",
-          "source_name": "AACR, American Association for Cancer Research (meetings)",
-          "url": "https://www.aacr.org/meeting/data-science/",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "AI applications in oncology",
-        "Real-world data analytics",
-        "Systems biology",
-        "AI-driven imaging",
-        "Causal dynamic models",
-        "Computational approaches for modeling cell plasticity",
-        "Disease trajectories",
-        "Big data integration",
-        "Benchmarking",
-        "Clinical trials",
-        "Functional precision medicine",
-        "Translation of AI-driven discoveries"
-      ],
-      "keywords": [
-        "oncology",
-        "data science",
-        "artificial intelligence",
-        "cancer research",
-        "clinical care",
-        "imaging",
-        "modeling",
-        "prediction",
-        "precision medicine",
-        "machine learning",
-        "bioinformatics",
-        "genomics",
-        "algorithms",
-        "statistics",
-        "computational biology"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "f8ca19caa9dc",
-      "title": "British Society for Ethical Theory",
-      "organizer": "British Society for Ethical Theory",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-07-19",
-      "event_end": "2027-07-20",
-      "submission_deadline": "2026-12-08",
-      "location": "Sheffield",
-      "format": "In person",
-      "official_url": "https://www.bset.org.uk/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/156569",
-          "published_date": null
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Value Theory"
-      ],
-      "keywords": [
-        "ethics",
-        "moral philosophy",
-        "value theory",
-        "early career",
-        "underrepresented groups",
-        "marginalized groups",
-        "philosophy",
-        "virtue ethics",
-        "metaethics",
-        "normative ethics",
-        "applied ethics",
-        "moral psychology",
-        "political philosophy",
-        "social ethics",
-        "contemporary ethics"
-      ],
-      "event_kind": "Conference"
-    },
     {
       "id": "01a516f0974a",
       "title": "PopGroup60",
@@ -2105,6 +1845,58 @@
         "social theory",
         "philosophy of mind"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "58afc90c33f5",
+      "title": "Janus-Faced Science: Models, Metaphors, and (Mis)representations",
+      "organizer": "Institute for the History and Philosophy of Science and Technology (IHPST) at the University of Toronto",
+      "disciplines": [
+        "History and archaeology",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-02",
+      "event_end": "2027-04-03",
+      "submission_deadline": "2026-12-11",
+      "location": "Ontario",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171805/extended-deadline-dec-11-janus-faced-science-models-metaphors-and",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -3418,6 +3210,57 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "520686ae1a8c",
+      "title": "Integrating IPE and FPA: Towards a Joint Research Programme",
+      "organizer": "ECPR",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-06-01",
+      "event_end": "2027-06-04",
+      "submission_deadline": "2026-12-14",
+      "location": "Trieste",
+      "format": "In person",
+      "official_url": "https://ecpr.eu/Events/Event/WorkshopDetails/18142",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ipsa_events",
+          "source_name": "IPSA (Events)",
+          "url": "https://www.ipsa.org/na/event/integrating-ipe-and-fpa-towards-joint-research-programme",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "db53979e2d86",
       "title": "Transatlantic Slavery and the Archive Conference",
       "organizer": "The National Archives",
@@ -3512,6 +3355,59 @@
         "materiality",
         "political science"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "54eb00adb664",
+      "title": "Neoplatonism and Islamicate Philosophy",
+      "organizer": "International Society for Neoplatonic Studies",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-07-07",
+      "event_end": "2027-07-11",
+      "submission_deadline": "2026-12-14",
+      "location": "Amsterdam",
+      "format": "In person",
+      "official_url": "https://isnswebsite.wordpress.com/2026/08/24/announcement-for-the-isns-conference-in-amsterdam-in-the-beginning-of-july/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/157277",
+          "published_date": null
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": "2026-10-12",
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Portuguese",
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -6089,6 +5985,60 @@
         "art history",
         "comparative education"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "8c2bddbbb849",
+      "title": "NEW DIRECTIONS IN TEACHING & LEARNING",
+      "organizer": "OXFORD BROOKES UNIVERSITY & AMPS",
+      "disciplines": [
+        "Educational sciences"
+      ],
+      "event_start": "2027-07-14",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2026-12-15",
+      "location": "Oxfordshire",
+      "format": "In person",
+      "official_url": "https://amps-research.com/oxford-teaching-learning/",
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20172183/cfp-new-directions-teaching-learning",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -8902,6 +8852,58 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "4f05c4a598ca",
+      "title": "Passion, Power, Paradox: Rethinking Love and Hate in Comparative Studies",
+      "organizer": "Florida Atlantic University’s Comparative Studies Student Association",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": "2027-02-13",
+      "submission_deadline": "2026-12-20",
+      "location": "Boca Raton",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "event_start_not_in_text"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110786",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "9744279b8b2a",
       "title": "Fordham Philosophy Graduate Student Conference: The Human Function",
       "organizer": "Department of Philosophy, Fordham University",
@@ -9163,6 +9165,58 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "dcc26f0316f0",
+      "title": "9th IFAC Conference on Nonlinear Model Predictive Control",
+      "organizer": "Hamburg University of Technology (TUHH)",
+      "disciplines": [
+        "Computer and information sciences",
+        "Chemical engineering"
+      ],
+      "event_start": "2027-09-13",
+      "event_end": "2027-09-16",
+      "submission_deadline": "2026-12-21",
+      "location": "Hamburg",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.917,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/nmpc-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "364d8acceb04",
       "title": "ESPAnet 2027 – Celebrating 25 Years of Social Policy Research in Europe",
       "organizer": "University of Antwerp",
@@ -9251,6 +9305,62 @@
         "political science"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "6bf042ab97e6",
+      "title": "Fourth annual Astropolitics Working Group workshop",
+      "organizer": "Astropolitics Working Group",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-01-15",
+      "event_end": "2027-01-15",
+      "submission_deadline": "2026-12-22",
+      "location": "Milton Keynes",
+      "format": "In person",
+      "official_url": "https://indico.bisa.ac.uk/event/727/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bisa",
+          "source_name": "BISA",
+          "url": "https://www.bisa.ac.uk/events/fourth-annual-astropolitics-working-group-workshop",
+          "published_date": "2026-12-07"
+        },
+        {
+          "source": "bisa_events",
+          "source_name": "BISA (events)",
+          "url": "https://www.bisa.ac.uk/members/working-groups/astropolitics/events/fourth-annual-astropolitics-working-group-workshop",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 54.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
     },
     {
       "id": "789227cf06fe",
@@ -10044,6 +10154,84 @@
       "event_kind": "Conference"
     },
     {
+      "id": "0ad28b617cdd",
+      "title": "INTERNATIONAL CONFERENCE on Rethinking Marginality Language, Literature, and Culture",
+      "organizer": "Department of English Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur & Department of English Nutan Adarsh Arts, Commerce & Smt. M. H. Wegad Science College, Umred, Nagpur",
+      "disciplines": [
+        "Other social sciences",
+        "Languages and literature (incl. linguistics)",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-02-27",
+      "event_end": "2027-02-28",
+      "submission_deadline": "2026-12-31",
+      "location": "Nagpur",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20172168/international-conference-rethinking-marginality-language-literature",
+          "published_date": null
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Theories of Marginality, Alterity, and Otherness",
+        "Marginality and Resistance",
+        "Multilingualism, Minority Languages and Linguistic Marginality",
+        "Dalit, Bahujan, Adivasi, and Indigenous Literatures",
+        "Translation, Comparative Literature, and Transnational Marginality"
+      ],
+      "keywords": [
+        "marginality",
+        "alterity",
+        "otherness",
+        "subaltern",
+        "linguistic marginality",
+        "colonialism",
+        "caste",
+        "intersectionality",
+        "disability",
+        "religion",
+        "language",
+        "ecology",
+        "postcolonialism",
+        "cultural studies",
+        "political theory"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "5429621c6ddf",
       "title": "German Evolution Meeting",
       "organizer": "Johannes Gutenberg University",
@@ -10730,6 +10918,57 @@
       "event_kind": "Conference"
     },
     {
+      "id": "a5364ca20268",
+      "title": "Time and the History of Philosophy",
+      "organizer": "British Society for the History of Philosophy",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-22",
+      "event_end": "2027-04-24",
+      "submission_deadline": "2026-12-31",
+      "location": "Coventry",
+      "format": "In person",
+      "official_url": "https://bshp.org.uk/events/bshp-annual-conference/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/157209",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "c1485f758202",
       "title": "Methods Matter! Methodological Perspectives on Postcolonial Provenance Research",
       "organizer": "German Lost ArtFoundation",
@@ -11183,6 +11422,56 @@
       "event_kind": null
     },
     {
+      "id": "779d9f2af0c1",
+      "title": "Formal Epistemology Workshop (FEW)",
+      "organizer": "University of Hong Kong (HKU) Department of Philosophy",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-06-18",
+      "event_end": "2027-06-20",
+      "submission_deadline": "2026-12-31",
+      "location": "Hong Kong",
+      "format": "In person",
+      "official_url": "https://cmt3.research.microsoft.com/FEW2027",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/155181",
+          "published_date": null
+        }
+      ],
+      "country": "Hong Kong",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "c1d11f8ea676",
       "title": "Objectivity across the Sciences",
       "organizer": "Center for Philosophy of Science, HKUST",
@@ -11588,6 +11877,56 @@
       "event_kind": "Conference"
     },
     {
+      "id": "9de951df9272",
+      "title": "Lecteur·ices entre manuscrit et écran : histoires, réalités (imaginées) et avenirs (incertains) de la lecture dans la Romania",
+      "organizer": "Université Justus-Liebig de Giessen",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-09-27",
+      "event_end": "2027-09-30",
+      "submission_deadline": "2026-12-31",
+      "location": "Giessen",
+      "format": "In person",
+      "official_url": "https://www.avldigital.de/de/vernetzen/fachinformationen/call-for-papers/readers-between-manuscript-and-screen-his-herstories-imagined-realities-and-uncertain-futures-of-reading-in-the-romania/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138374/lecteur-ices-entre-manuscrit-et-ecran-histoires-realites-imaginees-et.html",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "a24c20ebb3a7",
       "title": "Linguistic Variation in Romance-based Creole Languages",
       "organizer": "University of Gießen",
@@ -11678,6 +12017,63 @@
         "historical linguistics",
         "language contact"
       ],
+      "event_kind": null
+    },
+    {
+      "id": "ccd7103f3ee5",
+      "title": "AI & Relationships, Oxford Intersections: AI in Society",
+      "organizer": "Oxford Intersections",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-31",
+      "location": null,
+      "format": null,
+      "official_url": "https://academic.oup.com/intersections/pages/about",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/156129",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": null
     },
     {
@@ -12505,6 +12901,59 @@
       "event_kind": "Conference"
     },
     {
+      "id": "d1c35bcdc212",
+      "title": "PDES 2027",
+      "organizer": "Department of Cybernetics and Biomedical Engineering of the Faculty of Electrical Engineering and Computer Science, VSB Technical University of Ostrava",
+      "disciplines": [
+        "Computer and information sciences",
+        "Electrical, electronic and information engineering",
+        "Industrial biotechnology"
+      ],
+      "event_start": "2027-05-19",
+      "event_end": "2027-05-21",
+      "submission_deadline": "2027-01-01",
+      "location": "Ostrava",
+      "format": "In person",
+      "official_url": "https://www.pdes-conference.eu/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/pdes-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Czechia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "6fe27745069c",
       "title": "Analytic Approaches to the History of Philosophy",
       "organizer": "Departments of Philosophy at Middle East Technical University (Ankara), Bilkent University (Ankara), and Koç University (Istanbul)",
@@ -12879,6 +13328,57 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "de44dec27556",
+      "title": "Philanthropy Research in Progress: An International PhD Workshop from PhDs for PhDs",
+      "organizer": "University of Basel Center for Philanthropy Studies (CEPS)",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-04-01",
+      "event_end": "2027-04-02",
+      "submission_deadline": "2027-01-03",
+      "location": "Basel",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "istr_calls",
+          "source_name": "ISTR (calls for contributions)",
+          "url": "https://www.istr.org/news/738468/CEPS-PhD-Workshop---Calls-for-Papers.htm",
+          "published_date": null
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "47302d26526b",
       "title": "28th Workshop on Structure and Constituency in Languages of the Americas",
       "organizer": "University of California, Berkeley",
@@ -13221,6 +13721,58 @@
       "event_kind": "Conference"
     },
     {
+      "id": "41aca0e8d679",
+      "title": "3rd Annual Global French Studies Symposium & Film Festival",
+      "organizer": "University of Central Arkansas",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-03-12",
+      "event_end": "2027-03-13",
+      "submission_deadline": "2027-01-04",
+      "location": "Conway",
+      "format": "In person",
+      "official_url": "https://uca.edu/sll/third-annual-global-french-studies-symposium-film-festival/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138404/3rd-annual-global-french-studies-symposium-amp-film-festival-university-of.html",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "442e44710e20",
       "title": "Numerical optimal transport",
       "organizer": "Isaac Newton Institute for Mathematical Sciences",
@@ -13539,6 +14091,58 @@
         "colonial history",
         "medical anthropology"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b7c3b4fbdb28",
+      "title": "Panel ENVI003 \"Landscape as a meeting ground? Interdisciplinary approaches to environmental dynamics in Africa.\"",
+      "organizer": "11th European Conference of African Studies (ECAS 2027): African Prisms",
+      "disciplines": [
+        "Environmental biotechnology",
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-06-30",
+      "event_end": "2027-07-03",
+      "submission_deadline": "2027-01-04",
+      "location": "Lisbon",
+      "format": "In person",
+      "official_url": "https://nomadit.co.uk/conference/ecas2027/panel/20466",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171851/cfp-ecas-2027-lisbon-panel-envi003-landscape-meeting-ground",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -14377,6 +14981,57 @@
       "event_kind": null
     },
     {
+      "id": "694706c901af",
+      "title": "PAMBA 2027",
+      "organizer": "Philosophy of Animal Minds and Behaviour Association (PAMBA)",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-27",
+      "event_end": "2027-04-29",
+      "submission_deadline": "2027-01-07",
+      "location": "University of Warwick",
+      "format": "In person",
+      "official_url": "https://www.the-pamba.com/events",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/153509",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "e993beddd7d1",
       "title": "Berkeley/Stanford Computational Mechanics Festival (CompFest)",
       "organizer": "Mechanics and Computation",
@@ -14530,6 +15185,132 @@
         "colonialism",
         "material culture"
       ],
+      "event_kind": null
+    },
+    {
+      "id": "19485bf6210b",
+      "title": "Probabilistic Modeling in Genomics",
+      "organizer": "Nandita Garud, University of California, Los Angeles Adam Siepel, Cold Spring Harbor Laboratory Yun Song, University of California, Berkeley",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-01",
+      "event_end": "2027-03-04",
+      "submission_deadline": "2027-01-08",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=probgen",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Inference and Application of ARGs",
+        "Machine Learning in Genomics",
+        "Phylogenetics and Evolutionary Dynamics",
+        "Population and Statistical Genomics",
+        "Probabilistic Models of Cell Systems",
+        "Quantitative Genetics and Association Mapping"
+      ],
+      "keywords": [
+        "probabilistic modeling",
+        "genomics",
+        "machine learning",
+        "phylogenetics",
+        "evolutionary dynamics",
+        "population genetics",
+        "statistical genetics",
+        "cell systems",
+        "quantitative genetics",
+        "association mapping",
+        "args",
+        "bioinformatics",
+        "computational biology",
+        "systems biology",
+        "genetics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "40d92a0788fa",
+      "title": "Network Biology",
+      "organizer": "Pedro Beltrao, Institute of Molecular Systems Biology (ETHZ), Switzerland Mikko Taipale, University of Toronto, Canada Jolanda van Leeuwen , UMass Chan Medical School",
+      "disciplines": [
+        "Computer and information sciences",
+        "Biological sciences",
+        "Other social sciences"
+      ],
+      "event_start": "2027-03-09",
+      "event_end": "2027-03-13",
+      "submission_deadline": "2027-01-08",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=network",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": null
     },
     {
@@ -15494,7 +16275,7 @@
         "format"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "status": "open",
       "sources": [
         {
@@ -15502,6 +16283,12 @@
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138197/global-indigeneity-roots-and-futures-in-the-arts.html",
           "published_date": "2026-11-27"
+        },
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449311",
+          "published_date": "2026-12-08"
         }
       ],
       "country": "France",
@@ -16729,6 +17516,60 @@
       "event_kind": "Conference"
     },
     {
+      "id": "bff74654e4e0",
+      "title": "2027 CSAS Annual Spring Symposium",
+      "organizer": "Center for South Asian Studies, University of Hawaiʻi at Mānoa",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-04-15",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2027-01-11",
+      "location": "Hawaii",
+      "format": "Online",
+      "official_url": "https://manoa.hawaii.edu/csas/spring-symposium/spring-2027-symposium/call-for-papers.php",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20170533/2027-csas-annual-spring-symposium-call-papers",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "46966064fde8",
       "title": "University:Future Festivals 2027",
       "organizer": "University:Future Festivals",
@@ -17487,6 +18328,66 @@
       "event_kind": "Conference"
     },
     {
+      "id": "477653d30838",
+      "title": "American Literature Association Conference",
+      "organizer": "American Literature Association",
+      "disciplines": [
+        "Media and communications",
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-29",
+      "submission_deadline": "2027-01-14",
+      "location": "Boston",
+      "format": "In person",
+      "official_url": "www.americanliteratureassociation.org",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20170607/william-dean-howells-society-american-literature-association",
+          "published_date": null
+        },
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110822",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "9dd78b9854ec",
       "title": "2027 Inter-Asian Perspectives Virtual Symposium Series",
       "organizer": "Inter-Asian Perspectives Work Group (IAP) at the CUNY Graduate Center",
@@ -17650,6 +18551,109 @@
       "event_kind": "Conference"
     },
     {
+      "id": "c0ff147838ce",
+      "title": "11th Annual Global Souths Conference",
+      "organizer": "Department of English, University of Louisiana at Lafayette",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-03-04",
+      "event_end": "2027-03-06",
+      "submission_deadline": "2027-01-15",
+      "location": "Lafayette",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110776",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b4e78dde6fe2",
+      "title": "Subversive Statistics: Numbers, Power, and Dissent in the Long Nineteenth Century",
+      "organizer": "Democracy in History Work Group, Democracy Institute, Central European University",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-03-04",
+      "event_end": "2027-03-05",
+      "submission_deadline": "2027-01-15",
+      "location": "Budapest",
+      "format": "Hybrid",
+      "official_url": "https://democracyinstitute.ceu.edu/articles/call-papers-subversive-statistics",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166107",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Hungary",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "cb235373586b",
       "title": "Conversations 2027",
       "organizer": "Diversity and Equity Committee (DEC) of Dalhousie University's School of Social Work",
@@ -17742,6 +18746,172 @@
         "comparative politics"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "32272cfa441d",
+      "title": "Women who Create: The Feminine and the Arts",
+      "organizer": "London Arts-Based Research Centre",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-03-13",
+      "event_end": "2027-03-15",
+      "submission_deadline": "2027-01-15",
+      "location": "Oxford",
+      "format": "Hybrid",
+      "official_url": "https://forms.gle/ncHguxFZYTdogNf4A",
+      "site_is_form": true,
+      "confidence": 0.967,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110765",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 100.0,
+      "fee_max": 195.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "The feminine in creative non-fiction",
+        "Surrealism and magical realism",
+        "Portrayal of the female experience in popular culture",
+        "The feminine in spirituality",
+        "The feminine in nature",
+        "Gender bias and underrepresentation of women",
+        "The female body",
+        "Female sexuality",
+        "LGBTQ studies in the arts",
+        "The feminine in production",
+        "The maternal",
+        "Archetypes of the feminine",
+        "Goddesses, muses, and classicist influences of women in art",
+        "Gender motifs in poetry, fiction, nonfiction",
+        "The concept of displacement and female creatives",
+        "Women in translation",
+        "The concept of liberty",
+        "Identity",
+        "History through the creative depictions of women",
+        "Psychology",
+        "Daughters, sisters, spouses",
+        "Women and science fiction",
+        "The art of writing letters",
+        "Biography/autobiography",
+        "Poetry and gender”,"
+      ],
+      "keywords": [
+        "femininity",
+        "women's creativity",
+        "gender studies",
+        "female experience",
+        "artistic expression",
+        "popular culture",
+        "female body",
+        "lgbtq",
+        "archetypes",
+        "identity",
+        "history",
+        "psychology",
+        "translation",
+        "science fiction",
+        "autobiography"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "0914d5c73836",
+      "title": "Ubiquitin and Ubiquitin-Like Modifiers: Mechanisms, Biology, and Therapeutics",
+      "organizer": "Sichen (Susan) Shao, Harvard Medical School Nicolas Thomä , EPFL, Lausanne, Switzerland Achim Werner , NIDCR, National Institutes of Health",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-15",
+      "event_end": "2027-03-19",
+      "submission_deadline": "2027-01-15",
+      "location": "Lausanne, Switzerland",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=ubiq",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "DNA Repair and Ubiquitins Targeted Protein Degradation",
+        "Ubiquitin Signaling in Health and Disease",
+        "Protein Quality Control",
+        "Autophagy"
+      ],
+      "keywords": [
+        "ubiquitin",
+        "ubiquitin-like modifiers",
+        "protein degradation",
+        "dna repair",
+        "protein quality control",
+        "autophagy",
+        "signaling pathways",
+        "health and disease",
+        "molecular biology",
+        "protein structure",
+        "protein regulation",
+        "targeted degradation",
+        "molecular mechanisms",
+        "therapeutic targets",
+        "proteomics"
+      ],
+      "event_kind": null
     },
     {
       "id": "fbc321a2cc72",
@@ -17979,6 +19149,80 @@
       "event_kind": "Conference"
     },
     {
+      "id": "0864b5d680db",
+      "title": "Nucleic Acid Therapies",
+      "organizer": "Steven Dowdy , University of California, San Diego Aurelie Goyenvalle , University of Versailles, France Muthiah (Mano) Manoharan, Alnylam",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-22",
+      "event_end": "2027-03-25",
+      "submission_deadline": "2027-01-15",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=nat",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Mechanistics",
+        "Structure",
+        "Chemistry",
+        "Delivery",
+        "Pre-Clinical",
+        "New Modalities and Applications"
+      ],
+      "keywords": [
+        "nucleic acids",
+        "oligonucleotides",
+        "therapeutic approaches",
+        "rna therapies",
+        "gene therapy",
+        "drug delivery",
+        "molecular biology",
+        "chemistry",
+        "structural biology",
+        "clinical trials",
+        "neuroscience",
+        "mechanism of action",
+        "biotechnology",
+        "molecular medicine",
+        "pharmacology"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "433836f4581b",
       "title": "Name Studies 2027",
       "organizer": "SNSBI and other onomastic societies",
@@ -18063,6 +19307,57 @@
         "anthroponymy"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "cfb27a7a071b",
+      "title": "Social Insects",
+      "organizer": "Susanne Foitzik, Johannes Gutenberg University Mainz, Germany Daniel Kronauer, The Rockefeller University Floria Mora-Kepfer Uy, University of Rochester Clare Rittschof, University of Kentucky",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-31",
+      "event_end": "2027-04-03",
+      "submission_deadline": "2027-01-15",
+      "location": "Mainz",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=insect",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
     },
     {
       "id": "96aaf97e4d4a",
@@ -18601,6 +19896,58 @@
         "evolutionary biology"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "8f31fff05949",
+      "title": "Communicating Affective Temporalities: Making and Contesting Futures (and Pasts)",
+      "organizer": "European Communication Research and Education Association",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "Media and communications"
+      ],
+      "event_start": "2027-04-21",
+      "event_end": "2027-04-23",
+      "submission_deadline": "2027-01-15",
+      "location": "Bremen",
+      "format": "In person",
+      "official_url": "https://zemki.uni-bremen.de/en/event/communicating-affective-temporalities-making-and-contesting-futures-and-pasts-2/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ecrea_events",
+          "source_name": "ECREA (events)",
+          "url": "https://www.ecrea.eu/event-6948447",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
     },
     {
       "id": "7b9182c1aa55",
@@ -20115,6 +21462,56 @@
       "event_kind": null
     },
     {
+      "id": "eb33c445cf6e",
+      "title": "6th Asian Economic Development Conference (AEDC 2027)",
+      "organizer": "Asian Development Bank (ADB), Asian Development Bank Institute (ADBI), Lee Kuan Yew School of Public Policy at the National University of Singapore",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-07-01",
+      "event_end": "2027-07-02",
+      "submission_deadline": "2027-01-15",
+      "location": "Singapore",
+      "format": "In person",
+      "official_url": "https://adb.eventsair.com/asian-economic-development-conference-2027/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "istr_calls",
+          "source_name": "ISTR (calls for contributions)",
+          "url": "https://www.istr.org/news/740016/CFP-6th-Asian-Economic-Development-Conference-AEDC-2027.htm",
+          "published_date": null
+        }
+      ],
+      "country": "Singapore",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "0de805836541",
       "title": "Social Policy in an Age of Uncertainty: European and Global Perspectives",
       "organizer": "International Network for Social Policy Teaching and Research and the European Network for Social Policy Analysis (ESPAnet)",
@@ -20198,6 +21595,59 @@
       "event_kind": "Conference"
     },
     {
+      "id": "431ad43be1a2",
+      "title": "Panel at ISECS (Zaragoza, 12-16 Jul 27)",
+      "organizer": "University of Zaragoza",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-07-12",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2027-01-15",
+      "location": "Zaragoza",
+      "format": "In person",
+      "official_url": "https://www.isecs-zaragoza2027.net/en/en-home/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "arthist",
+          "source_name": "ArtHist.net",
+          "url": "https://arthist.net/archive/58105",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": 180.0,
+      "fee_max": 295.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Spanish",
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "98f1c7e5a327",
       "title": "BSHS Conference 2027",
       "organizer": "British Society for the History of Science",
@@ -20275,6 +21725,59 @@
         "intellectual history",
         "cultural history"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "36ffc4b95302",
+      "title": "European Conference on South Asian Studies (ECSAS): Healing, Healers, and the Healed - Authority, the Body, and Medical Knowledge in South Asia",
+      "organizer": "European Conference on South Asian Studies (ECSAS)",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-07-28",
+      "event_end": "2027-07-31",
+      "submission_deadline": "2027-01-15",
+      "location": "Poznań",
+      "format": "In person",
+      "official_url": "https://www.ecsas2027.com/call-for-papers/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20171885/cfp-european-conference-south-asian-studies-ecsas-healing-healers-and",
+          "published_date": null
+        }
+      ],
+      "country": "Poland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": 360.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -21950,6 +23453,56 @@
       "event_kind": null
     },
     {
+      "id": "ec3dfc772d3b",
+      "title": "GATHER - A Convening of Patient and Family Engaged Educators",
+      "organizer": "Stanford Division of Primary Care and Population Health",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-03-12",
+      "event_end": "2027-03-12",
+      "submission_deadline": "2027-01-22",
+      "location": "Stanford",
+      "format": "In person",
+      "official_url": "https://med.stanford.edu/patientsandfamilies/gather--a-convening-of-patient---family-engaged-educators.html",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "stanford_conferences",
+          "source_name": "Stanford Events (conferences and symposia)",
+          "url": "https://events.stanford.edu/event/gather-a-convening-of-patient-and-family-engaged-educators",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "7dfc76477466",
       "title": "Tote Tiere und (gestörte) Ordnung im Bild der Frühen Neuzeit",
       "organizer": "Robert Bauernfeind; Dorothee Fischer-Kuklau",
@@ -22046,6 +23599,59 @@
         "political iconography"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "d3f1efdf4702",
+      "title": "Brain Barriers",
+      "organizer": "Ayal Ben-Zvi, Hebrew University of Jerusalem, Israel Caroline Menard, Universite Laval/CERVO Brain Research Center, Canada Natasha O'Brown, Rutgers University Baptiste Lacoste, University of Ottawa, Canada",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-04-06",
+      "event_end": "2027-04-10",
+      "submission_deadline": "2027-01-22",
+      "location": "Cold Spring Harbor",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=bbb",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
     },
     {
       "id": "edb5b0d0f5ee",
@@ -22283,6 +23889,61 @@
       "event_kind": "Conference"
     },
     {
+      "id": "48bb47125fad",
+      "title": "ADHS 2027",
+      "organizer": "IFAC",
+      "disciplines": [
+        "Computer and information sciences",
+        "Electrical, electronic and information engineering",
+        "Mechanical engineering",
+        "Other social sciences"
+      ],
+      "event_start": "2027-07-21",
+      "event_end": "2027-07-23",
+      "submission_deadline": "2027-01-22",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/adhs-2027/",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "c518bc200a33",
       "title": "Fair Share? Intergenerational Justice in Transnational Perspective",
       "organizer": "German Historical Institute, Pacific Office at UC Berkeley",
@@ -22366,6 +24027,57 @@
       "event_kind": "Conference"
     },
     {
+      "id": "d8909e03201c",
+      "title": "The Future of Human Rights, Racial Justice Within and Among Countries, and Redressing the Lasting Consequences of Enslavement and Colonialism",
+      "organizer": "Global Network for the Study of Africans and People of African Descent (G-SAP), United Nations Permanent Forum on People of African Descent (PFPAD), United Nations Working Group of Experts on People of African Descent (WGEPAD), United Nations Educational, Scientific and Cultural Organization (UNESCO)",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-05-10",
+      "event_end": "2027-05-11",
+      "submission_deadline": "2027-01-24",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": "https://forms.gle/NA8mH1RUaYehGhbMA",
+      "site_is_form": true,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20171868/call-papers-future-human-rights-racial-justice-within-and-among",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "db1bb3eb5400",
       "title": "Wilson College Humanities Conference: The Human in the Humanities",
       "organizer": "Wilson College",
@@ -22442,6 +24154,57 @@
         "aesthetics"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "4d1f8ba5b954",
+      "title": "Brisante Bilder. Perspektiven, Krise und Potenziale historischer Fotobestände aus kolonialen und Besatzungskontexten (1870-1918)",
+      "organizer": "Sammlung Kulturen der Welt Lübeck; Zentrum für Kulturwissenschaftliche Forschung Lübeck (ZKFL)",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-03-22",
+      "event_end": "2027-03-23",
+      "submission_deadline": "2027-01-25",
+      "location": "Lübeck",
+      "format": "In person",
+      "official_url": "https://skw.luebecker-museen.de/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166115",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
     },
     {
       "id": "e3bcd12cd799",
@@ -22710,6 +24473,58 @@
         "digital platforms",
         "political science"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "dc383dd303bc",
+      "title": "MICNON 2027",
+      "organizer": "IFAC",
+      "disciplines": [
+        "Other engineering and technologies"
+      ],
+      "event_start": "2027-09-06",
+      "event_end": "2027-09-10",
+      "submission_deadline": "2027-01-25",
+      "location": "Eindhoven",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "organizer",
+        "event_start"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/micnon-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -23082,6 +24897,62 @@
       "event_kind": "Conference"
     },
     {
+      "id": "38b39ad8c3ad",
+      "title": "The Global War of Discourses in AI Governance",
+      "organizer": "ICPP8",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-29",
+      "submission_deadline": "2027-01-29",
+      "location": "Rennes",
+      "format": "Hybrid",
+      "official_url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449576",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "aaed7af7509f",
       "title": "110th Workshop on General Algebra",
       "organizer": "TU Dresden",
@@ -23160,6 +25031,57 @@
         "discrete mathematics"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "95e22f2db9d2",
+      "title": "Fifty Years of Molecular Neuroscience: From Channels to Optogenetics",
+      "organizer": "Cold Spring Harbor Laboratory",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-14",
+      "event_end": "2027-04-17",
+      "submission_deadline": "2027-01-29",
+      "location": "Cold Spring Harbor, New York",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=biohist",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
     },
     {
       "id": "3f19a3eac305",
@@ -24036,6 +25958,56 @@
       "event_kind": "Conference"
     },
     {
+      "id": "daca6f6e547e",
+      "title": "La pensée critique face aux pratiques scientifiques : trans/interdisciplinarité et humanités numériques",
+      "organizer": "Département de Langues, Humanités et Gestion",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-04-27",
+      "event_end": "2027-04-29",
+      "submission_deadline": "2027-01-30",
+      "location": "Kénitra",
+      "format": "In person",
+      "official_url": "https://colloquepenscritique.com",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449722",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Morocco",
+      "region": "Middle East & North Africa",
+      "fee_min": 40.0,
+      "fee_max": 60.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "c2aa07601073",
       "title": "The Problem of Piracy V: An Interdisciplinary Conference on Plunder by Sea across the World from the Ancient to the Modern",
       "organizer": "University of Strathclyde",
@@ -24119,6 +26091,61 @@
         "history",
         "cultural studies"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "c7c9eb504212",
+      "title": "Bicentenaire de la Société des concerts du Conservatoire",
+      "organizer": "Conservatoire de Paris",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": null,
+      "event_end": "2028-03-18",
+      "submission_deadline": "2027-01-30",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format",
+        "official_url",
+        "event_start_not_in_text"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449429",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -24461,6 +26488,59 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "8a3e5212ad17",
+      "title": "The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics",
+      "organizer": "The University of Florida Critical Theory Reading Group",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "Other humanities"
+      ],
+      "event_start": "2027-04-22",
+      "event_end": "2027-04-24",
+      "submission_deadline": "2027-01-31",
+      "location": "Gainesville",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110795",
+          "published_date": "2026-12-02"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "c109ab290712",
       "title": "ifo Dresden Workshop on Macroeconomics and International Finance 2027",
       "organizer": "ifo Institute, Dresden Branch",
@@ -24701,6 +26781,55 @@
         "game theory"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "faa7e4d01b4e",
+      "title": "le visible comme terrain, l’audiovisuel comme médium",
+      "organizer": "Université de Poitiers, laboratoire FoReLLIS",
+      "disciplines": [
+        "Arts (incl. art history, performing arts and music)"
+      ],
+      "event_start": "2027-05-04",
+      "event_end": "2027-05-04",
+      "submission_deadline": "2027-01-31",
+      "location": "Poitiers",
+      "format": "In person",
+      "official_url": "https://forellis.labo.univ-poitiers.fr/appel-a-communication-journee-detude-clement-cogitore-le-visible-comme-terrain-laudiovisuel-comme-medium/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138397/clement-cogitore-le-visible-comme-terrain-l-audiovisuel-comme-medium.html",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
     },
     {
       "id": "842c372f8674",
@@ -25148,6 +27277,57 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "8244d3a0c3a6",
+      "title": "EDT 2027",
+      "organizer": "University of Bern",
+      "disciplines": [
+        "Other medical sciences"
+      ],
+      "event_start": "2027-06-07",
+      "event_end": "2027-06-08",
+      "submission_deadline": "2027-01-31",
+      "location": "Bern",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/edt-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "bc24fac99ec2",
       "title": "Creative Resistance: Disability and Aesthetics",
       "organizer": "University of Oxford",
@@ -25226,6 +27406,108 @@
         "design"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "e29cf79c98a9",
+      "title": "15. Kartengeschichtliches Kolloquium",
+      "organizer": "Christoph Mauntel, Historisches Seminar - Geschichte des Mittelalters, Universität Osnabrück",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-06-11",
+      "event_end": "2027-06-12",
+      "submission_deadline": "2027-01-31",
+      "location": "Osnabrück",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166119",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
+      "id": "da6dde90879a",
+      "title": "Écritures, réseaux et engagement des femmes en Italie entre 19e et 20e siècle",
+      "organizer": "Université Grenoble Alpes",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-06-14",
+      "event_end": "2027-06-15",
+      "submission_deadline": "2027-01-31",
+      "location": "Grenoble",
+      "format": "In person",
+      "official_url": "https://anr.fr/Projet-ANR-26-CE54-1623",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138391/workshop-ecritures-reseaux-et-engagement-des-femmes-en-italie-entre.html",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Italian",
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
     },
     {
       "id": "b032849f9b09",
@@ -25391,6 +27673,88 @@
         "time series",
         "data analysis",
         "governance"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "2d9b154e983a",
+      "title": "Computational Social Science",
+      "organizer": "Academy of Sociology",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-06-23",
+      "event_end": "2027-06-25",
+      "submission_deadline": "2027-01-31",
+      "location": "Mannheim",
+      "format": "In person",
+      "official_url": "https://as27.soziologie.mzes.uni-mannheim.de/index.php/call-for-papers-and-registration/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "mail:9f89d59d-845f-4678-a326-e0679a47c274@sowi.uni-stuttgart.de",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 50.0,
+      "fee_max": 350.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Computational research on inequality, culture, politics, organizations, science",
+        "Social network analysis, agent-based modeling, and simulation",
+        "Computational analysis of text, images, audio, video, and multimodal data",
+        "Machine learning and artificial intelligence",
+        "Digital trace data, data donation",
+        "Measurement, validity, generalizability, reproducibility, research ethics",
+        "Contemporary societal challenges",
+        "Analytical theory building and explanation",
+        "Data, methods, AI and computational sociology",
+        "Scientific integrity and research practice",
+        "Academic freedom, public relevance and political pressure",
+        "Teaching and the future of sociological training"
+      ],
+      "keywords": [
+        "inequality",
+        "culture",
+        "politics",
+        "organizations",
+        "science",
+        "social networks",
+        "agent-based modeling",
+        "text analysis",
+        "machine learning",
+        "digital data",
+        "reproducibility",
+        "artificial intelligence",
+        "polarization",
+        "migration",
+        "political science"
       ],
       "event_kind": "Conference"
     },
@@ -27291,6 +29655,57 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "89c4bc657c7c",
+      "title": "Dramaturgies ouvrières (XIXe-XXIe s.). L’usine en scène. Représenter et incarner le travail ouvrier dans le texte et sur scène",
+      "organizer": "Université de Reims Champagne-Ardenne",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-05-27",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2027-02-01",
+      "location": "Troyes",
+      "format": "In person",
+      "official_url": "https://ent.univ-reims.fr/",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138370/dramaturgies-ouvrieres-xixe-xxie-siecles-l-usine-en-scene-representer-et-incarner-le.html",
+          "published_date": "2026-12-06"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "727758444b65",
       "title": "Cycling towards fate: cell-cycle control in development",
       "organizer": "EMBO",
@@ -28523,6 +30938,60 @@
       "event_kind": "Conference"
     },
     {
+      "id": "eac7fe075870",
+      "title": "13th IFAC Symposium on Control of Power and Energy Systems (CPES 2027)",
+      "organizer": "International Federation of Automatic Control (IFAC), SRAIT, Technical University of Cluj-Napoca",
+      "disciplines": [
+        "Computer and information sciences",
+        "Other engineering and technologies",
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-12",
+      "submission_deadline": "2027-02-02",
+      "location": "Cluj-Napoca",
+      "format": "In person",
+      "official_url": "https://cpes2027.org/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/cpes-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Romania",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "8cd4b1250e32",
       "title": "11th Annual Conference on the History of Recent Social Science (HISRESS)",
       "organizer": "Institut für Geschichte, Universität Wien",
@@ -28763,6 +31232,108 @@
         "power",
         "belief"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "5dbcd70495d9",
+      "title": "Systems Immunology",
+      "organizer": "Menna Clatworthy, University of Cambridge, UK Rachel Gottschalk , University of Pittsburgh Alexander Hoffmann, University of California, Los Angeles Shai Shen-Orr , Technion-Israel Institute of Technology, Israel",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-27",
+      "event_end": "2027-05-01",
+      "submission_deadline": "2027-02-05",
+      "location": "Cambridge, UK",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=sysimm",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "421f546d2ab1",
+      "title": "New Researchers in Maritime History Conference",
+      "organizer": "British Commission for Maritime History (BCMH), National Maritime Museum in Greenwich",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-05-14",
+      "event_end": "2027-05-15",
+      "submission_deadline": "2027-02-05",
+      "location": "Greenwich",
+      "format": "In person",
+      "official_url": "https://www.maritimehistory.org.uk/new-researchers/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rhs_calendar",
+          "source_name": "Royal Historical Society (calendar)",
+          "url": "https://royalhistsoc.org/calendar/new-researchers-in-maritime-history-conference-call-for-papers/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -29529,6 +32100,57 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "f4c5a1bcf0d1",
+      "title": "Telomeres & Telomerase",
+      "organizer": "Peter Baumann, Institute of Molecular Biology, Germany Eros Lazzerini Denchi, National Cancer Institute Hilda Pickett, Children's Medical Research Institute, Australia",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-05-04",
+      "event_end": "2027-05-08",
+      "submission_deadline": "2027-02-12",
+      "location": "Germany",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=telo",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "3a2f3ad20290",
       "title": "Sociology of Religion Annual Conference 2027",
       "organizer": "BSA Sociology of Religion Study Group",
@@ -30234,7 +32856,7 @@
         "format"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "status": "open",
       "sources": [
         {
@@ -30242,6 +32864,12 @@
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138200/l-infra-ordinaire-dans-les-pratiques-langagieres-litteraires-artistiques-et-didactiques.html",
           "published_date": "2026-11-28"
+        },
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449409",
+          "published_date": "2026-12-07"
         }
       ],
       "country": "Tunisia",
@@ -31547,6 +34175,58 @@
       "event_kind": "Conference"
     },
     {
+      "id": "ae38305f91dd",
+      "title": "Humanités en mutation : savoirs, pratiques et perspectives à l’ère des transformations globales",
+      "organizer": "Laboratoire Dynamique des Langues et Discours (LADYLAD) en partenariat avec l'Université Félix Houphouët-Boigny et la Sapienza Università di Roma",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-04-15",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2027-02-18",
+      "location": "Abidjan-Cocody",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449077",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Côte d’Ivoire",
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "a49827625670",
       "title": "Parallel (Hi)Stories? Memory Activism among Jewish and Non-Jewish Victims of National Socialism and the Holocaust After World War II",
       "organizer": "The Fortunoff Video Archive",
@@ -31704,6 +34384,81 @@
         "financial stability",
         "political science",
         "economics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "2ed104fd3474",
+      "title": "Biology of Genomes",
+      "organizer": "Alexis Battle, Johns Hopkins University Yoav Gilad, University of Chicago Matthew Meyerson, Dana-Farber Cancer Institute Sohini Ramachandran, Brown University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-05-11",
+      "event_end": "2027-05-15",
+      "submission_deadline": "2027-02-19",
+      "location": "Chicago",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=genome",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Population Genomics",
+        "Evolutionary & Non-human Genomics",
+        "Cancer Genomics",
+        "Computational & Statistical Genomics",
+        "Complex Traits & Genomic Medicine",
+        "Functional Genomics",
+        "Emerging Methods & Technologies",
+        "Ethical, Legal, and Social Implications (ELSI)"
+      ],
+      "keywords": [
+        "genomes",
+        "evolution",
+        "genetics",
+        "cancer",
+        "computation",
+        "medicine",
+        "function",
+        "ethics",
+        "population",
+        "disease",
+        "expression",
+        "ecology",
+        "technology",
+        "genomic",
+        "molecular"
       ],
       "event_kind": "Conference"
     },
@@ -32038,6 +34793,59 @@
         "topology"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "e70dc8ebd823",
+      "title": "Mechanisms of Metabolic Signaling",
+      "organizer": "Bart Deplancke, EPFL, Switzerland Sarah-Maria Fendt , VIB-KU Leuven, Belgium Deborah Muoio, Duke University School of Medicine",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-05-17",
+      "event_end": "2027-05-21",
+      "submission_deadline": "2027-02-26",
+      "location": "Switzerland",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=metab",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
     },
     {
       "id": "a88ade388463",
@@ -33460,6 +36268,58 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "38ee921c5446",
+      "title": "Beyond Cacicas: Indigenous, Afro-Latin and Queer Subjectivities against the Colonial Archive",
+      "organizer": "Faculty of Arts, KU Leuven",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-01",
+      "event_end": "2027-09-03",
+      "submission_deadline": "2027-03-01",
+      "location": "Leuven",
+      "format": "In person",
+      "official_url": "https://www.arts.kuleuven.be/lcla/news/call-for-papers-beyond-cacicas-indigenous-afro-latin-and-queer-subjectivities-against-the-colonial-archive",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166121",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Belgium",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": false,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "1b9b84f33bfe",
       "title": "The Rolling Traces of War Hungarian Perceptions of the Second World War",
       "organizer": "Subcommittee for the History of the Second World War - Hungarian Academy of Sciences, Holocaust Memorial Center",
@@ -33624,6 +36484,58 @@
         "scientific inquiry",
         "philosophy of mind"
       ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "e7e0a69f310c",
+      "title": "Kafka’s Visual Afterlives: Text-Image Relations and Transcultural Circulation",
+      "organizer": "University of Geneva",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-29",
+      "event_end": null,
+      "submission_deadline": "2027-03-01",
+      "location": "Geneva",
+      "format": "In person",
+      "official_url": "https://www.unige.ch/lettres/alman/de/recherche/laufende-projekte/kafkaesk-die-visuelle-rezeption-von-franz-kafkas-literarischem-werk-ausserhalb-des-deutschen-sprachraums-1924-2024",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138414/cfp-kafka-s-visual-afterlives-text-image-relations-and-transcultural-circulation-international.html",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
       "event_kind": "Conference"
     },
     {
@@ -34036,6 +36948,57 @@
       "event_kind": "Conference"
     },
     {
+      "id": "f21154d88375",
+      "title": "Retroviruses",
+      "organizer": "Edward Campbell, Loyola University Chicago Gilda Tachedjian, Burnet Institute, Australia",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-05-24",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2027-03-05",
+      "location": "Chicago",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=retro",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "5395f33e6d8a",
       "title": "8th Summer School on Theory, Mechanisms and Hierarchical Modelling of Climate Dynamics: Global Waves, Local Extremes",
       "organizer": "ICTP",
@@ -34298,6 +37261,56 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "b122bf254910",
+      "title": "Asian International Picturebook Research Symposium: An Ever-expanding Art Form",
+      "organizer": "University of Tsukuba & Hong Kong Shue Yan University",
+      "disciplines": [
+        "Media and communications"
+      ],
+      "event_start": "2027-08-08",
+      "event_end": "2027-08-08",
+      "submission_deadline": "2027-03-08",
+      "location": "Tsukuba City",
+      "format": "In person",
+      "official_url": "https://picturebookresearchjp.myportfolio.com/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110730",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "Japan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "1f69082f6537",
       "title": "MINE STORY — Mining and Industrial Heritage",
       "organizer": "Juraj Dobrila University of Pula",
@@ -34373,6 +37386,59 @@
         "regional studies"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "f53594649d7d",
+      "title": "91st Symposium: Organelles",
+      "organizer": "Cold Spring Harbor Laboratory",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-06-01",
+      "event_end": "2027-06-05",
+      "submission_deadline": "2027-03-12",
+      "location": "Cold Spring Harbor",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "location",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=symp",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1345.0,
+      "fee_max": 2995.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
     },
     {
       "id": "3fb7961560e0",
@@ -35008,6 +38074,85 @@
       "event_kind": "Conference"
     },
     {
+      "id": "0dcd39e3a1a2",
+      "title": "Imaginer la pensée, penser les imaginaires. Fictions, lectures et itinérances",
+      "organizer": "Universidade de Aveiro",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-10-11",
+      "event_end": "2027-10-12",
+      "submission_deadline": "2027-03-15",
+      "location": "Aveiro",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138413/imaginer-la-pensee-penser-les-imaginaires-fictions-lectures-et-itinerances.html",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Portuguese",
+        "English",
+        "French"
+      ],
+      "sections": [
+        "Relações entre fato e ficção",
+        "Leitura como atividade criativa",
+        "A circulação das obras entre as línguas, culturas e épocas",
+        "Diálogo entre a literatura e outros saberes",
+        "Transformações contemporâneas das práticas e dos imaginários da leitura",
+        "Novas mediações digitais e inteligência artificial generativa",
+        "Como pensam as obras literárias?",
+        "De que modo a leitura participa na invenção dos sentidos?",
+        "Que imaginários construímos através das ficções?",
+        "Como é que estes orientam as nossas maneiras de ler?"
+      ],
+      "keywords": [
+        "imagination",
+        "fiction",
+        "reading",
+        "narrative",
+        "literature",
+        "translation",
+        "reception",
+        "interpretation",
+        "cognition",
+        "emotion",
+        "identity",
+        "culture",
+        "memory",
+        "digital media",
+        "artificial intelligence"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "797d8c47d79c",
       "title": "'Gay Paree' in Print: The Transnational Production and Circulation of a Cultural Myth (1860-1960)",
       "organizer": "Université Gustave Eiffel",
@@ -35109,6 +38254,95 @@
         "ephemera"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "2745f9f1f702",
+      "title": "La vie parisienne mondiale : constructions et circulations transnationales des cultures imprimées du Gai Paris (1860-1960)",
+      "organizer": "Université Gustave Eiffel",
+      "disciplines": [
+        "Media and communications",
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-10-15",
+      "event_end": "2027-10-15",
+      "submission_deadline": "2027-03-15",
+      "location": "Champs-sur-Marne",
+      "format": "In person",
+      "official_url": "https://corpus.u-picardie.fr/actualites-corpus/cfp-vie-parisienne-mondiale",
+      "site_is_form": false,
+      "confidence": 0.867,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449490",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "construction du mythe du Gai Paris",
+        "circulations mondiales des textes, des images et des magazines",
+        "magazines du Gai Paris",
+        "appropriations et adaptations",
+        "fonctionnements en réseaux",
+        "circulations d’acteurs (rédacteurs, contributeurs, etc.)",
+        "thèmes (en lien notamment avec la libéralisation des mœurs)",
+        "magazines illustrés",
+        "cartes postales",
+        "ephemera (affiches, programmes de spectacles, publicités, etc.)",
+        "guides et récits de voyages",
+        "guides des loisirs et des divertissements",
+        "guides des plaisirs nocturnes",
+        "albums mondains",
+        "recueils de chansons",
+        "co-constructions",
+        "modalités concrètes des circulations internationales",
+        "contextes locaux",
+        "temporalités transnationales",
+        "fonctions dans les différents pays",
+        "questions de liberté d’expression et de censure",
+        "paysages de l’imprimé"
+      ],
+      "keywords": [
+        "printed culture",
+        "transnationalism",
+        "gai paris",
+        "illustrated magazines",
+        "postcard",
+        "ephemera",
+        "paris",
+        "cultural history",
+        "media studies",
+        "visual culture",
+        "sexuality",
+        "censorship",
+        "global circulation",
+        "entertainment"
+      ],
+      "event_kind": "Workshop"
     },
     {
       "id": "bf7b9765cc60",
@@ -35821,6 +39055,59 @@
       "event_kind": "Conference"
     },
     {
+      "id": "a4b99812f54f",
+      "title": "CCA & MMM 2027",
+      "organizer": "IFAC",
+      "disciplines": [
+        "Chemical engineering",
+        "Materials engineering"
+      ],
+      "event_start": "2027-09-07",
+      "event_end": "2027-09-08",
+      "submission_deadline": "2027-03-26",
+      "location": "Pretoria",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.883,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/cca-mmm-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "South Africa",
+      "region": "Sub-Saharan Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "91d2e232214c",
       "title": "Advances in PDE Modeling of Vehicular Traffic and Its Societal Impact",
       "organizer": "IMSI",
@@ -36149,6 +39436,59 @@
         "cultural studies"
       ],
       "event_kind": null
+    },
+    {
+      "id": "e4541a44c4c7",
+      "title": "Dessein D’action: Thinking And Acting In Literature, Visual Arts, Dance, Theatre, Cinema and Design",
+      "organizer": "Complexe Culturel International de Hammamet, Maison méditerranéenne de la Culture et des Arts",
+      "disciplines": [
+        "Arts (incl. art history, performing arts and music)"
+      ],
+      "event_start": "2027-05-10",
+      "event_end": "2027-05-12",
+      "submission_deadline": "2027-03-31",
+      "location": "Hammamet",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449702",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Tunisia",
+      "region": "Middle East & North Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
     },
     {
       "id": "9c8611b826e2",
@@ -37255,13 +40595,25 @@
         "format"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "status": "open",
       "sources": [
         {
           "source": "fabula_appels",
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138258/douglas-stuart-gender-class-and-culture-in-contemporary-scotland.html",
+          "published_date": "2026-12-01"
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110735",
+          "published_date": "2026-12-01"
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110739",
           "published_date": "2026-12-01"
         }
       ],
@@ -38030,6 +41382,61 @@
         "heritage"
       ],
       "event_kind": null
+    },
+    {
+      "id": "8b9d1798afad",
+      "title": "Fêtes et quartiers dans les villes espagnoles et latino-américaines (XXe-XXIe siècles)",
+      "organizer": "Université Gustave Eiffel",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "Media and communications"
+      ],
+      "event_start": "2027-11-25",
+      "event_end": "2027-11-26",
+      "submission_deadline": "2027-04-15",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449188",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
     },
     {
       "id": "aea7b4320eba",
@@ -38979,6 +42386,100 @@
       "event_kind": "Conference"
     },
     {
+      "id": "348723e92755",
+      "title": "Advances in Brain Tumor Research & Therapy",
+      "organizer": "Cold Spring Harbor Laboratory",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-07-22",
+      "event_end": "2027-07-25",
+      "submission_deadline": "2027-05-07",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=btumor",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Clinical Aspects of Brain Tumors",
+        "Pathology / Imaging",
+        "Population biology",
+        "Quality of Life",
+        "Surgery",
+        "Radiation oncology",
+        "Medical therapies",
+        "Genetics and Developmental Biology",
+        "Cancer Genetics",
+        "Pediatric brain tumors",
+        "Cancer neuroscience",
+        "Gliomas and Nervous System Disorders",
+        "Gliomas",
+        "Meningiomas",
+        "Ependymomas",
+        "Medulloblastomas",
+        "ATRT",
+        "Brain metastases",
+        "Diffuse Intrinsic Pontine Glioma (DIPG)",
+        "Mouse Models and Genomics",
+        "Metabolism",
+        "Microenvironment, Angiogenesis and Immunology",
+        "Drug Development and Preclinical Studies",
+        "Therapeutics and Clinical Trials"
+      ],
+      "keywords": [
+        "brain tumors",
+        "tumor biology",
+        "genetics",
+        "immunology",
+        "glioblastoma",
+        "pediatric cancer",
+        "drug development",
+        "radiotherapy",
+        "angiogenesis",
+        "metastasis",
+        "genomics",
+        "proteogenomics",
+        "clinical trials",
+        "neuroscience",
+        "oncology"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "532df2e251ee",
       "title": "The Brain Conference on Decoding Somatosensory Ganglia: Function, Hyperexcitability, and Pain Therapeutics",
       "organizer": "FENS",
@@ -39573,6 +43074,57 @@
       "event_kind": "Conference"
     },
     {
+      "id": "3aff730d8966",
+      "title": "Genome Engineering: CRISPR Frontiers",
+      "organizer": "Britt Adamson , Princeton University Maria Jasin , Memorial Sloan Kettering Cancer Center Kiran Musunuru, University of Pennsylvania, Perelman School of Medicine Sam Sternberg , Columbia University / HHMI Jennifer Doudna , University of California, Berkeley/HHMI David Liu, Broad Institute of Harvard and MIT Jonathan Weissman , Whitehead Institute and MIT/HHMI",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-08-17",
+      "event_end": "2027-08-21",
+      "submission_deadline": "2027-05-28",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=crispr",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "d3e7211484b0",
       "title": "15th UECE Conference on Economic and Financial Adjustments",
       "organizer": "UECE (Research Unit on Complexity and Economics) and ISEG",
@@ -40073,6 +43625,56 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "b1510138978a",
+      "title": "Mechanisms of Eukaryotic Transcription",
+      "organizer": "Karim-Jean Armache, New York University Wendy Bickmore, MRC Human Genetics Unit, University of Edinburgh, UK Joanna Wysocka, Stanford University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-08-31",
+      "event_end": "2027-09-04",
+      "submission_deadline": "2027-06-11",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=moet",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "52c48b2a1a00",
       "title": "30 Years of SUMO: from discovery to translation",
       "organizer": "EMBO",
@@ -40169,6 +43771,75 @@
         "mammalian biology"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "2fd90e08270e",
+      "title": "Nords transculturels : imaginaires et échanges entre les espaces nordiques et anglophones",
+      "organizer": "Université de Lorraine",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-10-20",
+      "event_end": "2027-10-22",
+      "submission_deadline": "2027-06-15",
+      "location": "Nancy",
+      "format": "In person",
+      "official_url": "https://www.etudes-nordiques.fr/congres/congres-2027-nancy/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138388/nords-transculturels-imaginaires-et-echanges-entre-les-espaces-nordiques-et-anglophones.html",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "sections": [
+        "Nordic noir"
+      ],
+      "keywords": [
+        "nordic studies",
+        "anglophone studies",
+        "transculturalism",
+        "migration",
+        "linguistics",
+        "identity",
+        "literature",
+        "cinema",
+        "politics",
+        "history",
+        "geopolitics",
+        "cultural exchange",
+        "nationalism",
+        "social democracy",
+        "state welfare"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "7ca095662500",
@@ -40363,6 +44034,237 @@
       "event_kind": "Conference"
     },
     {
+      "id": "861a3a7349ba",
+      "title": "Eukaryotic mRNA Processing",
+      "organizer": "Javier Caceres , MRC Human Genetics Unit, University of Edinburgh, UK Xinshu Grace Xiao, University of California, Los Angeles Eric Wagner, University of Rochester",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-08-24",
+      "event_end": "2027-08-28",
+      "submission_deadline": "2027-06-18",
+      "location": "Edinburgh, UK",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=rnapr",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "30a459acd1e6",
+      "title": "Eukaryotic DNA Replication & Genome Maintenance",
+      "organizer": "Bob Duronio, University of North Carolina Karim Labib , University of Dundee, UK Agata Smogorzewska , The Rockefeller University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-09-07",
+      "event_end": "2027-09-11",
+      "submission_deadline": "2027-06-18",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=dnarep",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Replication Assembly and Initiation",
+        "Genome Replication in Time & Space",
+        "Replisome Mechanisms, Progression & Links to Other Genome Maintenance Pathways",
+        "Chromatin Replication and Cell Fate",
+        "Replication During Development & Evolution",
+        "Replication Defects & Human Disease",
+        "Stress Responses & Replication Coupled Repair",
+        "Ending DNA Replication During S-phase and Mitosis"
+      ],
+      "keywords": [
+        "dna replication",
+        "genome maintenance",
+        "eukaryotes",
+        "replisome",
+        "chromatin",
+        "cell fate",
+        "development",
+        "human disease",
+        "genome instability",
+        "stress response",
+        "mitosis",
+        "s-phase",
+        "repair mechanisms",
+        "molecular biology",
+        "genetics"
+      ],
+      "event_kind": null
+    },
+    {
+      "id": "f578599a16ed",
+      "title": "Peroxisomes across eukaryotes: diversity in biogenesis, structure and function",
+      "organizer": "EMBO",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-09-05",
+      "event_end": "2027-09-09",
+      "submission_deadline": "2027-06-22",
+      "location": "Szeged",
+      "format": "In person",
+      "official_url": "https://meetings.embo.org/event/27-peroxisomes",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "embo_events",
+          "source_name": "EMBO (workshops and symposia)",
+          "url": "https://meetings.embo.org/event/27-peroxisomes",
+          "published_date": null
+        }
+      ],
+      "country": "Hungary",
+      "region": "Europe",
+      "fee_min": 750.0,
+      "fee_max": 1500.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "e55ae95188d7",
+      "title": "Microbial Pathogenesis & Host Response",
+      "organizer": "Melanie Hamon, Institut Pasteur, France Hiten Madhani , University of California, San Francisco Victor Torres, St. Jude Children's Research Hospital",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-09-14",
+      "event_end": "2027-09-18",
+      "submission_deadline": "2027-06-25",
+      "location": "France",
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=host",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "0d064e414af9",
       "title": "Mitochondria & Brain Energetics in Neurodevelopment & Disorders Conference",
       "organizer": "Other",
@@ -40442,6 +44344,218 @@
         "neurodevelopmental disorders"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "54155985e118",
+      "title": "Biology of Cancer: Microenvironment & Metastasis",
+      "organizer": "Cold Spring Harbor Laboratory",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-09-16",
+      "event_end": "2027-09-25",
+      "submission_deadline": "2027-07-02",
+      "location": "Cold Spring Harbor",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=tumbio",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "e86849ada0d7",
+      "title": "From Neuroscience to Artificially Intelligent Systems",
+      "organizer": "Montreal Neurological Institute-Hospital, Canada / University of California Berkeley / HHMI / Cold Spring Harbor Laboratory",
+      "disciplines": [
+        "Computer and information sciences",
+        "Biological sciences",
+        "Other social sciences"
+      ],
+      "event_start": "2027-09-27",
+      "event_end": "2027-10-01",
+      "submission_deadline": "2027-07-09",
+      "location": "Montreal",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=naisys",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "daa2f26b5b34",
+      "title": "Neurobiology of Drosophila",
+      "organizer": "Katherine Nagel, NYU School of Medicine Dion Dickman, University of Southern California",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-10-05",
+      "event_end": "2027-10-09",
+      "submission_deadline": "2027-07-16",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=dros",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1160.0,
+      "fee_max": 2560.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "d956a8393651",
+      "title": "Immune Engineering & Cellular Immunotherapy",
+      "organizer": "Catherine Bollard, Children's National Hospital Sidi Chen, Yale University Hongbo Chi, St. Jude Children's Research Hospital Neville Sanjana, New York Genome Center & NYU",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-10-13",
+      "event_end": "2027-10-16",
+      "submission_deadline": "2027-07-23",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=immeng",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
     },
     {
       "id": "98db24500c3b",
@@ -40524,6 +44638,313 @@
       "event_kind": "Conference"
     },
     {
+      "id": "9fc395a55209",
+      "title": "Cell Fate Conversions",
+      "organizer": "Magdalena Götz , Munich University & Helmholtz Center Munich, Germany Thomas Graf, Center for Genomic Regulation, CRG, Spain Deepak Srivastava, Gladstone Institutes and University of California, San Francisco",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-10-19",
+      "event_end": "2027-10-22",
+      "submission_deadline": "2027-07-30",
+      "location": "Cold Spring Harbor Laboratory, New York",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=direct",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "9046c16dce7f",
+      "title": "Bioengineered Tissue Systems & Models",
+      "organizer": "Mirjana Maletic-Savatic, Baylor College of Medicine Gordana Vunjak-Novakovic, Columbia University Co-Organizer: Naveed Tavakol, Columbia University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-10-27",
+      "event_end": "2027-10-30",
+      "submission_deadline": "2027-08-06",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=bioeng",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "7ba71235c2c0",
+      "title": "Genome Informatics",
+      "organizer": "Zamin Iqbal, University of Bath, UK Ben Langmead, Johns Hopkins University Camille Marchet , University of Lille, France (virtual)",
+      "disciplines": [
+        "Computer and information sciences",
+        "Biological sciences"
+      ],
+      "event_start": "2027-11-03",
+      "event_end": "2027-11-05",
+      "submission_deadline": "2027-08-13",
+      "location": "Cold Spring Harbor",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=info",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "8b07cd4bf079",
+      "title": "Single Cell Analyses",
+      "organizer": "Ben Raphael, Princeton University Tatjana Sauka-Spengler , Stowers Institute for Medical Research & University of Oxford, UK Aaron Streets , University of California, Berkeley",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-11-10",
+      "event_end": "2027-11-13",
+      "submission_deadline": "2027-08-20",
+      "location": "Cold Spring Harbor Laboratory, New York",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=single",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "c98b283091b5",
+      "title": "Zebrafish Neurobiology",
+      "organizer": "Kuo Hua Huang, Academica Sinica, Taiwan Kelly Monk, Oregon Health & Science University Claire Wyart, Institut du Cerveau et de La Moelle Epinere, Paris",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-11-17",
+      "event_end": "2027-11-20",
+      "submission_deadline": "2027-08-27",
+      "location": "Cold Spring Harbor Laboratory, New York",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=zebra",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 1050.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
+      "id": "278c37f526b8",
+      "title": "Assembloids and Complex Cell-Cell Interactions across Tissues and Organs",
+      "organizer": "Cold Spring Harbor Laboratory",
+      "disciplines": [
+        "Biological sciences",
+        "Other medical sciences"
+      ],
+      "event_start": "2027-12-01",
+      "event_end": "2027-12-04",
+      "submission_deadline": "2027-09-10",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=assembl",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 935.0,
+      "fee_max": 2045.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": null
+    },
+    {
       "id": "4b0e5180f7ea",
       "title": "The Making of Brain Circuits: From Cell Types to Function",
       "organizer": "FENS",
@@ -40603,6 +45024,79 @@
         "systems neuroscience",
         "synaptic plasticity",
         "neurodevelopment"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "1a0c83409b38",
+      "title": "ACC 2028",
+      "organizer": "American Automatic Control Council (AACC)",
+      "disciplines": [
+        "Mathematics",
+        "Other engineering and technologies"
+      ],
+      "event_start": "2028-05-29",
+      "event_end": "2028-06-02",
+      "submission_deadline": "2027-09-24",
+      "location": "San Francisco",
+      "format": "In person",
+      "official_url": "https://acc2028.a2c2.org/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "open",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/acc-2028/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": 990.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "poster",
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Late-Breaking Poster Submission"
+      ],
+      "keywords": [
+        "control systems",
+        "automatic control",
+        "aeronautics",
+        "chemical engineering",
+        "civil engineering",
+        "mechanical engineering",
+        "operations research",
+        "industrial automation",
+        "modeling and simulation",
+        "applied mathematics",
+        "systems engineering",
+        "signal processing",
+        "optimization",
+        "feedback control",
+        "nonlinear systems"
       ],
       "event_kind": "Conference"
     },
@@ -42761,6 +47255,57 @@
       "event_kind": "Conference"
     },
     {
+      "id": "ed2ad7566b42",
+      "title": "ACC 2027",
+      "organizer": "American Automatic Control Council (AACC)",
+      "disciplines": [
+        "Electrical, electronic and information engineering"
+      ],
+      "event_start": "2027-07-07",
+      "event_end": "2027-07-09",
+      "submission_deadline": "2026-09-25",
+      "location": "Philadelphia",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/acc-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "6091cedab461",
       "title": "2027 CSW Asia Meeting",
       "organizer": "Lahore University of Management Sciences",
@@ -43531,6 +48076,77 @@
       "event_kind": "Conference"
     },
     {
+      "id": "26069746b854",
+      "title": "Development & 3D Modeling of the Human Brain",
+      "organizer": "University of Pennsylvania - Perelman School of Medicine, Stanford University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-10",
+      "submission_deadline": "2026-10-09",
+      "location": "Cold Spring Harbor Laboratory",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=brain",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": 1990.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Human Brain Development and Disease",
+        "Human Brain Evolution",
+        "Brain Models, Development and Disease I",
+        "Brain Models, Development and Disease II",
+        "Brain Models and Disease"
+      ],
+      "keywords": [
+        "brain development",
+        "brain modeling",
+        "neural differentiation",
+        "stem cells",
+        "brain organoids",
+        "assembloids",
+        "human brain",
+        "disease models",
+        "neuroscience",
+        "molecular biology",
+        "evolutionary biology",
+        "pluripotent stem cells",
+        "neurodevelopment",
+        "comparative biology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "c33c13cd4abf",
       "title": "PAG 34",
       "organizer": "International Society for Plant Genetic and Genomic Research (or similar, as per the website's context)",
@@ -43608,6 +48224,60 @@
         "veterinary medicine"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "bf8cfc9a058d",
+      "title": "CPHS 2026",
+      "organizer": "IFAC",
+      "disciplines": [
+        "Computer and information sciences",
+        "Other engineering and technologies",
+        "Other social sciences"
+      ],
+      "event_start": "2026-12-11",
+      "event_end": "2026-12-12",
+      "submission_deadline": "2026-10-15",
+      "location": "Redondo Beach",
+      "format": "In person",
+      "official_url": "https://www.cphs2026.org/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/cphs-2026/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Workshop"
     },
     {
       "id": "023cffaaafea",
@@ -44636,93 +49306,6 @@
         "innovation",
         "public health",
         "environmental science"
-      ],
-      "event_kind": "Symposium"
-    },
-    {
-      "id": "a89d65925e11",
-      "title": "Life As It Could Be: Interdisciplinary Perspectives on Artificial Life",
-      "organizer": "KU Leuven",
-      "disciplines": [
-        "Computer and information sciences",
-        "Biological sciences",
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2026-12-07",
-      "event_end": "2026-12-08",
-      "submission_deadline": "2026-10-23",
-      "location": "Leuven",
-      "format": "In person",
-      "official_url": "https://hiw.kuleuven.be/clps/events/symposium-lifeasitcouldbe/home",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "evoldir_conferences",
-          "source_name": "EvolDir (Conferences)",
-          "url": "https://evoldir.net/django/posts/conferences/54-kuleuven-be-cfa-life-as-it-could-be-interdisciplinary-perspectives-on-artificial/#site-nav",
-          "published_date": null
-        }
-      ],
-      "country": "Belgium",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Objectives of A-Life",
-        "History of A-Life",
-        "A-Life and philosophy of science",
-        "Self-organization in artificial life",
-        "Strong vs weak A-Life",
-        "Evidence of life-as-it-could-be",
-        "Conceptual frameworks in A-Life",
-        "Successes of A-Life",
-        "A-Life's contribution to adjacent disciplines",
-        "Empirical findings defying theoretical frameworks",
-        "Empirical challenges in A-Life",
-        "Future trajectories of A-Life research"
-      ],
-      "keywords": [
-        "artificial life",
-        "self-organization",
-        "philosophy of science",
-        "simulation",
-        "modeling",
-        "evolutionary biology",
-        "cognitive science",
-        "origins of life",
-        "astrobiology",
-        "artificial intelligence",
-        "theoretical frameworks",
-        "empirical challenges",
-        "silicon",
-        "laboratories",
-        "beyond earth"
       ],
       "event_kind": "Symposium"
     },
@@ -45841,6 +50424,110 @@
       "event_kind": "Conference"
     },
     {
+      "id": "ca5287467109",
+      "title": "SAFEPROCESS 2027",
+      "organizer": "IFAC",
+      "disciplines": [
+        "Computer and information sciences",
+        "Other engineering and technologies"
+      ],
+      "event_start": "2027-06-29",
+      "event_end": "2027-07-02",
+      "submission_deadline": "2026-10-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.883,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/safeprocess-2027/",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
+    },
+    {
+      "id": "37c864ebb47e",
+      "title": "25th European Control Conference",
+      "organizer": "UCLouvain–Woluwé campus",
+      "disciplines": [
+        "Other engineering and technologies"
+      ],
+      "event_start": "2027-07-13",
+      "event_end": "2027-07-16",
+      "submission_deadline": "2026-10-31",
+      "location": "Brussels",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.883,
+      "field_flags": [
+        "organizer",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/ecc-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Belgium",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "9ba179d2f41e",
       "title": "Annual Conference: Glasgow 2027",
       "organizer": "SASE",
@@ -46025,6 +50712,59 @@
         "comparative literature"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "efdcbe704755",
+      "title": "SYSID 2027",
+      "organizer": "IFAC",
+      "disciplines": [
+        "Computer and information sciences",
+        "Electrical, electronic and information engineering",
+        "Chemical engineering"
+      ],
+      "event_start": "2027-07-07",
+      "event_end": "2027-07-09",
+      "submission_deadline": "2026-11-02",
+      "location": "Lyon",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/sysid-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Symposium"
     },
     {
       "id": "015e13d0c5a6",
@@ -48899,6 +53639,101 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "16af588b5e37",
+      "title": "AMEST and IMS 2027",
+      "organizer": "University of Seville, Association for the Development of Maintenance Engineering (INGEMAN)",
+      "disciplines": [
+        "Computer and information sciences",
+        "Other engineering and technologies",
+        "Other social sciences"
+      ],
+      "event_start": "2027-04-07",
+      "event_end": "2027-04-09",
+      "submission_deadline": "2026-11-30",
+      "location": "Seville",
+      "format": "In person",
+      "official_url": "https://www.amest-ims-2027.es/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/amest-and-ims-2027/",
+          "published_date": null
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": 600.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Advanced Maintenance Engineering",
+        "Condition monitoring, diagnostics and prognostics",
+        "Predictive and prescriptive maintenance",
+        "Deterioration, degradation and asset health modelling",
+        "AI, machine learning, agentic AI and multi-agent systems",
+        "Digital twins, CPS and IIoT for maintenance",
+        "Maintenance planning, scheduling, simulation and optimization",
+        "Integrated production and maintenance systems",
+        "Asset performance and lifecycle management",
+        "Asset investment planning, LCC, TCO and TOTEX",
+        "Human-centered, sustainable and resilient maintenance",
+        "Maintenance services, servitization and industrial case studies",
+        "Intelligent, adaptive and reconfigurable manufacturing systems",
+        "Smart factories, Industry 5.0 and industrial digitalization",
+        "Human-centered manufacturing and Human-AI collaboration",
+        "Robotics, autonomous systems and human-robot collaboration",
+        "Agentic and multi-agent production systems",
+        "Cyber-physical production systems",
+        "Intelligent production planning, scheduling and control",
+        "Data-driven manufacturing and industrial analytics",
+        "Interoperability, ontologies and knowledge representation",
+        "Resilient, sustainable manufacturing and industrial case studies",
+        "Manufacturing services, servitization and smart product- service systems",
+        "Human-centered & trustworthy AI"
+      ],
+      "keywords": [
+        "maintenance engineering",
+        "asset management",
+        "intelligent manufacturing",
+        "industrial digitalization",
+        "predictive maintenance",
+        "condition monitoring",
+        "digital twins",
+        "artificial intelligence",
+        "machine learning",
+        "cyber-physical systems",
+        "manufacturing systems",
+        "industrial control",
+        "smart manufacturing",
+        "human-robot collaboration",
+        "servitization"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "d38a9da15033",
       "title": "Fragile and Magnificent. The Human Condition and the Culture of Care",
       "organizer": "University of Messina",
@@ -51645,6 +56480,266 @@
       "event_kind": "Conference"
     },
     {
+      "id": "66d9d4cf6532",
+      "title": "TGA - Toward General Autoformalization at AAAI-27 Bridge",
+      "organizer": "AAAI.org",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Other social sciences"
+      ],
+      "event_start": "2027-02-16",
+      "event_end": "2027-02-17",
+      "submission_deadline": "2026-12-08",
+      "location": "Montréal",
+      "format": "In person",
+      "official_url": "https://openreview.net/group?id=AAAI.org/2027/Bridge/TGA",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-05",
+      "updated": "2026-12-05",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "uva_logic_list",
+          "source_name": "LOGIC List mailing archive (DLMPS / ILLC)",
+          "url": "https://resources.illc.uva.nl/LogicList/newsitem.php?id=12697",
+          "published_date": null
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": 750.0,
+      "fee_max": 1250.0,
+      "fee_currency": "USD",
+      "fee_source_url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/",
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Proof assistants",
+        "Logics and verification",
+        "Declarative languages",
+        "Planning",
+        "Ontologies",
+        "LLM-based approaches",
+        "Neuro-symbolic approaches",
+        "Semantic faithfulness",
+        "Evaluation metrics",
+        "Benchmarks",
+        "Interactive autoformalization systems",
+        "Cross-domain transfer",
+        "Cross-formalism transfer",
+        "Trustworthy AI",
+        "Medicine",
+        "Introductory tutorials",
+        "Invited perspectives",
+        "Hands-on activities",
+        "Posters",
+        "Demos",
+        "Lightning talks",
+        "Facilitated cross-community discussions",
+        "Computational Epistemic and Empirical Reasoning"
+      ],
+      "keywords": [
+        "autoformalization",
+        "formal languages",
+        "reasoning",
+        "verification",
+        "trustworthy ai",
+        "large language models",
+        "semantics",
+        "benchmarks",
+        "evaluation",
+        "transfer learning",
+        "knowledge representation",
+        "logic programming",
+        "planning",
+        "artificial intelligence",
+        "mathematics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "64fba2f7fdc3",
+      "title": "Data Science and Artificial Intelligence in Oncology Conference",
+      "organizer": "AACR Cancer Data Science Task Force",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-03-04",
+      "event_end": "2027-03-07",
+      "submission_deadline": "2026-12-08",
+      "location": "San Francisco",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "aacr_meetings",
+          "source_name": "AACR, American Association for Cancer Research (meetings)",
+          "url": "https://www.aacr.org/meeting/data-science/",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "AI applications in oncology",
+        "Real-world data analytics",
+        "Systems biology",
+        "AI-driven imaging",
+        "Causal dynamic models",
+        "Computational approaches for modeling cell plasticity",
+        "Disease trajectories",
+        "Big data integration",
+        "Benchmarking",
+        "Clinical trials",
+        "Functional precision medicine",
+        "Translation of AI-driven discoveries"
+      ],
+      "keywords": [
+        "oncology",
+        "data science",
+        "artificial intelligence",
+        "cancer research",
+        "clinical care",
+        "imaging",
+        "modeling",
+        "prediction",
+        "precision medicine",
+        "machine learning",
+        "bioinformatics",
+        "genomics",
+        "algorithms",
+        "statistics",
+        "computational biology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "f8ca19caa9dc",
+      "title": "British Society for Ethical Theory",
+      "organizer": "British Society for Ethical Theory",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-07-19",
+      "event_end": "2027-07-20",
+      "submission_deadline": "2026-12-08",
+      "location": "Sheffield",
+      "format": "In person",
+      "official_url": "https://www.bset.org.uk/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/156569",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Value Theory"
+      ],
+      "keywords": [
+        "ethics",
+        "moral philosophy",
+        "value theory",
+        "early career",
+        "underrepresented groups",
+        "marginalized groups",
+        "philosophy",
+        "virtue ethics",
+        "metaethics",
+        "normative ethics",
+        "applied ethics",
+        "moral psychology",
+        "political philosophy",
+        "social ethics",
+        "contemporary ethics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "0ea18209938f",
       "title": "Les bibliothèques religieuses face aux défis du monde contemporain, entre déclin et renouveau (XIXe-XXIe siècle)",
       "organizer": "Jean-Charles Geslot et Jean Gatien Gilbert",
@@ -53632,6 +58727,62 @@
       "event_kind": "Conference"
     },
     {
+      "id": "449c86d2c54c",
+      "title": "ICINCO 2026",
+      "organizer": "IFAC TC3.1 Computers for Control TC3.2 Computational Intelligence in Control TC4.3 Robotics TC7.1 Automotive Control",
+      "disciplines": [
+        "Computer and information sciences",
+        "Electrical, electronic and information engineering",
+        "Industrial biotechnology"
+      ],
+      "event_start": "2026-10-26",
+      "event_end": "2026-10-28",
+      "submission_deadline": "2026-07-31",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.9,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-08",
+      "status": "past",
+      "sources": [
+        {
+          "source": "ifac_events",
+          "source_name": "IFAC (control conferences)",
+          "url": "https://ifac-control.org/conferences/icinco-2026/",
+          "published_date": null
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
       "id": "6352a78c6ae7",
       "title": "Global Childhood (s) and Histories of Science, Technology, and Medicine",
       "organizer": "The Centre for History and Philosophy of Science at the University of Leeds",
@@ -54624,6 +59775,93 @@
       "sections": [],
       "keywords": [],
       "event_kind": "Conference"
+    },
+    {
+      "id": "a89d65925e11",
+      "title": "Life As It Could Be: Interdisciplinary Perspectives on Artificial Life",
+      "organizer": "KU Leuven",
+      "disciplines": [
+        "Computer and information sciences",
+        "Biological sciences",
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-08",
+      "submission_deadline": "2026-10-23",
+      "location": "Leuven",
+      "format": "In person",
+      "official_url": "https://hiw.kuleuven.be/clps/events/symposium-lifeasitcouldbe/home",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "past",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/54-kuleuven-be-cfa-life-as-it-could-be-interdisciplinary-perspectives-on-artificial/#site-nav",
+          "published_date": null
+        }
+      ],
+      "country": "Belgium",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Objectives of A-Life",
+        "History of A-Life",
+        "A-Life and philosophy of science",
+        "Self-organization in artificial life",
+        "Strong vs weak A-Life",
+        "Evidence of life-as-it-could-be",
+        "Conceptual frameworks in A-Life",
+        "Successes of A-Life",
+        "A-Life's contribution to adjacent disciplines",
+        "Empirical findings defying theoretical frameworks",
+        "Empirical challenges in A-Life",
+        "Future trajectories of A-Life research"
+      ],
+      "keywords": [
+        "artificial life",
+        "self-organization",
+        "philosophy of science",
+        "simulation",
+        "modeling",
+        "evolutionary biology",
+        "cognitive science",
+        "origins of life",
+        "astrobiology",
+        "artificial intelligence",
+        "theoretical frameworks",
+        "empirical challenges",
+        "silicon",
+        "laboratories",
+        "beyond earth"
+      ],
+      "event_kind": "Symposium"
     },
     {
       "id": "c3fc1ba56813",

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9de951df9272@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Lecteur·ices entre manuscrit et écran : histoires\, ré
+ alités (imaginées) et avenirs (incertains) de la lecture dans la Romania
+DESCRIPTION:Event: 27–30 September 2027\nCity: Giessen\nFormat: In person
+ \nhttps://www.avldigital.de/de/vernetzen/fachinformationen/call-for-papers
+ /readers-between-manuscript-and-screen-his-herstories-imagined-realities-a
+ nd-uncertain-futures-of-reading-in-the-romania/\nAlways check the details 
+ on the organizer's website.
+URL:https://www.avldigital.de/de/vernetzen/fachinformationen/call-for-paper
+ s/readers-between-manuscript-and-screen-his-herstories-imagined-realities-
+ and-uncertain-futures-of-reading-in-the-romania/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Lecteur·ices entre manuscrit et écran : h
+ istoires\, réalités (imaginées) et avenirs (incertains) de la lecture d
+ ans la Romania
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Lecteur·ices entre manuscrit et écran : h
+ istoires\, réalités (imaginées) et avenirs (incertains) de la lecture d
+ ans la Romania
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Lecteur·ices entre manuscrit et écran : hi
+ stoires\, réalités (imaginées) et avenirs (incertains) de la lecture da
+ ns la Romania
+END:VALARM
+END:VEVENT
+END:VCALENDAR

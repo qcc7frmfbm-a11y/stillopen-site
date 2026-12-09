@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-eb33c445cf6e@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: 6th Asian Economic Development Conference (AEDC 2027)
+DESCRIPTION:Event: 1–2 July 2027\nCity: Singapore\nFormat: In person\nhtt
+ ps://adb.eventsair.com/asian-economic-development-conference-2027/\nAlways
+  check the details on the organizer's website.
+URL:https://adb.eventsair.com/asian-economic-development-conference-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 6th Asian Economic Development Conference (
+ AEDC 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 6th Asian Economic Development Conference (
+ AEDC 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 6th Asian Economic Development Conference (A
+ EDC 2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

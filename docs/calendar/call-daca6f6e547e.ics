@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-daca6f6e547e@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Deadline: La pensée critique face aux pratiques scientifiques : tr
+ ans/interdisciplinarité et humanités numériques
+DESCRIPTION:Event: 27–29 April 2027\nCity: Kénitra\nFormat: In person\nh
+ ttps://colloquepenscritique.com\nAlways check the details on the organizer
+ 's website.
+URL:https://colloquepenscritique.com
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La pensée critique face aux pratiques scie
+ ntifiques : trans/interdisciplinarité et humanités numériques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La pensée critique face aux pratiques scie
+ ntifiques : trans/interdisciplinarité et humanités numériques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La pensée critique face aux pratiques scien
+ tifiques : trans/interdisciplinarité et humanités numériques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

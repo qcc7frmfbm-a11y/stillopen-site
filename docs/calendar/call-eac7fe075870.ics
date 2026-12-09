@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-eac7fe075870@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Deadline: 13th IFAC Symposium on Control of Power and Energy System
+ s (CPES 2027)
+DESCRIPTION:Event: 10–12 June 2027\nCity: Cluj-Napoca\nFormat: In person\
+ nhttps://cpes2027.org/\nAlways check the details on the organizer's websit
+ e.
+URL:https://cpes2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 13th IFAC Symposium on Control of Power and
+  Energy Systems (CPES 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 13th IFAC Symposium on Control of Power and
+  Energy Systems (CPES 2027)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 13th IFAC Symposium on Control of Power and 
+ Energy Systems (CPES 2027)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

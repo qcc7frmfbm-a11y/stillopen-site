@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-431ad43be1a2@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Panel at ISECS (Zaragoza\, 12-16 Jul 27)
+DESCRIPTION:Event: 12–16 July 2027\nCity: Zaragoza\nFormat: In person\nht
+ tps://www.isecs-zaragoza2027.net/en/en-home/\nAlways check the details on 
+ the organizer's website.
+URL:https://www.isecs-zaragoza2027.net/en/en-home/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Panel at ISECS (Zaragoza\, 12-16 Jul 27)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Panel at ISECS (Zaragoza\, 12-16 Jul 27)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Panel at ISECS (Zaragoza\, 12-16 Jul 27)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

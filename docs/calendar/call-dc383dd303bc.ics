@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dc383dd303bc@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: MICNON 2027
+DESCRIPTION:Event: 6–10 September 2027\nCity: Eindhoven\nFormat: In perso
+ n\nhttps://ifac-control.org/conferences/micnon-2027/\nAlways check the det
+ ails on the organizer's website.
+URL:https://ifac-control.org/conferences/micnon-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: MICNON 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: MICNON 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: MICNON 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

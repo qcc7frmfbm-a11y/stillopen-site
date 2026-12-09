@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c0ff147838ce@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: 11th Annual Global Souths Conference
+DESCRIPTION:Event: 4–6 March 2027\nCity: Lafayette\nFormat: In person\nht
+ tps://call-for-papers.sas.upenn.edu/node/110776\nAlways check the details 
+ on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110776
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 11th Annual Global Souths Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 11th Annual Global Souths Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 11th Annual Global Souths Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

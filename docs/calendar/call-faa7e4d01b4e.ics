@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-faa7e4d01b4e@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: le visible comme terrain\, l’audiovisuel comme médium
+DESCRIPTION:Event: 4 May 2027\nCity: Poitiers\nFormat: In person\nhttps://f
+ orellis.labo.univ-poitiers.fr/appel-a-communication-journee-detude-clement
+ -cogitore-le-visible-comme-terrain-laudiovisuel-comme-medium/\nAlways chec
+ k the details on the organizer's website.
+URL:https://forellis.labo.univ-poitiers.fr/appel-a-communication-journee-de
+ tude-clement-cogitore-le-visible-comme-terrain-laudiovisuel-comme-medium/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: le visible comme terrain\, l’audiovisuel 
+ comme médium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: le visible comme terrain\, l’audiovisuel 
+ comme médium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: le visible comme terrain\, l’audiovisuel c
+ omme médium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

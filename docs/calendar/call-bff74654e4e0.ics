@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bff74654e4e0@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: 2027 CSAS Annual Spring Symposium
+DESCRIPTION:Event: 15–16 April 2027\nCity: Hawaii\nFormat: Online\nhttps:
+ //manoa.hawaii.edu/csas/spring-symposium/spring-2027-symposium/call-for-pa
+ pers.php\nAlways check the details on the organizer's website.
+URL:https://manoa.hawaii.edu/csas/spring-symposium/spring-2027-symposium/ca
+ ll-for-papers.php
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 CSAS Annual Spring Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 CSAS Annual Spring Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 CSAS Annual Spring Symposium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

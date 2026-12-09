@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2ed104fd3474@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Deadline: Biology of Genomes
+DESCRIPTION:Event: 11–15 May 2027\nCity: Chicago\nFormat: Hybrid\nhttps:/
+ /meetings.cshl.edu/meetings.aspx?meet=genome\nAlways check the details on 
+ the organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=genome
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Biology of Genomes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Biology of Genomes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Biology of Genomes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

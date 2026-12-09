@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-41aca0e8d679@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: 3rd Annual Global French Studies Symposium & Film Festiva
+ l
+DESCRIPTION:Event: 12–13 March 2027\nCity: Conway\nFormat: In person\nhtt
+ ps://uca.edu/sll/third-annual-global-french-studies-symposium-film-festiva
+ l/\nAlways check the details on the organizer's website.
+URL:https://uca.edu/sll/third-annual-global-french-studies-symposium-film-f
+ estival/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 3rd Annual Global French Studies Symposium 
+ & Film Festival
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 3rd Annual Global French Studies Symposium 
+ & Film Festival
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 3rd Annual Global French Studies Symposium &
+  Film Festival
+END:VALARM
+END:VEVENT
+END:VCALENDAR

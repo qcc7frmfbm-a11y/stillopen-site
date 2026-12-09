@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0ad28b617cdd@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: INTERNATIONAL CONFERENCE on Rethinking Marginality Langua
+ ge\, Literature\, and Culture
+DESCRIPTION:Event: 27–28 February 2027\nCity: Nagpur\nFormat: In person\n
+ https://networks.h-net.org/group/announcements/20172168/international-conf
+ erence-rethinking-marginality-language-literature\nAlways check the detail
+ s on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20172168/international-c
+ onference-rethinking-marginality-language-literature
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: INTERNATIONAL CONFERENCE on Rethinking Marg
+ inality Language\, Literature\, and Culture
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: INTERNATIONAL CONFERENCE on Rethinking Marg
+ inality Language\, Literature\, and Culture
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: INTERNATIONAL CONFERENCE on Rethinking Margi
+ nality Language\, Literature\, and Culture
+END:VALARM
+END:VEVENT
+END:VCALENDAR

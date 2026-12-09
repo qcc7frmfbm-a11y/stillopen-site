@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-89c4bc657c7c@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Dramaturgies ouvrières (XIXe-XXIe s.). L’usine en scè
+ ne. Représenter et incarner le travail ouvrier dans le texte et sur scèn
+ e
+DESCRIPTION:Event: 27–28 May 2027\nCity: Troyes\nFormat: In person\nhttps
+ ://ent.univ-reims.fr/\nAlways check the details on the organizer's website
+ .
+URL:https://ent.univ-reims.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Dramaturgies ouvrières (XIXe-XXIe s.). L
+ ’usine en scène. Représenter et incarner le travail ouvrier dans le te
+ xte et sur scène
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Dramaturgies ouvrières (XIXe-XXIe s.). L
+ ’usine en scène. Représenter et incarner le travail ouvrier dans le te
+ xte et sur scène
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Dramaturgies ouvrières (XIXe-XXIe s.). L’
+ usine en scène. Représenter et incarner le travail ouvrier dans le texte
+  et sur scène
+END:VALARM
+END:VEVENT
+END:VCALENDAR

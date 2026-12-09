@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a4b99812f54f@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: CCA & MMM 2027
+DESCRIPTION:Event: 7–8 September 2027\nCity: Pretoria\nFormat: In person\
+ nhttps://ifac-control.org/conferences/cca-mmm-2027/\nAlways check the deta
+ ils on the organizer's website.
+URL:https://ifac-control.org/conferences/cca-mmm-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CCA & MMM 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CCA & MMM 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CCA & MMM 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

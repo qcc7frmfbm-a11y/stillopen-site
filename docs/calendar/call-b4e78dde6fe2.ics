@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b4e78dde6fe2@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Subversive Statistics: Numbers\, Power\, and Dissent in t
+ he Long Nineteenth Century
+DESCRIPTION:Event: 4–5 March 2027\nCity: Budapest\nFormat: Hybrid\nhttps:
+ //democracyinstitute.ceu.edu/articles/call-papers-subversive-statistics\nA
+ lways check the details on the organizer's website.
+URL:https://democracyinstitute.ceu.edu/articles/call-papers-subversive-stat
+ istics
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Subversive Statistics: Numbers\, Power\, an
+ d Dissent in the Long Nineteenth Century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Subversive Statistics: Numbers\, Power\, an
+ d Dissent in the Long Nineteenth Century
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Subversive Statistics: Numbers\, Power\, and
+  Dissent in the Long Nineteenth Century
+END:VALARM
+END:VEVENT
+END:VCALENDAR

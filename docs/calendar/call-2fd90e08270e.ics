@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2fd90e08270e@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Deadline: Nords transculturels : imaginaires et échanges entre les
+  espaces nordiques et anglophones
+DESCRIPTION:Event: 20–22 October 2027\nCity: Nancy\nFormat: In person\nht
+ tps://www.etudes-nordiques.fr/congres/congres-2027-nancy/\nAlways check th
+ e details on the organizer's website.
+URL:https://www.etudes-nordiques.fr/congres/congres-2027-nancy/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Nords transculturels : imaginaires et écha
+ nges entre les espaces nordiques et anglophones
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Nords transculturels : imaginaires et écha
+ nges entre les espaces nordiques et anglophones
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Nords transculturels : imaginaires et échan
+ ges entre les espaces nordiques et anglophones
+END:VALARM
+END:VEVENT
+END:VCALENDAR

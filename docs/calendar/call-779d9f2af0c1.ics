@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-779d9f2af0c1@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Formal Epistemology Workshop (FEW)
+DESCRIPTION:Event: 18–20 June 2027\nCity: Hong Kong\nFormat: In person\nh
+ ttps://cmt3.research.microsoft.com/FEW2027\nAlways check the details on th
+ e organizer's website.
+URL:https://cmt3.research.microsoft.com/FEW2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Formal Epistemology Workshop (FEW)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Formal Epistemology Workshop (FEW)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Formal Epistemology Workshop (FEW)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

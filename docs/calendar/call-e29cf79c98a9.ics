@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e29cf79c98a9@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 15. Kartengeschichtliches Kolloquium
+DESCRIPTION:Event: 11–12 June 2027\nCity: Osnabrück\nFormat: In person\n
+ https://www.hsozkult.de/event/id/event-166119\nAlways check the details on
+  the organizer's website.
+URL:https://www.hsozkult.de/event/id/event-166119
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 15. Kartengeschichtliches Kolloquium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 15. Kartengeschichtliches Kolloquium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 15. Kartengeschichtliches Kolloquium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

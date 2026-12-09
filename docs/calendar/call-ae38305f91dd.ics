@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ae38305f91dd@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Deadline: Humanités en mutation : savoirs\, pratiques et perspecti
+ ves à l’ère des transformations globales
+DESCRIPTION:Event: 15–16 April 2027\nCity: Abidjan-Cocody\nFormat: Hybrid
+ \nhttps://calenda.org/1449077\nAlways check the details on the organizer's
+  website.
+URL:https://calenda.org/1449077
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Humanités en mutation : savoirs\, pratique
+ s et perspectives à l’ère des transformations globales
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Humanités en mutation : savoirs\, pratique
+ s et perspectives à l’ère des transformations globales
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Humanités en mutation : savoirs\, pratiques
+  et perspectives à l’ère des transformations globales
+END:VALARM
+END:VEVENT
+END:VCALENDAR

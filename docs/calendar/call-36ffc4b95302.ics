@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-36ffc4b95302@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: European Conference on South Asian Studies (ECSAS): Heali
+ ng\, Healers\, and the Healed - Authority\, the Body\, and Medical Knowled
+ ge in South Asia
+DESCRIPTION:Event: 28–31 July 2027\nCity: Poznań\nFormat: In person\nhtt
+ ps://www.ecsas2027.com/call-for-papers/\nAlways check the details on the o
+ rganizer's website.
+URL:https://www.ecsas2027.com/call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: European Conference on South Asian Studies 
+ (ECSAS): Healing\, Healers\, and the Healed - Authority\, the Body\, and M
+ edical Knowledge in South Asia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: European Conference on South Asian Studies 
+ (ECSAS): Healing\, Healers\, and the Healed - Authority\, the Body\, and M
+ edical Knowledge in South Asia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: European Conference on South Asian Studies (
+ ECSAS): Healing\, Healers\, and the Healed - Authority\, the Body\, and Me
+ dical Knowledge in South Asia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

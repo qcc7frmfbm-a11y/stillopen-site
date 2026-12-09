@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4f05c4a598ca@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Passion\, Power\, Paradox: Rethinking Love and Hate in Co
+ mparative Studies
+DESCRIPTION:Event: 13 February 2027\nCity: Boca Raton\nFormat: In person\nh
+ ttps://call-for-papers.sas.upenn.edu/node/110786\nAlways check the details
+  on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110786
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Passion\, Power\, Paradox: Rethinking Love 
+ and Hate in Comparative Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Passion\, Power\, Paradox: Rethinking Love 
+ and Hate in Comparative Studies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Passion\, Power\, Paradox: Rethinking Love a
+ nd Hate in Comparative Studies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

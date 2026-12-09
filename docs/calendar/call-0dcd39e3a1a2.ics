@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0dcd39e3a1a2@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Imaginer la pensée\, penser les imaginaires. Fictions\, 
+ lectures et itinérances
+DESCRIPTION:Event: 11–12 October 2027\nCity: Aveiro\nFormat: In person\nh
+ ttps://www.fabula.org/actualites/138413/imaginer-la-pensee-penser-les-imag
+ inaires-fictions-lectures-et-itinerances.html\nAlways check the details on
+  the organizer's website.
+URL:https://www.fabula.org/actualites/138413/imaginer-la-pensee-penser-les-
+ imaginaires-fictions-lectures-et-itinerances.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Imaginer la pensée\, penser les imaginaire
+ s. Fictions\, lectures et itinérances
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Imaginer la pensée\, penser les imaginaire
+ s. Fictions\, lectures et itinérances
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Imaginer la pensée\, penser les imaginaires
+ . Fictions\, lectures et itinérances
+END:VALARM
+END:VEVENT
+END:VCALENDAR

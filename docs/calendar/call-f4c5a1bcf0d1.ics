@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f4c5a1bcf0d1@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Telomeres & Telomerase
+DESCRIPTION:Event: 4–8 May 2027\nCity: Germany\nhttps://meetings.cshl.edu
+ /meetings.aspx?meet=telo\nAlways check the details on the organizer's webs
+ ite.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=telo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Telomeres & Telomerase
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Telomeres & Telomerase
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Telomeres & Telomerase
+END:VALARM
+END:VEVENT
+END:VCALENDAR

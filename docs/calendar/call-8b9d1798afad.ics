@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8b9d1798afad@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: Fêtes et quartiers dans les villes espagnoles et latino-
+ américaines (XXe-XXIe siècles)
+DESCRIPTION:Event: 25–26 November 2027\nCity: Paris\nFormat: In person\nh
+ ttps://calenda.org/1449188\nAlways check the details on the organizer's we
+ bsite.
+URL:https://calenda.org/1449188
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Fêtes et quartiers dans les villes espagno
+ les et latino-américaines (XXe-XXIe siècles)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Fêtes et quartiers dans les villes espagno
+ les et latino-américaines (XXe-XXIe siècles)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Fêtes et quartiers dans les villes espagnol
+ es et latino-américaines (XXe-XXIe siècles)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-30a459acd1e6@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Deadline: Eukaryotic DNA Replication & Genome Maintenance
+DESCRIPTION:Event: 7–11 September 2027\nhttps://meetings.cshl.edu/meeting
+ s.aspx?meet=dnarep\nAlways check the details on the organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=dnarep
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Eukaryotic DNA Replication & Genome Mainten
+ ance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Eukaryotic DNA Replication & Genome Mainten
+ ance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Eukaryotic DNA Replication & Genome Maintena
+ nce
+END:VALARM
+END:VEVENT
+END:VCALENDAR

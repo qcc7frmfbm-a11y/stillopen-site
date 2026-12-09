@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-de44dec27556@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Philanthropy Research in Progress: An International PhD W
+ orkshop from PhDs for PhDs
+DESCRIPTION:Event: 1–2 April 2027\nCity: Basel\nFormat: In person\nhttps:
+ //www.istr.org/news/738468/CEPS-PhD-Workshop---Calls-for-Papers.htm\nAlway
+ s check the details on the organizer's website.
+URL:https://www.istr.org/news/738468/CEPS-PhD-Workshop---Calls-for-Papers.h
+ tm
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Philanthropy Research in Progress: An Inter
+ national PhD Workshop from PhDs for PhDs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Philanthropy Research in Progress: An Inter
+ national PhD Workshop from PhDs for PhDs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Philanthropy Research in Progress: An Intern
+ ational PhD Workshop from PhDs for PhDs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

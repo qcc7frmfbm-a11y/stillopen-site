@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-da6dde90879a@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Écritures\, réseaux et engagement des femmes en Italie 
+ entre 19e et 20e siècle
+DESCRIPTION:Event: 14–15 June 2027\nCity: Grenoble\nFormat: In person\nht
+ tps://anr.fr/Projet-ANR-26-CE54-1623\nAlways check the details on the orga
+ nizer's website.
+URL:https://anr.fr/Projet-ANR-26-CE54-1623
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Écritures\, réseaux et engagement des fem
+ mes en Italie entre 19e et 20e siècle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Écritures\, réseaux et engagement des fem
+ mes en Italie entre 19e et 20e siècle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Écritures\, réseaux et engagement des femm
+ es en Italie entre 19e et 20e siècle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

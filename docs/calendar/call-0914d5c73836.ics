@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0914d5c73836@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Ubiquitin and Ubiquitin-Like Modifiers: Mechanisms\, Biol
+ ogy\, and Therapeutics
+DESCRIPTION:Event: 15–19 March 2027\nCity: Lausanne\, Switzerland\nhttps:
+ //meetings.cshl.edu/meetings.aspx?meet=ubiq\nAlways check the details on t
+ he organizer's website.
+URL:https://meetings.cshl.edu/meetings.aspx?meet=ubiq
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ubiquitin and Ubiquitin-Like Modifiers: Mec
+ hanisms\, Biology\, and Therapeutics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ubiquitin and Ubiquitin-Like Modifiers: Mec
+ hanisms\, Biology\, and Therapeutics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ubiquitin and Ubiquitin-Like Modifiers: Mech
+ anisms\, Biology\, and Therapeutics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

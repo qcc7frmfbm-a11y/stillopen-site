@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-421f546d2ab1@still-open
+DTSTAMP:20261209T001150Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: New Researchers in Maritime History Conference
+DESCRIPTION:Event: 14–15 May 2027\nCity: Greenwich\nFormat: In person\nht
+ tps://www.maritimehistory.org.uk/new-researchers/\nAlways check the detail
+ s on the organizer's website.
+URL:https://www.maritimehistory.org.uk/new-researchers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: New Researchers in Maritime History Confere
+ nce
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: New Researchers in Maritime History Confere
+ nce
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: New Researchers in Maritime History Conferen
+ ce
+END:VALARM
+END:VEVENT
+END:VCALENDAR
