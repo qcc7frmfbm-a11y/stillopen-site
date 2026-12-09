@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=9683b541b0"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=1922782d77"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 
 <style>
 .row.r-jrn { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14'/%3E%3Cpath d='M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'/%3E%3C/svg%3E"); }
@@ -32,6 +32,26 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 .row.r-iss { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z'/%3E%3Cpath d='m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65'/%3E%3Cpath d='m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65'/%3E%3C/svg%3E"); }
 .row.r-idx { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E"); }
 .row.r-book { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20'/%3E%3C/svg%3E"); }
+/* the timeline of a journal call's steps (09.12.2026) */
+.entry .jtl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 12px 0 2px; padding: 0;
+  list-style: none; }
+.entry .jtl.c5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.entry .jtl.c6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.entry .jtl li { position: relative; padding: 18px 10px 0 0; font-size: .85rem; line-height: 1.35; color: var(--muted); }
+.entry .jtl li::before { content: ""; position: absolute; top: 5px; left: 0; right: 0; height: 2px; background: var(--gray-bg); }
+.entry .jtl li::after { content: ""; position: absolute; top: 0; left: 0; width: 12px; height: 12px; box-sizing: border-box;
+  border-radius: 50%; background: var(--card); border: 2px solid var(--muted); }
+.entry .jtl li.done::after { background: var(--muted); }
+.entry .jtl li.now::after { background: var(--green-tx); border-color: var(--green-tx); }
+.entry .jtl b { display: block; color: var(--text); font-weight: 600; }
+@media (max-width: 480px) {
+  .entry .jtl, .entry .jtl.c5, .entry .jtl.c6 { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .entry .jtl li { padding: 0 0 0 22px; }
+  .entry .jtl li::before { top: 14px; bottom: -6px; left: 5px; right: auto; width: 2px; height: auto; }
+  .entry .jtl li:last-child::before { display: none; }
+  .entry .jtl li::after { top: 2px; }
+  .entry .jtl b { display: inline; margin-right: 4px; }
+}
 </style>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -73,7 +93,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
               "dataset": "conferences", "alerts": "conferences", "journals": "journals", "guide-journals": "journals",
               "stats-journals": "journals", "archive-journals": "journals", "dataset-journals": "journals",
               "alerts-journals": "journals", "schools": "schools", "guide-schools": "schools",
-              "stats-schools": "schools", "archive-schools": "schools", "match-schools": "schools"}[seg];
+              "stats-schools": "schools", "archive-schools": "schools", "match-schools": "schools",
+              "dataset-schools": "schools"}[seg];
   if (seg === "index" && document.body.getAttribute("data-page") !== "main") page = null;
   var kind = null, inside = false;
   try { kind = localStorage.getItem("so-kind"); } catch (e) {}
@@ -603,7 +624,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <main class="callpage">
   <p class="call-back"><a href="journals">All journal calls</a></p>
   <div id="list">
-<article class="entry jcall" id="c-7182ac698e3c"><div class="when u-open"><span class="ring" role="img" aria-label="54 days left"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/><circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="35.79 100.53"/></svg><span class="ring-n" aria-hidden="true">54</span></span><span class="date">1 Feb 2027</span></div><div class="body"><h1>La formation en traduction <a class="permalink" href="https://stillopen.org/call-7182ac698e3c" title="Link to this call" aria-label="Link to this call">🔗</a></h1><p class="ww">Traduire</p><p class="facts"><span>Special issue</span> <span>Continuous publication</span></p><p class="fields" title="Other humanities"><span class="dfield ar-humanities">Other humanities</span></p><details class="more" open><summary>Details and sources</summary><div class="rows"><div class="row r-jrn"><span class="label">Journal</span><span class="value"><a href="https://portal.issn.org/resource/ISSN/0395-773X" target="_blank" rel="noopener">Traduire</a> (ISSN 0395-773X)</span></div><div class="row r-ed"><span class="label">Guest editors</span><span class="value">Carine Bouillery, Anne Boudrot</span></div><div class="row r-dl"><span class="label">Deadlines</span><span class="value">Proposals: 1 February 2027; Full papers: 15 March 2027</span></div><div class="row r-iss"><span class="label">Issues a year</span><span class="value">Continuous publication</span></div></div><div class="acts"><a class="pill" href="https://journals.openedition.org/traduire/" target="_blank" rel="noopener">📝 Call for papers</a></div><p class="src-line">Source: <a href="https://calenda.org/1446008" target="_blank" rel="noopener">Calenda (calls for papers)</a>. Always check the details on the journal’s or publisher’s website. <a class="report" href="#" data-report="1">Report a problem with this card</a></p></details></div></article>
+<article class="entry jcall" id="c-7182ac698e3c"><div class="when u-open"><span class="ring" role="img" aria-label="54 days left"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-track" cx="24" cy="24" r="16"/><circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="35.79 100.53"/></svg><span class="ring-n" aria-hidden="true">54</span></span><span class="date">1 Feb 2027</span></div><div class="body"><h1>La formation en traduction <a class="permalink" href="https://stillopen.org/call-7182ac698e3c" title="Link to this call" aria-label="Link to this call">🔗</a></h1><p class="ww">Traduire</p><p class="facts"><span>Special issue</span> <span>Continuous publication</span></p><p class="fields" title="Other humanities"><span class="dfield ar-humanities">Other humanities</span></p><ol class="jtl c4" aria-label="Steps of the call"><li class="now"><b>Proposal</b> 1 Feb 2027</li><li><b>Full paper</b> 15 Mar 2027</li></ol><details class="more" open><summary>Details and sources</summary><div class="rows"><div class="row r-jrn"><span class="label">Journal</span><span class="value"><a href="https://portal.issn.org/resource/ISSN/0395-773X" target="_blank" rel="noopener">Traduire</a> (ISSN 0395-773X)</span></div><div class="row r-ed"><span class="label">Guest editors</span><span class="value">Carine Bouillery, Anne Boudrot</span></div><div class="row r-iss"><span class="label">Issues a year</span><span class="value">Continuous publication</span></div></div><div class="acts"><a class="pill" href="https://journals.openedition.org/traduire/" target="_blank" rel="noopener">📝 Call for papers</a></div><p class="src-line">Source: <a href="https://calenda.org/1446008" target="_blank" rel="noopener">Calenda (calls for papers)</a>. Always check the details on the journal’s or publisher’s website. <a class="report" href="#" data-report="1">Report a problem with this card</a></p></details></div></article>
   </div>
 <section class="similar" aria-labelledby="sim-h">
   <h2 id="sim-h">Similar open calls</h2>
@@ -618,7 +639,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open calls for papers across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory conferences.</p>
-      <p id="generated">Still Open · v0.61.3 · data updated 8 December 2026, 12:34 UTC</p>
+      <p id="generated">Still Open · v0.62.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -647,8 +668,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   </div>
   <nav class="fields-nav" aria-labelledby="foot-fields"><h2 id="foot-fields">Calls by field</h2><div class="foot-areas"><div class="foot-area"><h3><i class="adot ar-natural"></i><a href="calls-natural-sciences">Natural sciences</a></h3><ul><li><a href="calls-mathematics">Mathematics</a></li><li><a href="calls-computer-and-information-sciences">Computer and information sciences</a></li><li><a href="calls-physical-sciences">Physical sciences</a></li><li><a href="calls-chemical-sciences">Chemical sciences</a></li><li><a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a></li><li><a href="calls-biological-sciences">Biological sciences</a></li><li><a href="calls-other-natural-sciences">Other natural sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-engineering"></i><a href="calls-engineering-and-technology">Engineering and technology</a></h3><ul><li><a href="calls-electrical-electronic-and-information-engineering">Electrical, electronic and information engineering</a></li><li><a href="calls-other-engineering-and-technologies">Other engineering and technologies</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-medical"></i><a href="calls-medical-and-health-sciences">Medical and health sciences</a></h3><ul><li><a href="calls-other-medical-sciences">Other medical sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-social"></i><a href="calls-social-sciences">Social sciences</a></h3><ul><li><a href="calls-psychology">Psychology</a></li><li><a href="calls-economics-and-business">Economics and business</a></li><li><a href="calls-educational-sciences">Educational sciences</a></li><li><a href="calls-sociology">Sociology</a></li><li><a href="calls-law">Law</a></li><li><a href="calls-political-science">Political science</a></li><li><a href="calls-social-and-economic-geography">Social and economic geography</a></li><li><a href="calls-media-and-communications">Media and communications</a></li><li><a href="calls-other-social-sciences">Other social sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-humanities"></i><a href="calls-humanities-and-the-arts">Humanities and the arts</a></h3><ul><li><a href="calls-history-and-archaeology">History and archaeology</a></li><li><a href="calls-languages-and-literature">Languages and literature</a></li><li><a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a></li><li><a href="calls-arts">Arts</a></li><li><a href="calls-other-humanities">Other humanities</a></li></ul></div></div></nav>
   <p class="license"><b>License</b>: © 2026 Daniil Goncharenko and Vadim Ustyuzhanin.
-    The data (<a href="dataset">dataset-conferences.csv</a>, <a href="dataset-journals">dataset-journals.csv</a>
-    and the fields of each card) is available under
+    The data (<a href="dataset">dataset-conferences.csv</a>, <a href="dataset-journals">dataset-journals.csv</a>,
+    <a href="dataset-schools">dataset-schools.csv</a> and the fields of each card) is available under
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>: you can reuse and adapt it for non-commercial purposes with a link to
     Still Open, sharing adapted data under the same license; commercial use needs our permission.
     The site's texts, design and code: all rights reserved.

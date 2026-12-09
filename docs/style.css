@@ -2009,6 +2009,14 @@ body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px
              background: color-mix(in srgb, var(--muted) 45%, transparent); }
 .dl-bars i.out { background: color-mix(in srgb, var(--muted) 16%, transparent); }
 .dl-bars.narrowed i:not(.out) { background: var(--accent-strong); }
+/* 09.12 (Dan): Alerts opened from the short email form: a short guide in the email part, Subscribe lit up */
+.alerts .al-guide { margin: 0 0 12px; padding: 10px 14px; border-radius: 12px; font-size: .92rem;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+.alerts .al-guide ol { margin: 6px 0 0; padding-left: 1.3rem; }
+.alerts .al-guide li { margin: 2px 0; }
+.alerts #al-mail.al-handed { outline: 2px solid var(--accent); outline-offset: 2px; scroll-margin-top: 84px; }
+.alerts #al-sub.al-go { background: var(--accent-strong); color: #fff; border-color: transparent; }
 .dl-quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 2px;
             width: 0; min-width: 100%; }  /* wraps in the column; does not widen the phone panel */
 .dl-quick[hidden] { display: none; }

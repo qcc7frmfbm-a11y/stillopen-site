@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-02e45dec2d04@still-open
-DTSTAMP:20261209T123243Z
+DTSTAMP:20261209T130344Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Journée d’étude : Appréhender les enjeux relatifs à
