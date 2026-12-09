@@ -7,8 +7,10 @@
    яркие, главная кнопка синяя с белым текстом; контраст текста везде не ниже 4.5:1. */
 :root {
   color-scheme: light;
-  --bg: #e7eef8; --card: #ffffff; --text: #2b2b2f; --muted: #5f6067;
-  --w-title: 600; --w-name: 500; --wash-top: #d3e0f3;
+  /* 09.12 (Dan): softer light theme: text #2b2b2f -> #3d4047 (contrast on the cards 14:1 -> 10:1), cards a shade
+     off white (#ffffff -> #fbfbfc), the background less blue (#e7eef8 -> #ebeff5, top #d3e0f3 -> #dde5f0) */
+  --bg: #ebeff5; --card: #fbfbfc; --text: #3d4047; --muted: #5f6067;
+  --w-title: 600; --w-name: 500; --wash-top: #dde5f0;
   --w-head: 650; --w-strong: 600; --w-q: 550;
   --accent: #0066cc; --accent-strong: #0066cc; --border: #d9e0ea; --chip: #eef2fb;
   --green-bg: #e6f4e6; --green-tx: #197a35;
@@ -29,7 +31,8 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: #0f1620; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
+    /* 09.12 (Dan): softer dark theme: text #f5f5f7 -> #dcdde2 (contrast on the cards 14.5:1 -> 11.6:1) */
+    --bg: #0f1620; --card: #232325; --text: #dcdde2; --muted: #a1a1a6;
     --w-title: 650; --w-name: 600; --wash-top: #172536; --w-head: 700; --w-strong: 700; --w-q: 600;
     --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
     --green-bg: #143820; --green-tx: #30d158;
@@ -50,7 +53,8 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0f1620; --card: #232325; --text: #f5f5f7; --muted: #a1a1a6;
+  /* 09.12 (Dan): as above, for the dark theme chosen with the button */
+  --bg: #0f1620; --card: #232325; --text: #dcdde2; --muted: #a1a1a6;
   --w-title: 650; --w-name: 600; --wash-top: #172536; --w-head: 700; --w-strong: 700; --w-q: 600;
   --accent: #3ea6ff; --accent-strong: #0a84ff; --border: #3a3a3c; --chip: #2a3040;
   --green-bg: #143820; --green-tx: #30d158;
