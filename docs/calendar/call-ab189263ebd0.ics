@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ab189263ebd0@still-open
-DTSTAMP:20261209T212026Z
+DTSTAMP:20261209T212909Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: Intelligence artificielle : style(s)\, langue(s) et langa

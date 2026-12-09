@@ -850,7 +850,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 /* 09.12 (Dan): what fits right now, one line in the email card (it was a card of its own) */
 .alerts #al-mail .al-now { margin: 8px 0 2px; font-size: .92rem; color: var(--muted); }
 .alerts #al-mail .al-now:empty { display: none; }
-.alerts #al-mail .al-now.is-none { color: var(--orange-tx); font-weight: 600; }
+.alerts #al-mail .al-now.is-none { color: var(--green-tx); font-weight: 600; }  /* 09.12 (Dan): a hint, not a fault: green */
 /* закладка в правом верхнем углу плитки; «New» – появился после прошлого визита;
    строка вида над списком */
 .entry { position: relative; }
@@ -2050,11 +2050,8 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
 @media (max-width: 760px) { .viewbar .vb-long { display: none; } }
 /* 07.12 (Dan, web review): the phone tab bar: «Check a call» (was «Red flags») gets the room it needs */
 @media (max-width: 480px) { .glassbar nav.tabs a[data-tab="guide"] { flex-grow: 1.5; } }
-/* prose no wider than about 90 characters on wide screens: Check a call, Suggest, Statistics, Alerts
-   (09.12, Dan: 72 left too much empty room in the cards; phones are narrower than either) */
-body[data-page="guide"] main p, body[data-page="guide"] main li, body[data-page="suggest"] main p,
-body[data-page="suggest"] main li, body[data-page="stats"] main p, body[data-page="stats"] main li,
-body[data-page="alerts"] main p { max-width: 90ch; }
+/* 09.12 (Dan): no limit on the length of lines in the cards (Check a call, Suggest, Statistics, Alerts, About):
+   the text fills the card; it had left half of a wide card empty */
 /* Alerts: checkboxes 18 px, as in the filters of the lists */
 body[data-page="alerts"] main input[type="checkbox"],
 body[data-page="alerts"] main input[type="radio"] { width: 15px; height: 15px; }  /* 09.12 (Dan): 15 px */
@@ -2160,10 +2157,8 @@ input[type="checkbox"]:disabled:hover { border-color: color-mix(in srgb, var(--m
   .ring-n { font-size: .66rem; }
   .ring-n.n3 { font-size: .54rem; }
 }
-/* About page (07.12.2026): the About pill in full; prose no wider than about 72 characters, a row of
+/* About page (07.12.2026): the About pill in full; (prose width: no limit since 09.12), a row of
    links to its sections (.quick-links is hidden outside the main page), the two of us side by side */
-/* 09.12 (Dan): 72 -> 90 characters, as on the other pages of prose */
-body[data-page="about"] main p, body[data-page="about"] main li { max-width: 90ch; }
 .about-page section[id] { scroll-margin-top: 16px; }
 .about-page .about-lead { font-size: 1.05rem; margin: 6px 0 4px; }
 .about-toc { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 12px 0 4px; padding-top: 10px;
