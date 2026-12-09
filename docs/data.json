@@ -1,6 +1,6 @@
 {
-  "version": "0.25.0",
-  "generated_at": "2026-12-09T00:11:29+00:00",
+  "version": "0.61.3",
+  "generated_at": "2026-12-09T05:03:37+00:00",
   "crawled_at": "2026-12-08T12:34:21+00:00",
   "today": "2026-12-09",
   "license": {
@@ -1888,15 +1888,44 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "models",
+        "metaphors",
+        "(mis)representations",
+        "history of science",
+        "philosophy of science",
+        "humanistic studies of science"
+      ],
+      "keywords": [
+        "models",
+        "metaphors",
+        "misrepresentation",
+        "science",
+        "history",
+        "philosophy",
+        "humanities",
+        "duality",
+        "truth",
+        "assumptions",
+        "understanding",
+        "roman mythology",
+        "scientific understanding",
+        "epistemology",
+        "intellectual history"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -3248,7 +3277,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -3256,8 +3291,38 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Great power competition",
+        "Geoeconomic crises",
+        "Trade policy",
+        "Industrial policy",
+        "Sanctions",
+        "Supply chain",
+        "Leader preferences",
+        "Leader-society nexus in foreign economic policy",
+        "Populist politicisation of the global economy",
+        "Public opinion and foreign economic policy",
+        "Societal foundations of the new international economic order",
+        "Legitimacy of Global Governance and International Organizations",
+        "Elite deliberation and decision-making processes in economic non-state actors"
+      ],
+      "keywords": [
+        "foreign policy",
+        "political economy",
+        "international relations",
+        "geopolitics",
+        "geoeconomics",
+        "trade",
+        "sanctions",
+        "populism",
+        "institutions",
+        "decision-making",
+        "elites",
+        "domestic politics",
+        "international organizations",
+        "global governance",
+        "leader preferences"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -3397,7 +3462,13 @@
       "travel_support": null,
       "panel_deadline": "2026-10-12",
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -3406,8 +3477,37 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "History of Western Philosophy",
+        "Metaphysics and Epistemology",
+        "Philosophical Traditions",
+        "divine simplicity and apophaticism",
+        "divine intellect, God’s knowledge, and Platonic forms",
+        "whether God is identical to being or transcends it",
+        "reinterpretation of Neoplatonic ideas through Islamic scripture",
+        "emanation and creation",
+        "the ex uno principle",
+        "ontological descents in Sufism",
+        "the Illuminationist theory of divine light",
+        "debates concerning the ontological status of evil"
+      ],
+      "keywords": [
+        "neoplatonism",
+        "islamicate philosophy",
+        "falasifa",
+        "ismailis",
+        "illuminationism",
+        "sufism",
+        "safavid",
+        "divine intellect",
+        "apophaticism",
+        "emanation",
+        "arabic paraphrases",
+        "metaphysics",
+        "philosophy",
+        "religious philosophy",
+        "middle east"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -6030,15 +6130,53 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Teaching & Learning Strand",
+        "Innovative teaching methods",
+        "the pros and cons of AI",
+        "examinations of student support in and outside the classroom",
+        "inclusionary teaching models",
+        "the documentation of pedagogical theory",
+        "peer-to-peer learning",
+        "pedagogies like the flipped classroom",
+        "the development of educational technologies",
+        "Humanities & Social Sciences",
+        "Sustainability & Resilience",
+        "Art & Design",
+        "Built Environments",
+        "Science & Technology",
+        "Methods, modes of practice and innovations"
+      ],
+      "keywords": [
+        "pedagogy",
+        "teaching",
+        "learning",
+        "inclusion",
+        "technology",
+        "innovation",
+        "assessment",
+        "wellbeing",
+        "higher education",
+        "digital literacy",
+        "artificial intelligence",
+        "student support",
+        "cultural awareness",
+        "sustainable development",
+        "educational technology"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -8891,7 +9029,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -8899,8 +9043,34 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Language, translation, and literatures",
+        "Politics, nationalism, and collective identities",
+        "Gender, sexuality, and desire",
+        "Migration, exile, and diaspora",
+        "Memory, trauma, reconciliation, and forgiveness",
+        "Digital cultures, communications and media",
+        "Representations in film, visual arts, music, and pop culture",
+        "Ecocriticism, environmental ethics, and affective relationships with place",
+        "Comparative approaches to affect, emotion, and cultural studies"
+      ],
+      "keywords": [
+        "love",
+        "hate",
+        "passion",
+        "power",
+        "paradox",
+        "identity",
+        "desire",
+        "conflict",
+        "memory",
+        "trauma",
+        "diaspora",
+        "emotion",
+        "cultural studies",
+        "literatures",
+        "politics"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -9205,15 +9375,43 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Design Methods",
+        "Non-Linear Control Systems",
+        "Optimal Control",
+        "Chemical Process Control",
+        "NMPC"
+      ],
+      "keywords": [
+        "nonlinear control",
+        "model predictive control",
+        "optimal control",
+        "chemical processes",
+        "control systems",
+        "design methods",
+        "system identification",
+        "robustness",
+        "stability",
+        "optimization",
+        "process control",
+        "dynamic systems",
+        "numerical methods",
+        "engineering",
+        "automation"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -9351,15 +9549,42 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Research Presentation Panel 1",
+        "Cross-disciplinary networking strategy session",
+        "Research Presentation Panel 2",
+        "Careers in space"
+      ],
+      "keywords": [
+        "space politics",
+        "astropolitics",
+        "cross-disciplinary networks",
+        "space exploration",
+        "uk space agency",
+        "funding",
+        "early career researchers",
+        "graduate students",
+        "space sector",
+        "ngo",
+        "think tanks",
+        "political science",
+        "public policy",
+        "science and technology studies",
+        "international relations"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -10198,7 +10423,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -10956,7 +11187,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -10964,8 +11201,35 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "History of Western Philosophy",
+        "Metaphysics and Epistemology",
+        "Time and experience of time",
+        "Metaphysics of time",
+        "Temporal flow",
+        "Human experience",
+        "Ethics and political philosophy",
+        "Eternity",
+        "History of philosophy as a subdiscipline",
+        "Practices in 'doing' the history of philosophy"
+      ],
+      "keywords": [
+        "time",
+        "history of philosophy",
+        "metaphysics",
+        "epistemology",
+        "ethics",
+        "political philosophy",
+        "eternity",
+        "western philosophy",
+        "human experience",
+        "temporal flow",
+        "historical practices",
+        "philosophy of mind",
+        "history",
+        "philosophy",
+        "logic"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -11459,7 +11723,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -11467,8 +11737,35 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "probability",
+        "decision and game theory",
+        "philosophy of science",
+        "logic",
+        "philosophy of language",
+        "social epistemology",
+        "computer science",
+        "psychology",
+        "economics",
+        "statistics"
+      ],
+      "keywords": [
+        "formal epistemology",
+        "probability theory",
+        "game theory",
+        "philosophy of science",
+        "logic",
+        "social epistemology",
+        "computer science",
+        "psychology",
+        "economics",
+        "statistics",
+        "philosophy of language",
+        "decision theory",
+        "rationality",
+        "knowledge",
+        "epistemic logic"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -11915,15 +12212,62 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Éducation et formation dans la Romania revisitées",
+        "Nouvelles perspectives sur la lecture, l’enseignement et la recherche",
+        "Cultures de lecture des manuscrits médiévaux",
+        "Communautés de lecture contemporaines",
+        "Communautés en ligne",
+        "Modes de lecture",
+        "Matérialités",
+        "Literacies",
+        "Processus de numérisation",
+        "Dynamiques numériques de platformisation",
+        "Développements basés sur l’IA",
+        "Multi-literacies",
+        "Dynamiques de canonisation",
+        "Fonctions socioculturelles de la lecture",
+        "Attitudes de lecture",
+        "Communautés interprétatives",
+        "Biographies de lecture",
+        "Communautés textuelles",
+        "Cultures manuscrites médiévales",
+        "Lectures ‘romance’ au sens d’un « bovarysme » escapiste",
+        "Lecture hyper",
+        "Lecture automatique",
+        "Bibliomanie",
+        "Bibliodiversité"
+      ],
+      "keywords": [
+        "reading practices",
+        "literacy",
+        "manuscripts",
+        "screens",
+        "romance languages",
+        "digital humanities",
+        "cultural history",
+        "medieval studies",
+        "reader response",
+        "textual communities",
+        "book history",
+        "social history",
+        "romania",
+        "literary theory",
+        "media studies"
+      ],
       "event_kind": null
     },
     {
@@ -12065,15 +12409,50 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Philosophy of Mind",
+        "Philosophy of Computing and Information",
+        "Applied Ethics",
+        "Regulation and ethical design of AI systems",
+        "User factors and AI system behaviours",
+        "Embodied AI systems",
+        "Digital doubles",
+        "Griefbots",
+        "Cultural and faith-based perspectives on human-AI relationships",
+        "Social AI systems with children",
+        "Social AI systems in eldercare",
+        "AI colleagues or collaborators in professional environments"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "relationships",
+        "ethics",
+        "society",
+        "digital doubles",
+        "griefbots",
+        "social robots",
+        "embodied ai",
+        "user well-being",
+        "cultural perspectives",
+        "eldercare",
+        "professional environments",
+        "political science",
+        "philosophy",
+        "cognitive science"
+      ],
       "event_kind": null
     },
     {
@@ -12474,10 +12853,10 @@
       ],
       "country": "Switzerland",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 250.0,
+      "fee_max": 250.0,
+      "fee_currency": "CHF",
+      "fee_source_url": "https://evoldir.net/django/posts/conferences/1334-zurich-ch-ehbea2027/#site-nav",
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
@@ -12941,7 +13320,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -12949,8 +13334,37 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Programmable Devices and Embedded Hardware Architectures",
+        "Embedded Systems Design and Real-Time Implementation",
+        "Industrial Programmable Control Systems",
+        "Control Systems and Control Theory in Embedded Applications",
+        "Signal Processing and Control for Embedded and Biomedical Systems",
+        "Communication and Networking for Embedded Systems",
+        "Reliability, Safety and Cybersecurity of Embedded Systems",
+        "Embedded Systems for Energy and Power Applications",
+        "Embedded Systems in Industrial and Critical Applications",
+        "Education in Embedded and Programmable Control Systems",
+        "Computers for Control",
+        "Human Machine Systems"
+      ],
+      "keywords": [
+        "programmable devices",
+        "embedded systems",
+        "microcontrollers",
+        "industrial automation",
+        "cybernetics",
+        "biomedical systems",
+        "control theory",
+        "signal processing",
+        "real-time implementation",
+        "cybersecurity",
+        "energy systems",
+        "artificial intelligence",
+        "control systems",
+        "machine learning",
+        "automation"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -13367,15 +13781,48 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "graduate",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "philanthropy and giving",
+        "foundations and grantmaking",
+        "nonprofit management",
+        "volunteering",
+        "fundraising",
+        "social impact",
+        "civil society research",
+        "publishing",
+        "ai in research",
+        "academic careers"
+      ],
+      "keywords": [
+        "philanthropy",
+        "nonprofit",
+        "civil society",
+        "grantmaking",
+        "fundraising",
+        "social impact",
+        "research methods",
+        "foundations",
+        "volunteering",
+        "giving",
+        "doctoral research",
+        "academic publishing",
+        "artificial intelligence",
+        "career development",
+        "philanthropic studies"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -13759,7 +14206,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -13768,8 +14221,35 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "shifting dynamics of power",
+        "evolutions and impacts of power",
+        "educational and governmental systems",
+        "societies, policies, philosophies, and cultural forms",
+        "puissance",
+        "pouvoir",
+        "film festival screenings",
+        "Global French Studies",
+        "roundtables",
+        "panels"
+      ],
+      "keywords": [
+        "power",
+        "puissance",
+        "pouvoir",
+        "french studies",
+        "francophone world",
+        "agency",
+        "authority",
+        "political science",
+        "cultural studies",
+        "film studies",
+        "methodology",
+        "education",
+        "government",
+        "philosophy",
+        "history"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -14134,15 +14614,45 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Landscape as a meeting ground?",
+        "Interdisciplinary approaches to environmental dynamics in Africa",
+        "Human and nonhuman relations",
+        "Spatialities",
+        "African environmental history",
+        "Resource use",
+        "Transformations connecting places, scales, and temporalities"
+      ],
+      "keywords": [
+        "landscape",
+        "environment",
+        "africa",
+        "dynamics",
+        "interdisciplinarity",
+        "relations",
+        "spatiality",
+        "resource use",
+        "environmental history",
+        "african studies",
+        "political ecology",
+        "human-environment interaction",
+        "colonialism",
+        "postcolonialism",
+        "social sciences"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -15020,15 +15530,42 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "early_career",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Philosophy of Action",
+        "Philosophy of Language",
+        "Philosophy of Mind",
+        "Philosophy of animal minds"
+      ],
+      "keywords": [
+        "animal minds",
+        "animal behaviour",
+        "philosophy of mind",
+        "philosophy of language",
+        "philosophy of action",
+        "cognition",
+        "ethics",
+        "consciousness",
+        "emerging scholars",
+        "keynote",
+        "biennial",
+        "early career",
+        "biology & philosophy",
+        "moral agency",
+        "political science"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -15225,7 +15762,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -15302,15 +15845,47 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "The Technologies Network Biology Needs Next",
+        "AI in Network Biology",
+        "Context-specific Networks",
+        "Regulatory and Signaling Networks",
+        "Genetic Networks",
+        "Disease Networks",
+        "Enabling Technologies",
+        "Network Evolution",
+        "Network Rewiring"
+      ],
+      "keywords": [
+        "network biology",
+        "molecular networks",
+        "systems biology",
+        "disease",
+        "phenotypes",
+        "genetic",
+        "regulatory",
+        "signaling",
+        "evolution",
+        "rewiring",
+        "artificial intelligence",
+        "computational biology",
+        "genomics",
+        "bioinformatics",
+        "plant biology"
+      ],
       "event_kind": null
     },
     {
@@ -17558,15 +18133,48 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "food sovereignty",
+        "care",
+        "political organization",
+        "architecture",
+        "psychoanalysis",
+        "cinema",
+        "political praxis",
+        "alternative forms of infrastructure",
+        "social reproduction",
+        "material conditions"
+      ],
+      "keywords": [
+        "infrastructure",
+        "political mobilization",
+        "youth protest",
+        "south asia",
+        "state boundaries",
+        "social wages",
+        "heterogeneity",
+        "capital",
+        "political science",
+        "comparative politics",
+        "postcolonialism",
+        "psychoanalysis",
+        "urban studies",
+        "development studies",
+        "critical theory"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -18376,15 +18984,47 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Howells & Others",
+        "New approaches to Howells’ life",
+        "Reassessments of frequently studied works",
+        "Lesser-known works",
+        "Howells’ public standing",
+        "Howells and democracy",
+        "Howells and the humanities",
+        "Howells in the classroom",
+        "topics connected to Robinson’s essays and novels"
+      ],
+      "keywords": [
+        "american literature",
+        "howells",
+        "atlantic monthly",
+        "nineteenth century",
+        "literary figures",
+        "cultural history",
+        "democracy",
+        "humanities",
+        "essays",
+        "novels",
+        "marilynne robinson",
+        "american studies",
+        "intellectual history",
+        "literature",
+        "cultural studies"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -18590,7 +19230,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -18598,8 +19244,44 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Humanities and Culture",
+        "Literature and Cultural Studies",
+        "Composition, Rhetoric, and Professional Writing",
+        "Folklore, Heritage, and Tradition",
+        "Linguistics and Language",
+        "Creative Writing Studies",
+        "Film, Media, and Visual Culture",
+        "Place, Space, and Belonging",
+        "Imagination and Alternative Futures",
+        "Bridging Liberal Arts and STEM",
+        "Artificial Intelligence and the Future of Research",
+        "Social Media, Technology, and Identity",
+        "Digital Humanities",
+        "Environment, Ecology, and Sustainability",
+        "Science, Technology, and Society",
+        "Social Sciences and Human Development",
+        "Learning, Education, and Mental Health",
+        "Family, Community, and Social Change",
+        "Labor, Policy, and Inequality"
+      ],
+      "keywords": [
+        "global souths",
+        "environment",
+        "place",
+        "identity",
+        "community",
+        "culture",
+        "technology",
+        "digital humanities",
+        "social change",
+        "ecology",
+        "sustainability",
+        "artificial intelligence",
+        "humanities",
+        "social sciences",
+        "liberal arts"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -18642,15 +19324,41 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Why numbers?",
+        "Who counts?",
+        "What follows?"
+      ],
+      "keywords": [
+        "statistics",
+        "quantification",
+        "power",
+        "dissent",
+        "nineteenth century",
+        "social science",
+        "imperial governance",
+        "bourgeois technocracy",
+        "political culture",
+        "social criticism",
+        "data",
+        "reform",
+        "revolution",
+        "socialism",
+        "embodied knowledge"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -18787,7 +19495,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -18881,7 +19595,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19188,7 +19908,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -19348,15 +20074,49 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Developmental and Behavioral Plasticity and Epigenetics",
+        "Climate Change and Social Insect Decline",
+        "Organismal Interactions",
+        "Neurobiology of Social Behavior",
+        "Population Genomics and Molecular Ecology",
+        "Sex Determination and Reproductive Systems",
+        "Parasites, Pathogens and Disease",
+        "Insights from Non-Social Insects",
+        "Biological Rhythms in Social Insects",
+        "Collective Behavior",
+        "Microbiomes and Immunity in Social Insects"
+      ],
+      "keywords": [
+        "genomics",
+        "sociality",
+        "caste determination",
+        "division of labor",
+        "phenotypic plasticity",
+        "immunity",
+        "circadian rhythms",
+        "ecology",
+        "behavior",
+        "molecular basis",
+        "physiology",
+        "parasites",
+        "pathogens",
+        "collective behavior",
+        "reproductive systems"
+      ],
       "event_kind": null
     },
     {
@@ -19938,15 +20698,46 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Hope, Anticipation, and Imagined Futures",
+        "Fear, Dread, and Anticipated Collapse",
+        "Distraction, Entertainment, and Escapism",
+        "Nostalgia, Retrotopia, and the Politics of Longing",
+        "Commemoration and the Weaponized Past",
+        "Endings, Loss, and Grief in Media Life",
+        "Epistemic Feelings: Emotion, Truth, and Polarized Publics",
+        "Researching Affect Across Time: Methods and Challenges"
+      ],
+      "keywords": [
+        "emotions",
+        "affect",
+        "communication",
+        "temporality",
+        "futures",
+        "pasts",
+        "memory",
+        "nostalgia",
+        "hope",
+        "fear",
+        "media",
+        "politics",
+        "technology",
+        "public discourse",
+        "retrotopia"
+      ],
       "event_kind": null
     },
     {
@@ -21500,15 +22291,52 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Agriculture and Rural Development",
+        "Health and Education",
+        "Labor",
+        "Gender",
+        "Poverty, Inequality, and Welfare",
+        "Climate Change and Environment",
+        "Macroeconomics and Finance",
+        "Regional Cooperation and Economic Integration",
+        "Infrastructure",
+        "Digital Economy, Data and Innovation",
+        "Domestic Resource Mobilization and Governance",
+        "Private Sector Development and Industrial Policy",
+        "Behavioral and Experimental Methods",
+        "Long-run Development and Economic History"
+      ],
+      "keywords": [
+        "economic development",
+        "asian economies",
+        "sustainable finance",
+        "labor productivity",
+        "gender equality",
+        "climate adaptation",
+        "macroeconomic stability",
+        "regional integration",
+        "digital transformation",
+        "public finance",
+        "industrial policy",
+        "behavioral economics",
+        "economic history",
+        "natural capital",
+        "msmes"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -21634,7 +22462,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -21643,8 +22477,40 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Illustrated collection catalogues",
+        "Luxury print albums",
+        "Single-sheet prints",
+        "European art",
+        "Western art-historical canon",
+        "Museological practices",
+        "Art theory",
+        "Art history",
+        "Political and economic discourse",
+        "Materiality (format, paper, binding, plate quality, impression state)",
+        "Global trade",
+        "State and dynastic prestige",
+        "Nation-building",
+        "Visual and material cultures",
+        "Non-European objects"
+      ],
+      "keywords": [
+        "art history",
+        "print culture",
+        "material culture",
+        "global exchange",
+        "visual memory",
+        "eighteenth century",
+        "art theory",
+        "colonialism",
+        "european history",
+        "cultural values",
+        "artistic taste",
+        "museum studies",
+        "political discourse",
+        "trade",
+        "reception"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -21769,15 +22635,39 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Questions of embodiment and subjecthood in South Asian medicine"
+      ],
+      "keywords": [
+        "medicine",
+        "healing",
+        "south asia",
+        "colonialism",
+        "embodiment",
+        "knowledge",
+        "authority",
+        "caste",
+        "gender",
+        "disease",
+        "public health",
+        "identity",
+        "power",
+        "politics",
+        "history"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -23491,15 +24381,45 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Welcome and Keynote Address",
+        "Partnership in Practice: Program Sparks",
+        "Coffee Break",
+        "Conversations in Community: Tabletop Discussions",
+        "Patient Impact Panel",
+        "Networking Lunch + Poster Session",
+        "Poster Presentation"
+      ],
+      "keywords": [
+        "patient engagement",
+        "family caregivers",
+        "medical education",
+        "lived experience",
+        "community partners",
+        "curriculum development",
+        "health professions",
+        "patient-centered care",
+        "collaboration",
+        "education",
+        "healthcare",
+        "pedagogy",
+        "qualitative research",
+        "patient advocacy",
+        "health equity"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -23642,15 +24562,46 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Emerging Concepts and Hot Topics in CNS Barriers",
+        "Barrier Biology Across the Lifespan",
+        "Cell Biology & Physiology of CNS Barriers",
+        "Barrier Neighborhoods & Cellular Crosstalk",
+        "Extrinsic Influences on CNS Barriers",
+        "Modeling Barriers in Health and Disease",
+        "CNS Barrier Damage and Repair in Injury, Infection, and Disease",
+        "CNS Barrier Access for Therapeutics"
+      ],
+      "keywords": [
+        "blood brain barrier",
+        "neuroprotection",
+        "physiology",
+        "development",
+        "genetics",
+        "model organisms",
+        "vascular biology",
+        "disease",
+        "injury",
+        "infection",
+        "therapeutics",
+        "regulatory networks",
+        "cellular crosstalk",
+        "vertebrate physiology",
+        "neurology"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -23932,15 +24883,63 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Discrete Event and Hybrid Systems",
+        "Stochastic Systems",
+        "Networked Systems",
+        "Control Design",
+        "Manufacturing Plant Control",
+        "Fault Detection, Supervision & Safety of Technical Processes (SAFEPROCESS)",
+        "Hybrid dynamic systems",
+        "Networked control systems",
+        "Cyber-physical systems",
+        "Digital twins",
+        "Data driven approaches",
+        "Verification",
+        "Design",
+        "Machine learning",
+        "Artificial intelligence",
+        "Control engineering",
+        "Computer science",
+        "Applied mathematics",
+        "Process industry",
+        "Automotive",
+        "Avionics",
+        "Communication networks",
+        "Energy systems",
+        "Transportation networks",
+        "Embedded systems"
+      ],
+      "keywords": [
+        "hybrid systems",
+        "discrete event systems",
+        "control design",
+        "networked control",
+        "cyber-physical",
+        "digital twins",
+        "machine learning",
+        "artificial intelligence",
+        "fault detection",
+        "system identification",
+        "optimization",
+        "manufacturing",
+        "robotics",
+        "mathematical theory",
+        "event-driven dynamics"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -24066,15 +25065,44 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "racial inequalities in the global economy",
+        "reparatory justice for enslavement and colonialism",
+        "sustainable development and climate and environmental justice",
+        "the rights of ancestral rural communities of African descent in the Americas",
+        "intersectionality",
+        "expansion of the scope of the Declaration to include 'Africans' on the continent"
+      ],
+      "keywords": [
+        "human rights",
+        "racial justice",
+        "enslavement",
+        "colonialism",
+        "reparations",
+        "structural racism",
+        "climate justice",
+        "african diaspora",
+        "sustainable development",
+        "global economy",
+        "political science",
+        "comparative politics",
+        "postcolonial studies",
+        "critical race theory",
+        "international law"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -24195,15 +25223,48 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "German"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Blickordnungen, Bildgattungen und visuelle Strategien",
+        "Provenienz, Sammlungsgeschichte und Archivordnungen",
+        "Kuratorische Praxis, Ethik und Multiperspektivität",
+        "Digitalisierung, Zugänglichkeit und KI-gestützte Verfahren",
+        "Korea: Land der Morgendämmerung oder Asian Tiger?",
+        "Zeichenkurs in kleiner Gruppe",
+        "Spirit Canoe",
+        "Koloniale Objekttransfers und Indigene Agency",
+        "Bestattungskulturen - Die Digital Story",
+        "Südkorea: Land der Morgendämmerung oder Asian Tiger?"
+      ],
+      "keywords": [
+        "colonialism",
+        "occupation",
+        "photography",
+        "archives",
+        "visual culture",
+        "provenance research",
+        "ethics",
+        "digitalization",
+        "artificial intelligence",
+        "museum studies",
+        "world history",
+        "power structures",
+        "decolonization",
+        "representation",
+        "identity"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -24515,7 +25576,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -24523,8 +25590,40 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "control and analysis of nonlinear systems",
+        "analysis of nonlinear dynamical systems",
+        "modelling and identification of nonlinear systems",
+        "stability of complex dynamical systems",
+        "large-scale and distributed parameter systems",
+        "control of networks",
+        "control with limited information and time delay",
+        "process control",
+        "high-precision mechatronics",
+        "power and energy systems",
+        "autonomous systems",
+        "manufacturing and logistics",
+        "industry 4.0",
+        "cyber-physical systems",
+        "digital twins",
+        "artificial intelligence"
+      ],
+      "keywords": [
+        "nonlinear systems",
+        "dynamical systems",
+        "control theory",
+        "modelling",
+        "identification",
+        "signal processing",
+        "mechatronics",
+        "cybernetics",
+        "distributed systems",
+        "artificial intelligence",
+        "process control",
+        "manufacturing",
+        "energy systems",
+        "control education"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -24934,22 +26033,57 @@
       ],
       "country": "France",
       "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
+      "fee_min": 190.0,
+      "fee_max": 720.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/conferenceFees/29",
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Regulatory frameworks of the European Union",
+        "Innovation-led framework",
+        "State-centric architecture",
+        "Lusophone world",
+        "Third spaces",
+        "Discursive Tripolarity",
+        "Strategic Framing of Autonomy",
+        "Counter-Discourse Resistance",
+        "Interpretive Policy Analysis (IPA)",
+        "Critical discourse analysis",
+        "Narrative frameworks",
+        "Post-colonial critiques"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "digital governance",
+        "discourse analysis",
+        "global war",
+        "discourses",
+        "ai governance",
+        "interpretive policy analysis",
+        "middle powers",
+        "sovereignty",
+        "epistemology",
+        "political science",
+        "comparative politics",
+        "postcolonialism",
+        "critical theory",
+        "public policy"
+      ],
       "event_kind": null
     },
     {
@@ -25072,15 +26206,44 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Historical Perspective",
+        "Neuronal Excitation/Excitatory Ion Channels",
+        "Neuronal Inhibition",
+        "Transmitter Channels/Synapses",
+        "Synapses, Dendrites and Axons",
+        "Neuronal Organization/New Approaches"
+      ],
+      "keywords": [
+        "neuroscience",
+        "molecular",
+        "channels",
+        "optogenetics",
+        "synapses",
+        "neurons",
+        "excitatory",
+        "inhibitory",
+        "dendrites",
+        "axons",
+        "ion channels",
+        "neurotransmission",
+        "brain",
+        "membrane biophysics",
+        "signal transduction"
+      ],
       "event_kind": null
     },
     {
@@ -25996,15 +27159,44 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Produire les savoirs",
+        "Penser les valeurs",
+        "Préserver et transmettre",
+        "Traiter et interpréter",
+        "Transmettre et apprendre",
+        "Former et professionnaliser"
+      ],
+      "keywords": [
+        "critical thinking",
+        "digital practices",
+        "cognitive processes",
+        "humanities",
+        "anthropology",
+        "ethics",
+        "artificial intelligence",
+        "heritage",
+        "data",
+        "education",
+        "professionalization",
+        "digital transformation",
+        "interdisciplinarity",
+        "transdisciplinarity",
+        "cultural studies"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -26136,7 +27328,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -26144,8 +27342,26 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Pratiques d’orchestre à Paris dans les trois premières décennies du XIXe siècle"
+      ],
+      "keywords": [
+        "orchestra",
+        "concert",
+        "training",
+        "europe",
+        "historically informed practice",
+        "musical performance",
+        "labor history",
+        "nineteenth century",
+        "france",
+        "paris",
+        "professionalism",
+        "musical institutions",
+        "public sphere",
+        "social history",
+        "political science"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -26528,7 +27744,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "panel"
@@ -26536,8 +27758,33 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "How have political institutions created, marginalized, or disavowed identities?",
+        "Identities in literature or literary studies",
+        "Identities in popular culture",
+        "Political left and right and identity politics",
+        "Antagonistic identities in contemporary society",
+        "Identity negotiation at a local level",
+        "Exit from/to identity politics",
+        "Critical Theory and the Humanities"
+      ],
+      "keywords": [
+        "identity politics",
+        "critical theory",
+        "marginalization",
+        "exclusion",
+        "emancipation",
+        "capital accumulation",
+        "spanish colonialism",
+        "popular culture",
+        "political institutions",
+        "literary studies",
+        "national identity",
+        "social inequality",
+        "atomization",
+        "political polarization",
+        "humanities"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -26820,15 +28067,45 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "coexistence et la friction de différents régimes audiovisuels",
+        "mémoire, l’archive et le document comme tremplins à la fiction",
+        "hybridité narrative et plastique permise par l’expérimentation technique",
+        "variations médiatiques inhérentes à la démarche esthétique de Clément Cogitore",
+        "rapport entre les expositions ou installations et leurs catalogues",
+        "génétique des œuvres, aux processus de création et à la collaboration",
+        "travail du cinéaste comme chercheur de terrain"
+      ],
+      "keywords": [
+        "audiovisual",
+        "contemporary art",
+        "documentary",
+        "fiction",
+        "installation",
+        "landscape",
+        "memory",
+        "exile",
+        "technology",
+        "collaboration",
+        "narrative",
+        "image",
+        "sound",
+        "opera",
+        "political science"
+      ],
       "event_kind": null
     },
     {
@@ -27316,15 +28593,53 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Bio- and Ecological Systems",
+        "Biological and Medical Systems",
+        "Biosystems and Bioprocesses",
+        "Control Education",
+        "Engineering Diabetes Technologies",
+        "Diabetes management",
+        "Type 1 Diabetes (T1D)",
+        "Type 2 Diabetes (T2D)",
+        "Glycemic control",
+        "Glucose-lowering agents",
+        "Insulin analogs",
+        "Glucose monitoring",
+        "Intensive insulin therapy (IIT)",
+        "Closed-loop (AID) systems",
+        "Decision support systems (DSS)"
+      ],
+      "keywords": [
+        "diabetes",
+        "glucose",
+        "insulin",
+        "technology",
+        "control systems",
+        "biomedical engineering",
+        "chronic disease",
+        "glycemic control",
+        "medical devices",
+        "health technology",
+        "artificial intelligence",
+        "bioengineering",
+        "systems engineering",
+        "healthcare",
+        "engineering"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -27446,15 +28761,41 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "German"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Mittelalter",
+        "Zeitgeschichte",
+        "kartographiegeschichtlichen Themen"
+      ],
+      "keywords": [
+        "cartography",
+        "mapping",
+        "history",
+        "medieval",
+        "cultural history",
+        "methodology",
+        "geography",
+        "archives",
+        "historical research",
+        "germany",
+        "european history",
+        "visual culture",
+        "historical geography",
+        "political science",
+        "history of science"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -27496,7 +28837,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -27505,8 +28852,38 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Écritures, réseaux et engagement des femmes en Italie entre 19e et 20e siècle",
+        "Réseaux féminins et la circulation des idées émancipationnistes",
+        "Littérature et politique",
+        "Condition féminine",
+        "Débat public",
+        "Circuits d’échanges intellectuels",
+        "Formes de collaboration",
+        "Stratégies de visibilité",
+        "Processus de diffusion des idées émancipationnistes",
+        "Sessioni tematiche",
+        "Approches",
+        "Méthodes",
+        "Nouvelles perspectives",
+        "Rôle des femmes dans la vie littéraire, culturelle et politique",
+        "Réseaux intellectuels féminins"
+      ],
+      "keywords": [
+        "women writers",
+        "feminist networks",
+        "intellectual history",
+        "italian literature",
+        "journalism",
+        "emancipation",
+        "public sphere",
+        "cultural history",
+        "political engagement",
+        "gender studies",
+        "social movements",
+        "literary history",
+        "comparative politics"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -27717,7 +29094,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -29694,15 +31077,60 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Dramaturgies ouvrières (XIXe-XXIe siècles)",
+        "Représenter et incarner le travail ouvrier dans le texte et sur scène",
+        "Dramaturgies ouvrières : la terre et le milieu rural",
+        "Questions juridiques (droit du travailleur)",
+        "Enjeux philosophiques",
+        "Débats sociaux et politiques",
+        "Le travail est déjà un thème théâtral au XVIIIe siècle",
+        "Dramaturgies françaises et francophones",
+        "Autres espaces théâtraux",
+        "Usine comme espace",
+        "Conditions de travail",
+        "Confrontation entre expérience collective et individualisation",
+        "Collectivité laborieuse",
+        "Théâtre d’agit-prop",
+        "Expériences d’Armand Gatti",
+        "Fermeture des usines",
+        "Délocalisations",
+        "Précarisation",
+        "Fragmentation du salariat",
+        "Aliénation",
+        "Sainte Jeanne des Abattoirs",
+        "Les Marchands"
+      ],
+      "keywords": [
+        "labor",
+        "factory",
+        "working class",
+        "industrialization",
+        "theatre",
+        "social movements",
+        "political economy",
+        "class conflict",
+        "performance",
+        "stage",
+        "historical drama",
+        "working conditions",
+        "socialism",
+        "alienation",
+        "political science"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -30979,7 +32407,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "full_paper",
         "abstract"
@@ -30987,8 +32421,35 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Modeling, Analysis and Simulation of Power and Energy Systems",
+        "Control of Power Systems and Energy Networks",
+        "Smart Grids and Intelligent Energy Networks",
+        "Renewable Energy Systems and Microgrids",
+        "Energy Storage and Multi-Energy Systems",
+        "Optimization and Energy Management",
+        "Cyber-Physical Energy Systems",
+        "Artificial Intelligence and Data-Driven Energy Systems",
+        "Energy Systems for Smart Cities",
+        "Electrification of Transportation and Energy-Mobility Integration"
+      ],
+      "keywords": [
+        "power systems",
+        "energy networks",
+        "smart grids",
+        "renewable energy",
+        "microgrids",
+        "energy storage",
+        "optimization",
+        "cybersecurity",
+        "machine learning",
+        "electric vehicles",
+        "control systems",
+        "power electronics",
+        "distributed generation",
+        "grid stability",
+        "energy management"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -31273,15 +32734,47 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Components and Interactions",
+        "Circuits and Dynamics",
+        "Specificity and Discrimination",
+        "Genetic and Epigenetic Immune Memory",
+        "Cell Decisions and Hematopoiesis",
+        "Multi-Cell Immune Response Coordination",
+        "Dysregulation and Autoimmunity",
+        "Host-Pathogen Antagonism",
+        "Engineering Immunity"
+      ],
+      "keywords": [
+        "immunology",
+        "systems biology",
+        "immune system",
+        "hematopoiesis",
+        "autoimmunity",
+        "immune memory",
+        "cell signaling",
+        "host-pathogen interactions",
+        "immune response",
+        "genetic regulation",
+        "epigenetics",
+        "immune cells",
+        "computational biology",
+        "mathematical modeling",
+        "political science"
+      ],
       "event_kind": null
     },
     {
@@ -31325,15 +32818,40 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "all aspects of maritime history",
+        "maritime heritage"
+      ],
+      "keywords": [
+        "maritime history",
+        "naval history",
+        "maritime heritage",
+        "nautical research",
+        "maritime archaeology",
+        "maritime trade",
+        "shipbuilding",
+        "maritime law",
+        "maritime technology",
+        "maritime culture",
+        "early career scholars",
+        "maritime museums",
+        "unesco world heritage",
+        "maritime exploration",
+        "maritime environment"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -32139,15 +33657,46 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Chromosome and Genome Stability",
+        "Replication Stress",
+        "Telomerase Biogenesis and Regulation",
+        "Telomere Protection and DNA Damage Signaling",
+        "Telomere Function During the Cell Cycle and Cell Death",
+        "Regulation of Immortality by Telomerase",
+        "Regulation of Immortality by ALT",
+        "Telomeropathies, Premature Aging and Cancer Predisposition"
+      ],
+      "keywords": [
+        "telomeres",
+        "telomerase",
+        "genome stability",
+        "replication stress",
+        "dna damage",
+        "cell cycle",
+        "immortality",
+        "alt",
+        "cancer",
+        "aging",
+        "molecular biology",
+        "cellular biology",
+        "genetic aspects",
+        "chromosome biology",
+        "premature aging"
+      ],
       "event_kind": null
     },
     {
@@ -34214,7 +35763,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -34222,8 +35777,31 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Reconfigurations épistémologiques des humanités",
+        "Humanités numériques et technologies émergentes",
+        "Langues, littératures et cultures en transformation",
+        "Humanités, éducation et transmission des savoirs",
+        "Humanités, sociétés et enjeux globaux",
+        "Postures du chercheur et nouvelles pratiques scientifiques"
+      ],
+      "keywords": [
+        "digital humanities",
+        "postcolonialism",
+        "ecological crisis",
+        "globalization",
+        "artificial intelligence",
+        "decoloniality",
+        "interdisciplinarity",
+        "southern epistemologies",
+        "literary theory",
+        "cultural heritage",
+        "social justice",
+        "environmental humanities",
+        "political science",
+        "comparative literature",
+        "philosophy of technology"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -34426,7 +36004,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -34836,15 +36420,43 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Neurometabolism & Behavior",
+        "Enabling Technologies",
+        "Cellular & Organellar Metabolism",
+        "Immunometabolism",
+        "Metabolic Regulation of Gene Expression"
+      ],
+      "keywords": [
+        "metabolic signaling",
+        "metabolism",
+        "biochemistry",
+        "molecular biology",
+        "physiology",
+        "pathophysiology",
+        "gene expression",
+        "immunometabolism",
+        "neurometabolism",
+        "cellular metabolism",
+        "disease states",
+        "organellar metabolism",
+        "behavior",
+        "diabetes",
+        "comparative biology"
+      ],
       "event_kind": null
     },
     {
@@ -36307,7 +37919,13 @@
       "travel_support": false,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -36315,8 +37933,40 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Indias del común and Afro-descended women during the Conquest",
+        "Everyday experiences of non-elite women",
+        "Strategies of social mobility in colonial urban and rural settings",
+        "Enslaved and free Afro-descended women",
+        "Indigenous women’s legal cultures",
+        "Testimonial practices and encounters with colonial courts",
+        "Non-elite women’s participation in religious life",
+        "Indigenous and Afro-descended women in church sources",
+        "Gender, sexuality and non-heteronormative lifestyles",
+        "Representation of gender-nonconforming individuals",
+        "The colonial archive and knowledge production",
+        "Archival silences",
+        "Documentary practices",
+        "Critical Fabulation",
+        "Dialogic approaches"
+      ],
+      "keywords": [
+        "colonial latin america",
+        "indigenous women",
+        "afro-latin women",
+        "queer identities",
+        "colonial archive",
+        "testimonial practices",
+        "gender studies",
+        "critical fabulation",
+        "social mobility",
+        "religious life",
+        "legal cultures",
+        "non-elite women",
+        "race",
+        "gender",
+        "intersectionality"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -36527,15 +38177,42 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "text-image relations and visual narrative strategies",
+        "visual responses to narrative ambiguity, indeterminacy, and textual gaps",
+        "visual genealogies and the transformation of Kafka iconographies",
+        "circulation of visual motifs and conventions across cultural contexts"
+      ],
+      "keywords": [
+        "kafka",
+        "visual adaptation",
+        "text-image relations",
+        "transcultural circulation",
+        "graphic novels",
+        "manga",
+        "iconography",
+        "illustration",
+        "reception studies",
+        "world literature",
+        "cultural translation",
+        "visual narrative",
+        "literary theory",
+        "adaptation studies",
+        "german literature"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -36987,15 +38664,48 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Entry",
+        "Innate Immunity",
+        "Post-entry Events",
+        "Integration and Transcription",
+        "Latency",
+        "Retroelements and Endogenous Retroviruses",
+        "Pathogenesis",
+        "Accessory Proteins and Restriction Factors",
+        "Capsid and Maturation",
+        "RNA, Packaging and Assembly"
+      ],
+      "keywords": [
+        "retroviruses",
+        "hiv",
+        "replication",
+        "pathogenesis",
+        "gene regulation",
+        "nucleocapsid",
+        "murine leukemia virus",
+        "biochemistry",
+        "protein synthesis",
+        "molecular genetics",
+        "viral gene regulation",
+        "enzymology",
+        "viral assembly",
+        "postdoctoral",
+        "graduate student"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -37299,15 +39009,50 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Aesthetic evaluation of non-narrative books",
+        "The marginalization of non-fiction picturebooks",
+        "Picturebooks that go beyond the definition of a picturebook",
+        "Analysis based on art theory such as Formalism",
+        "Relationship between the content and image",
+        "Re-evaluating overlooked genres and historical examples",
+        "Boundaries and relationships between picturebooks and related media",
+        "Unique picturebook culture, expression, and themes in Asia",
+        "Sharing the unique history of picturebooks in Asia",
+        "On the development of unique theories in various Asian countries",
+        "The negotiation between local and international contexts",
+        "Cross-regional research on the dissemination and demand"
+      ],
+      "keywords": [
+        "picturebooks",
+        "children's literature",
+        "visual culture",
+        "asian studies",
+        "cultural studies",
+        "art theory",
+        "narrative",
+        "aesthetics",
+        "media studies",
+        "formalism",
+        "historical analysis",
+        "cross-cultural",
+        "genre",
+        "illustration",
+        "storytelling"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -37428,7 +39173,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -37436,8 +39187,36 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Organelle Biogenesis, Identity and Evolution",
+        "Organelle Dynamics, Genome Maintenance and Quality Control",
+        "Organelle Metabolism and Cellular Homeostasis",
+        "Organelle Communication and Cell Fate",
+        "Organelles in Development, Physiology and Disease",
+        "Emerging Technologies for Organelle Biology",
+        "Engineering Organelles for Biotechnology and Therapeutics",
+        "Frontiers and Future Directions in Organelle Biology",
+        "Oral sessions",
+        "Poster sessions",
+        "Dorcas Cummings lecture"
+      ],
+      "keywords": [
+        "organelles",
+        "biogenesis",
+        "dynamics",
+        "metabolism",
+        "communication",
+        "disease",
+        "genome",
+        "evolution",
+        "biotechnology",
+        "therapeutics",
+        "development",
+        "physiology",
+        "artificial intelligence",
+        "cell biology",
+        "molecular biology"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -38112,7 +39891,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -38297,7 +40082,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [],
       "languages": [
         "French"
@@ -39096,15 +40887,44 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Process and Power Systems",
+        "Mining, Mineral and Metal Processing",
+        "Control Education",
+        "Control",
+        "Optimization",
+        "Automation"
+      ],
+      "keywords": [
+        "control engineering",
+        "mining",
+        "minerals",
+        "metal processing",
+        "automation",
+        "optimization",
+        "africa",
+        "control systems",
+        "process systems",
+        "industrial applications",
+        "academia-industry collaboration",
+        "optimization techniques",
+        "mineral resources",
+        "systems engineering",
+        "mechanical engineering"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -39478,7 +41298,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -39486,8 +41312,47 @@
         "English",
         "French"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "intention, thought, gesture and creation",
+        "drawing as a cognitive, sensory and creative process",
+        "artistic practices",
+        "material experimentation",
+        "perception",
+        "reception of artworks",
+        "role of gesture",
+        "creative experiences",
+        "evolution of creative thinking",
+        "human intention in the age of generative artificial intelligence",
+        "relationships between intention, thought, gesture and creation",
+        "drawing as a process of reflection and knowledge",
+        "emergence of new forms and new meanings",
+        "interactions between artistic practices, philosophy, cognitive sciences",
+        "the link between thought, perception and action",
+        "the creative gesture as a cognitive and bodily activity",
+        "the relationship between thought and action",
+        "the dynamics of creation, transformation and innovation",
+        "the interplay between intention, thought, action and form",
+        "the relationship between artistic experience, memory and learning",
+        "written line",
+        "melodic line"
+      ],
+      "keywords": [
+        "intention",
+        "thought",
+        "gesture",
+        "creation",
+        "drawing",
+        "design",
+        "perception",
+        "artistic practices",
+        "artificial intelligence",
+        "cognition",
+        "aesthetics",
+        "embodiment",
+        "reception",
+        "visual arts",
+        "performing arts"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -41427,15 +43292,47 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "Spanish"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Fiesta, habitantes, ciudadanía e identidad barrial en disputa",
+        "Fiesta, subversión, inclusión, exclusión",
+        "Genealogía de las fiestas y memoria barrial",
+        "Fiesta, institucionalización, patrimonialización",
+        "¿Cómo una fiesta barrial contribuye a producir un «nosotros» territorial?",
+        "¿Cómo contribuye la fiesta callejera a construir una comunidad barrial?",
+        "¿De qué manera la ocupación festiva de la calle transforma el espacio público?",
+        "¿Cómo se archiva una fiesta barrial?",
+        "¿Qué impacto tienen las políticas culturales en las fiestas?"
+      ],
+      "keywords": [
+        "festivals",
+        "neighborhoods",
+        "urban space",
+        "identity",
+        "citizenship",
+        "memory",
+        "heritage",
+        "social movements",
+        "public space",
+        "resistance",
+        "gentrification",
+        "migration",
+        "latin america",
+        "spain",
+        "urban culture"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -42427,7 +44324,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -43113,15 +45016,41 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "CRISPR Biology",
+        "Novel CRISPR Technologies",
+        "DNA Repair",
+        "Transcriptome",
+        "Cell Engineering",
+        "Therapeutics"
+      ],
+      "keywords": [
+        "genome engineering",
+        "crispr-cas",
+        "dna repair",
+        "transcriptome",
+        "cell engineering",
+        "therapeutic",
+        "bacterial defense",
+        "molecular biology",
+        "genetic engineering",
+        "biology",
+        "genetics",
+        "systems biology"
+      ],
       "event_kind": null
     },
     {
@@ -43663,15 +45592,52 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Transcription Initiation",
+        "Pausing",
+        "Bursting",
+        "Elongation",
+        "Termination",
+        "Transcription Factors",
+        "Coactivators and Remodelers",
+        "Enhancer Promoter Communication",
+        "Polymerase Encounters",
+        "Co-transcriptional Regulation",
+        "Pol I and II",
+        "Chromatin and Transcription",
+        "Emerging Technologies",
+        "Aberrant Transcription and Disease"
+      ],
+      "keywords": [
+        "transcription",
+        "eukaryotes",
+        "chromatin",
+        "polymerase",
+        "enhancers",
+        "promoters",
+        "regulation",
+        "elongation",
+        "initiation",
+        "termination",
+        "disease",
+        "molecular biology",
+        "genetics",
+        "gene expression",
+        "epigenetics"
+      ],
       "event_kind": null
     },
     {
@@ -43811,7 +45777,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -44073,15 +46045,47 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Mechanisms of RNA Splicing",
+        "Alternative Splicing: Mechanisms, Networks, and Biological Consequences",
+        "3' End Processing",
+        "RNA Modifications",
+        "RNA Structure in Cells",
+        "Co-transcriptional RNA Processing: Dynamics of co-transcriptional RNA processing",
+        "RNA Turnover and Quality Control",
+        "Viruses and RNA Processing",
+        "RNA Processing in Disease",
+        "RNA-Protein Interactions/RNA Complexes"
+      ],
+      "keywords": [
+        "mrna processing",
+        "rna splicing",
+        "polyadenylation",
+        "rna interference",
+        "ncrna",
+        "viral rna",
+        "rna turnover",
+        "rna modifications",
+        "molecular biology",
+        "genetics",
+        "gene expression",
+        "eukaryotes",
+        "disease",
+        "regulation"
+      ],
       "event_kind": null
     },
     {
@@ -44124,7 +46128,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -44200,15 +46210,51 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "peroxisome biogenesis and inheritance",
+        "protein targeting and import",
+        "organelle structure and dynamics",
+        "metabolic functions",
+        "interactions with other cellular compartments",
+        "yeast",
+        "plants",
+        "mammals",
+        "development",
+        "immunity",
+        "host-pathogen interactions",
+        "lipid metabolism",
+        "reactive oxygen species detoxification"
+      ],
+      "keywords": [
+        "peroxisomes",
+        "biogenesis",
+        "structure",
+        "function",
+        "metabolism",
+        "evolution",
+        "organelles",
+        "yeast",
+        "plants",
+        "mammals",
+        "development",
+        "immunity",
+        "pathogens",
+        "lipid metabolism",
+        "reactive oxygen species"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -44253,15 +46299,45 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Microbial Toxins and Effectors",
+        "Cell Biology of Hosts and Microbes",
+        "Innate Immunity During Infection",
+        "Regulation of Host-Microbial Interactions",
+        "Molecular Genetics of Host-Pathogen Interactions",
+        "Microbial Communities in Health and Disease",
+        "Visualizing Host-Pathogen Interactions"
+      ],
+      "keywords": [
+        "microbial pathogenesis",
+        "host response",
+        "bacterial toxins",
+        "fungal pathogens",
+        "innate immunity",
+        "molecular microbiology",
+        "eukaryotic cell biology",
+        "genomics",
+        "emerging diseases",
+        "host-pathogen interactions",
+        "microbial communities",
+        "cell biology",
+        "immunology",
+        "infectious diseases",
+        "molecular genetics"
+      ],
       "event_kind": null
     },
     {
@@ -44388,15 +46464,45 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Unlocking Tumor Metabolism in Vivo",
+        "Mechanisms of Metastasis Progression",
+        "Lineage Plasticity and Heterogeneity",
+        "The Metastatic Niche and Dormancy",
+        "The Tumor Ecosystem",
+        "Tropism and the Spatial Analysis of Tumor and Stroma",
+        "Translating to Patients"
+      ],
+      "keywords": [
+        "tumor metabolism",
+        "metastasis",
+        "lineage plasticity",
+        "tumor microenvironment",
+        "dormancy",
+        "tropism",
+        "spatial analysis",
+        "cancer biology",
+        "stroma",
+        "cancer",
+        "oncology",
+        "molecular biology",
+        "cell biology",
+        "immunology",
+        "genetics"
+      ],
       "event_kind": null
     },
     {
@@ -44443,15 +46549,46 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Neurally-Inspired Learning and Meta-Learning Rules",
+        "Neurally-Inspired Circuits",
+        "Spiking Neural Networks",
+        "Interpretable Neural Networks",
+        "Bio-Inspired Robotics",
+        "Neurally-Inspired Continual Learning Systems",
+        "Cognitive Models in AI",
+        "Unsupervised and Self-Supervised Learning"
+      ],
+      "keywords": [
+        "neural networks",
+        "artificial intelligence",
+        "neuroscience",
+        "learning algorithms",
+        "spiking networks",
+        "active perception",
+        "inductive bias",
+        "meta-learning",
+        "online learning",
+        "cognitive modeling",
+        "robotics",
+        "machine learning",
+        "computational neuroscience",
+        "deep learning",
+        "reinforcement learning"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -44495,7 +46632,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -44503,8 +46646,34 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Nervous System Evolution",
+        "Synaptic Transmission and Plasticity",
+        "Cell Biology of Neurons and Glia",
+        "Internal States and Neuromodulation",
+        "Sensorimotor Transformation",
+        "Neural Circuit Development and Diversity",
+        "Connectomics and Behavior",
+        "Learning and Memory",
+        "Technical Advances and Disease Models"
+      ],
+      "keywords": [
+        "neuroscience",
+        "drosophila",
+        "synaptic transmission",
+        "neuronal development",
+        "connectomics",
+        "neuromodulation",
+        "behavior",
+        "memory",
+        "disease modeling",
+        "systems neuroscience",
+        "molecular neuroscience",
+        "sensory processing",
+        "neural circuits",
+        "evolution",
+        "genetics"
+      ],
       "event_kind": null
     },
     {
@@ -44546,15 +46715,46 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "T cell Engineering and Cancer Immunotherapy",
+        "NK-Cell Therapy and Engineered Cell Types",
+        "In Situ and In Vivo Immune Engineering",
+        "Functional Genomics and Crispr Screens",
+        "Tumor Microenvironment and Myeloid-Cell Engineering",
+        "Translational and Clinical Cell Therapy",
+        "Cancer Vaccines and Other Immune-Based Approaches",
+        "Emerging Technologies and Future Directions"
+      ],
+      "keywords": [
+        "immune engineering",
+        "cellular immunotherapy",
+        "t cell therapy",
+        "nk cell therapy",
+        "crispr screens",
+        "tumor microenvironment",
+        "cancer vaccines",
+        "translational medicine",
+        "immunology",
+        "biotechnology",
+        "cancer biology",
+        "cell biology",
+        "gene editing",
+        "human diseases",
+        "molecular biology"
+      ],
       "event_kind": null
     },
     {
@@ -44676,15 +46876,42 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Molecular mechanisms of induced fate conversion",
+        "Mechanisms of naturally occurring fate conversions",
+        "Direct reprogramming for disease modeling & repair",
+        "In vivo forced direct fate conversion",
+        "New avenues and tools for changing cell fates and states"
+      ],
+      "keywords": [
+        "cell fate",
+        "reprogramming",
+        "molecular mechanisms",
+        "disease modeling",
+        "in vivo",
+        "cellular states",
+        "induced conversion",
+        "stem cells",
+        "genomic regulation",
+        "molecular biology",
+        "developmental biology",
+        "comparative biology",
+        "regenerative medicine",
+        "tissue engineering"
+      ],
       "event_kind": null
     },
     {
@@ -44725,15 +46952,40 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Facilitate cross-pollination of ideas among bioengineers and biologists",
+        "Define a shared vision for the future of bioengineered models"
+      ],
+      "keywords": [
+        "bioengineering",
+        "tissue models",
+        "human biology",
+        "pathophysiology",
+        "therapeutic interventions",
+        "microenvironment",
+        "personalized medicine",
+        "animal models",
+        "in vitro",
+        "reproducibility",
+        "validation",
+        "regulatory pathways",
+        "translational medicine",
+        "cell culture",
+        "stem cells"
+      ],
       "event_kind": null
     },
     {
@@ -44778,15 +47030,44 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "PanGenomes",
+        "Genome Assembly and Sequencing Algorithms",
+        "Algorithmic Evolutionary Biology",
+        "Single Cell and Spatial Omics",
+        "Microbial Genomics",
+        "AI, ML and Integrative Omics"
+      ],
+      "keywords": [
+        "genome informatics",
+        "genomics",
+        "algorithms",
+        "evolutionary biology",
+        "single cell",
+        "spatial omics",
+        "microbial genomics",
+        "artificial intelligence",
+        "machine learning",
+        "integrative omics",
+        "pangenomes",
+        "sequencing",
+        "bioinformatics",
+        "computational biology",
+        "systems biology"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -44827,7 +47108,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract"
@@ -44835,8 +47122,29 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "bacterial systems",
+        "yeast",
+        "plant systems",
+        "animal systems"
+      ],
+      "keywords": [
+        "single cell",
+        "genomics",
+        "transcriptomics",
+        "proteomics",
+        "bacterial",
+        "yeast",
+        "plant",
+        "animal",
+        "biology",
+        "genetics",
+        "molecular biology",
+        "systems biology",
+        "cell biology",
+        "microbiology",
+        "immunology"
+      ],
       "event_kind": null
     },
     {
@@ -44880,15 +47188,48 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Tools, Technologies and Atlases",
+        "Brain-Body communication and Internal States",
+        "Circuit dynamics and behavior",
+        "Comparative Neuroethology",
+        "Development and Regeneration",
+        "Disease and Degeneration",
+        "Sensorimotor Systems",
+        "Neuro-glia-vasculature interactions",
+        "Cognition, Learning and Memory",
+        "Neuronal Signaling and Pharmacology"
+      ],
+      "keywords": [
+        "zebrafish",
+        "neuroscience",
+        "genetics",
+        "cognition",
+        "behavior",
+        "development",
+        "regeneration",
+        "disease",
+        "glia",
+        "pharmacology",
+        "systems neuroscience",
+        "molecular biology",
+        "sensorimotor",
+        "neural signaling",
+        "internal states"
+      ],
       "event_kind": null
     },
     {
@@ -44933,7 +47274,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -45069,7 +47416,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "poster",
         "abstract",
@@ -47294,15 +49647,47 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Mechatronic systems",
+        "Automotive control",
+        "Advanced control",
+        "Sensing",
+        "Actuation methodologies",
+        "Information processing",
+        "Mathematical theory of networks and systems",
+        "Fractional differentiation",
+        "Information, control and optimization problems in manufacturing"
+      ],
+      "keywords": [
+        "control systems",
+        "mechatronics",
+        "automation",
+        "robotics",
+        "modeling",
+        "simulation",
+        "optimization",
+        "manufacturing",
+        "systems theory",
+        "mathematics",
+        "engineering",
+        "dynamics",
+        "networks",
+        "information",
+        "artificial intelligence"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -48114,7 +50499,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -48266,7 +50657,13 @@
       "travel_support": true,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper",
@@ -48275,8 +50672,35 @@
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Modeling, analysis, and control of integrated CPHS",
+        "Social and societal aspects of CPHS",
+        "Security, privacy and ethics in CPHS",
+        "Human behavior and teaming between humans and autonomy",
+        "Safety-critical and resilient CPHS",
+        "CPHS applications in healthcare",
+        "CPHS applications in transportation",
+        "CPHS applications in human-space technology",
+        "CPHS applications in smart infrastructure",
+        "Game theory and applications in CPHS"
+      ],
+      "keywords": [
+        "cyber-physical systems",
+        "human systems",
+        "control theory",
+        "autonomous systems",
+        "human-machine interaction",
+        "artificial intelligence",
+        "cognitive psychology",
+        "ethics",
+        "modeling",
+        "simulation",
+        "healthcare",
+        "transportation",
+        "space technology",
+        "resilience",
+        "game theory"
+      ],
       "event_kind": "Workshop"
     },
     {
@@ -50465,15 +52889,60 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Fault detection and diagnosis",
+        "Process health management",
+        "Safety",
+        "Security",
+        "Automatic control",
+        "Mathematics",
+        "Statistics",
+        "Computer science",
+        "Artificial intelligence",
+        "AI-enhanced methods",
+        "Data-driven diagnosis",
+        "Model-based fault diagnosis",
+        "Health aware control",
+        "Predictive and preventive maintenance",
+        "Safety and security by design",
+        "Cybersecurity for cyberphysical systems",
+        "Fault-tolerant and resilient control",
+        "Condition and health monitoring",
+        "Prognostics",
+        "Anomaly detection",
+        "Reliability, availability, maintainability and safety",
+        "Sector applications"
+      ],
+      "keywords": [
+        "fault detection",
+        "process safety",
+        "cybersecurity",
+        "artificial intelligence",
+        "machine learning",
+        "control systems",
+        "diagnostics",
+        "prognostics",
+        "cyberphysical systems",
+        "resilience",
+        "anomaly detection",
+        "technical processes",
+        "health monitoring",
+        "predictive maintenance",
+        "system reliability"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -50516,7 +52985,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
@@ -50524,7 +52999,23 @@
         "English"
       ],
       "sections": [],
-      "keywords": [],
+      "keywords": [
+        "automatic control",
+        "systems and control",
+        "control systems",
+        "optimization",
+        "dynamical systems",
+        "enterprise integration",
+        "interoperability",
+        "networking",
+        "mining",
+        "minerals",
+        "metal processing",
+        "automation",
+        "instrumentation",
+        "control engineering",
+        "engineering"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -50755,15 +53246,42 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract"
       ],
       "languages": [
         "English"
       ],
-      "sections": [],
-      "keywords": [],
+      "sections": [
+        "Modelling, Identification and Signal Processing",
+        "Adaptive and Learning Systems",
+        "Discrete Event and Hybrid Systems",
+        "Stochastic Systems"
+      ],
+      "keywords": [
+        "system identification",
+        "machine learning",
+        "decision making",
+        "control systems",
+        "dynamical processes",
+        "experimental modeling",
+        "signal processing",
+        "adaptive control",
+        "reinforcement learning",
+        "dynamical systems",
+        "industrial applications",
+        "mathematical modeling",
+        "optimization",
+        "control theory",
+        "engineering"
+      ],
       "event_kind": "Symposium"
     },
     {
@@ -53680,7 +56198,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"
@@ -58770,7 +61294,13 @@
       "travel_support": null,
       "panel_deadline": null,
       "audience": "open",
-      "eligibility": null,
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
       "submission_types": [
         "abstract",
         "full_paper"

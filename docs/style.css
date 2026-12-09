@@ -70,7 +70,8 @@
 }
 * { box-sizing: border-box; }
 body {
-  margin: 0 auto; padding: 24px 16px 48px; max-width: 1080px;
+  /* 09.12 (Dan): 1080 -> 1280 px, less empty room at the sides of a wide screen */
+  margin: 0 auto; padding: 24px 16px 48px; max-width: 1280px;
   /* мягкий синий отсвет вверху страницы (04.12): фон body уходит на всё окно */
   background: linear-gradient(to bottom, var(--wash-top, var(--bg)) 0, var(--bg) 460px) no-repeat, var(--bg);
   color: var(--text);
@@ -142,7 +143,7 @@ header .site-name a { color: inherit; text-decoration: none; }
 .theme-toggle .icon-sun { display: none; }
 /* кнопка «наверх» (05.12): стеклянный круг справа внизу, появляется после полутора экранов */
 .to-top {
-  position: fixed; z-index: 25; right: max(16px, calc((100vw - 1080px) / 2 - 62px)); bottom: 24px;
+  position: fixed; z-index: 25; right: max(16px, calc((100vw - 1280px) / 2 - 62px)); bottom: 24px;
   width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; cursor: pointer;
   display: inline-flex; align-items: center; justify-content: center; color: var(--text);
   background: var(--glass-bg); -webkit-backdrop-filter: blur(14px) saturate(190%); backdrop-filter: blur(14px) saturate(190%);
@@ -922,7 +923,9 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 
 /* --- плитка призыва: слева дедлайн, справа – что, когда и где; детали – по нажатию --- */
 .entry {
-  display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0 18px;
+  /* 09.12 (Dan): 104 -> 76 px, too much room between the ring and the text; a date with its year wraps,
+     as on phones */
+  display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 0 16px;
   margin: 0 0 12px; padding: 18px 20px;
   background: var(--card); border: 1px solid var(--tile-edge); border-radius: 18px;
   scroll-margin-top: 76px;  /* переход по ссылке #c-…: плитка не прячется под панелью */
@@ -994,7 +997,8 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 4px 14px rgba(0, 0, 0, .06);
 }
 #list > .mgroup:first-child > .mhead { margin-top: 0; }
-.mhead h2 { margin: 0; font-size: 1rem; font-weight: var(--w-head, 700); color: var(--text); white-space: nowrap; }
+/* 09.12 (Dan): normal weight, as the filters; the month stays in the colour of the text, the count grey */
+.mhead h2 { margin: 0; font-size: 1rem; font-weight: 400; color: var(--text); white-space: nowrap; }
 /* светлая тема легче на всех страницах (05.12): заголовки разделов, выделенные слова, заголовки таблиц.
    :where() – вес селектора нулевой, свои правила (названия призывов, «When», плашки) сильнее */
 :where(main) :where(h1, h2) { font-weight: var(--w-head, 700); }
@@ -1185,7 +1189,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
    больше двух недель – зелёный, ≤ 14 дней – оранжевый, ≤ 3 – красный */
 .when { display: flex; flex-direction: column; gap: 5px; line-height: 1.25; padding-top: 3px; }
 .when .lbl, .when .left { font-size: .85rem; font-weight: 400; color: var(--muted); }
-.when .date { font-size: 1.05rem; font-weight: 600; color: var(--text); white-space: nowrap; }
+.when .date { font-size: 1.05rem; font-weight: 600; color: var(--text); }
 .when .date.nodl { font-size: .85rem; font-weight: 400; color: var(--muted); }
 .u-open .left { color: var(--green-tx); }
 /* кольцо дедлайна (знак Still Open как часы на 90 дней) */
@@ -1216,6 +1220,11 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .u-soon .ring { color: var(--ring-red); }
 @keyframes ring-draw { from { stroke-dasharray: 0 100.53; } }
 body:not(.rings-shown) .ring-arc { animation: ring-draw .9s cubic-bezier(.2, .8, .2, 1) both; }
+/* 09.12 (Dan): Open calls, Match, Archive: the rings wait for the final list (empty track), then only those
+   on the screen draw, once; the others and every later list show their value at once */
+html.rings-wait .ring-arc { animation: none; stroke-dasharray: 0 100.53; }
+html.rings-go .ring-arc { animation: none; }
+html.rings-go .ring-arc.ring-play { animation: ring-draw .9s cubic-bezier(.2, .8, .2, 1) both; }
 @media (prefers-reduced-motion: reduce) { .ring-arc { animation: none !important; } }
 .u-near .left { color: var(--orange-tx); }
 .u-soon .left { color: var(--red-tx); }
@@ -1983,10 +1992,11 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
 @media (max-width: 760px) { .viewbar .vb-long { display: none; } }
 /* 07.12 (Dan, web review): the phone tab bar: «Check a call» (was «Red flags») gets the room it needs */
 @media (max-width: 480px) { .glassbar nav.tabs a[data-tab="guide"] { flex-grow: 1.5; } }
-/* prose no wider than about 72 characters on wide screens: Check a call, Suggest, Statistics, Alerts */
+/* prose no wider than about 90 characters on wide screens: Check a call, Suggest, Statistics, Alerts
+   (09.12, Dan: 72 left too much empty room in the cards; phones are narrower than either) */
 body[data-page="guide"] main p, body[data-page="guide"] main li, body[data-page="suggest"] main p,
 body[data-page="suggest"] main li, body[data-page="stats"] main p, body[data-page="stats"] main li,
-body[data-page="alerts"] main p { max-width: 72ch; }
+body[data-page="alerts"] main p { max-width: 90ch; }
 /* Alerts: checkboxes 18 px, as in the filters of the lists */
 body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px; }
 /* the links above the list: a 28 px target for a finger, the row the same height */
@@ -2025,7 +2035,15 @@ body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px
   .topbar .q-clear:not([hidden]) { display: inline-flex; padding-left: 0; }
   body[data-page="main"] .filters .f-all { display: inline; }
   body[data-page="main"] .filters .f-one { display: none; }
+  /* 09.12 (Dan): one row under Sort and All filters: the labels, Clear all, then "22 calls" and 🔗 at the right */
+  body[data-page="main"] .topbar > .q-meta { flex-wrap: wrap; gap: 8px; }
+  .q-labels { display: contents; }
+  .q-meta .q-link:not([hidden]) { display: inline-flex; align-items: center; flex: none; font: inherit;
+    font-size: .85rem; line-height: 1.35; padding: 4px 10px; border: 1px solid transparent; border-radius: 999px;
+    background: var(--chip); color: var(--text); cursor: pointer; }
+  .q-meta .q-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 }
+.q-link { display: none; }
 /* 08.12 (Dan): the short email form in the list (with filters on), finished on Alerts */
 .mailcard { contain: inline-size; margin: 0 0 12px; padding: 14px 16px; border-radius: 16px;
   background: color-mix(in srgb, var(--accent) 7%, var(--card));
@@ -2051,7 +2069,8 @@ body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px
 }
 /* About page (07.12.2026): the About pill in full; prose no wider than about 72 characters, a row of
    links to its sections (.quick-links is hidden outside the main page), the two of us side by side */
-body[data-page="about"] main p, body[data-page="about"] main li { max-width: 72ch; }
+/* 09.12 (Dan): 72 -> 90 characters, as on the other pages of prose */
+body[data-page="about"] main p, body[data-page="about"] main li { max-width: 90ch; }
 .about-page section[id] { scroll-margin-top: 16px; }
 .about-page .about-lead { font-size: 1.05rem; margin: 6px 0 4px; }
 .about-toc { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 12px 0 4px; padding-top: 10px;

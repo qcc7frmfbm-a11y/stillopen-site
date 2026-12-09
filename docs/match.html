@@ -6,12 +6,13 @@
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
 try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
+<script>/* 09.12: the deadline rings wait for the final list (style.css, rings-wait) */ document.documentElement.classList.add("rings-wait"); setTimeout(function () { document.documentElement.classList.remove("rings-wait"); }, 8000);</script>
 <title>Find calls for your paper | Still Open</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=be3d2e3421"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=9683b541b0"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences">
 
 <link rel="canonical" href="https://stillopen.org/match">
@@ -777,7 +778,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <section class="fgroup" id="g-kind"><h3>Type</h3><label><input type="checkbox" name="kind" value="Conference"><span class="flabel"> Conference <span class="fcount">(330)</span></span></label><label><input type="checkbox" name="kind" value="Workshop"><span class="flabel"> Workshop <span class="fcount">(121)</span></span></label><label><input type="checkbox" name="kind" value="Symposium"><span class="flabel"> Symposium <span class="fcount">(41)</span></span></label><label><input type="checkbox" name="kind" value="Not stated"><span class="flabel"> Not stated <span class="fcount">(62)</span></span></label></section>
     <section class="fgroup" id="g-fmt"><h3>Format</h3><label><input type="checkbox" name="fmt" value="Hybrid"><span class="flabel"> Hybrid <span class="fcount">(50)</span></span></label><label><input type="checkbox" name="fmt" value="In person"><span class="flabel"> In person <span class="fcount">(436)</span></span></label><label><input type="checkbox" name="fmt" value="Online"><span class="flabel"> Online <span class="fcount">(19)</span></span></label></section>
     <section class="fgroup" id="g-region"><h3>Region</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Europe" aria-label="All of Europe" title="Select all of Europe"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-0" title="Show the countries of Europe">Europe <span class="fcount">(341)</span></button></div><div class="dgroup-fields" id="rg-0" hidden><label><input type="checkbox" name="country" value="Albania"><img class="cflag" src="flags/al.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Albania <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Austria"><img class="cflag" src="flags/at.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Austria <span class="fcount">(9)</span></span></label><label><input type="checkbox" name="country" value="Belgium"><img class="cflag" src="flags/be.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Belgium <span class="fcount">(11)</span></span></label><label><input type="checkbox" name="country" value="Bosnia and Herzegovina"><img class="cflag" src="flags/ba.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Bosnia and Herzegovina <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Bulgaria"><img class="cflag" src="flags/bg.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Bulgaria <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Croatia"><img class="cflag" src="flags/hr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Croatia <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Czechia"><img class="cflag" src="flags/cz.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Czechia <span class="fcount">(6)</span></span></label><label><input type="checkbox" name="country" value="Denmark"><img class="cflag" src="flags/dk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Denmark <span class="fcount">(7)</span></span></label><label><input type="checkbox" name="country" value="Estonia"><img class="cflag" src="flags/ee.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Estonia <span class="fcount">(4)</span></span></label><label><input type="checkbox" name="country" value="France"><img class="cflag" src="flags/fr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> France <span class="fcount">(53)</span></span></label><label><input type="checkbox" name="country" value="Germany"><img class="cflag" src="flags/de.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Germany <span class="fcount">(65)</span></span></label><label><input type="checkbox" name="country" value="Greece"><img class="cflag" src="flags/gr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Greece <span class="fcount">(5)</span></span></label><label><input type="checkbox" name="country" value="Hungary"><img class="cflag" src="flags/hu.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Hungary <span class="fcount">(5)</span></span></label><label><input type="checkbox" name="country" value="Ireland"><img class="cflag" src="flags/ie.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Ireland <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Italy"><img class="cflag" src="flags/it.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Italy <span class="fcount">(32)</span></span></label><label><input type="checkbox" name="country" value="Liechtenstein"><img class="cflag" src="flags/li.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Liechtenstein <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Lithuania"><img class="cflag" src="flags/lt.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Lithuania <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Luxembourg"><img class="cflag" src="flags/lu.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Luxembourg <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Netherlands"><img class="cflag" src="flags/nl.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Netherlands <span class="fcount">(13)</span></span></label><label><input type="checkbox" name="country" value="North Macedonia"><img class="cflag" src="flags/mk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> North Macedonia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Poland"><img class="cflag" src="flags/pl.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Poland <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Portugal"><img class="cflag" src="flags/pt.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Portugal <span class="fcount">(11)</span></span></label><label><input type="checkbox" name="country" value="Romania"><img class="cflag" src="flags/ro.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Romania <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Serbia"><img class="cflag" src="flags/rs.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Serbia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Slovakia"><img class="cflag" src="flags/sk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Slovakia <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Slovenia"><img class="cflag" src="flags/si.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Slovenia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Spain"><img class="cflag" src="flags/es.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Spain <span class="fcount">(14)</span></span></label><label><input type="checkbox" name="country" value="Sweden"><img class="cflag" src="flags/se.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Sweden <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Switzerland"><img class="cflag" src="flags/ch.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Switzerland <span class="fcount">(13)</span></span></label><label><input type="checkbox" name="country" value="Turkey"><img class="cflag" src="flags/tr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Turkey <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Ukraine"><img class="cflag" src="flags/ua.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Ukraine <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="United Kingdom"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United Kingdom <span class="fcount">(66)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="North America" aria-label="All of North America" title="Select all of North America"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-1" title="Show the countries of North America">North America <span class="fcount">(112)</span></button></div><div class="dgroup-fields" id="rg-1" hidden><label><input type="checkbox" name="country" value="Canada"><img class="cflag" src="flags/ca.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Canada <span class="fcount">(16)</span></span></label><label><input type="checkbox" name="country" value="United States"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United States <span class="fcount">(96)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Latin America &amp; Caribbean" aria-label="All of Latin America &amp; Caribbean" title="Select all of Latin America &amp; Caribbean"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-2" title="Show the countries of Latin America &amp; Caribbean">Latin America &amp; Caribbean <span class="fcount">(6)</span></button></div><div class="dgroup-fields" id="rg-2" hidden><label><input type="checkbox" name="country" value="Argentina"><img class="cflag" src="flags/ar.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Argentina <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Brazil"><img class="cflag" src="flags/br.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Brazil <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Chile"><img class="cflag" src="flags/cl.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Chile <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Colombia"><img class="cflag" src="flags/co.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Colombia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Jamaica"><img class="cflag" src="flags/jm.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Jamaica <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Mexico"><img class="cflag" src="flags/mx.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Mexico <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Peru"><img class="cflag" src="flags/pe.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Peru <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Middle East &amp; North Africa" aria-label="All of Middle East &amp; North Africa" title="Select all of Middle East &amp; North Africa"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-3" title="Show the countries of Middle East &amp; North Africa">Middle East &amp; North Africa <span class="fcount">(8)</span></button></div><div class="dgroup-fields" id="rg-3" hidden><label><input type="checkbox" name="country" value="Egypt"><img class="cflag" src="flags/eg.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Egypt <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Iran"><img class="cflag" src="flags/ir.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Iran <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Israel"><img class="cflag" src="flags/il.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Israel <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Kuwait"><img class="cflag" src="flags/kw.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Kuwait <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Morocco"><img class="cflag" src="flags/ma.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Morocco <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Qatar"><img class="cflag" src="flags/qa.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Qatar <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Tunisia"><img class="cflag" src="flags/tn.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Tunisia <span class="fcount">(2)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Sub-Saharan Africa" aria-label="All of Sub-Saharan Africa" title="Select all of Sub-Saharan Africa"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-4" title="Show the countries of Sub-Saharan Africa">Sub-Saharan Africa <span class="fcount">(5)</span></button></div><div class="dgroup-fields" id="rg-4" hidden><label><input type="checkbox" name="country" value="Cameroon"><img class="cflag" src="flags/cm.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Cameroon <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Nigeria"><img class="cflag" src="flags/ng.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Nigeria <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Rwanda"><img class="cflag" src="flags/rw.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Rwanda <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="South Africa"><img class="cflag" src="flags/za.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> South Africa <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="Uganda"><img class="cflag" src="flags/ug.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Uganda <span class="fcount">(0)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Asia" aria-label="All of Asia" title="Select all of Asia"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-5" title="Show the countries of Asia">Asia <span class="fcount">(27)</span></button></div><div class="dgroup-fields" id="rg-5" hidden><label><input type="checkbox" name="country" value="China"><img class="cflag" src="flags/cn.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> China <span class="fcount">(6)</span></span></label><label><input type="checkbox" name="country" value="Hong Kong"><img class="cflag" src="flags/hk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Hong Kong <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="country" value="India"><img class="cflag" src="flags/in.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> India <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="Japan"><img class="cflag" src="flags/jp.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Japan <span class="fcount">(6)</span></span></label><label><input type="checkbox" name="country" value="Malaysia"><img class="cflag" src="flags/my.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Malaysia <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Pakistan"><img class="cflag" src="flags/pk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Pakistan <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="country" value="Singapore"><img class="cflag" src="flags/sg.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Singapore <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="country" value="South Korea"><img class="cflag" src="flags/kr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> South Korea <span class="fcount">(4)</span></span></label><label><input type="checkbox" name="country" value="Taiwan"><img class="cflag" src="flags/tw.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Taiwan <span class="fcount">(3)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Oceania" aria-label="All of Oceania" title="Select all of Oceania"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-6" title="Show the countries of Oceania">Oceania <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="rg-6" hidden><label><input type="checkbox" name="country" value="Australia"><img class="cflag" src="flags/au.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Australia <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="New Zealand"><img class="cflag" src="flags/nz.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> New Zealand <span class="fcount">(1)</span></span></label></div></div></section>
-    <section class="fgroup" id="g-access"><h3>Who can apply</h3><label><input type="checkbox" name="more" value="junior"><span class="flabel"> Only for students / early-career <span class="fcount">(80)</span></span></label><label><input type="checkbox" name="more" value="open_ug"><span class="flabel"> Hide calls closed to undergraduates <span class="fcount">(470)</span></span></label><label><input type="checkbox" name="more" value="open_ma"><span class="flabel"> Hide calls closed to master&#x27;s students <span class="fcount">(504)</span></span></label></section>
+    <section class="fgroup" id="g-access"><h3>Who can apply</h3><label><input type="checkbox" name="more" value="junior"><span class="flabel"> Only for students / early-career <span class="fcount">(80)</span></span></label><label><input type="checkbox" name="more" value="open_ug"><span class="flabel"> Hide calls closed to undergraduates <span class="fcount">(469)</span></span></label><label><input type="checkbox" name="more" value="open_ma"><span class="flabel"> Hide calls closed to master&#x27;s students <span class="fcount">(502)</span></span></label></section>
     <section class="fgroup" id="g-more"><h3>Fees and funding</h3><label><input type="checkbox" name="more" value="travel"><span class="flabel"> Travel support offered <span class="fcount">(167)</span></span></label><label><input type="checkbox" name="more" value="free"><span class="flabel"> No registration fee <span class="fcount">(38)</span></span></label></section>
 
     <button id="reset" type="button">Reset filters</button>
@@ -812,7 +813,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <input id="q" type="search" data-phone="Search 554 open calls by title or organizer…|Search 554 open calls by title…|Search 554 open calls…" placeholder="Search 554 open calls by title or organizer…"
            autocomplete="off">
     <div class="qchips" id="qchips" role="group" aria-label="Quick filters" hidden><button type="button" class="ffc" data-q="dl" aria-pressed="false">Deadline in 2 weeks</button><button type="button" class="ffc" data-q="fmt:Online" aria-pressed="false">Online</button><button type="button" class="ffc" data-q="more:travel" aria-pressed="false">Travel support</button><button type="button" class="ffc" data-q="more:free" aria-pressed="false">No fee</button><button type="button" class="ffc" data-q="more:junior" aria-pressed="false">For students &amp; early-career</button></div>
-    <div class="q-meta"><button type="button" class="chip-clear q-clear" id="q-clear" hidden>Clear all</button><span id="counter" class="counter">554 calls to match against</span></div>
+    <div class="q-meta"><span class="q-labels" id="q-labels"></span><button type="button" class="chip-clear q-clear" id="q-clear" hidden>Clear all</button><span id="counter" class="counter">554 calls to match against</span><button type="button" class="q-link" id="q-link" hidden title="Copy a link to this search" aria-label="Copy a link to this search">🔗</button></div>
     <label class="sort" id="sort-wrap">Sort
       <select id="sort">
         <option value="deadline">Deadline</option>
@@ -939,7 +940,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open calls for papers across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory conferences.</p>
-      <p id="generated">Still Open · v0.25.0 · data updated 8 December 2026, 12:34 UTC</p>
+      <p id="generated">Still Open · v0.61.3 · data updated 8 December 2026, 12:34 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -977,8 +978,8 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=7877740508"></script>
-<script src="match-words.js?v=5455633c44"></script>
+<script src="data.js?v=8dea895c1e"></script>
+<script src="match-words.js?v=3a2418db79"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1261,7 +1262,9 @@ function flagsText(c) {
                                .map(f => f.slice(0, -NOT_IN_TEXT.length))
                                .filter(f => VISIBLE_FLAGS.has(f)).map(f => FIELD_NAMES[f] || f))];
   const out = [];
-  if (names.length) out.push(`⚑ The models disagreed on the ${names.join(" and ")}`);
+  // 09.12 (Dan): say what to do
+  if (names.length) out.push(`⚑ The models disagreed on the ${names.join(" and ")}: ` +
+                             `double-check ${names.length > 1 || names[0].endsWith("s") ? "them" : "it"} on the organizer's website`);
   if (unseen.length) out.push(`⚑ We left out the ${unseen.join(" and ")}: ` +
                               "the models gave dates that are not in the announcement");
   return out.join(". ") || null;
@@ -1442,6 +1445,8 @@ function updateViewBar() {
   const bar = document.getElementById("viewbar");
   if (!bar || PAGE === "match") return;
   bar.replaceChildren();
+  const qLink = document.getElementById("q-link");
+  if (qLink) qLink.hidden = true;
   const btn = (label, cls) => { const b = el("button", "pill" + (cls ? " " + cls : ""), label); b.type = "button"; bar.appendChild(b); return b; };
   if (VIEW.shared) {
     const n = ALL.filter(c => VIEW.shared.has(c.id)).length;
@@ -1480,9 +1485,12 @@ function updateViewBar() {
       b.addEventListener("click", () => copyText(
         pageBase() + "?calls=" + ALL.filter(c => SAVED.has(c.id)).map(c => c.id).join(","), b, label));
     } else if (location.search && location.search !== "?part=past") {  // вторая часть архива – не поиск
-      const label = "🔗 Copy a link to this search";
-      const b = btn(label);
-      b.addEventListener("click", () => copyText(location.href.split("#")[0], b, label));
+      if (qLink && quickShown()) qLink.hidden = false;  // 09.12: phones: a small 🔗 at the end of the row of Clear all
+      else {
+        const label = "🔗 Copy a link to this search";
+        const b = btn(label);
+        b.addEventListener("click", () => copyText(location.href.split("#")[0], b, label));
+      }
     }
   }
   bar.hidden = !bar.childNodes.length;
@@ -2186,9 +2194,12 @@ function chipLabel(input) {
     || input.value;
 }
 function renderChips(needle) {
-  const box = document.getElementById("chips");
-  if (!box) return;
-  box.replaceChildren();
+  const main = document.getElementById("chips"), side = document.getElementById("q-labels");
+  if (!main) return;
+  main.replaceChildren();
+  if (side) side.replaceChildren();
+  // 09.12 (Dan): phones with quick filters: the labels go into the row of Clear all, not a row of their own
+  const box = side && quickShown() ? side : main;
   const add = (text, off) => {
     const b = el("button", "chip-x", text);
     b.type = "button";
@@ -2241,7 +2252,7 @@ function renderChips(needle) {
     all.addEventListener("click", () => document.getElementById("reset").click());
     box.appendChild(all);
   }
-  box.hidden = !box.childElementCount;
+  main.hidden = box !== main || !main.childElementCount;
   quickSync();
 }
 
@@ -2264,6 +2275,8 @@ function quickInput(key) {
 function quickInit() {
   const row = document.getElementById("qchips"), clear = document.getElementById("q-clear");
   if (clear) clear.addEventListener("click", () => document.getElementById("reset").click());
+  const link = document.getElementById("q-link");
+  if (link) link.addEventListener("click", () => copyText(location.href.split("#")[0], link, "🔗"));
   if (!row) return;
   row.addEventListener("click", ev => {
     const b = ev.target.closest("button[data-q]");
@@ -3039,6 +3052,8 @@ function apply() {
     ? `${items.length} ${items.length === 1 ? "call matches" : "calls match"} your paper (of ${ALL.length})`
     : `showing ${items.length} of ${PAGE === "archive" ? VIEWALL.filter(c => status(c) === archPart()).length : VIEWALL.length}` +
       (VIEW.shared ? " shared calls" : VIEW.saved ? " bookmarked calls" : VIEW.fresh ? " new calls" : "");
+  if (PAGE === "main" && !MATCH.active && quickShown())  // 09.12: phones: "22 calls" in the row of Clear all
+    document.getElementById("counter").textContent = `${items.length} ${items.length === 1 ? "call" : "calls"}`;
   // 07.12: phones show the number of open calls in the search field, and the counter only with a search or filters
   const qIn = document.getElementById("q");
   if (qIn.dataset.phone) {  // 08.12 (Dan): the number of calls of the list in the search field, on every screen
@@ -3271,6 +3286,23 @@ if (sortEl) sortEl.addEventListener("change", apply);
 readURL();
 apply();
 focusHash();
+// 09.12 (Dan): the rings drew while the page was still laying out the list and stuttered, and drew again
+// when the script rebuilt it. Now they draw once, after the final list is painted, and only those on the screen.
+(function () {
+  const de = document.documentElement;
+  const go = () => {
+    if (!de.classList.contains("rings-wait")) return;
+    const h = window.innerHeight;
+    for (const a of document.querySelectorAll("#list .ring-arc")) {
+      const r = a.getBoundingClientRect();
+      if (r.top > h) break;
+      if (r.bottom > 0) a.classList.add("ring-play");
+    }
+    de.classList.add("rings-go");
+    de.classList.remove("rings-wait");
+  };
+  requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(go, 0)));
+})();
 </script>
 <script>document.body.classList.add("ready");  /* filters built: show the column (style.css) */</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
