@@ -7,7 +7,12 @@
 //     nothing is stored; it works without the database and Resend too);
 //   - digest-index.json (build_site.py): open calls with precomputed word stems (field w);
 //   - digest-index-journals.json (build_site.py, 07.12.2026): the same for the journal and book calls, read by
-//     the calendar with ?k=journals (alerts-journals.html); email digests are conference calls only, for now;
+//     the calendar with ?k=journals (alerts-journals.html);
+//   - digest-index-schools.json (build_site.py, 09.12.2026): the same for the schools;
+//   - since 09.12.2026 (Dan) one subscription takes several kinds (prefs.kinds: conferences, journals, schools;
+//     funding later): topics and keywords are shared, every kind has its filters (conferences at the top level as
+//     before, journals in prefs.j, schools in prefs.s), and the email has a section for each kind. A choice saved
+//     before has no kinds: it is the conference calls, as it always was;
 //   - this module: /api/digest/* and scheduled digests (cron, wrangler.jsonc);
 //   - subscriptions: in the Cloudflare D1 database (binding DB), tables are created automatically;
 //   - emails: through Resend (secret RESEND_API_KEY).
@@ -41,7 +46,12 @@ const MORE = { travel: "Travel support offered", free: "No registration fee",
 // journal and book calls (07.12.2026): the type of call and access, as the filters of /journals
 const JKINDS = ["Special issue", "Topical collection", "Regular issue", "Edited volume", "New journal"];
 const JMORE = { oa: "Open access", nofee: "No publication fee" };
-const INDEX_FILES = { conferences: "digest-index.json", journals: "digest-index-journals.json" };
+const INDEX_FILES = { conferences: "digest-index.json", journals: "digest-index-journals.json",
+                      schools: "digest-index-schools.json" };
+// the kinds an email can have (09.12.2026), in the order of its sections; funding comes with its page
+const KIND_KEYS = ["conferences", "journals", "schools"];
+const KIND_NAME = { conferences: "Conference calls", journals: "Journal and book calls", schools: "Schools" };
+const SMORE = { travel: "Scholarships or travel support", free: "No fee", junior: "Only for students / early-career" };
 // how often (06.12): prefs.every; subscriptions made before have none and get an email every two weeks
 const EVERY = { week: 7, "2weeks": 14, month: 30 };  // no "day": the Resend limit (06.12)
 const EVERY_TEXT = { week: "every week", "2weeks": "every two weeks", month: "every month" };
@@ -222,6 +232,8 @@ function strList(v, max, maxLen) {
 }
 export function cleanPrefs(p) {
   p = p && typeof p === "object" ? p : {};
+  const kinds = strList(p.kinds, 4, 20).filter(k => KIND_KEYS.includes(k));
+  const j = p.j && typeof p.j === "object" ? p.j : {}, sc = p.s && typeof p.s === "object" ? p.s : {};
   return {
     disc: strList(p.disc, 80, 80),
     fmt: strList(p.fmt, 3, 20).filter(x => FMT.includes(x)),
@@ -230,7 +242,23 @@ export function cleanPrefs(p) {
     more: strList(p.more, 3, 10).filter(x => own(MORE, x)),
     kw: strList(p.kw, 20, 60),
     every: everyOf(p),
+    // 09.12.2026: the kinds to send (none given: the conference calls, as every choice saved before) and the
+    // filters of the journal calls (j) and of the schools (s); the conference filters stay at the top level
+    kinds: kinds.length ? KIND_KEYS.filter(k => kinds.includes(k)) : ["conferences"],
+    j: { kind: strList(j.kind, 5, 30).filter(x => JKINDS.includes(x)),
+         more: strList(j.more, 2, 10).filter(x => own(JMORE, x)) },
+    s: { fmt: strList(sc.fmt, 3, 20).filter(x => FMT.includes(x)),
+         region: strList(sc.region, 10, 40),
+         more: strList(sc.more, 3, 10).filter(x => own(SMORE, x)) },
   };
+}
+// the choice for one kind, in the shape the matching code takes (dgSelect): shared topics and keywords and the
+// filters of that kind
+export function kindPrefs(p, k) {
+  const base = { disc: p.disc, kw: p.kw, every: p.every };
+  if (k === "journals") return { ...base, fmt: [], kind: p.j.kind, region: [], more: p.j.more };
+  if (k === "schools") return { ...base, fmt: p.s.fmt, kind: [], region: p.s.region, more: p.s.more };
+  return { ...base, fmt: p.fmt, kind: p.kind, region: p.region, more: p.more };
 }
 // the choice for journal calls: no format or region; the type and access of journal calls
 export function cleanJPrefs(p) {
@@ -307,13 +335,28 @@ function shortDate(iso) {
 }
 function prefsLines(p) {
   const out = [];
+  const kinds = p.kinds || ["conferences"], only = kinds.length === 1 && kinds[0] === "conferences";
+  if (!only) out.push(["Send", kinds.map(k => KIND_NAME[k]).join(", ")]);
   if (p.disc.length) out.push(["Topics", p.disc.map(x => x.split(" (")[0]).join(", ")]);
   if (p.kw.length) out.push(["Keywords", p.kw.join(", ")]);
-  if (p.fmt.length) out.push(["Format", p.fmt.join(", ")]);
-  if (p.kind.length) out.push(["Type", p.kind.join(", ")]);
-  if (p.region.length) out.push(["Region", p.region.join(", ")]);
-  if (p.more.length) out.push(["Also", p.more.map(k => MORE[k]).join(", ")]);
-  if (!out.length) out.push(["Choices", "All open calls"]);
+  // the filters of each kind; with the conference calls alone, as before 09.12 (no name of the kind)
+  const pre = k => (only ? "" : { conferences: "Conferences: ", journals: "Journals: ", schools: "Schools: " }[k]);
+  if (kinds.includes("conferences")) {
+    if (p.fmt.length) out.push([pre("conferences") + "Format", p.fmt.join(", ")]);
+    if (p.kind.length) out.push([pre("conferences") + "Type", p.kind.join(", ")]);
+    if (p.region.length) out.push([pre("conferences") + "Region", p.region.join(", ")]);
+    if (p.more.length) out.push([pre("conferences") + "Also", p.more.map(k => MORE[k]).join(", ")]);
+  }
+  if (kinds.includes("journals") && p.j) {
+    if (p.j.kind.length) out.push([pre("journals") + "Type", p.j.kind.join(", ")]);
+    if (p.j.more.length) out.push([pre("journals") + "Access", p.j.more.map(k => JMORE[k]).join(", ")]);
+  }
+  if (kinds.includes("schools") && p.s) {
+    if (p.s.fmt.length) out.push([pre("schools") + "Format", p.s.fmt.join(", ")]);
+    if (p.s.region.length) out.push([pre("schools") + "Region", p.s.region.join(", ")]);
+    if (p.s.more.length) out.push([pre("schools") + "Also", p.s.more.map(k => SMORE[k]).join(", ")]);
+  }
+  if (out.length === (only ? 0 : 1)) out.push(["Choices", only ? "All open calls" : "All open calls of these kinds"]);
   const often = EVERY_TEXT[everyOf(p)];
   out.push(["How often", often[0].toUpperCase() + often.slice(1)]);
   return out;
@@ -357,12 +400,14 @@ ${BTN(link, label)}<p style="margin:0;color:#6e6e73;font-size:13px">${esc(ignore
   };
 }
 
-function siteFilterUrl(cfg, p) {
+function siteFilterUrl(cfg, p, kind = "conferences") {
+  // 09.12: the journal page reads no filters from its address; the schools page reads them as Open calls does
+  if (kind === "journals") return `${cfg.site}/journals`;
   const q = new URLSearchParams();
   for (const [k, list] of [["kind", p.kind], ["fmt", p.fmt], ["disc", p.disc], ["region", p.region], ["more", p.more]])
     for (const v of list) q.append(k, v);
   const s = q.toString();
-  return `${cfg.site}/${s ? "?" + s : ""}`;
+  return `${cfg.site}/${kind === "schools" ? "schools" : ""}${s ? "?" + s : ""}`;
 }
 function googleCal(cfg, c) {
   const d = c.dl.replace(/-/g, "");
@@ -371,10 +416,12 @@ function googleCal(cfg, c) {
     `&text=${encodeURIComponent("Deadline: " + c.t)}&dates=${d}/${next}` +
     `&details=${encodeURIComponent(`${cfg.site}/call-${c.id}`)}`;
 }
-function itemHtml(cfg, c) {
+function itemHtml(cfg, c, kind = "conferences") {
   const meta = [c.dl ? `Deadline ${shortDate(c.dl)}` : "Deadline not given", c.ww].filter(Boolean).join(" · ");
+  // the journal calls have no calendar file of their own (09.12): Google only
   const cal = c.dl ? `<br><span style="font-size:13px;color:#6e6e73">Add the deadline to your calendar: ` +
-    `<a href="${esc(`${cfg.site}/calendar/call-${c.id}.ics`)}" style="color:#0066cc;white-space:nowrap">Apple / Outlook</a> · ` +
+    (kind === "journals" ? "" :
+     `<a href="${esc(`${cfg.site}/calendar/call-${c.id}.ics`)}" style="color:#0066cc;white-space:nowrap">Apple / Outlook</a> · `) +
     `<a href="${esc(googleCal(cfg, c))}" style="color:#0066cc">Google</a></span>` : "";
   return `<li style="margin:0;padding:12px 0;border-top:1px solid #e5e5ea"><a href="${esc(`${cfg.site}/call-${c.id}`)}" style="color:#0066cc;font-weight:600;text-decoration:none">${esc(c.t)}</a><br>` +
     `<span style="color:#3a3a3c">${esc(meta)}</span>${cal}</li>`;
@@ -392,32 +439,56 @@ export function buildDigest(index, prefs, sentIds, today, cfg) {
   const soon = sel.filter(c => seen.has(c.id) && c.dl && c.dl <= horizon).sort(byDl);
   return { fresh, soon, total: sel.length };
 }
+// 09.12: every kind of the choice from its index; a kind whose index did not load is left out of this email
+export function buildDigestKinds(indexes, prefs, sentIds, today, cfg) {
+  const parts = [];
+  for (const k of prefs.kinds || ["conferences"]) {
+    if (!indexes[k]) continue;
+    const kp = kindPrefs(prefs, k);
+    parts.push({ k, prefs: kp, ...buildDigest(indexes[k], kp, sentIds, today, cfg) });
+  }
+  // fresh and soon: all the calls of the email, for the cron (sent ids, "nothing to send")
+  return { parts, fresh: parts.flatMap(x => x.fresh), soon: parts.flatMap(x => x.soon) };
+}
 export function digestEmail(cfg, row, prefs, d) {
   const manage = `${cfg.site}/alerts?t=${row.token}`;
   const unsub = `${cfg.site}/alerts?unsub=${row.token}`;
-  const nf = d.fresh.length, ns = d.soon.length;
+  // 09.12: d.parts, a section for each kind (buildDigestKinds); a digest of one index (buildDigest) is one part
+  const parts = d.parts || [{ k: "conferences", prefs, fresh: d.fresh, soon: d.soon }];
+  const nf = parts.reduce((n, x) => n + x.fresh.length, 0), ns = parts.reduce((n, x) => n + x.soon.length, 0);
   const subject = nf
     ? `Still Open: ${nf} new call${nf === 1 ? "" : "s"} for you`
     : `Still Open: ${ns} deadline${ns === 1 ? "" : "s"} coming up`;
   const since = row.last_sent ? `since ${shortDate(row.last_sent.slice(0, 10))}` : "that match your choices";
-  const fresh = d.fresh.slice(0, cfg.maxNew), soon = d.soon.slice(0, cfg.maxSoon);
-  const more = nf - fresh.length;
-  const all = siteFilterUrl(cfg, prefs);
+  const many = parts.filter(x => x.fresh.length || x.soon.length).length > 1;
   const head = (t) => `<h2 style="margin:24px 0 4px;font:700 17px/1.3 ${FONT};color:#1d1d1f">${esc(t)}</h2>`;
+  const sub = (t) => `<h3 style="margin:16px 0 4px;font:600 15px/1.3 ${FONT};color:#3a3a3c">${esc(t)}</h3>`;
   let html = H1(subject.replace(/^Still Open: /, "").replace(/^./, ch => ch.toUpperCase())), text = "";
-  if (nf) {
-    html += head(`New calls ${since}`) + `<ul style="list-style:none;padding:0;margin:0">${fresh.map(c => itemHtml(cfg, c)).join("")}</ul>`;
-    text += `NEW CALLS ${since.toUpperCase()}\n\n${fresh.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
-    if (more > 0) {
-      html += `<p>And ${more} more: <a href="${esc(all)}" style="color:#0066cc">see them on Still Open</a>.</p>`;
-      text += `And ${more} more: ${all}\n\n`;
+  for (const x of parts) {
+    if (!x.fresh.length && !x.soon.length) continue;
+    // several kinds: the name of the kind above its calls, and fewer calls of each, so the email stays short
+    const maxNew = many ? 15 : cfg.maxNew, maxSoon = many ? 10 : cfg.maxSoon;
+    const fresh = x.fresh.slice(0, maxNew), soon = x.soon.slice(0, maxSoon);
+    const more = x.fresh.length - fresh.length;
+    const all = siteFilterUrl(cfg, x.prefs || prefs, x.k);
+    const h2 = many ? sub : head;
+    if (many) { html += head(KIND_NAME[x.k]); text += `${KIND_NAME[x.k].toUpperCase()}\n\n`; }
+    if (fresh.length) {
+      const nh = many ? (row.last_sent ? `New ${since}` : "New") : `New calls ${since}`;
+      html += h2(nh) + `<ul style="list-style:none;padding:0;margin:0">${fresh.map(c => itemHtml(cfg, c, x.k)).join("")}</ul>`;
+      text += `${nh.toUpperCase()}\n\n${fresh.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
+      if (more > 0) {
+        html += `<p>And ${more} more: <a href="${esc(all)}" style="color:#0066cc">see them on Still Open</a>.</p>`;
+        text += `And ${more} more: ${all}\n\n`;
+      }
+    }
+    if (soon.length) {
+      html += h2("Deadlines before your next email") + `<ul style="list-style:none;padding:0;margin:0">${soon.map(c => itemHtml(cfg, c, x.k)).join("")}</ul>`;
+      text += `DEADLINES BEFORE YOUR NEXT EMAIL\n\n${soon.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
     }
   }
-  if (ns) {
-    html += head("Deadlines before your next email") + `<ul style="list-style:none;padding:0;margin:0">${soon.map(c => itemHtml(cfg, c)).join("")}</ul>`;
-    text += `DEADLINES BEFORE YOUR NEXT EMAIL\n\n${soon.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
-  }
-  const foot = `Calls on Still Open are collected automatically and screened for predatory conferences. ` +
+  const foot = `Calls on Still Open are collected automatically and screened for predatory ` +
+    `${parts.some(x => x.k === "journals") ? "publishers and organizers" : "conferences"}. ` +
     `Always check the details on the organizer’s website.`;
   html += `<p style="margin:22px 0 0;padding-top:16px;border-top:1px solid #e5e5ea;color:#6e6e73;font-size:13px">${esc(foot)}<br>` +
     `You get this email ${EVERY_TEXT[everyOf(prefs)]} from stillopen.org. ` +
@@ -453,6 +524,17 @@ export function prefsFromQuery(sp) {
   const p = { disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"), kw: g("kw") };
   return kindFromQuery(sp) === "journals" ? cleanJPrefs(p) : cleanPrefs(p);
 }
+// 09.12: a calendar of several kinds: ks (conferences, journals, schools), the shared topics and keywords, the
+// conference filters as before, jkind / jmore for the journal calls, sfmt / sregion / smore for the schools.
+// An address without ks is read as before (k=journals or the conference calls), so subscribed calendars keep working
+export function kindsPrefsFromQuery(sp) {
+  if (!sp.has("ks")) return null;
+  const g = k => sp.getAll(k);
+  return cleanPrefs({ kinds: g("ks").flatMap(x => x.split(",")), disc: g("disc"), kw: g("kw"),
+                      fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"),
+                      j: { kind: g("jkind"), more: g("jmore") },
+                      s: { fmt: g("sfmt"), region: g("sregion"), more: g("smore") } });
+}
 function icsText(s) {
   return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,")
     .replace(/\r?\n/g, "\\n");
@@ -471,7 +553,7 @@ function icsFold(line) {  // lines longer than 75 bytes are folded with a space 
   return out.join("\r\n ");
 }
 export function calendarIcs(cfg, calls, now, kind = "conferences") {
-  const j = kind === "journals";
+  const j = kind === "journals", mixed = kind === "mixed";
   const stamp = now.replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
   const ymd = iso => iso.replace(/-/g, "");
   const next = iso => new Date(Date.parse(iso + "T00:00:00Z") + DAY_MS).toISOString().slice(0, 10);
@@ -479,13 +561,15 @@ export function calendarIcs(cfg, calls, now, kind = "conferences") {
                  "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Still Open – " + (j ? "journal deadlines" : "deadlines"),
                  "X-WR-CALDESC:" + icsText(j ? "Deadlines of open journal and book calls that match your filters "
                                               + "on stillopen.org"
+                                            : mixed ? "Deadlines of open calls of your chosen kinds that match your "
+                                                      + "filters on stillopen.org"
                                             : "Deadlines of open calls that match your filters on stillopen.org"),
                  "X-WR-TIMEZONE:UTC", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"];
   for (const c of calls) {
     if (!c.dl) continue;
     const link = `${cfg.site}/call-${c.id}`;
     const desc = [`Submission deadline: ${c.t}`, c.ww, link,
-                  j ? "Always check the details on the journal's website."
+                  j || (mixed && c._k === "journals") ? "Always check the details on the journal's website."
                     : "Always check the details on the organizer's website."]
       .filter(Boolean).join("\n");
     lines.push("BEGIN:VEVENT", `UID:deadline-${c.id}@still-open`, `DTSTAMP:${stamp}`,
@@ -498,12 +582,26 @@ export function calendarIcs(cfg, calls, now, kind = "conferences") {
 }
 async function calendar(request, env, cfg, deps) {
   if (request.method !== "GET" && request.method !== "HEAD") return json({ ok: false, error: "method" }, 405);
-  const sp = new URL(request.url).searchParams, kind = kindFromQuery(sp);
-  const index = await loadIndex(env, cfg, deps, kind);
-  if (!index) return new Response("Calendar is not available right now", { status: 503 });
-  const now = nowIso(deps);
-  const calls = dgSelect(index, prefsFromQuery(sp), dayOf(now))
-    .filter(c => c.dl).sort((a, b) => cmp(a.dl, b.dl));
+  const sp = new URL(request.url).searchParams, now = nowIso(deps);
+  const kp = kindsPrefsFromQuery(sp);
+  let kind = kindFromQuery(sp), calls;
+  if (kp) {  // 09.12: several kinds in one calendar
+    kind = kp.kinds.length === 1 ? kp.kinds[0] : "mixed";
+    calls = [];
+    for (const k of kp.kinds) {
+      const index = await loadIndex(env, cfg, deps, k);
+      if (!index) return new Response("Calendar is not available right now", { status: 503 });
+      for (const c of dgSelect(index, kindPrefs(kp, k), dayOf(now))) calls.push({ ...c, _k: k });
+    }
+    const seen = new Set();
+    calls = calls.filter(c => c.dl && !seen.has(c.id) && seen.add(c.id)).sort((a, b) => cmp(a.dl, b.dl));
+    if (kind === "schools") kind = "mixed";  // the school wording is the mixed one
+  } else {
+    const index = await loadIndex(env, cfg, deps, kind);
+    if (!index) return new Response("Calendar is not available right now", { status: 503 });
+    calls = dgSelect(index, prefsFromQuery(sp), dayOf(now))
+      .filter(c => c.dl).sort((a, b) => cmp(a.dl, b.dl));
+  }
   const file = kind === "journals" ? "still-open-journal-deadlines.ics" : "still-open-deadlines.ics";
   return new Response(calendarIcs(cfg, calls, now, kind), {
     headers: { "content-type": "text/calendar; charset=utf-8", "cache-control": "public, max-age=3600",
@@ -529,7 +627,8 @@ export async function handleDigest(request, env, deps = {}) {
   const f = deps.fetchImpl || fetch;
   // kinds: the calendars this Worker serves; alerts-journals.html shows its calendar only with "journals"
   if (path === "/api/digest/status")
-    return json({ ok: true, ready: digestReady(env), days: cfg.days, kinds: Object.keys(INDEX_FILES) });
+    return json({ ok: true, ready: digestReady(env), days: cfg.days, kinds: Object.keys(INDEX_FILES),
+                  email_kinds: KIND_KEYS });  // 09.12: the page offers the kinds only to a Worker that sends them
   if (path === "/api/digest/calendar.ics") return calendar(request, env, cfg, deps);
   if (!digestReady(env)) return json({ ok: false, error: "not_configured" }, 503);
   const db = env.DB;
@@ -671,13 +770,16 @@ export async function runDigestCron(env, deps = {}) {
   if (!rows.length) return { sent: 0, due: 0 };
   const index = await loadIndex(env, cfg, deps);
   if (!index) return { error: "index" };
+  const indexes = { conferences: index };  // 09.12: the other kinds, loaded when a choice has them
   let sent = 0, skipped = 0, failed = 0;
   for (const row of rows) {
     if (!(await canSend(db, now, cfg))) break;
     let prefs, ids;
     try { prefs = cleanPrefs(JSON.parse(row.prefs)); } catch (e) { prefs = cleanPrefs({}); }
     try { ids = JSON.parse(row.sent_ids || "[]"); } catch (e) { ids = []; }
-    const d = buildDigest(index, prefs, ids, today, cfg);
+    for (const k of prefs.kinds)
+      if (!(k in indexes)) indexes[k] = await loadIndex(env, cfg, deps, k);
+    const d = buildDigestKinds(indexes, prefs, ids, today, cfg);
     const next = plusMs(now, everyMs(prefs));
     if (!d.fresh.length && !d.soon.length) {  // nothing new and no deadlines: no email
       await db.prepare("UPDATE digest_subs SET next_send = ? WHERE token = ?").bind(next, row.token).run();
