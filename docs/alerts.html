@@ -612,13 +612,26 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <h2>Your filters</h2>
     <p class="muted">Leave a group empty to keep everything in it. The numbers show how many open calls fit right now.</p>
     <p class="al-clear-row"><button type="button" class="pill" id="al-clear" hidden>Clear all filters</button></p>
-    <!-- 09.12 (Dan): one email of several kinds; topics and keywords are shared, every kind has its own filters -->
+    <!-- 09.12 (Dan): one email of several kinds; topics and keywords are shared, every kind has its own filters;
+         the filters of the chosen kinds come first, topics and keywords after them -->
     <fieldset class="al-g al-row al-kinds" id="al-kinds"><legend>What to send</legend><div class="al-opts">
       <label><input type="checkbox" name="kinds" value="conferences" checked> Conference calls <span class="n"></span></label>
       <label><input type="checkbox" name="kinds" value="journals"> Journal and book calls <span class="n"></span></label>
       <label><input type="checkbox" name="kinds" value="schools"> Schools <span class="n"></span></label>
       <label class="al-soon-k"><input type="checkbox" disabled> Funding <span class="n">soon</span></label>
     </div></fieldset>
+    <h3 class="al-kind-h" id="al-kh-conferences">Conference calls<span class="al-kfs" id="al-kfs-conferences" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
+    <fieldset class="al-g al-row" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-kind"><legend>Type</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-region"><legend>Region</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-more"><legend>More</legend><div class="al-opts"></div></fieldset>
+    <h3 class="al-kind-h" id="al-kh-journals" hidden>Journal and book calls<span class="al-kfs" id="al-kfs-journals" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
+    <fieldset class="al-g al-row" id="al-jkind" hidden><legend>Type</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-jmore" hidden><legend>Access</legend><div class="al-opts"></div></fieldset>
+    <h3 class="al-kind-h" id="al-kh-schools" hidden>Schools<span class="al-kfs" id="al-kfs-schools" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
+    <fieldset class="al-g al-row" id="al-sfmt" hidden><legend>Format</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-sregion" hidden><legend>Region</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-smore" hidden><legend>More</legend><div class="al-opts"></div></fieldset>
     <h3 class="al-kind-h" id="al-kh-all">For every kind <span class="muted">topics and keywords</span></h3>
     <fieldset class="al-g" id="al-topics"><legend>Topics</legend><div class="al-areas"></div></fieldset>
     <fieldset class="al-g">
@@ -634,18 +647,6 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         <div class="al-chips" id="al-abs-out"></div>
       </details>
     </fieldset>
-    <h3 class="al-kind-h" id="al-kh-conferences">Conference calls<span class="al-kfs" id="al-kfs-conferences" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
-    <fieldset class="al-g al-row" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g al-row" id="al-kind"><legend>Type</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g al-row" id="al-region"><legend>Region</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g al-row" id="al-more"><legend>More</legend><div class="al-opts"></div></fieldset>
-    <h3 class="al-kind-h" id="al-kh-journals" hidden>Journal and book calls<span class="al-kfs" id="al-kfs-journals" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
-    <fieldset class="al-g al-row" id="al-jkind" hidden><legend>Type</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g al-row" id="al-jmore" hidden><legend>Access</legend><div class="al-opts"></div></fieldset>
-    <h3 class="al-kind-h" id="al-kh-schools" hidden>Schools<span class="al-kfs" id="al-kfs-schools" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
-    <fieldset class="al-g al-row" id="al-sfmt" hidden><legend>Format</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g al-row" id="al-sregion" hidden><legend>Region</legend><div class="al-opts"></div></fieldset>
-    <fieldset class="al-g al-row" id="al-smore" hidden><legend>More</legend><div class="al-opts"></div></fieldset>
   </form>
 
   <aside class="al-side" id="al-side" hidden aria-label="Calls that fit and how to follow them">
@@ -917,7 +918,7 @@ function dgSelect(index, prefs, today) {
   function loadIx(url) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
-  var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=9c57a8029b"),
+  var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=1fafd1394e"),
                                       loadIx("digest-index-schools.json?v=b04783e9a9")])
                        : Promise.resolve([null, null]);
   function chosen(p) {  // the kinds that count: those chosen here, or the one list of the page
