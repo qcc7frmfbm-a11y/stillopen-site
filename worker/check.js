@@ -25,6 +25,7 @@
 import { handleDigest, runDigestCron } from "./digest.js";  // digest and calendar with filters (02.12)
 import { analyseJournal, journalLookups, pickSignals, journalHomeSignal, siteOf } from "./journal.js";  // journals (06.12)
 import { pdfText, PDF_MAX_BYTES } from "./pdf.js";  // fees and guidelines in PDF files of journal sites (07.12)
+import { analyseSchool, schoolLookups, schoolHomeSignal, pickSchoolSignals } from "./school.js";  // schools (08.12)
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const MAX_BYTES = 300 * 1024;   // parsing 300 KB takes about 6 ms of CPU (the Free limit is 10 ms)
@@ -123,6 +124,9 @@ export async function handleCheck(request, env, fetchImpl = fetch) {
   // the Red flags page for journals (06.12.2026): journal questions, OpenAlex, doi.org and Crossref, Internet Archive
   if (String((body && body.k) || "") === "journals")
     return json(await journalCheck(page, homeP, Number(body && body.v) >= 2, fetchImpl));
+  // the Check a school page (08.12.2026): school questions, the Internet Archive, the organiser's home page
+  if (String((body && body.k) || "") === "schools")
+    return json(await schoolCheck(page, homeP, Number(body && body.v) >= 2, fetchImpl));
   const result = analyse(page.html, page.url, { info: Number(body && body.v) >= 2 });
   // 10. the site's home page is a catalogue of conferences in many unrelated fields (WASET, OMICS brands);
   // only if the page was read, question 10 is not yet flagged on the page itself, and it is not the home page
@@ -165,6 +169,28 @@ async function journalCheck(page, homeP, info, fetchImpl) {
   if (hs) signals.push(hs);
   return { ok: true, readable: true, reason: null, url: page.url, host, title, set: "journals",
            signals: pickSignals(signals, info) };
+}
+
+// a school page: signs of worker/school.js, the Internet Archive (the school's own site only), the organiser's
+// home page (courses in many unrelated fields: commercial summer school companies)
+async function schoolCheck(page, homeP, info, fetchImpl) {
+  const tm = /<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(page.html);
+  const title = tm ? decodeEntities(tm[1]).replace(/\s+/g, " ").trim() : "";
+  const text = htmlToText(page.html).slice(0, 60000);
+  const host = new URL(page.url).hostname.replace(/^www\./, "");
+  if (text.length < 300)
+    return { ok: true, readable: false, reason: /<script\b/i.test(page.html) ? "script_only" : "little_text",
+             url: page.url, set: "schools" };
+  const a = analyseSchool(page.html, text, page.url, quoteAt, title,
+                          { academic: ACADEMIC.test(host), platform: PLATFORM.test(host) });
+  const [extra, home] = await Promise.all([schoolLookups(a.found, fetchImpl), homeP || Promise.resolve(null)]);
+  const signals = a.signals.concat(extra);
+  const own = !a.found.academic && !a.found.platform && !a.found.listing && !a.found.form;
+  const hs = own && home && home.readable && new URL(home.url).hostname.replace(/^www\./, "") === host
+    ? schoolHomeSignal(home.html, host, htmlToText) : null;
+  if (hs) signals.push(hs);
+  return { ok: true, readable: true, reason: null, url: page.url, host, title, set: "schools",
+           signals: pickSchoolSignals(signals, info) };
 }
 
 // links to PDF files of the same site, fees and guidelines first
