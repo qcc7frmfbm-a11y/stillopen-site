@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e80aae6b81bf@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: XII Conference on Smart Structures and Materials
+DESCRIPTION:Event: 28–30 June 2027\nCity: Lisbon\nFormat: In person\nhttp
+ s://smart2027.tecnico.ulisboa.pt/\nAlways check the details on the organiz
+ er's website.
+URL:https://smart2027.tecnico.ulisboa.pt/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: XII Conference on Smart Structures and Mate
+ rials
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: XII Conference on Smart Structures and Mate
+ rials
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: XII Conference on Smart Structures and Mater
+ ials
+END:VALARM
+END:VEVENT
+END:VCALENDAR

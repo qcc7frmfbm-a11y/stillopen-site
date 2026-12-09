@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bdf0dfe98864@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: XIII ECCOMAS Thematic Conference on Multibody Dynamics
+DESCRIPTION:Event: 28 June – 1 July 2027\nCity: Milano\nFormat: In person
+ \nhttps://multibody2027.org/\nAlways check the details on the organizer's 
+ website.
+URL:https://multibody2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: XIII ECCOMAS Thematic Conference on Multibo
+ dy Dynamics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: XIII ECCOMAS Thematic Conference on Multibo
+ dy Dynamics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: XIII ECCOMAS Thematic Conference on Multibod
+ y Dynamics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

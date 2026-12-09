@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-89adf41db6d3@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Funded Workshop on Food and Displacement for Early Career
+  Scholars
+DESCRIPTION:Event: 25 February 2027\nCity: Blacksburg\nFormat: In person\nh
+ ttps://networks.h-net.org/group/announcements/20172189/funded-workshop-foo
+ d-and-displacement-early-career-scholars\nAlways check the details on the 
+ organizer's website.
+URL:https://networks.h-net.org/group/announcements/20172189/funded-workshop
+ -food-and-displacement-early-career-scholars
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Funded Workshop on Food and Displacement fo
+ r Early Career Scholars
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Funded Workshop on Food and Displacement fo
+ r Early Career Scholars
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Funded Workshop on Food and Displacement for
+  Early Career Scholars
+END:VALARM
+END:VEVENT
+END:VCALENDAR

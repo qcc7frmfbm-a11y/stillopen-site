@@ -1,7 +1,7 @@
 {
  "name": "Still Open",
  "short_name": "Still Open",
- "description": "Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences",
+ "description": "Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers",
  "start_url": "/",
  "scope": "/",
  "display": "browser",

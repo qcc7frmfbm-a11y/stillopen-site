@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-786cd8c746c9@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: BISA PGN Annual Conference 2027
+DESCRIPTION:Event: 1–2 March 2027\nCity: London\nFormat: In person\nhttps
+ ://www.bisa.ac.uk/civicrm/mailing/view?reset=1&id=259&cid=31657&cs=8f22e09
+ dddd6db6b9b8e4e46adf45a26_1796818343_168\nAlways check the details on the 
+ organizer's website.
+URL:https://www.bisa.ac.uk/civicrm/mailing/view?reset=1&id=259&cid=31657&cs
+ =8f22e09dddd6db6b9b8e4e46adf45a26_1796818343_168
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: BISA PGN Annual Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: BISA PGN Annual Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: BISA PGN Annual Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

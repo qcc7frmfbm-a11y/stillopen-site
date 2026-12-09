@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-529654759dd8@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Craft\, Critique\, Culture Conference 2027: Transformatio
+ ns
+DESCRIPTION:Event: 16–17 April 2027\nCity: Iowa City\nFormat: In person\n
+ https://forms.gle/bJ1v67Pzc9kfzsiY6\nAlways check the details on the organ
+ izer's website.
+URL:https://forms.gle/bJ1v67Pzc9kfzsiY6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Craft\, Critique\, Culture Conference 2027:
+  Transformations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Craft\, Critique\, Culture Conference 2027:
+  Transformations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Craft\, Critique\, Culture Conference 2027: 
+ Transformations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

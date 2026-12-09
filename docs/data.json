@@ -1,6 +1,6 @@
 {
-  "version": "0.62.2",
-  "generated_at": "2026-12-09T13:11:09+00:00",
+  "version": "0.64.1",
+  "generated_at": "2026-12-09T20:43:57+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-09",
   "license": {
@@ -709,6 +709,74 @@
     {
       "name": "EUPHA, European Public Health Association (events)",
       "url": "https://eupha.org/events/"
+    },
+    {
+      "name": "UKRI, UK Research and Innovation (funding opportunities)",
+      "url": "https://www.ukri.org/opportunity/"
+    },
+    {
+      "name": "NSF, U.S. National Science Foundation (program announcements)",
+      "url": "https://www.nsf.gov/funding/opportunities"
+    },
+    {
+      "name": "EU Funding & Tenders Portal (ERC grants)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    },
+    {
+      "name": "EU Funding & Tenders Portal (Marie Skłodowska-Curie Actions)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    },
+    {
+      "name": "EU Funding & Tenders Portal (Horizon Europe Cluster 2: Culture, Creativity and Inclusive Society)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    },
+    {
+      "name": "EU Funding & Tenders Portal (Horizon Europe Widening: ERA Fellowships, ERA Chairs, Twinning)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    },
+    {
+      "name": "ACLS, American Council of Learned Societies (fellowships and grants)",
+      "url": "https://www.acls.org/competitions-and-deadlines/"
+    },
+    {
+      "name": "CHCI, Consortium of Humanities Centers and Institutes (opportunities)",
+      "url": "https://www.chcinetwork.org/opportunities"
+    },
+    {
+      "name": "NWO, Dutch Research Council (calls)",
+      "url": "https://www.nwo.nl/en/calls"
+    },
+    {
+      "name": "NetIAS, Network of European Institutes for Advanced Study (calls for fellowships)",
+      "url": "https://netias.science/calls-for-applications"
+    },
+    {
+      "name": "ANR, French National Research Agency (open calls)",
+      "url": "https://anr.fr/en/open-calls-and-preannouncements/"
+    },
+    {
+      "name": "ETAG, Estonian Research Council (open calls)",
+      "url": "https://etag.ee/en/contests-and-events/open-calls/"
+    },
+    {
+      "name": "NCN, National Science Centre, Poland (current calls)",
+      "url": "https://www.ncn.gov.pl/en"
+    },
+    {
+      "name": "RCN, Research Council of Norway (calls for proposals)",
+      "url": "https://www.forskningsradet.no/en/call-for-proposals/"
+    },
+    {
+      "name": "TÜBİTAK, Scientific and Technological Research Council of Türkiye (announcements)",
+      "url": "https://tubitak.gov.tr/en/announcements"
+    },
+    {
+      "name": "Research Council of Finland (calls for applications)",
+      "url": "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/"
+    },
+    {
+      "name": "Research Ireland (funding programmes)",
+      "url": "https://www.researchireland.ie/funding/"
     }
   ],
   "discipline_groups": [
@@ -814,6 +882,7 @@
     "Denmark": "dk",
     "Egypt": "eg",
     "Estonia": "ee",
+    "Finland": "fi",
     "France": "fr",
     "Germany": "de",
     "Greece": "gr",
@@ -866,17 +935,17 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 550
+      "n": 596
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 128
+      "n": 134
     },
     {
       "name": "Engineering and technology",
       "file": "calendar/engineering-and-technology.ics",
-      "n": 14
+      "n": 19
     },
     {
       "name": "Medical and health sciences",
@@ -886,12 +955,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 255
+      "n": 281
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 257
+      "n": 281
     }
   ],
   "feeds": [
@@ -3511,6 +3580,95 @@
       "event_kind": "Conference"
     },
     {
+      "id": "13b45d738721",
+      "title": "Migrations and Metamorphoses",
+      "organizer": "SNU English Conference",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-02-05",
+      "event_end": "2027-02-05",
+      "submission_deadline": "2026-12-15",
+      "location": "Delhi",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20172240/re-migrations-and-metamorphoses",
+          "published_date": null
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Ancient and mediaeval migration",
+        "Pilgrimage, conquest, settlement, and transformation",
+        "Colonial, indentured, imperial, and settler movement and transformation",
+        "Slavery, forced displacement, exile, unfreedom, and transformed lives",
+        "Partition, refugees, borders, displacement, and changing notions of home",
+        "Women’s journeys and transformations of identity and space",
+        "Diaspora, transnationalism, belonging, and cultural transformation",
+        "Queer, sexual, and gendered mobility, trans/ition, and embodied transformation",
+        "Moving and transforming bodies, memory, language, affect, ideas, and practices",
+        "Circulating and transforming objects, texts, archives, and material cultures",
+        "Digital mobility, virtual communities, and transformed forms of sociality",
+        "Climate migration, ecological displacement, and transforming landscapes",
+        "Literary, imagined, and speculative movement, metamorphosis, and world-making"
+      ],
+      "keywords": [
+        "migration",
+        "metamorphosis",
+        "diaspora",
+        "identity",
+        "mobility",
+        "transformation",
+        "belonging",
+        "displacement",
+        "memory",
+        "language",
+        "gender",
+        "space",
+        "archives",
+        "ecologies",
+        "political science"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "2588c4a873b9",
       "title": "Love, Actually? Eros and Intimacy in Arts-Based Research",
       "organizer": "London Arts-Based Research Centre",
@@ -5913,6 +6071,86 @@
       "event_kind": "Conference"
     },
     {
+      "id": "88b4b2d9357f",
+      "title": "14th International Milton Symposium",
+      "organizer": "Károli Gáspár University",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-06-21",
+      "event_end": "2027-06-25",
+      "submission_deadline": "2026-12-15",
+      "location": "Budapest",
+      "format": "In person",
+      "official_url": "https://ims14.org",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110996",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Hungary",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "politics",
+        "religion",
+        "textual studies",
+        "reception",
+        "translation",
+        "digital humanities",
+        "animal studies"
+      ],
+      "keywords": [
+        "milton",
+        "john milton",
+        "politics",
+        "religion",
+        "textual studies",
+        "reception",
+        "translation",
+        "digital humanities",
+        "animal studies",
+        "areopagitica",
+        "renaissance",
+        "english literature",
+        "literary theory",
+        "comparative literature",
+        "history"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "b5c9634afd07",
       "title": "Femmes et football France 2019–Brésil 2027 : progression, stagnation ou régression du football féminin français ?",
       "organizer": "université de Rouen",
@@ -7202,7 +7440,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
@@ -7210,6 +7448,12 @@
           "source_name": "Mailing lists",
           "url": "https://networks.h-net.org/group/announcements/20171039/digital-baas-2027-conference-call-papers",
           "published_date": "2026-12-01"
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110987",
+          "published_date": "2026-12-07"
         }
       ],
       "country": "United Kingdom",
@@ -7323,6 +7567,92 @@
       ],
       "sections": [],
       "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "529654759dd8",
+      "title": "Craft, Critique, Culture Conference 2027: Transformations",
+      "organizer": "University of Iowa Department of English",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-04-16",
+      "event_end": "2027-04-17",
+      "submission_deadline": "2026-12-18",
+      "location": "Iowa City",
+      "format": "In person",
+      "official_url": "https://forms.gle/bJ1v67Pzc9kfzsiY6",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110978",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "transformations",
+        "academia",
+        "digital media",
+        "inclusive archive",
+        "world-building",
+        "world-making",
+        "scholarly space",
+        "creative fiction",
+        "poetry",
+        "digital or visual art"
+      ],
+      "keywords": [
+        "transformation",
+        "academia",
+        "digital humanities",
+        "critical race studies",
+        "inclusive history",
+        "worldbuilding",
+        "creative writing",
+        "visual arts",
+        "cultural studies",
+        "historical approaches",
+        "literary theory",
+        "digital media",
+        "social change",
+        "political environment",
+        "archival studies"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -7587,6 +7917,88 @@
         "digital ethics"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "525385ad76bf",
+      "title": "51st German Studies Association Conference",
+      "organizer": "German Studies Association",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-09-23",
+      "event_end": "2027-09-26",
+      "submission_deadline": "2026-12-18",
+      "location": "Arlington",
+      "format": "In person",
+      "official_url": "https://thegsa.org/conference/current-conference",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166134",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "recent academic publication(s)",
+        "promising new research topic",
+        "feedback on ongoing academic projects",
+        "debate among scholars with different approaches",
+        "in-depth discussion of a political or public policy issue",
+        "novel, film, poem, musical piece, painting, or other artwork",
+        "non-traditional and experimental modes of engagement",
+        "dynamic forms of intellectual exchange"
+      ],
+      "keywords": [
+        "german studies",
+        "intellectual exchange",
+        "academic debate",
+        "public policy",
+        "art history",
+        "research methods",
+        "networking",
+        "creative approaches",
+        "political science",
+        "cultural studies",
+        "interdisciplinary studies",
+        "literary analysis",
+        "historical research",
+        "social theory",
+        "artistic expression"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "18542273f3b6",
@@ -9588,6 +10000,96 @@
       "event_kind": "Conference"
     },
     {
+      "id": "37ab9d8729fa",
+      "title": "International Conference on Soft Power and the Future of Australia–India Relations: Culture, Education, and Strategic Partnerships",
+      "organizer": "Centre for Australian Studies, The University of Burdwan in association with Australian Consulate-General, Kolkata",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "Media and communications"
+      ],
+      "event_start": "2027-02-02",
+      "event_end": "2027-02-03",
+      "submission_deadline": "2026-12-25",
+      "location": "Golapbag, Burdwan",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/111009",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "India",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": 10000.0,
+      "fee_currency": "INR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Soft power and contemporary international relations",
+        "Australia-India relations in the Indo-Pacific context",
+        "Cultural diplomacy and transnational exchanges",
+        "Higher education partnerships and academic mobility",
+        "Student migration and diaspora networks",
+        "Indigenous knowledge systems and intercultural dialogue",
+        "Literature, translation, and comparative cultural studies",
+        "Media, digital cultures, and public diplomacy",
+        "Sports diplomacy and popular culture",
+        "Tourism, heritage, and cultural industries",
+        "Artificial intelligence, digital education, and knowledge economies",
+        "Climate diplomacy and environmental cooperation",
+        "Gender, diversity, and multiculturalism",
+        "Creative industries and cultural entrepreneurship",
+        "Strategic partnerships, security, and regional cooperation"
+      ],
+      "keywords": [
+        "soft power",
+        "australia-india relations",
+        "cultural diplomacy",
+        "education",
+        "diaspora",
+        "indigenous knowledge",
+        "media",
+        "sports diplomacy",
+        "tourism",
+        "climate diplomacy",
+        "gender",
+        "creative industries",
+        "strategic partnerships",
+        "international relations",
+        "comparative politics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "5dc0ef6df8e8",
       "title": "6th Workshop on AI & Epistemology",
       "organizer": "Aleks Knoks, Leonard Dung, Albert Newen",
@@ -10231,7 +10733,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
@@ -10239,6 +10741,12 @@
           "source_name": "H-Net (H-Announce)",
           "url": "https://networks.h-net.org/group/announcements/20172168/international-conference-rethinking-marginality-language-literature",
           "published_date": null
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110972",
+          "published_date": "2026-12-07"
         }
       ],
       "country": "India",
@@ -11138,6 +11646,101 @@
       "event_kind": "Conference"
     },
     {
+      "id": "bcecf09cc446",
+      "title": "Global Marketing and Business Conference 2027",
+      "organizer": "Coimbra Business School at the Polytechnic University of Coimbra",
+      "disciplines": [
+        "Economics and business",
+        "Media and communications"
+      ],
+      "event_start": "2027-05-19",
+      "event_end": "2027-05-21",
+      "submission_deadline": "2026-12-31",
+      "location": "Coimbra",
+      "format": "Hybrid",
+      "official_url": "https://gmb-conference.iscac.pt/submission/",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "istr_calls",
+          "source_name": "ISTR (calls for contributions)",
+          "url": "https://www.istr.org/news/735150/Call-for-Papers--Global-Marketing-and-Business-Conference-2027.htm",
+          "published_date": null
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": 90.0,
+      "fee_max": 360.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "poster",
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Global markets",
+        "Digital transformation",
+        "Sustainability",
+        "Consumer behaviour",
+        "Economic development",
+        "Business",
+        "Marketing",
+        "International Management",
+        "Education",
+        "Digital Marketing and Communication",
+        "Public and Nonprofit Marketing",
+        "Social Science Education Research",
+        "New Media",
+        "European Journal of Social Science Education and Research",
+        "International Review on Public and Nonprofit Marketing",
+        "Journal of Global Marketing",
+        "International Journal of Marketing, Communication and New Media",
+        "Business and International Management"
+      ],
+      "keywords": [
+        "global marketing",
+        "business strategy",
+        "digitalization",
+        "sustainability",
+        "consumer insights",
+        "economic growth",
+        "international business",
+        "market trends",
+        "social media marketing",
+        "nonprofit marketing",
+        "public marketing",
+        "european education",
+        "new media",
+        "communication",
+        "branding"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "7298c5f9539c",
       "title": "Materialities of the Photographic Image",
       "organizer": "ENSAV / University of Toulouse",
@@ -11756,6 +12359,88 @@
         "comparative politics",
         "social theory",
         "normative theory"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "66e7eb29242e",
+      "title": "LiP2027 - Language is Plural: Celebrating Multilingualism in Language Education",
+      "organizer": "Austrian Association for German as a Foreign/Second Language (ÖDaF)",
+      "disciplines": [
+        "Psychology",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": "2027-07-26",
+      "event_end": "2027-07-29",
+      "submission_deadline": "2026-12-31",
+      "location": "Vienna",
+      "format": "In person",
+      "official_url": "https://lip2027.com",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4108/",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Austria",
+      "region": "Europe",
+      "fee_min": 280.0,
+      "fee_max": 380.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Applied Linguistics",
+        "Language Acquisition",
+        "Sociolinguistics",
+        "Language Learning",
+        "Language Didactics",
+        "Educational Equity",
+        "Language Policy",
+        "Multilingual Exchange"
+      ],
+      "keywords": [
+        "multilingualism",
+        "language education",
+        "linguistic diversity",
+        "language policy",
+        "language didactics",
+        "applied linguistics",
+        "sociolinguistics",
+        "language acquisition",
+        "pedagogy",
+        "equity",
+        "inclusion",
+        "vienna",
+        "europe",
+        "teacher training",
+        "second language"
       ],
       "event_kind": "Conference"
     },
@@ -14648,6 +15333,89 @@
       "event_kind": "Conference"
     },
     {
+      "id": "4b021c65cf19",
+      "title": "Emerging technologies and violence",
+      "organizer": "BISA",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-01-15",
+      "event_end": "2027-01-15",
+      "submission_deadline": "2027-01-05",
+      "location": "Belfast",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "bisa_events",
+          "source_name": "BISA (events)",
+          "url": "https://www.bisa.ac.uk/members/working-groups/iset/events/emerging-technologies-and-violence",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 54.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "changing conduct of war",
+        "terrorism",
+        "criminal violence",
+        "AI/machine learning",
+        "robotics",
+        "drone technologies",
+        "lethal autonomous weapons systems (laws)",
+        "missile technologies",
+        "synthetic biology",
+        "coded viruses",
+        "stalkerware",
+        "ransomware"
+      ],
+      "keywords": [
+        "emerging technologies",
+        "violence",
+        "warfare",
+        "terrorism",
+        "criminality",
+        "artificial intelligence",
+        "autonomous weapons",
+        "cybersecurity",
+        "biotechnology",
+        "spatial dimensions",
+        "temporal dimensions",
+        "legal frameworks",
+        "methodological challenges",
+        "security studies",
+        "political science"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "286ae8801f31",
       "title": "New Directions in Church History: How to Think about Conversion?",
       "organizer": "Ecclesiastical History Society",
@@ -14667,7 +15435,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
@@ -14675,6 +15443,12 @@
           "source_name": "American Society of Church History",
           "url": "https://www.churchhistory.org/ehs-post-graduate-online-symposium-call-for-papers-new-directions-in-church-history-how-to-think-about-conversion",
           "published_date": "2026-11-03"
+        },
+        {
+          "source": "rhs_calendar",
+          "source_name": "Royal Historical Society (calendar)",
+          "url": "https://royalhistsoc.org/calendar/cfp-new-directions-in-church-history-how-to-think-about-conversion-call-for-papers/",
+          "published_date": null
         }
       ],
       "country": null,
@@ -15392,6 +16166,105 @@
         "biology & philosophy",
         "moral agency",
         "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "bdf0dfe98864",
+      "title": "XIII ECCOMAS Thematic Conference on Multibody Dynamics",
+      "organizer": "ECCOMAS",
+      "disciplines": [
+        "Computer and information sciences",
+        "Mechanical engineering"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-07-01",
+      "submission_deadline": "2027-01-07",
+      "location": "Milano",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eccomas_thematic",
+          "source_name": "ECCOMAS (thematic conferences 2027)",
+          "url": "https://multibody2027.org/",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Aerospace",
+        "Automotive",
+        "Biomechanics",
+        "Robotics and automation",
+        "Multibody kinematics",
+        "Multiphysics and multiscale problems",
+        "Optimization and sensitivity analysis",
+        "Machine Learning and Artificial Intelligence",
+        "Mechatronics",
+        "Contact, impact and constraints",
+        "Dynamics of vehicles",
+        "Efficient simulation and real-time applications",
+        "Flexible multibody dynamics",
+        "Formulations and numerical methods",
+        "Multibody dynamics for rotorcraft aeromechanics",
+        "Numerical methods for time integration",
+        "Flexible multibody and finite elements",
+        "Contacts, collisions, and non-smooth problems",
+        "Control, robotics, cosimulation",
+        "Software development",
+        "Virtual reality and videogames",
+        "Trains, railways"
+      ],
+      "keywords": [
+        "multibody dynamics",
+        "mechanics",
+        "simulation",
+        "optimization",
+        "numerical methods",
+        "aerospace",
+        "automotive",
+        "robotics",
+        "biomechanics",
+        "artificial intelligence",
+        "kinematics",
+        "flexible dynamics",
+        "machine learning",
+        "virtual prototyping",
+        "control theory"
       ],
       "event_kind": "Conference"
     },
@@ -17338,6 +18211,80 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "6142e3f28ffe",
+      "title": "Indeterminacy and Its Consequences",
+      "organizer": "University of Tartu",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-06-16",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2027-01-10",
+      "location": "Tartu",
+      "format": "In person",
+      "official_url": "https://www.conftool.org/tartuconference2027/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "iccees_cfp",
+          "source_name": "ICCEES: Conferences and Calls for Papers",
+          "url": "https://iccees.org/latest_information/20261209/",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "country": "Estonia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [
+        "indeterminacy",
+        "consequences",
+        "baltic studies",
+        "east european studies",
+        "eurasian studies",
+        "tartu",
+        "estonian studies",
+        "history",
+        "political science",
+        "area studies",
+        "cultural studies",
+        "social sciences",
+        "regional studies",
+        "european history",
+        "identity"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "41790010097b",
       "title": "Digital Parenting: Governing Children, Governing Parents",
       "organizer": "Heidelberg University",
@@ -18937,6 +19884,84 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "786cd8c746c9",
+      "title": "BISA PGN Annual Conference 2027",
+      "organizer": "BISA Postgraduate Network",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-03-01",
+      "event_end": "2027-03-02",
+      "submission_deadline": "2027-01-15",
+      "location": "London",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://www.bisa.ac.uk/civicrm/mailing/view?reset=1&id=259&cid=31657&cs=8f22e09dddd6db6b9b8e4e46adf45a26_1796818343_168",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Emerging voices in International Studies",
+        "Rethinking global politics",
+        "The Rise of Middle Powers",
+        "Agency and Influence in World Politics",
+        "Emerging Security Challenges",
+        "The Changing Practice of Foreign Policy"
+      ],
+      "keywords": [
+        "international studies",
+        "global politics",
+        "foreign policy",
+        "middle powers",
+        "security challenges",
+        "agency",
+        "influence",
+        "research methods",
+        "policy analysis",
+        "phd research",
+        "early career",
+        "academic networks",
+        "world politics",
+        "political science",
+        "international relations"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "7af15bcd0103",
       "title": "Postgraduate Network (PGN) Conference 2027: Emerging voices in International Studies: Rethinking global politics",
       "organizer": "Postgraduate Network (PGN)",
@@ -19283,6 +20308,166 @@
       "event_kind": "Conference"
     },
     {
+      "id": "f554bb409fee",
+      "title": "Chronicles of Nostalgia",
+      "organizer": "Intersections | Cross-sections Graduate Student Conference + Art Symposium",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-03-12",
+      "event_end": "2027-03-12",
+      "submission_deadline": "2027-01-15",
+      "location": "Toronto",
+      "format": "In person",
+      "official_url": "https://forms.gle/fBEJ5rumcjKa6jUq5",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/111007",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Revival of cultural aesthetics",
+        "Political nostalgia, populism",
+        "Colonial memory",
+        "AI and technological shifts",
+        "Diasporic memory",
+        "Intersections of art and technology"
+      ],
+      "keywords": [
+        "nostalgia",
+        "cultural studies",
+        "historical approaches",
+        "political aesthetics",
+        "populism",
+        "colonialism",
+        "artificial intelligence",
+        "diaspora",
+        "art and technology",
+        "material culture",
+        "transnationalism",
+        "hauntology",
+        "memory studies",
+        "cultural landscapes",
+        "social visions"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
+      "id": "d0d2038329b7",
+      "title": "Intersections | Cross-sections 2027 - Chronicles of Nostalgia",
+      "organizer": "York University and Toronto Metropolitan University (TMU)",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-03-12",
+      "event_end": "2027-03-12",
+      "submission_deadline": "2027-01-15",
+      "location": "Toronto",
+      "format": "Hybrid",
+      "official_url": "https://forms.gle/B4zxsPUJpAMZ5LWp9",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110991",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Revival of cultural aesthetics",
+        "Political nostalgia, populism",
+        "Colonial memory",
+        "AI and technological shifts",
+        "Diasporic memory",
+        "Intersections of art and technology"
+      ],
+      "keywords": [
+        "nostalgia",
+        "cultural aesthetics",
+        "political populism",
+        "colonialism",
+        "artificial intelligence",
+        "diaspora",
+        "material culture",
+        "technological landscapes",
+        "transnational communities",
+        "art and technology",
+        "hauntology",
+        "memory studies",
+        "cultural studies",
+        "historical approaches",
+        "humanities"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "32272cfa441d",
       "title": "Women who Create: The Feminine and the Arts",
       "organizer": "London Arts-Based Research Centre",
@@ -19459,6 +20644,83 @@
         "proteomics"
       ],
       "event_kind": null
+    },
+    {
+      "id": "e9bc311d4321",
+      "title": "Republicanism in Central and Eastern Europe: Methodology and History",
+      "organizer": "University of Łódź, Charles University, Ludovika University and Catholic University in Ružomberok",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-03-16",
+      "event_end": "2027-03-17",
+      "submission_deadline": "2027-01-15",
+      "location": "Łódź",
+      "format": "In person",
+      "official_url": "https://www.wpia.uni.lodz.pl/en/5/news/details/republicanism-in-central-and-eastern-europe-methodology-and-history",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171904/republicanism-central-and-eastern-europe-methodology-and-history",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "country": "Poland",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "How to define republicanism",
+        "Specific features of republicanism in East-Central Europe",
+        "Methodological tools for analysing republican traditions"
+      ],
+      "keywords": [
+        "republicanism",
+        "central europe",
+        "eastern europe",
+        "methodology",
+        "history",
+        "visegrad countries",
+        "political thought",
+        "political science",
+        "law",
+        "philosophy",
+        "conceptual history",
+        "normative theory",
+        "cambridge school",
+        "transnational history",
+        "political theory"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "fbc321a2cc72",
@@ -22421,6 +23683,95 @@
       "event_kind": "Conference"
     },
     {
+      "id": "73adb11d2a1a",
+      "title": "GISME Prize in Markets and Ethics",
+      "organizer": "Georgetown Institute for the Study of Markets and Ethics (GISME)",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-07-17",
+      "event_end": "2027-07-18",
+      "submission_deadline": "2027-01-15",
+      "location": "Durham",
+      "format": "In person",
+      "official_url": "https://davidfaraci.com/tomato2",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "philevents_pubcfp",
+          "source_name": "PhilEvents (publication CFPs)",
+          "url": "https://philevents.org/event/show/127434",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Value Theory",
+        "Ethics",
+        "Applied ethics",
+        "Normative ethics",
+        "Metaethics",
+        "History of moral philosophy",
+        "Moral psychology",
+        "Political philosophy",
+        "Non-moral normativity",
+        "Normativity",
+        "Markets and ethics"
+      ],
+      "keywords": [
+        "ethics",
+        "markets",
+        "morality",
+        "normativity",
+        "political philosophy",
+        "value theory",
+        "moral psychology",
+        "applied ethics",
+        "normative ethics",
+        "metaethics",
+        "philosophy",
+        "political science",
+        "moral philosophy",
+        "normative theory"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "36ffc4b95302",
       "title": "European Conference on South Asian Studies (ECSAS): Healing, Healers, and the Healed - Authority, the Body, and Medical Knowledge in South Asia",
       "organizer": "European Conference on South Asian Studies (ECSAS)",
@@ -22817,6 +24168,90 @@
         "historical sociology"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "19dacf9c406d",
+      "title": "New Directions in Early American Legalities",
+      "organizer": "American Society for Legal History",
+      "disciplines": [
+        "Law (incl. criminology)",
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-11-04",
+      "event_end": "2027-11-04",
+      "submission_deadline": "2027-01-15",
+      "location": "Minneapolis",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20172263/deadline-extended-cfp-new-directions-early-american-legalities",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Lessons and insights that The Many Legalities of Early America imparts today",
+        "Legal pluralism in British North America",
+        "Legal continuities and discontinuities across the Americas",
+        "Indigenous, imperial, colonial, and transnational legalities",
+        "Law as an instrument of control, violence, and resistance",
+        "The interplay between substance and procedure in early American law",
+        "Jurisdiction and sovereignty",
+        "Legal language and interpretation",
+        "Theory and method in early American legal history"
+      ],
+      "keywords": [
+        "early america",
+        "legal history",
+        "atlantic world",
+        "british north america",
+        "legal pluralism",
+        "indigenous law",
+        "colonial legality",
+        "social change",
+        "judicial reasoning",
+        "jurisdiction",
+        "sovereignty",
+        "legal language",
+        "american history",
+        "political history",
+        "comparative law"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "11d7dc873051",
@@ -23481,6 +24916,78 @@
         "political science"
       ],
       "event_kind": null
+    },
+    {
+      "id": "ae51dfec68fe",
+      "title": "XII International Conference on Coupled Problems in Science and Engineering",
+      "organizer": "CIMNE",
+      "disciplines": [
+        "Other natural sciences"
+      ],
+      "event_start": "2027-06-27",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2027-01-18",
+      "location": "Palma de Mallorca",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.883,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eccomas_thematic",
+          "source_name": "ECCOMAS (thematic conferences 2027)",
+          "url": "https://coupled2027.cimne.com/",
+          "published_date": null
+        }
+      ],
+      "country": "Spain",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [],
+      "keywords": [
+        "coupled problems",
+        "science",
+        "engineering",
+        "mathematics",
+        "physics",
+        "mechanics",
+        "computational methods",
+        "numerical analysis",
+        "multiphysics",
+        "multiscale",
+        "fluid dynamics",
+        "structural mechanics",
+        "heat transfer",
+        "optimization",
+        "modelling"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "2d7d6385b317",
@@ -24505,6 +26012,177 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "6f41baf467a5",
+      "title": "Alice Cary and the (Re-) Making of American Literature",
+      "organizer": "Alice Cary Society",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-29",
+      "submission_deadline": "2027-01-22",
+      "location": "Boston",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_journals",
+          "source_name": "UPenn CFP (journals and collections of essays)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110945",
+          "published_date": "2026-12-05"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Queer/Weird Cary",
+        "Alice Cary as Literary Brand/Public Figure",
+        "Cary the Poet v Cary the Prose Artist",
+        "Cary and her 19th century Contemporaries/Rivals",
+        "Cary's Clovernook(s)--Editions and Translations",
+        "Cary and the 19th century Literary Marketplace",
+        "Cary's Novels",
+        "The Cary Sisters",
+        "Cary's 21st Century Midwestern Heirs",
+        "Literary Regionalism",
+        "Teaching Cary in/out of the context of American Literature"
+      ],
+      "keywords": [
+        "alice cary",
+        "american literature",
+        "literary marketplace",
+        "regionalism",
+        "queer studies",
+        "feminist inquiry",
+        "public figure",
+        "literary brand",
+        "midwestern literature",
+        "poetry",
+        "prose",
+        "translations",
+        "pedagogy",
+        "archival exploration"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "2fed699c76a3",
+      "title": "Groningen Early-Career Researchers Multilingualism Symposium 2027",
+      "organizer": "International Association of Multilingualism (IAM) and ProLL-Lab at the University of Groningen",
+      "disciplines": [
+        "Psychology",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": "2027-05-31",
+      "event_end": "2027-06-01",
+      "submission_deadline": "2027-01-22",
+      "location": "Groningen",
+      "format": "In person",
+      "official_url": "https://sites.google.com/rug.nl/proll-lab/germs-2027/call-for-abstracts",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4111/",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "fee_min": 50.0,
+      "fee_max": 70.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Acquisition, processing, and use of three or more languages",
+        "Cognitive approaches",
+        "Psycholinguistic approaches",
+        "Sociolinguistic approaches",
+        "Educational approaches",
+        "ECR poster presentations",
+        "Interactive workshops",
+        "Expert sessions",
+        "Professional development",
+        "Networking",
+        "Navigating the academic environment",
+        "Academic skills"
+      ],
+      "keywords": [
+        "multilingualism",
+        "language acquisition",
+        "psycholinguistics",
+        "sociolinguistics",
+        "cognitive processing",
+        "empirical research",
+        "theoretical research",
+        "poster presentations",
+        "workshops",
+        "early career researchers",
+        "linguistics",
+        "applied linguistics",
+        "language science",
+        "comparative linguistics",
+        "political science"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "60037b8bbcb6",
       "title": "13th IRDES-LIRAES WORKSHOP ON APPLIED HEALTH ECONOMICS AND POLICY EVALUATION",
       "organizer": "IRDES Institut de Recherche et Documentation en Economie de la Santé and the Interdisciplinary Laboratory for Applied Research in Health Economics & Management (LIRAES (URP 4470))",
@@ -25364,6 +27042,91 @@
       "event_kind": "Conference"
     },
     {
+      "id": "c49250a93042",
+      "title": "Historiography in American Literature",
+      "organizer": "Jonathan Bayliss Society",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-05-26",
+      "event_end": "2027-05-29",
+      "submission_deadline": "2027-01-25",
+      "location": "Boston",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110983",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": 125.0,
+      "fee_max": 200.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "historiography in American Literature",
+        "fictive elements",
+        "narrative historiography",
+        "fiction",
+        "poetry",
+        "drama",
+        "Shaara’s The Killer Angels",
+        "Bayliss’s Gloucesterbook",
+        "Vollman’s The Dying Grass",
+        "Miller’s The Crucible",
+        "Olson’s Maximus Poems",
+        "Forché’s The Angel of History"
+      ],
+      "keywords": [
+        "historiography",
+        "narrative",
+        "fiction",
+        "american literature",
+        "myth",
+        "historical fiction",
+        "poetry",
+        "drama",
+        "american cultural studies",
+        "modernism",
+        "literary theory",
+        "historical approaches",
+        "cultural memory",
+        "american history",
+        "literary analysis"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "dc383dd303bc",
       "title": "MICNON 2027",
       "organizer": "IFAC",
@@ -26070,6 +27833,92 @@
         "brain",
         "membrane biophysics",
         "signal transduction"
+      ],
+      "event_kind": null
+    },
+    {
+      "id": "c542c3128fee",
+      "title": "Knowledge Alignments: Convening Ireland's Scientific, Technological and Medical Histories",
+      "organizer": "HSTM Network Ireland",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-04-16",
+      "event_end": "2027-04-16",
+      "submission_deadline": "2027-01-29",
+      "location": "Armagh",
+      "format": "Hybrid",
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLScEGsoGImVZyhjhhTJPnw8V3g1-xbhfPEBBqDe5nqbIeRWYEQ/viewform",
+      "site_is_form": true,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rhs_calendar",
+          "source_name": "Royal Historical Society (calendar)",
+          "url": "https://royalhistsoc.org/calendar/knowledge-alignments-convening-irelands-scientific-technological-and-medical-histories-call-for-papers/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": 30.0,
+      "fee_currency": "GBP",
+      "fee_source_url": null,
+      "travel_support": false,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "history of science",
+        "history of technology",
+        "history of medicine",
+        "decolonial research in HSTM",
+        "critical or theoretical approaches to HSTM scholarship",
+        "histories of Irish technological or scientific instrument networks",
+        "public communication of HSTM",
+        "histories of mathematics",
+        "lightning talks"
+      ],
+      "keywords": [
+        "science history",
+        "technology history",
+        "medical history",
+        "irish history",
+        "instrument networks",
+        "public communication",
+        "mathematics",
+        "decolonization",
+        "critical theory",
+        "hstm",
+        "ireland",
+        "scientific instruments",
+        "knowledge alignment",
+        "historical research",
+        "scientific community"
       ],
       "event_kind": null
     },
@@ -28030,6 +29879,87 @@
       "event_kind": "Conference"
     },
     {
+      "id": "325b8ce381ee",
+      "title": "Resonance of Mass Violence",
+      "organizer": "Juliane Prade-Weiss, LMU Munich; Timothy Williams, University of the Bundeswehr Munich",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-05-18",
+      "event_end": "2027-05-20",
+      "submission_deadline": "2027-01-31",
+      "location": "Munich",
+      "format": "In person",
+      "official_url": "https://www.sprachlit.lmu.de/discoursesofmassviolence/en/news-announcements-events/events-overview/event/resonance-of-mass-violence-a071dcae.html",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166126",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "conceptual foundations of resonance",
+        "justifications and political issues",
+        "empirical differentiations of resonance",
+        "resonance in traditional and digital spaces",
+        "resonance within perpetrators’ societies",
+        "differences between post-hoc and concurrent justifications",
+        "resonance in different communicative contexts",
+        "rhetorical strategies of justifications"
+      ],
+      "keywords": [
+        "mass violence",
+        "justifications",
+        "resonance",
+        "perpetrators",
+        "audiences",
+        "ideology",
+        "normalization",
+        "political discourse",
+        "rhetoric",
+        "digital spaces",
+        "social meanings",
+        "communicative strategies",
+        "political issues",
+        "cultural perspectives",
+        "identity"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
       "id": "89d041ef90c5",
       "title": "14. Workshop zur Jugendbewegungsforschung",
       "organizer": "Archiv der deutschen Jugendbewegung, Jugendbildungsstätte Ludwigstein",
@@ -28109,6 +30039,87 @@
         "history of education"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "ff94c2a0650f",
+      "title": "Beyond Venus: Women’s Agency in Visual Culture 1400–1900",
+      "organizer": "Department of Art History, Faculty of Arts, Masaryk University",
+      "disciplines": [
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-05-27",
+      "event_end": "2027-05-28",
+      "submission_deadline": "2027-01-31",
+      "location": "Brno",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "arthist",
+          "source_name": "ArtHist.net",
+          "url": "https://arthist.net/archive/58109",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "country": "Czechia",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Slovak",
+        "Czech",
+        "English"
+      ],
+      "sections": [
+        "Women as Artists",
+        "Patronage, Collecting, and Cultural Networks",
+        "Representations of Women and the Construction of Female Identities",
+        "Women in Art History and Historiography"
+      ],
+      "keywords": [
+        "women artists",
+        "patronage",
+        "cultural networks",
+        "visual culture",
+        "female identity",
+        "artistic production",
+        "art history",
+        "historiography",
+        "gender studies",
+        "central europe",
+        "early modern",
+        "representation",
+        "self-representation",
+        "artistic education",
+        "artistic networks"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "26f30a6ec656",
@@ -28796,6 +30807,105 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "0267c7a39edb",
+      "title": "CompWood 2027",
+      "organizer": "Linnaeus University, Lund University",
+      "disciplines": [
+        "Civil engineering",
+        "Materials engineering"
+      ],
+      "event_start": "2027-06-21",
+      "event_end": "2027-06-23",
+      "submission_deadline": "2027-01-31",
+      "location": "Växjö",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eccomas_thematic",
+          "source_name": "ECCOMAS (thematic conferences 2027)",
+          "url": "https://lnu.se/en/compwood2027",
+          "published_date": null
+        }
+      ],
+      "country": "Sweden",
+      "region": "Europe",
+      "fee_min": 4300.0,
+      "fee_max": 7700.0,
+      "fee_currency": "SEK",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Numerical and analytical models",
+        "Experimental investigations",
+        "Design concepts for wood",
+        "Multiscale material modelling",
+        "Wood physics",
+        "Data‑driven or hybrid physics‑AI approaches",
+        "Nonlinear and stochastic simulations",
+        "Machine‑learning‑enhanced modelling",
+        "Surrogate models",
+        "AI‑assisted data analysis",
+        "Integrated computational–experimental workflows",
+        "Cell behaviour",
+        "Fibres",
+        "Pulp and paper",
+        "Solid wood",
+        "Engineered products",
+        "Laminated members",
+        "Joints",
+        "Timber structures",
+        "FEM‑based design",
+        "Digital twins",
+        "Monitoring",
+        "Historical applications",
+        "Theoretical advances in design concepts"
+      ],
+      "keywords": [
+        "wood mechanics",
+        "timber engineering",
+        "computational methods",
+        "material properties",
+        "structural applications",
+        "numerical models",
+        "experimental investigations",
+        "design concepts",
+        "multiscale modelling",
+        "machine learning",
+        "brittle failure",
+        "ductile failure",
+        "anisotropic behavior",
+        "timber structures",
+        "mechanical modelling"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "4e9b47fa0703",
       "title": "2nd Piraeus International Economics Conference (PIEC)",
       "organizer": "University of Piraeus",
@@ -28965,6 +31075,85 @@
         "polarization",
         "migration",
         "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "ff986e1aa94f",
+      "title": "'Innere Feinde' in Großbritannien. Ideologien und Handlungspraktiken vom späten 18. Jahrhundert bis zur Gegenwart",
+      "organizer": "Arbeitskreis Großbritannien-Forschung",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": "2027-06-24",
+      "event_end": "2027-06-25",
+      "submission_deadline": "2027-01-31",
+      "location": "Berlin",
+      "format": "In person",
+      "official_url": "https://www.agf-britishstudies.de/",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166151",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Ideologien und Handlungspraktiken",
+        "Brexit",
+        "Empire",
+        "Commonwealth",
+        "Feindbilder",
+        "Workshop-Konzepte"
+      ],
+      "keywords": [
+        "ideologies",
+        "practices",
+        "napoleonic wars",
+        "brexit",
+        "empire",
+        "commonwealth",
+        "enemies",
+        "transnational",
+        "political science",
+        "history",
+        "british studies",
+        "historical comparison",
+        "freedom",
+        "democracy",
+        "identity"
       ],
       "event_kind": "Conference"
     },
@@ -29321,6 +31510,91 @@
         "computer science"
       ],
       "event_kind": null
+    },
+    {
+      "id": "a144bae4857e",
+      "title": "Ernst Herzfeld Society Graduate Meeting",
+      "organizer": "University of Bologna",
+      "disciplines": [
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-07-01",
+      "event_end": "2027-07-01",
+      "submission_deadline": "2027-01-31",
+      "location": "Bologna",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "arthist",
+          "source_name": "ArtHist.net",
+          "url": "https://arthist.net/archive/58126",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": true,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Islamic Art History",
+        "Archaeology",
+        "Architecture",
+        "Ongoing research",
+        "Methodological and practical challenges",
+        "Research findings",
+        "Unresolved questions",
+        "Islamic Art",
+        "Islamic Architecture",
+        "Islamic Archaeology"
+      ],
+      "keywords": [
+        "islamic art",
+        "islamic architecture",
+        "islamic archaeology",
+        "archaeology",
+        "art history",
+        "methodology",
+        "bologna",
+        "islamic studies",
+        "middle east",
+        "historical architecture",
+        "cultural heritage",
+        "islamic history",
+        "graduate studies",
+        "peer review"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "9344a5e92154",
@@ -30512,6 +32786,186 @@
       "event_kind": "Symposium"
     },
     {
+      "id": "c914c62d0c9c",
+      "title": "Plant Biology Education II: Partnerships, Learning, Audiences and Networks for Teaching (PLANT)",
+      "organizer": "Association of Applied Biologists",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-13",
+      "event_end": "2027-04-14",
+      "submission_deadline": "2027-02-01",
+      "location": "Cambridge",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aab_events",
+          "source_name": "Association of Applied Biologists (events)",
+          "url": "https://www.aab.org.uk/event/plant-biology-education-2-partnerships-learning-audiences-and-networks-for-teaching-plant/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "plenary talks",
+        "workshops",
+        "poster session",
+        "secondary education"
+      ],
+      "keywords": [
+        "plant science education",
+        "higher education",
+        "teaching",
+        "plant biology",
+        "pedagogy",
+        "learning",
+        "audiences",
+        "networks",
+        "partnerships",
+        "manifesto",
+        "school teachers",
+        "hybrid event",
+        "early career",
+        "biology",
+        "science education"
+      ],
+      "event_kind": null
+    },
+    {
+      "id": "86396e76031d",
+      "title": "DREAMS/FUTURES/ECSTASY",
+      "organizer": "students at Leipzig University",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-04-16",
+      "event_end": "2027-04-17",
+      "submission_deadline": "2027-02-01",
+      "location": "Leipzig",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20171913/dreamsfuturesecstasy-cfp-interdisciplinary-student-conference",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "sections": [
+        "the subconscious and its physical and psychic expressions",
+        "trauma",
+        "hallucination",
+        "imagination",
+        "memory",
+        "human intuition",
+        "clairvoyance and prediction",
+        "spirituality",
+        "visions of the future",
+        "utopias",
+        "dystopias",
+        "time and (in)finiteness",
+        "urban/rural planning",
+        "the city",
+        "the countryside",
+        "ecocriticism",
+        "interconnectedness and interdependencies",
+        "ecstasy",
+        "intoxication",
+        "excess",
+        "transgression",
+        "(de-)constructing identity",
+        "reality and fiction",
+        "representing crises"
+      ],
+      "keywords": [
+        "dreams",
+        "futures",
+        "ecstasy",
+        "subconscious",
+        "intuition",
+        "utopias",
+        "dystopias",
+        "time",
+        "identity",
+        "hallucination",
+        "memory",
+        "spirituality",
+        "trauma",
+        "fiction",
+        "interconnectedness"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "ef50746a6495",
       "title": "International Scientific Conference - Political Socialization in the Contemporary World: Experiences and Challenges",
       "organizer": "Department of Political Movements and Ethnic Studies, Institute of Political Science and Administration, Faculty of Political Science and Journalism",
@@ -30865,6 +33319,82 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "c334304e13f2",
+      "title": "Hybridations littéraires : dispositifs, formes et configurations créatives",
+      "organizer": "ACFAS",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-05-11",
+      "event_end": "2027-05-12",
+      "submission_deadline": "2027-02-01",
+      "location": "Montréal",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "fabula_appels",
+          "source_name": "Fabula (appels à contribution)",
+          "url": "https://www.fabula.org/actualites/138426/hybridations-litteraires-dispositifs-formes-et-configurations-creatives-congres-de.html",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Troublant nos repères de lecteur·rices"
+      ],
+      "keywords": [
+        "literature",
+        "hybridity",
+        "intermediality",
+        "creative writing",
+        "arts",
+        "performance",
+        "text",
+        "media",
+        "visual arts",
+        "digital art",
+        "cultural practices",
+        "narrative",
+        "experimental",
+        "contemporary literature",
+        "artistic collaboration"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "89c4bc657c7c",
       "title": "Dramaturgies ouvrières (XIXe-XXIe s.). L’usine en scène. Représenter et incarner le travail ouvrier dans le texte et sur scène",
       "organizer": "Université de Reims Champagne-Ardenne",
@@ -30957,6 +33487,102 @@
         "socialism",
         "alienation",
         "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "2c8cb65aa4ed",
+      "title": "Black in the Ivory Tower: How Academia and Media Bridge Our Belonging and Hurt",
+      "organizer": "ICA",
+      "disciplines": [
+        "Sociology (incl. demography, anthropology and gender studies)",
+        "Political science (incl. international relations and public administration)",
+        "Media and communications"
+      ],
+      "event_start": "2027-06-03",
+      "event_end": "2027-06-03",
+      "submission_deadline": "2027-02-01",
+      "location": "Glasgow",
+      "format": "In person",
+      "official_url": "https://bit.ly/blackademic",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20172307/cfp-black-ivory-tower-how-academia-and-media-bridge-our-belonging-and",
+          "published_date": "2026-12-09"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Visibility and Erasure of Blackademics",
+        "Racialized scrutiny and academic credibility",
+        "Media representations of Blackademics",
+        "Online harassment and digital solidarity",
+        "Gatekeeping and Black scholarship or journalism",
+        "Diversity rhetoric and institutional realities",
+        "Global perspectives on Blackademia and/or journalism",
+        "Intersectionality and belonging",
+        "Grief, care, and survival",
+        "Coalition-building and Black futures",
+        "Racialized framing of Blackademic controversies",
+        "Black scholars as news sources",
+        "Journalism, accountability, and institutional power",
+        "Public scholarship, news engagement, and Black subjectivity",
+        "Black joy in academia, media, and journalism",
+        "Platform politics, hypervisibility, and the Blackademic brand",
+        "Decolonizing academia, media industries, and knowledge production",
+        "Black scholarship, journalism, and epistemic justice",
+        "Race, power, and inequality in higher education",
+        "Decolonizing communication and journalism studies",
+        "Black scholars and journalists online: visibility, identity, and career stakes"
+      ],
+      "keywords": [
+        "blackademia",
+        "journalism",
+        "media representation",
+        "race-making",
+        "intersectionality",
+        "digital solidarity",
+        "institutional power",
+        "public scholarship",
+        "decolonization",
+        "epistemic justice",
+        "higher education",
+        "racialized scrutiny",
+        "online harassment",
+        "black futures",
+        "communication processes"
       ],
       "event_kind": "Conference"
     },
@@ -31868,6 +34494,99 @@
       "event_kind": "Conference"
     },
     {
+      "id": "6ab928931586",
+      "title": "#MeTooAcademia: Ten Years of Research, Activism, and Coalition",
+      "organizer": "Seo-Young Chu",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-24",
+      "event_end": "2027-09-25",
+      "submission_deadline": "2027-02-01",
+      "location": "New York",
+      "format": "Online",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20172287/metooacademia-ten-years-research-activism-and-coalition",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "poster",
+        "abstract",
+        "panel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "challenges of cultural and political appropriation",
+        "activist and academic identities",
+        "obstacles to cross-movement solidarity",
+        "role of poets in the #MeToo movement",
+        "diversity of narratives",
+        "building coalition online vs. in person",
+        "impact of rape culture on boys and men",
+        "promoting 'big tent' feminism",
+        "status of interdisciplinary rape studies",
+        "lessons learned from allied feminist coalitions",
+        "polarization of 'sex-positive' vs. 'sex-negative' feminisms",
+        "lessons learned from past anti-violence campaigns",
+        "the university as a site of violence",
+        "relationship between unions and #MeToo",
+        "alumni networks as a resource"
+      ],
+      "keywords": [
+        "sexual violence",
+        "academia",
+        "coalition building",
+        "feminism",
+        "activism",
+        "testimony",
+        "intersectionality",
+        "appropriation",
+        "rape culture",
+        "solidarity",
+        "poetry",
+        "gender studies",
+        "critical theory",
+        "social movements",
+        "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "be9b2681cda7",
       "title": "2027 Latin American & Caribbean Digital Humanities Symposium",
       "organizer": "University of Florida, University of North Florida, Universidad San Francisco de Quito, Universidad Autónoma Benito Juárez de Oaxaca (UABJO)",
@@ -32680,6 +35399,86 @@
         "maritime environment"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "7b492e5eec22",
+      "title": "Position beziehen – handlungsfähig bleiben: Gedenkstättenpädagogik in Zeiten rechtsextremer Landnahmen",
+      "organizer": "Jennifer Farber / Verena Haug, Trainerinnen »Verunsichernde Orte«; Frank König, EJBW",
+      "disciplines": [
+        "Political science (incl. international relations and public administration)"
+      ],
+      "event_start": "2027-02-26",
+      "event_end": "2027-02-28",
+      "submission_deadline": "2027-02-06",
+      "location": "Weimar",
+      "format": "In person",
+      "official_url": "https://ejbweimar.de/de/veranstaltungen-und-projekte/detail/position-beziehen-handlungsfaehig-bleiben-gedenkstaettenpaedagogik-in-zeiten-rechtsextremer-landnahmen/0/+/+/+/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166114",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": 80.0,
+      "fee_max": 120.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [],
+      "languages": [
+        "German"
+      ],
+      "sections": [
+        "Ankommen und Kennenlernen",
+        "Reflexion eigener Geschichtsbilder und Beweggründe für die Arbeit",
+        "Gesellschaftliche Veränderungen und ihr Einfluss auf das pädagogische Handeln",
+        "Geschichtsrevisionismus als Herausforderung für die Bildungsarbeit",
+        "Stadterkundung zu »Weimar im Nationalsozialismus« und heute",
+        "Umgang mit historischen Vergleichen und eigenen Grenzen",
+        "Reflexion konkreter Praxisbeispiele",
+        "Abschlussdiskussion"
+      ],
+      "keywords": [
+        "memorial pedagogy",
+        "right-wing extremism",
+        "historical revisionism",
+        "national socialism",
+        "political education",
+        "historical comparisons",
+        "pedagogical practice",
+        "weimar history",
+        "authoritarianism",
+        "identity",
+        "social change",
+        "political polarization",
+        "historical memory",
+        "group dynamics",
+        "critical thinking"
+      ],
+      "event_kind": null
     },
     {
       "id": "6f3804584e72",
@@ -34702,6 +37501,93 @@
       "event_kind": "Conference"
     },
     {
+      "id": "d884fb0d6821",
+      "title": "JALTCALL 2027 - Agency by Design",
+      "organizer": "JALTCALL",
+      "disciplines": [
+        "Psychology",
+        "Media and communications"
+      ],
+      "event_start": "2027-06-18",
+      "event_end": "2027-06-20",
+      "submission_deadline": "2027-02-15",
+      "location": "Tokyo",
+      "format": "In person",
+      "official_url": "https://www.edzil.la/event/jaltcall2027",
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4109/",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Japan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Japanese",
+        "English"
+      ],
+      "sections": [
+        "curriculum design",
+        "classroom practice",
+        "assessment",
+        "feedback",
+        "professional development",
+        "institutional innovation",
+        "AI-supported learning activities",
+        "learner autonomy and self-regulation",
+        "human-AI collaboration",
+        "ethical and responsible AI use",
+        "learning analytics",
+        "emerging technologies",
+        "design approaches"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "language learning",
+        "blended intelligence",
+        "learner agency",
+        "curriculum design",
+        "classroom technology",
+        "assessment",
+        "ethics",
+        "collaboration",
+        "emerging technologies",
+        "design thinking",
+        "applied linguistics",
+        "computational linguistics",
+        "educational technology",
+        "digital pedagogy"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "731814320dae",
       "title": "Social Norms Conference 2027",
       "organizer": "Andreas Diekmann, University of Konstanz & em. ETH Zurich, and Jörg Rössel , University of Zurich",
@@ -35104,6 +37990,83 @@
         "networks",
         "legal structures",
         "colonialism",
+        "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "683c891fe1a6",
+      "title": "Geteilte Räume, geteilte Erinnerungen? Migration in Deutschland nach 1945",
+      "organizer": "Lern- und Erinnerungsort Notaufnahmelager Gießen",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-10-06",
+      "event_end": "2027-10-08",
+      "submission_deadline": "2027-02-15",
+      "location": "Gießen",
+      "format": "In person",
+      "official_url": "https://www.notaufnahmelager-giessen.de/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166138",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German"
+      ],
+      "sections": [
+        "Räume und Ankunftsgesellschaft",
+        "Erinnerungen",
+        "Konflikte & Solidarität",
+        "Methodische und interdisziplinäre Zugänge zu Raum und Erinnerung"
+      ],
+      "keywords": [
+        "migration",
+        "memory",
+        "space",
+        "displacement",
+        "identity",
+        "belonging",
+        "post-war",
+        "divided",
+        "shared",
+        "biography",
+        "architecture",
+        "german history",
+        "social history",
+        "cultural history",
         "political science"
       ],
       "event_kind": "Conference"
@@ -35947,6 +38910,89 @@
       "event_kind": "Conference"
     },
     {
+      "id": "1b5e88d61af2",
+      "title": "International Advances in Plant Virology 2027 (IAPV27)",
+      "organizer": "Association of Applied Biologists",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-04-05",
+      "event_end": "2027-04-05",
+      "submission_deadline": "2027-02-20",
+      "location": "Cambridge",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "aab_events",
+          "source_name": "Association of Applied Biologists (events)",
+          "url": "https://www.aab.org.uk/event/international-advances-in-plant-virology-2027-iapv27/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Viroids",
+        "Viromics and characterisation of novel viruses",
+        "Ecology and community analyses",
+        "Virus transmission",
+        "Host responses",
+        "New research tools, technology or resources",
+        "Mechanisms of infection",
+        "Virus diagnostics"
+      ],
+      "keywords": [
+        "plant viruses",
+        "virology",
+        "molecular mechanisms",
+        "plant disease",
+        "evolutionary ecology",
+        "biotechnology",
+        "virus diagnostics",
+        "host-virus interactions",
+        "emergent diseases",
+        "plant pathology",
+        "viroids",
+        "transmission",
+        "infection",
+        "molecular biology",
+        "plant science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "18ba98043ec6",
       "title": "Sacred Arts 2027: Exploring the Spiritual Dimensions of Artistic Expression and Ritual",
       "organizer": "London Arts-Based Research Centre",
@@ -36451,6 +39497,105 @@
         "education",
         "transdisciplinary",
         "political communication"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "3b87a675cff6",
+      "title": "Women in World-Literature: Joy, Pleasure, and the Erotic",
+      "organizer": "Women in World-Literature",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": null,
+      "event_end": "2027-06-25",
+      "submission_deadline": "2027-02-26",
+      "location": "The University of Warwick",
+      "format": "Hybrid",
+      "official_url": "https://forms.gle/DcyT888ndycAZb2Z8",
+      "site_is_form": true,
+      "confidence": 0.95,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "event_start_not_in_text"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110923",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Pleasure, sexual and sensorial",
+        "Intellectual stimulation (especially anti-AI, process-based thinking)",
+        "Pleasure from food and drink",
+        "Craft and/or handicraft",
+        "Art for art's sake",
+        "Craftivism",
+        "Material encounters with the environment",
+        "Aesthetic pleasure and beauty",
+        "Rest and leisure",
+        "Sport, games, video games, and hobbies",
+        "Comedy and satire",
+        "Kin-making and community building",
+        "Satisfaction and contentment vs success/ the tyranny of excellence",
+        "Leisure workers (massage therapists, beauticians, sex workers)",
+        "The politics of pleasure",
+        "Joy as resistance to tyranny",
+        "Joy found in recovery from pain or illness",
+        "Frivolity and “time wasting”",
+        "What powers our pleasure",
+        "The ethics of pleasure",
+        "The sexuality of care",
+        "Care pedagogies",
+        "Self care",
+        "More-than-human pleasure",
+        "Hope and repair"
+      ],
+      "keywords": [
+        "joy",
+        "pleasure",
+        "erotic",
+        "feminism",
+        "women's writing",
+        "sensuality",
+        "craft",
+        "care",
+        "resistance",
+        "beauty",
+        "rest",
+        "community",
+        "hope",
+        "repair",
+        "leisure"
       ],
       "event_kind": "Conference"
     },
@@ -37538,6 +40683,84 @@
       "event_kind": "Workshop"
     },
     {
+      "id": "eb286122c18b",
+      "title": "Renaissance Architecture and Theory Scholars",
+      "organizer": "Renaissance Architecture and Theory Scholars (RATS)",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-05-14",
+      "event_end": "2027-05-14",
+      "submission_deadline": "2027-03-01",
+      "location": "London",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "arthist",
+          "source_name": "ArtHist.net",
+          "url": "https://arthist.net/archive/58120",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Renaissance architecture",
+        "different geographies of Renaissance architectural history",
+        "reception of Renaissance architecture in later periods"
+      ],
+      "keywords": [
+        "renaissance architecture",
+        "architectural history",
+        "geographies",
+        "reception",
+        "early career researchers",
+        "postgraduate students",
+        "hybrid event",
+        "art history",
+        "architecture",
+        "theory",
+        "visual culture",
+        "european history",
+        "cultural history",
+        "history of ideas",
+        "urban studies"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "45bc10731698",
       "title": "16th PhD Student Conference in Macroeconomics",
       "organizer": "EconomiX-CNRS and the Doctoral School EOS (University of Paris Nanterre, France)",
@@ -37620,6 +40843,91 @@
         "international business cycles"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "fbd3679e5a21",
+      "title": "Simulation and Optimization of Complex Systems",
+      "organizer": "Central European Journal of Operations Research",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2027-06-10",
+      "event_end": "2027-06-11",
+      "submission_deadline": "2027-03-01",
+      "location": "Bielefeld",
+      "format": "In person",
+      "official_url": "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/tagungen/biwo-socs-2027/index.xml",
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "call_type",
+        "event_start",
+        "event_end",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "springer_collections",
+          "source_name": "Springer and Palgrave (calls for collections)",
+          "url": "https://link.springer.com/collections/egebaegiba",
+          "published_date": null
+        }
+      ],
+      "country": "Germany",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Modeling and simulation of complex social systems",
+        "Advanced optimization methods and computational experiments",
+        "Calibration, validation, and verification of simulation models",
+        "Network analysis and simulation",
+        "Leveraging AI for the simulation and optimization of complex systems",
+        "Applications in management, economics, and the social sciences"
+      ],
+      "keywords": [
+        "agent-based modeling",
+        "system dynamics",
+        "optimization methods",
+        "simulation models",
+        "network analysis",
+        "artificial intelligence",
+        "generative agents",
+        "social systems",
+        "management",
+        "economics",
+        "complex systems",
+        "computational experiments",
+        "quantum computing",
+        "operations research",
+        "political science"
+      ],
+      "event_kind": "Workshop"
     },
     {
       "id": "0e3699bd12a4",
@@ -37727,7 +41035,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
@@ -37735,6 +41043,12 @@
           "source_name": "H-Soz-Kult",
           "url": "https://www.hsozkult.de/event/id/event-166121",
           "published_date": "2026-12-07"
+        },
+        {
+          "source": "hnet_announce",
+          "source_name": "H-Net (H-Announce)",
+          "url": "https://networks.h-net.org/group/announcements/20172248/beyond-cacicas-indigenous-afro-latin-and-queer-subjectivities-against",
+          "published_date": null
         }
       ],
       "country": "Belgium",
@@ -37985,7 +41299,7 @@
         "event_end_not_in_text"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
@@ -37993,6 +41307,12 @@
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138414/cfp-kafka-s-visual-afterlives-text-image-relations-and-transcultural-circulation-international.html",
           "published_date": "2026-12-08"
+        },
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20172170/cfp-international-conference-kafkas-visual-afterlives-text-image",
+          "published_date": "2026-12-09"
         }
       ],
       "country": "Switzerland",
@@ -38146,13 +41466,25 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
           "source": "fabula_appels",
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138340/literary-reading-and-reading-literacy-new-perspectives-for-education.html",
+          "published_date": "2026-12-04"
+        },
+        {
+          "source": "mail",
+          "source_name": "Mailing lists",
+          "url": "https://networks.h-net.org/group/announcements/20171765/literary-reading-and-reading-literacy-new-perspectives-education",
+          "published_date": "2026-12-09"
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110926",
           "published_date": "2026-12-04"
         }
       ],
@@ -38372,6 +41704,85 @@
         "medieval studies",
         "text theory",
         "philosophy of language"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b45e6dc477b8",
+      "title": "International Conference Kafka’s Visual Afterlives: Text-Image Relations and Transcultural Circulation",
+      "organizer": "University of Geneva",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-03-01",
+      "location": "Geneva",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url",
+        "event_start_not_in_text",
+        "event_end_not_in_text"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110988",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "text-image relations and visual narrative strategies",
+        "visual responses to narrative ambiguity, indeterminacy, and textual gaps",
+        "visual genealogies and the transformation of Kafka iconographies",
+        "circulation of visual motifs and conventions across cultural contexts"
+      ],
+      "keywords": [
+        "kafka",
+        "adaptation",
+        "visual culture",
+        "text-image relations",
+        "transculturalism",
+        "comics",
+        "graphic novels",
+        "manga",
+        "illustration",
+        "iconography",
+        "visual narrative",
+        "world literature",
+        "reception studies",
+        "cultural translation",
+        "literary theory"
       ],
       "event_kind": "Conference"
     },
@@ -39166,7 +42577,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "status": "open",
       "sources": [
         {
@@ -39174,6 +42585,12 @@
           "source_name": "LINGUIST List (Conferences)",
           "url": "https://linguistlist.org/issues/37/4097/",
           "published_date": "2026-12-06"
+        },
+        {
+          "source": "hsozkult",
+          "source_name": "H-Soz-Kult",
+          "url": "https://www.hsozkult.de/event/id/event-166097",
+          "published_date": "2026-12-08"
         }
       ],
       "country": "Serbia",
@@ -39875,6 +43292,196 @@
         "entertainment"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "6e6aa319fa9f",
+      "title": "800 years of Požega",
+      "organizer": "City of Požega, Faculty of Tourism and Rural Development in Požega, Croatian Institute of History – Department for the History of Slavonia, Syrmia and Baranja, Požega City Museum",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": "2027-10-21",
+      "event_end": "2027-10-23",
+      "submission_deadline": "2027-03-15",
+      "location": "Požega",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110889",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "country": "Croatia",
+      "region": "Europe",
+      "fee_min": 0.0,
+      "fee_max": 0.0,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "Croatian",
+        "English"
+      ],
+      "sections": [
+        "Archaeology and Material Culture",
+        "Political, Military, and Legal History",
+        "History of Mentalities, Emotions, Affects, and Everyday Life",
+        "Demographic History and Public Health",
+        "Biographical Studies and Prosopography",
+        "Women's History and Gender Studies",
+        "Oral History",
+        "Transport History and Communications",
+        "Cartography and Historical Geography",
+        "Urbanism, Architecture, and Spatial Development",
+        "Rural History and Rural Development",
+        "History of Minorities and Multiculturalism",
+        "The World in Požega",
+        "Požega and its People in the World",
+        "Ecclesiastical History and Sacral Heritage",
+        "Economy, Crafts, Trade, and Finance",
+        "Industrial Heritage and History of Technology",
+        "Numismatics",
+        "Labor and Working-Class History",
+        "History of Marginalized Groups",
+        "History of Children and Childhood",
+        "Youth History and Student Life",
+        "Anthropology of Aging and Death",
+        "Disability Studies",
+        "Multispecies Ethnography"
+      ],
+      "keywords": [
+        "archaeology",
+        "heritage",
+        "ottoman period",
+        "habsburg era",
+        "migration",
+        "gender studies",
+        "oral history",
+        "urbanism",
+        "rural development",
+        "ecclesiastical history",
+        "economy",
+        "labor history",
+        "minorities",
+        "disability studies",
+        "cultural history"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "3c2fa947e80b",
+      "title": "Energy Shocks and Fiscal and Monetary Policies in Emerging Markets",
+      "organizer": "Asian Development Bank (ADB), ASEAN+3 Macroeconomic Research Office (AMRO), and the South East Asian Central Banks (SEACEN) Research and Training Centre",
+      "disciplines": [
+        "Economics and business",
+        "Political science (incl. international relations and public administration)",
+        "Social and economic geography (incl. urban studies)"
+      ],
+      "event_start": "2027-05-18",
+      "event_end": "2027-05-19",
+      "submission_deadline": "2027-03-19",
+      "location": "Kuala Lumpur",
+      "format": "In person",
+      "official_url": "https://adb.eventsair.com/energy-shocks-and-fiscal-and-monetary-policies",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "inomics_cfp",
+          "source_name": "INOMICS (calls for papers)",
+          "url": "https://inomics.com/callforpapers/call-for-papers-energy-shocks-and-fiscal-and-monetary-policies-in-emerging-markets-1556140",
+          "published_date": null
+        }
+      ],
+      "country": "Malaysia",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Energy price shocks, inflation persistence, and monetary policy transmission",
+        "Energy subsidies, price stabilization policies, and fiscal sustainability",
+        "Energy shocks, public debt, and fiscal space",
+        "Monetary policy responses to energy-driven inflation and output trade-offs",
+        "Energy shocks and fiscal-monetary policy interaction",
+        "Oil price shocks and financial stability in emerging economies",
+        "Asymmetric macroeconomic effects of energy shocks",
+        "Energy shocks, exchange rate pass-through, and inflation dynamics",
+        "Energy transition, public investment, and fiscal risks",
+        "Geopolitical risks, energy supply disruptions, and macroeconomic resilience",
+        "Monetary and fiscal policy frameworks under recurrent energy shocks",
+        "Energy shocks and fiscal multipliers in emerging markets",
+        "Energy price volatility, inflation expectations, and central bank credibility"
+      ],
+      "keywords": [
+        "energy shocks",
+        "fiscal policy",
+        "monetary policy",
+        "emerging markets",
+        "inflation",
+        "macroeconomic stability",
+        "energy subsidies",
+        "public debt",
+        "exchange rates",
+        "financial stability",
+        "energy transition",
+        "food inflation",
+        "geopolitical risks",
+        "macroeconomic resilience",
+        "central bank credibility"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "bf7b9765cc60",
@@ -41196,6 +44803,109 @@
       "event_kind": "Conference"
     },
     {
+      "id": "e80aae6b81bf",
+      "title": "XII Conference on Smart Structures and Materials",
+      "organizer": "INSTITUTO SUPERIOR TÉCNICO",
+      "disciplines": [
+        "Mechanical engineering",
+        "Materials engineering"
+      ],
+      "event_start": "2027-06-28",
+      "event_end": "2027-06-30",
+      "submission_deadline": "2027-03-31",
+      "location": "Lisbon",
+      "format": "In person",
+      "official_url": "https://smart2027.tecnico.ulisboa.pt/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eccomas_thematic",
+          "source_name": "ECCOMAS (thematic conferences 2027)",
+          "url": "https://smart2027.tecnico.ulisboa.pt/",
+          "published_date": null
+        }
+      ],
+      "country": "Portugal",
+      "region": "Europe",
+      "fee_min": 450.0,
+      "fee_max": 900.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract",
+        "full_paper",
+        "poster"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Plenary Talks",
+        "oral sessions",
+        "poster sessions",
+        "special sessions",
+        "mini symposia",
+        "Smart Materials",
+        "Active or field-dependent materials",
+        "shape memory alloys",
+        "ferroelectrics & piezoelectrics",
+        "electroactive polymers",
+        "electrostrictive & magnetostrictive materials",
+        "electrorheological & magnetorheological fluids",
+        "multifunctional materials",
+        "smart composites",
+        "smart textiles",
+        "nano-reinforced materials",
+        "biomimetic materials",
+        "Smart Structures",
+        "Fundamentals",
+        "concepts",
+        "design",
+        "modelling",
+        "simulation",
+        "testing",
+        "Smart Systems"
+      ],
+      "keywords": [
+        "smart materials",
+        "smart structures",
+        "structural health monitoring",
+        "active control",
+        "shape memory alloys",
+        "piezoelectrics",
+        "vibration energy harvesting",
+        "computational mechanics",
+        "manufacturing technologies",
+        "aerospace",
+        "mechanical engineering",
+        "structural dynamics",
+        "materials science",
+        "mechatronics",
+        "biomimetics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "183e2e9b4471",
       "title": "Physiology in Focus 2027",
       "organizer": "Scandinavian Physiological Society and The Physiological Society, UK",
@@ -41359,6 +45069,103 @@
         "phenomenology",
         "social care",
         "political philosophy"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "9cd2270a93a8",
+      "title": "25th International Conference on Onomastics",
+      "organizer": "The Institute of Polish Language of the Polish Academy of Sciences and the Faculty of Philology of the Jagiellonian University",
+      "disciplines": [
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": "2027-09-23",
+      "event_end": "2027-09-25",
+      "submission_deadline": "2027-03-31",
+      "location": "Kraków",
+      "format": "In person",
+      "official_url": "https://25mioko.ijppan.pl/en/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "location",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4112/",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "country": "Poland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Names, space, place and the city",
+        "Names in discourse, public life and social practices",
+        "Names in sport",
+        "Names in medicine, health and care",
+        "Names, culture, memory and values",
+        "Names, nature and the environment",
+        "Names in the digital world and new technologies",
+        "Toponymy",
+        "Hydronymy",
+        "Microtoponymy",
+        "Urbanonymy",
+        "Hodonymy",
+        "Memory studies",
+        "Decolonial perspectives",
+        "Environmental humanities",
+        "Digital approaches",
+        "Zoonymy",
+        "Phytonymy",
+        "Online naming practices",
+        "Domain names",
+        "Artificial intelligence",
+        "Naming policies",
+        "Naming practices",
+        "Naming systems"
+      ],
+      "keywords": [
+        "onomastics",
+        "proper names",
+        "toponymy",
+        "anthroponymy",
+        "place names",
+        "naming practices",
+        "linguistics",
+        "cultural heritage",
+        "digital onomastics",
+        "urban space",
+        "memory",
+        "identity",
+        "discourse",
+        "etymology",
+        "geography"
       ],
       "event_kind": "Conference"
     },
@@ -44715,6 +48522,95 @@
       "event_kind": null
     },
     {
+      "id": "be7fcedabc33",
+      "title": "III International Conference on Applied Quantum Methods in Computational Science and Engineering",
+      "organizer": "AQMCSE",
+      "disciplines": [
+        "Mathematics",
+        "Computer and information sciences",
+        "Other engineering and technologies"
+      ],
+      "event_start": "2027-11-28",
+      "event_end": "2027-12-01",
+      "submission_deadline": "2027-05-28",
+      "location": "Tokyo",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.917,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eccomas_thematic",
+          "source_name": "ECCOMAS (thematic conferences 2027)",
+          "url": "https://aqmcse2027.cimne.com/",
+          "published_date": null
+        }
+      ],
+      "country": "Japan",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "civil engineering",
+        "mechanical engineering",
+        "advanced manufacturing",
+        "materials engineering",
+        "applied mathematics",
+        "computational fluid dynamics",
+        "structural analysis",
+        "optimization",
+        "materials science",
+        "machine learning",
+        "cryptography",
+        "applied quantum algorithms",
+        "hybrid workflows",
+        "benchmarking against classical methods"
+      ],
+      "keywords": [
+        "quantum computing",
+        "computational science",
+        "engineering applications",
+        "quantum algorithms",
+        "machine learning",
+        "optimization",
+        "materials science",
+        "fluid dynamics",
+        "structural analysis",
+        "hybrid workflows",
+        "benchmarking",
+        "quantum devices",
+        "negative results",
+        "quantum-enabled engineering",
+        "applied mathematics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "d3e7211484b0",
       "title": "15th UECE Conference on Economic and Financial Adjustments",
       "organizer": "UECE (Research Unit on Complexity and Economics) and ISEG",
@@ -44790,6 +48686,108 @@
         "political science",
         "comparative politics",
         "public finance"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "cb9eb0d7974f",
+      "title": "CM3-Transport 2027",
+      "organizer": "Jamk University of Applied Sciences",
+      "disciplines": [
+        "Computer and information sciences",
+        "Other engineering and technologies",
+        "Other social sciences"
+      ],
+      "event_start": "2027-09-28",
+      "event_end": "2027-09-30",
+      "submission_deadline": "2027-05-31",
+      "location": "Jyväskylä",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "eccomas_thematic",
+          "source_name": "ECCOMAS (thematic conferences 2027)",
+          "url": "https://www.jamk.fi/en/event/cm3-transport-2027-7th-conference-on-advanced-computational-methods-and-technologies-for-sustainable",
+          "published_date": null
+        }
+      ],
+      "country": "Finland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Propulsion",
+        "Energy",
+        "Sustainable mobility",
+        "Artificial intelligence (AI)",
+        "Multidisciplinary optimisation",
+        "Simulation",
+        "Big data",
+        "Sustainable fuels",
+        "Green hydrogen",
+        "Fuel and energy systems",
+        "Infrastructure",
+        "Transport systems",
+        "Aviation",
+        "Surface transport",
+        "Maritime",
+        "Urban transport",
+        "Logistics",
+        "Energy efficiency",
+        "Full electric and hybrid-electric solutions",
+        "Low-carbon fuel-powered architectures",
+        "Advanced propulsion systems",
+        "Materials and structures",
+        "Manufacturing",
+        "Fluid and solid mechanics",
+        "Education and training"
+      ],
+      "keywords": [
+        "transport",
+        "mobility",
+        "sustainability",
+        "optimization",
+        "propulsion",
+        "hydrogen",
+        "aviation",
+        "logistics",
+        "simulation",
+        "ai",
+        "digital twins",
+        "machine learning",
+        "computational methods",
+        "energy efficiency",
+        "political science"
       ],
       "event_kind": "Conference"
     },
@@ -45471,6 +49469,87 @@
         "nationalism",
         "social democracy",
         "state welfare"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "337453d08134",
+      "title": "Transcultural Norths: Imaginaries and Exchanges between Nordic and Anglophone Spaces",
+      "organizer": "Association pour les études nordiques",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-10-20",
+      "event_end": "2027-10-22",
+      "submission_deadline": "2027-06-15",
+      "location": "Nancy",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "open",
+      "sources": [
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110974",
+          "published_date": "2026-12-07"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "sections": [
+        "Identity and Shared Histories",
+        "Language",
+        "Imaginaries",
+        "Politics",
+        "Arts and Popular Culture",
+        "Nordic studies"
+      ],
+      "keywords": [
+        "nordic countries",
+        "anglophone spaces",
+        "transculturalism",
+        "north sea",
+        "baltic sea",
+        "atlantic ocean",
+        "viking settlements",
+        "social democracy",
+        "welfare state",
+        "nordic noir",
+        "linguistic hierarchies",
+        "indigenous languages",
+        "national identity",
+        "cultural exchange",
+        "political science"
       ],
       "event_kind": "Conference"
     },
@@ -51917,6 +55996,89 @@
       "event_kind": "Conference"
     },
     {
+      "id": "5b3a7382fbb2",
+      "title": "Advances in Nematology 2026",
+      "organizer": "Association of Applied Biologists Nematology Specialist Group",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-10",
+      "submission_deadline": "2026-10-31",
+      "location": "London",
+      "format": "Hybrid",
+      "official_url": "https://web.cvent.com/event/a377114d-5449-4ca7-8839-b39ce398ee72/summary",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "aab_events",
+          "source_name": "Association of Applied Biologists (events)",
+          "url": "https://www.aab.org.uk/event/advances-in-nematology-2026/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "molecular biology of nematodes",
+        "molecular biology of hosts",
+        "ecology",
+        "epidemiology",
+        "management of plant-parasitic nematodes",
+        "entomopathogenic nematodes",
+        "emerging diagnostic methods",
+        "nematode tree of life",
+        "nematode hatching",
+        "PCN management",
+        "EPNs to control Popillia japonica"
+      ],
+      "keywords": [
+        "nematology",
+        "molecular biology",
+        "plant pathology",
+        "entomology",
+        "epidemiology",
+        "nematode diversity",
+        "pcns",
+        "epns",
+        "genomes",
+        "hatching",
+        "management",
+        "diagnostic methods",
+        "applied biology",
+        "agricultural science",
+        "soil science"
+      ],
+      "event_kind": null
+    },
+    {
       "id": "8c19fe22f36c",
       "title": "Evolution in Sweden",
       "organizer": "Karlstad University",
@@ -57347,6 +61509,165 @@
         "historical analysis",
         "methodology",
         "social change"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "a39946fbed18",
+      "title": "JURE 2027",
+      "organizer": "Queen's University Belfast",
+      "disciplines": [
+        "Educational sciences"
+      ],
+      "event_start": "2027-08-21",
+      "event_end": "2027-08-22",
+      "submission_deadline": "2026-12-02",
+      "location": "Belfast",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "earli_events",
+          "source_name": "EARLI (conferences and events)",
+          "url": "https://www.earli.org/events/jure2027",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "poster",
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Learning and Instruction for Dialogue across Divides",
+        "conflict resolution",
+        "peacebuilding",
+        "empirical papers",
+        "theoretical papers",
+        "Paper sessions",
+        "Poster sessions",
+        "Roundtable sessions"
+      ],
+      "keywords": [
+        "learning",
+        "instruction",
+        "dialogue",
+        "divides",
+        "empirical research",
+        "educational outcomes",
+        "conflict resolution",
+        "peacebuilding",
+        "northern ireland",
+        "belfast",
+        "empirical data",
+        "theory",
+        "educational research",
+        "comparative education",
+        "social justice"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "943bf0d51430",
+      "title": "EARLI 2027",
+      "organizer": "EARLI and the Queen's University Belfast, UK",
+      "disciplines": [
+        "Other social sciences"
+      ],
+      "event_start": "2027-08-23",
+      "event_end": "2027-08-27",
+      "submission_deadline": "2026-12-02",
+      "location": "Belfast",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "disciplines"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "earli_events",
+          "source_name": "EARLI (conferences and events)",
+          "url": "https://www.earli.org/events/earli2027",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "poster",
+        "abstract",
+        "panel",
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Learning and Instruction for Dialogue across Divides",
+        "Symposia",
+        "Interactive poster sessions"
+      ],
+      "keywords": [
+        "learning",
+        "instruction",
+        "dialogue",
+        "divides",
+        "education",
+        "empirical",
+        "belfast",
+        "northern ireland",
+        "conflict resolution",
+        "peacebuilding",
+        "equity",
+        "outcomes",
+        "pedagogy",
+        "cognitive science"
       ],
       "event_kind": "Conference"
     },

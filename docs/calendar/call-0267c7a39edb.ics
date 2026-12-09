@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0267c7a39edb@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: CompWood 2027
+DESCRIPTION:Event: 21–23 June 2027\nCity: Växjö\nFormat: In person\nhtt
+ ps://lnu.se/en/compwood2027\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://lnu.se/en/compwood2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CompWood 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CompWood 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CompWood 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

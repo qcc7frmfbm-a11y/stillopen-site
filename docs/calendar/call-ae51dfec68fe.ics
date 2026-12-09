@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ae51dfec68fe@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: XII International Conference on Coupled Problems in Scien
+ ce and Engineering
+DESCRIPTION:Event: 27–30 June 2027\nCity: Palma de Mallorca\nFormat: In p
+ erson\nhttps://coupled2027.cimne.com/\nAlways check the details on the org
+ anizer's website.
+URL:https://coupled2027.cimne.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: XII International Conference on Coupled Pro
+ blems in Science and Engineering
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: XII International Conference on Coupled Pro
+ blems in Science and Engineering
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: XII International Conference on Coupled Prob
+ lems in Science and Engineering
+END:VALARM
+END:VEVENT
+END:VCALENDAR

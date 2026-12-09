@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9cd2270a93a8@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: 25th International Conference on Onomastics
+DESCRIPTION:Event: 23–25 September 2027\nCity: Kraków\nFormat: In person
+ \nhttps://25mioko.ijppan.pl/en/\nAlways check the details on the organizer
+ 's website.
+URL:https://25mioko.ijppan.pl/en/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 25th International Conference on Onomastics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 25th International Conference on Onomastics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 25th International Conference on Onomastics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

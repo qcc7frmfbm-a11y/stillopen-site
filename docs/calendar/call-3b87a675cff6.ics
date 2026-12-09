@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3b87a675cff6@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Women in World-Literature: Joy\, Pleasure\, and the Eroti
+ c
+DESCRIPTION:Event: 25 June 2027\nCity: The University of Warwick\nFormat: H
+ ybrid\nhttps://forms.gle/DcyT888ndycAZb2Z8\nAlways check the details on th
+ e organizer's website.
+URL:https://forms.gle/DcyT888ndycAZb2Z8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Women in World-Literature: Joy\, Pleasure\,
+  and the Erotic
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Women in World-Literature: Joy\, Pleasure\,
+  and the Erotic
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Women in World-Literature: Joy\, Pleasure\, 
+ and the Erotic
+END:VALARM
+END:VEVENT
+END:VCALENDAR

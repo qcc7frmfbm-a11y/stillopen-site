@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-66e7eb29242e@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: LiP2027 - Language is Plural: Celebrating Multilingualism
+  in Language Education
+DESCRIPTION:Event: 26–29 July 2027\nCity: Vienna\nFormat: In person\nhttp
+ s://lip2027.com\nAlways check the details on the organizer's website.
+URL:https://lip2027.com
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: LiP2027 - Language is Plural: Celebrating M
+ ultilingualism in Language Education
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: LiP2027 - Language is Plural: Celebrating M
+ ultilingualism in Language Education
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: LiP2027 - Language is Plural: Celebrating Mu
+ ltilingualism in Language Education
+END:VALARM
+END:VEVENT
+END:VCALENDAR

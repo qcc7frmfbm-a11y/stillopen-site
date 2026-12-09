@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c49250a93042@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Historiography in American Literature
+DESCRIPTION:Event: 26–29 May 2027\nCity: Boston\nFormat: In person\nhttps
+ ://call-for-papers.sas.upenn.edu/node/110983\nAlways check the details on 
+ the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110983
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Historiography in American Literature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Historiography in American Literature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Historiography in American Literature
+END:VALARM
+END:VEVENT
+END:VCALENDAR

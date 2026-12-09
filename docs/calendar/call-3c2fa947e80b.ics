@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3c2fa947e80b@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Energy Shocks and Fiscal and Monetary Policies in Emergin
+ g Markets
+DESCRIPTION:Event: 18–19 May 2027\nCity: Kuala Lumpur\nFormat: In person\
+ nhttps://adb.eventsair.com/energy-shocks-and-fiscal-and-monetary-policies\
+ nAlways check the details on the organizer's website.
+URL:https://adb.eventsair.com/energy-shocks-and-fiscal-and-monetary-policie
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Energy Shocks and Fiscal and Monetary Polic
+ ies in Emerging Markets
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Energy Shocks and Fiscal and Monetary Polic
+ ies in Emerging Markets
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Energy Shocks and Fiscal and Monetary Polici
+ es in Emerging Markets
+END:VALARM
+END:VEVENT
+END:VCALENDAR

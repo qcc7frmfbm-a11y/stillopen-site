@@ -766,14 +766,14 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .alerts .al-opts label { display: inline-flex; align-items: baseline; gap: 4px; cursor: pointer; }
 .alerts .al-area-row label { flex: 1; min-width: 0; cursor: pointer; }
 .alerts .al-area-row label { display: flex; align-items: baseline; }  /* название и «(N)» – по одной строке */
-.alerts .al-area-row input.al-acb {
-  flex: none; align-self: flex-start; width: 13px; height: 13px; font: inherit;  /* 1lh – высота строки названия */
-  margin: calc((1lh - 13px) / 2) 7px 0 2px;
+.alerts .al-area-row input.al-acb {  /* 09.12 (Dan): 15 px, as every checkbox */
+  flex: none; align-self: flex-start; width: 15px; height: 15px; font: inherit;  /* 1lh: the line of the name */
+  margin: calc((1lh - 15px) / 2) 7px 0 2px;
 }
 .alerts .al-area-row .adot { margin-right: 3px; }  /* плюс пробел перед названием – как 7 px на главной */
 .alerts .al-area-row .n { margin-left: .3em; white-space: nowrap; }
 .alerts .al-area-row b { font-weight: var(--w-name, 600); }
-.alerts .al-opts input, .alerts .al-area-row input { margin: 0 4px 0 0; accent-color: var(--accent); }
+.alerts .al-opts input, .alerts .al-area-row input { margin: 0 4px 0 0; accent-color: var(--accent-strong); }
 .alerts .n { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .alerts .al-area { border-top: 1px solid var(--border); padding: 5px 0; }
 .alerts .al-area:first-child { border-top: 0; padding-top: 0; }
@@ -818,6 +818,19 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .alerts .is-good { background: var(--green-bg); color: var(--green-tx); }
 .alerts .is-bad { background: var(--orange-bg); color: var(--orange-tx); }
 .alerts #al-captcha:empty { display: none; }
+/* 09.12 (Dan): Alerts, one email of several kinds: What to send as pills, and a heading above the filters of
+   each kind, with the space of the other groups below it */
+.alerts .al-form [hidden] { display: none; }
+.alerts .al-kinds .al-opts label { border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; }
+.alerts .al-kinds .al-opts label:has(input:checked) { border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.alerts .al-kinds .al-opts label.al-soon-k { opacity: .55; cursor: default; }
+.alerts .al-kind-h { margin: 22px 0 14px; padding-top: 16px; border-top: 1px solid var(--border);
+  font-size: 1rem; font-weight: 600; line-height: 1.35; }
+.alerts .al-kind-h .muted { font-weight: 400; font-size: .88rem; }
+.alerts #al-kc p { margin: 2px 0; }
+.alerts #al-kc .al-kc-note { font-weight: 400; font-size: .85rem; margin: 6px 0 2px; }
+.alerts .al-off .acts, .alerts .al-off .al-mailrow { opacity: .45; pointer-events: none; }
 /* закладка в правом верхнем углу плитки; «New» – появился после прошлого визита;
    строка вида над списком */
 .entry { position: relative; }
@@ -935,6 +948,14 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   scroll-margin-top: 76px;  /* переход по ссылке #c-…: плитка не прячется под панелью */
 }
 .entry.hl { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* 09.12 (Dan: the list opens slowly): the browser lays out and paints only the cards near the screen; the others
+   keep an estimated height (the average card: 176 px wide screens, 230 tablets, 280 phones) until they come near.
+   On a 4x slower CPU the main thread was blocked about 2.7 s on load, with this about 1.2-2 s. A card with its
+   calendar menu open is always painted whole, so the menu is never cut. */
+#list .entry { content-visibility: auto; contain-intrinsic-size: auto 176px; }
+@media (max-width: 900px) { #list .entry { contain-intrinsic-size: auto 230px; } }
+@media (max-width: 560px) { #list .entry { contain-intrinsic-size: auto 280px; } }
+#list .entry:has(details.calmenu[open]), #list.cv-all .entry { content-visibility: visible; }
 /* прошедшие (архив): видно сразу, что событие уже было; детали и закладка – как обычно */
 .entry.is-past .when, .entry.is-past .body > :not(.more) { opacity: .62; }
 .callpage { margin: 0; }  /* ширина и левый край – как у шапки и главной */
@@ -1057,7 +1078,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
   box-shadow: 0 10px 30px rgba(0, 0, 0, .16);
 }
 .ff-ddp label { display: flex; align-items: baseline; gap: 6px; cursor: pointer; white-space: nowrap; color: var(--text); }
-.ff-ddp input { accent-color: var(--accent); margin: 0; }
+.ff-ddp input { accent-color: var(--accent-strong); margin: 0; }
 .ff-ddp .n { color: var(--muted); font-size: .85rem; }
 /* страницы дисциплин, 05.12 (вариант C): поиск и сортировка, строка кнопок со списками, включённые фильтры */
 .ffbar.fc3 { display: block; padding: 12px 14px; }
@@ -1091,7 +1112,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .fd.open .fd-pop { display: flex; }
 .fd-pop.fd-wide { width: 330px; overflow: visible; }
 .fd-pop label { display: flex; align-items: baseline; gap: 6px; cursor: pointer; white-space: nowrap; color: var(--text); }
-.fd-pop input { margin: 0; accent-color: var(--accent); }
+.fd-pop input { margin: 0; accent-color: var(--accent-strong); }
 .fd-pop .n { color: var(--muted); font-size: .85rem; }
 .fd-rv { margin: 0; font-size: .9rem; font-weight: var(--w-strong, 600); }
 .fd-pop .range-slider { margin: 14px 10px 12px; }
@@ -1932,10 +1953,10 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
   .fc3 .ff-top .ff-count { order: 3; margin-left: auto; }
   .ffbar:not(.ff-act) .ff-count { display: none; }
 }
-/* filter checkboxes 18 px (were 13), rows at least 30 px high */
-.fgroup input[type="checkbox"], .dgroup-head input[type="checkbox"], .fd-pop input[type="checkbox"] { width: 18px; height: 18px; }
+/* filter checkboxes 15 px (09.12, Dan; were 18, before that 13), rows at least 30 px high */
+.fgroup input[type="checkbox"], .dgroup-head input[type="checkbox"], .fd-pop input[type="checkbox"] { width: 15px; height: 15px; }
 .dgroup-head { min-height: 30px; align-items: flex-start; }
-.dgroup-head input[type="checkbox"] { margin-top: 2px; }
+.dgroup-head input[type="checkbox"] { margin-top: calc((1lh - 15px) / 2); }
 .fgroup > label { padding: 5px 0; }
 /* Online and Hybrid grey, like the other facts of a card (green stays for open and new) */
 .fmtb-online { --fc: var(--muted); }
@@ -1983,6 +2004,19 @@ body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-li
    come from) do not jump down now that Where is first (layout shift 0.08-0.12 on a computer, now 0) */
 #viz-where { container-type: inline-size; }
 #viz-where .map-holder:empty { height: calc(47cqw + 95px); }
+/* 09.12 (Dan): the countries with open calls under the map, in columns; twelve first, then "All N countries" */
+.where-list { margin: 16px 0 4px; }
+.where-list .where-h { margin: 0 0 6px; font-weight: 600; }
+.where-list ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); column-gap: 18px; }
+.where-list li.more { display: none; }
+.where-list.all li.more { display: block; }
+.where-list .where-a { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0;
+  border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.where-list .where-a:hover .where-c { text-decoration: underline; text-underline-offset: 3px; }
+.where-list .where-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.where-list .where-n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.where-list .where-more { margin-top: 12px; }
 /* 07.12 (Dan): the view buttons stand just after the first month heading when they fit (placeViewBar), not in a
    row of their own; on phones «New since your last visit» is «New (50)» */
 .viewbar.vb-over { height: 0; margin: 0; padding-left: var(--vb-left, 0); align-items: flex-start; position: relative; z-index: 7; }
@@ -2002,7 +2036,30 @@ body[data-page="guide"] main p, body[data-page="guide"] main li, body[data-page=
 body[data-page="suggest"] main li, body[data-page="stats"] main p, body[data-page="stats"] main li,
 body[data-page="alerts"] main p { max-width: 90ch; }
 /* Alerts: checkboxes 18 px, as in the filters of the lists */
-body[data-page="alerts"] main input[type="checkbox"] { width: 18px; height: 18px; }
+body[data-page="alerts"] main input[type="checkbox"],
+body[data-page="alerts"] main input[type="radio"] { width: 15px; height: 15px; }  /* 09.12 (Dan): 15 px */
+/* 09.12 (Dan): one checkbox on every page and in every browser, drawn by the site: 15 px, a rounded square with
+   the border of the theme on the colour of the card (Chrome drew it black in the dark theme), blue with a white tick
+   when on, a dash when part of an area is on. The radios of Alerts (How often) the same, round */
+input[type="checkbox"], body[data-page="alerts"] main input[type="radio"] {
+  -webkit-appearance: none; appearance: none; box-sizing: border-box; flex: none; width: 15px; height: 15px;
+  padding: 0; border: 1.5px solid color-mix(in srgb, var(--muted) 75%, transparent); border-radius: 4px;
+  background: var(--card) no-repeat center / 11px 11px; cursor: pointer; vertical-align: -2px;
+  transform: translateY(2px); transition: background-color .12s, border-color .12s;
+}
+body[data-page="alerts"] main input[type="radio"] { border-radius: 50%; }
+input[type="checkbox"]:hover, body[data-page="alerts"] main input[type="radio"]:hover { border-color: var(--accent-strong); }
+input[type="checkbox"]:checked, input[type="checkbox"]:indeterminate {
+  border-color: var(--accent-strong); background-color: var(--accent-strong); }
+input[type="checkbox"]:checked { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.6 6.3l2.3 2.3 4.5-4.9' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+input[type="checkbox"]:indeterminate { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6h6' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E"); }
+body[data-page="alerts"] main input[type="radio"]:checked { border: 4.5px solid var(--accent-strong); background: #fff; }
+input[type="checkbox"]:focus-visible, body[data-page="alerts"] main input[type="radio"]:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px; }
+input[type="checkbox"]:disabled { opacity: .45; cursor: default; }
+input[type="checkbox"]:disabled:hover { border-color: color-mix(in srgb, var(--muted) 75%, transparent); }
+/* boxes at the top of a row (areas): no shift, their margin centres them on the first line */
+.dgroup-head input[type="checkbox"], .alerts .al-area-row input.al-acb { transform: none; }
 /* the links above the list: a 28 px target for a finger, the row the same height */
 .quick-links a { display: inline-block; padding: 3px 0; margin: -3px 0; }
 /* 08.12 (Dan): the deadline: bars of where the deadlines fall (grey; once narrowed, blue in the chosen dates),

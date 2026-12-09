@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a144bae4857e@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Ernst Herzfeld Society Graduate Meeting
+DESCRIPTION:Event: 1 July 2027\nCity: Bologna\nFormat: In person\nhttps://a
+ rthist.net/archive/58126\nAlways check the details on the organizer's webs
+ ite.
+URL:https://arthist.net/archive/58126
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ernst Herzfeld Society Graduate Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ernst Herzfeld Society Graduate Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ernst Herzfeld Society Graduate Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

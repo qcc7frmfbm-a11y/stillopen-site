@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-86396e76031d@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: DREAMS/FUTURES/ECSTASY
+DESCRIPTION:Event: 16–17 April 2027\nCity: Leipzig\nFormat: In person\nht
+ tps://networks.h-net.org/group/announcements/20171913/dreamsfuturesecstasy
+ -cfp-interdisciplinary-student-conference\nAlways check the details on the
+  organizer's website.
+URL:https://networks.h-net.org/group/announcements/20171913/dreamsfuturesec
+ stasy-cfp-interdisciplinary-student-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: DREAMS/FUTURES/ECSTASY
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: DREAMS/FUTURES/ECSTASY
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: DREAMS/FUTURES/ECSTASY
+END:VALARM
+END:VEVENT
+END:VCALENDAR

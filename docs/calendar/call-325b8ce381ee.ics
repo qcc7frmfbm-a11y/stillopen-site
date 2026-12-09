@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-325b8ce381ee@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Resonance of Mass Violence
+DESCRIPTION:Event: 18–20 May 2027\nCity: Munich\nFormat: In person\nhttps
+ ://www.sprachlit.lmu.de/discoursesofmassviolence/en/news-announcements-eve
+ nts/events-overview/event/resonance-of-mass-violence-a071dcae.html\nAlways
+  check the details on the organizer's website.
+URL:https://www.sprachlit.lmu.de/discoursesofmassviolence/en/news-announcem
+ ents-events/events-overview/event/resonance-of-mass-violence-a071dcae.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Resonance of Mass Violence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Resonance of Mass Violence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Resonance of Mass Violence
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f554bb409fee@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Chronicles of Nostalgia
+DESCRIPTION:Event: 12 March 2027\nCity: Toronto\nFormat: In person\nhttps:/
+ /forms.gle/fBEJ5rumcjKa6jUq5\nAlways check the details on the organizer's 
+ website.
+URL:https://forms.gle/fBEJ5rumcjKa6jUq5
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Chronicles of Nostalgia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Chronicles of Nostalgia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Chronicles of Nostalgia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

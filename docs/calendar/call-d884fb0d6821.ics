@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d884fb0d6821@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: JALTCALL 2027 - Agency by Design
+DESCRIPTION:Event: 18–20 June 2027\nCity: Tokyo\nFormat: In person\nhttps
+ ://www.edzil.la/event/jaltcall2027\nAlways check the details on the organi
+ zer's website.
+URL:https://www.edzil.la/event/jaltcall2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: JALTCALL 2027 - Agency by Design
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: JALTCALL 2027 - Agency by Design
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: JALTCALL 2027 - Agency by Design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

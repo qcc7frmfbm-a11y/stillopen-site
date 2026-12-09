@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2fed699c76a3@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Groningen Early-Career Researchers Multilingualism Sympos
+ ium 2027
+DESCRIPTION:Event: 31 May – 1 June 2027\nCity: Groningen\nFormat: In pers
+ on\nhttps://sites.google.com/rug.nl/proll-lab/germs-2027/call-for-abstract
+ s\nAlways check the details on the organizer's website.
+URL:https://sites.google.com/rug.nl/proll-lab/germs-2027/call-for-abstracts
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Groningen Early-Career Researchers Multilin
+ gualism Symposium 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Groningen Early-Career Researchers Multilin
+ gualism Symposium 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Groningen Early-Career Researchers Multiling
+ ualism Symposium 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

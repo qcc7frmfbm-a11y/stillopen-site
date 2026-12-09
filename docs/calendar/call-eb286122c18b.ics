@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-eb286122c18b@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Renaissance Architecture and Theory Scholars
+DESCRIPTION:Event: 14 May 2027\nCity: London\nFormat: Hybrid\nhttps://arthi
+ st.net/archive/58120\nAlways check the details on the organizer's website.
+URL:https://arthist.net/archive/58120
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Renaissance Architecture and Theory Scholar
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Renaissance Architecture and Theory Scholar
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Renaissance Architecture and Theory Scholars
+END:VALARM
+END:VEVENT
+END:VCALENDAR

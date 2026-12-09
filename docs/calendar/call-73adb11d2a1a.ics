@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-73adb11d2a1a@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: GISME Prize in Markets and Ethics
+DESCRIPTION:Event: 17–18 July 2027\nCity: Durham\nFormat: In person\nhttp
+ s://davidfaraci.com/tomato2\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://davidfaraci.com/tomato2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: GISME Prize in Markets and Ethics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: GISME Prize in Markets and Ethics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: GISME Prize in Markets and Ethics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

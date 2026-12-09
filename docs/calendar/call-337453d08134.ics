@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-337453d08134@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Deadline: Transcultural Norths: Imaginaries and Exchanges between N
+ ordic and Anglophone Spaces
+DESCRIPTION:Event: 20–22 October 2027\nCity: Nancy\nFormat: In person\nht
+ tps://call-for-papers.sas.upenn.edu/node/110974\nAlways check the details 
+ on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/110974
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Transcultural Norths: Imaginaries and Excha
+ nges between Nordic and Anglophone Spaces
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Transcultural Norths: Imaginaries and Excha
+ nges between Nordic and Anglophone Spaces
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Transcultural Norths: Imaginaries and Exchan
+ ges between Nordic and Anglophone Spaces
+END:VALARM
+END:VEVENT
+END:VCALENDAR

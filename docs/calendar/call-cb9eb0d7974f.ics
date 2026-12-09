@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cb9eb0d7974f@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: CM3-Transport 2027
+DESCRIPTION:Event: 28–30 September 2027\nCity: Jyväskylä\nFormat: In pe
+ rson\nhttps://www.jamk.fi/en/event/cm3-transport-2027-7th-conference-on-ad
+ vanced-computational-methods-and-technologies-for-sustainable\nAlways chec
+ k the details on the organizer's website.
+URL:https://www.jamk.fi/en/event/cm3-transport-2027-7th-conference-on-advan
+ ced-computational-methods-and-technologies-for-sustainable
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CM3-Transport 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CM3-Transport 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CM3-Transport 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

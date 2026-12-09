@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-37ab9d8729fa@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Deadline: International Conference on Soft Power and the Future of 
+ Australia–India Relations: Culture\, Education\, and Strategic Partnersh
+ ips
+DESCRIPTION:Event: 2–3 February 2027\nCity: Golapbag\, Burdwan\nFormat: H
+ ybrid\nhttps://call-for-papers.sas.upenn.edu/node/111009\nAlways check the
+  details on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/111009
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International Conference on Soft Power and 
+ the Future of Australia–India Relations: Culture\, Education\, and Strat
+ egic Partnerships
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International Conference on Soft Power and 
+ the Future of Australia–India Relations: Culture\, Education\, and Strat
+ egic Partnerships
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International Conference on Soft Power and t
+ he Future of Australia–India Relations: Culture\, Education\, and Strate
+ gic Partnerships
+END:VALARM
+END:VEVENT
+END:VCALENDAR

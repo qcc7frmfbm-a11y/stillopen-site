@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-683c891fe1a6@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Geteilte Räume\, geteilte Erinnerungen? Migration in Deu
+ tschland nach 1945
+DESCRIPTION:Event: 6–8 October 2027\nCity: Gießen\nFormat: In person\nht
+ tps://www.notaufnahmelager-giessen.de/\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.notaufnahmelager-giessen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Geteilte Räume\, geteilte Erinnerungen? Mi
+ gration in Deutschland nach 1945
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Geteilte Räume\, geteilte Erinnerungen? Mi
+ gration in Deutschland nach 1945
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Geteilte Räume\, geteilte Erinnerungen? Mig
+ ration in Deutschland nach 1945
+END:VALARM
+END:VEVENT
+END:VCALENDAR

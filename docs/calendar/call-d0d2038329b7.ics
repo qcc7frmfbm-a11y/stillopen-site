@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d0d2038329b7@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Intersections | Cross-sections 2027 - Chronicles of Nosta
+ lgia
+DESCRIPTION:Event: 12 March 2027\nCity: Toronto\nFormat: Hybrid\nhttps://fo
+ rms.gle/B4zxsPUJpAMZ5LWp9\nAlways check the details on the organizer's web
+ site.
+URL:https://forms.gle/B4zxsPUJpAMZ5LWp9
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Intersections | Cross-sections 2027 - Chron
+ icles of Nostalgia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Intersections | Cross-sections 2027 - Chron
+ icles of Nostalgia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Intersections | Cross-sections 2027 - Chroni
+ cles of Nostalgia
+END:VALARM
+END:VEVENT
+END:VCALENDAR

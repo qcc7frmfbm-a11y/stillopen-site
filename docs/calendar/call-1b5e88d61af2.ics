@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1b5e88d61af2@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Deadline: International Advances in Plant Virology 2027 (IAPV27)
+DESCRIPTION:Event: 5 April 2027\nCity: Cambridge\nFormat: In person\nhttps:
+ //www.aab.org.uk/event/international-advances-in-plant-virology-2027-iapv2
+ 7/\nAlways check the details on the organizer's website.
+URL:https://www.aab.org.uk/event/international-advances-in-plant-virology-2
+ 027-iapv27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International Advances in Plant Virology 20
+ 27 (IAPV27)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International Advances in Plant Virology 20
+ 27 (IAPV27)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International Advances in Plant Virology 202
+ 7 (IAPV27)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

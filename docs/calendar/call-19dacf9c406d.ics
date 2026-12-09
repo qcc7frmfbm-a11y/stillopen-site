@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-19dacf9c406d@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: New Directions in Early American Legalities
+DESCRIPTION:Event: 4 November 2027\nCity: Minneapolis\nFormat: In person\nh
+ ttps://networks.h-net.org/group/announcements/20172263/deadline-extended-c
+ fp-new-directions-early-american-legalities\nAlways check the details on t
+ he organizer's website.
+URL:https://networks.h-net.org/group/announcements/20172263/deadline-extend
+ ed-cfp-new-directions-early-american-legalities
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: New Directions in Early American Legalities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: New Directions in Early American Legalities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: New Directions in Early American Legalities
+END:VALARM
+END:VEVENT
+END:VCALENDAR

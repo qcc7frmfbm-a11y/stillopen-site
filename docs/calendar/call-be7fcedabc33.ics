@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-be7fcedabc33@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Deadline: III International Conference on Applied Quantum Methods i
+ n Computational Science and Engineering
+DESCRIPTION:Event: 28 November – 1 December 2027\nCity: Tokyo\nFormat: In
+  person\nhttps://aqmcse2027.cimne.com/\nAlways check the details on the or
+ ganizer's website.
+URL:https://aqmcse2027.cimne.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: III International Conference on Applied Qua
+ ntum Methods in Computational Science and Engineering
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: III International Conference on Applied Qua
+ ntum Methods in Computational Science and Engineering
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: III International Conference on Applied Quan
+ tum Methods in Computational Science and Engineering
+END:VALARM
+END:VEVENT
+END:VCALENDAR

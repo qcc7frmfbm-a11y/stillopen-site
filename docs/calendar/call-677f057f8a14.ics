@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-677f057f8a14@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: The Historian's Writerly Craft: A Summer Intensive Ground
+ ed in Discipline and Artistry
+DESCRIPTION:Event: 1 June – 13 August 2027\nFormat: Online\nhttps://oieah
+ c.wm.edu/events-overview/annual-series/workshops/the-historians-writerly-c
+ raft/\nAlways check the details on the organizer's website.
+URL:https://oieahc.wm.edu/events-overview/annual-series/workshops/the-histo
+ rians-writerly-craft/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The Historian's Writerly Craft: A Summer In
+ tensive Grounded in Discipline and Artistry
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The Historian's Writerly Craft: A Summer In
+ tensive Grounded in Discipline and Artistry
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The Historian's Writerly Craft: A Summer Int
+ ensive Grounded in Discipline and Artistry
+END:VALARM
+END:VEVENT
+END:VCALENDAR

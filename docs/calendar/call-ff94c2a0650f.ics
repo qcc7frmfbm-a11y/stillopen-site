@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ff94c2a0650f@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Beyond Venus: Women’s Agency in Visual Culture 1400–1
+ 900
+DESCRIPTION:Event: 27–28 May 2027\nCity: Brno\nFormat: In person\nhttps:/
+ /arthist.net/archive/58109\nAlways check the details on the organizer's we
+ bsite.
+URL:https://arthist.net/archive/58109
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Beyond Venus: Women’s Agency in Visual Cu
+ lture 1400–1900
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Beyond Venus: Women’s Agency in Visual Cu
+ lture 1400–1900
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Beyond Venus: Women’s Agency in Visual Cul
+ ture 1400–1900
+END:VALARM
+END:VEVENT
+END:VCALENDAR

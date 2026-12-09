@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ff986e1aa94f@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 'Innere Feinde' in Großbritannien. Ideologien und Handlu
+ ngspraktiken vom späten 18. Jahrhundert bis zur Gegenwart
+DESCRIPTION:Event: 24–25 June 2027\nCity: Berlin\nFormat: In person\nhttp
+ s://www.agf-britishstudies.de/\nAlways check the details on the organizer'
+ s website.
+URL:https://www.agf-britishstudies.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 'Innere Feinde' in Großbritannien. Ideolog
+ ien und Handlungspraktiken vom späten 18. Jahrhundert bis zur Gegenwart
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 'Innere Feinde' in Großbritannien. Ideolog
+ ien und Handlungspraktiken vom späten 18. Jahrhundert bis zur Gegenwart
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 'Innere Feinde' in Großbritannien. Ideologi
+ en und Handlungspraktiken vom späten 18. Jahrhundert bis zur Gegenwart
+END:VALARM
+END:VEVENT
+END:VCALENDAR

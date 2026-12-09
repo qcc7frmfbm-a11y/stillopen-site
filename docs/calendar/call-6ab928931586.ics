@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6ab928931586@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: #MeTooAcademia: Ten Years of Research\, Activism\, and Co
+ alition
+DESCRIPTION:Event: 24–25 September 2027\nCity: New York\nFormat: Online\n
+ https://networks.h-net.org/group/announcements/20172287/metooacademia-ten-
+ years-research-activism-and-coalition\nAlways check the details on the org
+ anizer's website.
+URL:https://networks.h-net.org/group/announcements/20172287/metooacademia-t
+ en-years-research-activism-and-coalition
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: #MeTooAcademia: Ten Years of Research\, Act
+ ivism\, and Coalition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: #MeTooAcademia: Ten Years of Research\, Act
+ ivism\, and Coalition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: #MeTooAcademia: Ten Years of Research\, Acti
+ vism\, and Coalition
+END:VALARM
+END:VEVENT
+END:VCALENDAR

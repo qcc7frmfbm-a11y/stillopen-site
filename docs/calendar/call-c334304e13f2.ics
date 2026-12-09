@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c334304e13f2@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Hybridations littéraires : dispositifs\, formes et confi
+ gurations créatives
+DESCRIPTION:Event: 11–12 May 2027\nCity: Montréal\nFormat: In person\nht
+ tps://www.fabula.org/actualites/138426/hybridations-litteraires-dispositif
+ s-formes-et-configurations-creatives-congres-de.html\nAlways check the det
+ ails on the organizer's website.
+URL:https://www.fabula.org/actualites/138426/hybridations-litteraires-dispo
+ sitifs-formes-et-configurations-creatives-congres-de.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Hybridations littéraires : dispositifs\, f
+ ormes et configurations créatives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Hybridations littéraires : dispositifs\, f
+ ormes et configurations créatives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Hybridations littéraires : dispositifs\, fo
+ rmes et configurations créatives
+END:VALARM
+END:VEVENT
+END:VCALENDAR

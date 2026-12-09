@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bcecf09cc446@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Global Marketing and Business Conference 2027
+DESCRIPTION:Event: 19–21 May 2027\nCity: Coimbra\nFormat: Hybrid\nhttps:/
+ /gmb-conference.iscac.pt/submission/\nAlways check the details on the orga
+ nizer's website.
+URL:https://gmb-conference.iscac.pt/submission/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Global Marketing and Business Conference 20
+ 27
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Global Marketing and Business Conference 20
+ 27
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Global Marketing and Business Conference 202
+ 7
+END:VALARM
+END:VEVENT
+END:VCALENDAR

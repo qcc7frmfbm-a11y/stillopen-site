@@ -3,10 +3,45 @@
 <channel>
 <title>Still Open – Engineering and technology</title>
 <link>https://stillopen.org/index.html</link>
-<description>New open academic calls (Engineering and technology) – Open calls for papers across disciplines – collected daily from scholarly associations and academic listings, screened for predatory conferences</description>
+<description>New open academic calls (Engineering and technology) – Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 13:11:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 20:43:57 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/engineering-and-technology.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>XII Conference on Smart Structures and Materials</title>
+<link>https://smart2027.tecnico.ulisboa.pt/</link>
+<guid isPermaLink="false">still-open-e80aae6b81bf</guid>
+<description>Submission deadline: 31 March 2027 · Event: 28–30 June 2027 · City: Lisbon · Format: In person · Disciplines: Mechanical engineering; Materials engineering · Organizer: INSTITUTO SUPERIOR TÉCNICO</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>CM3-Transport 2027</title>
+<link>https://www.jamk.fi/en/event/cm3-transport-2027-7th-conference-on-advanced-computational-methods-and-technologies-for-sustainable</link>
+<guid isPermaLink="false">still-open-cb9eb0d7974f</guid>
+<description>Submission deadline: 31 May 2027 · Event: 28–30 September 2027 · City: Jyväskylä · Format: In person · Disciplines: Computer and information sciences; Other engineering and technologies; Other social sciences · Organizer: Jamk University of Applied Sciences</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>III International Conference on Applied Quantum Methods in Computational Science and Engineering</title>
+<link>https://aqmcse2027.cimne.com/</link>
+<guid isPermaLink="false">still-open-be7fcedabc33</guid>
+<description>Submission deadline: 28 May 2027 · Event: 28 November – 1 December 2027 · City: Tokyo · Format: In person · Disciplines: Mathematics; Computer and information sciences; Other engineering and technologies · Organizer: AQMCSE</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>XIII ECCOMAS Thematic Conference on Multibody Dynamics</title>
+<link>https://multibody2027.org/</link>
+<guid isPermaLink="false">still-open-bdf0dfe98864</guid>
+<description>Submission deadline: 7 January 2027 · Event: 28 June – 1 July 2027 · City: Milano · Format: In person · Disciplines: Computer and information sciences; Mechanical engineering · Organizer: ECCOMAS</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>CompWood 2027</title>
+<link>https://lnu.se/en/compwood2027</link>
+<guid isPermaLink="false">still-open-0267c7a39edb</guid>
+<description>Submission deadline: 31 January 2027 · Event: 21–23 June 2027 · City: Växjö · Format: In person · Disciplines: Civil engineering; Materials engineering · Organizer: Linnaeus University, Lund University</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>13th IFAC Symposium on Control of Power and Energy Systems (CPES 2027)</title>
 <link>https://cpes2027.org/</link>

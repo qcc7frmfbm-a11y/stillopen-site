@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-88b4b2d9357f@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: 14th International Milton Symposium
+DESCRIPTION:Event: 21–25 June 2027\nCity: Budapest\nFormat: In person\nht
+ tps://ims14.org\nAlways check the details on the organizer's website.
+URL:https://ims14.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 14th International Milton Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 14th International Milton Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 14th International Milton Symposium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

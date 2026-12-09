@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2c8cb65aa4ed@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Black in the Ivory Tower: How Academia and Media Bridge O
+ ur Belonging and Hurt
+DESCRIPTION:Event: 3 June 2027\nCity: Glasgow\nFormat: In person\nhttps://b
+ it.ly/blackademic\nAlways check the details on the organizer's website.
+URL:https://bit.ly/blackademic
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Black in the Ivory Tower: How Academia and 
+ Media Bridge Our Belonging and Hurt
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Black in the Ivory Tower: How Academia and 
+ Media Bridge Our Belonging and Hurt
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Black in the Ivory Tower: How Academia and M
+ edia Bridge Our Belonging and Hurt
+END:VALARM
+END:VEVENT
+END:VCALENDAR

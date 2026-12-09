@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-13b45d738721@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Migrations and Metamorphoses
+DESCRIPTION:Event: 5 February 2027\nCity: Delhi\nFormat: In person\nhttps:/
+ /networks.h-net.org/group/announcements/20172240/re-migrations-and-metamor
+ phoses\nAlways check the details on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20172240/re-migrations-a
+ nd-metamorphoses
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Migrations and Metamorphoses
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Migrations and Metamorphoses
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Migrations and Metamorphoses
+END:VALARM
+END:VEVENT
+END:VCALENDAR

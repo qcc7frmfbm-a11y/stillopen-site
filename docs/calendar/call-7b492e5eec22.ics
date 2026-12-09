@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7b492e5eec22@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Deadline: Position beziehen – handlungsfähig bleiben: Gedenkstä
+ ttenpädagogik in Zeiten rechtsextremer Landnahmen
+DESCRIPTION:Event: 26–28 February 2027\nCity: Weimar\nFormat: In person\n
+ https://ejbweimar.de/de/veranstaltungen-und-projekte/detail/position-bezie
+ hen-handlungsfaehig-bleiben-gedenkstaettenpaedagogik-in-zeiten-rechtsextre
+ mer-landnahmen/0/+/+/+/\nAlways check the details on the organizer's websi
+ te.
+URL:https://ejbweimar.de/de/veranstaltungen-und-projekte/detail/position-be
+ ziehen-handlungsfaehig-bleiben-gedenkstaettenpaedagogik-in-zeiten-rechtsex
+ tremer-landnahmen/0/+/+/+/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Position beziehen – handlungsfähig bleib
+ en: Gedenkstättenpädagogik in Zeiten rechtsextremer Landnahmen
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Position beziehen – handlungsfähig bleib
+ en: Gedenkstättenpädagogik in Zeiten rechtsextremer Landnahmen
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Position beziehen – handlungsfähig bleibe
+ n: Gedenkstättenpädagogik in Zeiten rechtsextremer Landnahmen
+END:VALARM
+END:VEVENT
+END:VCALENDAR

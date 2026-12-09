@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c914c62d0c9c@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Plant Biology Education II: Partnerships\, Learning\, Aud
+ iences and Networks for Teaching (PLANT)
+DESCRIPTION:Event: 13–14 April 2027\nCity: Cambridge\nFormat: Hybrid\nhtt
+ ps://www.aab.org.uk/event/plant-biology-education-2-partnerships-learning-
+ audiences-and-networks-for-teaching-plant/\nAlways check the details on th
+ e organizer's website.
+URL:https://www.aab.org.uk/event/plant-biology-education-2-partnerships-lea
+ rning-audiences-and-networks-for-teaching-plant/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Plant Biology Education II: Partnerships\, 
+ Learning\, Audiences and Networks for Teaching (PLANT)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Plant Biology Education II: Partnerships\, 
+ Learning\, Audiences and Networks for Teaching (PLANT)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Plant Biology Education II: Partnerships\, L
+ earning\, Audiences and Networks for Teaching (PLANT)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

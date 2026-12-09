@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e9bc311d4321@still-open
+DTSTAMP:20261209T204420Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Republicanism in Central and Eastern Europe: Methodology 
+ and History
+DESCRIPTION:Event: 16–17 March 2027\nCity: Łódź\nFormat: In person\nht
+ tps://www.wpia.uni.lodz.pl/en/5/news/details/republicanism-in-central-and-
+ eastern-europe-methodology-and-history\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.wpia.uni.lodz.pl/en/5/news/details/republicanism-in-central
+ -and-eastern-europe-methodology-and-history
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Republicanism in Central and Eastern Europe
+ : Methodology and History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Republicanism in Central and Eastern Europe
+ : Methodology and History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Republicanism in Central and Eastern Europe:
+  Methodology and History
+END:VALARM
+END:VEVENT
+END:VCALENDAR
