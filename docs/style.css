@@ -1177,6 +1177,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .fields-nav { margin: 10px 0 0; line-height: 1.6; }
 .entry .ww { margin: 4px 0 0; }
 .entry .facts { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; }
+.entry .facts span.tip { text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }  /* 10.12.2026: journal level */
 .entry .fields { margin: 4px 0 0; font-size: .88rem; color: var(--muted); }
 /* цвет области знаний: точка у дисциплины на карточке и у области в фильтре */
 .ar-natural { --ac: #13a08f; } .ar-engineering { --ac: #dd7c0b; } .ar-medical { --ac: #e0486e; }

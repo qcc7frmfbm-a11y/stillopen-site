@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-de44dec27556@still-open
-DTSTAMP:20261210T020942Z
+DTSTAMP:20261210T022103Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Philanthropy Research in Progress: An International PhD W
