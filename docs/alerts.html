@@ -12,6 +12,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="style.css?v=87b8e76257"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<style>
+.alerts .al-fnat select { font: inherit; color: var(--text); background: var(--gray-bg); border: 1px solid transparent;
+  border-radius: 999px; padding: 5px 12px; cursor: pointer; max-width: 100%; }
+.alerts .al-fnat select:hover { border-color: var(--border); }
+.alerts .al-fnat select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.alerts .al-fkeep { margin: 6px 0 0; font-size: .85rem; }
+</style>
 <style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }
 body[data-page="section"] .quick-links { display: flex; }</style>
 <style>.alerts .al-intro { margin: 0; }
@@ -73,7 +80,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
               "alerts-journals": "journals", "schools": "schools", "guide-schools": "schools",
               "stats-schools": "schools", "archive-schools": "schools", "match-schools": "schools",
               "dataset-schools": "schools", "match-journals": "journals",
-              "funding": "funding", "match-funding": "funding"}[seg];  // 10.12.2026: no other tab changes
+              "funding": "funding", "match-funding": "funding", "guide-funding": "funding"}[seg];  // 10.12.2026: no other tab changes
   if (seg === "index" && document.body.getAttribute("data-page") !== "main") page = null;
   // 09.12.2026: alerts.html?ks=... (opened from the journal or school pages) is the page of every kind: the kind
   // looked at last stays as it was
@@ -99,6 +106,12 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     if (smTab && seg !== "match") smTab.setAttribute("href", "match-schools" + ext);  // match.html: its own tab
     var saTab = document.querySelector('nav.tabs a[data-tab="alerts"]');  // 09.12.2026: Alerts with schools chosen
     if (saTab) saTab.setAttribute("href", "alerts" + ext + "?ks=schools");
+    return;
+  }
+  if (kind === "funding") {  // 10.12.2026: Check a call and Alerts of funding
+    if (gTab) gTab.setAttribute("href", "guide-funding" + ext);
+    var faTab = document.querySelector('nav.tabs a[data-tab="alerts"]');
+    if (faTab) faTab.setAttribute("href", "alerts" + ext + "?ks=funding");
     return;
   }
   if (kind !== "journals") return;
@@ -624,7 +637,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
       <label><input type="checkbox" name="kinds" value="conferences" checked> Conference calls <span class="n"></span></label>
       <label><input type="checkbox" name="kinds" value="journals"> Journal and book calls <span class="n"></span></label>
       <label><input type="checkbox" name="kinds" value="schools"> Schools <span class="n"></span></label>
-      <label class="al-soon-k"><input type="checkbox" disabled> Funding <span class="n">soon</span></label>
+      <label><input type="checkbox" name="kinds" value="funding"> Funding <span class="n"></span></label>
     </div></fieldset>
     <h3 class="al-kind-h" id="al-kh-conferences">Conference calls<span class="al-kfs" id="al-kfs-conferences" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
     <fieldset class="al-g al-row" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
@@ -638,6 +651,11 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     <fieldset class="al-g al-row" id="al-sfmt" hidden><legend>Format</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-sregion" hidden><legend>Region</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-smore" hidden><legend>More</legend><div class="al-opts"></div></fieldset>
+    <h3 class="al-kind-h" id="al-kh-funding" hidden>Funding<span class="al-kfs" id="al-kfs-funding" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
+    <fieldset class="al-g al-row" id="al-fnat" hidden><legend>Your citizenship</legend><div class="al-opts"><label class="al-fnat"><select name="fnat" aria-label="Your citizenship"><option value="">Any</option></select></label></div><p class="muted al-fkeep">A funding call that does not say is never left out by a filter.</p></fieldset>
+    <fieldset class="al-g al-row" id="al-fstage" hidden><legend>Career stage</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-fkind" hidden><legend>Kind of money</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-fhost" hidden><legend>Host country</legend><div class="al-opts"></div></fieldset>
     <h3 class="al-kind-h" id="al-kh-all">For every kind <span class="muted">topics and keywords</span></h3>
     <fieldset class="al-g" id="al-topics"><legend>Topics</legend><div class="al-areas"></div></fieldset>
     <fieldset class="al-g">
@@ -714,7 +732,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.1 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.2 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -876,7 +894,8 @@ function dgSelect(index, prefs, today) {
                             every: every()};
     // 09.12: the kinds to send and the filters of each, as cleanPrefs in worker/digest.js takes them
     if (kindsOn) Object.assign(out, {kinds: chosen(p), j: {kind: p.jkind, more: p.jmore},
-                                     s: {fmt: p.sfmt, region: p.sregion, more: p.smore}});
+                                     s: {fmt: p.sfmt, region: p.sregion, more: p.smore},
+                                     f: {stage: p.fstage, kind: p.fkind, host: p.fhost, nat: p.fnat}});
     return out;
   }
   var today = new Date().toISOString().slice(0, 10);
@@ -890,23 +909,27 @@ function dgSelect(index, prefs, today) {
   // keywords are shared, every kind has its own filters (worker/digest.js: kinds, j, s). Only on this page (the
   // journal page has a share key of its own) and only with a Worker that sends them (status.email_kinds)
   var KINDS_PAGE = SHARE_KEY === "so-filters";
-  var KIND_KEYS = ["conferences", "journals", "schools"];
-  var KIND_ONE = {conferences: "conference call", journals: "journal or book call", schools: "school"};
-  var KIND_MANY = {conferences: "conference calls", journals: "journal and book calls", schools: "schools"};
-  var KIND_NAME = {conferences: "Conference calls", journals: "Journal and book calls", schools: "Schools"};
+  var KIND_KEYS = ["conferences", "journals", "schools", "funding"];  // funding: 10.12.2026
+  var KIND_ONE = {conferences: "conference call", journals: "journal or book call", schools: "school", funding: "funding call"};
+  var KIND_MANY = {conferences: "conference calls", journals: "journal and book calls", schools: "schools", funding: "funding calls"};
+  var KIND_NAME = {conferences: "Conference calls", journals: "Journal and book calls", schools: "Schools",
+                   funding: "Funding"};
   var KIND_BOX = {conferences: ["al-fmt", "al-kind", "al-region", "al-more"], journals: ["al-jkind", "al-jmore"],
-                  schools: ["al-sfmt", "al-sregion", "al-smore"]};
+                  schools: ["al-sfmt", "al-sregion", "al-smore"],
+                  funding: ["al-fnat", "al-fstage", "al-fkind", "al-fhost"]};
   var KIND_OF = {fmt: "conferences", kind: "conferences", region: "conferences", more: "conferences",
-                 jkind: "journals", jmore: "journals", sfmt: "schools", sregion: "schools", smore: "schools"};
+                 jkind: "journals", jmore: "journals", sfmt: "schools", sregion: "schools", smore: "schools",
+                 fstage: "funding", fkind: "funding", fhost: "funding"};
   var JKINDS = ["Special issue", "Topical collection", "Regular issue", "Edited volume", "New journal"];
   var JMORE = {oa: "Open access", nofee: "No publication fee"};
   var SMORE = {travel: "Scholarships or travel support", free: "No fee", junior: "Only for students / early-career"};
   var LEAD0 = $("al-mail-lead").textContent;
   var LEAD_KINDS = "One email with a section for each kind you chose: new calls since the last email, and those " +
     "whose deadline comes before the next one. If nothing fits, there is no email.";
-  var IX = {conferences: null, journals: null, schools: null}, kindsOn = false;
+  var IX = {conferences: null, journals: null, schools: null, funding: null}, kindsOn = false;
   var KIND_ANY = {conferences: "Any format, type, region and more", journals: "Any type and access",
-                  schools: "Any format, region and more"};
+                  schools: "Any format, region and more",
+                  funding: "Any citizenship, career stage, kind of money and host country"};
   var FOLD = {};  // a kind the visitor opened (true) or closed (false) with Change
   function kindChoice(k) {  // the names of what is ticked in the filters of a kind
     var out = [];
@@ -914,6 +937,8 @@ function dgSelect(index, prefs, today) {
       $(id).querySelectorAll("input:checked").forEach(function (i) {
         out.push(i.nextSibling ? String(i.nextSibling.textContent).trim() : i.value);
       });
+      var sl = $(id).querySelector("select");
+      if (sl && sl.value) out.push("Citizenship: " + sl.value);
     });
     return out;
   }
@@ -925,8 +950,9 @@ function dgSelect(index, prefs, today) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
   var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=b22bffab90"),
-                                      loadIx("digest-index-schools.json?v=d4155a0ba3")])
-                       : Promise.resolve([null, null]);
+                                      loadIx("digest-index-schools.json?v=d4155a0ba3"),
+                                      loadIx("digest-index-funding.json?v=b5bc07d826")])
+                       : Promise.resolve([null, null, null]);
   function chosen(p) {  // the kinds that count: those chosen here, or the one list of the page
     return kindsOn ? p.kinds.filter(function (k) { return IX[k]; }) : ["conferences"];
   }
@@ -934,6 +960,8 @@ function dgSelect(index, prefs, today) {
     var q = {disc: p.disc, kw: p.kw};
     if (k === "journals") return Object.assign(q, {fmt: [], kind: p.jkind, region: [], more: p.jmore});
     if (k === "schools") return Object.assign(q, {fmt: p.sfmt, kind: [], region: p.sregion, more: p.smore});
+    if (k === "funding") return Object.assign(q, {fmt: [], kind: [], region: [], more: [],
+                                                  f: {stage: p.fstage, kind: p.fkind, host: p.fhost, nat: p.fnat}});
     return Object.assign(q, {fmt: p.fmt, kind: p.kind, region: p.region, more: p.more});
   }
   // What to send and the headings only with kindsOn; the filters of a kind only while it is chosen
@@ -956,7 +984,7 @@ function dgSelect(index, prefs, today) {
       line.querySelector(".al-kfs-t").textContent = set.length ? set.join(" · ") : KIND_ANY[k];
       line.querySelector("button").setAttribute("aria-expanded", String(open));
       if (k !== "conferences" || KINDS_PAGE) KIND_BOX[k].forEach(function (id) {
-        $(id).hidden = !show || !open || !$(id).querySelector("input");
+        $(id).hidden = !show || !open || !$(id).querySelector("input, select");
       });
     });
   }
@@ -987,6 +1015,7 @@ function dgSelect(index, prefs, today) {
     var add = function (k, name) { if (ks.indexOf(k) >= 0) (p[name] || []).forEach(function (v) { q.append(name, v); }); };
     add("journals", "jkind"); add("journals", "jmore");
     add("schools", "sfmt"); add("schools", "sregion"); add("schools", "smore");
+    add("funding", "fnat"); add("funding", "fstage"); add("funding", "fkind"); add("funding", "fhost");
   }
   function loadShared() {
     try { return JSON.parse(sessionStorage.getItem(SHARE_KEY) || "{}") || {}; } catch (e) { return {}; }
@@ -1040,6 +1069,10 @@ function dgSelect(index, prefs, today) {
       wrap.appendChild(l);
     });
   }
+  function natPick() {  // the citizenship of the funding filters: one country or none
+    var s = form.querySelector('select[name="fnat"]');
+    return s && s.value ? [s.value] : [];
+  }
   function picked(name) {
     return Array.prototype.map.call(form.querySelectorAll('input[name="' + name + '"]:checked'),
                                     function (i) { return i.value; });
@@ -1059,12 +1092,14 @@ function dgSelect(index, prefs, today) {
       .filter(Boolean);
     return {disc: pickedDisc(), fmt: picked("fmt"), kind: picked("kind"), region: picked("region"),
             more: picked("more"), kw: kw.slice(0, 20), kinds: picked("kinds"), jkind: picked("jkind"),
-            jmore: picked("jmore"), sfmt: picked("sfmt"), sregion: picked("sregion"), smore: picked("smore")};
+            jmore: picked("jmore"), sfmt: picked("sfmt"), sregion: picked("sregion"), smore: picked("smore"),
+            fstage: picked("fstage"), fkind: picked("fkind"), fhost: picked("fhost"), fnat: natPick()};
   }
   function setPrefs(p) {
     // 09.12: a choice of several kinds (worker/digest.js): kinds, j (journal calls), s (schools); none: conferences
     p = Object.assign({kinds: ["conferences"]}, p, p && p.j ? {jkind: p.j.kind, jmore: p.j.more} : {},
-                      p && p.s ? {sfmt: p.s.fmt, sregion: p.s.region, smore: p.s.more} : {});
+                      p && p.s ? {sfmt: p.s.fmt, sregion: p.s.region, smore: p.s.more} : {},
+                      p && p.f ? {fstage: p.f.stage, fkind: p.f.kind, fhost: p.f.host, fnat: p.f.nat} : {});
     var areas = {};
     (index.groups || []).forEach(function (g) { areas[g.name] = g.fields || []; });
     var disc = [];
@@ -1073,6 +1108,8 @@ function dgSelect(index, prefs, today) {
       var list = i.name === "disc" ? disc : (p[i.name] || []);
       i.checked = list.indexOf(i.value) >= 0;
     });
+    var nsel = form.querySelector('select[name="fnat"]');
+    if (nsel) nsel.value = [].concat(p.fnat || [])[0] || "";
     kwBox.value = (p.kw || []).join(String.fromCharCode(10));
     var ev = EVERY_TEXT[p.every] ? p.every : "2weeks";  // старые подписки – каждые две недели
     document.querySelectorAll("#al-every input").forEach(function (i) { i.checked = i.value === ev; });
@@ -1136,10 +1173,31 @@ function dgSelect(index, prefs, today) {
   };
   // the counts next to the choices: the keywords matched once per redraw and kind, then only the filters
   var kwBase = {};
+  // funding calls (10.12.2026): a call that does not say is never left out, the topics included (as fundOk and
+  // kindSelect in worker/digest.js)
+  function fundOk(c, f) {
+    f = f || {};
+    var none = function (a) { return !a || !a.length; };
+    var meet = function (want, have) { return have.some(function (x) { return want.indexOf(x) >= 0; }); };
+    var cs = c.cs || [], h = c.h || [], n = c.n || [], nat = (f.nat || [])[0];
+    if (!none(f.stage) && cs.length && cs.indexOf("any") < 0 && !meet(f.stage, cs)) return false;
+    if (!none(f.kind) && c.k && f.kind.indexOf(c.k) < 0) return false;
+    if (!none(f.host) && h.length && !meet(f.host, h)) return false;
+    if (nat && n.length && n[0] !== "all" && n.indexOf(nat) < 0) return false;
+    return true;
+  }
+  function kPass(k, x, c, i, f) {
+    if (k !== "funding") return dgPass(x, c, i);
+    return dgPass(x, (x.d || []).length ? c : Object.assign({}, c, {disc: new Set()}), i) && fundOk(x, f);
+  }
+  function kSelect(k, q) {
+    var c = dgCompile(q, IX[k]);
+    return (IX[k].calls || []).filter(function (x, i) { return dgOpen(x, today) && kPass(k, x, c, i, q.f); });
+  }
   function countIn(k, q) {
     var ix = IX[k], c = dgCompile(Object.assign({}, q, {kw: []}), ix);
     c.kw = kwBase[k];
-    return (ix.calls || []).filter(function (x, i) { return dgOpen(x, today) && dgPass(x, c, i); }).length;
+    return (ix.calls || []).filter(function (x, i) { return dgOpen(x, today) && kPass(k, x, c, i, q.f); }).length;
   }
   function countFor(q) {  // a choice of the page: the calls of every kind that counts
     return chosen(q).reduce(function (n, k) { return n + countIn(k, kindPrefs(q, k)); }, 0);
@@ -1182,7 +1240,7 @@ function dgSelect(index, prefs, today) {
     syncAreas();
     showKinds();
     var p = prefs(), ks = chosen(p), per = {}, sel = [];
-    ks.forEach(function (k) { per[k] = dgSelect(IX[k], kindPrefs(p, k), today); sel = sel.concat(per[k]); });
+    ks.forEach(function (k) { per[k] = kSelect(k, kindPrefs(p, k)); sel = sel.concat(per[k]); });
     var withDl = sel.filter(function (c) { return c.dl; }).length;
     var cnt = $("al-count");
     cnt.classList.toggle("is-none", kindsOn && !ks.length);
@@ -1190,7 +1248,7 @@ function dgSelect(index, prefs, today) {
       ? (sel.length === 1 ? "1 open call fits" : sel.length + " open calls fit") + " right now" +
         (withDl < sel.length ? " (" + withDl + " with a deadline for the calendar)." : ".")
       : "No open call fits right now. New calls are added every day, so the calendar and the email may still fill up.";
-    else if (!ks.length) cnt.textContent = "Choose what to send in the filters: conference calls, journal and book calls or schools.";
+    else if (!ks.length) cnt.textContent = "Choose what to send in the filters: conference calls, journal and book calls, schools or funding.";
     else {  // 09.12 (Dan): one line in the email card, the kinds in the order of the sections of the email
       var parts = ks.map(function (k) { var n = per[k].length; return n + " " + (n === 1 ? KIND_ONE[k] : KIND_MANY[k]); });
       var last = parts.pop();
@@ -1204,7 +1262,8 @@ function dgSelect(index, prefs, today) {
     saveShared(p);
     $("al-clear").hidden = !(p.disc.length || p.fmt.length || p.kind.length || p.region.length ||
                              p.more.length || p.kw.length || p.jkind.length || p.jmore.length ||
-                             p.sfmt.length || p.sregion.length || p.smore.length);
+                             p.sfmt.length || p.sregion.length || p.smore.length || p.fstage.length ||
+                             p.fkind.length || p.fhost.length || p.fnat.length);
   }
   // ссылки страниц: на сайте без .html (как у кнопки «+»)
   var plus = document.querySelector("a.add-call");
@@ -1245,6 +1304,7 @@ function dgSelect(index, prefs, today) {
   $("al-clear").addEventListener("click", function () {
     // what to send stays as it is: it is not a filter
     form.querySelectorAll("input[type=checkbox]:not([name=kinds])").forEach(function (i) { i.checked = false; i.indeterminate = false; });
+    form.querySelectorAll("select").forEach(function (s) { s.value = ""; });
     kwBox.value = "";
     try { sessionStorage.removeItem(SHARE_KEY); } catch (e) {}  // и то, чего на Alerts не видно
     $("al-abs-out").querySelectorAll(".al-chip").forEach(function (b) {
@@ -1375,7 +1435,7 @@ function dgSelect(index, prefs, today) {
   $("al-sub").addEventListener("click", function () {
     var btn = this, email = $("al-email").value.trim(), msg = $("al-msg");
     if (kindsOn && !chosen(prefs()).length) {
-      say(msg, "Choose what to send first: conference calls, journal and book calls or schools.", "bad");
+      say(msg, "Choose what to send first: conference calls, journal and book calls, schools or funding.", "bad");
       return;
     }
     if (!/^[^ @]+@[^ @]+[.][^ @]+$/.test(email)) { say(msg, ERR.email, "bad"); $("al-email").focus(); return; }
@@ -1404,7 +1464,7 @@ function dgSelect(index, prefs, today) {
   $("al-save").addEventListener("click", function () {
     var btn = this, msg = $("al-msg");
     if (kindsOn && !chosen(prefs()).length) {
-      say(msg, "Choose what to send first: conference calls, journal and book calls or schools.", "bad");
+      say(msg, "Choose what to send first: conference calls, journal and book calls, schools or funding.", "bad");
       return;
     }
     btn.disabled = true;
@@ -1440,15 +1500,15 @@ function dgSelect(index, prefs, today) {
 
   // ---------- запуск ----------
   // 07.12 (Dan): the filters show as soon as the list of calls is here; the calendar and email parts wait for the server
-  var indexP = fetch("digest-index.json?v=ee7c32e262").then(function (r) { return r.ok ? r.json() : null; })
+  var indexP = fetch("digest-index.json?v=ffc41287a5").then(function (r) { return r.ok ? r.json() : null; })
     .catch(function () { return null; });
   // 09.12: the lists of the other kinds come with it (this page only); a list that does not load leaves its kind out
   var bootP = Promise.all([indexP, ixP]).then(function (all) {
     var ix = all[0];
     index = ix;
     if (!index) { say(state, "The list of calls did not load. Please reload the page.", "bad"); return; }
-    IX = {conferences: index, journals: all[1][0], schools: all[1][1]};
-    kindsOn = KINDS_PAGE && !!(IX.journals || IX.schools);
+    IX = {conferences: index, journals: all[1][0], schools: all[1][1], funding: all[1][2]};
+    kindsOn = KINDS_PAGE && !!(IX.journals || IX.schools || IX.funding);
     buildTopics();
     checks($("al-fmt"), "fmt", FMT);
     checks($("al-kind"), "kind", KINDS);
@@ -1464,6 +1524,16 @@ function dgSelect(index, prefs, today) {
       checks($("al-sfmt"), "sfmt", FMT);
       checks($("al-sregion"), "sregion", IX.schools.regions || []);
       checks($("al-smore"), "smore", Object.keys(SMORE), function (k) { return SMORE[k]; });
+    }
+    if (KINDS_PAGE && IX.funding) {  // 10.12.2026: the filters of /funding
+      var FX = IX.funding, lab = function (list) { var m = {}; (list || []).forEach(function (x) { m[x[0]] = x[1]; }); return m; };
+      var FS = lab(FX.stages), FK = lab(FX.kinds), natBox = form.querySelector('select[name="fnat"]');
+      checks($("al-fstage"), "fstage", Object.keys(FS), function (k) { return FS[k]; });
+      checks($("al-fkind"), "fkind", Object.keys(FK), function (k) { return FK[k]; });
+      checks($("al-fhost"), "fhost", FX.hosts || []);
+      (FX.nats || []).forEach(function (c) {
+        var o = document.createElement("option"); o.value = c; o.textContent = c; natBox.appendChild(o);
+      });
     }
     if (kindsOn) $("al-mail-lead").textContent = LEAD_KINDS;
     form.hidden = false; $("al-side").hidden = false;

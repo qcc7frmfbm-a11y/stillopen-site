@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-65f34af4e6ae@still-open
-DTSTAMP:20261210T202210Z
+DTSTAMP:20261210T202917Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Libertés et émancipations des individus au sein de la f

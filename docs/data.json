@@ -1,6 +1,6 @@
 {
-  "version": "0.71.1",
-  "generated_at": "2026-12-10T20:21:49+00:00",
+  "version": "0.71.2",
+  "generated_at": "2026-12-10T20:28:56+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-10",
   "license": {
@@ -8182,7 +8182,7 @@
         "travel",
         "cultural exchange"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "4f05c4a598ca",
@@ -30244,7 +30244,7 @@
         "political science",
         "history of science"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "da6dde90879a",
@@ -31504,7 +31504,7 @@
         "history",
         "comparative politics"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "f1affc1abc1c",
@@ -37944,7 +37944,7 @@
         "political science",
         "comparative politics"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "8f66025678da",
@@ -39211,7 +39211,7 @@
         "theoretical linguistics",
         "applied linguistics"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "252b2e6cb304",
@@ -51906,7 +51906,7 @@
         "cognitive science",
         "language"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "33d8e73df244",
@@ -52325,7 +52325,7 @@
         "research methods",
         "political communication"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "3b4ae11be623",
@@ -60175,7 +60175,7 @@
         "politics",
         "philosophy"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "f50b475473f2",
