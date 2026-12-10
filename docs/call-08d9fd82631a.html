@@ -109,7 +109,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
               "dataset": "conferences", "alerts": "conferences", "journals": "journals", "guide-journals": "journals",
               "stats-journals": "journals", "archive-journals": "journals", "dataset-journals": "journals",
               "alerts-journals": "journals", "schools": "schools", "guide-schools": "schools",
-              "stats-schools": "schools", "archive-schools": "schools", "match-schools": "schools",
+              "stats-schools": "schools", "stats-funding": "funding", "archive-schools": "schools", "match-schools": "schools",
               "dataset-schools": "schools", "match-journals": "journals",
               "funding": "funding", "match-funding": "funding", "guide-funding": "funding"}[seg];  // 10.12.2026: no other tab changes
   if (seg === "index" && document.body.getAttribute("data-page") !== "main") page = null;
@@ -126,6 +126,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     return;
   }
   if (page) { kind = page; try { localStorage.setItem("so-kind", page); } catch (e) {} }
+  if (kind === "funding") {  // 10.12.2026: Statistics of funding
+    var fsTab = document.querySelector('nav.tabs a[data-tab="stats"]');
+    if (fsTab) fsTab.setAttribute("href", "stats-funding" + ext);
+  }
   if (kind === "schools") {  // 08.12.2026: Open calls, Match, Check a call and Statistics have school versions
     document.querySelectorAll('nav.tabs a[data-tab="main"], a.brand-home, a.brand').forEach(function (a) {
       a.setAttribute("href", "schools" + ext);
@@ -665,7 +669,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.6 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.7 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

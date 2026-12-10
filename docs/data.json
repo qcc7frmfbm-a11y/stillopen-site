@@ -1,6 +1,6 @@
 {
-  "version": "0.71.6",
-  "generated_at": "2026-12-10T20:46:37+00:00",
+  "version": "0.71.7",
+  "generated_at": "2026-12-10T20:51:35+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-10",
   "license": {
@@ -841,6 +841,18 @@
     {
       "name": "ESCLH blog (calls for papers)",
       "url": "https://esclh.blogspot.com/"
+    },
+    {
+      "name": "Grants and fellowships of more foundations, learned societies, institutes and agencies (the schemes' own pages)",
+      "url": "https://aabs-balticstudies.org/grants-fellowships/baltic-language-learning-grants/"
+    },
+    {
+      "name": "UNIMI Journals (calls for papers)",
+      "url": "https://riviste.unimi.it/"
+    },
+    {
+      "name": "SIRIO UniTo journals (calls for papers)",
+      "url": "https://ojs.unito.it/"
     }
   ],
   "discipline_groups": [
