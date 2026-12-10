@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6159e69137a2@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: New frontiers in dispersive integrable equations
-DESCRIPTION:Event: 10–14 May 2027\nhttps://aimath.org/workshops/dispersiv
- eint/\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 10–14 May 2027\nCity: American Institute of Mathematic
+ s\nhttps://aimath.org/workshops/dispersiveint/\nAlways check the details o
+ n the organizer's website.
 URL:https://aimath.org/workshops/dispersiveint/
 BEGIN:VALARM
 ACTION:DISPLAY

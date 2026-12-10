@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-c7c9eb504212@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Deadline: Bicentenaire de la Société des concerts du Conservatoir
  e
-DESCRIPTION:Event: 18 March 2028\nCity: Paris\nFormat: In person\nhttps://c
- alenda.org/1449429\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 16–18 March 2028\nCity: Paris\nFormat: In person\nhttp
+ s://calenda.org/1449429\nAlways check the details on the organizer's websi
+ te.
 URL:https://calenda.org/1449429
 BEGIN:VALARM
 ACTION:DISPLAY

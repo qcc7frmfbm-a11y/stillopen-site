@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-65f34af4e6ae@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Libertés et émancipations des individus au sein de la f
  amille et de la vie privée
-DESCRIPTION:https://calenda.org/1447792\nAlways check the details on the or
- ganizer's website.
+DESCRIPTION:Event: 6–9 July 2027\nCity: Tours\nhttps://calenda.org/144779
+ 2\nAlways check the details on the organizer's website.
 URL:https://calenda.org/1447792
 BEGIN:VALARM
 ACTION:DISPLAY

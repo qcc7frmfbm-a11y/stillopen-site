@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-bdde29aa3e9c@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Düsseldorfer Forum Politische Kommunikation (DFPK)
-DESCRIPTION:Event: 19 March 2027\nCity: Düsseldorf\nFormat: In person\nhtt
- ps://www.dvpw.de/informationen/call-papers/details?tx_bcacademicevents_eve
- nts%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Event&tx_b
- cacademicevents_events%5Bevent%5D=2563%7D&cHash=6c59bc0da51b3f2628e10b601f
- 96ccf6\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 17–19 March 2027\nCity: Düsseldorf\nFormat: In person
+ \nhttps://www.dvpw.de/informationen/call-papers/details?tx_bcacademicevent
+ s_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Event
+ &tx_bcacademicevents_events%5Bevent%5D=2563%7D&cHash=6c59bc0da51b3f2628e10
+ b601f96ccf6\nAlways check the details on the organizer's website.
 URL:https://www.dvpw.de/informationen/call-papers/details?tx_bcacademiceven
  ts_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Even
  t&tx_bcacademicevents_events%5Bevent%5D=2563%7D&cHash=6c59bc0da51b3f2628e1

@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-5d9ca309c5a8@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Deadline: Graph homomorphism inequalities
-DESCRIPTION:Event: 21–25 June 2027\nCity: No location specified\nhttps://
- aimath.org/workshops/graphinequalities/\nAlways check the details on the o
- rganizer's website.
+DESCRIPTION:Event: 21–25 June 2027\nCity: American Institute of Mathemati
+ cs\nhttps://aimath.org/workshops/graphinequalities/\nAlways check the deta
+ ils on the organizer's website.
 URL:https://aimath.org/workshops/graphinequalities/
 BEGIN:VALARM
 ACTION:DISPLAY

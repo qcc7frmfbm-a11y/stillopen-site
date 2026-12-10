@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-38b39ad8c3ad@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: The Global War of Discourses in AI Governance
-DESCRIPTION:Event: 29 January 2027\nCity: Rennes\nFormat: Hybrid\nhttps://w
- ww.ippapublicpolicy.org/conference/icpp8-rennes-2027/29\nAlways check the 
- details on the organizer's website.
+DESCRIPTION:City: Rennes\nFormat: Hybrid\nhttps://www.ippapublicpolicy.org/
+ conference/icpp8-rennes-2027/29\nAlways check the details on the organizer
+ 's website.
 URL:https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29
 BEGIN:VALARM
 ACTION:DISPLAY

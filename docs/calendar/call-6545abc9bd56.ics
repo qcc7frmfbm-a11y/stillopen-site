@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6545abc9bd56@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Imagining Europe: Representations of European Countries i
  n Modern Korea
-DESCRIPTION:https://calenda.org/1448653\nAlways check the details on the or
- ganizer's website.
+DESCRIPTION:Event: 11–12 February 2027\nCity: La Rochelle\nFormat: Hybrid
+ \nhttps://calenda.org/1448653\nAlways check the details on the organizer's
+  website.
 URL:https://calenda.org/1448653
 BEGIN:VALARM
 ACTION:DISPLAY

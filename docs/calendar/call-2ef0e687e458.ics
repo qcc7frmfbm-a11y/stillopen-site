@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-2ef0e687e458@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: RAF Museum Lecture Series 2027-28
-DESCRIPTION:Event: 22 January 2027\nCity: Virtual\, or onsite at the Royal 
- Air Force Museum’s Midlands site\nFormat: Hybrid\nhttps://royalhistsoc.o
- rg/calendar/call-for-papers-raf-museum-lecture-series-2027-28-call-for-pap
- ers/\nAlways check the details on the organizer's website.
+DESCRIPTION:City: Virtual\, or onsite at the Royal Air Force Museum’s Mid
+ lands site\nFormat: Hybrid\nhttps://royalhistsoc.org/calendar/call-for-pap
+ ers-raf-museum-lecture-series-2027-28-call-for-papers/\nAlways check the d
+ etails on the organizer's website.
 URL:https://royalhistsoc.org/calendar/call-for-papers-raf-museum-lecture-se
  ries-2027-28-call-for-papers/
 BEGIN:VALARM

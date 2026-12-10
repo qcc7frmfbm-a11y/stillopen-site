@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-02e45dec2d04@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Journée d’étude : Appréhender les enjeux relatifs à
   la positionnalité et à la réflexivité dans les études sur les migrat
  ions et les minorités (ethno)raciales
-DESCRIPTION:https://marronnages.org/index.php/revue/issue/view/3\nAlways ch
- eck the details on the organizer's website.
+DESCRIPTION:Event: 26 February 2027\nhttps://marronnages.org/index.php/revu
+ e/issue/view/3\nAlways check the details on the organizer's website.
 URL:https://marronnages.org/index.php/revue/issue/view/3
 BEGIN:VALARM
 ACTION:DISPLAY

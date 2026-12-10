@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-cdff808e6471@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Qui parle ? Paroles\, écrits et pouvoirs des femmes dans
   la Révolution française
-DESCRIPTION:https://calenda.org/1447429\nAlways check the details on the or
- ganizer's website.
+DESCRIPTION:Event: 3–4 June 2027\nCity: Grenoble\nFormat: Hybrid\nhttps:/
+ /calenda.org/1447429\nAlways check the details on the organizer's website.
 URL:https://calenda.org/1447429
 BEGIN:VALARM
 ACTION:DISPLAY

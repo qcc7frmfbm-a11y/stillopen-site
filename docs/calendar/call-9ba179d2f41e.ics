@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9ba179d2f41e@still-open
+DTSTAMP:20261210T140836Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Annual Conference: Glasgow 2027
+DESCRIPTION:Event: 30 June – 3 July 2027\nCity: Glasgow\nFormat: Hybrid\n
+ https://sase.org/events/2027-glasgow/\nAlways check the details on the org
+ anizer's website.
+URL:https://sase.org/events/2027-glasgow/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Annual Conference: Glasgow 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Annual Conference: Glasgow 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Annual Conference: Glasgow 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-317ce6da6d94@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline: International School of Process Chemistry 2027 (ISPROCHEM
   2027)
-DESCRIPTION:Event: 26 May 2027\nCity: Gargnano\nFormat: In person\nhttps://
- www.isprochem.unimi.it/registration.html\nAlways check the details on the 
- organizer's website.
+DESCRIPTION:Event: 23–26 May 2027\nCity: Gargnano\nFormat: In person\nhtt
+ ps://www.isprochem.unimi.it/registration.html\nAlways check the details on
+  the organizer's website.
 URL:https://www.isprochem.unimi.it/registration.html
 BEGIN:VALARM
 ACTION:DISPLAY

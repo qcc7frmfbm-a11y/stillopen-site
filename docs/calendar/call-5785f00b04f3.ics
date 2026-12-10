@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-5785f00b04f3@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Deadline: Two Hundred Years of Egyptology in the Museum
-DESCRIPTION:https://calenda.org/1446549\nAlways check the details on the or
- ganizer's website.
+DESCRIPTION:Event: 15–16 December 2027\nCity: Paris\nFormat: In person\nh
+ ttps://calenda.org/1446549\nAlways check the details on the organizer's we
+ bsite.
 URL:https://calenda.org/1446549
 BEGIN:VALARM
 ACTION:DISPLAY

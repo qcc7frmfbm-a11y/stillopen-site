@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e86849ada0d7@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Deadline: From Neuroscience to Artificially Intelligent Systems
-DESCRIPTION:Event: 27 September – 1 October 2027\nCity: Montreal\nFormat:
-  Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=naisys\nAlways check
-  the details on the organizer's website.
+DESCRIPTION:Event: 27 September – 1 October 2027\nCity: Cold Spring Harbo
+ r\nFormat: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=naisys\nAl
+ ways check the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=naisys
 BEGIN:VALARM
 ACTION:DISPLAY

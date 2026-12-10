@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-5dbcd70495d9@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Deadline: Systems Immunology
-DESCRIPTION:Event: 27 April – 1 May 2027\nCity: Cambridge\, UK\nFormat: H
- ybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=sysimm\nAlways check t
- he details on the organizer's website.
+DESCRIPTION:Event: 27 April – 1 May 2027\nCity: Cold Spring Harbor\nForma
+ t: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=sysimm\nAlways che
+ ck the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=sysimm
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-d3f1efdf4702@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Brain Barriers
-DESCRIPTION:Event: 6–10 April 2027\nCity: Cold Spring Harbor\nhttps://mee
- tings.cshl.edu/meetings.aspx?meet=bbb\nAlways check the details on the org
- anizer's website.
+DESCRIPTION:Event: 6–10 April 2027\nCity: Cold Spring Harbor\nFormat: Hyb
+ rid\nhttps://meetings.cshl.edu/meetings.aspx?meet=bbb\nAlways check the de
+ tails on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=bbb
 BEGIN:VALARM
 ACTION:DISPLAY

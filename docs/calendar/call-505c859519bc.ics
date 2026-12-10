@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-505c859519bc@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: HAP’27 - Humanities at Play: 1st International Conferen
  ce on Video Games and the Humanities
-DESCRIPTION:Event: 17–18 November 2027\nCity: Portugal\nFormat: In person
- \nhttps://questhumanitiesatplay.hcommons.org/hap27/\nAlways check the deta
- ils on the organizer's website.
+DESCRIPTION:Event: 17–18 November 2027\nCity: Lisbon\nFormat: In person\n
+ https://questhumanitiesatplay.hcommons.org/hap27/\nAlways check the detail
+ s on the organizer's website.
 URL:https://questhumanitiesatplay.hcommons.org/hap27/
 BEGIN:VALARM
 ACTION:DISPLAY

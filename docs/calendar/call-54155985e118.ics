@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-54155985e118@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Deadline: Biology of Cancer: Microenvironment & Metastasis
-DESCRIPTION:Event: 16–25 September 2027\nCity: Cold Spring Harbor\nFormat
- : In person\nhttps://meetings.cshl.edu/meetings.aspx?meet=tumbio\nAlways c
- heck the details on the organizer's website.
+DESCRIPTION:Event: 21–25 September 2027\nCity: Cold Spring Harbor\nFormat
+ : Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=tumbio\nAlways chec
+ k the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=tumbio
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e55ae95188d7@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Deadline: Microbial Pathogenesis & Host Response
-DESCRIPTION:Event: 14–18 September 2027\nCity: France\nhttps://meetings.c
- shl.edu/meetings.aspx?meet=host\nAlways check the details on the organizer
- 's website.
+DESCRIPTION:Event: 14–18 September 2027\nCity: Cold Spring Harbor\nFormat
+ : Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=host\nAlways check 
+ the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=host
 BEGIN:VALARM
 ACTION:DISPLAY

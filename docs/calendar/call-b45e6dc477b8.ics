@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b45e6dc477b8@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: International Conference Kafka’s Visual Afterlives: Tex
  t-Image Relations and Transcultural Circulation
-DESCRIPTION:City: Geneva\nFormat: In person\nhttps://call-for-papers.sas.up
- enn.edu/node/110988\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 29 September – 1 October 2027\nCity: Geneva\nFormat: I
+ n person\nhttps://call-for-papers.sas.upenn.edu/node/110988\nAlways check 
+ the details on the organizer's website.
 URL:https://call-for-papers.sas.upenn.edu/node/110988
 BEGIN:VALARM
 ACTION:DISPLAY

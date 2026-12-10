@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e70dc8ebd823@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Mechanisms of Metabolic Signaling
-DESCRIPTION:Event: 17–21 May 2027\nCity: Switzerland\nhttps://meetings.cs
- hl.edu/meetings.aspx?meet=metab\nAlways check the details on the organizer
- 's website.
+DESCRIPTION:Event: 17–21 May 2027\nCity: Cold Spring Harbor\nFormat: Hybr
+ id\nhttps://meetings.cshl.edu/meetings.aspx?meet=metab\nAlways check the d
+ etails on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=metab
 BEGIN:VALARM
 ACTION:DISPLAY

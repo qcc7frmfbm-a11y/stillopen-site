@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-bcc650510c82@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Comparative (neuro)science in insects
-DESCRIPTION:Event: 13–16 April 2027\nCity: Engelberg\nhttps://meetings.em
- bo.org/event/27-insect-neuroscience\nAlways check the details on the organ
- izer's website.
+DESCRIPTION:Event: 13–16 April 2027\nCity: Engelberg\nFormat: In person\n
+ https://meetings.embo.org/event/27-insect-neuroscience\nAlways check the d
+ etails on the organizer's website.
 URL:https://meetings.embo.org/event/27-insect-neuroscience
 BEGIN:VALARM
 ACTION:DISPLAY

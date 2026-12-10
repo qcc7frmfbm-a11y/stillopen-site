@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-cfb27a7a071b@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Social Insects
-DESCRIPTION:Event: 31 March – 3 April 2027\nCity: Mainz\nhttps://meetings
- .cshl.edu/meetings.aspx?meet=insect\nAlways check the details on the organ
- izer's website.
+DESCRIPTION:Event: 31 March – 3 April 2027\nCity: Cold Spring Harbor\nFor
+ mat: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=insect\nAlways c
+ heck the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=insect
 BEGIN:VALARM
 ACTION:DISPLAY

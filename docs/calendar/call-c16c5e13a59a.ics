@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-c16c5e13a59a@still-open
-DTSTAMP:20261210T124541Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
+DTSTAMP:20261210T140836Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: ESEB 2027 Hub Congress
 DESCRIPTION:Event: 16–20 August 2027\nCity: Gothenburg\, Istanbul\, Londo
  n\, Munich\nFormat: Hybrid\nhttps://eseb2027.org/\nAlways check the detail

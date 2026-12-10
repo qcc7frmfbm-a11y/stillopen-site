@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-f578599a16ed@still-open
-DTSTAMP:20261210T124541Z
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270623
+DTSTAMP:20261210T140836Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
 SUMMARY:Deadline: Peroxisomes across eukaryotes: diversity in biogenesis\, 
  structure and function
 DESCRIPTION:Event: 5–9 September 2027\nCity: Szeged\nFormat: In person\nh

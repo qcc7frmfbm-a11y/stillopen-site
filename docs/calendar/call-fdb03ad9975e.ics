@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-fdb03ad9975e@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: BAVS 2027
-DESCRIPTION:City: Cambridge\nFormat: In person\nhttps://victorianist.wordpr
- ess.com/2026/11/30/bavs-2027-anglia-ruskin-university-cambridge-25-27-augu
- st-2027/\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 25–27 August 2027\nCity: Cambridge\nFormat: In person\
+ nhttps://victorianist.wordpress.com/2026/11/30/bavs-2027-anglia-ruskin-uni
+ versity-cambridge-25-27-august-2027/\nAlways check the details on the orga
+ nizer's website.
 URL:https://victorianist.wordpress.com/2026/11/30/bavs-2027-anglia-ruskin-u
  niversity-cambridge-25-27-august-2027/
 BEGIN:VALARM

@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-2ed104fd3474@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Deadline: Biology of Genomes
-DESCRIPTION:Event: 11–15 May 2027\nCity: Chicago\nFormat: Hybrid\nhttps:/
- /meetings.cshl.edu/meetings.aspx?meet=genome\nAlways check the details on 
- the organizer's website.
+DESCRIPTION:Event: 11–15 May 2027\nCity: Cold Spring Harbor\nFormat: Hybr
+ id\nhttps://meetings.cshl.edu/meetings.aspx?meet=genome\nAlways check the 
+ details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=genome
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-7ca095662500@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Deadline: Habiter le geste : le corps narrateur
-DESCRIPTION:Event: 5 November 2027\nCity: Rome\nFormat: In person\nhttps://
- www.fabula.org/actualites/138326/habiter-le-geste-le-corps-narrateur.html\
- nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 3–5 November 2027\nCity: Rome\nFormat: In person\nhttp
+ s://www.fabula.org/actualites/138326/habiter-le-geste-le-corps-narrateur.h
+ tml\nAlways check the details on the organizer's website.
 URL:https://www.fabula.org/actualites/138326/habiter-le-geste-le-corps-narr
  ateur.html
 BEGIN:VALARM

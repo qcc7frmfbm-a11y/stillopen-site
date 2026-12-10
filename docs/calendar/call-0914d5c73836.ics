@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-0914d5c73836@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Ubiquitin and Ubiquitin-Like Modifiers: Mechanisms\, Biol
  ogy\, and Therapeutics
-DESCRIPTION:Event: 15–19 March 2027\nCity: Lausanne\, Switzerland\nhttps:
- //meetings.cshl.edu/meetings.aspx?meet=ubiq\nAlways check the details on t
- he organizer's website.
+DESCRIPTION:Event: 15–19 March 2027\nCity: Cold Spring Harbor\nFormat: Hy
+ brid\nhttps://meetings.cshl.edu/meetings.aspx?meet=ubiq\nAlways check the 
+ details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=ubiq
 BEGIN:VALARM
 ACTION:DISPLAY

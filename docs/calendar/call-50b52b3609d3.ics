@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-50b52b3609d3@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: XXVIe colloque d'archéométrie du GMPCA
-DESCRIPTION:https://calenda.org/1449609\nAlways check the details on the or
- ganizer's website.
+DESCRIPTION:Event: 31 May – 4 June 2027\nCity: Aix-en-Provence\nFormat: I
+ n person\nhttps://calenda.org/1449609\nAlways check the details on the org
+ anizer's website.
 URL:https://calenda.org/1449609
 BEGIN:VALARM
 ACTION:DISPLAY

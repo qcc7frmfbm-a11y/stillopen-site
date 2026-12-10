@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b4510f90199c@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Deadline: Ecoterrorism: Discourses\, Fictions\, Representations
-DESCRIPTION:Event: 7–8 June 2028\nhttps://calenda.org/1447943\nAlways che
- ck the details on the organizer's website.
+DESCRIPTION:Event: 7–8 June 2028\nCity: Amiens\nhttps://calenda.org/14479
+ 43\nAlways check the details on the organizer's website.
 URL:https://calenda.org/1447943
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-81b3c6fa942e@still-open
-DTSTAMP:20261210T124541Z
+DTSTAMP:20261210T140836Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Wandering Theologies
-DESCRIPTION:https://calenda.org/1447657\nAlways check the details on the or
- ganizer's website.
+DESCRIPTION:Event: 16–18 March 2028\nhttps://calenda.org/1447657\nAlways 
+ check the details on the organizer's website.
 URL:https://calenda.org/1447657
 BEGIN:VALARM
 ACTION:DISPLAY
