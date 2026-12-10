@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e7237ed65a15@still-open
-DTSTAMP:20261210T181411Z
+DTSTAMP:20261210T181500Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: School on Synchrotron Light Sources and Their Application

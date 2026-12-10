@@ -12,6 +12,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="style.css?v=bd48250a70"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }</style>
+<style>.alerts .al-intro { margin: 0; }
+@media (max-width: 860px) {
+  .alerts .al-grid > .al-side:not([hidden]) { display: contents; }
+  .alerts .al-grid > .al-side > #al-mail, .alerts .al-grid > .al-side > #al-soon,
+  .alerts .al-grid > .al-side > #al-mail[hidden] ~ #al-cal { order: -1; }
+}</style>
 <link rel="canonical" href="https://stillopen.org/alerts">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -599,9 +606,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </script>
 
 <main class="stats guide alerts">
-  <section class="chart method al-intro">
-    <h2>New calls by email or in your calendar</h2>
-    <p>Pick topics, keywords, format or region. Get the open calls that fit by email, every week, two weeks or month, or subscribe to a calendar of their deadlines.</p>
+  <section class="al-intro">
+    <h2 class="kinds-line">New calls by email or in your calendar</h2>
     <p class="al-state" id="al-state" role="status" hidden></p>
     <noscript><p class="muted">This page needs JavaScript. You can still add a single deadline to your
       calendar from its card, or subscribe to a whole area below.</p></noscript>
@@ -609,8 +615,6 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
   <div class="al-grid">
   <form class="chart method al-form" id="al-form" hidden>
-    <h2>Your filters</h2>
-    <p class="muted">Leave a group empty to keep everything in it. The numbers show how many open calls fit right now.</p>
     <p class="al-clear-row"><button type="button" class="pill" id="al-clear" hidden>Clear all filters</button></p>
     <!-- 09.12 (Dan): one email of several kinds; topics and keywords are shared, every kind has its own filters;
          the filters of the chosen kinds come first, topics and keywords after them -->
@@ -708,7 +712,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.70.1 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

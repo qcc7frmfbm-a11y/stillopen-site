@@ -15,6 +15,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="stylesheet" href="style.css?v=bd48250a70"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers">
 
+<style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }</style>
 <link rel="canonical" href="https://stillopen.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -825,6 +826,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <main>
 <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences" aria-current="page">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools">Schools</a></nav>
+  <h2 class="kinds-line">Calls for papers for conferences and workshops</h2>
 <!-- annual-link --><p class="annual-link">6 annual meetings have no open call yet. <a href="annual">See when their calls are expected</a>.</p><!-- /annual-link -->
   <!-- 07.12 (Dan): one row of short links instead of three paragraphs. 10.12 (Dan): a verb for each (03:27:
        no icons): Match, Alerts (email and calendar), Check a call (the predatory check). On a phone the row stays
@@ -1176,7 +1178,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.70.1 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1215,7 +1217,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=bbe7c2bd57"></script>
+<script src="data.js?v=82fe477729"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

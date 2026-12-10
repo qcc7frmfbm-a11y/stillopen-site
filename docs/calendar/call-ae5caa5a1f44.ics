@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ae5caa5a1f44@still-open
-DTSTAMP:20261210T181411Z
+DTSTAMP:20261210T181500Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: The Biennial Conference of the Asian Network for the Phil
