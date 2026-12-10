@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-4113cad88755@still-open
-DTSTAMP:20261210T110052Z
+DTSTAMP:20261210T110141Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Centering the Human in Networked Activism: Care\, Vulnera

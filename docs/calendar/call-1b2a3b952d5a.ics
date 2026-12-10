@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-1b2a3b952d5a@still-open
-DTSTAMP:20261210T110052Z
+DTSTAMP:20261210T110141Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: 77th Annual Meeting of the New Mexico-Texas Philosophical

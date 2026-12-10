@@ -1221,6 +1221,7 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 }
 .entry .flags { margin: 6px 0 0; }
 .entry .ext-note { margin: 6px 0 0; font-size: .85rem; color: var(--muted); }
+.entry .sf-q { font-size: .85rem; color: var(--muted); }
 .entry .ext-note a { color: inherit; text-decoration: underline; }
 .entry .match { margin: 8px 0 0; }
 .entry .more { margin: 8px 0 0; }

@@ -12,7 +12,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=43a69ca831"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=a5498388a7"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Describe what you want to learn and find summer and winter schools, methods courses and training that fit, filtered by level, dates, format, fees and grants.">
 
 <style>#g-kind { display: none; }
@@ -920,7 +920,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.68.4 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.69.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -959,7 +959,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data-schools.js?v=19f2d4f2d4"></script>
+<script src="data-schools.js?v=cdd17b5cd4"></script>
 <script src="match-words-schools.js?v=ddd61e8aaa"></script>
 <script>
 "use strict";
@@ -993,7 +993,7 @@ function fmtDate(s) {
 
 function fmtRange(a, b) {
   if (!a && !b) return "dates not specified";
-  if (!b || a === b) return fmtDate(a || b);
+  if (!a || !b || a === b) return fmtDate(a || b);  // one date known: only it, as _fmt_range_ru (10.12.2026)
   const da = parseISO(a), db = parseISO(b);
   if (da && db && da.getMonth() === db.getMonth() && da.getFullYear() === db.getFullYear())
     return `${da.getDate()}–${db.getDate()} ${MONTHS[db.getMonth()]} ${db.getFullYear()}`;
@@ -1227,7 +1227,10 @@ function cardFacts(c) {
   const fee = fmtFee(c);
   if (fee === "free") out.push("Free to attend");
   else if (fee) out.push(`Fee ${fee}`);
-  if (c.travel_support === true) out.push("Travel grants available");
+  const sf = c.school_facts || {};
+  if (sf.aid_label) out.push(sf.aid_label);  // school_facts.py (10.12.2026)
+  else if (c.travel_support === true) out.push("Travel grants available");
+  if (sf.ects) out.push(sf.ects);
   const ef = eligFacts(c.eligibility);
   const aud = AUDIENCE_LABEL[c.audience];
   if (ef.length) out.push(...ef);
@@ -1283,7 +1286,22 @@ function cardDetails(c) {
     box.appendChild(fr);
   }
   // финансовая помощь – всегда: предложена (и ссылка на все такие призывы), нет или не сказано
-  const fin = el("div", "row fin" + (c.travel_support === true ? " yes" : ""));
+  // school_facts.py (10.12.2026): ECTS and aid named in the text of a school call, with the sentence
+  const sf = c.school_facts || {};
+  const sfQuote = (box2, q) => {
+    if (!q) return;
+    box2.appendChild(document.createElement("br"));
+    box2.appendChild(el("span", "sf-q", "“" + q + "”"));
+  };
+  if (sf.ects) {
+    const cr = el("div", "row r-ects");
+    cr.appendChild(el("span", "label", "Credits"));
+    const cv = el("span", "value", sf.ects + (sf.ects_awarded_by ? ", awarded by " + sf.ects_awarded_by : ""));
+    sfQuote(cv, sf.ects_quote);
+    cr.appendChild(cv);
+    box.appendChild(cr);
+  }
+  const fin = el("div", "row fin" + (c.travel_support === true || sf.aid_label ? " yes" : ""));
   const fl = el("span", "label");
   const ico = el("span", "fin-ico");
   ico.setAttribute("aria-hidden", "true");
@@ -1292,8 +1310,10 @@ function cardDetails(c) {
   if (fh !== fl) { fh.href = "?more=travel"; fh.title = "Show all calls that offer financial support"; fl.appendChild(fh); }
   fh.appendChild(ico);
   fh.appendChild(document.createTextNode("Financial support"));
-  const fv = el("span", "value", c.travel_support === true ? "Travel grants, bursaries or fee waivers offered"
+  const fv = el("span", "value", sf.aid_label ? sf.aid_label
+    : c.travel_support === true ? "Travel grants, bursaries or fee waivers offered"
     : c.travel_support === false ? "Not offered" : "Not stated in the call");
+  if (sf.aid_label) sfQuote(fv, sf.aid_quote);
   if (c.travel_support === true) {
     fv.appendChild(document.createElement("br"));
     const a = el("a", "aid", "Show all calls that offer it");
