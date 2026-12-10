@@ -2215,3 +2215,5 @@ main .annual-link:not(#_) { margin: 0 0 8px; line-height: 1.45; }
 main p, main li, main dd, main td, main h1, main h2, main h3 { overflow-wrap: break-word; }
 #suggest-addr, #source-addr, .ds-get a.pill { overflow-wrap: anywhere; white-space: normal; max-width: 100%; }
 .ds-get a.pill { height: auto; min-height: 34px; text-align: center; }
+/* Alerts: the Change button of each kind, a 24 px tap target (10.12.2026) */
+.alerts .al-kind-h .al-kfs .al-fbtn:not(#_) { min-height: 24px; display: inline-flex; align-items: center; vertical-align: middle; }
