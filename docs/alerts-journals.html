@@ -24,6 +24,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
   .alerts .al-grid > .al-side > #al-mail, .alerts .al-grid > .al-side > #al-soon,
   .alerts .al-grid > .al-side > #al-mail[hidden] ~ #al-cal { order: -1; }
 }</style>
+<style>.alerts .al-priv { font-size: .82rem; margin: 6px 0 0; }</style>
 <link rel="canonical" href="https://stillopen.org/alerts-journals">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -878,8 +879,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     </div>
     <div id="al-captcha"></div>
     <p class="al-msg" id="al-msg" role="status"></p>
-    <p class="muted">We keep your address and these filters, nothing else, only to send the digest. Every
-      email has a link to change the filters and a one-click unsubscribe, which deletes your address.</p>
+    <p class="muted al-priv"><a href="privacy">Privacy</a></p>
   </section>
 
   <section class="chart method al-out" id="al-cal" hidden>
@@ -908,7 +908,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.5 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.6 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1567,6 +1567,14 @@ function dgSelect(index, prefs, today) {
   $("al-email").addEventListener("focus", loadTurnstile);
   $("al-sub").addEventListener("click", function () {
     var btn = this, email = $("al-email").value.trim(), msg = $("al-msg");
+    // 10.12.2026 (Dan 20:43): no Subscribe without a filter: a topic, a keyword or a filter of a kind
+    var anyF = form.querySelector("input[type=checkbox]:checked:not([name=kinds])") || kwBox.value.trim() ||
+      Array.prototype.some.call(form.querySelectorAll("select"), function (s) { return !!s.value; });
+    if (!anyF) {
+      say(msg, "Choose your filters first: tick topics or the filters of a kind, or add keywords. Without "
+        + "them the email would bring every new call.", "bad");
+      return;
+    }
     if (kindsOn && !chosen(prefs()).length) {
       say(msg, "Choose what to send first: conference calls, journal and book calls or schools.", "bad");
       return;
