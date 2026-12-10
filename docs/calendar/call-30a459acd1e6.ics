@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-30a459acd1e6@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Deadline: Eukaryotic DNA Replication & Genome Maintenance
-DESCRIPTION:Event: 7–11 September 2027\nFormat: Hybrid\nhttps://meetings.
- cshl.edu/meetings.aspx?meet=dnarep\nAlways check the details on the organi
- zer's website.
+DESCRIPTION:Event: 7–11 September 2027\nCity: Cold Spring Harbor\nFormat:
+  Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=dnarep\nAlways check
+  the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=dnarep
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-95e22f2db9d2@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Fifty Years of Molecular Neuroscience: From Channels to O
  ptogenetics
-DESCRIPTION:Event: 14–17 April 2027\nCity: Cold Spring Harbor\, New York\
- nhttps://meetings.cshl.edu/meetings.aspx?meet=biohist\nAlways check the de
- tails on the organizer's website.
+DESCRIPTION:Event: 14–17 April 2027\nCity: Cold Spring Harbor\nFormat: Hy
+ brid\nhttps://meetings.cshl.edu/meetings.aspx?meet=biohist\nAlways check t
+ he details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=biohist
 BEGIN:VALARM
 ACTION:DISPLAY

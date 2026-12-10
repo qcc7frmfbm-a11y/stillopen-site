@@ -1,6 +1,6 @@
 {
-  "version": "0.69.8",
-  "generated_at": "2026-12-10T16:15:05+00:00",
+  "version": "0.70.0",
+  "generated_at": "2026-12-10T18:13:42+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-10",
   "license": {
@@ -793,6 +793,50 @@
     {
       "name": "Grants and fellowships of SSHRC, the British Academy, Wellcome and Leverhulme (the schemes' own pages)",
       "url": "https://sshrc-crsh.canada.ca/en/funding/opportunities.aspx"
+    },
+    {
+      "name": "University of Groningen (summer and winter schools)",
+      "url": "https://www.rug.nl/education/summer-winter-schools/sorted-by-alphabet/check-out-all-courses-a-z"
+    },
+    {
+      "name": "Sapienza University of Rome (summer and winter schools)",
+      "url": "https://www.uniroma1.it/it/pagina/elenco-summer-winter-school"
+    },
+    {
+      "name": "University of Pisa (summer schools)",
+      "url": "https://www.unipi.it/didattica/corsi/summer-schools/"
+    },
+    {
+      "name": "University of Amsterdam Summer School",
+      "url": "https://www.uva.nl/en/summerschool/summer-programmes"
+    },
+    {
+      "name": "University of Ljubljana (summer schools)",
+      "url": "https://www.uni-lj.si/en/study/summer-schools"
+    },
+    {
+      "name": "University of Vienna (summer and winter schools)",
+      "url": "https://international.univie.ac.at/univie-summer/winter-schools/"
+    },
+    {
+      "name": "EMBO (practical and lecture courses)",
+      "url": "https://www.embo.org/conferences-training/"
+    },
+    {
+      "name": "FENS (training events and schools)",
+      "url": "https://www.fens.org/news-activities/fens-and-societies-calendar"
+    },
+    {
+      "name": "Wellcome Connecting Science (courses)",
+      "url": "https://coursesandconferences.wellcomeconnectingscience.org/our-events/courses/"
+    },
+    {
+      "name": "Cold Spring Harbor Laboratory (courses)",
+      "url": "https://meetings.cshl.edu/courseshome.aspx"
+    },
+    {
+      "name": "EvolDir (workshops and courses)",
+      "url": "https://evoldir.net/django/posts/workshops-courses/"
     }
   ],
   "discipline_groups": [
@@ -15836,8 +15880,8 @@
       "event_start": "2027-03-01",
       "event_end": "2027-03-04",
       "submission_deadline": "2027-01-08",
-      "location": "Cold Spring Harbor Laboratory",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 1.0,
@@ -15845,7 +15889,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -15917,7 +15961,7 @@
       "event_start": "2027-03-09",
       "event_end": "2027-03-13",
       "submission_deadline": "2027-01-08",
-      "location": "Cold Spring Harbor Laboratory",
+      "location": "Cold Spring Harbor",
       "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
@@ -15929,7 +15973,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -20335,8 +20379,8 @@
       "event_start": "2027-03-22",
       "event_end": "2027-03-25",
       "submission_deadline": "2027-01-15",
-      "location": "Cold Spring Harbor Laboratory",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.983,
@@ -20346,7 +20390,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -27206,8 +27250,8 @@
       "event_start": "2027-04-14",
       "event_end": "2027-04-17",
       "submission_deadline": "2027-01-29",
-      "location": "Cold Spring Harbor, New York",
-      "format": null,
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.967,
@@ -27217,7 +27261,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -41384,8 +41428,8 @@
       "event_start": "2027-05-24",
       "event_end": "2027-05-28",
       "submission_deadline": "2027-03-05",
-      "location": "Chicago",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.967,
@@ -41395,7 +41439,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -41811,7 +41855,7 @@
       "event_end": "2027-06-05",
       "submission_deadline": "2027-03-12",
       "location": "Cold Spring Harbor",
-      "format": "In person",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.983,
@@ -41822,7 +41866,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -47251,7 +47295,7 @@
       "event_start": "2027-07-22",
       "event_end": "2027-07-25",
       "submission_deadline": "2027-05-07",
-      "location": "Cold Spring Harbor Laboratory",
+      "location": "Cold Spring Harbor",
       "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
@@ -47263,7 +47307,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -47779,8 +47823,8 @@
       "event_start": "2027-08-17",
       "event_end": "2027-08-21",
       "submission_deadline": "2027-05-28",
-      "location": "Cold Spring Harbor Laboratory",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 1.0,
@@ -47790,7 +47834,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -48642,8 +48686,8 @@
       "event_start": "2027-08-31",
       "event_end": "2027-09-04",
       "submission_deadline": "2027-06-11",
-      "location": "Cold Spring Harbor Laboratory",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 1.0,
@@ -48652,7 +48696,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -49262,7 +49306,7 @@
       "event_start": "2027-09-07",
       "event_end": "2027-09-11",
       "submission_deadline": "2027-06-18",
-      "location": null,
+      "location": "Cold Spring Harbor",
       "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
@@ -49282,8 +49326,8 @@
           "published_date": null
         }
       ],
-      "country": null,
-      "region": null,
+      "country": "United States",
+      "region": "North America",
       "fee_min": null,
       "fee_max": 2560.0,
       "fee_currency": "USD",
@@ -49680,8 +49724,8 @@
       "event_start": "2027-10-05",
       "event_end": "2027-10-09",
       "submission_deadline": "2027-07-16",
-      "location": "Cold Spring Harbor Laboratory",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 1.0,
@@ -49691,7 +49735,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -49765,7 +49809,7 @@
       "event_start": "2027-10-13",
       "event_end": "2027-10-16",
       "submission_deadline": "2027-07-23",
-      "location": "Cold Spring Harbor Laboratory",
+      "location": "Cold Spring Harbor",
       "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
@@ -49775,7 +49819,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -49928,8 +49972,8 @@
       "event_start": "2027-10-19",
       "event_end": "2027-10-22",
       "submission_deadline": "2027-07-30",
-      "location": "Cold Spring Harbor Laboratory, New York",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.983,
@@ -49938,7 +49982,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -50006,8 +50050,8 @@
       "event_start": "2027-10-27",
       "event_end": "2027-10-30",
       "submission_deadline": "2027-08-06",
-      "location": "Cold Spring Harbor Laboratory",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 1.0,
@@ -50015,7 +50059,7 @@
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -50083,7 +50127,7 @@
       "event_end": "2027-11-05",
       "submission_deadline": "2027-08-13",
       "location": "Cold Spring Harbor",
-      "format": "In person",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.967,
@@ -50094,7 +50138,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -50164,8 +50208,8 @@
       "event_start": "2027-11-10",
       "event_end": "2027-11-13",
       "submission_deadline": "2027-08-20",
-      "location": "Cold Spring Harbor Laboratory, New York",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.983,
@@ -50173,7 +50217,7 @@
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -50243,8 +50287,8 @@
       "event_start": "2027-11-17",
       "event_end": "2027-11-20",
       "submission_deadline": "2027-08-27",
-      "location": "Cold Spring Harbor Laboratory, New York",
-      "format": "In person",
+      "location": "Cold Spring Harbor",
+      "format": "Hybrid",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.983,
@@ -50254,7 +50298,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -50329,7 +50373,7 @@
       "event_start": "2027-12-01",
       "event_end": "2027-12-04",
       "submission_deadline": "2027-09-10",
-      "location": "Cold Spring Harbor Laboratory",
+      "location": "Cold Spring Harbor",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -50341,7 +50385,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -53742,7 +53786,7 @@
       "event_start": "2026-12-07",
       "event_end": "2026-12-10",
       "submission_deadline": "2026-10-09",
-      "location": "Cold Spring Harbor Laboratory",
+      "location": "Cold Spring Harbor",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -53752,7 +53796,7 @@
         "location"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {

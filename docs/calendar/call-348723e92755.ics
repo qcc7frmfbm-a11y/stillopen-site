@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-348723e92755@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Deadline: Advances in Brain Tumor Research & Therapy
-DESCRIPTION:Event: 22–25 July 2027\nCity: Cold Spring Harbor Laboratory\n
- Format: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=btumor\nAlway
- s check the details on the organizer's website.
+DESCRIPTION:Event: 22–25 July 2027\nCity: Cold Spring Harbor\nFormat: Hyb
+ rid\nhttps://meetings.cshl.edu/meetings.aspx?meet=btumor\nAlways check the
+  details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=btumor
 BEGIN:VALARM
 ACTION:DISPLAY

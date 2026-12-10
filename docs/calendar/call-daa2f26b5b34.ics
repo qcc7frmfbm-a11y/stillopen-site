@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-daa2f26b5b34@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Deadline: Neurobiology of Drosophila
-DESCRIPTION:Event: 5–9 October 2027\nCity: Cold Spring Harbor Laboratory\
- nFormat: In person\nhttps://meetings.cshl.edu/meetings.aspx?meet=dros\nAlw
- ays check the details on the organizer's website.
+DESCRIPTION:Event: 5–9 October 2027\nCity: Cold Spring Harbor\nFormat: Hy
+ brid\nhttps://meetings.cshl.edu/meetings.aspx?meet=dros\nAlways check the 
+ details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=dros
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -282,10 +282,10 @@
     }));
     group("Calls", calls.map(function (c) {
       // сначала срок (на телефоне строка обрезается), потом организатор и место
-      var meta = [c.s === "open" ? (c.dl ? "Deadline " + day(c.dl) : "Open, no deadline given")
+      var meta = [c.s === "soon" ? "Not open yet, " + c.x : c.s === "open" ? (c.dl ? "Deadline " + day(c.dl) : "Open, no deadline given")
                   : c.s === "closed" ? "Deadline passed" : (c.es ? "Took place " + day(c.es) : "Took place")];
       meta = meta.concat([c.o, [c.l, c.c].filter(Boolean).join(", ")].filter(Boolean));
-      return item("call-" + c.id + ext, c.t, meta.join(" · "), toks);
+      return item(c.u ? c.u.replace(".html", ext) : "call-" + c.id + ext, c.t, meta.join(" · "), toks);
     }));
     if (!items.length) {
       status.textContent = "Nothing found for “" + q.trim() + "”.";

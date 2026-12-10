@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-d956a8393651@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:Deadline: Immune Engineering & Cellular Immunotherapy
-DESCRIPTION:Event: 13–16 October 2027\nCity: Cold Spring Harbor Laborator
- y\nFormat: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=immeng\nAl
- ways check the details on the organizer's website.
+DESCRIPTION:Event: 13–16 October 2027\nCity: Cold Spring Harbor\nFormat: 
+ Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=immeng\nAlways check 
+ the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=immeng
 BEGIN:VALARM
 ACTION:DISPLAY

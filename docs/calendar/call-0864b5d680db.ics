@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-0864b5d680db@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Nucleic Acid Therapies
-DESCRIPTION:Event: 22–25 March 2027\nCity: Cold Spring Harbor Laboratory\
- nFormat: In person\nhttps://meetings.cshl.edu/meetings.aspx?meet=nat\nAlwa
- ys check the details on the organizer's website.
+DESCRIPTION:Event: 22–25 March 2027\nCity: Cold Spring Harbor\nFormat: Hy
+ brid\nhttps://meetings.cshl.edu/meetings.aspx?meet=nat\nAlways check the d
+ etails on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=nat
 BEGIN:VALARM
 ACTION:DISPLAY

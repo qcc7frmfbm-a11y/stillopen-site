@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
-<title>Schools that open every year | Still Open</title>
-<meta name="description" content="Schools that open every year: the deadline to expect from past years, until the call is out. Updated daily.">
+<title>Schools not open yet | Still Open</title>
+<meta name="description" content="Schools not open yet: the deadline to expect from past years, until the call is out. Updated daily.">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
@@ -26,6 +26,10 @@
   color: var(--accent); text-decoration: none; }
 .annual-page .open-now a:hover, .annual-page .hist a:hover, .annual-page .kinds-head a:hover { text-decoration: underline; }
 .annual-page h2.arch-h { margin: 22px 0 10px; font-size: 1.05rem; }
+.annual-page .open-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 16px; }
+.annual-page .open-q { font-size: .92rem; color: var(--muted); }
+.annual-page .open-switch .sect-nav { margin: 0; }
+.annual-page .entry:target { outline: 2px solid var(--accent); outline-offset: 3px; }
 .annual-link { margin: 0 0 14px; font-size: .92rem; color: var(--muted); }
 .annual-link a { color: var(--accent); text-decoration: none; }
 .annual-link a:hover { text-decoration: underline; }
@@ -33,8 +37,8 @@
 <link rel="canonical" href="https://stillopen.org/annual-schools">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
-<meta property="og:title" content="Schools that open every year | Still Open">
-<meta property="og:description" content="Schools that open every year: the deadline to expect from past years, until the call is out. Updated daily.">
+<meta property="og:title" content="Schools not open yet | Still Open">
+<meta property="og:description" content="Schools not open yet: the deadline to expect from past years, until the call is out. Updated daily.">
 <meta property="og:url" content="https://stillopen.org/annual-schools">
 <meta property="og:image" content="https://stillopen.org/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -616,7 +620,8 @@
 
 <main class="annual-page">
 <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools" aria-current="page">Schools</a></nav>
-<section class="kinds-head"><h2>Schools that open every year</h2><p>Summer and winter schools that run every year and do not take applications yet, with the deadline to expect from past years. An expected deadline is our estimate from the deadlines of past years, not announced by the organizer: check the programme page before you plan around it. When the call comes out, it moves to <a href="schools">Open calls</a>.</p></section>
+<div class="open-switch"><span class="open-q" id="open-q">Open for applications?</span><nav class="sect-nav open-nav" aria-labelledby="open-q" style="grid-template-columns: repeat(3, auto)"><a href="schools">Yes</a><a aria-current="page">Not yet</a><a href="archive-schools">Closed</a></nav></div>
+<section class="kinds-head"><h2>Schools not open yet</h2><p>Summer and winter schools that run every year and do not take applications yet, with the deadline to expect from past years. An expected deadline is our estimate from the deadlines of past years, not announced by the organizer: check the programme page before you plan around it. When the call comes out, it moves to <a href="schools">Open calls</a>.</p></section>
 <p class="muted">Nothing here yet: we list a programme once we have seen at least one of its past deadlines.</p>
 </main>
 
@@ -626,7 +631,7 @@
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.69.6 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.69.8 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

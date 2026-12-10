@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open – deadlines: Medical and health sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-1b34d97366f9@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Ovarian biology
@@ -19,7 +19,7 @@ URL:https://meetings.embo.org/event/27-ovarian-bio
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6f809fbc8a55@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: The Architecture of Healthcare: Rights\, Determinants and
@@ -35,7 +35,7 @@ URL:https://healthcare-access.tamu.edu/events/architecture-of-healthcare-ac
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-fa1991c13e0d@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
@@ -48,7 +48,7 @@ URL:http://rtg2413.med.ovgu.de/isync2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-131a5b5652bb@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Joint ICTP-IAEA Workshop on Dose Management Systems: from
@@ -62,7 +62,7 @@ URL:https://indico.ictp.it/event/11421
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e24b8ee5e4cb@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: 2027 Injury Prevention Research Summit
@@ -75,7 +75,7 @@ URL:https://injurycenter.umich.edu/2027-injury-prevention-research-summit/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2fcffdb2222c@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Call for Symposia for K-Brain 2027
@@ -87,7 +87,7 @@ URL:https://www.ksbns.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-52a77b29223e@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Targeting proteolysis at the membrane: mechanisms\, funct
@@ -101,7 +101,7 @@ URL:https://meetings.embo.org/event/27-proteolysis
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5ea3d9babe90@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Abstract Deadline
@@ -113,7 +113,7 @@ URL:https://smdm.org/civicrm/event/info/?reset=1&id=184
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8d55a7a5a077@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: FENS Regional Meeting 2027
@@ -125,7 +125,7 @@ URL:https://frm2027.org/abstracts
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ec3dfc772d3b@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: GATHER - A Convening of Patient and Family Engaged Educat
@@ -141,7 +141,7 @@ URL:https://med.stanford.edu/patientsandfamilies/gather--a-convening-of-pat
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d3f1efdf4702@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Brain Barriers
@@ -153,7 +153,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=bbb
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9a958fbb2142@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Microglia in health and disease
@@ -166,7 +166,7 @@ URL:https://meetings.embo.org/event/27-microglia
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-26f30a6ec656@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: The Future of Recovery Studies
@@ -178,7 +178,7 @@ URL:https://sites.utu.fi/readingrecovery/workshop/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8244d3a0c3a6@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: EDT 2027
@@ -190,7 +190,7 @@ URL:https://ifac-control.org/conferences/edt-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b863d0889bf1@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Lymphatic tissues and germinal centres in immune reaction
@@ -204,7 +204,7 @@ URL:https://meetings.embo.org/event/27-lymph-tissues
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-31dd47cddf7c@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Conservation and Contagion: Nature Protection\, Biodivers
@@ -219,7 +219,7 @@ URL:https://conserveglobalhealth.org/s/conserving-global-health/page/home
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e70dc8ebd823@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Mechanisms of Metabolic Signaling
@@ -232,7 +232,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=metab
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4a083f236ed1@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Deadline: Next generation cancer immunotherapy targets
@@ -246,7 +246,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSehwEBH8grbMK9t0PbXcx8j3w3jJmB
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c1bde1f36811@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
@@ -260,7 +260,7 @@ URL:http://www.senc.es
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e4b694ede3f1@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Deadline: In vitro immunology: Advanced multicellular models across
@@ -275,7 +275,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSe5ka2UvBklFThud96izlp9qvA2S-t
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-f82e0b87cfae@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: 29. Internationale Konferenz für Pflegephilosophie
@@ -287,7 +287,7 @@ URL:https://ipons2027.com/de/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a1a96e394d82@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline: Bridging the gap between clinical and academic immunologi
@@ -303,7 +303,7 @@ URL:https://www.immunology.org/events/bridging-gap-between-clinical-and-aca
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4e7864cc2ded@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline: AI x BIO
@@ -316,20 +316,20 @@ URL:https://eventswcs.eventsair.com/ai-x-bio-2027/registration
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-348723e92755@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Deadline: Advances in Brain Tumor Research & Therapy
 DESCRIPTION:Submission deadline: Advances in Brain Tumor Research & Therapy
- \nEvent: 22–25 July 2027\nCity: Cold Spring Harbor Laboratory\nFormat: H
- ybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=btumor\nAlways check t
- he details on the organizer's website.
+ \nEvent: 22–25 July 2027\nCity: Cold Spring Harbor\nFormat: Hybrid\nhttp
+ s://meetings.cshl.edu/meetings.aspx?meet=btumor\nAlways check the details 
+ on the organizer's website.
 TRANSP:TRANSPARENT
 URL:https://meetings.cshl.edu/meetings.aspx?meet=btumor
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-532df2e251ee@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Deadline: The Brain Conference on Decoding Somatosensory Ganglia: F
@@ -346,7 +346,7 @@ URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e55ae95188d7@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Deadline: Microbial Pathogenesis & Host Response
@@ -359,7 +359,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=host
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0d064e414af9@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
@@ -375,7 +375,7 @@ URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-54155985e118@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Deadline: Biology of Cancer: Microenvironment & Metastasis
@@ -388,20 +388,20 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=tumbio
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-daa2f26b5b34@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Deadline: Neurobiology of Drosophila
 DESCRIPTION:Submission deadline: Neurobiology of Drosophila\nEvent: 5–9 O
- ctober 2027\nCity: Cold Spring Harbor Laboratory\nFormat: In person\nhttps
- ://meetings.cshl.edu/meetings.aspx?meet=dros\nAlways check the details on 
- the organizer's website.
+ ctober 2027\nCity: Cold Spring Harbor\nFormat: Hybrid\nhttps://meetings.cs
+ hl.edu/meetings.aspx?meet=dros\nAlways check the details on the organizer'
+ s website.
 TRANSP:TRANSPARENT
 URL:https://meetings.cshl.edu/meetings.aspx?meet=dros
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-98db24500c3b@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Deadline: Organoids and Beyond: From Development to Disease
@@ -416,34 +416,34 @@ URL:https://eventswcs.eventsair.com/organoids-and-beyond-from-development-t
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c98b283091b5@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Deadline: Zebrafish Neurobiology
 DESCRIPTION:Submission deadline: Zebrafish Neurobiology\nEvent: 17–20 Nov
- ember 2027\nCity: Cold Spring Harbor Laboratory\, New York\nFormat: In per
- son\nhttps://meetings.cshl.edu/meetings.aspx?meet=zebra\nAlways check the 
- details on the organizer's website.
+ ember 2027\nCity: Cold Spring Harbor\nFormat: Hybrid\nhttps://meetings.csh
+ l.edu/meetings.aspx?meet=zebra\nAlways check the details on the organizer'
+ s website.
 TRANSP:TRANSPARENT
 URL:https://meetings.cshl.edu/meetings.aspx?meet=zebra
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-278c37f526b8@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Deadline: Assembloids and Complex Cell-Cell Interactions across Tis
  sues and Organs
 DESCRIPTION:Submission deadline: Assembloids and Complex Cell-Cell Interact
  ions across Tissues and Organs\nEvent: 1–4 December 2027\nCity: Cold Spr
- ing Harbor Laboratory\nFormat: In person\nhttps://meetings.cshl.edu/meetin
- gs.aspx?meet=assembl\nAlways check the details on the organizer's website.
+ ing Harbor\nFormat: In person\nhttps://meetings.cshl.edu/meetings.aspx?mee
+ t=assembl\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
 URL:https://meetings.cshl.edu/meetings.aspx?meet=assembl
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4b0e5180f7ea@still-open
-DTSTAMP:20261210T161505Z
+DTSTAMP:20261210T181342Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function

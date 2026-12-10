@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-278c37f526b8@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Deadline: Assembloids and Complex Cell-Cell Interactions across Tis
  sues and Organs
-DESCRIPTION:Event: 1–4 December 2027\nCity: Cold Spring Harbor Laboratory
- \nFormat: In person\nhttps://meetings.cshl.edu/meetings.aspx?meet=assembl\
- nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 1–4 December 2027\nCity: Cold Spring Harbor\nFormat: I
+ n person\nhttps://meetings.cshl.edu/meetings.aspx?meet=assembl\nAlways che
+ ck the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=assembl
 BEGIN:VALARM
 ACTION:DISPLAY

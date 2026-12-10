@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b1510138978a@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Deadline: Mechanisms of Eukaryotic Transcription
 DESCRIPTION:Event: 31 August – 4 September 2027\nCity: Cold Spring Harbor
-  Laboratory\nFormat: In person\nhttps://meetings.cshl.edu/meetings.aspx?me
- et=moet\nAlways check the details on the organizer's website.
+ \nFormat: Hybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=moet\nAlway
+ s check the details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=moet
 BEGIN:VALARM
 ACTION:DISPLAY

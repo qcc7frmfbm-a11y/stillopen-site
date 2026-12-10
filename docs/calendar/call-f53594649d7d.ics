@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-f53594649d7d@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: 91st Symposium: Organelles
-DESCRIPTION:Event: 1–5 June 2027\nCity: Cold Spring Harbor\nFormat: In pe
- rson\nhttps://meetings.cshl.edu/meetings.aspx?meet=symp\nAlways check the 
- details on the organizer's website.
+DESCRIPTION:Event: 1–5 June 2027\nCity: Cold Spring Harbor\nFormat: Hybri
+ d\nhttps://meetings.cshl.edu/meetings.aspx?meet=symp\nAlways check the det
+ ails on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=symp
 BEGIN:VALARM
 ACTION:DISPLAY

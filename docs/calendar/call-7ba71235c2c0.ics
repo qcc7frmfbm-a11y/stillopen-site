@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-7ba71235c2c0@still-open
-DTSTAMP:20261210T161527Z
+DTSTAMP:20261210T181411Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Deadline: Genome Informatics
-DESCRIPTION:Event: 3–5 November 2027\nCity: Cold Spring Harbor\nFormat: I
- n person\nhttps://meetings.cshl.edu/meetings.aspx?meet=info\nAlways check 
- the details on the organizer's website.
+DESCRIPTION:Event: 3–5 November 2027\nCity: Cold Spring Harbor\nFormat: H
+ ybrid\nhttps://meetings.cshl.edu/meetings.aspx?meet=info\nAlways check the
+  details on the organizer's website.
 URL:https://meetings.cshl.edu/meetings.aspx?meet=info
 BEGIN:VALARM
 ACTION:DISPLAY
