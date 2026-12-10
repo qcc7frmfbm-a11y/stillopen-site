@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-98d8a20329-2027-03-25@stillopen.org
+DTSTAMP:20261210T022745Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Check for the call: National Communication Association (NCA): Annua
+ l Convention
+DESCRIPTION:The call of National Communication Association (NCA): Annual Co
+ nvention is not out yet. From past years its deadline is expected around 2
+ 5 March 2027. Check the page: https://www.natcom.org/call-for-submissions/
+END:VEVENT
+END:VCALENDAR

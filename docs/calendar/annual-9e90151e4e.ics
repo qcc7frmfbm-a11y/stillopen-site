@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-9e90151e4e-2027-09-25@stillopen.org
+DTSTAMP:20261210T022745Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Check for the call: Western Political Science Association (WPSA): A
+ nnual Meeting
+DESCRIPTION:The call of Western Political Science Association (WPSA): Annua
+ l Meeting is not out yet. From past years its deadline is expected around 
+ 25 September 2027. Check the page: https://www.wpsanet.org/call-for-papers
+END:VEVENT
+END:VCALENDAR

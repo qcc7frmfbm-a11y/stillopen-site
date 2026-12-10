@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-64a9a95f27-2027-09-20@stillopen.org
+DTSTAMP:20261210T022745Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Check for the call: Population Association of America (PAA): Annual
+  Meeting
+DESCRIPTION:The call of Population Association of America (PAA): Annual Mee
+ ting is not out yet. From past years its deadline is expected around 20 Se
+ ptember 2027. Check the page: https://www.populationassociation.org/paa202
+ 8/call-for-papers
+END:VEVENT
+END:VCALENDAR

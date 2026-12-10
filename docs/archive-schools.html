@@ -12,7 +12,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=458b58aaee"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=43a69ca831"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Summer and winter schools, methods courses and training whose application deadline has passed, and those that already took place.">
 
 <style>#g-kind { display: none; }
@@ -755,9 +755,23 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <main>
 
-  <!-- 07.12 (Dan): one row of short links instead of three paragraphs: Match, Alerts and the guide to
-       checking a call (the screening is explained in About and on the guide page) -->
-  <p class="quick-links"><a class="ql-match" href="match">Match your paper</a><a href="alerts">Email alerts</a><a href="guide">Check a call</a></p>
+  <!-- 07.12 (Dan): one row of short links instead of three paragraphs. 10.12 (Dan): an icon and a verb for
+       each: Match, Alerts (email and calendar), Check a call (the predatory check). On a phone the row stays
+       one line and scrolls -->
+  <p class="quick-links"><a class="ql-match" href="match"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="m9 18-1.5-1.5"/><circle cx="5" cy="14" r="3"/></svg>Find calls for your paper</a><a href="alerts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>Get new calls by email or in your calendar</a><a href="guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Check a call for predatory signs</a></p>
+  <script>/* 10.12: the row fades at an edge while more of it is out of sight there (a phone) */
+  (function () {
+    var q = document.querySelector(".quick-links");
+    if (!q) return;
+    function more() {
+      q.classList.toggle("ql-more", q.scrollLeft + q.clientWidth < q.scrollWidth - 2);
+      q.classList.toggle("ql-less", q.scrollLeft > 2);
+    }
+    more();
+    q.addEventListener("scroll", more, { passive: true });
+    addEventListener("load", more);
+    if (window.ResizeObserver) new ResizeObserver(more).observe(q); else addEventListener("resize", more);
+  })();</script>
   <section class="matcher" id="matcher" hidden>
     <label for="mq"><b>Find calls for my paper</b> – paste its title and keywords (they work best) or the abstract</label>
     <textarea id="mq" rows="5"
@@ -914,7 +928,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.66.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.67.1 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -953,7 +967,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data-schools.js?v=7961b4fca1"></script>
+<script src="data-schools.js?v=b8f9b78a87"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

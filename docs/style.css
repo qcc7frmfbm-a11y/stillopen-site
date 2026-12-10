@@ -1948,8 +1948,19 @@ body[data-page="guide"] { --orange-tx: var(--red-tx); }
 .entry .rows .value a:not(.aid) { color: var(--accent); text-decoration: none; }
 .entry .rows .value a:not(.aid):hover { text-decoration: underline; }
 /* one row of short links above the list */
-.quick-links { margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; line-height: 1.5; }
+/* 10.12 (Dan): one line, an icon and a verb; on a phone it scrolls sideways instead of wrapping. The links have
+   4 px at the sides for the focus ring (the row clips what sticks out), the row's -4 px keeps the text in line;
+   contain: its one line does not widen the page on a phone (as .qchips) */
+.quick-links { margin: 0 -4px 14px; display: flex; flex-wrap: nowrap; gap: 4px 14px; font-size: .92rem; line-height: 1.5;
+  overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; contain: inline-size; }
+.quick-links::-webkit-scrollbar { display: none; }
 .quick-links a { color: var(--accent); text-decoration: none; }
+.quick-links svg { width: 1.1em; height: 1.1em; flex: none; }
+.quick-links.ql-more, .quick-links.ql-less {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--ql-l, 0px), #000 calc(100% - var(--ql-r, 0px)), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 var(--ql-l, 0px), #000 calc(100% - var(--ql-r, 0px)), transparent); }
+.quick-links.ql-less { --ql-l: 32px; }
+.quick-links.ql-more { --ql-r: 32px; }
 .quick-links a:hover { text-decoration: underline; }
 body:not([data-page="main"]) .quick-links, body[data-matcher="inline"] .quick-links .ql-match { display: none; }
 /* phones: the number of open calls is in the search field; the counter shows with a search or filters */
@@ -2084,8 +2095,9 @@ input[type="checkbox"]:disabled { opacity: .45; cursor: default; }
 input[type="checkbox"]:disabled:hover { border-color: color-mix(in srgb, var(--muted) 75%, transparent); }
 /* boxes at the top of a row (areas): no shift, their margin centres them on the first line */
 .dgroup-head input[type="checkbox"], .alerts .al-area-row input.al-acb { top: 0; }  /* their margin does it */
-/* the links above the list: a 28 px target for a finger, the row the same height */
-.quick-links a { display: inline-block; padding: 3px 0; margin: -3px 0; }
+/* the links above the list: a 28 px target for a finger; the ring inside the link, as the row clips (10.12) */
+.quick-links a { display: inline-flex; align-items: center; gap: 6px; flex: none; white-space: nowrap; padding: 3px 4px; }
+.quick-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 4px; }
 /* 08.12 (Dan): the deadline: bars of where the deadlines fall (grey; once narrowed, blue in the chosen dates),
    a little above the track so that neither the track nor the handles cover them, and the quick buttons of the
    field pages under the dates */

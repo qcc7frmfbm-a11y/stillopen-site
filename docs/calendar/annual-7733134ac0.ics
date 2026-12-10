@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-7733134ac0-2027-09-15@stillopen.org
+DTSTAMP:20261210T022745Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Check for the call: Southern Political Science Association (SPSA): 
+ Annual Meeting
+DESCRIPTION:The call of Southern Political Science Association (SPSA): Annu
+ al Meeting is not out yet. From past years its deadline is expected around
+  15 September 2027. Check the page: https://spsa.net/
+END:VEVENT
+END:VCALENDAR

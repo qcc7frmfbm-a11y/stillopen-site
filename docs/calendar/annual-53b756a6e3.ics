@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-53b756a6e3-2027-12-03@stillopen.org
+DTSTAMP:20261210T022745Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Check for the call: Association for Psychological Science (APS): An
+ nual Convention
+DESCRIPTION:The call of Association for Psychological Science (APS): Annual
+  Convention is not out yet. From past years its deadline is expected aroun
+ d 3 December 2027. Check the page: https://www.psychologicalscience.org/co
+ nventions/2028-aps-annual-convention/call-for-submissions
+END:VEVENT
+END:VCALENDAR
