@@ -724,7 +724,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       (1 or 2) comes from the <a href="https://kanalregister.hkdir.no/en" target="_blank" rel="noopener noreferrer">Norwegian Register for Scientific Journals, Series and Publishers</a> (HK-dir, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>),
       matched by ISSN; an edited volume shows the level of its publisher, matched by its exact name. Level 0
       and absence from the register are not shown: they often mean only that Norwegian scholars do not
-      publish there.</p>
+      publish there. The citation filters use OpenAlex's citations per article over the last two years; they
+      are not an impact factor, and usual values differ a lot between fields.</p>
     <p>All the models are open-source and run on our own computer: the texts are not sent to an AI
       service.</p>
     <p><b>How consistent the models are.</b> In the latest large run, the three filtering models agreed on whether a text is a call for papers with κ = 0.78 (242 texts); all three extraction models gave the same submission deadline for 87% of calls and the same start date for 88% of calls (181 calls). Agreement is not the same as accuracy: models can agree on the same mistake. A hand-checked accuracy estimate is being prepared.</p>
@@ -817,7 +818,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.68.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.68.1 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
