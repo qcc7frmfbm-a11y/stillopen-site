@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-58d381deee-2027-07-24@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Check for the call: Great Lakes Annual Meeting of Evolutionary Geno
+ mics (GLAM-EvoGen)
+DESCRIPTION:The call of Great Lakes Annual Meeting of Evolutionary Genomics
+  (GLAM-EvoGen) is not out yet. From past years its deadline is expected ar
+ ound 24 July 2027. Check the page: https://gokcumenlab.org/glam2026/
+END:VEVENT
+END:VCALENDAR

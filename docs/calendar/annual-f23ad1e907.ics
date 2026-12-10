@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-f23ad1e907-2027-10-28@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Check for the call: Annual Conference – IHEPA
+DESCRIPTION:The call of Annual Conference – IHEPA is not out yet. From pa
+ st years its deadline is expected around 28 October 2027. Check the page: 
+ https://ihepa.org
+END:VEVENT
+END:VCALENDAR

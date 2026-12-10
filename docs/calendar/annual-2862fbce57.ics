@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-2862fbce57-2027-07-31@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Check for the call: American Dialect Society (ADS): Annual Meeting
+DESCRIPTION:The call of American Dialect Society (ADS): Annual Meeting is n
+ ot out yet. From past years its deadline is expected around 31 July 2027. 
+ Check the page: 
+END:VEVENT
+END:VCALENDAR

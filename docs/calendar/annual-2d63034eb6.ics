@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-2d63034eb6-2027-12-01@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Check for the call: Bioethics and the Border: Contested Spaces
+DESCRIPTION:The call of Bioethics and the Border: Contested Spaces is not o
+ ut yet. From past years its deadline is expected around 1 December 2027. C
+ heck the page: https://docs.google.com/forms/d/e/1FAIpQLSft_vz3867ltdojenc
+ JrXmcfa2mKB2PRIBwYHGjyRT7FlaX5w/viewform?usp=preview
+END:VEVENT
+END:VCALENDAR

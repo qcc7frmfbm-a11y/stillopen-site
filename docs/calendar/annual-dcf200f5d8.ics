@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-dcf200f5d8-2027-12-04@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Check for the call: Graduate Conference at the University of Toront
+ o in History and Philosophy of Science and Technology
+DESCRIPTION:The call of Graduate Conference at the University of Toronto in
+  History and Philosophy of Science and Technology is not out yet. From pas
+ t years its deadline is expected around 4 December 2027. Check the page: 
+END:VEVENT
+END:VCALENDAR

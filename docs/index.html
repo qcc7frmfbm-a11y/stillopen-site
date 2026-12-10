@@ -12,7 +12,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=bd48250a70"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=87b8e76257"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers">
 
 <style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }
@@ -772,8 +772,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     <section class="fgroup" id="g-open">
       <h3>Open for submissions?</h3>
       <label><input type="radio" name="open" value="yes" checked> Yes</label>
-      <!-- annual-open --><label><input type="radio" name="open" value="soon"> <svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg>Not yet</label><label><input type="radio" name="open" value="no"> Closed</label><style>/* annual.py: three segments, Yes · Not yet · Closed */
-.ny-ico { flex: none; width: 15px; height: 15px; margin-right: 5px; vertical-align: -2px; }
+      <!-- annual-open --><label><input type="radio" name="open" value="soon"> Not yet</label><label><input type="radio" name="open" value="no"> Closed</label><style>/* annual.py: three segments, Yes · Not yet · Closed */
 #g-open:has(input[value="soon"]) { grid-template-columns: 1fr 1fr 1fr; }
 #g-open label:nth-of-type(3) { grid-column: 3; }
 #g-open:has(input[value="soon"]:checked)::after { transform: translateX(calc(100% + 6px)); }
@@ -830,7 +829,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
 <main>
 <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences" aria-current="page">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools">Schools</a></nav>
   <h2 class="kinds-line">Calls for papers for conferences and workshops</h2>
-<!-- annual-link --><p class="annual-link">6 annual meetings have no open call yet. <a href="annual">See when their calls are expected</a>.</p><!-- /annual-link -->
+<!-- annual-link --><p class="annual-link">30 annual conferences have no open call yet. <a href="annual">See when their calls are expected</a>.</p><!-- /annual-link -->
   <!-- 07.12 (Dan): one row of short links instead of three paragraphs. 10.12 (Dan): a verb for each (03:27:
        no icons): Match, Alerts (email and calendar), Check a call (the predatory check). On a phone the row stays
        one line and scrolls -->
@@ -987,7 +986,7 @@ window.soFitHint = function (q) {
 })();
   </script>
   <!-- annual-hits --><p class="annual-hits" id="annual-hits" hidden></p><script>(function () {  // annual.py: programmes not open yet whose name matches the search
-  var S = [{"t": "National Communication Association (NCA): Annual Convention", "u": "annual#s-98d8a20329", "x": "deadline expected around 25 March 2027"}, {"t": "Southern Political Science Association (SPSA): Annual Meeting", "u": "annual#s-7733134ac0", "x": "deadline expected around 15 September 2027"}, {"t": "Population Association of America (PAA): Annual Meeting", "u": "annual#s-64a9a95f27", "x": "deadline expected around 20 September 2027"}, {"t": "Western Political Science Association (WPSA): Annual Meeting", "u": "annual#s-9e90151e4e", "x": "deadline expected around 25 September 2027"}, {"t": "American Association of Geographers (AAG): Annual Meeting", "u": "annual#s-5146b00790", "x": "deadline expected around 15 October 2027"}, {"t": "Association for Psychological Science (APS): Annual Convention", "u": "annual#s-53b756a6e3", "x": "deadline expected around 3 December 2027"}], box = document.getElementById("annual-hits"), q = document.getElementById("q");
+  var S = [{"t": "IARCEES Annual and International Conference", "u": "annual#s-b94c83c0c9", "x": "deadline expected around 20 February 2027"}, {"t": "National Communication Association (NCA): Annual Convention", "u": "annual#s-98d8a20329", "x": "deadline expected around 25 March 2027"}, {"t": "Annual Symposium on Quantitative History", "u": "annual#s-120595a585", "x": "deadline expected around 20 April 2027"}, {"t": "North American Winter Meeting", "u": "annual#s-47069eeae3", "x": "deadline expected around 26 April 2027"}, {"t": "ASHEcon Annual Conference", "u": "annual#s-0e6109cf98", "x": "deadline expected around 30 April 2027"}, {"t": "ESPAnet Annual Conference", "u": "annual#s-74ad897203", "x": "deadline expected around 17 May 2027"}, {"t": "FLAUC Annual Meeting", "u": "annual#s-d0c5c52045", "x": "deadline expected around 16 July 2027"}, {"t": "Great Lakes Annual Meeting of Evolutionary Genomics (GLAM-EvoGen)", "u": "annual#s-58d381deee", "x": "deadline expected around 24 July 2027"}, {"t": "American Dialect Society (ADS): Annual Meeting", "u": "annual#s-2862fbce57", "x": "deadline expected around 31 July 2027"}, {"t": "Annual Meeting of the Willi Hennig Society", "u": "annual#s-476219f2cc", "x": "deadline expected around 31 August 2027"}, {"t": "Colloque annuel CEL/ELC", "u": "annual#s-a6cd6dc91e", "x": "deadline expected around 1 September 2027"}, {"t": "Southern Political Science Association (SPSA): Annual Meeting", "u": "annual#s-7733134ac0", "x": "deadline expected around 15 September 2027"}, {"t": "Population Association of America (PAA): Annual Meeting", "u": "annual#s-64a9a95f27", "x": "deadline expected around 20 September 2027"}, {"t": "Western Political Science Association (WPSA): Annual Meeting", "u": "annual#s-9e90151e4e", "x": "deadline expected around 25 September 2027"}, {"t": "American Association of Geographers (AAG): Annual Meeting", "u": "annual#s-5146b00790", "x": "deadline expected around 15 October 2027"}, {"t": "Annual African, African American, and Diaspora Studies (AAAD) Interdisciplinary Conference", "u": "annual#s-762220ef5a", "x": "deadline expected around 23 October 2027"}, {"t": "BASEES Annual Conference", "u": "annual#s-e136d33d5e", "x": "deadline expected around 24 October 2027"}, {"t": "Annual Conference – IHEPA", "u": "annual#s-f23ad1e907", "x": "deadline expected around 28 October 2027"}, {"t": "AAS-in-Asia", "u": "annual#s-f48a84deca", "x": "deadline expected around 30 October 2027"}, {"t": "Conference on Geoeconomics and New Trends in International Economics", "u": "annual#s-2db0a59352", "x": "deadline expected around 1 November 2027"}, {"t": "Conferenza annuale BISA", "u": "annual#s-db51c306c6", "x": "deadline expected around 6 November 2027"}, {"t": "Canadian Political Science Association Conference", "u": "annual#s-da9f7b5fbc", "x": "deadline expected around 10 November 2027"}, {"t": "UACES Annual Conference", "u": "annual#s-38bdb40b8c", "x": "deadline expected around 16 November 2027"}, {"t": "Alliance of Digital Humanities Organizations (ADHO): Digital Humanities", "u": "annual#s-ea8d1dc90f", "x": "deadline expected around 20 November 2027"}, {"t": "Annual Transplant Center Research Symposium", "u": "annual#s-03dadb6fee", "x": "deadline expected around 25 November 2027"}, {"t": "Southwestern Society of Mind", "u": "annual#s-42bc7281c6", "x": "deadline expected around 30 November 2027"}, {"t": "Annual Medieval Studies Student Colloquium (MSSC)", "u": "annual#s-2b061c071b", "x": "deadline expected around 1 December 2027"}, {"t": "Bioethics and the Border: Contested Spaces", "u": "annual#s-2d63034eb6", "x": "deadline expected around 1 December 2027"}, {"t": "Association for Psychological Science (APS): Annual Convention", "u": "annual#s-53b756a6e3", "x": "deadline expected around 3 December 2027"}, {"t": "Graduate Conference at the University of Toronto in History and Philosophy of Science and Technology", "u": "annual#s-dcf200f5d8", "x": "deadline expected around 4 December 2027"}], box = document.getElementById("annual-hits"), q = document.getElementById("q");
   var list = document.getElementById("list"), more = "annual";
   if (!box || !q) return;
   var COMB = new RegExp("[" + String.fromCharCode(0x300) + "-" + String.fromCharCode(0x36f) + "]", "g");
@@ -1181,7 +1180,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.6 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1220,7 +1219,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=6142ecc449"></script>
+<script src="data.js?v=f7fd0b248f"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

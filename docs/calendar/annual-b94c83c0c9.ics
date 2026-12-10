@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-b94c83c0c9-2027-02-20@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Check for the call: IARCEES Annual and International Conference
+DESCRIPTION:The call of IARCEES Annual and International Conference is not 
+ out yet. From past years its deadline is expected around 20 February 2027.
+  Check the page: https://www.iarcees.org/docs/CFP_AC_2026_Conversions.pdf
+END:VEVENT
+END:VCALENDAR

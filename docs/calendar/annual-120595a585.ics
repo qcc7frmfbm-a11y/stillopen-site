@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-120595a585-2027-04-20@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Check for the call: Annual Symposium on Quantitative History
+DESCRIPTION:The call of Annual Symposium on Quantitative History is not out
+  yet. From past years its deadline is expected around 20 April 2027. Check
+  the page: https://www.cqh.hku.hk/news/call-for-papers-the-12th-annual-sym
+ posium-on-quantitative-history/
+END:VEVENT
+END:VCALENDAR

@@ -206,8 +206,7 @@ body.bar-stuck::before { opacity: 1; }
 
 /* вкладка Match: без блока «о проекте» и строки быстрого поиска (подбор – тот же поиск);
    приглашение на подбор – только на Current */
-body[data-page="match"] .about-group,
-body[data-page="match"] #q { display: none; }
+body[data-page="match"] #q { display: none; }  /* the About pill is back on Match (10.12.2026) */
 .match-link { margin: 0 0 14px; color: var(--muted); }
 .match-link a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .match-link a:hover { text-decoration: underline; }
@@ -2186,3 +2185,33 @@ input[type="checkbox"]:disabled:hover { border-color: color-mix(in srgb, var(--m
 .about-page .team li { margin: 0; }
 .about-page .letter { max-width: 46rem; }
 .about-page .letter p { max-width: none; }
+
+/* ---- Phone layout guard (10.12.2026) ----
+   One switch of kinds on every page (lists, Match, Check a call, Statistics, Archive, Dataset, Not yet pages):
+   one row in the main page's order, as many equal segments as there are kinds, never two rows. ":not(#_)" lifts
+   these rules over the older per-page ones (guide-kinds, guide-kinds3/4, 1.3fr on the lists) without !important.
+   check_layout.py fails the publish when a page is wider than the screen or a switch has two rows. */
+.sect-nav.kinds-nav:not(#_) {
+  grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(max-content, 1fr);
+  width: max-content; max-width: 100%;
+}
+.sect-nav.kinds-nav:not(#_) a { padding: 0 18px; white-space: nowrap; }
+@media (min-width: 761px) {
+  .layout > main > .sect-nav.kinds-nav:not(#_) { width: 444px; }  /* lists: as wide as the tab bar's row */
+  .layout > main > .sect-nav.kinds-nav:not(#_) a { padding: 0 8px; }
+}
+@media (max-width: 480px) {
+  .sect-nav.kinds-nav:not(#_) { width: 100%; }
+  .sect-nav.kinds-nav:not(#_) a { padding: 0 6px; }
+}
+@media (max-width: 374px) {
+  .sect-nav.kinds-nav:not(#_) a { padding: 0 3px; font-size: .8rem; letter-spacing: -.01em; }
+}
+/* the text lines under the switch: one left edge, one rhythm */
+main h2.kinds-line:not(#_) { padding: 0; margin: 0 0 8px; }
+main .annual-link:not(#_) { margin: 0 0 8px; line-height: 1.45; }
+/* long words and addresses wrap instead of widening the page */
+.layout > main, main { min-width: 0; }
+main p, main li, main dd, main td, main h1, main h2, main h3 { overflow-wrap: break-word; }
+#suggest-addr, #source-addr, .ds-get a.pill { overflow-wrap: anywhere; white-space: normal; max-width: 100%; }
+.ds-get a.pill { height: auto; min-height: 34px; text-align: center; }

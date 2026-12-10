@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-db51c306c6-2027-11-06@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Check for the call: Conferenza annuale BISA
+DESCRIPTION:The call of Conferenza annuale BISA is not out yet. From past y
+ ears its deadline is expected around 6 November 2027. Check the page: http
+ s://conference.bisa.ac.uk/
+END:VEVENT
+END:VCALENDAR

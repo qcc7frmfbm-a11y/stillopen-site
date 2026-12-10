@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-d0c5c52045-2027-07-16@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Check for the call: FLAUC Annual Meeting
+DESCRIPTION:The call of FLAUC Annual Meeting is not out yet. From past year
+ s its deadline is expected around 16 July 2027. Check the page: 
+END:VEVENT
+END:VCALENDAR

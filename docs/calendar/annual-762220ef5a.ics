@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-762220ef5a-2027-10-23@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Check for the call: Annual African\, African American\, and Diaspor
+ a Studies (AAAD) Interdisciplinary Conference
+DESCRIPTION:The call of Annual African\, African American\, and Diaspora St
+ udies (AAAD) Interdisciplinary Conference is not out yet. From past years 
+ its deadline is expected around 23 October 2027. Check the page: 
+END:VEVENT
+END:VCALENDAR

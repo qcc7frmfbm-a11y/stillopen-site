@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-da9f7b5fbc-2027-11-10@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Check for the call: Canadian Political Science Association Conferen
+ ce
+DESCRIPTION:The call of Canadian Political Science Association Conference i
+ s not out yet. From past years its deadline is expected around 10 November
+  2027. Check the page: https://mycpsa-cpsa-acsp.ca/cfp/cfp_index
+END:VEVENT
+END:VCALENDAR

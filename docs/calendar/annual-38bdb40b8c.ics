@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-38bdb40b8c-2027-11-16@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Check for the call: UACES Annual Conference
+DESCRIPTION:The call of UACES Annual Conference is not out yet. From past y
+ ears its deadline is expected around 16 November 2027. Check the page: 
+END:VEVENT
+END:VCALENDAR

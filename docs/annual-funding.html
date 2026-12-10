@@ -12,35 +12,38 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <style>
-/* annual.py (10.12.2026): the expected cards are drawn as the list's cards, with a dashed edge and no ring */
-.annual-page .entry.is-exp { border: 1px dashed var(--border); background: transparent; }
+/* annual.py (10.12.2026): the expected cards are drawn as the list's cards, with no ring; the page is laid out as
+   the section pages (Dan, 18:45): heading and lead, search, filter column, list by month. Dan 19:07 and 19:12:
+   the cards' ground as everywhere (the list's --card), with a dashed outline; the second line is skipped where
+   color-mix is unknown */
+.annual-page .entry.is-exp { border: 1px dashed var(--border);
+  border-color: color-mix(in srgb, var(--muted) 40%, var(--card)); }
 .annual-page .when.u-exp .date { font-size: 1rem; }
-.annual-page .when.u-exp .left, .annual-page .exp-note { color: var(--muted); }
-.annual-page .exp-line { margin: 6px 0 0; }
-.annual-page .exp-line b { font-weight: var(--w-strong, 600); }
+.annual-page .when.u-exp .left, .annual-page .exp-note, .annual-page .ww.org { color: var(--muted); }
+.annual-page .when.u-exp .exp-ico { display: block; line-height: 0; color: var(--muted); margin: 0 0 1px; }
+.annual-page .when.u-exp .exp-ico .ny-ico { width: 24px; height: 24px; }
 .annual-page .exp-note { margin: 4px 0 0; font-size: .9rem; }
 .annual-page .hist { margin: 6px 0 0; padding-left: 18px; }
-.annual-page .entry a.ttl, .annual-page .hist a, .annual-page .back-link a { color: var(--accent); text-decoration: none; }
-.annual-page .hist a:hover, .annual-page .back-link a:hover { text-decoration: underline; }
-.annual-page .back-link { margin: 0 0 8px; font-size: .92rem; }
-.annual-page h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45;
-  letter-spacing: 0; color: var(--muted); }
-.annual-page h2.arch-h { margin: 22px 0 10px; font-size: 1.05rem; }
-.annual-page .open-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 16px; }
-.annual-page .open-q { font-size: .92rem; color: var(--muted); }
-.annual-page .open-switch .sect-nav { margin: 0; grid-template-columns: repeat(3, auto); }
-.annual-page .open-switch .sect-nav.two { grid-template-columns: repeat(2, auto); }
-.annual-page .open-nav a { padding: 0 16px; }
-.annual-page .ny-ico { flex: none; width: 15px; height: 15px; margin-right: 5px; }
-@media (max-width: 480px) {
-  .annual-page .open-switch .sect-nav { flex: 1 1 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .annual-page .open-switch .sect-nav.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .annual-page .open-nav a { padding: 0 6px; }
-}
+.annual-page .entry a.ttl, .annual-page .hist a, .annual-page .back-link a, .annual-page .rows a {
+  color: var(--accent); text-decoration: none; }
+.annual-page .hist a:hover, .annual-page .back-link a:hover, .annual-page .rows a:hover { text-decoration: underline; }
+.annual-page .entry h2 > a.ttl { color: inherit; }
+.annual-page .back-link { margin: 0 0 6px; font-size: .92rem; }
+.annual-page .annual-title { margin: 0 0 4px; font-size: 1.3rem; }
+.annual-page .annual-lead { margin: 0 0 14px; max-width: 72ch; color: var(--muted); font-size: .95rem; line-height: 1.5; }
 .annual-page .entry:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+#list .mgroup[hidden], #list article.is-exp[hidden], .jnone[hidden] { display: none; }
+.jnone { margin: 4px 4px 16px; }
+#g-open.two:has(input[value="soon"]) { grid-template-columns: 1fr 1fr; }
 .annual-link { margin: 0 0 14px; font-size: .92rem; color: var(--muted); }
 .annual-link a { color: var(--accent); text-decoration: none; }
 .annual-link a:hover { text-decoration: underline; }
+</style>
+<style>/* annual.py: three segments, Yes · Not yet · Closed */
+#g-open:has(input[value="soon"]) { grid-template-columns: 1fr 1fr 1fr; }
+#g-open label:nth-of-type(3) { grid-column: 3; }
+#g-open:has(input[value="soon"]:checked)::after { transform: translateX(calc(100% + 6px)); }
+#g-open:has(input[value="soon"]):has(input[value="no"]:checked)::after { transform: translateX(calc(200% + 12px)); }
 </style>
 <link rel="canonical" href="https://stillopen.org/annual-funding">
 <meta property="og:type" content="website">
@@ -627,13 +630,196 @@
 })();
 </script>
 
+<div class="layout">
+<aside class="sidebar">
+  <details class="filters glass" open>
+    <summary>Filters</summary>
+    <section class="fgroup two" id="g-open"><h3>Open for applications?</h3><label><input type="radio" name="open" value="yes" data-href="funding"> Yes</label><label><input type="radio" name="open" value="soon" checked> Not yet</label></section>
+    <section class="fgroup" id="g-when"><h3>Expected deadline</h3><div class="dl-quick" role="group" aria-label="Expected deadline within"><button type="button" class="ffc" data-days="31" aria-pressed="false">Within a month</button><button type="button" class="ffc" data-days="92" aria-pressed="false">Within 3 months</button><button type="button" class="ffc" data-days="183" aria-pressed="false">Within 6 months</button><button type="button" class="ffc" data-days="all" aria-pressed="false">Any time</button></div></section>
+    <button id="reset" type="button">Reset filters</button>
+  </details>
+</aside>
 <main class="annual-page">
 <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding" aria-current="page">Funding</a><a href="schools" data-sn="schools">Schools</a></nav>
 <p class="back-link"><a href="funding">&larr; Back to open calls</a></p>
-<h2 class="kinds-line">Grants and fellowships whose next round is not open yet: none for now.</h2>
-<div class="open-switch"><span class="open-q" id="open-q">Open for applications?</span><nav class="sect-nav open-nav two" aria-labelledby="open-q"><a href="funding">Yes</a><a aria-current="page"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg>Not yet</a></nav></div>
-<p class="muted">We list a programme here once we have seen at least one of its past deadlines and its next call is not out yet.</p>
+<h2 class="annual-title">Grants and fellowships not open yet</h2>
+<p class="annual-lead">Grants, fellowships and travel grants that open every year and have no open round yet. The deadline is our estimate from past years: check the funder&#x27;s page before you plan around it.</p>
+<div class="topbar">
+  <input id="q" type="search" placeholder="Search 0 grants and fellowships by name, organizer or place…" data-phone="Search 0 grants and fellowships by name, organizer or place…|Search 0 grants and fellowships by name…|Search 0 grants and fellowships…" autocomplete="off" aria-label="Search the grants and fellowships not open yet">
+  <script>// 07.12: phones: the search field shows the number of calls and what it searches by, as much as fits;
+// data-phone holds the hints, longest first, separated by «|» (the last one is used when none fits)
+window.soFitHint = function (q) {
+  if (!q || !q.dataset.phone) return;
+  var all = q.dataset.phone.split("|"), cs = getComputedStyle(q), c = document.createElement("canvas").getContext("2d");
+  var room = q.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  if (c) c.font = cs.fontStyle + " " + cs.fontWeight + " " + cs.fontSize + " " + cs.fontFamily;
+  for (var i = 0; i < all.length; i++)
+    if (i === all.length - 1 || (c && c.measureText(all[i]).width <= room)) { q.placeholder = all[i]; return; }
+};
+  (function () { var q = document.getElementById("q"); if (q && window.soFitHint) soFitHint(q); })();</script>
+  <span id="counter" class="counter">showing 0 of 0</span>
+</div>
+<p class="muted jnone" id="jnone" hidden>No grant or fellowship not open yet fits these filters and words.</p>
+<div id="list" class="jlist"></div>
+<p class="muted">Nothing here yet: we list a programme once we have seen at least one of its past deadlines and its next call is not out yet.</p>
 </main>
+</div>
+<script>
+(function () {
+  "use strict";
+  var side = document.querySelector(".layout > .sidebar"), bar = document.querySelector(".topbar"),
+      list = document.getElementById("list");
+  if (!side || !bar || !list) { document.body.classList.add("ready"); return; }
+  var q = document.getElementById("q"), counter = document.getElementById("counter"),
+      none = document.getElementById("jnone"), NOUN = ["grant or fellowship", "grants and fellowships"];
+  var cards = Array.prototype.slice.call(list.querySelectorAll("article.is-exp"));
+  var COMB = new RegExp("[" + String.fromCharCode(0x300) + "-" + String.fromCharCode(0x36f) + "]", "g");
+  function fold(s) {
+    s = String(s || "").toLowerCase();
+    return (s.normalize ? s.normalize("NFD") : s).replace(COMB, "").replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function near(a, b) {  // one typo, two in long words
+    if (Math.abs(a.length - b.length) > 2) return false;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev.push(j);
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++)
+        cur.push(Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)));
+      prev = cur;
+    }
+    return prev[b.length] <= (a.length >= 8 ? 2 : 1);
+  }
+  cards.forEach(function (c) {
+    c._d = (c.dataset.d || "").split("|").filter(Boolean);
+    c._t = " " + fold(c.dataset.s) + " ";
+    c._w = c._t.trim().split(" ");
+    c._x = parseInt(c.dataset.x, 10);
+  });
+  function hit(c, w) {
+    if (c._t.indexOf(w) >= 0) return true;
+    if (w.length < 5) return false;
+    for (var i = 0; i < c._w.length; i++) if (near(w, c._w[i])) return true;
+    return false;
+  }
+  function picked(name) {
+    return Array.prototype.map.call(side.querySelectorAll('input[name="' + name + '"]:checked'),
+                                    function (i) { return i.value; });
+  }
+  var days = null;  // Expected deadline: within this many days; null: any time
+  var quick = Array.prototype.slice.call(side.querySelectorAll("#g-when .ffc"));
+  quick.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var on = b.getAttribute("aria-pressed") !== "true" && b.dataset.days !== "all";
+      quick.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+      if (on) b.setAttribute("aria-pressed", "true");
+      days = on ? parseInt(b.dataset.days, 10) : null;
+      apply();
+    });
+  });
+  function state() {
+    return {disc: picked("disc"), fmt: picked("fmt"), reg: picked("reg"),
+            q: fold(q ? q.value : "").split(" ").filter(Boolean)};
+  }
+  function pass(c, s, skip) {
+    if (skip !== "disc" && s.disc.length && !c._d.some(function (d) { return s.disc.indexOf(d) >= 0; })) return false;
+    if (skip !== "fmt" && s.fmt.length && s.fmt.indexOf(c.dataset.f) < 0) return false;
+    if (skip !== "reg" && s.reg.length && s.reg.indexOf(c.dataset.r) < 0) return false;
+    if (days !== null && !(c._x <= days)) return false;
+    for (var j = 0; j < s.q.length; j++) if (!hit(c, s.q[j])) return false;
+    return true;
+  }
+  var areas = Array.prototype.map.call(side.querySelectorAll(".dgroup"), function (box) {
+    var cb = box.querySelector('input[name="discgrp"]'), tog = box.querySelector(".dgroup-toggle"),
+        kids = box.querySelector(".dgroup-fields");
+    var children = Array.prototype.slice.call(kids.querySelectorAll('input[name="disc"]'));
+    function setOpen(open) {
+      kids.hidden = !open;
+      tog.setAttribute("aria-expanded", String(open));
+      tog.title = (open ? "Hide" : "Show") + " the fields of " + cb.value;
+    }
+    tog.addEventListener("click", function () { setOpen(kids.hidden); });
+    cb.addEventListener("change", function () { children.forEach(function (x) { x.checked = cb.checked; }); });
+    return {cb: cb, children: children, cnt: tog.querySelector(".fcount"), setOpen: setOpen, kids: kids};
+  });
+  function count(fn) { var n = 0; cards.forEach(function (c) { if (fn(c)) n++; }); return n; }
+  function apply() {
+    areas.forEach(function (a) {
+      var n = a.children.filter(function (x) { return x.checked; }).length;
+      a.cb.checked = n > 0 && n === a.children.length;
+      a.cb.indeterminate = n > 0 && n < a.children.length;
+      if (a.cb.indeterminate && a.kids.hidden) a.setOpen(true);
+    });
+    var s = state(), shown = 0;
+    cards.forEach(function (c) {
+      var ok = pass(c, s);
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    list.querySelectorAll(".mgroup").forEach(function (g) {
+      var v = g.querySelectorAll("article.is-exp:not([hidden])").length;
+      g.hidden = !v;
+      var mn = g.querySelector(".mn");
+      if (mn) mn.textContent = v + " " + (v === 1 ? NOUN[0] : NOUN[1]);
+    });
+    side.querySelectorAll('input[name="disc"], input[name="fmt"], input[name="reg"]').forEach(function (i) {
+      var span = i.parentNode.querySelector(".fcount"), v = i.value, name = i.name;
+      if (!span) return;
+      span.textContent = "(" + count(function (c) {
+        if (name === "disc") return c._d.indexOf(v) >= 0 && pass(c, s, "disc");
+        if (name === "fmt") return c.dataset.f === v && pass(c, s, "fmt");
+        return c.dataset.r === v && pass(c, s, "reg");
+      }) + ")";
+    });
+    areas.forEach(function (a) {
+      var fields = a.children.map(function (x) { return x.value; });
+      a.cnt.textContent = "(" + count(function (c) {
+        return c._d.some(function (d) { return fields.indexOf(d) >= 0; }) && pass(c, s, "disc");
+      }) + ")";
+    });
+    if (counter) counter.textContent = "showing " + shown + " of " + cards.length;
+    if (none) none.hidden = !!shown || !cards.length;
+  }
+  side.addEventListener("change", function (ev) {
+    var t = ev.target;
+    if (t && t.name === "open") {  // Open for submissions?: Yes and Closed are their own pages
+      if (t.dataset.href) location.href = t.dataset.href;
+      return;
+    }
+    apply();
+  });
+  window.addEventListener("pageshow", function () {  // back from Yes or Closed: this page is still Not yet
+    var nt = side.querySelector('input[name="open"][value="soon"]');
+    if (nt) nt.checked = true;
+  });
+  var timer = null;
+  if (q) q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(apply, 120); });
+  var reset = document.getElementById("reset");
+  if (reset) reset.addEventListener("click", function () {
+    side.querySelectorAll("input[type=checkbox]").forEach(function (i) { i.checked = false; i.indeterminate = false; });
+    quick.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+    days = null;
+    if (q) q.value = "";
+    apply();
+  });
+  // phone (one column): the filters under the search field, folded, as on the other lists
+  var layout = side.parentNode, f = side.querySelector(".filters");
+  if (window.matchMedia) {
+    var mq = matchMedia("(max-width: 760px)");
+    if (f) f.addEventListener("toggle", function () { side.classList.toggle("f-open", f.open); });
+    var put = function () {
+      if (mq.matches) { if (side.parentNode !== bar) bar.appendChild(side); }
+      else if (side.parentNode !== layout) layout.insertBefore(side, layout.firstChild);
+    };
+    put();
+    if (mq.addEventListener) mq.addEventListener("change", put);
+    else if (mq.addListener) mq.addListener(put);
+    if (mq.matches && f) f.open = false;
+  }
+  apply();
+  document.body.classList.add("ready");
+})();
+</script>
 
 <footer>
   <div class="foot-top">
@@ -641,7 +827,7 @@
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.5 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=bd48250a70"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=87b8e76257"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
 @media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
 @media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style><style>main .sect-nav.kinds-nav.guide-kinds.guide-kinds3 { grid-template-columns: repeat(3, auto); }
@@ -641,6 +641,129 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 })();
 </script>
 
+<noscript><style>.about-group:not(.ready) { display: block; visibility: visible; height: auto; overflow: visible; }</style></noscript>
+<div class="about-group">
+
+<details class="about">
+  <summary>Why this page exists</summary>
+  <div class="about-body">
+
+    <div class="letter">
+      <div class="letter-label">[MASS MAILING] International Journal of Advanced Research in All Disciplines – call for papers, Volume 12, Issue 4</div>
+      <p>
+        <em>Dear Esteemed Author,</em>
+      </p>
+      <p>
+        We invite you to submit your valuable research to our peer-reviewed international journal. All
+        subjects are welcome, review takes three days, and your paper will be online within a week.
+      </p>
+      <p>
+        Indexed in Google Scholar. Impact factor 7.2.
+      </p>
+      <p>
+        <em>Publication fee: only $99 if you submit before Friday!</em>
+      </p>
+    </div>
+
+    <p>
+      An invented but typical example: emails like this reach almost everyone who has published a paper.
+      Predatory journals take a fee and publish nearly anything without real peer review, and some copy the
+      name and website of a real journal. Real calls for special issues and edited books are scattered
+      across publishers' websites, society news and mailing lists. This page collects them every day from
+      sources we trust and gives a short summary of each call (possibly with errors), across all disciplines.
+    </p>
+
+  </div>
+</details>
+
+<details class="about">
+  <summary>What this page can do</summary>
+  <div class="about-body">
+    <ul class="features">
+      <li><b>Browse open calls.</b> Each card shows the deadline, the journal and its publisher, the type of
+        call (special issue, topical collection, regular issue or edited volume), the fields, and open
+        access, publication fee and issues a year where the call or the journal's record says so. Under
+        "Details and sources": the ISSN, guest editors, the date of every step, a listing in DOAJ, and
+        links to the journal, the publisher and the call itself.</li>
+      <li><b>Filter and search.</b> Filter by discipline, type of call, open access and publication fee.
+        The search field looks through titles, journals, publishers, editors and fields, and forgives
+        typos.</li>
+      <li><b>Share a call.</b> Every call has its own page: click its title, or 🔗 to copy the link.</li>
+      <li><b>Check the journal before you submit.</b> The <a href="guide-journals">Check a journal</a> page walks you through ten questions, from whether the website is the real journal's to what
+        it charges, and can check a link for you.</li>
+      <li><b>Follow new calls.</b> On <a href="alerts-journals">Alerts</a>, pick topics, keywords, type of
+        call or open access, and get the calls that fit by email or in a calendar of their deadlines.</li>
+      <li><b>Numbers and past calls.</b> <a href="stats-journals">Statistics</a> counts journal calls by
+        month, field, type and publisher, closed calls stay in the <a href="archive-journals">Archive</a>,
+        and all of them are in the <a href="dataset-journals">Dataset</a>.</li>
+      <li><b>Find a call for your paper.</b> On <a href="match-journals">Match</a>, paste the title and
+        keywords or the abstract, and the open calls are ranked by how well they fit. It runs in your browser:
+        your text is not sent anywhere.</li>
+      <li><b>Conferences only, for now:</b> email alerts do not include journal calls yet.</li>
+      <li><b>Help it grow.</b> <a href="suggest">Suggest</a> a call or a source we have missed, or
+        report a problem from the page of a call.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="about">
+  <summary>How this page works</summary>
+  <div class="about-body">
+    <p>
+      Every day the site reads the sources it reads for conferences, together with the pages of calls of
+      publishers and scholarly societies. The models that sort conference calls also recognise calls for
+      journal issues and edited volumes. Three open-source LLMs,
+      <a href="https://ollama.com/library/qwen3:8b" target="_blank" rel="noopener noreferrer">Qwen3-8B</a>,
+      <a href="https://ollama.com/library/gemma3:12b" target="_blank" rel="noopener noreferrer">Gemma 3 12B</a>
+      and
+      <a href="https://ollama.com/library/mistral-nemo:12b" target="_blank" rel="noopener noreferrer">Mistral NeMo 12B</a>,
+      then read each such call for the journal, publisher, editors, type of call, the date of every step,
+      open access and the publication fee. A value is kept only when at least two models give it and its
+      words are in the text of the call.
+    </p>
+    <p>
+      The journal is then looked up in
+      <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a>
+      (ISSN, website, publisher, a listing in DOAJ, list-price fee), and its issues in the last full year
+      are counted in
+      <a href="https://www.crossref.org/" target="_blank" rel="noopener noreferrer">Crossref</a>.
+      When the journal is at level 1 or 2 in the
+      <a href="https://kanalregister.hkdir.no/en" target="_blank" rel="noopener noreferrer">Norwegian Register for Scientific Journals, Series and Publishers</a> (HK-dir, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>),
+      the card says so; for an edited volume, the level of its publisher. Level 2 marks the leading journals
+      of a field, level 1 approved academic ones. A journal missing from the register, or at its level 0, is
+      not thereby a poor one: the register follows mainly where Norwegian scholars publish.
+      Each call gets up to three disciplines from the
+      <a href="https://doi.org/10.1787/9789264239012-en" target="_blank" rel="noopener noreferrer">OECD Fields of Research and Development</a>,
+      as conferences do.
+    </p>
+    <p>
+      Before a call appears here, it is checked for the published warning signs of predatory journals
+      (<a href="https://thinkchecksubmit.org/" target="_blank" rel="noopener noreferrer">Think. Check. Submit.</a>;
+      <a href="https://doi.org/10.1186/s12916-017-0785-9" target="_blank" rel="noopener noreferrer">Shamseer et al. 2017</a>):
+      guaranteed acceptance or review in days, very low fees sold as special offers, paid "impact factors"
+      and indexing, a website that copies a real journal. A listing in DOAJ or a known publisher counts in
+      the journal's favour. Calls with several warning signs wait until one of us has checked them by hand.
+      This catches the worst cases, but <b>always check the details on the journal's or publisher's
+      website</b>, and use <b>Report a problem with this card</b> on the page of a call if something is
+      wrong.
+    </p>
+    <p>More about the sources, the models, the checks for predatory calls and the people behind the site:
+      <a href="about">About Still Open</a>.</p>
+    <p id="about-generated" class="muted">266 open calls on this page. The list is updated about once a day.</p>
+  </div>
+</details>
+
+<details class="about">
+  <summary>Feedback</summary>
+  <div class="about-body">
+    <p>
+      Found an error? Write to Daniil Goncharenko and Vadim Ustyuzhanin at <ins>conferences.hub.com+feedback [at] gmail.com</ins>.
+      Know an open call or a source of calls we haven't listed? <a href="suggest">Suggest it</a>.
+    </p>
+  </div>
+</details>
+
+</div><!-- /.about-group -->
 
 <div class="layout">
 <aside class="sidebar">
@@ -656,7 +779,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   </details>
 </aside>
 <main class="stats guide kinds-page">
-  <nav class="sect-nav kinds-nav guide-kinds guide-kinds3 guide-kinds4" aria-label="Match conferences, journals, schools or funding"><a href="match" data-sn="conferences">Conferences</a><a href="match-journals" data-sn="journals" aria-current="page">Journals</a><a href="match-schools" data-sn="schools">Schools</a><a href="match-funding" data-sn="funding">Funding</a></nav>
+  <nav class="sect-nav kinds-nav guide-kinds guide-kinds3 guide-kinds4" aria-label="Match conferences, journals, schools or funding"><a href="match" data-sn="conferences">Conferences</a><a href="match-journals" data-sn="journals" aria-current="page">Journals</a><a href="match-funding" data-sn="funding">Funding</a><a href="match-schools" data-sn="schools">Schools</a></nav>
   <section class="chart method">
     <h2>Find a journal call for your paper</h2>
     <p>Paste the title and keywords or the abstract of your paper, and the open calls for special issues of journals and for chapters in edited books are ranked by how well they fit it.</p>
@@ -888,7 +1011,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.6 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1500,6 +1623,64 @@ function normText(s) {
   }
   window.soJApply = apply;  // Match calls it (match-journals.html, 09.12.2026)
   apply();
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var group = document.querySelector(".about-group");
+  if (!group) return;
+  var side = document.querySelector(".layout > .sidebar") || document.querySelector(".sidebar");
+  var layout = document.querySelector(".layout");
+  var b = document.createElement("button");
+  b.className = "about-toggle";
+  ["About", "How it works", "Feedback"].forEach(function (t, i) {
+    if (i) { var s = document.createElement("span"); s.className = "about-sep"; b.appendChild(s); }
+    b.appendChild(document.createTextNode(t));
+  });
+  b.setAttribute("aria-label", "About, how it works, feedback");
+  b.type = "button";
+  b.setAttribute("aria-expanded", "false");
+  var home = group.parentNode, homeNext = group.nextSibling;
+  function fits() {
+    var h = b.offsetHeight;
+    b.style.whiteSpace = "nowrap";
+    var one = b.offsetHeight;
+    b.style.whiteSpace = "";
+    return h <= one + 1;
+  }
+  function place(open) {
+    if (!side) return;
+    if (layout && side.parentNode !== layout) { layout.parentNode.insertBefore(group, layout); return; }
+    if (open) { home.insertBefore(group, homeNext); return; }
+    side.insertBefore(group, side.firstChild);
+    if (!fits()) home.insertBefore(group, homeNext);
+  }
+  var rt = 0;
+  window.addEventListener("resize", function () {
+    clearTimeout(rt);
+    rt = setTimeout(function () { if (group.classList.contains("closed")) place(false); }, 150);
+  });
+  if (document.fonts && document.fonts.ready)
+    document.fonts.ready.then(function () { if (group.classList.contains("closed")) place(false); });
+  b.addEventListener("click", function () {
+    var show = group.classList.contains("closed");
+    place(show);
+    group.classList.toggle("closed", !show);
+    b.setAttribute("aria-expanded", String(show));
+    b.focus();
+  });
+  group.classList.add("closed");
+  group.insertBefore(b, group.firstChild);
+  place(false);
+  group.classList.add("ready");
+  document.querySelectorAll(".about-group .about").forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (d.open) document.querySelectorAll(".about-group .about[open]").forEach(function (o) {
+        if (o !== d) o.open = false;
+      });
+    });
+  });
 })();
 </script>
 <script>document.body.classList.add("ready");  /* filters built: show the column (style.css) */</script>

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-2b061c071b-2027-12-01@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Check for the call: Annual Medieval Studies Student Colloquium (MSS
+ C)
+DESCRIPTION:The call of Annual Medieval Studies Student Colloquium (MSSC) i
+ s not out yet. From past years its deadline is expected around 1 December 
+ 2027. Check the page: https://medievalstudies.cornell.edu/
+END:VEVENT
+END:VCALENDAR

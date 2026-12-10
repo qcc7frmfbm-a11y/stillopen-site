@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-e136d33d5e-2027-10-24@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Check for the call: BASEES Annual Conference
+DESCRIPTION:The call of BASEES Annual Conference is not out yet. From past 
+ years its deadline is expected around 24 October 2027. Check the page: htt
+ ps://baseesconference.org/
+END:VEVENT
+END:VCALENDAR

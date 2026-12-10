@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-42bc7281c6-2027-11-30@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Check for the call: Southwestern Society of Mind
+DESCRIPTION:The call of Southwestern Society of Mind is not out yet. From p
+ ast years its deadline is expected around 30 November 2027. Check the page
+ : https://sites.google.com/view/southwestern-society-of-mind
+END:VEVENT
+END:VCALENDAR

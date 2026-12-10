@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-74ad897203-2027-05-17@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Check for the call: ESPAnet Annual Conference
+DESCRIPTION:The call of ESPAnet Annual Conference is not out yet. From past
+  years its deadline is expected around 17 May 2027. Check the page: https:
+ //www.iseg.ulisboa.pt/en/event/24th-espanet-annual-conference/
+END:VEVENT
+END:VCALENDAR

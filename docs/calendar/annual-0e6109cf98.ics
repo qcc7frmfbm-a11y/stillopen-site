@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-0e6109cf98-2027-04-30@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Check for the call: ASHEcon Annual Conference
+DESCRIPTION:The call of ASHEcon Annual Conference is not out yet. From past
+  years its deadline is expected around 30 April 2027. Check the page: http
+ s://www.ashecon.org/conferences/ashecon-at-assa/
+END:VEVENT
+END:VCALENDAR

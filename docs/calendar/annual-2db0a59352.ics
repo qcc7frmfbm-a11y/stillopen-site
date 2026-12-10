@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-2db0a59352-2027-11-01@stillopen.org
+DTSTAMP:20261210T201936Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Check for the call: Conference on Geoeconomics and New Trends in In
+ ternational Economics
+DESCRIPTION:The call of Conference on Geoeconomics and New Trends in Intern
+ ational Economics is not out yet. From past years its deadline is expected
+  around 1 November 2027. Check the page: http://china-us.events.pbcsf.tsin
+ ghua.edu.cn/
+END:VEVENT
+END:VCALENDAR
