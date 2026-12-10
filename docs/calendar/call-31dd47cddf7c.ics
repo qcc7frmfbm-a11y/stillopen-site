@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-31dd47cddf7c@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Conservation and Contagion: Nature Protection\, Biodivers
  ity Loss and Infectious Disease
-DESCRIPTION:Event: 17–18 June 2027\nCity: School of the Arts Library\, Un
- iversity of Liverpool\nFormat: Hybrid\nhttps://conserveglobalhealth.org/s/
- conserving-global-health/page/home\nAlways check the details on the organi
- zer's website.
+DESCRIPTION:Event: 17–18 June 2027\nCity: Liverpool\nFormat: Hybrid\nhttp
+ s://conserveglobalhealth.org/s/conserving-global-health/page/home\nAlways 
+ check the details on the organizer's website.
 URL:https://conserveglobalhealth.org/s/conserving-global-health/page/home
 BEGIN:VALARM
 ACTION:DISPLAY

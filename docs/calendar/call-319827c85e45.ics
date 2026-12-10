@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-319827c85e45@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Society for the Study of French History conference 2027: 
  Unity and Division
-DESCRIPTION:Event: 14–16 June 2027\nCity: Queen Mary University of London
- \nFormat: In person\nhttps://royalhistsoc.org/calendar/society-for-the-stu
- dy-of-french-history-conference-2027-unity-and-division-call-for-papers/\n
- Always check the details on the organizer's website.
+DESCRIPTION:Event: 14–16 June 2027\nCity: London\nFormat: In person\nhttp
+ s://royalhistsoc.org/calendar/society-for-the-study-of-french-history-conf
+ erence-2027-unity-and-division-call-for-papers/\nAlways check the details 
+ on the organizer's website.
 URL:https://royalhistsoc.org/calendar/society-for-the-study-of-french-histo
  ry-conference-2027-unity-and-division-call-for-papers/
 BEGIN:VALARM

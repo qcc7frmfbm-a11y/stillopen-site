@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-d23b13f00efa@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Objects of knowledge
-DESCRIPTION:Event: 11–12 May 2027\nCity: University of Copenhagen\, Denma
- rk\nFormat: In person\nhttps://comm.ku.dk/research/information-technology-
- and-connections/events/call-for-papers-for-the-conference-objects-of-knowl
- edge/\nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 11–12 May 2027\nCity: Copenhagen\nFormat: In person\nh
+ ttps://comm.ku.dk/research/information-technology-and-connections/events/c
+ all-for-papers-for-the-conference-objects-of-knowledge/\nAlways check the 
+ details on the organizer's website.
 URL:https://comm.ku.dk/research/information-technology-and-connections/even
  ts/call-for-papers-for-the-conference-objects-of-knowledge/
 BEGIN:VALARM

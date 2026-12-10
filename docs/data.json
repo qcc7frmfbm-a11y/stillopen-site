@@ -1,6 +1,6 @@
 {
-  "version": "0.68.1",
-  "generated_at": "2026-12-10T03:49:28+00:00",
+  "version": "0.68.3",
+  "generated_at": "2026-12-10T10:59:45+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-10",
   "license": {
@@ -1326,7 +1326,7 @@
       "event_start": "2027-08-18",
       "event_end": "2027-08-21",
       "submission_deadline": "2026-12-10",
-      "location": "University of Geneva",
+      "location": "Geneva",
       "format": "In person",
       "official_url": "https://www.societasethica.info/2027-call-for-papers",
       "site_is_form": false,
@@ -1337,7 +1337,7 @@
         "format"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -6133,7 +6133,7 @@
       "event_start": "2027-07-14",
       "event_end": "2027-07-16",
       "submission_deadline": "2026-12-15",
-      "location": "Oxfordshire",
+      "location": "Oxford",
       "format": "In person",
       "official_url": "https://amps-research.com/conference/teaching-research-oxford/",
       "site_is_form": false,
@@ -6145,7 +6145,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -7018,7 +7018,7 @@
       "event_start": "2027-03-01",
       "event_end": "2027-03-05",
       "submission_deadline": "2026-12-18",
-      "location": "Universität Erfurt",
+      "location": "Erfurt",
       "format": "In person",
       "official_url": "https://emancipatory.technology/",
       "site_is_form": false,
@@ -7029,7 +7029,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -7179,7 +7179,7 @@
       "event_start": "2027-03-24",
       "event_end": "2027-03-24",
       "submission_deadline": "2026-12-18",
-      "location": "Queen Mary University of London",
+      "location": "London",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -7189,7 +7189,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -7587,7 +7587,7 @@
       "event_start": "2027-04-19",
       "event_end": "2027-04-22",
       "submission_deadline": "2026-12-18",
-      "location": "The Octagon, Queen Mary University of London",
+      "location": "London",
       "format": "In person",
       "official_url": "https://www.eventsforce.net/hg3/frontend/reg/tOtherPage.csp?pageID=152795&ef_sel_menu=2834&eventID=369",
       "site_is_form": false,
@@ -7597,7 +7597,7 @@
         "location"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -12517,7 +12517,7 @@
       "event_start": "2027-09-08",
       "event_end": "2027-09-10",
       "submission_deadline": "2026-12-31",
-      "location": null,
+      "location": "Leuven",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -12528,7 +12528,7 @@
         "format"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -18431,7 +18431,7 @@
       "event_start": "2027-07-01",
       "event_end": "2027-07-02",
       "submission_deadline": "2027-01-10",
-      "location": "Magdalen College",
+      "location": "Oxford",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -18441,7 +18441,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -20048,7 +20048,7 @@
       "event_start": "2027-03-01",
       "event_end": "2027-03-02",
       "submission_deadline": "2027-01-15",
-      "location": "King's College London",
+      "location": "London",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -20060,7 +20060,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -20900,7 +20900,7 @@
       "event_start": "2027-03-18",
       "event_end": "2027-03-18",
       "submission_deadline": "2027-01-15",
-      "location": "Science Center 465, Harvard University, 1 Oxford Street, Cambridge, MA",
+      "location": "Cambridge",
       "format": "In person",
       "official_url": "https://forms.gle/fc6fbXsZmeMw6WAu7",
       "site_is_form": true,
@@ -20910,7 +20910,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -21395,7 +21395,7 @@
       "event_start": "2027-04-01",
       "event_end": "2027-04-01",
       "submission_deadline": "2027-01-15",
-      "location": "Peel Park Campus, University of Salford",
+      "location": "Salford",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -21406,7 +21406,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -22182,7 +22182,7 @@
       "event_start": "2027-05-11",
       "event_end": "2027-05-12",
       "submission_deadline": "2027-01-15",
-      "location": "University of Copenhagen, Denmark",
+      "location": "Copenhagen",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -22194,7 +22194,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -22696,7 +22696,7 @@
       "event_start": "2027-06-08",
       "event_end": "2027-06-08",
       "submission_deadline": "2027-01-15",
-      "location": "University of Glasgow, UK",
+      "location": "Glasgow",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -22707,7 +22707,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -22875,7 +22875,7 @@
       "event_start": "2027-06-14",
       "event_end": "2027-06-16",
       "submission_deadline": "2027-01-15",
-      "location": "Queen Mary University of London",
+      "location": "London",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -22886,7 +22886,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -23141,7 +23141,7 @@
       "event_start": "2027-06-22",
       "event_end": "2027-06-25",
       "submission_deadline": "2027-01-15",
-      "location": "Exeter College, University of Oxford",
+      "location": "Oxford",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -23151,7 +23151,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -23730,7 +23730,7 @@
       "event_start": "2027-07-13",
       "event_end": "2027-07-16",
       "submission_deadline": "2027-01-15",
-      "location": "Durham University",
+      "location": "Durham",
       "format": "In person",
       "official_url": "conference.bshs.org.uk/",
       "site_is_form": false,
@@ -23741,7 +23741,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -25385,7 +25385,7 @@
       "event_start": "2027-06-02",
       "event_end": "2027-06-02",
       "submission_deadline": "2027-01-20",
-      "location": "James McCune Smith Building, University of Glasgow",
+      "location": "Glasgow",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -25396,7 +25396,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -26424,7 +26424,7 @@
       "event_start": "2027-06-14",
       "event_end": "2027-06-14",
       "submission_deadline": "2027-01-22",
-      "location": "Bayes Business School",
+      "location": "London",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -26436,7 +26436,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -34253,7 +34253,7 @@
       "event_start": "2027-06-17",
       "event_end": "2027-06-18",
       "submission_deadline": "2027-02-01",
-      "location": "School of the Arts Library, University of Liverpool",
+      "location": "Liverpool",
       "format": "Hybrid",
       "official_url": "https://conserveglobalhealth.org/s/conserving-global-health/page/home",
       "site_is_form": false,
@@ -34264,7 +34264,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -34407,7 +34407,7 @@
       "event_start": "2027-06-24",
       "event_end": "2027-06-25",
       "submission_deadline": "2027-02-01",
-      "location": "University of Nottingham",
+      "location": "Nottingham",
       "format": "In person",
       "official_url": "https://www.nottingham.ac.uk/research/groups/taiwan-research-hub/events/conference.aspx",
       "site_is_form": false,
@@ -34418,7 +34418,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -34934,7 +34934,7 @@
       "event_start": "2028-05-31",
       "event_end": "2028-06-03",
       "submission_deadline": "2027-02-01",
-      "location": "Distrito Capital de Bogotá",
+      "location": "Bogotá",
       "format": "In person",
       "official_url": "https://lascasianstudies.org/conference",
       "site_is_form": false,
@@ -34944,7 +34944,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -35915,7 +35915,7 @@
         "provenance research",
         "institutional history"
       ],
-      "event_kind": null
+      "event_kind": "Conference"
     },
     {
       "id": "f266ff0a2b5d",
@@ -37714,7 +37714,7 @@
       "event_start": "2027-06-18",
       "event_end": "2027-06-18",
       "submission_deadline": "2027-02-15",
-      "location": "Winstanley Lecture Theatre, Trinity College, Cambridge",
+      "location": "Cambridge",
       "format": "In person",
       "official_url": "https://docs.google.com/forms/d/e/1FAIpQLScUtei3mGpuPpMFELiOPZYSutdl4CwH3wbU2EHwPnnYElCUYw/viewform",
       "site_is_form": true,
@@ -37726,7 +37726,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -40162,7 +40162,7 @@
       "event_start": "2027-06-02",
       "event_end": "2027-06-04",
       "submission_deadline": "2027-02-28",
-      "location": "University College Cork",
+      "location": "Cork",
       "format": "In person",
       "official_url": "ARTFICTIONS Conference 2027 – Fill out form by 28 February 2027",
       "site_is_form": false,
@@ -40175,7 +40175,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "open",
       "sources": [
         {
@@ -52711,7 +52711,7 @@
       "event_start": "2027-02-05",
       "event_end": "2027-02-06",
       "submission_deadline": "2026-09-01",
-      "location": "St Hugh's College, University of Oxford",
+      "location": "Oxford",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -52723,7 +52723,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -55347,7 +55347,7 @@
       "event_start": "2027-03-18",
       "event_end": "2027-03-19",
       "submission_deadline": "2026-10-16",
-      "location": "University of Amsterdam",
+      "location": "Amsterdam",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -55358,7 +55358,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -55531,7 +55531,7 @@
       "event_start": "2027-06-17",
       "event_end": "2027-06-18",
       "submission_deadline": "2026-10-19",
-      "location": "UVSQ, campus de Guyancourt",
+      "location": "Guyancourt",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -55541,7 +55541,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -58034,7 +58034,7 @@
       "event_start": "2027-01-14",
       "event_end": "2027-01-14",
       "submission_deadline": "2026-11-15",
-      "location": "Milndlabs room 1.27",
+      "location": "Tilburg",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -58045,7 +58045,7 @@
         "submission_deadline"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -58812,7 +58812,7 @@
       "event_start": "2027-02-04",
       "event_end": "2027-02-04",
       "submission_deadline": "2026-11-20",
-      "location": "Campus Leonardo",
+      "location": "Milan",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -58827,7 +58827,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -59833,7 +59833,7 @@
       "event_start": "2027-01-21",
       "event_end": "2027-01-22",
       "submission_deadline": "2026-11-30",
-      "location": "CHRIST (Deemed to be University), Yeshwanthpur Campus, Bengaluru, India",
+      "location": "Bengaluru",
       "format": "Hybrid",
       "official_url": "https://ica.christuniversity.in/",
       "site_is_form": false,
@@ -59844,7 +59844,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -61760,7 +61760,7 @@
       "event_start": "2027-06-28",
       "event_end": "2027-06-30",
       "submission_deadline": "2026-12-01",
-      "location": "University of Amsterdam",
+      "location": "Amsterdam",
       "format": "In person",
       "official_url": "https://forms.gle/1i62NU3NGJ3SYbwJ7",
       "site_is_form": true,
@@ -61770,7 +61770,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "status": "closed",
       "sources": [
         {
@@ -63962,7 +63962,7 @@
       "event_start": "2026-04-10",
       "event_end": "2026-04-12",
       "submission_deadline": "2025-10-24",
-      "location": "University of Birmingham",
+      "location": "Birmingham",
       "format": "Hybrid",
       "official_url": "https://baseesconference.org/",
       "site_is_form": false,
@@ -63973,7 +63973,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "status": "past",
       "sources": [
         {
@@ -64612,7 +64612,7 @@
       "event_start": "2026-05-22",
       "event_end": "2026-05-22",
       "submission_deadline": "2026-03-15",
-      "location": "University of Oxford",
+      "location": "Oxford",
       "format": "In person",
       "official_url": "https://www.torch.ox.ac.uk/event/call-for-papers-spatial-history-workshop-spaces-and-identity",
       "site_is_form": false,
@@ -64625,7 +64625,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "status": "past",
       "sources": [
         {
@@ -65269,7 +65269,7 @@
       "event_start": "2026-06-18",
       "event_end": "2026-06-19",
       "submission_deadline": "2026-05-17",
-      "location": "University of Oxford",
+      "location": "Oxford",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -65282,7 +65282,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "past",
       "sources": [
         {
@@ -65508,7 +65508,7 @@
       "event_start": "2026-10-09",
       "event_end": "2026-10-09",
       "submission_deadline": "2026-05-31",
-      "location": "University of Oxford",
+      "location": "Oxford",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
@@ -65519,7 +65519,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "status": "past",
       "sources": [
         {

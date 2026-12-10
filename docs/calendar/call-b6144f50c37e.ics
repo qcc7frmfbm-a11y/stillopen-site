@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b6144f50c37e@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Technologischer Autoritarismus Analysen\, Kritik\, Altern
  ativen
-DESCRIPTION:Event: 1–5 March 2027\nCity: Universität Erfurt\nFormat: In 
- person\nhttps://emancipatory.technology/\nAlways check the details on the 
- organizer's website.
+DESCRIPTION:Event: 1–5 March 2027\nCity: Erfurt\nFormat: In person\nhttps
+ ://emancipatory.technology/\nAlways check the details on the organizer's w
+ ebsite.
 URL:https://emancipatory.technology/
 BEGIN:VALARM
 ACTION:DISPLAY

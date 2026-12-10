@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e57d403ac99f@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: AI\, Digital Media\, Art and Creative Education
-DESCRIPTION:Event: 14–16 July 2027\nCity: Oxfordshire\nFormat: In person\
- nhttps://amps-research.com/conference/teaching-research-oxford/\nAlways ch
- eck the details on the organizer's website.
+DESCRIPTION:Event: 14–16 July 2027\nCity: Oxford\nFormat: In person\nhttp
+ s://amps-research.com/conference/teaching-research-oxford/\nAlways check t
+ he details on the organizer's website.
 URL:https://amps-research.com/conference/teaching-research-oxford/
 BEGIN:VALARM
 ACTION:DISPLAY

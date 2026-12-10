@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-f95db035ec7f@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Cold Wars\, Old and New: Taiwan\, the PRC\, the US and th
  e World
-DESCRIPTION:Event: 24–25 June 2027\nCity: University of Nottingham\nForma
- t: In person\nhttps://www.nottingham.ac.uk/research/groups/taiwan-research
- -hub/events/conference.aspx\nAlways check the details on the organizer's w
- ebsite.
+DESCRIPTION:Event: 24–25 June 2027\nCity: Nottingham\nFormat: In person\n
+ https://www.nottingham.ac.uk/research/groups/taiwan-research-hub/events/co
+ nference.aspx\nAlways check the details on the organizer's website.
 URL:https://www.nottingham.ac.uk/research/groups/taiwan-research-hub/events
  /conference.aspx
 BEGIN:VALARM

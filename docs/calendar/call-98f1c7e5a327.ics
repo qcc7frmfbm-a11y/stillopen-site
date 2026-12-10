@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-98f1c7e5a327@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: BSHS Conference 2027
-DESCRIPTION:Event: 13–16 July 2027\nCity: Durham University\nFormat: In p
- erson\nhttps://bshs.org.uk/call-for-papers-bshs-conference-2027/\nAlways c
- heck the details on the organizer's website.
+DESCRIPTION:Event: 13–16 July 2027\nCity: Durham\nFormat: In person\nhttp
+ s://bshs.org.uk/call-for-papers-bshs-conference-2027/\nAlways check the de
+ tails on the organizer's website.
 URL:https://bshs.org.uk/call-for-papers-bshs-conference-2027/
 BEGIN:VALARM
 ACTION:DISPLAY

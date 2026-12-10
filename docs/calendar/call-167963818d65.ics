@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-167963818d65@still-open
-DTSTAMP:20261210T034948Z
+DTSTAMP:20261210T110006Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: BSCB / GenSoc 2027 Conference
-DESCRIPTION:Event: 19–22 April 2027\nCity: The Octagon\, Queen Mary Unive
- rsity of London\nFormat: In person\nhttps://www.eventsforce.net/hg3/fronte
- nd/reg/tOtherPage.csp?pageID=152795&ef_sel_menu=2834&eventID=369\nAlways c
- heck the details on the organizer's website.
+DESCRIPTION:Event: 19–22 April 2027\nCity: London\nFormat: In person\nhtt
+ ps://www.eventsforce.net/hg3/frontend/reg/tOtherPage.csp?pageID=152795&ef_
+ sel_menu=2834&eventID=369\nAlways check the details on the organizer's web
+ site.
 URL:https://www.eventsforce.net/hg3/frontend/reg/tOtherPage.csp?pageID=1527
  95&ef_sel_menu=2834&eventID=369
 BEGIN:VALARM
