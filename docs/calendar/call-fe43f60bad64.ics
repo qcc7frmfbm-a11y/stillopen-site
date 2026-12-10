@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-fe43f60bad64@still-open
-DTSTAMP:20261210T183820Z
+DTSTAMP:20261210T201505Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Unrest and violence in the Netherlands and northern Germa

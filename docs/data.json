@@ -1,6 +1,6 @@
 {
-  "version": "0.70.5",
-  "generated_at": "2026-12-10T18:37:58+00:00",
+  "version": "0.70.6",
+  "generated_at": "2026-12-10T20:14:42+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-10",
   "license": {
@@ -837,6 +837,10 @@
     {
       "name": "EvolDir (workshops and courses)",
       "url": "https://evoldir.net/django/posts/workshops-courses/"
+    },
+    {
+      "name": "ESCLH blog (calls for papers)",
+      "url": "https://esclh.blogspot.com/"
     }
   ],
   "discipline_groups": [
