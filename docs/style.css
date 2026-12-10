@@ -943,6 +943,8 @@ html.sr-lock, html.sr-lock body { overflow: hidden; }
 .chip-clear:hover { text-decoration: underline; }
 .chip-x:focus-visible, .chip-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .empty-suggest { color: var(--muted); }
+.static-more { margin: 18px 0 8px; line-height: 1.5; }
+.static-more a { color: var(--accent); }
 /* страница призыва: похожие открытые призывы */
 .similar {
   margin: 18px 0 0; padding: 18px 20px; background: var(--card);
