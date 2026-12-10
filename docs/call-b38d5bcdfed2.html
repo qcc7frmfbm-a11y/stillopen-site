@@ -62,6 +62,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 .sidebar .fnat select:hover { border-color: var(--border); }
 .sidebar .fnat select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .entry .fnotread { margin: 10px 0 0; font-size: .9rem; }
+.sidebar .fnote { margin: 8px 2px 0; font-size: .85rem; line-height: 1.4; color: var(--muted); }
+.sidebar .fnote p { margin: 0 0 2px; }
+.sidebar .fnote b { color: var(--text); font-weight: 600; }
 /* icons beside Citizenship and Residence in the details (Lucide, ISC licence: globe, house) */
 .row.r-nat { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E"); }
 .row.r-res { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E"); }
@@ -649,7 +652,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   </div>
 <section class="similar" aria-labelledby="sim-h">
   <h2 id="sim-h">Similar open calls</h2>
-  <ul><li><a href="call-0f1774a41f46">Linda Hall 2027-28 Fellowship Program</a><span class="sim-meta">Deadline 19 Jan 2027 · Linda Hall</span></li><li><a href="call-8795666f0ee8">General Omar N. Bradley Awards in Military History</a><span class="sim-meta">Deadline 1 Jan 2027 · General Omar N. Bradley Foundation</span></li><li><a href="call-2a1ca68c856c">Fellowships in the Study of Southwestern America</a><span class="sim-meta">Deadline 11 Jan 2027 · Clements Center for Southwest Studies</span></li><li><a href="call-faaf379a4137">Graduate Internships on the Spiritual Infrastructure of the Future Competition</a><span class="sim-meta">Deadline 13 Jan 2027 · American Council of Learned Societies (ACLS)</span></li></ul>
+  <ul><li><a href="call-0f1774a41f46">Linda Hall 2027-28 Fellowship Program</a><span class="sim-meta">Deadline 19 Jan 2027 · Linda Hall</span></li><li><a href="call-8795666f0ee8">General Omar N. Bradley Awards in Military History</a><span class="sim-meta">Deadline 1 Jan 2027 · General Omar N. Bradley Foundation</span></li><li><a href="call-2a1ca68c856c">Fellowships in the Study of Southwestern America</a><span class="sim-meta">Deadline 11 Jan 2027 · Clements Center for Southwest Studies</span></li><li><a href="call-1b58c9463e5b">Ursula-Nilgen-Stipendien (Predoc)</a><span class="sim-meta">Deadline 15 Jan 2027 · Ursula-Nilgen-Hertziana-Stiftung</span></li></ul>
   <p class="sim-all"><a href="funding">All funding calls</a></p>
 </section>
 </main>
@@ -660,7 +663,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.2 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.70.3 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
