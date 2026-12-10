@@ -64,7 +64,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 .row.r-nat { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E"); }
 .row.r-res { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E"); }
 </style>
-<style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }</style>
+<style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }
+body[data-page="section"] .quick-links { display: flex; }</style>
 <link rel="canonical" href="https://stillopen.org/funding">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -773,7 +774,21 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </aside>
 <main class="stats guide kinds-page">
   <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding" aria-current="page">Funding</a><a href="schools" data-sn="schools">Schools</a></nav>
-  <h2 class="kinds-line">Calls for research grants, fellowships and scholarships</h2>
+  <h2 class="kinds-line">Calls for research grants, fellowships, PhD scholarships and travel grants</h2>
+  <p class="quick-links"><a class="ql-match" href="match-funding">Find funding for your project</a></p>
+  <script>/* 10.12: the row fades at an edge while more of it is out of sight there (a phone) */
+  (function () {
+    var q = document.querySelector(".quick-links");
+    if (!q) return;
+    function more() {
+      q.classList.toggle("ql-more", q.scrollLeft + q.clientWidth < q.scrollWidth - 2);
+      q.classList.toggle("ql-less", q.scrollLeft > 2);
+    }
+    more();
+    q.addEventListener("scroll", more, { passive: true });
+    addEventListener("load", more);
+    if (window.ResizeObserver) new ResizeObserver(more).observe(q); else addEventListener("resize", more);
+  })();</script>
   <div class="topbar">
     <input id="q" type="search" placeholder="Search 31 funding calls by title or funder…" data-phone="Search 31 funding calls by title or funder…|Search 31 funding calls…" autocomplete="off" aria-label="Search the funding calls">
     <script>// 07.12: phones: the search field shows the number of calls and what it searches by, as much as fits;
@@ -832,7 +847,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.3 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.70.4 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

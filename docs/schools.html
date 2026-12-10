@@ -19,7 +19,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 .kinds-head h2 { margin: 2px 0 6px; font-size: 1.3rem; line-height: 1.3; }
 .kinds-head p { margin: 0 0 14px; color: var(--muted); }
 .kinds-head a { color: var(--accent); }</style>
-<style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }</style>
+<style>main h2.kinds-line { margin: 0 0 12px; padding: 0 2px; font-size: .92rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; color: var(--muted); }
+body[data-page="section"] .quick-links { display: flex; }</style>
 <link rel="canonical" href="https://stillopen.org/schools">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -752,7 +753,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <main>
 <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools" aria-current="page">Schools</a></nav>
-  <h2 class="kinds-line">Calls for summer and winter schools and courses</h2>
+  <h2 class="kinds-line">Calls for summer, winter and spring schools and short research training courses</h2>
+  <p class="quick-links"><a class="ql-match" href="match-schools">Find schools for your research</a><a href="alerts?ks=schools">Get new schools by email or in your calendar</a><a href="guide-schools">Check a school for warning signs</a></p>
   <script>/* 10.12: the row fades at an edge while more of it is out of sight there (a phone) */
   (function () {
     var q = document.querySelector(".quick-links");
@@ -945,7 +947,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.3 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.70.4 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -984,7 +986,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data-schools.js?v=70d59cd2fc"></script>
+<script src="data-schools.js?v=db9cfa3d62"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

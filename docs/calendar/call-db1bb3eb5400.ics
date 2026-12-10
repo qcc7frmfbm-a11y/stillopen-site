@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-db1bb3eb5400@still-open
-DTSTAMP:20261210T183616Z
+DTSTAMP:20261210T183708Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Wilson College Humanities Conference: The Human in the Hu
