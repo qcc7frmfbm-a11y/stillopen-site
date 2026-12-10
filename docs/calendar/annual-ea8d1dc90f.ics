@@ -4,7 +4,7 @@ PRODID:-//Still Open//Opens every year//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:annual-ea8d1dc90f-2027-11-20@stillopen.org
-DTSTAMP:20261210T203348Z
+DTSTAMP:20261210T204347Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:Check for the call: Alliance of Digital Humanities Organizations (A

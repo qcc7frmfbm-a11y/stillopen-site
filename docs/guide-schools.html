@@ -611,6 +611,167 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 })();
 </script>
 
+<noscript><style>.about-group:not(.ready) { display: block; visibility: visible; height: auto; overflow: visible; } .layout > .sidebar { visibility: hidden; }</style></noscript>
+<div class="about-group">
+
+<details class="about">
+  <summary>Why this page exists</summary>
+  <div class="about-body">
+
+    <div class="letter">
+      <div class="letter-label">[MASS MAILING] Global Leadership Summer School 2027 – fully funded!</div>
+      <p>
+        <em>Dear Future Leader,</em>
+      </p>
+      <p>
+        You have been selected to apply for our fully funded summer school in London. Flights, hotel and meals
+        are covered. To confirm your place, please pay the processing fee of $95 by Friday.
+      </p>
+      <p>
+        <em>Every participant receives an internationally recognised certificate.</em>
+      </p>
+    </div>
+
+    <p>
+      An invented but typical example: "schools" like this sell certificates, charge fees for "free" places or
+      borrow the name of a famous university. Real summer and winter schools, methods courses and training
+      for researchers are scattered across university, institute and society websites. This page collects
+      them every day from sources we trust and gives a short summary of each call (possibly with errors),
+      across all disciplines.
+    </p>
+
+  </div>
+</details>
+
+<details class="about">
+  <summary>What this page can do</summary>
+  <div class="about-body">
+    <ul class="features">
+      <li><b>Browse open calls.</b> Each card shows the application deadline, the dates and place of the
+        school, its format and fields, the fee where the call names it, and who can apply. Schools that take
+        applications until the places are filled stay here until they start.</li>
+      <li><b>Filter and search.</b> Filter by discipline, deadline, dates, format, region, who can apply,
+        fees and funding. The search field looks through titles, organisers and topics.</li>
+      <li><b>Share a call.</b> Every school has its own page: click its title, or 🔗 to copy the link.</li>
+      <li><b>Add the deadline to your calendar</b> from the card.</li>
+      <li><b>Check a school before you apply.</b> <a href="guide-schools">Check a school</a> walks you through
+        ten questions, from who runs it to what you get at the end, and can check a link for you.</li>
+      <li><b>Find a school for what you want to learn.</b> On <a href="match-schools">Match</a>, describe the
+        methods, skills or topic, and the schools are ranked by how well they fit; the filters narrow them by
+        level, dates, format, fees and grants. It runs in your browser: your text is not sent anywhere.</li>
+      <li><b>Numbers and past schools.</b> <a href="stats-schools">Statistics</a> counts schools by month,
+        country, field, length and fee, closed and past schools stay in the <a href="archive-schools">Archive</a>,
+        and all of them are in the <a href="dataset-schools">Dataset</a>.</li>
+      <li><b>Follow new schools.</b> On <a href="alerts?ks=schools">Alerts</a>, get the schools that fit your
+        topics by email, alone or with conference and journal calls, or subscribe to a calendar of their deadlines.</li>
+      <li><b>Help it grow.</b> <a href="suggest">Suggest</a> a school or a source we have missed, or
+        report a problem from the page of a call.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="about">
+  <summary>How this page works</summary>
+  <div class="about-body">
+    <p>
+      Every day the site reads the sources it reads for conferences: university and institute pages, scholarly
+      societies and mailing lists. The models that sort conference calls also recognise calls for schools and
+      courses. Three open-source LLMs,
+      <a href="https://ollama.com/library/qwen3:8b" target="_blank" rel="noopener noreferrer">Qwen3-8B</a>,
+      <a href="https://ollama.com/library/gemma3:12b" target="_blank" rel="noopener noreferrer">Gemma 3 12B</a>
+      and
+      <a href="https://ollama.com/library/mistral-nemo:12b" target="_blank" rel="noopener noreferrer">Mistral NeMo 12B</a>,
+      then read each call for the title, organiser, dates, place, deadline, fee and who can apply. A value is
+      kept only when at least two models give it.
+    </p>
+    <p>
+      Before a school appears here, its call is checked for the warning signs of predatory events, as a
+      conference call is: guaranteed acceptance, fees sold as special offers, a "fully funded" place that
+      costs money. Calls with several warning signs wait until one of us has checked them by hand. This
+      catches the worst cases, but <b>always check the details on the organiser's website</b>, and use
+      <b>Report a problem with this card</b> on the page of a call if something is wrong.
+    </p>
+    <p id="about-generated" class="muted">36 schools on this page, open and closed. The list is updated about once a day.</p>
+  </div>
+</details>
+
+<details class="about">
+  <summary>Feedback</summary>
+  <div class="about-body">
+    <p>
+      Found an error? Write to Daniil Goncharenko and Vadim Ustyuzhanin at <ins>conferences.hub.com+feedback [at] gmail.com</ins>.
+      Know a school or a source of calls we haven't listed? <a href="suggest">Suggest it</a>.
+    </p>
+  </div>
+</details>
+
+</div><!-- /.about-group -->
+<script>// «About | How it works | Feedback»: one pill (Dan, 04.12); a click shows the four sections, a second click
+// hides them. Closed, the pill stands at the top of the filter column of Open calls when its labels fit there
+// on one line (05.12), else above the columns; on discipline pages it stands above the list (07.12). Without
+// JavaScript the four sections show, as before. Self-contained, so that it can run before the main script.
+(function () {
+  const group = document.querySelector(".about-group");
+  if (!group || group.querySelector(".about-toggle")) return;
+  const page = document.body.dataset.page || "main";
+  const mk = (tag, cls, text) => {
+    const x = document.createElement(tag);
+    if (cls) x.className = cls;
+    if (text !== undefined) x.textContent = text;
+    return x;
+  };
+  const b = mk("button", "about-toggle");
+  ["About", "How it works", "Feedback"].forEach((t, i) => {
+    if (i) b.appendChild(mk("span", "about-sep"));  // a thin line instead of «|»
+    b.appendChild(document.createTextNode(t));
+  });
+  b.setAttribute("aria-label", "About, how it works, feedback");
+  b.type = "button";
+  b.setAttribute("aria-expanded", "false");
+  const side = page === "main" ? document.querySelector(".sidebar") : null;
+  const layout = document.querySelector(".layout");
+  const home = group.parentNode, homeNext = group.nextSibling;
+  function fits() {  // the labels on one line: the same height as without wrapping
+    const h = b.offsetHeight;
+    b.style.whiteSpace = "nowrap";
+    const one = b.offsetHeight;
+    b.style.whiteSpace = "";
+    return h <= one + 1;
+  }
+  function place(open) {
+    if (!side) return;
+    // phones: the filter column is in the search row, the pill (closed and open) above the list
+    if (layout && side.parentNode !== layout) { layout.before(group); return; }
+    if (open) { home.insertBefore(group, homeNext); return; }
+    side.insertBefore(group, side.firstChild);
+    if (!fits()) home.insertBefore(group, homeNext);  // a narrow column: the pill above the columns
+  }
+  let rt = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => { if (group.classList.contains("closed")) place(false); }, 150);
+  });
+  if (document.fonts && document.fonts.ready)  // a font that arrives later: check again
+    document.fonts.ready.then(() => { if (group.classList.contains("closed")) place(false); });
+  b.addEventListener("click", () => {
+    const show = group.classList.contains("closed");
+    place(show);
+    group.classList.toggle("closed", !show);
+    b.setAttribute("aria-expanded", String(show));
+    b.focus();  // the button keeps the focus after moving
+  });
+  group.classList.add("closed");
+  group.insertBefore(b, group.firstChild);
+  place(false);
+  group.classList.add("ready");  // placed and folded: show it (hidden until now, no flash)
+  // accordion: opening one section folds the others
+  group.querySelectorAll(".about").forEach(d => {
+    d.addEventListener("toggle", () => {
+      if (d.open) group.querySelectorAll(".about[open]").forEach(o => { if (o !== d) o.open = false; });
+    });
+  });
+})();</script>
+
 <main class="stats guide">
   <nav class="sect-nav kinds-nav guide-kinds guide-kinds3 guide-kinds4" aria-label="Calls to check"><a href="guide" data-sn="conferences">Conferences</a><a href="guide-journals" data-sn="journals">Journals</a><a href="guide-funding" data-sn="funding">Funding</a><a href="guide-schools" data-sn="schools" aria-current="page">Schools</a></nav>
   <p class="quick-links ck-report"><a href="suggest#report">Report a fake or predatory school to us</a></p>
@@ -1204,7 +1365,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.4 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.5 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

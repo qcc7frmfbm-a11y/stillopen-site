@@ -600,6 +600,177 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 })();
 </script>
 
+<noscript><style>.about-group:not(.ready) { display: block; visibility: visible; height: auto; overflow: visible; }</style></noscript>
+<div class="about-group">
+
+<details class="about">
+  <summary>Why this page exists</summary>
+  <div class="about-body">
+
+    <div class="letter">
+      <div class="letter-label">[EMAIL] Congratulations! You have been selected for the International Research Excellence Grant</div>
+      <p>
+        <em>Dear Researcher,</em>
+      </p>
+      <p>
+        Based on your publications, our committee has selected you for a research grant of US$50,000. No
+        proposal is needed. To release the funds, please pay a processing fee of US$250 within 48 hours.
+      </p>
+      <p>
+        <em>Payment by gift card or cryptocurrency is accepted.</em>
+      </p>
+    </div>
+
+    <p>
+      An invented but typical example: no real funder asks for money to pay out a grant, or picks you without
+      an application. Real grants, fellowships and scholarships are scattered across the websites of research
+      councils, foundations, universities and societies, each with its own rules on who may apply. This page
+      collects them every day from sources we trust and gives a short summary of each call (possibly with
+      errors), across all disciplines, so you can see which ones are open to you.
+    </p>
+
+  </div>
+</details>
+
+<details class="about">
+  <summary>What this page can do</summary>
+  <div class="about-body">
+    <ul class="features">
+      <li><b>Browse open calls.</b> Money for your own research or study: research grants, fellowships,
+        scholarships, travel grants and residencies. Job vacancies, such as PhD and postdoc positions on
+        someone else's project, are not listed here. Each card shows the deadline, the funder, the kind of
+        money, the amount and the duration, and who can apply where the call says so. Under "Details and
+        sources": the host, the rules on citizenship and residence, and a link to the call and its rules.</li>
+      <li><b>Filter by what applies to you.</b> Your citizenship, your career stage, the kind of money, the
+        host country and your field. <b>A call that does not say is never hidden by a filter</b>: if a call
+        names no career stage, it stays in the list whatever stage you choose. Calls are left out only when
+        their own text rules you out.</li>
+      <li><b>Search.</b> The search field looks through titles, funders, schemes, hosts and fields, and forgives
+        typos.</li>
+      <li><b>Share a call.</b> Every call has its own page: click its title, or 🔗 to copy the link. Bookmark a
+        call with the button at the top right of its card.</li>
+      <li><b>Coming next:</b> alerts, statistics and an archive for funding calls.</li>
+      <li><b>Help it grow.</b> <a href="suggest">Suggest</a> a call or a funder we have missed, or report a
+        problem from the page of a call.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="about">
+  <summary>How this page works</summary>
+  <div class="about-body">
+    <p>
+      Every day the site reads the lists of calls of research councils and foundations, the pages of standing
+      grants and fellowships on the funders' own websites, and the news and mailing lists it reads for
+      conferences. The models that sort conference calls also recognise funding calls. Three open-source LLMs,
+      <a href="https://ollama.com/library/qwen3:8b" target="_blank" rel="noopener noreferrer">Qwen3-8B</a>,
+      <a href="https://ollama.com/library/gemma3:12b" target="_blank" rel="noopener noreferrer">Gemma 3 12B</a>
+      and
+      <a href="https://ollama.com/library/mistral-nemo:12b" target="_blank" rel="noopener noreferrer">Mistral NeMo 12B</a>,
+      then read each call for the funder, the kind of money, the amount, the duration, the career stages,
+      the rules on citizenship, residence and host, and the deadline. A value is kept only when at least two
+      models give it and its words or numbers are in the text of the call.
+    </p>
+    <p>
+      Before a call appears here, it is checked for the warning signs of fake or misleading funding offers that
+      funders and consumer agencies describe: a fee to receive the money, payment by gift card or
+      cryptocurrency, selection without an application, a guaranteed award, a website that copies the name of
+      a real funder, an agency name known from warnings. Calls with such signs wait until one of us has checked
+      them by hand. Unfunded fellowships, internal competitions of one institution and prizes for finished work
+      are not listed. This catches the worst cases, but <b>always check the rules on the funder's website</b>,
+      and use <b>Report a problem with this card</b> on the page of a call if something is wrong.
+    </p>
+    <p>
+      The pages of standing grants, fellowships and travel grants that we read draw in part on the
+      <a href="https://ecrcentral.org/" target="_blank" rel="noopener">ECRcentral</a> lists of funding schemes and
+      travel grants (<a href="https://github.com/ecrcentral/ecrcentral.github.io" target="_blank" rel="noopener">data</a>
+      of 14 April 2026, licensed under
+      <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>):
+      we kept the schemes whose pages still work and announce calls, and read every call on the funder's own page.
+    </p>
+    <p>More about the sources, the models, the checks and the people behind the site:
+      <a href="about">About Still Open</a>.</p>
+    <p id="about-generated" class="muted">30 open calls on this page. The list is updated about once a day.</p>
+  </div>
+</details>
+
+<details class="about">
+  <summary>Feedback</summary>
+  <div class="about-body">
+    <p>
+      Found an error? Write to Daniil Goncharenko and Vadim Ustyuzhanin at <ins>conferences.hub.com+feedback [at] gmail.com</ins>.
+      Know an open call or a funder we haven't listed? <a href="suggest">Suggest it</a>.
+    </p>
+  </div>
+</details>
+
+</div><!-- /.about-group -->
+<script>// «About | How it works | Feedback»: one pill (Dan, 04.12); a click shows the four sections, a second click
+// hides them. Closed, the pill stands at the top of the filter column of Open calls when its labels fit there
+// on one line (05.12), else above the columns; on discipline pages it stands above the list (07.12). Without
+// JavaScript the four sections show, as before. Self-contained, so that it can run before the main script.
+(function () {
+  const group = document.querySelector(".about-group");
+  if (!group || group.querySelector(".about-toggle")) return;
+  const page = document.body.dataset.page || "main";
+  const mk = (tag, cls, text) => {
+    const x = document.createElement(tag);
+    if (cls) x.className = cls;
+    if (text !== undefined) x.textContent = text;
+    return x;
+  };
+  const b = mk("button", "about-toggle");
+  ["About", "How it works", "Feedback"].forEach((t, i) => {
+    if (i) b.appendChild(mk("span", "about-sep"));  // a thin line instead of «|»
+    b.appendChild(document.createTextNode(t));
+  });
+  b.setAttribute("aria-label", "About, how it works, feedback");
+  b.type = "button";
+  b.setAttribute("aria-expanded", "false");
+  const side = page === "main" ? document.querySelector(".sidebar") : null;
+  const layout = document.querySelector(".layout");
+  const home = group.parentNode, homeNext = group.nextSibling;
+  function fits() {  // the labels on one line: the same height as without wrapping
+    const h = b.offsetHeight;
+    b.style.whiteSpace = "nowrap";
+    const one = b.offsetHeight;
+    b.style.whiteSpace = "";
+    return h <= one + 1;
+  }
+  function place(open) {
+    if (!side) return;
+    // phones: the filter column is in the search row, the pill (closed and open) above the list
+    if (layout && side.parentNode !== layout) { layout.before(group); return; }
+    if (open) { home.insertBefore(group, homeNext); return; }
+    side.insertBefore(group, side.firstChild);
+    if (!fits()) home.insertBefore(group, homeNext);  // a narrow column: the pill above the columns
+  }
+  let rt = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => { if (group.classList.contains("closed")) place(false); }, 150);
+  });
+  if (document.fonts && document.fonts.ready)  // a font that arrives later: check again
+    document.fonts.ready.then(() => { if (group.classList.contains("closed")) place(false); });
+  b.addEventListener("click", () => {
+    const show = group.classList.contains("closed");
+    place(show);
+    group.classList.toggle("closed", !show);
+    b.setAttribute("aria-expanded", String(show));
+    b.focus();  // the button keeps the focus after moving
+  });
+  group.classList.add("closed");
+  group.insertBefore(b, group.firstChild);
+  place(false);
+  group.classList.add("ready");  // placed and folded: show it (hidden until now, no flash)
+  // accordion: opening one section folds the others
+  group.querySelectorAll(".about").forEach(d => {
+    d.addEventListener("toggle", () => {
+      if (d.open) group.querySelectorAll(".about[open]").forEach(o => { if (o !== d) o.open = false; });
+    });
+  });
+})();</script>
+
 <main class="stats guide">
   <nav class="sect-nav kinds-nav guide-kinds guide-kinds3 guide-kinds4" aria-label="Calls to check"><a href="guide" data-sn="conferences">Conferences</a><a href="guide-journals" data-sn="journals">Journals</a><a href="guide-funding" data-sn="funding" aria-current="page">Funding</a><a href="guide-schools" data-sn="schools">Schools</a></nav>
   <p class="quick-links ck-report"><a href="suggest#report">Report a fake or predatory funder to us</a></p>
@@ -1198,7 +1369,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.4 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.5 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

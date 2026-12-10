@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-58afc90c33f5@still-open
-DTSTAMP:20261210T203346Z
+DTSTAMP:20261210T204345Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Janus-Faced Science: Models\, Metaphors\, and (Mis)repres
