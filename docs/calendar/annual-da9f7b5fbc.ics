@@ -4,7 +4,7 @@ PRODID:-//Still Open//Opens every year//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:annual-da9f7b5fbc-2027-11-10@stillopen.org
-DTSTAMP:20261210T205158Z
+DTSTAMP:20261210T210852Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:Check for the call: Canadian Political Science Association Conferen

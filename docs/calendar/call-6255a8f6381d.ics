@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6255a8f6381d@still-open
-DTSTAMP:20261210T205155Z
+DTSTAMP:20261210T210850Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Deadline: La police camerounaise hier\, aujourd’hui et demain
