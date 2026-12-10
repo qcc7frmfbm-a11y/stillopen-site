@@ -5,7 +5,7 @@
 <link>https://stillopen.org/index.html</link>
 <description>New open academic calls (Natural sciences) – Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 23:20:38 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 02:09:22 +0000</lastBuildDate>
 <atom:link href="https://stillopen.org/feeds/natural-sciences.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>CM3-Transport 2027</title>
@@ -456,13 +456,6 @@
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>PopGroup60</title>
-<link>https://popgroup60.exordo.com/</link>
-<guid isPermaLink="false">still-open-01a516f0974a</guid>
-<description>Submission deadline: 9 December 2026 · Event: 6–8 January 2027 · City: Glasgow · Format: In person · Disciplines: Biological sciences · Organizer: Population Genetics Group</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Workshop on Scientific Computing and AI</title>
 <link>https://indico.ictp.it/event/11558</link>
 <guid isPermaLink="false">still-open-f01a175266a5</guid>
@@ -705,6 +698,13 @@
 <link>https://www.cs.cas.cz/tark2027/</link>
 <guid isPermaLink="false">still-open-3fb7961560e0</guid>
 <description>Submission deadline: 12 March 2027 · Event: 27–30 July 2027 · City: Prague · Format: In person · Disciplines: Computer and information sciences; Economics and business; Social and economic geography; Philosophy, ethics and religion · Organizer: Institute of Computer Science of the Czech Academy of Sciences</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>COORDINATION 2027: 28th International Conference on Coordination Models and Languages</title>
+<link>https://www.illc.uva.nl/NewsandEvents/Events/Conferences/newsitem/16461/14---18-June-2027-COORDINATION-2027-28th-International-Conference-on-Coordination-Models-and-Languages-Augsburg-DE-</link>
+<guid isPermaLink="false">still-open-2e594fcedf5e</guid>
+<description>Submission deadline: 28 January 2027 · Event: 14–18 June 2027 · City: Augsburg · Format: In person · Disciplines: Computer and information sciences · Organizer: DisCoTec 2027</description>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 </channel>

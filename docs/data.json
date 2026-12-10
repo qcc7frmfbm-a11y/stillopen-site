@@ -1,8 +1,8 @@
 {
-  "version": "0.65.1",
-  "generated_at": "2026-12-09T23:20:38+00:00",
+  "version": "0.65.2",
+  "generated_at": "2026-12-10T02:09:22+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
-  "today": "2026-12-09",
+  "today": "2026-12-10",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -781,6 +781,10 @@
     {
       "name": "Research Ireland (funding programmes)",
       "url": "https://www.researchireland.ie/funding/"
+    },
+    {
+      "name": "Annual meetings of scholarly associations: the call page of each meeting, read every night",
+      "url": "https://apsanet.org/events/annual-meeting-exhibition/"
     }
   ],
   "discipline_groups": [
@@ -939,12 +943,12 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 596
+      "n": 594
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 134
+      "n": 132
     },
     {
       "name": "Engineering and technology",
@@ -994,191 +998,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "01a516f0974a",
-      "title": "PopGroup60",
-      "organizer": "Population Genetics Group",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-01-06",
-      "event_end": "2027-01-08",
-      "submission_deadline": "2026-12-09",
-      "location": "Glasgow",
-      "format": "In person",
-      "official_url": "https://popgroup60.exordo.com/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "submission_deadline",
-        "format"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "evoldir_conferences",
-          "source_name": "EvolDir (Conferences)",
-          "url": "https://evoldir.net/django/posts/conferences/1384-popgroup60-uglasgow-registration-open-repost/#site-nav",
-          "published_date": null
-        },
-        {
-          "source": "genetics_society_events",
-          "source_name": "Genetics Society (events)",
-          "url": "https://genetics.org.uk/events/popgroup60popgroup60/",
-          "published_date": "2026-11-30"
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Population Genetics",
-        "Evolutionary Genetics",
-        "Molecular Science",
-        "RNA Splicing",
-        "JBS Haldane Lecture",
-        "Talk Slots",
-        "Poster Slots",
-        "Fisher Memorial Trust",
-        "Genetics Society",
-        "Carer’s Award",
-        "Code of Conduct",
-        "GDPR Privacy Statement",
-        "Photography and Recording",
-        "Accessibility",
-        "Health & Safety",
-        "Venue Requirements",
-        "Attendance Certificates",
-        "Receipts",
-        "Event Administration",
-        "Communication",
-        "Scheduling",
-        "Programme Materials",
-        "Dietary Requirements",
-        "Data Sharing",
-        "Data Storage and Retention"
-      ],
-      "keywords": [
-        "population genetics",
-        "evolutionary genetics",
-        "genomes",
-        "molecular science",
-        "rna splicing",
-        "haldane",
-        "bursaries",
-        "travel grant",
-        "genetics society",
-        "carer's award",
-        "data privacy",
-        "event administration",
-        "molecular biology",
-        "phylogenetics",
-        "genetic variation"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "b3bb26ff7815",
-      "title": "FEBS Young Scientists’ Forum 2027",
-      "organizer": "FEBS",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-07-01",
-      "event_end": "2027-07-03",
-      "submission_deadline": "2026-12-09",
-      "location": "Pärnu",
-      "format": "In person",
-      "official_url": "https://febscongress.org/ysf-welcome/",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "official_url"
-      ],
-      "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
-      "status": "open",
-      "sources": [
-        {
-          "source": "febs",
-          "source_name": "FEBS",
-          "url": "https://www.febs.org/news/applications-open-for-the-febs-young-scientists-forum-2027/",
-          "published_date": "2026-11-01"
-        }
-      ],
-      "country": "Estonia",
-      "region": "Europe",
-      "fee_min": 375.0,
-      "fee_max": 1260.0,
-      "fee_currency": "EUR",
-      "fee_source_url": "https://febscongress.org/registration/",
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "no",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "scientific lectures",
-        "oral presentations",
-        "poster presentations",
-        "career development sessions",
-        "workshops",
-        "mentoring opportunities",
-        "presentations",
-        "scientific exchange",
-        "professional development",
-        "deep discussions"
-      ],
-      "keywords": [
-        "biochemistry",
-        "molecular life sciences",
-        "early-career researchers",
-        "networking",
-        "mentorship",
-        "baltic sea",
-        "europe",
-        "molecular biology",
-        "life sciences",
-        "scientific community",
-        "career development",
-        "biophysics"
-      ],
-      "event_kind": "Conference"
-    },
     {
       "id": "00db0844a7a8",
       "title": "The 13th TMU Student Philosophy Conference",
@@ -63824,6 +63643,191 @@
         "political philosophy",
         "social ethics",
         "contemporary ethics"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "01a516f0974a",
+      "title": "PopGroup60",
+      "organizer": "Population Genetics Group",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-01-06",
+      "event_end": "2027-01-08",
+      "submission_deadline": "2026-12-09",
+      "location": "Glasgow",
+      "format": "In person",
+      "official_url": "https://popgroup60.exordo.com/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "submission_deadline",
+        "format"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-07",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "evoldir_conferences",
+          "source_name": "EvolDir (Conferences)",
+          "url": "https://evoldir.net/django/posts/conferences/1384-popgroup60-uglasgow-registration-open-repost/#site-nav",
+          "published_date": null
+        },
+        {
+          "source": "genetics_society_events",
+          "source_name": "Genetics Society (events)",
+          "url": "https://genetics.org.uk/events/popgroup60popgroup60/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Population Genetics",
+        "Evolutionary Genetics",
+        "Molecular Science",
+        "RNA Splicing",
+        "JBS Haldane Lecture",
+        "Talk Slots",
+        "Poster Slots",
+        "Fisher Memorial Trust",
+        "Genetics Society",
+        "Carer’s Award",
+        "Code of Conduct",
+        "GDPR Privacy Statement",
+        "Photography and Recording",
+        "Accessibility",
+        "Health & Safety",
+        "Venue Requirements",
+        "Attendance Certificates",
+        "Receipts",
+        "Event Administration",
+        "Communication",
+        "Scheduling",
+        "Programme Materials",
+        "Dietary Requirements",
+        "Data Sharing",
+        "Data Storage and Retention"
+      ],
+      "keywords": [
+        "population genetics",
+        "evolutionary genetics",
+        "genomes",
+        "molecular science",
+        "rna splicing",
+        "haldane",
+        "bursaries",
+        "travel grant",
+        "genetics society",
+        "carer's award",
+        "data privacy",
+        "event administration",
+        "molecular biology",
+        "phylogenetics",
+        "genetic variation"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "b3bb26ff7815",
+      "title": "FEBS Young Scientists’ Forum 2027",
+      "organizer": "FEBS",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2027-07-01",
+      "event_end": "2027-07-03",
+      "submission_deadline": "2026-12-09",
+      "location": "Pärnu",
+      "format": "In person",
+      "official_url": "https://febscongress.org/ysf-welcome/",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-01",
+      "updated": "2026-12-01",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "febs",
+          "source_name": "FEBS",
+          "url": "https://www.febs.org/news/applications-open-for-the-febs-young-scientists-forum-2027/",
+          "published_date": "2026-11-01"
+        }
+      ],
+      "country": "Estonia",
+      "region": "Europe",
+      "fee_min": 375.0,
+      "fee_max": 1260.0,
+      "fee_currency": "EUR",
+      "fee_source_url": "https://febscongress.org/registration/",
+      "travel_support": true,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "no",
+        "masters": "no",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "scientific lectures",
+        "oral presentations",
+        "poster presentations",
+        "career development sessions",
+        "workshops",
+        "mentoring opportunities",
+        "presentations",
+        "scientific exchange",
+        "professional development",
+        "deep discussions"
+      ],
+      "keywords": [
+        "biochemistry",
+        "molecular life sciences",
+        "early-career researchers",
+        "networking",
+        "mentorship",
+        "baltic sea",
+        "europe",
+        "molecular biology",
+        "life sciences",
+        "scientific community",
+        "career development",
+        "biophysics"
       ],
       "event_kind": "Conference"
     },

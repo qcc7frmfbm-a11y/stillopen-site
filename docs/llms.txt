@@ -2,7 +2,7 @@
 
 > Open calls for papers across all academic disciplines, collected daily from scholarly associations, research networks, university announcements, curated aggregators and mailing lists, and screened for predatory publishers and organizers. Free, no account.
 
-Still Open lists 596 calls for papers whose submission deadline is still ahead, with the deadline, dates and place, format (in person, hybrid, online), fees, travel support and who can apply.
+Still Open lists 594 calls for papers whose submission deadline is still ahead, with the deadline, dates and place, format (in person, hybrid, online), fees, travel support and who can apply.
 
 What makes it different:
 - Every discipline, not only computer science: social sciences, humanities, natural, medical and engineering sciences, grouped by the OECD Fields of Science.
@@ -22,13 +22,13 @@ What makes it different:
 - [About](https://stillopen.org/about): who runs the site, where the calls come from, how they become cards and how predatory calls are kept out
 
 ## Calls by field
-- [Natural sciences conferences: calls for papers](https://stillopen.org/calls-natural-sciences): 134 open calls
+- [Natural sciences conferences: calls for papers](https://stillopen.org/calls-natural-sciences): 132 open calls
 - [Mathematics conferences: calls for papers](https://stillopen.org/calls-mathematics): 20 open calls
 - [Computer and information sciences conferences: calls for papers](https://stillopen.org/calls-computer-and-information-sciences): 39 open calls
 - [Physical sciences conferences: calls for papers](https://stillopen.org/calls-physical-sciences): 10 open calls
 - [Chemical sciences conferences: calls for papers](https://stillopen.org/calls-chemical-sciences): 6 open calls
 - [Earth and related environmental sciences conferences: calls for papers](https://stillopen.org/calls-earth-and-related-environmental-sciences): 4 open calls
-- [Biological sciences conferences: calls for papers](https://stillopen.org/calls-biological-sciences): 72 open calls
+- [Biological sciences conferences: calls for papers](https://stillopen.org/calls-biological-sciences): 70 open calls
 - [Other natural sciences conferences: calls for papers](https://stillopen.org/calls-other-natural-sciences): 4 open calls
 - [Engineering and technology conferences: calls for papers](https://stillopen.org/calls-engineering-and-technology): 19 open calls
 - [Electrical, electronic and information engineering conferences: calls for papers](https://stillopen.org/calls-electrical-electronic-and-information-engineering): 3 open calls

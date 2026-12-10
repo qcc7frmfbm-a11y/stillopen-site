@@ -626,9 +626,24 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <div id="ck-out" class="ck-out" aria-live="polite"></div>
       <details class="ck-eval">
         <summary>How well the check works</summary>
-        <p>The check for journals is new (December 2026). Unlike the check for conferences, it has not yet been
-          measured on a sample of journal pages, so take what it marks as pointers to look at, not as a
-          verdict.</p>
+        <p>Tested in December 2026 on the websites of 1,666 journals. The figures are for the half set aside by a
+          fixed rule before any page was read, and for the sites in it that could be read. On websites that copy a
+          real journal (hijacked journals) the check found a point worth a closer look on 56 of 101, and on
+          journals and publishers from Beall’s list of potentially predatory ones on 25 of 52. On genuine journals
+          it marked something on 30 of 138, so take what it marks as pointers to look at, not as a verdict. A
+          clean result is not a clearance either: many predatory sites give a program little to catch.</p>
+        <ul>
+          <li>Hijacked: copies of real journals’ websites from the list kept by Retraction Watch. Predatory: 29
+            standalone journals (it found something on 15) and 23 publishers (on 10) from Beall’s list.</li>
+          <li>Genuine: 65 open-access journals listed in DOAJ (it marked 11), 29 established journals outside
+            DOAJ with more than 1,000 articles (7), and 44 of the real journals whose websites were copied
+            (12).</li>
+          <li>The rules were written on the other half, but four of them were narrowed once more after we had
+            seen this half too, so the figures are somewhat optimistic. The test used the same code as the check
+            on this page, on each site’s journal page, its fees, editorial board and guidelines pages and one PDF,
+            collected on 7 December 2026. It left out the lookups in OpenAlex, doi.org, Crossref and the Internet
+            Archive.</li>
+        </ul>
       </details>
     </div>
   </section>
@@ -1192,7 +1207,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.65.1 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.65.2 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
