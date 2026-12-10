@@ -747,7 +747,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <section class="fgroup" id="g-fmt"><h3>Format</h3><label><input type="checkbox" name="fmt" value="In person"><span class="flabel"> In person <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="fmt" value="Not stated"><span class="flabel"> Not stated <span class="fcount">(1)</span></span></label></section>
     <section class="fgroup" id="g-region"><h3>Region</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Europe" aria-label="All of Europe" title="Select all of Europe"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-0" title="Show the countries of Europe">Europe <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="rg-0" hidden><label><input type="checkbox" name="country" value="Denmark"><img class="cflag" src="flags/dk.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Denmark <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="Portugal"><img class="cflag" src="flags/pt.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Portugal <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="country" value="United Kingdom"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United Kingdom <span class="fcount">(0)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="region" value="Asia" aria-label="All of Asia" title="Select all of Asia"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="rg-1" title="Show the countries of Asia">Asia <span class="fcount">(1)</span></button></div><div class="dgroup-fields" id="rg-1" hidden><label><input type="checkbox" name="country" value="India"><img class="cflag" src="flags/in.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> India <span class="fcount">(1)</span></span></label></div></div></section>
     <section class="fgroup" id="g-access"><h3>Who can apply</h3><label><input type="checkbox" name="more" value="junior"><span class="flabel"> Only for students / early-career <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="more" value="open_ug"><span class="flabel"> Hide calls closed to undergraduates <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="more" value="open_ma"><span class="flabel"> Hide calls closed to master&#x27;s students <span class="fcount">(3)</span></span></label></section>
-    <section class="fgroup" id="g-more"><h3>Fees and funding</h3><label><input type="checkbox" name="more" value="travel"><span class="flabel"> Travel support offered <span class="fcount">(0)</span></span></label></section>
+    <section class="fgroup" id="g-more"><h3>Fees and funding</h3><label><input type="checkbox" name="more" value="travel"><span class="flabel"> Travel support offered <span class="fcount">(0)</span></span></label><label><input type="checkbox" name="more" value="ects"><span class="flabel"> ECTS credits <span class="fcount">(1)</span></span></label></section>
 
     <button id="reset" type="button">Reset filters</button>
   </details>
@@ -928,7 +928,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.69.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.69.1 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -967,7 +967,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data-schools.js?v=259d2a7098"></script>
+<script src="data-schools.js?v=c880570ad5"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -2024,7 +2024,11 @@ if (!regions.length) document.getElementById("g-region").style.display = "none";
 
 // «More»: несколько отметок сужают выдачу вместе (И), а не по отдельности
 const MORE = {
-  travel: {label: "Travel support offered", test: c => c.travel_support === true},
+  travel: {label: "Travel support offered", test: c => c.travel_support === true || !!(c.school_facts || {}).aid},
+  // schools (school_facts.py, 10.12.2026): shown only where some card has them; mirrors _PR_MORE
+  stipend: {label: "Costs covered, stipend or scholarship",
+            test: c => ["covered", "stipend", "scholarships"].includes((c.school_facts || {}).aid)},
+  ects: {label: "ECTS credits", test: c => !!(c.school_facts || {}).ects},
   free: {label: "No registration fee", test: c => c.fee_max === 0},
   junior: {label: "Only for students / early-career",
            test: c => ["graduate", "early_career", "undergraduate"].includes(c.audience)},

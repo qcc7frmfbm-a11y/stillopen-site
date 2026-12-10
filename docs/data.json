@@ -1,6 +1,6 @@
 {
-  "version": "0.69.0",
-  "generated_at": "2026-12-10T11:10:22+00:00",
+  "version": "0.69.1",
+  "generated_at": "2026-12-10T12:19:16+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
   "today": "2026-12-10",
   "license": {
@@ -15898,7 +15898,7 @@
       "deadline_extended": null,
       "audience": "open",
       "eligibility": {
-        "undergraduate": "no",
+        "undergraduate": "not_stated",
         "masters": "not_stated",
         "phd": "yes",
         "members_only": false,
@@ -29862,7 +29862,7 @@
       "eligibility": {
         "undergraduate": "not_stated",
         "masters": "not_stated",
-        "phd": "poster_only",
+        "phd": "not_stated",
         "members_only": false,
         "asks_degree": false
       },
