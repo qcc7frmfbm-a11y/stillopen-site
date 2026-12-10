@@ -25,8 +25,9 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Still Open: open academic calls across disciplines">
-<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Still Open", "alternateName": ["StillOpen", "stillopen.org"], "url": "https://stillopen.org/", "description": "Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers"}</script>
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Still Open", "alternateName": ["StillOpen", "stillopen.org"], "url": "https://stillopen.org/", "description": "Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Still Open", "url": "https://stillopen.org/", "logo": "https://stillopen.org/icon-512.png", "image": "https://stillopen.org/og-image.png"}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
+<style>.annual-link { margin: 0 0 14px; font-size: .92rem; color: var(--muted); } .annual-link a { color: var(--accent); text-decoration: none; } .annual-link a:hover { text-decoration: underline; }</style>
 </head>
 <body data-page="main">
 <header>
@@ -807,6 +808,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 
 <main>
 <nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences" aria-current="page">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools">Schools</a></nav>
+<!-- annual-link --><p class="annual-link">Not open yet: <a href="annual">6 annual meetings that open every year</a>, with the deadline to expect.</p><!-- /annual-link -->
   <!-- 07.12 (Dan): one row of short links instead of three paragraphs. 10.12 (Dan): a verb for each (03:27:
        no icons): Match, Alerts (email and calendar), Check a call (the predatory check). On a phone the row stays
        one line and scrolls -->
@@ -1567,7 +1569,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.68.3 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.68.4 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1606,7 +1608,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=58d7d11cbc"></script>
+<script src="data.js?v=85929e3870"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};

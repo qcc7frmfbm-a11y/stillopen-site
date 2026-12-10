@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://stillopen.org/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://stillopen.org/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><image:image><image:loc>https://stillopen.org/og-image.png</image:loc></image:image></url>
   <url><loc>https://stillopen.org/match</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://stillopen.org/stats</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://stillopen.org/dataset</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
@@ -948,4 +948,5 @@
   <url><loc>https://stillopen.org/call-b4510f90199c</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://stillopen.org/call-c5a6b7051917</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://stillopen.org/call-5e2a5969d11b</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://stillopen.org/annual</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
 </urlset>
