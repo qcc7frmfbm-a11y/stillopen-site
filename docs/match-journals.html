@@ -54,6 +54,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   .entry .jtl b { display: inline; margin-right: 4px; }
 }
 </style>
+<style>.matcher .mnote { margin: 8px 0 0; font-size: .82rem; color: var(--muted); }</style>
 <link rel="canonical" href="https://stillopen.org/match-journals">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Still Open">
@@ -786,11 +787,6 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </aside>
 <main class="stats guide kinds-page">
   <nav class="sect-nav kinds-nav guide-kinds guide-kinds3 guide-kinds4" aria-label="Match conferences, journals, schools or funding"><a href="match" data-sn="conferences">Conferences</a><a href="match-journals" data-sn="journals" aria-current="page">Journals</a><a href="match-funding" data-sn="funding">Funding</a><a href="match-schools" data-sn="schools">Schools</a></nav>
-  <section class="chart method">
-    <h2>Find a journal call for your paper</h2>
-    <p>Paste the title and keywords or the abstract of your paper, and the open calls for special issues of journals and for chapters in edited books are ranked by how well they fit it.</p>
-    <p class="muted">Every journal is screened for signs of a predatory publisher before its call appears here.</p>
-  </section>
   <section class="matcher" id="matcher">
     <label for="mq"><b>Find journal calls for my paper</b> – paste its title and keywords (they work best) or the abstract</label>
     <textarea id="mq" rows="5"
@@ -800,6 +796,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <button id="mclear" type="button">Clear</button>
       <span class="muted">Matching runs in your browser – your text is not sent anywhere.</span>
     </div>
+    <p class="mnote">Open calls for journal special issues and edited books are ranked by how well they fit your text. Every journal is screened for signs of a predatory publisher.</p>
     <p class="mtry" id="mtry"><span>Try:</span>
       <button type="button" class="mtry-b" data-q="Elections, populism and political parties in Europe. Keywords: elections, populism, political parties, Europe">Elections and parties</button>
       <button type="button" class="mtry-b" data-q="Film, television and digital media. Keywords: cinema, film, television, media">Film and media</button>
@@ -1017,7 +1014,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.3 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.71.4 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
