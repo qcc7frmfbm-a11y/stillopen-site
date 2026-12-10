@@ -772,7 +772,8 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     <section class="fgroup" id="g-open">
       <h3>Open for submissions?</h3>
       <label><input type="radio" name="open" value="yes" checked> Yes</label>
-      <!-- annual-open --><label><input type="radio" name="open" value="soon"> Not yet</label><label><input type="radio" name="open" value="no"> Closed</label><style>/* annual.py: three segments, Yes · Not yet · Closed */
+      <!-- annual-open --><label><input type="radio" name="open" value="soon"> <svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg>Not yet</label><label><input type="radio" name="open" value="no"> Closed</label><style>/* annual.py: three segments, Yes · Not yet · Closed */
+.ny-ico { flex: none; width: 15px; height: 15px; margin-right: 5px; vertical-align: -2px; }
 #g-open:has(input[value="soon"]) { grid-template-columns: 1fr 1fr 1fr; }
 #g-open label:nth-of-type(3) { grid-column: 3; }
 #g-open:has(input[value="soon"]:checked)::after { transform: translateX(calc(100% + 6px)); }
@@ -1180,7 +1181,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.70.4 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.70.5 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1219,7 +1220,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=917421bd9a"></script>
+<script src="data.js?v=e8e9894366"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
