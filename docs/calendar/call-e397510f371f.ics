@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e397510f371f@still-open
-DTSTAMP:20261210T181500Z
+DTSTAMP:20261210T183517Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Empire in the Making. Materiality\, Meaning and (anti-)Im

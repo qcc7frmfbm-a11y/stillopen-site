@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-be78b8b454cc@still-open
-DTSTAMP:20261210T181500Z
+DTSTAMP:20261210T183517Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Boulder Summer Conference on Consumer Financial Decision 
