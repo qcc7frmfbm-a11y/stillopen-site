@@ -2217,3 +2217,20 @@ main p, main li, main dd, main td, main h1, main h2, main h3 { overflow-wrap: br
 .ds-get a.pill { height: auto; min-height: 34px; text-align: center; }
 /* Alerts: the Change button of each kind, a 24 px tap target (10.12.2026) */
 .alerts .al-kind-h .al-kfs .al-fbtn:not(#_) { min-height: 24px; display: inline-flex; align-items: center; vertical-align: middle; }
+/* ---- Contrast of fields and the main buttons (10.12.2026, Dan: the email field and Subscribe on Alerts were
+   almost invisible in the light theme). Fields get an edge of at least 3:1 against what is around them
+   (WCAG 2.2, 1.4.11), placeholders the muted text colour (4.5:1 and more), Subscribe and Save changes the filled
+   primary look of "Find matching calls". check_layout.py checks text, placeholders and field edges. */
+:root { --field-edge: #7f8794; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --field-edge: #7a828f; } }
+:root[data-theme="dark"] { --field-edge: #7a828f; }
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]):not([type=button]):not([type=submit]):not(:focus):not(#_),
+textarea:not(:focus):not(#_), select:not(:focus):not(#_) { border-color: var(--field-edge); }
+#q:not(:focus):not(#_) { border-color: var(--accent); }  /* the search field keeps its blue edge, now solid */
+:is(input, textarea):not(#_)::placeholder { color: var(--muted); opacity: 1; }
+.ck-field:not(:focus-within):not(#_) { box-shadow: inset 0 0 0 1px var(--field-edge), inset 0 1px 3px rgba(0, 0, 0, .05); }
+#al-sub:not(#_), #al-save:not(#_) {
+  background: var(--primary-bg); color: var(--primary-tx); border-color: var(--primary-bg); font-weight: 500;
+}
+#al-sub:not(#_):hover, #al-save:not(#_):hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+.mailcard .mc-go:not(#_) { background: var(--primary-bg); color: var(--primary-tx); }  /* dark theme: #0a84ff with white was 3.6:1 */
