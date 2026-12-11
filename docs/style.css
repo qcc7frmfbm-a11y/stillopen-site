@@ -2356,3 +2356,7 @@ body:not(.rings-shown) .ring-arc { animation-duration: 1.4s; animation-timing-fu
 .permalink.so-ok { opacity: 1; }
 :root[data-theme="dark"] { --so-shine: rgba(255, 255, 255, .28); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --so-shine: rgba(255, 255, 255, .28); } }
+
+/* 11.12.2026 (Dan): with a "Not yet" line between the view buttons and the list, the buttons keep a row of their own
+   (beside the first month heading they sat on that line) */
+.viewbar.vb-over:has(~ .annual-hits:not([hidden])) { height: auto; margin: 0 0 16px; padding-left: 0; position: static; pointer-events: auto; }
