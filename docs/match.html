@@ -12,7 +12,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=8e486157e3"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=e8d41ec218"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers">
 
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
@@ -992,7 +992,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.3 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.5 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1033,7 +1033,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data.js?v=b39b15cac7"></script>
+<script src="data.js?v=a26f0c1de0"></script>
 <script src="match-words.js?v=46f9a2bc57"></script>
 <script>
 "use strict";
@@ -1697,8 +1697,19 @@ function toMatchButton() {
   });
   return bt;
 }
+// 11.12.2026 (Dan: the list still lagged on the phone when it opened): render() builds the first cards at once and
+// the rest in short slices between frames (about 10 ms each), so the page answers and scrolls while the list is
+// being built; a newer render() stops an older one; renderFlush() builds what is left at once (a link to a card,
+// printing). The cards are laid out as they come (no estimated heights: those made the phone lay out and paint
+// every card while it scrolled into view, and the rings and texts came late).
+let RENDER_GEN = 0, RENDER_REST = null, RENDER_SCROLLED = -1e9, RINGS_UNTIL = 0;
+function renderFlush() { if (RENDER_REST) RENDER_REST(true); }
+window.addEventListener("beforeprint", renderFlush);
+window.addEventListener("scroll", () => { RENDER_SCROLLED = performance.now(); }, {passive: true});
 function render(items, help) {
   const list = document.getElementById("list");
+  RENDER_GEN++; RENDER_REST = null;
+  list.classList.add("sliced");
   list.replaceChildren();
   const toM = items.length < 3 ? toMatchButton() : null;
   if (toM && items.length) {
@@ -1752,7 +1763,7 @@ function render(items, help) {
   let rank = 0;  // место карточки в выдаче (для подписи подбора под доклад)
   // место по совпадению: при другой сортировке «Best match» – всё равно лучшая по совпадению
   const mrank = MATCH.active ? new Map([...items].sort(MATCH.byScore).map((c, i) => [c.id, i + 1])) : null;
-  for (const c of items) {
+  const one = c => {
     rank++;
     if (MONTH_HEADS && monKey(c) !== prevMon) {
       prevMon = monKey(c);
@@ -1822,9 +1833,33 @@ function render(items, help) {
     card.appendChild(body);
     card.appendChild(starButton(c));  // закладка – в правом верхнем углу плитки
     (grp || list).appendChild(card);
-  }
+  };
+  // the first cards at once (the first screen, the email box after the third card, the view buttons), the rest
+  // in slices
+  let at = 0;
+  const FIRST = Math.min(items.length, 12);
+  while (at < FIRST) one(items[at++]);
   placeViewBar();
   mailCard();
+  if (at >= items.length) return;
+  const gen = RENDER_GEN;
+  const step = all => {
+    if (gen !== RENDER_GEN || at >= items.length) return;
+    // wait while the reader scrolls (the slices would take frames from the scrolling) and while the deadline rings
+    // of the first screen draw (Dan 11.12 02:00: slower, so one sees them turn; a slice would make them stutter),
+    // unless the built part ends less than three screens below
+    const now = performance.now(), busy = now - RENDER_SCROLLED < 250 || now < RINGS_UNTIL;
+    if (all !== true && busy && list.getBoundingClientRect().bottom > 3 * innerHeight) {
+      setTimeout(step, now < RINGS_UNTIL ? RINGS_UNTIL - now + 20 : 120);
+      return;
+    }
+    const t0 = performance.now();
+    while (at < items.length && (all === true || performance.now() - t0 < 10)) one(items[at++]);
+    if (at < items.length) setTimeout(step, 0);
+    else if (RENDER_REST === step) RENDER_REST = null;
+  };
+  RENDER_REST = step;
+  setTimeout(step, 0);
 }
 
 // --- построение чекбоксов фильтров из данных ---
@@ -3458,6 +3493,7 @@ function focusHash() {
   }
   if (PAGE === "archive") setPart(status(conf));  // карточка в своей части архива
   apply();
+  renderFlush();  // 11.12.2026: the card may be in a slice not built yet
   const node = document.getElementById(id);
   if (node) {
     const calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -3514,7 +3550,7 @@ focusHash();
     for (const a of document.querySelectorAll("#list .ring-arc")) {
       const r = a.getBoundingClientRect();
       if (r.top > h) break;
-      if (r.bottom > 0) a.classList.add("ring-play");
+      if (r.bottom > 0) { a.classList.add("ring-play"); RINGS_UNTIL = performance.now() + 1900; }
     }
     de.classList.add("rings-go");
     de.classList.remove("rings-wait");

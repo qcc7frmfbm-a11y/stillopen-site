@@ -2313,3 +2313,16 @@ textarea:not(:focus):not(#_), select:not(:focus):not(#_) { border-color: var(--f
 .bm-kinds a { color: var(--accent); text-decoration: none; }
 .bm-kinds a:hover { text-decoration: underline; }
 .bm-kinds b { color: var(--text); font-weight: 600; }
+
+/* 11.12.2026 (Dan: pages lag on the phone): the list built by render() in slices lays its cards out as they come;
+   the estimated heights (content-visibility above) stay only for the cards written into the page, before the
+   script. The month heading's pill is 94% opaque without the blur (on a phone the blur had to be redone at every
+   frame of scrolling; under a nearly opaque pill it was hardly seen). */
+#list.sliced .entry { content-visibility: visible; contain-intrinsic-size: none; }
+@media (max-width: 760px) {
+  .mhead { -webkit-backdrop-filter: none; backdrop-filter: none; background: color-mix(in srgb, var(--card) 94%, transparent); }
+}
+/* Dan 11.12 02:00: the deadline ring draws slower, evenly, so one sees it turn (was .9 s, nearly all of it in the
+   first quarter of a second) */
+html.rings-go .ring-arc.ring-play { animation-duration: 1.8s; animation-timing-function: cubic-bezier(.35, .1, .25, 1); }
+body:not(.rings-shown) .ring-arc { animation-duration: 1.4s; animation-timing-function: cubic-bezier(.35, .1, .25, 1); }
