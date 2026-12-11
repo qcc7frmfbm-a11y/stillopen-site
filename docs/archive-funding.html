@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
-try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
+try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {} try { if (navigator.standalone === true || matchMedia("(display-mode: standalone)").matches) document.documentElement.classList.add("pwa"); } catch (e) {}</script>
 <title>Closed funding calls | Still Open</title>
 <meta name="description" content="Research grants, fellowships and scholarships whose deadline has passed: the funders and their pages, for the next call.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=1a06b5fdcc"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=8e486157e3"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>
 #list .mgroup[hidden], #list article.jcall[hidden], .jnone[hidden] { display: none; }
 #list.jlist.matching { display: flex; flex-direction: column; }
@@ -63,6 +63,11 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 /* icons beside Citizenship and Residence in the details (Lucide, ISC licence: globe, house) */
 .row.r-nat { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E"); }
 .row.r-res { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E"); }
+</style>
+<style>
+.fcall .fwhere { display: flex; align-items: center; gap: 6px; }
+.fcall .ww .fx { color: var(--muted); }
+.row.r-loc { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E"); }
 </style>
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
 @media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
@@ -810,9 +815,9 @@ window.soFitHint = function (q) {
   </div>
   <p class="muted jnone" id="jnone" hidden>No closed call fits these filters and words.</p>
   <div id="list" class="jlist">
-<div class="mgroup"><div class="mhead"><h2>December 2026</h2><span class="mn">1 call</span></div><article class="entry jcall fcall" id="c-ddaaf155e2da" data-d="Computer and information sciences|Other engineering and technologies|Other humanities" data-k="fellowship" data-cs="early_career" data-h="" data-n="" data-s="Leverhulme Trust Early Career Fellowships Competition 2027 Leverhulme Trust Early Career Fellowships Wrexham University Wrexham University Fellowship Computer and information sciences Other engineering and technologies Other humanities"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">7 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://stillopen.org/call-ddaaf155e2da">Leverhulme Trust Early Career Fellowships Competition 2027</a> <a class="permalink" href="https://stillopen.org/call-ddaaf155e2da" title="Link to this call" aria-label="Link to this call">🔗</a></h2><p class="ww">Leverhulme Trust · Wrexham University</p><p class="facts"><span>Fellowship</span> <span>Early-career researchers</span></p><p class="fields" title="Computer and information sciences; Other engineering and technologies; Other humanities"><span class="dfield ar-natural">Computer and information sciences</span> <span class="dfield ar-engineering">Other engineering and technologies</span> <span class="dfield ar-humanities">Other humanities</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row r-org"><span class="label">Funder</span><span class="value">Leverhulme Trust</span></div><div class="row r-pub"><span class="label">Host</span><span class="value">Wrexham University</span></div><div class="row r-fee"><span class="label">Amount</span><span class="value">Covers research costs</span></div><div class="row r-ed"><span class="label">Who can apply</span><span class="value">Early-career researchers</span></div><div class="row r-dl"><span class="label">Deadline</span><span class="value">7 December 2026</span></div></div><div class="acts"><a class="pill" href="https://wrexham.ac.uk/research/our-research/research-services/funding" target="_blank" rel="noopener">📝 Call and rules</a></div><p class="src-line">Source: <a href="https://bavs.ac.uk/news/fellowships-opportunity-wrexham-university-leverhulme-trust-early-career-fellowships-competition-2027/" target="_blank" rel="noopener">British Association for Victorian Studies (news)</a>. Always check the rules on the funder’s website before you apply.</p></details></div></article></div>
-<div class="mgroup"><div class="mhead"><h2>September 2026</h2><span class="mn">2 calls</span></div><article class="entry jcall fcall" id="c-1face1c4187c" data-d="History and archaeology" data-k="fellowship" data-cs="" data-h="" data-n="" data-s="NLM Michael E. DeBakey Fellowship in the History of Medicine NLM and Foundation for Advanced Education in the Sciences (FAES) Michael E. DeBakey Fellowship in the History of Medicine National Library of Medicine (NLM) and Foundation for Advanced Education in the Sciences (FAES) NLM Fellowship History and archaeology"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">30 Sep</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://stillopen.org/call-1face1c4187c">NLM Michael E. DeBakey Fellowship in the History of Medicine</a> <a class="permalink" href="https://stillopen.org/call-1face1c4187c" title="Link to this call" aria-label="Link to this call">🔗</a></h2><p class="ww">NLM and Foundation for Advanced Education in the Sciences (FAES)</p><p class="facts"><span>Fellowship</span> <span>US$10,000</span> <span>one_year</span></p><p class="fields" title="History and archaeology"><span class="dfield ar-humanities">History and archaeology</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row r-org"><span class="label">Funder</span><span class="value">NLM and Foundation for Advanced Education in the Sciences (FAES)</span></div><div class="row r-pub"><span class="label">Host</span><span class="value">NLM</span></div><div class="row r-fee"><span class="label">Amount</span><span class="value">US$10,000; covers research costs and travel</span></div><div class="row r-dl"><span class="label">Duration</span><span class="value">one_year</span></div><div class="row r-nat"><span class="label">Citizenship</span><span class="value">U.S. citizen or permanent resident</span></div><div class="row r-dl"><span class="label">Deadline</span><span class="value">30 September 2026</span></div></div><div class="acts"><a class="pill" href="https://www.nlm.nih.gov/hmd/get-involved/debakey-fellowship.html" target="_blank" rel="noopener">📝 Call and rules</a></div><p class="src-line">Source: <a href="https://histmed.org/the-nlm-michael-e-debakey-fellowship-in-the-history-of-medicine/" target="_blank" rel="noopener">American Association for the History of Medicine</a>. Always check the rules on the funder’s website before you apply.</p></details></div></article>
-<article class="entry jcall fcall" id="c-3d2926bcd665" data-d="" data-k="research_grant" data-cs="" data-h="" data-n="" data-s="OEC Project Grants – application deadline approaching BSHS Outreach &amp; Engagement Project Grants BSHS Outreach and Engagement Committee Research grant"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">18 Sep</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://stillopen.org/call-3d2926bcd665">OEC Project Grants – application deadline approaching</a> <a class="permalink" href="https://stillopen.org/call-3d2926bcd665" title="Link to this call" aria-label="Link to this call">🔗</a></h2><p class="ww">BSHS</p><p class="facts"><span>Research grant</span> <span>up to £500</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row r-org"><span class="label">Funder</span><span class="value">BSHS</span></div><div class="row r-iss"><span class="label">Scheme</span><span class="value">Outreach &amp; Engagement Project Grants</span></div><div class="row r-fee"><span class="label">Amount</span><span class="value">Up to £500; covers other costs and travel</span></div><div class="row r-dl"><span class="label">Deadline</span><span class="value">18 September 2026</span></div></div><div class="acts"><a class="pill" href="https://bshs.org.uk/oec-project-grants-application-deadline-approaching/" target="_blank" rel="noopener">📝 Call and rules</a></div><p class="src-line">Source: <a href="https://bshs.org.uk/oec-project-grants-application-deadline-approaching/" target="_blank" rel="noopener">British Society for the History of Science (news)</a>. Always check the rules on the funder’s website before you apply.</p></details></div></article></div>
+<div class="mgroup"><div class="mhead"><h2>December 2026</h2><span class="mn">1 call</span></div><article class="entry jcall fcall" id="c-ddaaf155e2da" data-d="Computer and information sciences|Other engineering and technologies|Other humanities" data-k="fellowship" data-cs="early_career" data-h="" data-n="" data-s="Leverhulme Trust Early Career Fellowships Competition 2027 Leverhulme Trust Early Career Fellowships Wrexham University Wrexham University Fellowship Computer and information sciences Other engineering and technologies Other humanities" data-fs="2026-12-06"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">7 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://stillopen.org/call-ddaaf155e2da">Leverhulme Trust Early Career Fellowships Competition 2027</a> <a class="permalink" href="https://stillopen.org/call-ddaaf155e2da" title="Link to this call" aria-label="Link to this call">🔗</a></h2><p class="ww">Leverhulme Trust · Wrexham University</p><p class="facts"><span>Fellowship</span> <span>Early-career researchers</span></p><p class="fields" title="Computer and information sciences; Other engineering and technologies; Other humanities"><span class="dfield ar-natural">Computer and information sciences</span> <span class="dfield ar-engineering">Other engineering and technologies</span> <span class="dfield ar-humanities">Other humanities</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row r-org"><span class="label">Funder</span><span class="value">Leverhulme Trust</span></div><div class="row r-pub"><span class="label">Host</span><span class="value">Wrexham University</span></div><div class="row r-fee"><span class="label">Amount</span><span class="value">Covers research costs</span></div><div class="row r-ed"><span class="label">Who can apply</span><span class="value">Early-career researchers</span></div><div class="row r-dl"><span class="label">Deadline</span><span class="value">7 December 2026</span></div></div><div class="acts"><a class="pill" href="https://wrexham.ac.uk/research/our-research/research-services/funding" target="_blank" rel="noopener">📝 Call and rules</a></div><p class="src-line">Source: <a href="https://bavs.ac.uk/news/fellowships-opportunity-wrexham-university-leverhulme-trust-early-career-fellowships-competition-2027/" target="_blank" rel="noopener">British Association for Victorian Studies (news)</a>. Always check the rules on the funder’s website before you apply.</p></details></div></article></div>
+<div class="mgroup"><div class="mhead"><h2>September 2026</h2><span class="mn">2 calls</span></div><article class="entry jcall fcall" id="c-1face1c4187c" data-d="History and archaeology" data-k="fellowship" data-cs="" data-h="" data-n="" data-s="NLM Michael E. DeBakey Fellowship in the History of Medicine NLM and Foundation for Advanced Education in the Sciences (FAES) Michael E. DeBakey Fellowship in the History of Medicine National Library of Medicine (NLM) and Foundation for Advanced Education in the Sciences (FAES) NLM Fellowship History and archaeology" data-fs="2026-12-06"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">30 Sep</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://stillopen.org/call-1face1c4187c">NLM Michael E. DeBakey Fellowship in the History of Medicine</a> <a class="permalink" href="https://stillopen.org/call-1face1c4187c" title="Link to this call" aria-label="Link to this call">🔗</a></h2><p class="ww">NLM and Foundation for Advanced Education in the Sciences (FAES)</p><p class="facts"><span>Fellowship</span> <span>US$10,000</span> <span>one year</span></p><p class="fields" title="History and archaeology"><span class="dfield ar-humanities">History and archaeology</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row r-org"><span class="label">Funder</span><span class="value">NLM and Foundation for Advanced Education in the Sciences (FAES)</span></div><div class="row r-pub"><span class="label">Host</span><span class="value">NLM</span></div><div class="row r-fee"><span class="label">Amount</span><span class="value">US$10,000; covers research costs and travel</span></div><div class="row r-dl"><span class="label">Duration</span><span class="value">one year</span></div><div class="row r-nat"><span class="label">Citizenship</span><span class="value">U.S. citizen or permanent resident</span></div><div class="row r-dl"><span class="label">Deadline</span><span class="value">30 September 2026</span></div></div><div class="acts"><a class="pill" href="https://www.nlm.nih.gov/hmd/get-involved/debakey-fellowship.html" target="_blank" rel="noopener">📝 Call and rules</a></div><p class="src-line">Source: <a href="https://histmed.org/the-nlm-michael-e-debakey-fellowship-in-the-history-of-medicine/" target="_blank" rel="noopener">American Association for the History of Medicine</a>. Always check the rules on the funder’s website before you apply.</p></details></div></article>
+<article class="entry jcall fcall" id="c-3d2926bcd665" data-d="" data-k="research_grant" data-cs="" data-h="" data-n="" data-s="British Society for the History of Science OEC Project Grants – application deadline approaching BSHS Outreach &amp; Engagement Project Grants BSHS Outreach and Engagement Committee Research grant" data-fs="2026-12-07"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">18 Sep</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://stillopen.org/call-3d2926bcd665">OEC Project Grants – application deadline approaching</a> <a class="permalink" href="https://stillopen.org/call-3d2926bcd665" title="Link to this call" aria-label="Link to this call">🔗</a></h2><p class="ww">BSHS <span class="fx">(British Society for the History of Science)</span></p><p class="facts"><span>Research grant</span> <span>up to £500</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row r-org"><span class="label">Funder</span><span class="value">BSHS (British Society for the History of Science)</span></div><div class="row r-iss"><span class="label">Scheme</span><span class="value">Outreach &amp; Engagement Project Grants</span></div><div class="row r-fee"><span class="label">Amount</span><span class="value">Up to £500; covers other costs and travel</span></div><div class="row r-dl"><span class="label">Deadline</span><span class="value">18 September 2026</span></div></div><div class="acts"><a class="pill" href="https://bshs.org.uk/oec-project-grants-application-deadline-approaching/" target="_blank" rel="noopener">📝 Call and rules</a></div><p class="src-line">Source: <a href="https://bshs.org.uk/oec-project-grants-application-deadline-approaching/" target="_blank" rel="noopener">British Society for the History of Science (news)</a>. Always check the rules on the funder’s website before you apply.</p></details></div></article></div>
   </div>
 </main>
 </div>
@@ -823,24 +828,25 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.3 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
-      <li><a href="./">Open calls</a></li>
-      <li><a href="match">Match my paper</a></li>
-      <li><a href="archive">Archive: closed and past</a></li>
-      <li><a href="alerts">Alerts and calendars</a></li>
-      <li><a href="guide">Check a call</a></li>
+      <li><a href="funding">Open calls</a></li>
+      <li><a href="match-funding">Match my paper</a></li>
+      <li><a href="archive-funding">Archive: closed and past</a></li>
+      <li><a href="alerts?ks=funding">Alerts and calendars</a></li>
+      <li><a href="guide-funding">Check a call</a></li>
     </ul></nav>
     <nav class="foot-col" aria-labelledby="foot-data"><h2 id="foot-data">Data</h2><ul>
-      <li><a href="stats">Statistics</a></li>
-      <li><a href="dataset">Dataset (CSV)</a></li>
-      <li><a href="stats#sources">Sources we read</a></li>
+      <li><a href="stats-funding">Statistics</a></li>
+      <li><a href="dataset-funding">Dataset (CSV)</a></li>
+      <li><a href="stats-funding#sources">Sources we read</a></li>
       <li><a href="suggest">Suggest a call or a source</a></li>
-      <li><a href="privacy">Privacy</a></li>
+      <li><a href="suggest#report">Report a predatory source</a></li>
     </ul></nav>
     <div class="foot-col"><h2>About</h2><ul>
       <li><a href="about">About Still Open</a></li>
+      <li><a href="privacy">Privacy</a></li>
       <li>Daniil Goncharenko<br>
         <a href="https://orcid.org/0009-0006-3893-3756" target="_blank" rel="noopener noreferrer">ORCID</a> ·
         <a href="https://www.daniilgoncharenko.com" target="_blank" rel="noopener noreferrer">website</a></li>
@@ -905,6 +911,7 @@ window.soFitHint = function (q) {
   var sharedIds = (new URLSearchParams(location.search).get("calls") || "").split(",")
     .filter(function (x) { return CALL_ID.test(x); });
   if (sharedIds.length && !MATCH) VIEW.shared = new Set(sharedIds);
+  try { if (!MATCH && new URLSearchParams(location.search).get("view") === "bookmarks") VIEW.saved = true; } catch (e) {}  // the app's Bookmarks shortcut (11.12.2026)
   var BM_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg>';
   function idOf(c) { return (c.id || "").replace(/^c-/, ""); }
   function syncBm() {
@@ -1121,6 +1128,7 @@ window.soFitHint = function (q) {
     }
     updateViewBar();
     if (window.soJM) window.soJM.after(list, counter, none, shown, cards.length);
+    if (sortSel) matchSort();
   }
   side.addEventListener("change", apply);
   var timer = null;
@@ -1149,6 +1157,33 @@ window.soFitHint = function (q) {
     if (mq.addEventListener) mq.addEventListener("change", put);
     else if (mq.addListener) mq.addListener(put);
     if (mq.matches && f) f.open = false;
+  }
+  // 11.12.2026 (Dan): one Match page for every kind: the Sort of conference Match and no title search field
+  var sortSel = null;
+  if (MATCH) {
+    q.value = "";
+    q.style.display = "none";
+    var sortLab = document.createElement("label");
+    sortLab.className = "sort"; sortLab.id = "sort-wrap";
+    sortLab.appendChild(document.createTextNode("Sort "));
+    sortSel = document.createElement("select");
+    sortSel.id = "sort";
+    [["match", "Best match"], ["deadline", "Deadline"], ["added", "Recently added"]].forEach(function (o) {
+      sortSel.appendChild(new Option(o[1], o[0]));
+    });
+    sortLab.appendChild(sortSel);
+    counter.insertAdjacentElement("afterend", sortLab);
+    sortSel.addEventListener("change", apply);
+  }
+  // the cards stay in the page (deadline order, in month groups); another order is set with CSS order on a flat list
+  function matchSort() {
+    var v = sortSel.value, active = !!(window.soJM && window.soJM.active), flat = active || v === "added";
+    list.classList.toggle("matching", flat);
+    if (v === "match" && active) return;  // soJM has put the cards in the order of the match
+    if (!flat) { cards.forEach(function (c) { c.style.order = ""; }); return; }
+    var arr = cards.slice();
+    if (v === "added") arr.sort(function (a, b) { return (b.dataset.fs || "").localeCompare(a.dataset.fs || ""); });
+    arr.forEach(function (c, i) { c.style.order = String(i + 1); });
   }
   window.soJApply = apply;  // Match calls it (match-journals.html, 09.12.2026)
   apply();

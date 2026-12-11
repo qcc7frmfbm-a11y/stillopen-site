@@ -2234,3 +2234,82 @@ textarea:not(:focus):not(#_), select:not(:focus):not(#_) { border-color: var(--f
 }
 #al-sub:not(#_):hover, #al-save:not(#_):hover { background: var(--primary-hover); border-color: var(--primary-hover); }
 .mailcard .mc-go:not(#_) { background: var(--primary-bg); color: var(--primary-tx); }  /* dark theme: #0a84ff with white was 3.6:1 */
+
+/* ---- UI batch (11.12.2026, Dan 00:29) ----
+   1. Home-screen web app (html.pwa, or display-mode standalone): no Safari toolbar leaves room under the tab bar,
+      so the bar stands 20 px above the screen's edge, clear of the home indicator and the rounded corners. */
+@media (max-width: 480px) {
+  html.pwa .glassbar:not(#_) { bottom: max(20px, calc(env(safe-area-inset-bottom, 0px) - 12px)); }
+  html.pwa body:not(#_) { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  html.pwa body:not(#_)::after { height: calc(92px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-width: 480px) and (display-mode: standalone) {
+  html .glassbar:not(#_) { bottom: max(20px, calc(env(safe-area-inset-bottom, 0px) - 12px)); }
+  html body:not(#_) { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  html body:not(#_)::after { height: calc(92px + env(safe-area-inset-bottom, 0px)); }
+}
+/* 2. One field for a link or text on every page (search, Check a call, email): 46 px, the search's blue edge and
+      soft ring, a stronger ring with the cursor in it. Match's big text box keeps its size, with the same edge. */
+.topbar input[type="search"]:not(#_):not(#_), .ff-q input:not(#_):not(#_), .mailcard input:not(#_):not(#_),
+.alerts .al-mailrow input[type="email"]:not(#_):not(#_) {
+  box-sizing: border-box; height: 46px; padding-top: 0; padding-bottom: 0; font-size: 16px; border-radius: 999px;
+  border: 1.5px solid var(--accent); background-color: var(--card); color: var(--text); outline: none;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.mailcard input:not(#_):not(#_), .alerts .al-mailrow input[type="email"]:not(#_):not(#_) { padding: 0 16px; }
+.ff-q:not(#_) { min-width: 0; }  /* the 16 px text must not widen the field pages' search at 320 px */
+.ff-q input:not(#_):not(#_) { width: 100%; min-width: 0; }
+#mq:not(#_):not(#_) { border: 1.5px solid var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 10%, transparent); }
+.topbar input[type="search"]:focus:not(#_):not(#_), .ff-q input:focus:not(#_):not(#_),
+.mailcard input:focus:not(#_):not(#_), .alerts .al-mailrow input[type="email"]:focus:not(#_):not(#_),
+#mq:focus:not(#_):not(#_), textarea:focus:not(#_):not(#_) {
+  outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 24%, transparent);
+}
+.mailcard .mc-go:not(#_) { height: 46px; }
+.ck-field:not(#_):not(#_) {
+  box-sizing: border-box; min-height: 46px; height: 46px; padding: 3px 3px 3px 16px; background: var(--card);
+  box-shadow: inset 0 0 0 1.5px var(--accent), 0 0 0 4px color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.ck-field:focus-within:not(#_):not(#_) {
+  box-shadow: inset 0 0 0 1.5px var(--accent), 0 0 0 4px color-mix(in srgb, var(--accent) 24%, transparent);
+}
+.ck-field input:not(#_):not(#_) { height: 40px; font-size: 16px; }
+.ck-field .ck-btn:not(#_) { height: 40px; }
+/* 3. Switches: the selected part is blue (it was grey on grey); the switch of Overview, Archive and Dataset is the
+      smaller, second one under the switch of kinds */
+.sect-nav a[aria-current="page"]:not(#_) {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--card));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent), var(--lg-lens-shadow);
+}
+.sect-nav:not(.kinds-nav):not(#_) {
+  grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: auto; width: max-content; max-width: 100%;
+  padding: 2px;
+}
+.sect-nav:not(.kinds-nav):not(#_) a { height: 30px; padding: 0 14px; font-size: .86rem; }
+/* 4. One disclosure arrow everywhere: a 10 px triangle that turns down when open */
+:root { --so-tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2.6 1.2 8.8 5 2.6 8.8z' stroke='%23000' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.about summary:not(#_)::after, .about-toggle:not(#_)::after, .filters > summary:not(#_)::after,
+.dgroup-toggle:not(#_)::after, .alerts .al-fbtn:not(#_)::after, .alerts .al-abs summary:not(#_)::after,
+.alerts .al-urlbox summary:not(#_)::after, .entry .more > summary:not(#_)::after, .ff-arr:not(#_)::before,
+.ff-tog:not(#_)::after, .ff-xbtn:not(#_)::after, .ck-eval > summary:not(#_)::before, .viz-table > summary:not(#_)::before {
+  content: ""; display: inline-block; width: 10px; height: 10px; vertical-align: middle; margin: -2px 0 0 .4em;
+  font-size: 10px; background-color: currentColor; -webkit-mask: var(--so-tri) center / 10px 10px no-repeat;
+  mask: var(--so-tri) center / 10px 10px no-repeat; rotate: 0deg; transition: rotate .2s ease;
+}
+.ck-eval > summary:not(#_)::before, .viz-table > summary:not(#_)::before { margin: -2px .45em 0 0; }
+.about[open] summary:not(#_)::after, .about-toggle[aria-expanded="true"]:not(#_)::after,
+.filters[open] > summary:not(#_)::after, .dgroup-toggle[aria-expanded="true"]:not(#_)::after,
+.alerts .al-fbtn[aria-expanded="true"]:not(#_)::after, .alerts .al-abs[open] summary:not(#_)::after,
+.alerts .al-urlbox[open] summary:not(#_)::after, .entry .more[open] > summary:not(#_)::after,
+.ffbar.f-open .ff-arr:not(#_)::before, .ff-tog:not(#_)::after, .ff-xbtn:not(#_)::after,
+.ck-eval[open] > summary:not(#_)::before, .viz-table[open] > summary:not(#_)::before { content: ""; rotate: 90deg; }
+.ck-eval > summary, .viz-table > summary { list-style: none; }
+.ck-eval > summary::-webkit-details-marker, .viz-table > summary::-webkit-details-marker { display: none; }
+@media (prefers-reduced-motion: reduce) { :is(summary, .about-toggle, .dgroup-toggle, .al-fbtn, .ff-arr)::after,
+  :is(summary, .ff-arr)::before { transition: none; } }
+/* 5. Bookmarks of every kind: the line under the switch in the Bookmarks view (11.12.2026) */
+.bm-kinds { margin: 0 0 10px; font-size: .92rem; color: var(--muted); }
+.bm-kinds a { color: var(--accent); text-decoration: none; }
+.bm-kinds a:hover { text-decoration: underline; }
+.bm-kinds b { color: var(--text); font-weight: 600; }

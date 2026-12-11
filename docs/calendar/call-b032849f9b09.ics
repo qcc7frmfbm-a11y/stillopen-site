@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b032849f9b09@still-open
-DTSTAMP:20261211T015447Z
+DTSTAMP:20261211T020102Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Workshop Liberalismus im Konflikt. Konstellationen der Li

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
-try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
+try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {} try { if (navigator.standalone === true || matchMedia("(display-mode: standalone)").matches) document.documentElement.classList.add("pwa"); } catch (e) {}</script>
 <title>Active Territories: Sport and Leisure Conference 2027 – call for papers, deadline 15 Feb 2027 | Still Open</title>
 <meta name="description" content="Deadline 15 Feb 2027. 14–15 April 2027 in Fes, Morocco, in person. Organizer: éklore-ed School Of Management.">
 <link rel="canonical" href="https://stillopen.org/call-683f31805b52">
@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=1a06b5fdcc"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=8e486157e3"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Active Territories: Sport and Leisure Conference 2027", "startDate": "2027-04-14", "endDate": "2027-04-15", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Fes, Morocco", "address": {"@type": "PostalAddress", "addressLocality": "Fes", "addressCountry": "Morocco"}}, "description": "Deadline 15 Feb 2027. 14–15 April 2027 in Fes, Morocco, in person. Organizer: éklore-ed School Of Management.", "url": "https://stillopen.org/call-683f31805b52", "organizer": {"@type": "Organization", "name": "éklore-ed School Of Management", "url": "https://atsl-eklore.sciencesconf.org/?lang=en"}, "image": ["https://stillopen.org/og-call-683f31805b52.png"]}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -628,7 +628,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.3 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -642,10 +642,11 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <li><a href="dataset">Dataset (CSV)</a></li>
       <li><a href="stats#sources">Sources we read</a></li>
       <li><a href="suggest">Suggest a call or a source</a></li>
-      <li><a href="privacy">Privacy</a></li>
+      <li><a href="suggest#report">Report a predatory source</a></li>
     </ul></nav>
     <div class="foot-col"><h2>About</h2><ul>
       <li><a href="about">About Still Open</a></li>
+      <li><a href="privacy">Privacy</a></li>
       <li>Daniil Goncharenko<br>
         <a href="https://orcid.org/0009-0006-3893-3756" target="_blank" rel="noopener noreferrer">ORCID</a> ·
         <a href="https://www.daniilgoncharenko.com" target="_blank" rel="noopener noreferrer">website</a></li>

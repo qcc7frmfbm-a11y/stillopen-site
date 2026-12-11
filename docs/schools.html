@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* тема до первой отрисовки, без вспышки */ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 /* Safari 26+ на iPhone: его нижняя панель плавает и сама оставляет поле, своей панели вкладок отступ не нужен */
-try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {}</script>
+try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {} try { if (navigator.standalone === true || matchMedia("(display-mode: standalone)").matches) document.documentElement.classList.add("pwa"); } catch (e) {}</script>
 <script>/* 09.12: the deadline rings wait for the final list (style.css, rings-wait) */ document.documentElement.classList.add("rings-wait"); setTimeout(function () { document.documentElement.classList.remove("rings-wait"); }, 8000);</script>
 <title>Summer and winter schools 2027 | Still Open</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
 <link rel="stylesheet" href="nouislider.min.css">
-<link rel="stylesheet" href="style.css?v=1a06b5fdcc"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=8e486157e3"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <meta name="description" content="Summer and winter schools, methods courses and training that take applications, for students and researchers in every field. Collected daily and screened for warning signs.">
 
 <style>#g-kind { display: none; }
@@ -762,7 +762,44 @@ body[data-page="section"] .quick-links { display: flex; }</style>
 </aside>
 
 <main>
-<nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools" aria-current="page">Schools</a></nav>
+<nav class="sect-nav kinds-nav" aria-label="Kinds of calls"><a href="./" data-sn="conferences">Conferences</a><a href="journals" data-sn="journals">Journals</a><a href="funding" data-sn="funding">Funding</a><a href="schools" data-sn="schools" aria-current="page">Schools</a></nav><script>/* bookmarks of every kind (11.12.2026) */
+(function () {
+  try { if (new URLSearchParams(location.search).get("view") !== "bookmarks") return; } catch (e) { return; }
+  var nav = document.querySelector("nav.kinds-nav");
+  if (!nav || !window.fetch) return;
+  var saved = [];
+  try { saved = [].concat(JSON.parse(localStorage.getItem("saved-calls") || "[]") || []); } catch (e) {}
+  var cur = nav.querySelector("a[aria-current]"), here = cur ? cur.getAttribute("data-sn") : "";
+  fetch("bookmark-kinds.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
+    if (!m) return;
+    var n = {}, links = [].slice.call(nav.querySelectorAll("a[data-sn]")), go = null, i;
+    Object.keys(m).forEach(function (k) {
+      var s = {};
+      (m[k] || []).forEach(function (x) { s[x] = 1; });
+      n[k] = saved.filter(function (x) { return s[String(x).replace(/^c-/, "")]; }).length;
+    });
+    if (!n[here]) {
+      for (i = 0; i < links.length && !go; i++) if (n[links[i].getAttribute("data-sn")]) go = links[i];
+      if (go) { location.replace(go.getAttribute("href") + "?view=bookmarks"); return; }
+    }
+    var p = document.createElement("p");
+    p.className = "bm-kinds";
+    p.appendChild(document.createTextNode("Your bookmarks: "));
+    var first = true;
+    links.forEach(function (a) {
+      var k = a.getAttribute("data-sn");
+      if (!n[k] && k !== here) return;
+      if (!first) p.appendChild(document.createTextNode(" · "));
+      first = false;
+      var t = a.textContent + " (" + (n[k] || 0) + ")", e;
+      if (k === here) { e = document.createElement("b"); e.textContent = t; }
+      else { e = document.createElement("a"); e.href = a.getAttribute("href") + "?view=bookmarks"; e.textContent = t; }
+      p.appendChild(e);
+    });
+    nav.parentNode.insertBefore(p, nav.nextSibling);
+  }).catch(function () {});
+})();
+</script>
   <h2 class="kinds-line">Calls for summer, winter and spring schools and short research training courses</h2>
   <p class="quick-links"><a class="ql-match" href="match-schools">Find schools for your research</a><a href="alerts?ks=schools">Get new schools by email or in your calendar</a><a href="guide-schools">Check a school for warning signs</a></p>
   <script>/* 10.12: the row fades at an edge while more of it is out of sight there (a phone) */
@@ -872,7 +909,7 @@ window.soFitHint = function (q) {
   b.setAttribute("aria-label", "About, how it works, feedback");
   b.type = "button";
   b.setAttribute("aria-expanded", "false");
-  const side = page === "main" ? document.querySelector(".sidebar") : null;
+  const side = page === "main" || page === "match" ? document.querySelector(".sidebar") : null;  // Match as Open calls (11.12)
   const layout = document.querySelector(".layout");
   const home = group.parentNode, homeNext = group.nextSibling;
   function fits() {  // the labels on one line: the same height as without wrapping
@@ -956,24 +993,25 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.0 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.3 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
-      <li><a href="./">Open calls</a></li>
-      <li><a href="match">Match my paper</a></li>
-      <li><a href="archive">Archive: closed and past</a></li>
-      <li><a href="alerts">Alerts and calendars</a></li>
-      <li><a href="guide">Check a call</a></li>
+      <li><a href="schools">Open calls</a></li>
+      <li><a href="match-schools">Match my paper</a></li>
+      <li><a href="archive-schools">Archive: closed and past</a></li>
+      <li><a href="alerts?ks=schools">Alerts and calendars</a></li>
+      <li><a href="guide-schools">Check a call</a></li>
     </ul></nav>
     <nav class="foot-col" aria-labelledby="foot-data"><h2 id="foot-data">Data</h2><ul>
-      <li><a href="stats">Statistics</a></li>
-      <li><a href="dataset">Dataset (CSV)</a></li>
+      <li><a href="stats-schools">Statistics</a></li>
+      <li><a href="dataset-schools">Dataset (CSV)</a></li>
       <li><a href="stats#sources">Sources we read</a></li>
       <li><a href="suggest">Suggest a call or a source</a></li>
-      <li><a href="privacy">Privacy</a></li>
+      <li><a href="suggest#report">Report a predatory source</a></li>
     </ul></nav>
     <div class="foot-col"><h2>About</h2><ul>
       <li><a href="about">About Still Open</a></li>
+      <li><a href="privacy">Privacy</a></li>
       <li>Daniil Goncharenko<br>
         <a href="https://orcid.org/0009-0006-3893-3756" target="_blank" rel="noopener noreferrer">ORCID</a> ·
         <a href="https://www.daniilgoncharenko.com" target="_blank" rel="noopener noreferrer">website</a></li>
@@ -996,7 +1034,7 @@ window.soFitHint = function (q) {
 </footer>
 
 <script src="nouislider.min.js"></script>
-<script src="data-schools.js?v=863c00de59"></script>
+<script src="data-schools.js?v=311679bdda"></script>
 <script>
 "use strict";
 const DATA = window.CONF_DATA || {conferences: []};
@@ -1622,6 +1660,7 @@ function readURL() {
   if (PAGE === "main" && sortSel && SORTS[p.get("sort")]) sortSel.value = p.get("sort");
   const ids = (p.get("calls") || "").split(",").filter(x => CALL_ID.test(x));
   if (ids.length) VIEW.shared = new Set(ids);
+  if (PAGE === "main" && p.get("view") === "bookmarks") VIEW.saved = true;  // the app's Bookmarks shortcut
   slSync(false);  // 08.12: the sliders of the restored Yes / No or archive part, then the restored dates
   range("deadline", "dl-slider");
   range("dates", "ev-slider");
@@ -1703,7 +1742,9 @@ function render(items, help) {
     return;
   }
   // заголовки месяцев дедлайна (05.12): только при сортировке по дедлайну, не в подборе под доклад
-  const MONTH_HEADS = PAGE === "main" && !MATCH.active && sortValue() === "deadline";
+  // 11.12.2026: Match before a query, in deadline order ("Best match" there = deadline), has the month heads too
+  const MONTH_HEADS = (PAGE === "main" || PAGE === "match") && !MATCH.active &&
+    (sortValue() === "deadline" || (PAGE === "match" && sortValue() === "match"));
   const MON_LONG = ["January", "February", "March", "April", "May", "June", "July", "August",
                     "September", "October", "November", "December"];
   const monKey = c => (c.submission_deadline || "").slice(0, 7);
@@ -3146,7 +3187,7 @@ function apply() {
     passDl(c) && passRegion(c) && passMore(c) && passKind(c)));  // and over the event dates
 
   passing.sort(MATCH.active ? MATCH.byScore
-    : PAGE === "archive" ? (archPart() === "closed" ? byDeadlineDesc : byEventDesc) : SORTS[sortValue()]);
+    : PAGE === "archive" ? (archPart() === "closed" ? byDeadlineDesc : byEventDesc) : SORTS[sortValue()] || byDeadline);
   // подбор под доклад: только достаточно близкие (порог от лучшей из видимых), до 40
   const items = MATCH.trim(passing);
   // Match: отбор – по совпадению (выше), порядок – по выбранной сортировке
@@ -3197,16 +3238,11 @@ function apply() {
       if (sp) sp.textContent = MATCH.count(basePart.filter(c => status(c) === v));
     }
   }
-  if (PAGE === "match" && !MATCH.active) {
-    // вкладка Match до первого запроса: карточек не показываем, только приглашение
-    const n = VIEWALL.filter(c => passStatus(c)).length;
-    document.getElementById("counter").textContent = `${n} ${n === 1 ? "call" : "calls"} to match against`;
-    MATCH.hint([]);
-    saveShared();  // до первого запроса writeURL не вызывается
-    render([], {text: "Paste the title and keywords of your paper above (they work best; the abstract " +
-                      "works too) and press “Find matching calls”. Use the filters to narrow the results."});
-    return;
-  }
+  // 11.12.2026 (Dan): Match before the first query shows every call that passes the filters (as Match for journals
+  // and funding); the invitation stands in the hint line under the Try examples, as there
+  const MATCH_INVITE = PAGE === "match" && !MATCH.active
+    ? "Paste the title and keywords of your paper above (they work best; the abstract " +
+                      "works too) and press “Find matching calls”. Use the filters to narrow the results." : "";
   document.getElementById("counter").textContent = MATCH.active
     ? `${items.length} ${items.length === 1 ? "call matches" : "calls match"} your paper (of ${ALL.length})`
     : VIEW.shared || VIEW.saved || VIEW.fresh
@@ -3219,6 +3255,11 @@ function apply() {
             : VIEWALL.filter(c => wantOpen === (status(c) === "open")).length;
           return items.length === n ? `${n} ${part} ${n === 1 ? "call" : "calls"}` : `${items.length} of ${n} ${part}`;
         })();
+  if (MATCH_INVITE) {  // 11.12.2026: Match before a query: "580 calls to match against", as on the other Match pages
+    const nOpen = VIEWALL.filter(c => passStatus(c)).length;
+    document.getElementById("counter").textContent = items.length === nOpen
+      ? `${nOpen} ${nOpen === 1 ? "call" : "calls"} to match against` : `${items.length} of ${nOpen} calls to match against`;
+  }
   if (PAGE === "main" && !MATCH.active && quickShown())  // 09.12: phones: "22 calls" in the row of Clear all
     document.getElementById("counter").textContent = `${items.length} ${items.length === 1 ? "call" : "calls"}`;
   // 07.12: phones show the number of open calls in the search field, and the counter only with a search or filters
@@ -3234,6 +3275,7 @@ function apply() {
     kindSel.length || regSel.length || ctySel.length || moreSel.length || dlRange || evRange ||
     VIEW.saved || VIEW.fresh || VIEW.shared));
   MATCH.hint(items);
+  if (MATCH_INVITE) { const mh = document.getElementById("mhint"); if (mh) mh.textContent = MATCH_INVITE; }
   renderChips(needle);
   writeURL(); updateViewBar();
   if (!items.length && (VIEW.saved || VIEW.fresh || VIEW.shared) && !MATCH.active) {

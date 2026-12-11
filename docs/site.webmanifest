@@ -2,21 +2,80 @@
  "name": "Still Open",
  "short_name": "Still Open",
  "description": "Open academic calls across disciplines – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers",
+ "id": "/",
  "start_url": "/",
  "scope": "/",
- "display": "browser",
- "background_color": "#e7eef8",
- "theme_color": "#d3e0f3",
+ "display": "standalone",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "background_color": "#0f1620",
+ "theme_color": "#172536",
  "icons": [
   {
    "src": "icon-192.png",
    "sizes": "192x192",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "icon-512.png",
    "sizes": "512x512",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Match my paper",
+   "short_name": "Match",
+   "url": "/match",
+   "description": "Find calls for your paper",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Alerts and calendars",
+   "short_name": "Alerts",
+   "url": "/alerts",
+   "description": "New calls by email or in your calendar",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Bookmarks",
+   "short_name": "Bookmarks",
+   "url": "/?view=bookmarks",
+   "description": "The calls you bookmarked",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
   }
  ]
 }
