@@ -1,8 +1,8 @@
 {
-  "version": "0.71.9",
-  "generated_at": "2026-12-10T21:12:20+00:00",
+  "version": "0.72.0",
+  "generated_at": "2026-12-11T01:54:25+00:00",
   "crawled_at": "2026-12-09T12:58:07+00:00",
-  "today": "2026-12-10",
+  "today": "2026-12-11",
   "license": {
     "data": "CC BY-NC-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -1011,7 +1011,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 582
+      "n": 577
     },
     {
       "name": "Natural sciences",
@@ -1031,12 +1031,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 276
+      "n": 275
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 277
+      "n": 272
     }
   ],
   "feeds": [
@@ -1066,420 +1066,6 @@
     }
   ],
   "conferences": [
-    {
-      "id": "00db0844a7a8",
-      "title": "The 13th TMU Student Philosophy Conference",
-      "organizer": "Department of Philosophy, Tarbiat Modares University",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2026-12-10",
-      "event_end": "2026-12-11",
-      "submission_deadline": "2026-12-10",
-      "location": "Tehrān",
-      "format": "Hybrid",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "disciplines"
-      ],
-      "first_seen": "2026-12-04",
-      "updated": "2026-12-09",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/153913",
-          "published_date": null
-        }
-      ],
-      "country": "Iran",
-      "region": "Middle East & North Africa",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "yes",
-        "masters": "yes",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Philosophy",
-        "Logic",
-        "Theology",
-        "Philosophy and War",
-        "Philosophy and Blockchain"
-      ],
-      "keywords": [
-        "philosophy",
-        "logic",
-        "theology",
-        "ethics",
-        "war",
-        "blockchain",
-        "artificial intelligence",
-        "transparency",
-        "academic affiliation",
-        "apa style",
-        "iran",
-        "student research",
-        "philosophical analysis",
-        "text editing",
-        "research problem"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "9eb64d1b9c6e",
-      "title": "King University's Undergraduate Conference in Philosophy and Religion",
-      "organizer": "King University",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-02-26",
-      "event_end": "2027-02-27",
-      "submission_deadline": "2026-12-10",
-      "location": "Bristol",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/152701",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "undergraduate",
-      "eligibility": {
-        "undergraduate": "yes",
-        "masters": "no",
-        "phd": "no",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "philosophy",
-        "religion"
-      ],
-      "keywords": [
-        "philosophy",
-        "religion",
-        "undergraduate research",
-        "ethics",
-        "metaphysics",
-        "epistemology",
-        "theology",
-        "religious studies",
-        "political philosophy",
-        "continental philosophy",
-        "ancient philosophy",
-        "philosophy of mind",
-        "comparative religion",
-        "moral philosophy"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "d9a89dc47d5c",
-      "title": "Borders and Borderlands",
-      "organizer": "Dalhousie Graduate History Society",
-      "disciplines": [
-        "History and archaeology"
-      ],
-      "event_start": "2027-03-20",
-      "event_end": "2027-03-20",
-      "submission_deadline": "2026-12-10",
-      "location": "Halifax",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "title",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "brown_archaeology_cfp",
-          "source_name": "Brown University, Joukowsky Institute (archaeology CFPs)",
-          "url": "https://sites.brown.edu/archaeologynews/2026/11/30/call-for-abstracts-borders-and-borderlands-dalhousie-graduate-history-society-conference-2027/",
-          "published_date": "2026-11-30"
-        }
-      ],
-      "country": "Canada",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "graduate",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "yes",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": true
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Indigenous histories and borderlands",
-        "Nationhood, identity, and belonging",
-        "Cultural exchange and cross-border interactions",
-        "Histories of migration and displacement",
-        "Imperial and colonial boundaries",
-        "Border conflicts and resistance",
-        "Digital, virtual, and global borders",
-        "Spiritual, environmental, and symbolic borders"
-      ],
-      "keywords": [
-        "borders",
-        "borderlands",
-        "identity",
-        "migration",
-        "colonialism",
-        "nationhood",
-        "historiography",
-        "cultural exchange",
-        "resistance",
-        "displacement",
-        "interaction",
-        "communities",
-        "histories",
-        "atlantic canada",
-        "symbolism"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "71fe1894ca7f",
-      "title": "17th NYC Workshop in Early Modern Philosophy",
-      "organizer": "NYC Workshop in Early Modern Philosophy",
-      "disciplines": [
-        "Philosophy, ethics and religion"
-      ],
-      "event_start": "2027-04-03",
-      "event_end": "2027-04-04",
-      "submission_deadline": "2026-12-10",
-      "location": "New York",
-      "format": "In person",
-      "official_url": "https://nycearlymodern.weebly.com",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/155009",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "early modern philosophy",
-        "history of western philosophy",
-        "philosophical traditions"
-      ],
-      "keywords": [
-        "early modern philosophy",
-        "western philosophy",
-        "intellectual history",
-        "philosophical traditions",
-        "scholasticism",
-        "rationalism",
-        "empiricism",
-        "metaphysics",
-        "epistemology",
-        "ethics",
-        "political philosophy",
-        "history of philosophy",
-        "philosophy"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
-      "id": "a4ed96a2ee29",
-      "title": "Environmental Ethics: Justice, Sustainability, and Eco(theo)logy",
-      "organizer": "Societas Ethica",
-      "disciplines": [
-        "Other social sciences",
-        "Other humanities"
-      ],
-      "event_start": "2027-08-18",
-      "event_end": "2027-08-21",
-      "submission_deadline": "2026-12-10",
-      "location": "Geneva",
-      "format": "In person",
-      "official_url": "https://www.societasethica.info/2027-call-for-papers",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-11-30",
-      "updated": "2026-12-10",
-      "status": "open",
-      "sources": [
-        {
-          "source": "philevents_cfp",
-          "source_name": "PhilEvents (CFPs)",
-          "url": "https://philevents.org/event/show/155517",
-          "published_date": null
-        }
-      ],
-      "country": "Switzerland",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "German",
-        "French",
-        "English"
-      ],
-      "sections": [
-        "Climate justice",
-        "Reparations",
-        "Rights of Nature",
-        "Sustainability",
-        "Degrowth",
-        "Indigenous knowledge systems",
-        "Ecological ethics",
-        "Ecofeminist ethics",
-        "Ecophenomenology",
-        "Geoengineering",
-        "Environmental ethics and democratic theory",
-        "Non-human agency",
-        "Animal ethics",
-        "Intergenerational justice",
-        "Environmental virtue ethics",
-        "Ecocide",
-        "Environmental aesthetics",
-        "Migration",
-        "Displacement"
-      ],
-      "keywords": [
-        "environmental ethics",
-        "justice",
-        "sustainability",
-        "ecotheology",
-        "climate change",
-        "reparations",
-        "nature rights",
-        "degrowth",
-        "indigenous knowledge",
-        "moral status",
-        "eco-feminism",
-        "planetary intervention",
-        "animal ethics",
-        "intergenerational equity",
-        "political science"
-      ],
-      "event_kind": "Conference"
-    },
     {
       "id": "d0a0f4696ce4",
       "title": "2027 Duke Graduate Conference in Political Theory",
@@ -53793,84 +53379,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "26069746b854",
-      "title": "Development & 3D Modeling of the Human Brain",
-      "organizer": "University of Pennsylvania - Perelman School of Medicine, Stanford University",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2026-12-07",
-      "event_end": "2026-12-10",
-      "submission_deadline": "2026-10-09",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "location"
-      ],
-      "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "cshl_meetings",
-          "source_name": "Cold Spring Harbor Laboratory (meetings)",
-          "url": "https://meetings.cshl.edu/meetings.aspx?meet=brain",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 1990.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Human Brain Development and Disease",
-        "Human Brain Evolution",
-        "Brain Models, Development and Disease I",
-        "Brain Models, Development and Disease II",
-        "Brain Models and Disease"
-      ],
-      "keywords": [
-        "brain development",
-        "brain modeling",
-        "neural differentiation",
-        "stem cells",
-        "brain organoids",
-        "assembloids",
-        "human brain",
-        "disease models",
-        "neuroscience",
-        "molecular biology",
-        "evolutionary biology",
-        "pluripotent stem cells",
-        "neurodevelopment",
-        "comparative biology"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "c33c13cd4abf",
       "title": "PAG 34",
       "organizer": "International Society for Plant Genetic and Genomic Research (or similar, as per the website's context)",
@@ -54660,83 +54168,6 @@
         "political ecology"
       ],
       "event_kind": "Symposium"
-    },
-    {
-      "id": "09fffd402f88",
-      "title": "2026 Tsinghua PBCSF Winter Finance Forum",
-      "organizer": "Tsinghua PBCSF",
-      "disciplines": [
-        "Economics and business"
-      ],
-      "event_start": "2026-12-10",
-      "event_end": "2026-12-10",
-      "submission_deadline": "2026-10-18",
-      "location": "Beijing",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "tsinghua_pbcsf_events",
-          "source_name": "Tsinghua PBC School of Finance (other events)",
-          "url": "https://eng.pbcsf.tsinghua.edu.cn/info/1344/3047.htm",
-          "published_date": null
-        }
-      ],
-      "country": "China",
-      "region": "Asia",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Macro-Finance and Asset Pricing",
-        "Financial Intermediation and Financial Stability",
-        "Monetary and Fiscal Policy",
-        "International Macro-Finance and Geoeconomics",
-        "Capital Markets and the Real Economy",
-        "Digital Finance, AI, and the Financial System"
-      ],
-      "keywords": [
-        "macro-finance",
-        "asset pricing",
-        "financial stability",
-        "monetary policy",
-        "fiscal policy",
-        "geoeconomics",
-        "capital markets",
-        "digital finance",
-        "artificial intelligence",
-        "emerging economies",
-        "china",
-        "financial intermediaries",
-        "financial markets",
-        "global architecture",
-        "macroeconomy"
-      ],
-      "event_kind": "Conference"
     },
     {
       "id": "0ff6809be347",
@@ -55633,90 +55064,6 @@
         "southeast asia"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "5b3a7382fbb2",
-      "title": "Advances in Nematology 2026",
-      "organizer": "Association of Applied Biologists Nematology Specialist Group",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2026-12-10",
-      "event_end": "2026-12-10",
-      "submission_deadline": "2026-10-31",
-      "location": "London",
-      "format": "Hybrid",
-      "official_url": "https://web.cvent.com/event/a377114d-5449-4ca7-8839-b39ce398ee72/summary",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "official_url"
-      ],
-      "first_seen": "2026-12-09",
-      "updated": "2026-12-09",
-      "status": "closed",
-      "sources": [
-        {
-          "source": "aab_events",
-          "source_name": "Association of Applied Biologists (events)",
-          "url": "https://www.aab.org.uk/event/advances-in-nematology-2026/",
-          "published_date": null
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "molecular biology of nematodes",
-        "molecular biology of hosts",
-        "ecology",
-        "epidemiology",
-        "management of plant-parasitic nematodes",
-        "entomopathogenic nematodes",
-        "emerging diagnostic methods",
-        "nematode tree of life",
-        "nematode hatching",
-        "PCN management",
-        "EPNs to control Popillia japonica"
-      ],
-      "keywords": [
-        "nematology",
-        "molecular biology",
-        "plant pathology",
-        "entomology",
-        "epidemiology",
-        "nematode diversity",
-        "pcns",
-        "epns",
-        "genomes",
-        "hatching",
-        "management",
-        "diagnostic methods",
-        "applied biology",
-        "agricultural science",
-        "soil science"
-      ],
-      "event_kind": null
     },
     {
       "id": "8c19fe22f36c",
@@ -62619,6 +61966,420 @@
       "event_kind": "Conference"
     },
     {
+      "id": "00db0844a7a8",
+      "title": "The 13th TMU Student Philosophy Conference",
+      "organizer": "Department of Philosophy, Tarbiat Modares University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-11",
+      "submission_deadline": "2026-12-10",
+      "location": "Tehrān",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "organizer",
+        "disciplines"
+      ],
+      "first_seen": "2026-12-04",
+      "updated": "2026-12-09",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/153913",
+          "published_date": null
+        }
+      ],
+      "country": "Iran",
+      "region": "Middle East & North Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "yes",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Philosophy",
+        "Logic",
+        "Theology",
+        "Philosophy and War",
+        "Philosophy and Blockchain"
+      ],
+      "keywords": [
+        "philosophy",
+        "logic",
+        "theology",
+        "ethics",
+        "war",
+        "blockchain",
+        "artificial intelligence",
+        "transparency",
+        "academic affiliation",
+        "apa style",
+        "iran",
+        "student research",
+        "philosophical analysis",
+        "text editing",
+        "research problem"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "9eb64d1b9c6e",
+      "title": "King University's Undergraduate Conference in Philosophy and Religion",
+      "organizer": "King University",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-02-26",
+      "event_end": "2027-02-27",
+      "submission_deadline": "2026-12-10",
+      "location": "Bristol",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/152701",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "undergraduate",
+      "eligibility": {
+        "undergraduate": "yes",
+        "masters": "no",
+        "phd": "no",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper",
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "philosophy",
+        "religion"
+      ],
+      "keywords": [
+        "philosophy",
+        "religion",
+        "undergraduate research",
+        "ethics",
+        "metaphysics",
+        "epistemology",
+        "theology",
+        "religious studies",
+        "political philosophy",
+        "continental philosophy",
+        "ancient philosophy",
+        "philosophy of mind",
+        "comparative religion",
+        "moral philosophy"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "d9a89dc47d5c",
+      "title": "Borders and Borderlands",
+      "organizer": "Dalhousie Graduate History Society",
+      "disciplines": [
+        "History and archaeology"
+      ],
+      "event_start": "2027-03-20",
+      "event_end": "2027-03-20",
+      "submission_deadline": "2026-12-10",
+      "location": "Halifax",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "title",
+        "disciplines",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "brown_archaeology_cfp",
+          "source_name": "Brown University, Joukowsky Institute (archaeology CFPs)",
+          "url": "https://sites.brown.edu/archaeologynews/2026/11/30/call-for-abstracts-borders-and-borderlands-dalhousie-graduate-history-society-conference-2027/",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "graduate",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "yes",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": true
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Indigenous histories and borderlands",
+        "Nationhood, identity, and belonging",
+        "Cultural exchange and cross-border interactions",
+        "Histories of migration and displacement",
+        "Imperial and colonial boundaries",
+        "Border conflicts and resistance",
+        "Digital, virtual, and global borders",
+        "Spiritual, environmental, and symbolic borders"
+      ],
+      "keywords": [
+        "borders",
+        "borderlands",
+        "identity",
+        "migration",
+        "colonialism",
+        "nationhood",
+        "historiography",
+        "cultural exchange",
+        "resistance",
+        "displacement",
+        "interaction",
+        "communities",
+        "histories",
+        "atlantic canada",
+        "symbolism"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "71fe1894ca7f",
+      "title": "17th NYC Workshop in Early Modern Philosophy",
+      "organizer": "NYC Workshop in Early Modern Philosophy",
+      "disciplines": [
+        "Philosophy, ethics and religion"
+      ],
+      "event_start": "2027-04-03",
+      "event_end": "2027-04-04",
+      "submission_deadline": "2026-12-10",
+      "location": "New York",
+      "format": "In person",
+      "official_url": "https://nycearlymodern.weebly.com",
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-11-30",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/155009",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "early modern philosophy",
+        "history of western philosophy",
+        "philosophical traditions"
+      ],
+      "keywords": [
+        "early modern philosophy",
+        "western philosophy",
+        "intellectual history",
+        "philosophical traditions",
+        "scholasticism",
+        "rationalism",
+        "empiricism",
+        "metaphysics",
+        "epistemology",
+        "ethics",
+        "political philosophy",
+        "history of philosophy",
+        "philosophy"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "a4ed96a2ee29",
+      "title": "Environmental Ethics: Justice, Sustainability, and Eco(theo)logy",
+      "organizer": "Societas Ethica",
+      "disciplines": [
+        "Other social sciences",
+        "Other humanities"
+      ],
+      "event_start": "2027-08-18",
+      "event_end": "2027-08-21",
+      "submission_deadline": "2026-12-10",
+      "location": "Geneva",
+      "format": "In person",
+      "official_url": "https://www.societasethica.info/2027-call-for-papers",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-11-30",
+      "updated": "2026-12-10",
+      "status": "closed",
+      "sources": [
+        {
+          "source": "philevents_cfp",
+          "source_name": "PhilEvents (CFPs)",
+          "url": "https://philevents.org/event/show/155517",
+          "published_date": null
+        }
+      ],
+      "country": "Switzerland",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "German",
+        "French",
+        "English"
+      ],
+      "sections": [
+        "Climate justice",
+        "Reparations",
+        "Rights of Nature",
+        "Sustainability",
+        "Degrowth",
+        "Indigenous knowledge systems",
+        "Ecological ethics",
+        "Ecofeminist ethics",
+        "Ecophenomenology",
+        "Geoengineering",
+        "Environmental ethics and democratic theory",
+        "Non-human agency",
+        "Animal ethics",
+        "Intergenerational justice",
+        "Environmental virtue ethics",
+        "Ecocide",
+        "Environmental aesthetics",
+        "Migration",
+        "Displacement"
+      ],
+      "keywords": [
+        "environmental ethics",
+        "justice",
+        "sustainability",
+        "ecotheology",
+        "climate change",
+        "reparations",
+        "nature rights",
+        "degrowth",
+        "indigenous knowledge",
+        "moral status",
+        "eco-feminism",
+        "planetary intervention",
+        "animal ethics",
+        "intergenerational equity",
+        "political science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "0ea18209938f",
       "title": "Les bibliothèques religieuses face aux défis du monde contemporain, entre déclin et renouveau (XIXe-XXIe siècle)",
       "organizer": "Jean-Charles Geslot et Jean Gatien Gilbert",
@@ -65651,6 +65412,84 @@
       "event_kind": "Conference"
     },
     {
+      "id": "26069746b854",
+      "title": "Development & 3D Modeling of the Human Brain",
+      "organizer": "University of Pennsylvania - Perelman School of Medicine, Stanford University",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-12-07",
+      "event_end": "2026-12-10",
+      "submission_deadline": "2026-10-09",
+      "location": "Cold Spring Harbor",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [
+        "organizer",
+        "location"
+      ],
+      "first_seen": "2026-12-08",
+      "updated": "2026-12-10",
+      "status": "past",
+      "sources": [
+        {
+          "source": "cshl_meetings",
+          "source_name": "Cold Spring Harbor Laboratory (meetings)",
+          "url": "https://meetings.cshl.edu/meetings.aspx?meet=brain",
+          "published_date": null
+        }
+      ],
+      "country": "United States",
+      "region": "North America",
+      "fee_min": null,
+      "fee_max": 1990.0,
+      "fee_currency": "USD",
+      "fee_source_url": null,
+      "travel_support": true,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Human Brain Development and Disease",
+        "Human Brain Evolution",
+        "Brain Models, Development and Disease I",
+        "Brain Models, Development and Disease II",
+        "Brain Models and Disease"
+      ],
+      "keywords": [
+        "brain development",
+        "brain modeling",
+        "neural differentiation",
+        "stem cells",
+        "brain organoids",
+        "assembloids",
+        "human brain",
+        "disease models",
+        "neuroscience",
+        "molecular biology",
+        "evolutionary biology",
+        "pluripotent stem cells",
+        "neurodevelopment",
+        "comparative biology"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "131a7a92a4a0",
       "title": "Complexity of Neural Function –the Brain in Charge",
       "organizer": "Genetics Society",
@@ -65707,6 +65546,83 @@
       ],
       "sections": [],
       "keywords": [],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "09fffd402f88",
+      "title": "2026 Tsinghua PBCSF Winter Finance Forum",
+      "organizer": "Tsinghua PBCSF",
+      "disciplines": [
+        "Economics and business"
+      ],
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-10",
+      "submission_deadline": "2026-10-18",
+      "location": "Beijing",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 1.0,
+      "field_flags": [],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-03",
+      "status": "past",
+      "sources": [
+        {
+          "source": "tsinghua_pbcsf_events",
+          "source_name": "Tsinghua PBC School of Finance (other events)",
+          "url": "https://eng.pbcsf.tsinghua.edu.cn/info/1344/3047.htm",
+          "published_date": null
+        }
+      ],
+      "country": "China",
+      "region": "Asia",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "full_paper"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Macro-Finance and Asset Pricing",
+        "Financial Intermediation and Financial Stability",
+        "Monetary and Fiscal Policy",
+        "International Macro-Finance and Geoeconomics",
+        "Capital Markets and the Real Economy",
+        "Digital Finance, AI, and the Financial System"
+      ],
+      "keywords": [
+        "macro-finance",
+        "asset pricing",
+        "financial stability",
+        "monetary policy",
+        "fiscal policy",
+        "geoeconomics",
+        "capital markets",
+        "digital finance",
+        "artificial intelligence",
+        "emerging economies",
+        "china",
+        "financial intermediaries",
+        "financial markets",
+        "global architecture",
+        "macroeconomy"
+      ],
       "event_kind": "Conference"
     },
     {
@@ -66051,6 +65967,90 @@
         "gerontology"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "5b3a7382fbb2",
+      "title": "Advances in Nematology 2026",
+      "organizer": "Association of Applied Biologists Nematology Specialist Group",
+      "disciplines": [
+        "Biological sciences"
+      ],
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-10",
+      "submission_deadline": "2026-10-31",
+      "location": "London",
+      "format": "Hybrid",
+      "official_url": "https://web.cvent.com/event/a377114d-5449-4ca7-8839-b39ce398ee72/summary",
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "official_url"
+      ],
+      "first_seen": "2026-12-09",
+      "updated": "2026-12-09",
+      "status": "past",
+      "sources": [
+        {
+          "source": "aab_events",
+          "source_name": "Association of Applied Biologists (events)",
+          "url": "https://www.aab.org.uk/event/advances-in-nematology-2026/",
+          "published_date": null
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "early_career",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "yes",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "molecular biology of nematodes",
+        "molecular biology of hosts",
+        "ecology",
+        "epidemiology",
+        "management of plant-parasitic nematodes",
+        "entomopathogenic nematodes",
+        "emerging diagnostic methods",
+        "nematode tree of life",
+        "nematode hatching",
+        "PCN management",
+        "EPNs to control Popillia japonica"
+      ],
+      "keywords": [
+        "nematology",
+        "molecular biology",
+        "plant pathology",
+        "entomology",
+        "epidemiology",
+        "nematode diversity",
+        "pcns",
+        "epns",
+        "genomes",
+        "hatching",
+        "management",
+        "diagnostic methods",
+        "applied biology",
+        "agricultural science",
+        "soil science"
+      ],
+      "event_kind": null
     },
     {
       "id": "8e3f3667ae36",

@@ -823,7 +823,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.71.9 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.0 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -870,6 +870,7 @@ window.soFitHint = function (q) {
   var q = document.getElementById("q"), counter = document.getElementById("counter"),
       none = document.getElementById("jnone");
   var cards = Array.prototype.slice.call(list.querySelectorAll("article.jcall"));
+  var tm = null;  // "Search by topic in Match" line (11.12.2026)
   function fold(s) {
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .replace(/[^a-z0-9\u0400-\u04ff]+/g, " ").trim();
@@ -1096,6 +1097,28 @@ window.soFitHint = function (q) {
     });
     counter.textContent = "showing " + shown + " of " + cards.length;
     none.hidden = !!shown;
+    // 11.12.2026 (Dan): fewer than 3 calls for the words typed in the search: offer Match with these words
+    var qv = q.value.trim(), tmLink = document.querySelector('a[data-tab="match"]');
+    if (!tm) {
+      tm = document.createElement("p");
+      tm.className = "muted jnone jtomatch";
+      none.insertAdjacentElement("afterend", tm);
+    }
+    var wantTm = !MATCH && !/archive/.test(location.pathname) && qv.length >= 3 && shown < 3 && !!tmLink;
+    tm.hidden = !wantTm;
+    tm.replaceChildren();
+    if (wantTm) {
+      if (shown) tm.appendChild(document.createTextNode("Only " + (shown === 1 ? "one call has" : "two calls have")
+        + " these words. "));
+      var tb = document.createElement("button");
+      tb.type = "button"; tb.className = "mdisc mdisc-match"; tb.textContent = "Search by topic in Match";
+      tb.title = "Match ranks calls by the topic of your words, not only by the title";
+      tb.addEventListener("click", function () {
+        try { sessionStorage.setItem("so-match-prefill", qv); } catch (e) {}
+        location.href = tmLink.getAttribute("href");
+      });
+      tm.appendChild(tb);
+    }
     updateViewBar();
     if (window.soJM) window.soJM.after(list, counter, none, shown, cards.length);
   }

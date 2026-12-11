@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-ff0b60ba29-2027-12-10@stillopen.org
+DTSTAMP:20261211T015449Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Check for the call: NYC Workshop in Early Modern Philosophy
+DESCRIPTION:The call of NYC Workshop in Early Modern Philosophy is not out 
+ yet. From past years its deadline is expected around 10 December 2027. Che
+ ck the page: https://nycearlymodern.weebly.com
+END:VEVENT
+END:VCALENDAR
