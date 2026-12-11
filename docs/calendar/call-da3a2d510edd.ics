@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-da3a2d510edd@still-open
-DTSTAMP:20261211T022724Z
+DTSTAMP:20261211T032154Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Workshop on the Effects of Multilingualism on Language Le

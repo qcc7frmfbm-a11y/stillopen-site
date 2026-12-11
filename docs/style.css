@@ -2326,3 +2326,33 @@ textarea:not(:focus):not(#_), select:not(:focus):not(#_) { border-color: var(--f
    first quarter of a second) */
 html.rings-go .ring-arc.ring-play { animation-duration: 1.8s; animation-timing-function: cubic-bezier(.35, .1, .25, 1); }
 body:not(.rings-shown) .ring-arc { animation-duration: 1.4s; animation-timing-function: cubic-bezier(.35, .1, .25, 1); }
+/* 11.12.2026 (Dan): small animations, only transform and opacity, each once; none with Reduce motion */
+@media (prefers-reduced-motion: no-preference) {
+  /* 1. bookmark saved: a soft ring spreads from the icon (the icon's own bounce stays) */
+  .bm::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; pointer-events: none;
+    border: 2px solid var(--accent-strong, var(--accent)); opacity: 0; transform: scale(.5); }
+  .bm.pop[aria-pressed="true"]::after { animation: so-burst .55s cubic-bezier(.2, .8, .2, 1); }
+  @keyframes so-burst { 0% { opacity: .75; transform: scale(.5); } 100% { opacity: 0; transform: scale(1.5); } }
+  /* 3. the link icon turns into a tick for a moment */
+  .permalink.so-ok { animation: so-tick .35s cubic-bezier(.2, .8, .2, 1); }
+  @keyframes so-tick { 0% { transform: scale(.6); opacity: .3; } 60% { transform: scale(1.15); opacity: 1; } 100% { transform: none; } }
+  /* 5. "New": one soft sweep of light the first time it is on the screen */
+  .newmark { position: relative; overflow: hidden; }
+  .newmark::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-120%);
+    background: linear-gradient(100deg, transparent 20%, var(--so-shine, rgba(255, 255, 255, .75)) 50%, transparent 80%); }
+  .newmark.so-seen::after { animation: so-sweep 1.1s .15s ease-in-out both; }
+  @keyframes so-sweep { to { transform: translateX(120%); } }
+  
+  /* 4. Details and sources: the rows come in with a short fade and slide */
+  .entry .more.so-opening > :not(summary) { animation: so-drop .24s cubic-bezier(.2, .8, .2, 1) both; }
+  @keyframes so-drop { from { opacity: 0; transform: translateY(-6px); } }
+  
+  
+  /* 6. a new filter chip grows in */
+  .chip-x.so-in { animation: so-chip .2s cubic-bezier(.2, .8, .2, 1) both; }
+  @keyframes so-chip { from { opacity: 0; transform: scale(.88); } }
+  
+}
+.permalink.so-ok { opacity: 1; }
+:root[data-theme="dark"] { --so-shine: rgba(255, 255, 255, .28); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --so-shine: rgba(255, 255, 255, .28); } }
