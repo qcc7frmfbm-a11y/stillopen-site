@@ -12,8 +12,8 @@
   "education",
   "productivity"
  ],
- "background_color": "#0f1620",
- "theme_color": "#172536",
+ "background_color": "#0b1628",
+ "theme_color": "#0b1628",
  "icons": [
   {
    "src": "icon-192.png",
@@ -68,7 +68,7 @@
   {
    "name": "Bookmarks",
    "short_name": "Bookmarks",
-   "url": "/?view=bookmarks",
+   "url": "/bookmarks",
    "description": "The calls you bookmarked",
    "icons": [
     {

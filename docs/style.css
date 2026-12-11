@@ -2360,3 +2360,127 @@ body:not(.rings-shown) .ring-arc { animation-duration: 1.4s; animation-timing-fu
 /* 11.12.2026 (Dan): with a "Not yet" line between the view buttons and the list, the buttons keep a row of their own
    (beside the first month heading they sat on that line) */
 .viewbar.vb-over:has(~ .annual-hits:not([hidden])) { height: auto; margin: 0 0 16px; padding-left: 0; position: static; pointer-events: auto; }
+/* ---- Design picks (11.12.2026, Dan 02:04-03:24; preview "Still Open: как будет выглядеть после изменений").
+   "html:not(.so-off)" only holds the weight the rules had in the preview (one class and one element); no page sets
+   so-off. The script part is CARDS_JS (cards.js / inline on the list pages). ---- */
+/* Still Open: design preview 11.12.2026 (proposals 1, 2, 5, 6, 9, 10, 11). Everything is scoped to html:not(.so-off). */
+
+/* 10: filter icon, same line style as the site's own icons */
+.so-fi{display:inline-block;width:15px;height:15px;margin-right:6px;vertical-align:-2px;flex:none;background:currentColor;
+  -webkit-mask:var(--so-sliders) center/contain no-repeat;mask:var(--so-sliders) center/contain no-repeat}
+:root{--so-sliders:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4'/%3E%3C/svg%3E")}
+
+/* 11: icons on card facts = the icons the site already uses in "Details and sources" */
+.so-ci{display:inline-block;width:15px;height:15px;margin-right:6px;vertical-align:-3px;flex:none;background:var(--muted);
+  -webkit-mask:var(--ri) center/contain no-repeat;mask:var(--ri) center/contain no-repeat}
+.so-i-date{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5'/%3E%3Cpath d='M16 2v4'/%3E%3Cpath d='M8 2v4'/%3E%3Cpath d='M3 10h5'/%3E%3Cpath d='M17.5 17.5 16 16.3V14'/%3E%3Ccircle cx='16' cy='16' r='6'/%3E%3C/svg%3E")}
+.so-i-org{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/%3E%3Ccircle cx='9' cy='7' r='4'/%3E%3Cpath d='M22 21v-2a4 4 0 0 0-3-3.87'/%3E%3Cpath d='M16 3.13a4 4 0 0 1 0 7.75'/%3E%3C/svg%3E")}
+.so-i-aid{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17'/%3E%3Cpath d='m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9'/%3E%3Cpath d='m2 16 6 6'/%3E%3Ccircle cx='16' cy='9' r='2.9'/%3E%3Ccircle cx='6' cy='5' r='3'/%3E%3C/svg%3E")}
+.so-i-fee{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1'/%3E%3Cpath d='M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4'/%3E%3C/svg%3E")}
+.so-i-type{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z'/%3E%3Cpath d='M14 2v4a2 2 0 0 0 2 2h4'/%3E%3Cpath d='M10 9H8'/%3E%3Cpath d='M16 13H8'/%3E%3Cpath d='M16 17H8'/%3E%3C/svg%3E")}
+.so-i-who{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'/%3E%3Cpath d='M22 10v6'/%3E%3Cpath d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'/%3E%3C/svg%3E")}
+.so-i-member{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 10h2'/%3E%3Cpath d='M16 14h2'/%3E%3Cpath d='M6.17 15a3 3 0 0 1 5.66 0'/%3E%3Ccircle cx='9' cy='11' r='2'/%3E%3Crect x='2' y='5' width='20' height='14' rx='2'/%3E%3C/svg%3E")}
+.so-i-globe{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E")}
+.so-i-list{--ri:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m16 6 4 14'/%3E%3Cpath d='M12 6v14'/%3E%3Cpath d='M8 8v12'/%3E%3Cpath d='M4 4v16'/%3E%3C/svg%3E")}
+html:not(.so-off) article.entry p.facts > span{display:inline-flex;align-items:baseline}
+html:not(.so-off) article.entry details.more > summary{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* 5: filters panel is solid (glass stays on the floating layer only) */
+html:not(.so-off) .sidebar .filters{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--card)!important}
+
+/* 6 (computer): counts in their own column, only the label wraps */
+html:not(.so-off) .dgroup-toggle{display:flex;align-items:baseline;gap:4px}
+html:not(.so-off) .dgroup-toggle .fcount{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+html:not(.so-off) .sidebar label .flabel{display:inline-flex;align-items:baseline;gap:4px;flex:1;min-width:0}
+html:not(.so-off) .sidebar label .flabel .fcount{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* 1: phone top shorter. About stays where it is (Dan 03:05); the "31 annual conferences..." line becomes
+   "Not open yet (31)" at the end of the quick links, on every screen (Dan's pick 03:06) */
+html:not(.so-off) p.annual-link.so-moved{display:none!important}
+@media (max-width:480px){
+  html:not(.so-off) #qchips.so-top{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;align-items:center;scrollbar-width:none}
+  html:not(.so-off) #qchips.so-top::-webkit-scrollbar{display:none}
+  html:not(.so-off) #qchips.so-top > *{flex:0 0 auto}
+  html:not(.so-off) #qchips.so-top aside.sidebar{order:-2;margin:0!important;width:auto!important}
+  html:not(.so-off) #qchips.so-top #sort-wrap{order:-1;margin:0!important;display:inline-flex!important;align-items:center;gap:6px}
+  html:not(.so-off) #qchips.so-top aside.sidebar details.filters > summary{min-height:0!important;height:34px!important;padding:0 32px 0 12px!important;display:flex;align-items:center;justify-content:flex-start;box-shadow:none!important}
+  /* the pill's own side padding goes, so the icon sits 12 px from its left edge; open, the panel keeps its padding
+     and the summary reaches over it */
+  html:not(.so-off) #qchips.so-top aside.sidebar details.filters:not([open]){padding:0!important}
+  html:not(.so-off) #qchips.so-top aside.sidebar details.filters[open] > summary{margin:0 -16px!important}
+  html:not(.so-off) #qchips.so-top aside.sidebar details.filters > summary::after{right:13px!important}
+
+  /* 2: date as a line above the title, title full width */
+  html:not(.so-off) article.entry{display:block!important}
+  html:not(.so-off) article.entry .when{display:flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;width:auto!important;margin:0 40px 6px 0!important;text-align:left!important}
+  html:not(.so-off) article.entry .when .ring,html:not(.so-off) article.entry .when .ring svg{width:22px!important;height:22px!important;margin:0!important}
+  html:not(.so-off) article.entry .when .ring-n{font-size:9px!important}
+  html:not(.so-off) article.entry .when .date,html:not(.so-off) article.entry .when .left{font-size:.9rem!important;margin:0!important;display:inline!important}
+  html:not(.so-off) article.entry .when .left::before{content:"· "}
+  html:not(.so-off) article.entry p.facts{display:flex;flex-wrap:wrap;column-gap:14px;row-gap:2px}
+
+  /* 9: the month pill no longer sticks over the card date; the bar below shows month + Filters + Sort */
+  html:not(.so-off) .mhead{position:static!important}
+}
+#so-bar{display:none}
+@media (max-width:480px){
+  html:not(.so-off) #so-bar{display:flex;position:fixed;top:8px;left:12px;right:12px;z-index:60;height:40px;align-items:center;gap:8px;padding:0 6px 0 14px;
+    border-radius:999px;background:var(--card);border:1px solid var(--tile-edge,rgba(127,127,127,.35));box-shadow:0 6px 18px rgba(0,0,0,.22);
+    transform:translateY(-70px);transition:transform .2s ease;font-size:.9rem}
+  html:not(.so-off) #so-bar.on{transform:none}
+  #so-bar .m{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text)}
+  #so-bar .m small{color:var(--muted);font-size:.8rem;margin-left:6px}
+  #so-bar button,#so-bar select{height:30px;border-radius:999px;border:1px solid var(--tile-edge,rgba(127,127,127,.35));background:transparent;color:var(--text);font:inherit;font-size:.85rem;padding:0 10px;display:inline-flex;align-items:center}
+  #so-bar select{appearance:none;-webkit-appearance:none;padding-right:10px}
+}
+@media (prefers-reduced-motion:reduce){#so-bar{transition:none}}
+@media (max-width:480px){
+  /* an open "All filters" panel takes the whole width under the row */
+  html:not(.so-off) #qchips.so-top:has(details.filters[open]){flex-wrap:wrap!important;overflow:visible}
+  html:not(.so-off) #qchips.so-top aside.sidebar:has(details.filters[open]){flex:1 1 100%;width:100%!important}
+}
+
+/* 12: one "selected" look everywhere = the kinds switch's (blue text on a 12% blue tint, thin blue ring).
+   Now: kinds switch blue-tint, phone tab bar blue text, desktop top nav white text, Yes / Not yet / Closed grey thumb. */
+@media (min-width:861px){ html:not(.so-off) .tabs a.active:not(#_):not(#_){color:var(--accent)} }
+html:not(.so-off) #g-open::after{background:color-mix(in srgb,var(--accent) 12%,var(--card));
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 40%,transparent),var(--lg-lens-shadow)}
+html:not(.so-off) #g-open label:has(input:checked):not(#_){color:var(--accent)}
+
+/* 13: blue on a field only while you type in it (idle edge = the grey 3:1 field edge of the contrast fix) */
+html:not(.so-off) .topbar input[type="search"]:not(:focus):not(#_):not(#_):not(#_){border-color:var(--field-edge);box-shadow:none}
+
+/* Dan 03:05: a card lights up under the mouse (computers only; phones have no hover) */
+@media (hover:hover) and (pointer:fine){
+  html:not(.so-off) article.entry{transition:background-color .15s ease,border-color .15s ease}
+  html:not(.so-off) article.entry:hover{background:color-mix(in srgb,var(--accent) 6%,var(--card));border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+}
+@media (prefers-reduced-motion:reduce){html:not(.so-off) article.entry{transition:none}}
+
+/* Dan 03:05: an opened card does not repeat what the card already shows (rows hidden or cut by after.js) */
+html:not(.so-off) .entry .rows > .row[hidden],html:not(.so-off) .entry .rows[hidden]{display:none!important}
+
+/* Dan 03:05: one solid blue background instead of the glow at the top. Not the glow's own top colour: in the dark
+   theme #172536 is as light as the cards (1.02:1) and they would melt into it. Same lightness as now, more blue:
+   dark #0f1620 -> #0b1628 (cards 1.15:1 as now, links 7.0:1, grey text 7.0:1),
+   light #ebeff5 -> #e3ebf7 (cards 1.16:1, was 1.12; links 4.64:1, grey text 5.2:1, field edge 3.0:1) */
+@media (prefers-color-scheme:dark){html:not(.so-off):not([data-theme="light"]):not(#_){--bg:#0b1628}}
+html:not(.so-off)[data-theme="dark"]:not(#_){--bg:#0b1628}
+@media (prefers-color-scheme:light){html:not(.so-off):not([data-theme="dark"]):not(#_){--bg:#e3ebf7}}
+html:not(.so-off)[data-theme="light"]:not(#_){--bg:#e3ebf7}
+html:not(.so-off) body{background:var(--bg)}
+
+/* the quick links row with "Not open yet (31)" added: on a computer it wraps instead of scrolling out of sight */
+@media (min-width:761px){html:not(.so-off) p.quick-links{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important}}
+
+/* All bookmarks (Dan 03:24): bookmarks.html, every kind on one page, the cards as on the lists */
+main.bm-page { max-width: 900px; margin: 0 auto; padding: 4px 0 40px; }
+.bm-page > h1 { font-size: 1.6rem; line-height: 1.25; margin: 6px 0 4px; }
+.bm-page > .bm-sub { color: var(--muted); margin: 0 0 14px; }
+.bm-group { margin: 0 0 26px; }
+.bm-group > .bm-kind { font-size: 1.15rem; margin: 0 0 2px; display: flex; align-items: baseline; gap: 8px; }
+.bm-group > .bm-kind .bm-n { color: var(--muted); font-weight: 500; font-size: .95rem; }
+.bm-group > .bm-open { display: inline-block; margin: 0 0 10px; color: var(--accent); text-decoration: none; font-size: .92rem; }
+.bm-group > .bm-open:hover { text-decoration: underline; }
+.bm-page .bm-empty, .bm-page .bm-gone { color: var(--muted); }
+.bm-page .bm-go a { color: var(--accent); text-decoration: none; }

@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=0b3f4cd52d"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=12be461c98"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "6th Asian Economic Development Conference (AEDC 2027)", "startDate": "2027-07-01", "endDate": "2027-07-02", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Singapore", "address": {"@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "Singapore"}}, "description": "Deadline 15 Jan 2027. 1–2 July 2027 in Singapore, in person. Organizer: Asian Development Bank (ADB), Asian Development Bank Institute (ADBI), Lee Kuan Yew School of Public Policy at the National University of Singapore.", "url": "https://stillopen.org/call-eb33c445cf6e", "organizer": {"@type": "Organization", "name": "Asian Development Bank (ADB), Asian Development Bank Institute (ADBI), Lee Kuan Yew School of Public Policy at the National University of Singapore", "url": "https://adb.eventsair.com/asian-economic-development-conference-2027/"}, "image": ["https://stillopen.org/og-call-eb33c445cf6e.png"]}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -142,7 +142,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   function barColor() {
     if (!root.dataset.theme) return;
     document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
-      m.setAttribute("content", isDark() ? '#172536' : '#d3e0f3');
+      m.setAttribute("content", isDark() ? '#0b1628' : '#e3ebf7');
       m.removeAttribute("media");
     });
   }
@@ -628,7 +628,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.7 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.8 · data updated 9 December 2026, 12:58 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -678,6 +678,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   });
 })();
 </script>
+<script src="cards.js?v=192755ad22"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
