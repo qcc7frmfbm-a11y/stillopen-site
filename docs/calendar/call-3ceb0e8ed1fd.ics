@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-3ceb0e8ed1fd@still-open
-DTSTAMP:20261212T161247Z
+DTSTAMP:20261212T164407Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Hétérographies : plurilinguisme et typographie (XXe-XXI

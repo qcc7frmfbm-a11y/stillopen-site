@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-4e5b5c0d65c7@still-open
-DTSTAMP:20261212T161247Z
+DTSTAMP:20261212T164407Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 17th International Conference on the History of Science i
