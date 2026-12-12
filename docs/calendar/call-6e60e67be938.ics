@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6e60e67be938@still-open
-DTSTAMP:20261212T122146Z
+DTSTAMP:20261212T122510Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: 24th International Symposium on Processability Approaches

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-cec9f23474c9@still-open
-DTSTAMP:20261212T122146Z
+DTSTAMP:20261212T122510Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Rechtsautoritäre Zukunftsentwürfe zwischen Technofuturi

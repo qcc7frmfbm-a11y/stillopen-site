@@ -898,6 +898,21 @@ body[data-page="section"] .quick-links { display: flex; }</style>
         <div class="al-chips" id="al-abs-out"></div>
       </details>
     </fieldset>
+    <fieldset class="al-g" id="al-follow">
+      <legend>Organisers and conferences</legend>
+      <label class="al-hint" for="al-org">Only from these organisers, one per line: a society, university, funder,
+        journal or publisher. Part of the name or its abbreviation is enough: “ECPR”, “Duke University”.</label>
+      <textarea id="al-org" rows="2" spellcheck="false" placeholder="ECPR&#10;EMBO"></textarea>
+      <p class="al-hint" id="al-org-warn" role="status" hidden style="margin-top:6px"></p>
+      <div class="al-chips" id="al-org-sug"></div>
+      <label class="al-hint" for="al-fol" style="margin-top:12px">Only these conferences, one name per line. Years and
+        edition numbers do not count, so next year’s edition comes too.</label>
+      <textarea id="al-fol" rows="2" spellcheck="false" placeholder="Duke Graduate Conference in Political Theory"></textarea>
+      <div class="al-chips" id="al-fol-sug"></div>
+      <p class="al-chips"><button type="button" class="pill" id="al-fol-bm" hidden>+ My bookmarked calls</button></p>
+      <p class="al-hint" id="al-fol-note" style="margin-top:8px">With names here, only their calls come. Topics, keywords
+        and the other filters still apply.</p>
+    </fieldset>
   </form>
 
   <aside class="al-side" id="al-side" hidden aria-label="Calls that fit and how to follow them">
@@ -960,7 +975,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.74.7 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.74.8 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1122,7 +1137,7 @@ function dgSelect(index, prefs, today) {
   }
   function mailPrefs() {
     var p = prefs(), out = {disc: p.disc, fmt: p.fmt, kind: p.kind, region: p.region, more: p.more, kw: p.kw,
-                            every: every()};
+                            org: p.org, fol: p.fol, every: every()};
     // 09.12: the kinds to send and the filters of each, as cleanPrefs in worker/digest.js takes them
     if (kindsOn) Object.assign(out, {kinds: chosen(p), j: {kind: p.jkind, more: p.jmore},
                                      s: {fmt: p.sfmt, region: p.sregion, more: p.smore},
@@ -1181,7 +1196,7 @@ function dgSelect(index, prefs, today) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
   var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=adca043701"),
-                                      loadIx("digest-index-schools.json?v=001a6dd189"),
+                                      loadIx("digest-index-schools.json?v=5b96b77714"),
                                       loadIx("digest-index-funding.json?v=5cf5f02d18")])
                        : Promise.resolve([null, null, null]);
   function chosen(p) {  // the kinds that count: those chosen here, or the one list of the page
@@ -1324,7 +1339,7 @@ function dgSelect(index, prefs, today) {
     return {disc: pickedDisc(), fmt: picked("fmt"), kind: picked("kind"), region: picked("region"),
             more: picked("more"), kw: kw.slice(0, 20), kinds: picked("kinds"), jkind: picked("jkind"),
             jmore: picked("jmore"), sfmt: picked("sfmt"), sregion: picked("sregion"), smore: picked("smore"),
-            fstage: picked("fstage"), fkind: picked("fkind"), fhost: picked("fhost"), fnat: natPick()};
+            fstage: picked("fstage"), fkind: picked("fkind"), fhost: picked("fhost"), fnat: natPick(), org: lines(orgBox, 10), fol: lines(folBox, 30)};
   }
   function setPrefs(p) {
     // 09.12: a choice of several kinds (worker/digest.js): kinds, j (journal calls), s (schools); none: conferences
@@ -1342,6 +1357,7 @@ function dgSelect(index, prefs, today) {
     var nsel = form.querySelector('select[name="fnat"]');
     if (nsel) nsel.value = [].concat(p.fnat || [])[0] || "";
     kwBox.value = (p.kw || []).join(String.fromCharCode(10));
+    orgBox.value = (p.org || []).join(NL); folBox.value = (p.fol || []).join(NL);  // 11.12.2026
     var ev = EVERY_TEXT[p.every] ? p.every : "2weeks";  // старые подписки – каждые две недели
     document.querySelectorAll("#al-every input").forEach(function (i) { i.checked = i.value === ev; });
     syncAreas();
@@ -1418,6 +1434,7 @@ function dgSelect(index, prefs, today) {
     return true;
   }
   function kPass(k, x, c, i, f) {
+    if (!followOk(x, FQ, k)) return false;  // organisers and conferences (11.12.2026)
     if (k !== "funding") return dgPass(x, c, i);
     return dgPass(x, (x.d || []).length ? c : Object.assign({}, c, {disc: new Set()}), i) && fundOk(x, f);
   }
@@ -1471,6 +1488,8 @@ function dgSelect(index, prefs, today) {
     syncAreas();
     showKinds();
     var p = prefs(), ks = chosen(p), per = {}, sel = [];
+    FQ = followCompile(p);
+    orgWarn();
     ks.forEach(function (k) { per[k] = kSelect(k, kindPrefs(p, k)); sel = sel.concat(per[k]); });
     var withDl = sel.filter(function (c) { return c.dl; }).length;
     var cnt = $("al-count");
@@ -1494,16 +1513,148 @@ function dgSelect(index, prefs, today) {
     $("al-clear").hidden = !(p.disc.length || p.fmt.length || p.kind.length || p.region.length ||
                              p.more.length || p.kw.length || p.jkind.length || p.jmore.length ||
                              p.sfmt.length || p.sregion.length || p.smore.length || p.fstage.length ||
-                             p.fkind.length || p.fhost.length || p.fnat.length);
+                             p.fkind.length || p.fhost.length || p.fnat.length ||
+                             p.org.length || p.fol.length);
   }
   // ссылки страниц: на сайте без .html (как у кнопки «+»)
   var plus = document.querySelector("a.add-call");
   var ext = plus && /[.]html$/.test(plus.getAttribute("href") || "") ? ".html" : "";
 
+
+  // ---------- organisers and chosen conferences (11.12.2026): as followCompile / followOk in worker/digest.js ----------
+  var FOL_SKIP = /^(19|20)[0-9][0-9]$|^[0-9]+$|^[0-9]+(st|nd|rd|th|e|er|re|eme|ere|o|a)$|^(annual|biennial|biannual|edition|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)$/;
+  var FOL_ROMAN = /^(?=[ivxlcdm]{2,7}$)m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+  function nameWords(s) {
+    return dgFold(s).split(" ").filter(function (w) { return w && !FOL_SKIP.test(w) && !FOL_ROMAN.test(w); });
+  }
+  // acronyms (Dan 21:25): "ECPR" finds "European Consortium for Political Research" and back
+  var FOL_STOP = new Set("of for and the in on at to de des du la le les et fur und der die das di del della dei y e a an".split(" "));
+  function acronym(s) {
+    var w = dgFold(s).split(" ").filter(function (x) { return x && !FOL_STOP.has(x); });
+    var a = w.length >= 2 ? w.map(function (x) { return x[0]; }).join("") : "";
+    return a.length >= 3 ? a : "";
+  }
+  function orgAcronyms(o) {
+    return new Set(String(o || "").split(/[,;()\[\]\/|\u00b7]| [-\u2013] /).map(acronym).filter(Boolean));
+  }
+  var ORG_MEMO = new WeakMap();
+  function orgOf(c, k) {  // folded name and its acronyms, once per call
+    var m = ORG_MEMO.get(c);
+    if (!m) {
+      var raw = c.o != null ? c.o : k === "journals" || k === "funding" ? c.ww : "";
+      m = {o: " " + dgFold(raw) + " ", a: orgAcronyms(raw)};
+      ORG_MEMO.set(c, m);
+    }
+    return m;
+  }
+  function orgHit(m, x) {
+    return m.o.indexOf(" " + x.f + " ") >= 0 || m.a.has(x.f) || (x.a && m.o.indexOf(" " + x.a + " ") >= 0);
+  }
+  function followCompile(p) {
+    var org = ((p && p.org) || []).map(function (s) { return {f: dgFold(s), a: acronym(s)}; })
+      .filter(function (x) { return x.f.length >= 2; });
+    var fol = ((p && p.fol) || []).map(nameWords).filter(function (w) { return w.length; });
+    return org.length || fol.length ? {org: org, fol: fol} : null;
+  }
+  function followOk(c, fq, k) {
+    if (!fq) return true;
+    if (fq.org.length) {
+      var m = orgOf(c, k);
+      if (fq.org.some(function (x) { return orgHit(m, x); })) return true;
+    }
+    if (fq.fol.length) {
+      var t = nameWords(c.t);
+      if (fq.fol.some(function (ws) { return ws.every(function (w) { return t.indexOf(w) >= 0; }); })) return true;
+    }
+    return false;
+  }
+  var FQ = null, NL = String.fromCharCode(10), orgBox = $("al-org"), folBox = $("al-fol");
+  var FOL_NOTE0 = $("al-fol-note").textContent;
+  function short150(s) { return s.length > 150 ? s.slice(0, 150).replace(/\s+\S*$/, "") : s; }
+  function lines(box, max) {
+    return box.value.split(NL).map(function (s) { return short150(s.replace(/\s+/g, " ").trim()); })
+      .filter(Boolean).slice(0, max);
+  }
+  function cleanName(t) {  // a title without its year and edition number, as it is compared
+    return short150(String(t || "").replace(/\b(19|20)[0-9]{2}\b(\s*[-–\/]\s*[0-9]{2,4}\b)?/g, " ")
+      .replace(/\b[0-9]+(st|nd|rd|th)\b/gi, " ").replace(/\s+/g, " ")
+      .replace(/^[\s:,.–-]+|[\s:,–-]+$/g, "").trim());
+  }
+  function namesFor(which) {  // organisers (or conference names) in the open lists that are loaded
+    var out = [], seen = {};
+    KIND_KEYS.forEach(function (k) {
+      if (!IX[k]) return;
+      (IX[k].calls || []).forEach(function (c) {
+        var list = which === "fol" ? [cleanName(c.t)] : c.o != null ? [c.o]
+          : k === "journals" || k === "funding" ? String(c.ww || "").split(" · ") : [];
+        list.forEach(function (n) {
+          n = String(n || "").trim();
+          var key = n.toLowerCase();
+          if (n && !seen[key] && ["other", "unknown", "not stated"].indexOf(key) < 0) { seen[key] = 1; out.push(n); }
+        });
+      });
+    });
+    return out;
+  }
+  function sugg(which) {  // up to 6 names that have the line being typed, a click puts one in its place
+    var box = which === "org" ? orgBox : folBox, out = $("al-" + which + "-sug");
+    out.replaceChildren();
+    var all = box.value.split(NL), cur = dgFold(all[all.length - 1]);
+    if (cur.length < 3) return;
+    namesFor(which).filter(function (n) {
+      return (" " + dgFold(n) + " ").indexOf(" " + cur) >= 0 || (which === "org" && orgAcronyms(n).has(cur));
+    })
+      .slice(0, 6).forEach(function (n) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "pill al-chip"; b.textContent = "+ " + n;
+        b.addEventListener("click", function () {
+          all[all.length - 1] = n;
+          box.value = all.join(NL) + NL;
+          out.replaceChildren();
+          update();
+          box.focus();
+        });
+        out.appendChild(b);
+      });
+  }
+  // an organiser line that fits no open call of the loaded lists: a typo, or nothing open from them right now
+  function orgWarn() {
+    var none = (FQ ? FQ.org : []).filter(function (x) {
+      return !KIND_KEYS.some(function (k) {
+        return IX[k] && (IX[k].calls || []).some(function (c) { return orgHit(orgOf(c, k), x); });
+      });
+    });
+    var el = $("al-org-warn"), raw = lines(orgBox, 10);
+    el.hidden = !none.length;
+    el.textContent = none.length ? "Nothing open right now from: " + raw.filter(function (s) {
+      return none.some(function (x) { return x.f === dgFold(s); });
+    }).join(", ") + ". Check the spelling. If it is right, their next calls will still come." : "";
+  }
+  function bmIds() {
+    try { return [].concat(JSON.parse(localStorage.getItem("saved-calls") || "[]") || []).map(String); }
+    catch (e) { return []; }
+  }
+  $("al-fol-bm").hidden = !bmIds().length;
+  $("al-fol-bm").addEventListener("click", function () {
+    var ids = bmIds(), have = lines(folBox, 99), add = [];
+    KIND_KEYS.forEach(function (k) {
+      ((IX[k] && IX[k].calls) || []).forEach(function (c) {
+        var n = cleanName(c.t);
+        if (ids.indexOf(c.id) >= 0 && n && have.concat(add).indexOf(n) < 0) add.push(n);
+      });
+    });
+    folBox.value = have.concat(add).slice(0, 30).join(NL);
+    $("al-fol-note").textContent = add.length
+      ? "Added " + add.length + (add.length === 1 ? " bookmarked call" : " bookmarked calls") +
+        ". Their next editions come too. Topics, keywords and the other filters still apply."
+      : "Your open bookmarked calls are already here, or none of them is open now.";
+    update();
+  });
+
   // ---------- календарь ----------
   function query(p) {
     var q = new URLSearchParams();
-    ["disc", "fmt", "kind", "region", "more", "kw"].forEach(function (k) {
+    ["disc", "fmt", "kind", "region", "more", "kw", "org", "fol"].forEach(function (k) {
       (p[k] || []).forEach(function (v) { q.append(k, v); });
     });
     if (kindsOn) kindsQuery(p, q);
@@ -1537,6 +1688,8 @@ function dgSelect(index, prefs, today) {
     form.querySelectorAll("input[type=checkbox]:not([name=kinds])").forEach(function (i) { i.checked = false; i.indeterminate = false; });
     form.querySelectorAll("select").forEach(function (s) { s.value = ""; });
     kwBox.value = "";
+    orgBox.value = folBox.value = "";
+    $("al-fol-note").textContent = FOL_NOTE0;
     try { sessionStorage.removeItem(SHARE_KEY); } catch (e) {}  // и то, чего на Alerts не видно
     $("al-abs-out").querySelectorAll(".al-chip").forEach(function (b) {
       b.textContent = "+ " + b.textContent.replace(/^. /, "");
@@ -1739,7 +1892,7 @@ function dgSelect(index, prefs, today) {
 
   // ---------- запуск ----------
   // 07.12 (Dan): the filters show as soon as the list of calls is here; the calendar and email parts wait for the server
-  var indexP = fetch("digest-index.json?v=151145e0ae").then(function (r) { return r.ok ? r.json() : null; })
+  var indexP = fetch("digest-index.json?v=9f8dc419da").then(function (r) { return r.ok ? r.json() : null; })
     .catch(function () { return null; });
   // 09.12: the lists of the other kinds come with it (this page only); a list that does not load leaves its kind out
   var bootP = Promise.all([indexP, ixP]).then(function (all) {
@@ -1778,6 +1931,8 @@ function dgSelect(index, prefs, today) {
     form.hidden = false; $("al-side").hidden = false;
     form.addEventListener("change", update);
     kwBox.addEventListener("input", update);
+    orgBox.addEventListener("input", function () { update(); sugg("org"); });
+    folBox.addEventListener("input", function () { update(); sugg("fol"); });
     $("al-soon").hidden = EMAIL_ON;  // рассылка выключена в сборке – «coming soon»
     if (!fromMail) {
       var s = loadShared(), L = function (k) { return [].concat(s[k] || []); };
