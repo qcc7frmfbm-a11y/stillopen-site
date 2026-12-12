@@ -1,6 +1,6 @@
 {
-  "version": "0.75.4",
-  "generated_at": "2026-12-12T14:06:01+00:00",
+  "version": "0.75.5",
+  "generated_at": "2026-12-12T14:15:06+00:00",
   "crawled_at": "2026-12-11T04:55:07+00:00",
   "today": "2026-12-12",
   "license": {
@@ -1582,7 +1582,7 @@
     {
       "id": "5a4dcc83bd6f",
       "title": "Kinds of Intelligence Online Graduate Conference",
-      "organizer": "The PhilPapers Foundation",
+      "organizer": null,
       "disciplines": [
         "Computer and information sciences",
         "Biological sciences",
@@ -1603,7 +1603,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -3079,7 +3079,7 @@
       "submission_deadline": "2026-12-15",
       "location": "Stresa",
       "format": null,
-      "official_url": "https://secure.onlinecongress.it/SemWeb/V1/Achelois/010001_CILIA2027/Congress_/Public/en",
+      "official_url": "https://meetings.embo.org/event/27-cilia",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -3089,7 +3089,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -3735,7 +3735,7 @@
       "submission_deadline": "2026-12-15",
       "location": "Trieste",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11421",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -3744,7 +3744,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -4237,7 +4237,7 @@
       "submission_deadline": "2026-12-15",
       "location": "Trieste",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11423",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -4246,7 +4246,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -4319,7 +4319,7 @@
       "submission_deadline": "2026-12-15",
       "location": "American Institute of Mathematics",
       "format": null,
-      "official_url": null,
+      "official_url": "https://aimath.org/workshops/dispersiveint/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -4328,7 +4328,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -5507,7 +5507,7 @@
       "submission_deadline": "2026-12-15",
       "location": "Copenhagen",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.nbi.ku.dk/event/2277/",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -5515,7 +5515,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -11037,7 +11037,7 @@
       "submission_deadline": "2026-12-31",
       "location": "Kuwait City",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11558",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -11045,7 +11045,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -13719,7 +13719,7 @@
       "submission_deadline": "2027-01-01",
       "location": null,
       "format": null,
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/collaborating-frontiers/",
       "site_is_form": false,
       "confidence": 0.9,
       "field_flags": [
@@ -13732,7 +13732,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -14669,7 +14669,7 @@
       "submission_deadline": "2027-01-04",
       "location": "Cambridge",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.newton.ac.uk/event/optw02/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -14678,7 +14678,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -16690,14 +16690,14 @@
       "submission_deadline": "2027-01-08",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=probgen",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -16856,7 +16856,7 @@
       "submission_deadline": "2027-01-08",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=network",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -16866,7 +16866,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -17896,7 +17896,7 @@
       "submission_deadline": "2027-01-10",
       "location": "Cambridge",
       "format": "In person",
-      "official_url": "https://cam.eventsair.com/ooew13/application",
+      "official_url": "https://www.newton.ac.uk/event/ooew13/",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -17905,7 +17905,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -19614,7 +19614,7 @@
       "submission_deadline": "2027-01-11",
       "location": null,
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/mathematical-and-computational-data-driven-modeling-of-transportation/",
       "site_is_form": false,
       "confidence": 0.9,
       "field_flags": [
@@ -19624,7 +19624,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -21981,7 +21981,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=ubiq",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -21989,7 +21989,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -22373,7 +22373,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=nat",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -22382,7 +22382,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -22723,14 +22723,14 @@
       "submission_deadline": "2027-01-15",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=insect",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -23928,7 +23928,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Trieste",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11427",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -23936,7 +23936,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -24363,7 +24363,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Trieste",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11429",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -24371,7 +24371,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -28139,7 +28139,7 @@
       "submission_deadline": "2027-01-17",
       "location": "Cambridge",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.newton.ac.uk/event/optw03/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -28149,7 +28149,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -29420,7 +29420,7 @@
       "submission_deadline": "2027-01-22",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=bbb",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -29429,7 +29429,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -32135,7 +32135,7 @@
       "submission_deadline": "2027-01-29",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=biohist",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -32144,7 +32144,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -34698,7 +34698,7 @@
       "submission_deadline": "2027-01-31",
       "location": "Genova",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://meetings.embo.org/event/27-microglia",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -34708,7 +34708,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -36950,7 +36950,7 @@
     {
       "id": "12815217d851",
       "title": "Philosophising with the Greats",
-      "organizer": "The PhilPapers Foundation",
+      "organizer": null,
       "disciplines": [
         "Other humanities"
       ],
@@ -36968,7 +36968,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -42175,14 +42175,14 @@
       "submission_deadline": "2027-02-05",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=sysimm",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -42922,7 +42922,7 @@
       "submission_deadline": "2027-02-10",
       "location": "American Institute of Mathematics",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://aimath.org/workshops/discreteandlarge-1435/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -42932,7 +42932,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -43691,14 +43691,14 @@
       "submission_deadline": "2027-02-12",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=telo",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -46994,14 +46994,14 @@
       "submission_deadline": "2027-02-19",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=genome",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -47333,7 +47333,7 @@
       "submission_deadline": "2027-02-21",
       "location": "American Institute of Mathematics",
       "format": null,
-      "official_url": null,
+      "official_url": "https://aimath.org/workshops/graphinequalities/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -47341,7 +47341,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -47411,7 +47411,7 @@
       "submission_deadline": "2027-02-22",
       "location": "Pasadena",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://aimath.org/workshops/bmsquared/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -47494,7 +47494,7 @@
       "submission_deadline": "2027-02-26",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=metab",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -47502,7 +47502,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -49455,7 +49455,7 @@
       "submission_deadline": "2027-03-01",
       "location": "Bielefeld",
       "format": "In person",
-      "official_url": "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/tagungen/biwo-socs-2027/index.xml",
+      "official_url": "https://link.springer.com/collections/egebaegiba",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -49469,7 +49469,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -50664,7 +50664,7 @@
       "submission_deadline": "2027-03-05",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=retro",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -50673,7 +50673,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -51182,7 +51182,7 @@
       "submission_deadline": "2027-03-12",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=symp",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -51192,7 +51192,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -51448,7 +51448,7 @@
       "submission_deadline": "2027-03-14",
       "location": "Zürich",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.psi.ch/event/19306/",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -51458,7 +51458,7 @@
         "format"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -51640,7 +51640,7 @@
       "submission_deadline": "2027-03-15",
       "location": "Trieste",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11430",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -51649,7 +51649,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -51720,7 +51720,7 @@
       "submission_deadline": "2027-03-15",
       "location": "Fields Institute, Room 230",
       "format": "In person",
-      "official_url": "https://survey.alchemer.com/s3/8996845/Funding-Application-Form-for-Retrospective-Workshop-on-the-Major-Thematic-Program-on-Commutative-Algebra-and-Applications-June-14-18-2027",
+      "official_url": "https://www.fields.utoronto.ca/activities/26-27/workshop-commutative-algebra-and-applications",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -51728,7 +51728,7 @@
         "submission_deadline"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -53246,7 +53246,7 @@
       "submission_deadline": "2027-03-28",
       "location": null,
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/advances-in-pde-modeling-of-vehicular-traffic-and-its-societal-impact/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -53256,7 +53256,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -53334,7 +53334,7 @@
       "submission_deadline": "2027-03-28",
       "location": "Cambridge",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.newton.ac.uk/event/optw04/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -53343,7 +53343,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -55113,7 +55113,7 @@
       "submission_deadline": "2027-04-02",
       "location": "Trieste",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.ictp.it/event/11445",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -55123,7 +55123,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -55465,7 +55465,7 @@
       "submission_deadline": "2027-04-12",
       "location": "Wellcome Genome Campus",
       "format": "Hybrid",
-      "official_url": "https://eventswcs.eventsair.com/ai-x-bio-2027/registration",
+      "official_url": "https://coursesandconferences.wellcomeconnectingscience.org/event/ai-x-bio-20270607/",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -55474,7 +55474,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -56028,7 +56028,7 @@
       "submission_deadline": "2027-04-16",
       "location": null,
       "format": null,
-      "official_url": null,
+      "official_url": "https://www.ipam.ucla.edu/programs/long-programs/artificial-intelligence-in-materials-science/",
       "site_is_form": false,
       "confidence": 0.9,
       "field_flags": [
@@ -56039,7 +56039,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -56103,7 +56103,7 @@
       "submission_deadline": "2027-04-19",
       "location": "Wellcome Genome Campus",
       "format": "Hybrid",
-      "official_url": "https://eventswcs.eventsair.com/applied-bioinformatics-and-public-health-microbiology-2027/registration",
+      "official_url": "https://coursesandconferences.wellcomeconnectingscience.org/event/applied-bioinformatics-and-public-health-microbiology-20270616/",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -56112,7 +56112,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -56192,7 +56192,7 @@
       "submission_deadline": "2027-04-19",
       "location": "Chicago",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/dimension-reduction-for-network-related-dynamics/",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -56202,7 +56202,7 @@
         "format"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -56450,7 +56450,7 @@
       "submission_deadline": "2027-04-22",
       "location": null,
       "format": null,
-      "official_url": null,
+      "official_url": "https://aimath.org/workshops/nonarchcomplex-1436/",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -56459,7 +56459,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -56792,14 +56792,14 @@
       "submission_deadline": "2027-05-01",
       "location": "Ischia",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://meetings.embo.org/event/27-endocytosis",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -57046,7 +57046,7 @@
       "submission_deadline": "2027-05-07",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=btumor",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -57056,7 +57056,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -57410,7 +57410,7 @@
       "submission_deadline": "2027-05-16",
       "location": null,
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/distinct-and-common-challenges-in-numerical-methods-for-deterministic-and-stochastic-pdes/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -57420,7 +57420,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -57574,7 +57574,7 @@
       "submission_deadline": "2027-05-28",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=crispr",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -57583,7 +57583,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -58347,7 +58347,7 @@
       "submission_deadline": "2027-06-01",
       "location": "Fields Institute, Room 230",
       "format": "In person",
-      "official_url": "https://survey.alchemer.com/s3/8898426/27-10-October-25-29-2027-Workshop-on-Mathematical-Aspects-of-Holography",
+      "official_url": "https://www.fields.utoronto.ca/activities/27-28/GA-MP-holography",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -58356,7 +58356,7 @@
         "format"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -58428,7 +58428,7 @@
       "submission_deadline": "2027-06-01",
       "location": "Fields Institute, Room 230",
       "format": "In person",
-      "official_url": "https://survey.alchemer.com/s3/8898435/27-11-November-15-19-2027-Workshop-on-Special-Geometries-in-Dimensions-6-7-8",
+      "official_url": "https://www.fields.utoronto.ca/activities/27-28/GA-MP-geometries",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -58437,7 +58437,7 @@
         "format"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -58786,7 +58786,7 @@
       "submission_deadline": "2027-06-11",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=moet",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -58794,7 +58794,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -58874,14 +58874,14 @@
       "submission_deadline": "2027-06-15",
       "location": "Chania - Crete",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://meetings.embo.org/event/27-sumo",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59324,14 +59324,14 @@
       "submission_deadline": "2027-06-18",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=rnapr",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59406,7 +59406,7 @@
       "submission_deadline": "2027-06-18",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=dnarep",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -59414,7 +59414,7 @@
         "location"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59490,7 +59490,7 @@
       "submission_deadline": "2027-06-25",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=host",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -59498,7 +59498,7 @@
         "disciplines"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59730,7 +59730,7 @@
       "submission_deadline": "2027-07-02",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=tumbio",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -59740,7 +59740,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59814,7 +59814,7 @@
       "submission_deadline": "2027-07-16",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=dros",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -59823,7 +59823,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59899,7 +59899,7 @@
       "submission_deadline": "2027-07-23",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=immeng",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -59907,7 +59907,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -59982,7 +59982,7 @@
       "submission_deadline": "2027-07-26",
       "location": "Wellcome Genome Campus, UK",
       "format": "Hybrid",
-      "official_url": "https://eventswcs.eventsair.com/organoids-and-beyond-from-development-to-disease/registration",
+      "official_url": "https://coursesandconferences.wellcomeconnectingscience.org/event/organoids-and-beyond-from-development-to-disease-20270920/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -59990,7 +59990,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60062,7 +60062,7 @@
       "submission_deadline": "2027-07-30",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=direct",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -60070,7 +60070,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60140,14 +60140,14 @@
       "submission_deadline": "2027-08-06",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=bioeng",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60216,7 +60216,7 @@
       "submission_deadline": "2027-08-13",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=info",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -60226,7 +60226,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60298,14 +60298,14 @@
       "submission_deadline": "2027-08-20",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=single",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60377,7 +60377,7 @@
       "submission_deadline": "2027-08-27",
       "location": "Cold Spring Harbor",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=zebra",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -60386,7 +60386,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60463,7 +60463,7 @@
       "submission_deadline": "2027-09-10",
       "location": "Cold Spring Harbor",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://meetings.cshl.edu/meetings.aspx?meet=assembl",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -60473,7 +60473,7 @@
         "format"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -60853,7 +60853,7 @@
       "submission_deadline": "2027-10-10",
       "location": "UCLA",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.ipam.ucla.edu/programs/long-programs/frontiers-of-quantum-advantage/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -60866,7 +60866,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -61255,7 +61255,7 @@
       "submission_deadline": null,
       "location": null,
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.kitp.ucsb.edu/activities/dmprobes-c27",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -61265,7 +61265,7 @@
         "format"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -66644,7 +66644,7 @@
       "submission_deadline": "2026-11-11",
       "location": "Rome",
       "format": "In person",
-      "official_url": "https://wc2027ipsa.org",
+      "official_url": "https://wc2027.ipsa.org/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -67866,8 +67866,8 @@
       "submission_deadline": "2026-11-23",
       "location": "Fields Institute, Room 230",
       "format": "Hybrid",
-      "official_url": "https://forms.gle/E5H63rgLuygPy5zAA",
-      "site_is_form": true,
+      "official_url": "https://www.fields.utoronto.ca/activities/26-27/meforum-Jan",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "location",
@@ -67875,7 +67875,7 @@
         "format"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -68385,7 +68385,7 @@
       "submission_deadline": "2026-11-29",
       "location": "Chicago",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/20-years-of-mean-field-games/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -68394,7 +68394,7 @@
         "format"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -73211,14 +73211,14 @@
       "submission_deadline": "2026-12-11",
       "location": null,
       "format": "In person",
-      "official_url": "https://forms.gle/oBEHrJT1VeUimAi27",
-      "site_is_form": true,
+      "official_url": "https://www.kitp.ucsb.edu/activities/massivestars-c27",
+      "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -76125,7 +76125,7 @@
       "submission_deadline": "2026-07-15",
       "location": null,
       "format": null,
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/connectomics-non-euclidean-data-analysis-for-brain-structure-and-function/",
       "site_is_form": false,
       "confidence": 0.8,
       "field_flags": [
@@ -76137,7 +76137,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "past",
       "sources": [
         {
@@ -76790,14 +76790,14 @@
       "submission_deadline": "2026-08-31",
       "location": "Quarten",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://indico.psi.ch/event/19498/",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "status": "past",
       "sources": [
         {
@@ -77528,7 +77528,7 @@
       "submission_deadline": "2026-09-30",
       "location": null,
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.imsi.institute/activities/random-objects-and-metric-statistics-for-connectomics/",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -77537,7 +77537,7 @@
         "format"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "past",
       "sources": [
         {

@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-2f2b5ab206e1@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Deadline: Mitochondria in life\, death and disease
 DESCRIPTION:Event: 13–17 September 2027\nCity: Landshut\nFormat: In perso
- n\nhttps://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
- nts\nAlways check the details on the organizer's website.
-URL:https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
- nts
+ n\nhttps://meetings.embo.org/event/27-mitochondria\nAlways check the detai
+ ls on the organizer's website.
+URL:https://meetings.embo.org/event/27-mitochondria
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

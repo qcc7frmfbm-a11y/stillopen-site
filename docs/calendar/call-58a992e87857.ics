@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-58a992e87857@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Physical virology: from form to function
 DESCRIPTION:Event: 13–18 June 2027\nCity: Sant Feliu de Guixols\nFormat: 
- In person\nhttps://www.febs.org/events/advanced-courses/febs-youth-travel-
- fund-grants\nAlways check the details on the organizer's website.
-URL:https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
- nts
+ In person\nhttps://meetings.embo.org/event/27-physical-virology\nAlways ch
+ eck the details on the organizer's website.
+URL:https://meetings.embo.org/event/27-physical-virology
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

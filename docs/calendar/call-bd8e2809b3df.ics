@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-bd8e2809b3df@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: One Health Connected: mathematics and AI for sustainable 
  disease prevention
 DESCRIPTION:Event: 8–11 February 2027\nCity: Cambridge\nFormat: In person
- \nhttps://cam.eventsair.com/ooew13/application\nAlways check the details o
- n the organizer's website.
-URL:https://cam.eventsair.com/ooew13/application
+ \nhttps://www.newton.ac.uk/event/ooew13/\nAlways check the details on the 
+ organizer's website.
+URL:https://www.newton.ac.uk/event/ooew13/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

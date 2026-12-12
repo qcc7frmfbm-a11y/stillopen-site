@@ -3,14 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-4e7864cc2ded@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline: AI x BIO
 DESCRIPTION:Event: 7–9 June 2027\nCity: Wellcome Genome Campus\nFormat: H
- ybrid\nhttps://eventswcs.eventsair.com/ai-x-bio-2027/registration\nAlways 
- check the details on the organizer's website.
-URL:https://eventswcs.eventsair.com/ai-x-bio-2027/registration
+ ybrid\nhttps://coursesandconferences.wellcomeconnectingscience.org/event/a
+ i-x-bio-20270607/\nAlways check the details on the organizer's website.
+URL:https://coursesandconferences.wellcomeconnectingscience.org/event/ai-x-
+ bio-20270607/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

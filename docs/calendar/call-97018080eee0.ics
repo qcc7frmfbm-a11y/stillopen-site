@@ -3,16 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-97018080eee0@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Deadline: Workshop on Mathematical Aspects of Holography
 DESCRIPTION:Event: 25–29 October 2027\nCity: Fields Institute\, Room 230\
- nFormat: In person\nhttps://survey.alchemer.com/s3/8898426/27-10-October-2
- 5-29-2027-Workshop-on-Mathematical-Aspects-of-Holography\nAlways check the
-  details on the organizer's website.
-URL:https://survey.alchemer.com/s3/8898426/27-10-October-25-29-2027-Worksho
- p-on-Mathematical-Aspects-of-Holography
+ nFormat: In person\nhttps://www.fields.utoronto.ca/activities/27-28/GA-MP-
+ holography\nAlways check the details on the organizer's website.
+URL:https://www.fields.utoronto.ca/activities/27-28/GA-MP-holography
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

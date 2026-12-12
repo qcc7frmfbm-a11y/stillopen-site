@@ -3,19 +3,17 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-72ac1b8f6ee7@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Retrospective Workshop on the Thematic Program in Commuta
  tive Algebra and Applications
 DESCRIPTION:Event: 14–18 June 2027\nCity: Fields Institute\, Room 230\nFo
- rmat: In person\nhttps://survey.alchemer.com/s3/8996845/Funding-Applicatio
- n-Form-for-Retrospective-Workshop-on-the-Major-Thematic-Program-on-Commuta
- tive-Algebra-and-Applications-June-14-18-2027\nAlways check the details on
-  the organizer's website.
-URL:https://survey.alchemer.com/s3/8996845/Funding-Application-Form-for-Ret
- rospective-Workshop-on-the-Major-Thematic-Program-on-Commutative-Algebra-a
- nd-Applications-June-14-18-2027
+ rmat: In person\nhttps://www.fields.utoronto.ca/activities/26-27/workshop-
+ commutative-algebra-and-applications\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.fields.utoronto.ca/activities/26-27/workshop-commutative-al
+ gebra-and-applications
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

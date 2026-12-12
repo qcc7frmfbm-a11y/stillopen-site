@@ -3,15 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-5872f136dc14@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: EMBO Workshop Cilia
-DESCRIPTION:Event: 9–12 March 2027\nCity: Stresa\nhttps://secure.onlineco
- ngress.it/SemWeb/V1/Achelois/010001_CILIA2027/Congress_/Public/en\nAlways 
- check the details on the organizer's website.
-URL:https://secure.onlinecongress.it/SemWeb/V1/Achelois/010001_CILIA2027/Co
- ngress_/Public/en
+DESCRIPTION:Event: 9–12 March 2027\nCity: Stresa\nhttps://meetings.embo.o
+ rg/event/27-cilia\nAlways check the details on the organizer's website.
+URL:https://meetings.embo.org/event/27-cilia
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

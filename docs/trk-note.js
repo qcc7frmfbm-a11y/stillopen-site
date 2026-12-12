@@ -19,7 +19,7 @@
 
   /* the status on the cards of tracked calls (planning is what a bookmark already says) */
   var st = {};
-  Object.keys(items).forEach(function (id) { var s = items[id] && items[id].s; if (ID.test(id) && NAME[s]) st[id] = s; });
+  Object.keys(items).forEach(function (id) { var s = items[id] && items[id].s; if (ID.test(id) && NAME[s] && !items[id].ar) st[id] = s; });  /* not the archive */
   if (Object.keys(st).length) {
     var mark = function () {
       Object.keys(st).forEach(function (id) {
@@ -42,7 +42,7 @@
 
   /* the calls whose dates to watch: bookmarked, or tracked and not rejected or withdrawn */
   var ids = B.slice();
-  Object.keys(items).forEach(function (id) { if (ID.test(id) && ids.indexOf(id) < 0 && LIVE[items[id].s || "planning"]) ids.push(id); });
+  Object.keys(items).forEach(function (id) { if (ID.test(id) && ids.indexOf(id) < 0 && LIVE[items[id].s || "planning"] && !items[id].ar) ids.push(id); });
   ids = ids.filter(function (id) { return !(items[id] && items[id].s && !LIVE[items[id].s]); });
   if (!ids.length || !src || !window.fetch) return;
   fetch(src, { cache: "force-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (D) {

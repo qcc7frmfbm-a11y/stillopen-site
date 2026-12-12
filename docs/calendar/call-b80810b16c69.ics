@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-b80810b16c69@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Biological organization and the evolution of form
 DESCRIPTION:Event: 22–27 August 2027\nCity: Venice\nFormat: In person\nht
- tps://www.febs.org/events/advanced-courses/febs-youth-travel-fund-grants\n
- Always check the details on the organizer's website.
-URL:https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
- nts
+ tps://meetings.embo.org/event/27-bio-organization\nAlways check the detail
+ s on the organizer's website.
+URL:https://meetings.embo.org/event/27-bio-organization
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

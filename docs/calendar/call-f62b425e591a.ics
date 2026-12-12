@@ -3,16 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-f62b425e591a@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Biological surfaces and interfaces: applications\, challe
  nges\, and opportunities across disciplines
 DESCRIPTION:Event: 20–25 June 2027\nCity: Sant Feliu de Guixols\nFormat: 
- In person\nhttps://www.febs.org/events/advanced-courses/febs-youth-travel-
- fund-grants\nAlways check the details on the organizer's website.
-URL:https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
- nts
+ In person\nhttps://meetings.embo.org/event/27-bio-interfaces\nAlways check
+  the details on the organizer's website.
+URL:https://meetings.embo.org/event/27-bio-interfaces
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

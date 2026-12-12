@@ -2774,6 +2774,15 @@ select.st { width: auto; max-width: 100%; }
   .tr-tbl .tr-dec-in:not(#_):not(#_) { height: 40px; }
   .tr-decw { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 }
+/* 12.12.2026 (Dan 14:03): the archive of the tracker; the offer after Rejected uses the toast of the congratulations */
+.tr-k .tr-edb + .tr-edb { margin-left: 8px; }
+.tr-k .tr-del { color: var(--red-tx); }
+.tr-cheer.tr-bye .tr-cheer-t b { color: var(--text); }
+.tr-cheer .tr-cheer-n .pill.tr-arc { background: var(--primary-bg); color: var(--primary-tx); border-color: transparent; font-weight: 500; margin-right: 10px; }
+.tr-cheer .tr-cheer-n .tr-ed + .tr-ed, .tr-cheer .tr-cheer-n .pill + .tr-ed { margin-left: 4px; }
+.tr-sum .chip.c-ar { border-style: dashed; border-color: var(--field-edge, var(--border)); }
+.tr-cheer.tr-bye { background: var(--card); border-color: var(--field-edge, var(--border)); box-shadow: 0 10px 30px rgba(0,0,0,.28); }
+.tr-cheer.tr-bye .tr-cheer-n { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 4px; margin-top: 8px; }
 
 /* ---- Phone check fixes (12.12.2026, iPhone check of the live site) ----
    1. Switch of kinds with five kinds (Jobs): the segments fit inside the track at every phone width (the last

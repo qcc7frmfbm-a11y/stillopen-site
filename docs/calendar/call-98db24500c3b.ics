@@ -3,16 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-98db24500c3b@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Deadline: Organoids and Beyond: From Development to Disease
 DESCRIPTION:Event: 20–22 September 2027\nCity: Wellcome Genome Campus\, U
- K\nFormat: Hybrid\nhttps://eventswcs.eventsair.com/organoids-and-beyond-fr
- om-development-to-disease/registration\nAlways check the details on the or
- ganizer's website.
-URL:https://eventswcs.eventsair.com/organoids-and-beyond-from-development-t
- o-disease/registration
+ K\nFormat: Hybrid\nhttps://coursesandconferences.wellcomeconnectingscience
+ .org/event/organoids-and-beyond-from-development-to-disease-20270920/\nAlw
+ ays check the details on the organizer's website.
+URL:https://coursesandconferences.wellcomeconnectingscience.org/event/organ
+ oids-and-beyond-from-development-to-disease-20270920/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

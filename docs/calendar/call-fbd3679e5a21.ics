@@ -3,16 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-fbd3679e5a21@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Simulation and Optimization of Complex Systems
 DESCRIPTION:Event: 10–11 June 2027\nCity: Bielefeld\nFormat: In person\nh
- ttps://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/tagungen
- /biwo-socs-2027/index.xml\nAlways check the details on the organizer's web
- site.
-URL:https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/tagu
- ngen/biwo-socs-2027/index.xml
+ ttps://link.springer.com/collections/egebaegiba\nAlways check the details 
+ on the organizer's website.
+URL:https://link.springer.com/collections/egebaegiba
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

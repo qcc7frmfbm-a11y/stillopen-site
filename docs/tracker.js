@@ -153,7 +153,7 @@
         dec: eff(it, d, "d", "dec"), st: STN[it.s] ? it.s : "planning", sd: it.sd || "", rd: it.rd || "", dd: it.dd || "", n: it.n || "",
         url: it.c ? (/^https?:\/\//.test(it.url || "") ? it.url : "") : d ? "call-" + id + ext : "",
         sid: it.sid || "", pu: /^https?:\/\//.test(it.pu || "") ? it.pu : "", vs: VSN[it.vs] ? it.vs : "", tc: num(it.tc), ts: num(it.ts),
-        cu: it.cu || "", est: it.est === 2 ? 2 : it.est ? 1 : 0, rq: d && d.rq || null, nx: d && d.nx || (!it.c && NX[id]) || null, acc: d && d.acc || null
+        cu: it.cu || "", ar: !!it.ar, est: it.est === 2 ? 2 : it.est ? 1 : 0, rq: d && d.rq || null, nx: d && d.nx || (!it.c && NX[id]) || null, acc: d && d.acc || null
       };
       r.decSrc = Object.prototype.hasOwnProperty.call(it, "d") ? (it.d ? "mine" : "") : d && d.dec ? "call" : "";
       r.decP = r.decSrc === "call" && /^(early|mid|late|month)$/.test(d.dp || "") ? d.dp : "";  /* "early January": dec is its last day */
@@ -389,6 +389,7 @@
       else ch.est = undefined;
       var saved = setItem(r.id, ch); draw();
       if (v === "accepted" && saved) cheer(r);
+      if ((v === "rejected" || v === "withdrawn") && saved && !r.ar) askArchive(r, v);
     });
     return s;
   }
@@ -428,6 +429,56 @@
     setTimeout(function () { cf.remove(); }, 1900);
   }
 
+  /* Dan 12.12 14:04: an archive instead of deleting. Archived: out of the table, the bookmarks and the warnings, with its
+     dates, notes and checklist kept (and its line in the CSV); Restore brings it back. Delete (for good) only there */
+  function toast(cls, head, text, acts) {
+    var old = document.getElementById("tr-cheer"); if (old) old.remove();
+    var t = el("div", "tr-cheer " + cls), tx = el("div", "tr-cheer-t"); t.id = "tr-cheer"; t.setAttribute("role", "status");
+    if (head) tx.appendChild(el("b", "", head));
+    tx.appendChild(document.createTextNode(text));
+    if (acts && acts.length) {
+      var row = el("span", "tr-cheer-n");
+      acts.forEach(function (a) { row.appendChild(btn(a[0], a[2] || "tr-ed", function () { t.remove(); a[1](); })); });
+      tx.appendChild(row);
+    }
+    var x = btn("×", "trk-x", function () { t.remove(); }); x.setAttribute("aria-label", "Close");
+    t.appendChild(tx); t.appendChild(x); document.body.appendChild(t);
+    setTimeout(function () { if (t.isConnected && !t.contains(document.activeElement)) t.remove(); }, 12000);
+    return t;
+  }
+  function short(title) { return title.length > 90 ? title.slice(0, 85).replace(/\s+\S*$/, "").replace(/[\s,;:.\u2013\u2014-]+$/, "") + "…" : title; }
+  function archive(r) {
+    var ch = { ar: 1 }; if (!T.items[r.id]) ch.s = r.st;
+    setItem(r.id, ch);
+    var b = loadB(), i = b.indexOf(r.id); if (i >= 0) { b.splice(i, 1); storeB(b); }
+    if (openCl === r.id) openCl = null;
+    if (editing === r.id) editing = null;
+    draw();
+    toast("tr-bye", "", "Moved to the archive: " + short(r.title) + ". The chip “Archive” above the table shows it.", [["Undo", function () { restore(r.id); }]]);
+  }
+  function restore(id) {
+    setItem(id, { ar: undefined });
+    if (ID.test(id)) { var b = loadB(); if (b.indexOf(id) < 0) { b.push(id); storeB(b); } }  /* back in the bookmarks */
+    if (filter === "ar" && !rows().some(function (r) { return r.ar; })) filter = "";
+    draw();
+  }
+  function delForGood(r) {
+    var keepIt = T.items[r.id] ? JSON.parse(JSON.stringify(T.items[r.id])) : null, bi = loadB().indexOf(r.id);
+    removeItem(r.id);
+    if (filter === "ar" && !rows().some(function (x) { return x.ar; })) filter = "";
+    draw();
+    toast("tr-bye", "", "Deleted: " + short(r.title) + ".", [["Undo", function () {
+      if (keepIt) { T.items[r.id] = keepIt; delete T.del[r.id]; saveT(); }
+      if (bi >= 0) { var b = loadB(); if (b.indexOf(r.id) < 0) { b.splice(Math.min(bi, b.length), 0, r.id); storeB(b); } }
+      draw();
+    }]]);
+  }
+  /* after Rejected or Withdrawn: offer the archive (Dan 12.12 14:03) */
+  function askArchive(r, v) {
+    toast("tr-bye", v === "rejected" ? "Not this time. " : "Withdrawn. ",
+          short(r.title) + ": move it to the archive? It keeps its dates, notes and checklist, and you can bring it back.",
+          [["Move to the archive", function () { archive(r); }, "pill tr-arc"], ["Keep it in the list", function () {}]]);
+  }
   var COLS_N = 8;  /* columns of the table (Dan 12.12: no column of its own for Edit) */
   /* Dan 12.12: the expected decision date is a field in the table. Saved on change; the table is drawn again when
      the field is left (Safari changes the value at every part of the date typed: drawing then would drop the focus) */
@@ -510,11 +561,6 @@
     var acts = el("div", "tr-facts");
     var save = el("button", "pill tr-save", "Save"); save.type = "submit"; acts.appendChild(save);
     acts.appendChild(btn("Cancel", "pill", function () { editing = null; draw(); }));
-    var rm = btn(r.own ? "Remove" : "Remove from the tracker and bookmarks", "pill tr-rm", function () {
-      if (!rm.dataset.sure) { rm.dataset.sure = "1"; rm.textContent = "Press again to remove"; setTimeout(function () { if (rm.isConnected) { delete rm.dataset.sure; rm.textContent = r.own ? "Remove" : "Remove from the tracker and bookmarks"; } }, 4000); return; }
-      removeItem(r.id); editing = null; draw();
-    });
-    acts.appendChild(rm);
     f.appendChild(acts);
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -750,7 +796,7 @@
     if (flushAb) flushAb();  /* an abstract being typed is saved before the table is drawn again */
     box.replaceChildren();
     if (!ready) { box.appendChild(el("p", "bm-empty", "Loading…")); return; }
-    var rs = rows(), w = warnings(rs);
+    var allR = rows(), rs = allR.filter(function (r) { return !r.ar; }), arc = allR.filter(function (r) { return r.ar; }), w = warnings(rs);
     box.appendChild(el("p", "tr-priv", "Statuses, dates and notes stay in this browser only. To move them to another device, " +
       "download the CSV and import it there."));
     if (msg) {
@@ -797,8 +843,8 @@
       wb.appendChild(ul); box.appendChild(wb);
     }
     var cnt = {}; rs.forEach(function (r) { cnt[r.st] = (cnt[r.st] || 0) + 1; });
-    if (filter && !cnt[filter]) filter = "";
-    if (rs.length) {
+    if (filter === "ar" ? !arc.length : filter && !cnt[filter]) filter = "";
+    if (rs.length || arc.length) {
       var sum = el("div", "tr-sum");
       var all = btn("All " + rs.length, "chip" + (filter ? "" : " on"), function () { filter = ""; draw(); });
       sum.appendChild(all);
@@ -806,12 +852,13 @@
         if (!cnt[s[0]]) return;
         sum.appendChild(btn(s[1] + " " + cnt[s[0]], "chip c-" + s[0] + (filter === s[0] ? " on" : ""), function () { filter = filter === s[0] ? "" : s[0]; draw(); }));
       });
+      if (arc.length) sum.appendChild(btn("Archive " + arc.length, "chip c-ar" + (filter === "ar" ? " on" : ""), function () { filter = filter === "ar" ? "" : "ar"; draw(); }));
       var next = rs.filter(function (r) { return waiting(r.st) && okIso(r.dec) && r.dec >= today; })
         .sort(function (a, b) { return a.dec < b.dec ? -1 : 1; })[0];
       if (next) { var nx = el("span", "tr-next", "Next decision: " + decFmt(next)); nx.title = next.title; sum.appendChild(nx); }
       box.appendChild(sum);
       /* a short line of numbers: how long the answers took, how many wait */
-      var dec = rs.filter(function (r) { return r.st === "accepted" || r.st === "rejected"; });
+      var dec = allR.filter(function (r) { return r.st === "accepted" || r.st === "rejected"; });  /* the archive counts too */
       var waits = dec.filter(function (r) { return okIso(r.sd) && okIso(r.dd) && r.dd >= r.sd; }).map(function (r) { return days(r.sd, r.dd); });
       var nw = rs.filter(function (r) { return waiting(r.st); }).length, parts = [];
       /* no share of accepted applications (Dan 11.12 22:08: it can discourage) */
@@ -844,8 +891,9 @@
       });
       th.appendChild(hr); tb.appendChild(th);
       var body = el("tbody");
-      rs.forEach(function (r) {
-        if (filter && r.st !== filter) return;
+      if (filter === "ar") box.appendChild(el("p", "tr-stats", "The archive: calls you moved out of the list and the bookmarks. Restore brings one back."));
+      (filter === "ar" ? arc : rs).forEach(function (r) {
+        if (filter && filter !== "ar" && r.st !== filter) return;
         var tr = el("tr", "st-row-" + r.st + (r.missed ? " missed" : ""));
         var c1 = el("td", "c-call");
         if (r.url) { var a = el("a", "", r.title); a.href = r.url; if (r.own) { a.target = "_blank"; a.rel = "noopener"; } c1.appendChild(a); }
@@ -854,7 +902,18 @@
         var eb = btn(editing === r.id ? "Close" : "Edit", "tr-ed tr-edb", function () { editing = editing === r.id ? null : r.id; draw(); });
         eb.setAttribute("aria-label", (editing === r.id ? "Close the details of " : "Edit the dates and details of ") + r.title);
         eb.setAttribute("aria-expanded", String(editing === r.id));
-        kl.appendChild(eb); c1.appendChild(kl);
+        kl.appendChild(eb);
+        if (r.ar) {
+          var rb = btn("Restore", "tr-ed tr-edb", function () { restore(r.id); }); rb.setAttribute("aria-label", "Bring back to the list: " + r.title); kl.appendChild(rb);
+          var db = btn("Delete", "tr-ed tr-edb tr-del", function () {
+            if (!db.dataset.sure) { db.dataset.sure = "1"; db.textContent = "Delete for good?"; setTimeout(function () { if (db.isConnected) { delete db.dataset.sure; db.textContent = "Delete"; } }, 4000); return; }
+            delForGood(r);
+          });
+          db.setAttribute("aria-label", "Delete for good: " + r.title); kl.appendChild(db);
+        } else {
+          var ab = btn("Archive", "tr-ed tr-edb", function () { archive(r); }); ab.setAttribute("aria-label", "Move to the archive: " + r.title); kl.appendChild(ab);
+        }
+        c1.appendChild(kl);
         if (r.acc && (r.acc[0] != null || r.acc[1] != null)) {  /* only where the journal publishes its figures */
           var ap = [];
           if (r.acc[0] != null) ap.push(r.acc[0] + "% of submissions accepted");
@@ -971,7 +1030,9 @@
                                     dec: "", st: "planning", sd: "", dd: "", n: "", cty: "", fee: "", aid: "", sid: "", vs: "", tc: null, ts: null, cu: "", est: 0 }, COLS_N), body.firstChild);
       }
       tb.appendChild(body);
-      var tw = el("div", "tr-tw"); tw.appendChild(tb); box.appendChild(tw);  /* a narrow window scrolls the table, not the page */
+      var tw = el("div", "tr-tw"); tw.appendChild(tb);  /* a narrow window scrolls the table, not the page */
+      if (body.childNodes.length) box.appendChild(tw);
+      else box.appendChild(el("p", "bm-empty", "Nothing in the list now. Bookmark calls on the lists, or open the archive to bring one back."));
       tb.querySelectorAll("select.st").forEach(fitSt);
       tb.querySelectorAll("textarea.tr-note-in").forEach(grow);
       if (document.fonts && document.fonts.ready && !fitSt.f) { fitSt.f = 1; document.fonts.ready.then(function () { document.querySelectorAll(".tr-tbl select.st").forEach(fitSt); }); }
@@ -989,7 +1050,7 @@
       editing = "u" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); draw();
     }));
     if (rs.length) {
-      acts.appendChild(btn("📅 Add to my calendar (.ics)", "pill", function () { download(ics(rows()), "still-open-applications.ics", "text/calendar"); }));
+      acts.appendChild(btn("📅 Add to my calendar (.ics)", "pill", function () { download(ics(rows().filter(function (r) { return !r.ar; })), "still-open-applications.ics", "text/calendar"); }));
       acts.appendChild(btn("⬇ Download as CSV (opens in Excel)", "pill", exportCsv));
     }
     var imp = btn("⬆ Import a sheet (Excel or CSV)", "pill", function () { file.click(); });
@@ -1018,7 +1079,7 @@
     var out = [COLS.join(",")];
     rs.forEach(function (r) {
       var x = {}, it = r.it;  /* the checklist, the abstract and the rest, so that an import gives them back */
-      ["ck", "cx", "rf", "hx", "ab", "al", "est", "nxt"].forEach(function (k) { if (it[k] != null && it[k] !== "") x[k] = it[k]; });
+      ["ck", "cx", "rf", "hx", "ab", "al", "est", "nxt", "ar"].forEach(function (k) { if (it[k] != null && it[k] !== "") x[k] = it[k]; });
       var cl = clItems(r).concat(goItems(r)).map(function (c) { return (c.done ? "[x] " : "[ ] ") + (c.k === "refs" && c.n ? c.n + " reference letters" : c.t); }).join("; ");
       out.push([r.id, r.title, KN[r.kind] || r.kind, STN[r.st], r.sd, r.dl, r.dec, r.dd, r.rd, r.es, r.es ? r.ee : "", r.loc, r.cty, r.fee, r.aid, r.n, absUrl(r),
                 r.sid, r.pu, r.vs ? VSN[r.vs] : "", r.tc == null ? "" : r.tc, r.ts == null ? "" : r.ts, r.cu, cl, Object.keys(x).length ? JSON.stringify(x) : ""].map(q).join(","));
@@ -1174,6 +1235,7 @@
     var al = num(o.al); if (al && al <= 20000) ch.al = Math.round(al);
     if (o.est === 1 || o.est === 2) ch.est = o.est;
     if (typeof o.nxt === "string" && UID.test(o.nxt)) ch.nxt = o.nxt;
+    if (o.ar === 1) ch.ar = 1;
   }
   var DATE_F = ["dl", "d", "sd", "dd", "rd", "es", "ee"];
   function detectOrder(rs, m) {
@@ -1258,7 +1320,7 @@
       if (cu && (tc != null || ts != null)) ch.cu = cu;
       if (g("ex")) pExtra(g("ex"), ch);
       if (!isSite) { ch.c = 1; ch.t = title; ch.k = pKind(g("k")) === "other" && it.k ? it.k : pKind(g("k")); if (/^https?:\/\//.test(url)) ch.url = url; owned[title.toLowerCase()] = id; own++; }
-      else { site++; if (bm.indexOf(id) < 0) bm.push(id); }
+      else { site++; if (bm.indexOf(id) < 0 && !ch.ar && !it.ar) bm.push(id); }  /* an archived call stays out of the bookmarks */
       if (!ch.s && !it.s) ch.s = "planning";
       setItem(id, ch);
     });

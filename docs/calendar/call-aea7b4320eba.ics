@@ -3,16 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-aea7b4320eba@still-open
-DTSTAMP:20261212T140643Z
+DTSTAMP:20261212T141547Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Deadline: Applied Bioinformatics and Public Health Microbiology
 DESCRIPTION:Event: 16–18 June 2027\nCity: Wellcome Genome Campus\nFormat:
-  Hybrid\nhttps://eventswcs.eventsair.com/applied-bioinformatics-and-public
- -health-microbiology-2027/registration\nAlways check the details on the or
- ganizer's website.
-URL:https://eventswcs.eventsair.com/applied-bioinformatics-and-public-healt
- h-microbiology-2027/registration
+  Hybrid\nhttps://coursesandconferences.wellcomeconnectingscience.org/event
+ /applied-bioinformatics-and-public-health-microbiology-20270616/\nAlways c
+ heck the details on the organizer's website.
+URL:https://coursesandconferences.wellcomeconnectingscience.org/event/appli
+ ed-bioinformatics-and-public-health-microbiology-20270616/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H
