@@ -4,7 +4,7 @@ PRODID:-//Still Open//Opens every year//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:annual-aac7186763-2027-09-01@stillopen.org
-DTSTAMP:20261212T121326Z
+DTSTAMP:20261212T121609Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Check for the call: Wissenschaftskolleg zu Berlin: early career cal
