@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-488be8e55954@still-open
-DTSTAMP:20261212T152507Z
+DTSTAMP:20261212T154255Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deadline: International Online Course on Pathogenesis of Epilepsy

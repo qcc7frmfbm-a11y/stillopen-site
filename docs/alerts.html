@@ -865,6 +865,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
       <label><input type="checkbox" name="kinds" value="journals"> Journal and book calls <span class="n"></span></label>
       <label><input type="checkbox" name="kinds" value="schools"> Schools <span class="n"></span></label>
       <label><input type="checkbox" name="kinds" value="funding"> Funding <span class="n"></span></label>
+      <label><input type="checkbox" name="kinds" value="jobs"> Jobs <span class="n"></span></label>
     </div></fieldset>
     <h3 class="al-kind-h" id="al-kh-conferences">Conference calls<span class="al-kfs" id="al-kfs-conferences" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
     <fieldset class="al-g al-row" id="al-fmt"><legend>Format</legend><div class="al-opts"></div></fieldset>
@@ -883,6 +884,11 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     <fieldset class="al-g al-row" id="al-fstage" hidden><legend>Career stage</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-fkind" hidden><legend>Kind of money</legend><div class="al-opts"></div></fieldset>
     <fieldset class="al-g al-row" id="al-fhost" hidden><legend>Host country</legend><div class="al-opts"></div></fieldset>
+    <h3 class="al-kind-h" id="al-kh-jobs" hidden>Jobs<span class="al-kfs" id="al-kfs-jobs" hidden><span class="al-kfs-t"></span><button type="button" class="al-fbtn" aria-expanded="false">Change</button></span></h3>
+    <fieldset class="al-g al-row" id="al-jblv" hidden><legend>Kind of position</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-jbreg" hidden><legend>Region</legend><div class="al-opts"></div><p class="muted al-fkeep">A position fits if it is in a region or a country you tick. Positions whose ad names no country are left out once you tick one.</p></fieldset>
+    <fieldset class="al-g al-row" id="al-jbcty" hidden><legend>Country</legend><div class="al-opts"></div></fieldset>
+    <fieldset class="al-g al-row" id="al-jbct" hidden><legend>Contract</legend><div class="al-opts"></div><p class="muted al-fkeep">As the ad states it: an ad that does not say is left out once you tick one.</p></fieldset>
     <h3 class="al-kind-h" id="al-kh-all">For every kind <span class="muted">topics and keywords</span></h3>
     <fieldset class="al-g" id="al-topics"><legend>Topics</legend><div class="al-areas"></div></fieldset>
     <fieldset class="al-g">
@@ -901,7 +907,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     <fieldset class="al-g" id="al-follow">
       <legend>Organisers and conferences</legend>
       <label class="al-hint" for="al-org">Only from these organisers, one per line: a society, university, funder,
-        journal or publisher. Part of the name or its abbreviation is enough: “ECPR”, “Duke University”.</label>
+        employer, journal or publisher. Part of the name or its abbreviation is enough: “ECPR”, “Duke University”.</label>
       <textarea id="al-org" rows="2" spellcheck="false" placeholder="ECPR&#10;EMBO"></textarea>
       <p class="al-hint" id="al-org-warn" role="status" hidden style="margin-top:6px"></p>
       <div class="al-chips" id="al-org-sug"></div>
@@ -964,7 +970,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
 
   <section class="chart method al-other">
     <h2>Other ways to follow</h2>
-    <p>Add a single deadline to Apple Calendar, Outlook or Google Calendar from its card.</p> <p>Calendars of all deadlines in an area, for a department or a research office: <a href="webcal://stillopen.org/deadlines.ics" title="Subscribe in Apple Calendar or Outlook">All disciplines (699)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/deadlines.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/natural-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Natural sciences (150)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/natural-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/engineering-and-technology.ics" title="Subscribe in Apple Calendar or Outlook">Engineering and technology (23)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/engineering-and-technology.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/medical-and-health-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Medical and health sciences (52)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/medical-and-health-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/agricultural-and-veterinary-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Agricultural and veterinary sciences (2)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/agricultural-and-veterinary-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/social-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Social sciences (336)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/social-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/humanities-and-the-arts.ics" title="Subscribe in Apple Calendar or Outlook">Humanities and the arts (345)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/humanities-and-the-arts.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>). Click an area to subscribe in Apple Calendar or Outlook. To pick your own topics, keywords or format, use the filters above.</p><p>Use a feed reader? New open calls are also published as RSS feeds: <a href="feed.xml">All disciplines</a>, <a href="feeds/natural-sciences.xml">Natural sciences</a>, <a href="feeds/engineering-and-technology.xml">Engineering and technology</a>, <a href="feeds/medical-and-health-sciences.xml">Medical and health sciences</a>, <a href="feeds/agricultural-and-veterinary-sciences.xml">Agricultural and veterinary sciences</a>, <a href="feeds/social-sciences.xml">Social sciences</a>, <a href="feeds/humanities-and-the-arts.xml">Humanities and the arts</a>.</p>
+    <p>Add a single deadline to Apple Calendar, Outlook or Google Calendar from its card.</p> <p>Calendars of all deadlines in an area, for a department or a research office: <a href="webcal://stillopen.org/deadlines.ics" title="Subscribe in Apple Calendar or Outlook">All disciplines (699)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/deadlines.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/natural-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Natural sciences (150)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/natural-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/engineering-and-technology.ics" title="Subscribe in Apple Calendar or Outlook">Engineering and technology (23)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/engineering-and-technology.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/medical-and-health-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Medical and health sciences (52)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/medical-and-health-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/agricultural-and-veterinary-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Agricultural and veterinary sciences (2)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/agricultural-and-veterinary-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/social-sciences.ics" title="Subscribe in Apple Calendar or Outlook">Social sciences (336)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/social-sciences.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>), <a href="webcal://stillopen.org/calendar/humanities-and-the-arts.ics" title="Subscribe in Apple Calendar or Outlook">Humanities and the arts (345)</a> (<a href="https://www.google.com/calendar/render?cid=webcal://stillopen.org/calendar/humanities-and-the-arts.ics" target="_blank" rel="noopener" title="Subscribe in Google Calendar">Google</a>). Click an area to subscribe in Apple Calendar or Outlook. To pick your own topics, keywords or format, use the filters above.</p><p>Use a feed reader? New open calls are also published as RSS feeds: <a href="feed.xml">All disciplines</a>, <a href="feeds/natural-sciences.xml">Natural sciences</a>, <a href="feeds/engineering-and-technology.xml">Engineering and technology</a>, <a href="feeds/medical-and-health-sciences.xml">Medical and health sciences</a>, <a href="feeds/agricultural-and-veterinary-sciences.xml">Agricultural and veterinary sciences</a>, <a href="feeds/social-sciences.xml">Social sciences</a>, <a href="feeds/humanities-and-the-arts.xml">Humanities and the arts</a>. New positions on Jobs: <a href="feeds/jobs.xml">Jobs</a>.</p>
   </section>
   </div>
 </main>
@@ -1141,7 +1147,7 @@ function dgSelect(index, prefs, today) {
     // 09.12: the kinds to send and the filters of each, as cleanPrefs in worker/digest.js takes them
     if (kindsOn) Object.assign(out, {kinds: chosen(p), j: {kind: p.jkind, more: p.jmore},
                                      s: {fmt: p.sfmt, region: p.sregion, more: p.smore},
-                                     f: {stage: p.fstage, kind: p.fkind, host: p.fhost, nat: p.fnat}});
+                                     f: {stage: p.fstage, kind: p.fkind, host: p.fhost, nat: p.fnat}, jb: {lv: p.jblv, reg: p.jbreg, cty: p.jbcty, ct: p.jbct}});
     return out;
   }
   var today = new Date().toISOString().slice(0, 10);
@@ -1155,27 +1161,30 @@ function dgSelect(index, prefs, today) {
   // keywords are shared, every kind has its own filters (worker/digest.js: kinds, j, s). Only on this page (the
   // journal page has a share key of its own) and only with a Worker that sends them (status.email_kinds)
   var KINDS_PAGE = SHARE_KEY === "so-filters";
-  var KIND_KEYS = ["conferences", "journals", "schools", "funding"];  // funding: 10.12.2026
-  var KIND_ONE = {conferences: "conference call", journals: "journal or book call", schools: "school", funding: "funding call"};
-  var KIND_MANY = {conferences: "conference calls", journals: "journal and book calls", schools: "schools", funding: "funding calls"};
+  var KIND_KEYS = ["conferences", "journals", "schools", "funding", "jobs"];  // funding: 10.12.2026
+  var KIND_ONE = {conferences: "conference call", journals: "journal or book call", schools: "school", funding: "funding call", jobs: "position"};
+  var KIND_MANY = {conferences: "conference calls", journals: "journal and book calls", schools: "schools", funding: "funding calls", jobs: "positions"};
   var KIND_NAME = {conferences: "Conference calls", journals: "Journal and book calls", schools: "Schools",
-                   funding: "Funding"};
+                   funding: "Funding", jobs: "Jobs"};
   var KIND_BOX = {conferences: ["al-fmt", "al-kind", "al-region", "al-more"], journals: ["al-jkind", "al-jmore"],
                   schools: ["al-sfmt", "al-sregion", "al-smore"],
-                  funding: ["al-fnat", "al-fstage", "al-fkind", "al-fhost"]};
+                  funding: ["al-fnat", "al-fstage", "al-fkind", "al-fhost"],
+                  jobs: ["al-jblv", "al-jbreg", "al-jbcty", "al-jbct"]};
   var KIND_OF = {fmt: "conferences", kind: "conferences", region: "conferences", more: "conferences",
                  jkind: "journals", jmore: "journals", sfmt: "schools", sregion: "schools", smore: "schools",
-                 fstage: "funding", fkind: "funding", fhost: "funding"};
+                 fstage: "funding", fkind: "funding", fhost: "funding",
+                 jblv: "jobs", jbreg: "jobs", jbcty: "jobs", jbct: "jobs"};
   var JKINDS = ["Special issue", "Topical collection", "Regular issue", "Edited volume", "New journal"];
   var JMORE = {oa: "Open access", nofee: "No publication fee"};
   var SMORE = {travel: "Scholarships or travel support", free: "No fee", junior: "Only for students / early-career"};
   var LEAD0 = $("al-mail-lead").textContent;
   var LEAD_KINDS = "One email with a section for each kind you chose: new calls since the last email, and those " +
     "whose deadline comes before the next one. If nothing fits, there is no email.";
-  var IX = {conferences: null, journals: null, schools: null, funding: null}, kindsOn = false;
+  var IX = {conferences: null, journals: null, schools: null, funding: null, jobs: null}, kindsOn = false;
   var KIND_ANY = {conferences: "Any format, type, region and more", journals: "Any type and access",
                   schools: "Any format, region and more",
-                  funding: "Any citizenship, career stage, kind of money and host country"};
+                  funding: "Any citizenship, career stage, kind of money and host country",
+                  jobs: "Any kind of position, place and contract"};
   var FOLD = {};  // a kind the visitor opened (true) or closed (false) with Change
   function kindChoice(k) {  // the names of what is ticked in the filters of a kind
     var out = [];
@@ -1197,8 +1206,9 @@ function dgSelect(index, prefs, today) {
   }
   var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=8194a82309"),
                                       loadIx("digest-index-schools.json?v=c81ee59739"),
+                                      loadIx("digest-index-jobs.json?v=9fb14b1322"),
                                       loadIx("digest-index-funding.json?v=88c45d9df1")])
-                       : Promise.resolve([null, null, null]);
+                       : Promise.resolve([null, null, null, null]);
   function chosen(p) {  // the kinds that count: those chosen here, or the one list of the page
     return kindsOn ? p.kinds.filter(function (k) { return IX[k]; }) : ["conferences"];
   }
@@ -1206,6 +1216,7 @@ function dgSelect(index, prefs, today) {
     var q = {disc: p.disc, kw: p.kw};
     if (k === "journals") return Object.assign(q, {fmt: [], kind: p.jkind, region: [], more: p.jmore});
     if (k === "schools") return Object.assign(q, {fmt: p.sfmt, kind: [], region: p.sregion, more: p.smore});
+    if (k === "jobs") return Object.assign(q, {fmt: [], kind: [], region: [], more: [], jb: {lv: p.jblv, reg: p.jbreg, cty: p.jbcty, ct: p.jbct}});
     if (k === "funding") return Object.assign(q, {fmt: [], kind: [], region: [], more: [],
                                                   f: {stage: p.fstage, kind: p.fkind, host: p.fhost, nat: p.fnat}});
     return Object.assign(q, {fmt: p.fmt, kind: p.kind, region: p.region, more: p.more});
@@ -1262,6 +1273,7 @@ function dgSelect(index, prefs, today) {
     add("journals", "jkind"); add("journals", "jmore");
     add("schools", "sfmt"); add("schools", "sregion"); add("schools", "smore");
     add("funding", "fnat"); add("funding", "fstage"); add("funding", "fkind"); add("funding", "fhost");
+    add("jobs", "jblv"); add("jobs", "jbreg"); add("jobs", "jbcty"); add("jobs", "jbct");
   }
   function loadShared() {
     try { return JSON.parse(sessionStorage.getItem(SHARE_KEY) || "{}") || {}; } catch (e) { return {}; }
@@ -1339,13 +1351,14 @@ function dgSelect(index, prefs, today) {
     return {disc: pickedDisc(), fmt: picked("fmt"), kind: picked("kind"), region: picked("region"),
             more: picked("more"), kw: kw.slice(0, 20), kinds: picked("kinds"), jkind: picked("jkind"),
             jmore: picked("jmore"), sfmt: picked("sfmt"), sregion: picked("sregion"), smore: picked("smore"),
-            fstage: picked("fstage"), fkind: picked("fkind"), fhost: picked("fhost"), fnat: natPick(), org: lines(orgBox, 10), fol: lines(folBox, 30)};
+            fstage: picked("fstage"), fkind: picked("fkind"), fhost: picked("fhost"), fnat: natPick(), jblv: picked("jblv"), jbreg: picked("jbreg"), jbcty: picked("jbcty"), jbct: picked("jbct"), org: lines(orgBox, 10), fol: lines(folBox, 30)};
   }
   function setPrefs(p) {
     // 09.12: a choice of several kinds (worker/digest.js): kinds, j (journal calls), s (schools); none: conferences
     p = Object.assign({kinds: ["conferences"]}, p, p && p.j ? {jkind: p.j.kind, jmore: p.j.more} : {},
                       p && p.s ? {sfmt: p.s.fmt, sregion: p.s.region, smore: p.s.more} : {},
-                      p && p.f ? {fstage: p.f.stage, fkind: p.f.kind, fhost: p.f.host, fnat: p.f.nat} : {});
+                      p && p.f ? {fstage: p.f.stage, fkind: p.f.kind, fhost: p.f.host, fnat: p.f.nat} : {},
+                      p && p.jb ? {jblv: p.jb.lv, jbreg: p.jb.reg, jbcty: p.jb.cty, jbct: p.jb.ct} : {});
     var areas = {};
     (index.groups || []).forEach(function (g) { areas[g.name] = g.fields || []; });
     var disc = [];
@@ -1433,19 +1446,30 @@ function dgSelect(index, prefs, today) {
     if (nat && n.length && n[0] !== "all" && n.indexOf(nat) < 0) return false;
     return true;
   }
+  // jobs (12.12.2026): the filters of /jobs; what the ad does not say is left out once a choice is made (as on /jobs)
+  function jobOk(c, f) {
+    f = f || {};
+    var has = function (a) { return !!(a && a.length); };
+    if (has(f.lv) && !(c.lv || []).some(function (x) { return f.lv.indexOf(x) >= 0; })) return false;
+    if ((has(f.reg) || has(f.cty)) && !((has(f.reg) && f.reg.indexOf(c.r) >= 0) ||
+                                        (has(f.cty) && f.cty.indexOf(c.c) >= 0))) return false;
+    if (has(f.ct) && f.ct.indexOf(c.ct) < 0) return false;
+    return true;
+  }
   function kPass(k, x, c, i, f) {
     if (!followOk(x, FQ, k)) return false;  // organisers and conferences (11.12.2026)
+    if (k === "jobs") return dgPass(x, c, i) && jobOk(x, f);
     if (k !== "funding") return dgPass(x, c, i);
     return dgPass(x, (x.d || []).length ? c : Object.assign({}, c, {disc: new Set()}), i) && fundOk(x, f);
   }
   function kSelect(k, q) {
     var c = dgCompile(q, IX[k]);
-    return (IX[k].calls || []).filter(function (x, i) { return dgOpen(x, today) && kPass(k, x, c, i, q.f); });
+    return (IX[k].calls || []).filter(function (x, i) { return dgOpen(x, today) && kPass(k, x, c, i, k === "jobs" ? q.jb : q.f); });
   }
   function countIn(k, q) {
     var ix = IX[k], c = dgCompile(Object.assign({}, q, {kw: []}), ix);
     c.kw = kwBase[k];
-    return (ix.calls || []).filter(function (x, i) { return dgOpen(x, today) && kPass(k, x, c, i, q.f); }).length;
+    return (ix.calls || []).filter(function (x, i) { return dgOpen(x, today) && kPass(k, x, c, i, k === "jobs" ? q.jb : q.f); }).length;
   }
   function countFor(q) {  // a choice of the page: the calls of every kind that counts
     return chosen(q).reduce(function (n, k) { return n + countIn(k, kindPrefs(q, k)); }, 0);
@@ -1460,6 +1484,7 @@ function dgSelect(index, prefs, today) {
         var q = JSON.parse(JSON.stringify(p));
         q[name] = name.slice(-4) === "more" ? (q[name].indexOf(i.value) >= 0 ? q[name] : q[name].concat([i.value]))
           : [i.value];
+        if (name === "jbreg") q.jbcty = []; else if (name === "jbcty") q.jbreg = [];
         i.parentNode.querySelector(".n").textContent = "(" + countIn(k, kindPrefs(q, k)) + ")";
       });
     });
@@ -1498,7 +1523,7 @@ function dgSelect(index, prefs, today) {
       ? (sel.length === 1 ? "1 open call fits" : sel.length + " open calls fit") + " right now" +
         (withDl < sel.length ? " (" + withDl + " with a deadline for the calendar)." : ".")
       : "No open call fits right now. New calls are added every day, so the calendar and the email may still fill up.";
-    else if (!ks.length) cnt.textContent = "Choose what to send in the filters: conference calls, journal and book calls, schools or funding.";
+    else if (!ks.length) cnt.textContent = "Choose what to send in the filters: conference calls, journal and book calls, schools, funding or jobs.";
     else {  // 09.12 (Dan): one line in the email card, the kinds in the order of the sections of the email
       var parts = ks.map(function (k) { var n = per[k].length; return n + " " + (n === 1 ? KIND_ONE[k] : KIND_MANY[k]); });
       var last = parts.pop();
@@ -1513,7 +1538,7 @@ function dgSelect(index, prefs, today) {
     $("al-clear").hidden = !(p.disc.length || p.fmt.length || p.kind.length || p.region.length ||
                              p.more.length || p.kw.length || p.jkind.length || p.jmore.length ||
                              p.sfmt.length || p.sregion.length || p.smore.length || p.fstage.length ||
-                             p.fkind.length || p.fhost.length || p.fnat.length ||
+                             p.fkind.length || p.fhost.length || p.fnat.length || p.jblv.length || p.jbreg.length || p.jbcty.length || p.jbct.length ||
                              p.org.length || p.fol.length);
   }
   // ссылки страниц: на сайте без .html (как у кнопки «+»)
@@ -1827,7 +1852,7 @@ function dgSelect(index, prefs, today) {
       return;
     }
     if (kindsOn && !chosen(prefs()).length) {
-      say(msg, "Choose what to send first: conference calls, journal and book calls, schools or funding.", "bad");
+      say(msg, "Choose what to send first: conference calls, journal and book calls, schools, funding or jobs.", "bad");
       return;
     }
     if (!/^[^ @]+@[^ @]+[.][^ @]+$/.test(email)) { say(msg, ERR.email, "bad"); $("al-email").focus(); return; }
@@ -1856,7 +1881,7 @@ function dgSelect(index, prefs, today) {
   $("al-save").addEventListener("click", function () {
     var btn = this, msg = $("al-msg");
     if (kindsOn && !chosen(prefs()).length) {
-      say(msg, "Choose what to send first: conference calls, journal and book calls, schools or funding.", "bad");
+      say(msg, "Choose what to send first: conference calls, journal and book calls, schools, funding or jobs.", "bad");
       return;
     }
     btn.disabled = true;
@@ -1899,8 +1924,8 @@ function dgSelect(index, prefs, today) {
     var ix = all[0];
     index = ix;
     if (!index) { say(state, "The list of calls did not load. Please reload the page.", "bad"); return; }
-    IX = {conferences: index, journals: all[1][0], schools: all[1][1], funding: all[1][2]};
-    kindsOn = KINDS_PAGE && !!(IX.journals || IX.schools || IX.funding);
+    IX = {conferences: index, journals: all[1][0], schools: all[1][1], funding: all[1][3], jobs: all[1][2]};
+    kindsOn = KINDS_PAGE && !!(IX.journals || IX.schools || IX.funding || IX.jobs);
     buildTopics();
     checks($("al-fmt"), "fmt", FMT);
     checks($("al-kind"), "kind", KINDS);
@@ -1926,6 +1951,14 @@ function dgSelect(index, prefs, today) {
       (FX.nats || []).forEach(function (c) {
         var o = document.createElement("option"); o.value = c; o.textContent = c; natBox.appendChild(o);
       });
+    }
+    if (KINDS_PAGE && IX.jobs) {  // 12.12.2026: the filters of /jobs
+      var JX = IX.jobs, jlab = function (list) { var m = {}; (list || []).forEach(function (x) { m[x[0]] = x[1]; }); return m; };
+      var JL = jlab(JX.levels), JC = jlab(JX.contracts);
+      checks($("al-jblv"), "jblv", Object.keys(JL), function (k) { return JL[k]; });
+      checks($("al-jbreg"), "jbreg", JX.regions || []);
+      checks($("al-jbcty"), "jbcty", JX.countries || []);
+      checks($("al-jbct"), "jbct", Object.keys(JC), function (k) { return JC[k]; });
     }
     if (kindsOn) $("al-mail-lead").textContent = LEAD_KINDS;
     form.hidden = false; $("al-side").hidden = false;
