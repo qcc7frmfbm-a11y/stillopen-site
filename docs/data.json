@@ -1,6 +1,6 @@
 {
-  "version": "0.74.8",
-  "generated_at": "2026-12-12T12:24:27+00:00",
+  "version": "0.75.0",
+  "generated_at": "2026-12-12T12:47:03+00:00",
   "crawled_at": "2026-12-11T04:55:07+00:00",
   "today": "2026-12-12",
   "license": {
@@ -105,6 +105,10 @@
     {
       "name": "H-Net (H-Announce)",
       "url": "https://networks.h-net.org/h-announce"
+    },
+    {
+      "name": "CFPList",
+      "url": "https://www.cfplist.com/call-for-papers/"
     },
     {
       "name": "ArtHist.net",
@@ -783,6 +787,14 @@
       "url": "https://apsanet.org/events/annual-meeting-exhibition/"
     },
     {
+      "name": "Flagship conferences across fields: the call page of each meeting (list: Zhiqian Chen, Cross-field conference deadlines, zhiqian.ai, CC BY 4.0)",
+      "url": "https://wacv.thecvf.com/"
+    },
+    {
+      "name": "Flagship conferences across fields, calls already out: the call page of each meeting (list: Zhiqian Chen, Cross-field conference deadlines, zhiqian.ai, CC BY 4.0)",
+      "url": "https://icaps27.icaps-conference.org/"
+    },
+    {
       "name": "British Academy (funding open for applications)",
       "url": "https://www.thebritishacademy.ac.uk/funding/"
     },
@@ -1017,7 +1029,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 730
+      "n": 727
     },
     {
       "name": "Natural sciences",
@@ -1042,12 +1054,12 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 339
+      "n": 337
     },
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 348
+      "n": 347
     }
   ],
   "feeds": [
@@ -15429,87 +15441,6 @@
       "event_kind": null
     },
     {
-      "id": "3bc8a593044d",
-      "title": "Intelligence artificielle : style(s), langue(s) et langage(s)",
-      "organizer": "Sorbonne-Nouvelle",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": null,
-      "event_end": null,
-      "submission_deadline": "2027-01-04",
-      "location": "Paris",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-05",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "linguist_confs",
-          "source_name": "LINGUIST List (Conferences)",
-          "url": "https://linguistlist.org/issues/37/4071/",
-          "published_date": "2026-12-04"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "Repérer : détection intuitive et détection outillée",
-        "Expliquer : le style au regard du fonctionnement des modèles",
-        "Anthropomorphiser : ce que la notion de style prête aux machines"
-      ],
-      "keywords": [
-        "large language models",
-        "artificial intelligence",
-        "style detection",
-        "machine translation",
-        "idiolect",
-        "text generation",
-        "algorithmic bias",
-        "digital forensics",
-        "stylistics",
-        "natural language processing",
-        "corpus linguistics",
-        "machine learning",
-        "computational linguistics",
-        "french language",
-        "literary theory"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "5dc59ad947e4",
       "title": "L’histoire sociale à hauteur d’immeubles : usages et effets d’une échelle singulière",
       "organizer": "Université de Le Mans",
@@ -18589,7 +18520,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -18597,6 +18528,12 @@
           "source_name": "DVPW (Call for Papers)",
           "url": "https://www.dvpw.de/informationen/call-papers/details?tx_bcacademicevents_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Event&tx_bcacademicevents_events%5Bevent%5D=2563%7D&cHash=6c59bc0da51b3f2628e10b601f96ccf6",
           "published_date": null
+        },
+        {
+          "source": "dgs_cfp",
+          "source_name": "Deutsche Gesellschaft für Soziologie (Call for Papers)",
+          "url": "https://soziologie.de/call-for-papers/news/article/duesseldorfer-forum-fuer-politische-kommunikation",
+          "published_date": "2026-11-20"
         }
       ],
       "country": "Germany",
@@ -18637,81 +18574,6 @@
         "political science",
         "media studies",
         "digital politics"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "568e1e295df5",
-      "title": "Düsseldorfer Forum für Politische Kommunikation",
-      "organizer": "HHU",
-      "disciplines": [
-        "Other social sciences"
-      ],
-      "event_start": "2027-03-17",
-      "event_end": "2027-03-19",
-      "submission_deadline": "2027-01-10",
-      "location": "Düsseldorf",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.883,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-10",
-      "status": "open",
-      "sources": [
-        {
-          "source": "dgs_cfp",
-          "source_name": "Deutsche Gesellschaft für Soziologie (Call for Papers)",
-          "url": "https://soziologie.de/call-for-papers/news/article/duesseldorfer-forum-fuer-politische-kommunikation",
-          "published_date": "2026-11-20"
-        }
-      ],
-      "country": "Germany",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "German"
-      ],
-      "sections": [],
-      "keywords": [
-        "political communication",
-        "political science",
-        "young researchers",
-        "thesis presentation",
-        "networking",
-        "germany",
-        "public sphere",
-        "discourse analysis",
-        "media studies",
-        "rhetoric",
-        "public opinion",
-        "digital communication",
-        "political discourse",
-        "social media",
-        "youth studies"
       ],
       "event_kind": "Conference"
     },
@@ -50805,84 +50667,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "b45e6dc477b8",
-      "title": "International Conference Kafka’s Visual Afterlives: Text-Image Relations and Transcultural Circulation",
-      "organizer": "University of Geneva",
-      "disciplines": [
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-09-29",
-      "event_end": "2027-10-01",
-      "submission_deadline": "2027-03-01",
-      "location": "Geneva",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-09",
-      "updated": "2026-12-10",
-      "status": "open",
-      "sources": [
-        {
-          "source": "upenn_cfp_intl",
-          "source_name": "UPenn CFP (international conferences)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110988",
-          "published_date": "2026-12-07"
-        }
-      ],
-      "country": "Switzerland",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "text-image relations and visual narrative strategies",
-        "visual responses to narrative ambiguity, indeterminacy, and textual gaps",
-        "visual genealogies and the transformation of Kafka iconographies",
-        "circulation of visual motifs and conventions across cultural contexts"
-      ],
-      "keywords": [
-        "kafka",
-        "adaptation",
-        "visual culture",
-        "text-image relations",
-        "transculturalism",
-        "comics",
-        "graphic novels",
-        "manga",
-        "illustration",
-        "iconography",
-        "visual narrative",
-        "world literature",
-        "reception studies",
-        "cultural translation",
-        "literary theory"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "e7e0a69f310c",
       "title": "Kafka’s Visual Afterlives: Text-Image Relations and Transcultural Circulation",
       "organizer": "University of Geneva",
@@ -50903,7 +50687,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -50917,6 +50701,12 @@
           "source_name": "Mailing lists",
           "url": "https://networks.h-net.org/group/announcements/20172170/cfp-international-conference-kafkas-visual-afterlives-text-image",
           "published_date": "2026-12-09"
+        },
+        {
+          "source": "upenn_cfp_intl",
+          "source_name": "UPenn CFP (international conferences)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110988",
+          "published_date": "2026-12-07"
         }
       ],
       "country": "Switzerland",
@@ -57156,7 +56946,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -57164,6 +56954,12 @@
           "source_name": "Fabula (appels à contribution)",
           "url": "https://www.fabula.org/actualites/138089/intelligence-artificielle-style-s-langue-s-et-langage-s-paris-sorbonne-nouvelle.html",
           "published_date": "2026-11-27"
+        },
+        {
+          "source": "linguist_confs",
+          "source_name": "LINGUIST List (Conferences)",
+          "url": "https://linguistlist.org/issues/37/4071/",
+          "published_date": "2026-12-04"
         }
       ],
       "country": "France",
