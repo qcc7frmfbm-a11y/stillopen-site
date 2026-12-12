@@ -71,7 +71,7 @@ function config(env) {
   return {
     site: String((env && env.SITE_URL) || "https://stillopen.org").replace(/\/+$/, ""),
     from: (env && env.DIGEST_FROM) || "Still Open <digest@stillopen.org>",
-    replyTo: (env && env.DIGEST_REPLY_TO) || "conferences.hub.com+feedback@gmail.com",
+    replyTo: (env && env.DIGEST_REPLY_TO) || "contact@stillopen.org",
     days: num(env && env.DIGEST_DAYS, 14),
     batch: num(env && env.DIGEST_BATCH, 1),
     dailyLimit: num(env && env.DIGEST_DAILY_LIMIT, 90),

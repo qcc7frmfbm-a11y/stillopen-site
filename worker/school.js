@@ -22,7 +22,7 @@
 // that rests on the page's own words (on its own it does not make the result green).
 
 export const SCHOOL_LOOKUP_TIMEOUT_MS = 3000;
-const MAILTO = "conferences.hub.com@gmail.com";
+const MAILTO = "contact@stillopen.org";
 
 const NEG = /\b(?:not|no|never|without|cannot|can't|nor|free of)\b[^.;:!?\n]{0,30}$/i;
 const CAUTION = /\b(?:wary|beware|avoid|scams?|fraud(?:ulent)?|warning signs?|red flags?|be careful)\b/i;

@@ -20,7 +20,7 @@
 // A sign is {q, kind, note, quote, detail} as in check.js; kind: flag | ok | info.
 
 export const JOURNAL_LOOKUP_TIMEOUT_MS = 3000;
-const MAILTO = "conferences.hub.com@gmail.com";
+const MAILTO = "contact@stillopen.org";
 
 // --- text signs ---------------------------------------------------------------------------------------
 const NEG = /\b(?:not|no|never|without|cannot|can't|nor)\b[^.;:!?\n]{0,30}$/i;
