@@ -735,7 +735,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       (1 or 2) comes from the <a href="https://kanalregister.hkdir.no/en" target="_blank" rel="noopener noreferrer">Norwegian Register for Scientific Journals, Series and Publishers</a> (HK-dir, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>),
       matched by ISSN; an edited volume shows the level of its publisher, matched by its exact name. Level 0
       and absence from the register are not shown: they often mean only that Norwegian scholars do not
-      publish there. The citation filters use OpenAlex's citations per article over the last two years; they
+      publish there. The SJR and its quartile come from <a href="https://www.scimagojr.com/" target="_blank" rel="noopener noreferrer">SCImago Journal &amp; Country Rank</a>
+      (Scopus data), matched by ISSN; a journal outside Scopus shows none. The citation filters use OpenAlex's citations per article over the last two years; they
       are not an impact factor, and usual values differ a lot between fields.</p>
     <p>All the models are open-source and run on our own computer: the texts are not sent to an AI
       service.</p>
@@ -829,7 +830,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.11 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.74.2 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
