@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {} try { if (navigator.standalone === true || matchMedia("(display-mode: standalone)").matches) document.documentElement.classList.add("pwa"); } catch (e) {}</script>
+<script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<title>Archive: closed academic jobs | Still Open</title>
+<meta name="description" content="PhD, postdoc, lecturer, professor and research positions whose deadline passed in the last 90 days, with the same filters as the open list.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css"><meta name="theme-color" content="#e3ebf7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b1628" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Still Open: new academic positions" href="feeds/jobs.xml">
+<link rel="preload" href="jobs-archive-data.json?v=9e8ea652ad" as="fetch" crossorigin="anonymous">
+<style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
+@media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
+@media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style><style>main .sect-nav.kinds-nav.guide-kinds.guide-kinds3 { grid-template-columns: repeat(3, auto); }
+@media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds.guide-kinds3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }</style><style>main .sect-nav.kinds-nav.guide-kinds.guide-kinds3.guide-kinds4 { grid-template-columns: repeat(4, auto); }
+@media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds.guide-kinds3.guide-kinds4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style><style>
+/* jobs.py (12.12.2026): the cards as on the other lists */
+.jobs-page .entry a.ttl, .jobs-page .rows a, .jobs-page .src-line a { color: var(--accent); text-decoration: none; }
+.jobs-page .entry h2 > a.ttl { color: inherit; }
+.jobs-page .rows a:hover, .jobs-page .src-line a:hover { text-decoration: underline; }
+.jobs-page .jobs-lead { margin: 0 0 14px; max-width: 72ch; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+.jobs-page .entry:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+.jobs-page .when .lbl { display: block; font-size: .78rem; color: var(--muted); }
+#list .mgroup[hidden], .jnone[hidden] { display: none; }
+.jnone { margin: 4px 4px 16px; }
+.jmore { display: block; margin: 8px auto 24px; }
+.jmore[hidden] { display: none; }
+.sidebar .fgroup .fsub { margin: 10px 0 4px; font-size: .85rem; color: var(--muted); font-weight: 600; }
+.sidebar .dgroup-fields label .cflag { margin: 0 4px 0 2px; vertical-align: -1px; }
+@media (max-width: 760px) {
+  body[data-page="jobs"] .topbar > .sidebar { order: 2; }
+  body[data-page="jobs"] .topbar > #sort-wrap { order: 3; margin-left: auto; }
+  body[data-page="jobs"] .topbar > .counter { order: 4; }
+  body[data-page="jobs"] .topbar:has(> .sidebar details.filters[open]) > #sort-wrap { order: 1; }
+  body[data-page="jobs"] .topbar > .sidebar .filters:not([open]) > summary:not(#_) { display: flex; align-items: center; padding-right: 0; }
+  body[data-page="jobs"] .topbar > .sidebar .filters:not([open]) > summary:not(#_)::after { position: static; transform: none; margin: 0 0 0 8px; flex: none; }
+}
+@media (max-width: 374px) {
+  body[data-page="jobs"] .topbar > #sort-wrap { font-size: 0; gap: 0; }
+  body[data-page="jobs"] .topbar > #sort-wrap select { font-size: .88rem; max-width: 136px; }
+}
+</style>
+<style>
+/* jobs.py (12.12.2026): Match, Statistics, Archive and Check of Jobs */
+body[data-page="jobs"] .quick-links { display: flex; }
+.jstats .jt-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 0 0 18px; }
+.jstats .jt-tile { background: var(--card); border-radius: 14px; padding: 12px 14px; box-shadow: var(--shadow, 0 1px 2px rgba(0,0,0,.06)); }
+.jstats .jt-tile b { display: block; font-size: 1.5rem; font-weight: 600; line-height: 1.2; color: var(--text); }
+.jstats .jt-tile span { font-size: .86rem; color: var(--muted); }
+.jstats .jchart h3 { margin: 0 0 10px; font-size: 1rem; }
+.jstats .jchart .muted { margin: -4px 0 10px; font-size: .86rem; }
+.jstats .jbars { display: grid; gap: 6px; }
+.jstats .jbar { display: grid; grid-template-columns: minmax(110px, 38%) 1fr auto; align-items: center; gap: 10px; font-size: .9rem; }
+.jstats .jb-l { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jstats .jb-l a { color: var(--accent); text-decoration: none; }
+.jstats .jb-l a:hover { text-decoration: underline; }
+.jstats .jb-t { height: 10px; border-radius: 5px; background: color-mix(in srgb, var(--accent) 10%, transparent); overflow: hidden; }
+.jstats .jb-f { display: block; height: 100%; border-radius: 5px; background: var(--accent); min-width: 2px; }
+.jstats .jb-n { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 3ch; text-align: right; }
+.jstats .jsrc { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.jstats .jsrc th, .jstats .jsrc td { text-align: left; padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, var(--muted) 25%, transparent); vertical-align: top; }
+.jstats .jsrc td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 480px) { .jstats .jbar { grid-template-columns: minmax(96px, 42%) 1fr auto; gap: 8px; font-size: .86rem; } }
+.jobs-page .matcher { margin: 0 0 14px; }
+</style>
+<link rel="canonical" href="https://stillopen.org/archive-jobs">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Still Open">
+<meta property="og:title" content="Archive: closed academic jobs | Still Open">
+<meta property="og:description" content="PhD, postdoc, lecturer, professor and research positions whose deadline passed in the last 90 days, with the same filters as the open list.">
+<meta property="og:url" content="https://stillopen.org/archive-jobs">
+<meta property="og:image" content="https://stillopen.org/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Still Open: open academic calls across disciplines">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-page="jobs"><script>/*so-smooth-early*/</script>
+<header>
+  <a class="theme-toggle glass search-btn" href="./#q" aria-label="Search" title="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></a>
+  <a class="theme-toggle glass add-call" href="suggest" aria-label="Suggest a call or a source" title="Suggest a call or a source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+  <button type="button" class="theme-toggle glass" aria-label="Switch to dark theme" title="Switch to dark theme">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <h1 class="brand"><a class="brand-home" href="jobs"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></a></h1>
+  <p class="subtitle"><span class="sub-lead">Open academic calls across disciplines</span><span class="sub-rest"> – collected daily from scholarly associations and academic listings, screened for predatory publishers and organizers</span></p>
+</header>
+<div class="glassbar">
+  <nav class="tabs glass" aria-label="Sections">
+    <a href="jobs" data-tab="main"><svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 A8 8 0 1 1 5.07 8" stroke-width="2.6"/></svg><span class="tab-full">Open calls</span><span class="tab-short">Calls</span></a>
+    <a href="match-jobs" data-tab="match"><svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4"/><path d="M13 3v5h5"/><path d="M13 3l5 5v2"/><path d="M8.5 12.5h4M8.5 16h2"/><circle cx="16.5" cy="16.5" r="3"/><path d="M18.7 18.7 21 21"/></svg><span class="tab-full">Match</span><span class="tab-short">Match</span></a>
+    <a href="alerts" data-tab="alerts"><svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="tab-full">Alerts</span><span class="tab-short">Alerts</span></a>
+    <a href="guide-jobs" data-tab="guide"><svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></svg><span class="tab-full">Check a call</span><span class="tab-short">Check a call</span></a>
+    <a href="stats-jobs" data-tab="stats" class="active" aria-current="page"><svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-8"/></svg><span class="tab-full">Statistics</span><span class="tab-short">Stats</span></a>
+  </nav>
+  <a class="theme-toggle glass search-btn" href="./#q" aria-label="Search" title="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></a>
+  <a class="theme-toggle glass add-call" href="suggest" aria-label="Suggest a call or a source" title="Suggest a call or a source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+  <button type="button" class="theme-toggle glass" id="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<script>try { localStorage.setItem("so-kind", "jobs"); } catch (e) {}</script>
+<script src="search.js" defer></script>
+<script>
+(function () {
+  var seg = (location.pathname.split("/").pop() || "").replace(/[.]html$/, "") || "index";
+  if (seg === "standalone") return;  // the one-file copy has no other pages
+  var JOURNAL_PAGE = {"index": "journals", "guide": "guide-journals", "stats": "stats-journals",
+                      "archive": "archive-journals", "dataset": "dataset-journals",
+                      "alerts": "alerts-journals"};  // Statistics: 07.12; Alerts: 07.12 18:30
+  var page = {"index": "conferences", "guide": "conferences", "stats": "conferences", "archive": "conferences",
+              "dataset": "conferences", "alerts": "conferences", "journals": "journals", "guide-journals": "journals",
+              "stats-journals": "journals", "archive-journals": "journals", "dataset-journals": "journals",
+              "alerts-journals": "journals", "schools": "schools", "guide-schools": "schools",
+              "stats-schools": "schools", "stats-funding": "funding", "archive-funding": "funding", "dataset-funding": "funding", "archive-schools": "schools", "match-schools": "schools",
+              "dataset-schools": "schools", "match-journals": "journals",
+              "funding": "funding", "match-funding": "funding", "guide-funding": "funding"}[seg];  // 10.12.2026: no other tab changes
+  if (seg === "index" && document.body.getAttribute("data-page") !== "main") page = null;
+  // 09.12.2026: alerts.html?ks=... (opened from the journal or school pages) is the page of every kind: the kind
+  // looked at last stays as it was
+  if (seg === "alerts" && /[?&]ks=/.test(location.search)) page = null;
+  var kind = null, inside = false;
+  try { kind = localStorage.getItem("so-kind"); } catch (e) {}
+  try { inside = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
+  var gTab = document.querySelector('nav.tabs a[data-tab="guide"]');
+  var ext = gTab && /[.]html$/.test(gTab.getAttribute("href") || "") ? ".html" : "";
+  if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash && !(window.performance && performance.getEntriesByType && (performance.getEntriesByType("navigation")[0] || {}).type === "back_forward")) {
+    location.replace(JOURNAL_PAGE[seg] + ext);
+    return;
+  }
+  if (page) { kind = page; try { localStorage.setItem("so-kind", page); } catch (e) {} }
+  if (kind === "funding") {  // 10.12.2026: Statistics of funding
+    var fsTab = document.querySelector('nav.tabs a[data-tab="stats"]');
+    if (fsTab) fsTab.setAttribute("href", "stats-funding" + ext);
+  }
+  if (kind === "schools") {  // 08.12.2026: Open calls, Match, Check a call and Statistics have school versions
+    document.querySelectorAll('nav.tabs a[data-tab="main"], a.brand-home, a.brand').forEach(function (a) {
+      a.setAttribute("href", "schools" + ext);
+    });
+    if (gTab) gTab.setAttribute("href", "guide-schools" + ext);
+    var ssTab = document.querySelector('nav.tabs a[data-tab="stats"]');
+    if (ssTab) ssTab.setAttribute("href", "stats-schools" + ext);
+    var smTab = document.querySelector('nav.tabs a[data-tab="match"]');
+    if (smTab && seg !== "match") smTab.setAttribute("href", "match-schools" + ext);  // match.html: its own tab
+    var saTab = document.querySelector('nav.tabs a[data-tab="alerts"]');  // 09.12.2026: Alerts with schools chosen
+    if (saTab) saTab.setAttribute("href", "alerts" + ext + "?ks=schools");
+    return;
+  }
+  if (kind === "funding") {  // 10.12.2026: Check a call and Alerts of funding
+    if (gTab) gTab.setAttribute("href", "guide-funding" + ext);
+    var faTab = document.querySelector('nav.tabs a[data-tab="alerts"]');
+    if (faTab) faTab.setAttribute("href", "alerts" + ext + "?ks=funding");
+    return;
+  }
+  if (kind !== "journals") return;
+  document.querySelectorAll('nav.tabs a[data-tab="main"], a.brand-home, a.brand').forEach(function (a) {
+    a.setAttribute("href", "journals" + ext);
+  });
+  if (gTab) gTab.setAttribute("href", "guide-journals" + ext);
+  var sTab = document.querySelector('nav.tabs a[data-tab="stats"]');
+  if (sTab) sTab.setAttribute("href", "stats-journals" + ext);
+  var aTab = document.querySelector('nav.tabs a[data-tab="alerts"]');
+  if (aTab) aTab.setAttribute("href", "alerts-journals" + ext);
+  var mTab = document.querySelector('nav.tabs a[data-tab="match"]');  // 09.12.2026; match.html: its own tab
+  if (mTab && seg !== "match") mTab.setAttribute("href", "match-journals" + ext);
+})();
+</script>
+<script>
+(function () {
+  // переключатель темы; выбор хранится в localStorage (без него – как в системе)
+  // кнопок две: справа от вкладок (компьютер) и в шапке (телефон) – видна одна
+  var root = document.documentElement, btns = document.querySelectorAll(".theme-toggle:not(.add-call):not(.search-btn)");
+  var mq = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  function isDark() { return root.dataset.theme ? root.dataset.theme === "dark" : !!(mq && mq.matches); }
+  function label() {
+    var t = isDark() ? "Switch to light theme" : "Switch to dark theme";
+    btns.forEach(function (b) { b.setAttribute("aria-label", t); b.title = t; });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var next = isDark() ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      label(); barColor();
+    });
+  });
+  if (mq && mq.addEventListener) mq.addEventListener("change", label);
+  label();
+  // тема выбрана кнопкой – цвет панели браузера по ней, а не по системе
+  function barColor() {
+    if (!root.dataset.theme) return;
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+      m.setAttribute("content", isDark() ? '#0b1628' : '#e3ebf7');
+      m.removeAttribute("media");
+    });
+  }
+  barColor();
+  // «край прокрутки», как у Apple: пока панель прилипла к верху окна, полоса над ней
+  // гасит уезжающий вверх текст (класс bar-stuck на body, стиль – body::before)
+  // кнопка «наверх» (05.12): видна, когда пролистано больше полутора экранов
+  var up = document.createElement("button"), upOn = null;
+  up.type = "button"; up.className = "to-top";
+  up.setAttribute("aria-label", "Back to top"); up.title = "Back to top";
+  up.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" ' +
+                 'stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+  document.body.appendChild(up);
+  up.addEventListener("click", function () {
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({top: 0, behavior: still ? "auto" : "smooth"});
+  });
+  function upShow() {
+    var on = window.scrollY > window.innerHeight * 1.5;
+    if (on === upOn) return;
+    upOn = on;
+    up.classList.toggle("show", on);
+    up.tabIndex = on ? 0 : -1;
+    up.setAttribute("aria-hidden", String(!on));
+  }
+  var bar = document.querySelector(".glassbar"), queued = false;
+  function check() {
+    queued = false;
+    document.body.classList.toggle("bar-stuck", window.scrollY > 0 && bar.getBoundingClientRect().top <= 10.5);
+    upShow();
+  }
+  window.addEventListener("scroll", function () {
+    if (!queued) { queued = true; requestAnimationFrame(check); }
+  }, {passive: true});
+  window.addEventListener("resize", check);
+  check();
+  // вкладки не помещаются (телефон): текущая – в видимую часть, края капсулы гаснут
+  // с той стороны, где есть ещё вкладки
+  var tabs = document.querySelector(".tabs"), act = tabs && tabs.querySelector("a.active");
+  function edges() {
+    if (!tabs) return;
+    var more = tabs.scrollWidth - tabs.clientWidth > 1;
+    tabs.classList.toggle("fade-l", more && tabs.scrollLeft > 2);
+    tabs.classList.toggle("fade-r", more && tabs.scrollLeft < tabs.scrollWidth - tabs.clientWidth - 2);
+  }
+  if (act && tabs.scrollWidth > tabs.clientWidth)
+    tabs.scrollLeft = act.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - act.offsetWidth) / 2;
+  if (tabs) tabs.addEventListener("scroll", edges, {passive: true});
+  window.addEventListener("resize", edges);
+  edges();
+})();
+// Liquid Glass: линза выбранной вкладки, компактная панель при прокрутке вниз и (только
+// Chrome/Edge – Safari и Firefox не применяют SVG-фильтры в backdrop-filter) преломление
+// по краю стекла.
+(function () {
+  var bar = document.querySelector(".glassbar");
+  var tabs = bar && bar.querySelector(".tabs");
+  if (!tabs) return;
+  var act = tabs.querySelector("a.active");
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // --- линза ---
+  var lens = null, lensX = 0;
+  var lensMoved = null;   // линза-стекло (ниже, по флагу) двигает копию подписей вместе с капсулой
+  function set(x, w, animate) {
+    if (!animate) lens.style.transition = "none";
+    lens.style.width = w + "px";
+    lens.style.transform = "translateX(" + x + "px)";
+    lensX = x;
+    if (lensMoved) lensMoved(x, animate);
+    if (!animate) { void lens.offsetWidth; lens.style.transition = ""; }
+  }
+  function to(a, animate) { if (lens && a) set(a.offsetLeft, a.offsetWidth, animate); }
+  if (act) {
+    lens = document.createElement("span");
+    lens.className = "lens"; lens.setAttribute("aria-hidden", "true");
+    tabs.insertBefore(lens, tabs.firstChild);
+    tabs.classList.add("has-lens");
+    var prev = null;
+    try { prev = JSON.parse(sessionStorage.getItem("so-lens") || "null"); sessionStorage.removeItem("so-lens"); } catch (e) {}
+    to(act, false);
+    // браузер без переходов между страницами: линза сама едет со старой вкладки
+    var slide = function () {
+      if (!prev || typeof prev.x !== "number" || still) return;
+      set(prev.x, prev.w, false);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { to(act, true); }); });
+    };
+    // линзу двигает скрипт и при переходе между страницами: новая страница в переходе
+    // живая, и линза едет по ней (снимок перехода линзу больше не переносит)
+    if ("onpagereveal" in window) {
+      window.addEventListener("pagereveal", function () { slide(); }, { once: true });
+    } else {
+      slide();
+    }
+    tabs.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (!a || a === act || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      try { sessionStorage.setItem("so-lens", JSON.stringify({ x: act.offsetLeft, w: act.offsetWidth })); } catch (e) {}
+      tabs.classList.add("going");   // нажатая вкладка не попадает в снимок перехода уменьшенной
+      window.addEventListener("pageshow", function () { tabs.classList.remove("going"); }, { once: true });
+    });
+    if (window.ResizeObserver) new ResizeObserver(function () { to(act, false); }).observe(act);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { to(act, false); });
+  }
+  // имя перехода so-bar панель получает только на время перехода (класс vt на html): с
+  // постоянным именем панель – «корень фона», и стекло вкладок не видит страницу под собой
+  (function () {
+    var html = document.documentElement;
+    function vtOff() { html.classList.remove("vt"); }
+    window.addEventListener("pageswap", function (e) { if (e.viewTransition) html.classList.add("vt"); });
+    window.addEventListener("pagereveal", function (e) {
+      if (!e.viewTransition) return;
+      html.classList.add("vt");
+      e.viewTransition.finished.then(vtOff, vtOff);
+    });
+    window.addEventListener("pageshow", function (e) { if (e.persisted) vtOff(); });
+  })();
+
+  // --- компактная панель: вниз – меньше, вверх – как была ---
+  // направление меняется, только когда прокрутили в ту же сторону 24 px подряд
+  var lastY = window.scrollY, run = 0, queued = false;
+  var phone = window.matchMedia ? matchMedia("(max-width: 480px)") : null;
+
+  // телефон: панель уходит вниз вместе с прокруткой и гаснет (как панель Safari), а когда
+  // прокрутка остановилась, доезжает до конца – спрятана или показана
+  var barHide = 0, barSettle = 0;
+  // и при «Уменьшении движения»: панель идёт за пальцем, как панель самого Safari
+  function barFollows() { return !!(phone && phone.matches); }
+  function barSpan() { return bar.offsetHeight + 32; }
+  function barPlace(px, animate) {
+    var s = barSpan();
+    barHide = px;
+    bar.style.transition = !animate ? "none" : still ? "transform .2s ease-out, opacity .2s ease-out"
+      : "transform .35s cubic-bezier(.2, .8, .2, 1), opacity .35s ease";
+    bar.style.transform = px ? "translateY(" + px + "px)" : "";
+    bar.style.opacity = px ? String(Math.min(1, Math.max(0, (s - px) / (s * .6)))) : "";  /* гаснет во второй половине пути */
+    document.body.classList.toggle("bar-mini", px >= s - 1);
+  }
+  function barReset() {
+    clearTimeout(barSettle); barHide = 0;
+    bar.style.transition = bar.style.transform = bar.style.opacity = "";
+    document.body.classList.remove("bar-mini");
+  }
+  function barSlide(y, dy) {
+    var s = barSpan();
+    clearTimeout(barSettle);
+    if (y < 160 || innerHeight + y >= document.documentElement.scrollHeight - 60) {
+      if (barHide) barPlace(0, true);  /* верх и конец страницы: вкладки видны */
+      return;
+    }
+    barPlace(Math.min(s, Math.max(0, barHide + dy)), false);
+    barSettle = setTimeout(function () {
+      if (run < -12) barPlace(0, true);
+      else if (run > 0 && barHide > s / 3) barPlace(s, true);
+      else barPlace(barHide > s / 2 ? s : 0, true);
+    }, 140);
+  }
+  bar.addEventListener("focusin", function () { if (barHide) barPlace(0, true); });
+  if (phone) {
+    if (phone.addEventListener) phone.addEventListener("change", barReset);
+    else if (phone.addListener) phone.addListener(barReset);
+  }
+  window.addEventListener("scroll", function () {
+    if (queued) return; queued = true;
+    requestAnimationFrame(function () {
+      queued = false;
+      var y = window.scrollY, dy = y - lastY; lastY = y;
+      if (!dy) return;
+      run = (run > 0) === (dy > 0) ? run + dy : dy;
+      if (barFollows()) { barSlide(y, dy); return; }
+      if (y < 160) document.body.classList.remove("bar-mini");
+      else if (phone && phone.matches && innerHeight + y >= document.documentElement.scrollHeight - 60)
+        document.body.classList.remove("bar-mini");  /* конец страницы: вкладки снова видны */
+      else if (run > 24) document.body.classList.add("bar-mini");
+      else if (run < -24) document.body.classList.remove("bar-mini");
+    });
+  }, { passive: true });
+
+  // --- Liquid Glass, разбор 04.12 (Apple HIG Materials, WWDC25 «Meet Liquid Glass», kube.io,
+  // Aave «Building Glass for the Web»): стекло изгибает свет у края, а не только размывает ---
+  var NS = "http://www.w3.org/2000/svg", fx = null, fid = 0, q = location.search;
+  var reduce = !!(window.matchMedia && (matchMedia("(prefers-reduced-transparency: reduce)").matches ||
+    matchMedia("(prefers-contrast: more)").matches));
+  function defs() {
+    if (!fx) {
+      fx = document.createElementNS(NS, "svg");
+      fx.setAttribute("width", "0"); fx.setAttribute("height", "0"); fx.setAttribute("aria-hidden", "true");
+      fx.style.position = "absolute";
+      document.body.appendChild(fx);
+    }
+    return fx;
+  }
+  // профиль края «скруглённый квадрат»; сдвиг луча по закону Снелла (стекло n = 1.5)
+  function profile(x) { return Math.pow(1 - Math.pow(1 - x, 4), 0.25); }
+  function table(bezel, T) {
+    var v = [], i, x, slope, t1, t2;
+    for (i = 0; i <= 128; i++) {
+      x = Math.min(Math.max(i / 128, 0.001), 0.999);
+      slope = (profile(x + 0.001) - profile(x - 0.001)) / 0.002 * T / bezel;
+      t1 = Math.atan(slope); t2 = Math.asin(Math.sin(t1) / 1.5);
+      v.push(profile(x) * T * Math.tan(t1 - t2));
+    }
+    return v;
+  }
+  // карта смещений для капсулы w x h: R и G – сдвиг к центру по x и y (128 – без сдвига);
+  // mag – увеличение под капсулой; pad – запас справа и снизу без сдвига, чтобы край стекла
+  // не выходил за карту, пока панель меняет размер
+  function makeMap(w, h, bezel, T, mag, pad) {
+    var tb = table(bezel, T), r = Math.min(w, h) / 2, W = w + pad, H = h + pad;
+    var dx = new Float32Array(W * H), dy = new Float32Array(W * H), max = 0.01, x, y, j;
+    for (y = 0; y < h; y++) for (x = 0; x < w; x++) {
+      var cx = Math.min(Math.max(x + .5, r), w - r), vx = cx - (x + .5), vy = h / 2 - (y + .5);
+      var dist = Math.sqrt(vx * vx + vy * vy), edge = r - dist, k = 0;
+      if (edge >= 0 && edge < bezel && dist > 0) { k = tb[Math.round(edge / bezel * 128)]; vx /= dist; vy /= dist; }
+      j = y * W + x;
+      dx[j] = vx * k + (w / 2 - x - .5) * mag; dy[j] = vy * k + (h / 2 - y - .5) * mag;
+      max = Math.max(max, Math.abs(dx[j]), Math.abs(dy[j]));
+    }
+    var c = document.createElement("canvas"); c.width = W; c.height = H;
+    var ctx = c.getContext("2d"), img = ctx.createImageData(W, H), d = img.data;
+    for (j = 0; j < W * H; j++) {
+      d[j * 4] = 128 + Math.round(dx[j] / max * 127); d[j * 4 + 1] = 128 + Math.round(dy[j] / max * 127);
+      d[j * 4 + 2] = 128; d[j * 4 + 3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+    return { url: c.toDataURL(), scale: 2 * max, w: W, h: H };
+  }
+  // SVG-фильтр с картой; новый id на каждую карту (Safari кэширует фильтр по id – опыт Aave);
+  // soften – лёгкое размытие карты, чтобы на стыках не рвались буквы
+  function makeFilter(x, y, m, soften) {
+    var f = document.createElementNS(NS, "filter");
+    function add(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); f.appendChild(e); }
+    f.setAttribute("id", "so-lg-" + (++fid)); f.setAttribute("filterUnits", "userSpaceOnUse");
+    f.setAttribute("color-interpolation-filters", "sRGB");
+    f.setAttribute("x", x); f.setAttribute("y", y); f.setAttribute("width", m.w); f.setAttribute("height", m.h);
+    add("feImage", { "href": m.url, "x": x, "y": y, "width": m.w, "height": m.h, "preserveAspectRatio": "none", "result": soften ? "raw" : "map" });
+    if (soften) add("feGaussianBlur", { "in": "raw", "stdDeviation": soften, "result": "map" });
+    add("feDisplacementMap", { "in": "SourceGraphic", "in2": "map", "scale": m.scale.toFixed(2), "xChannelSelector": "R", "yChannelSelector": "G" });
+    defs().appendChild(f);
+    return f;
+  }
+  // --- для цветного края линзы (демо v5): карта с запасом M вокруг капсулы, чтобы сдвинутые каналы
+  // не брали пиксели из-за края, и в разрешении экрана R: feDisplacementMap не сглаживает,
+  // грубая карта даёт «ступеньки» на цветном крае ---
+  function makeMapM(w, h, bezel, T, mag, M, R) {
+    var tb = table(bezel, T), r = Math.min(w, h) / 2, W = Math.round((w + 2 * M) * R), H = Math.round((h + 2 * M) * R);
+    var dx = new Float32Array(W * H), dy = new Float32Array(W * H), max = 0.01, px, py, j;
+    for (py = 0; py < H; py++) for (px = 0; px < W; px++) {
+      var x = (px + .5) / R - M, y = (py + .5) / R - M;
+      if (x < 0 || y < 0 || x > w || y > h) continue;
+      var cx = Math.min(Math.max(x, r), w - r), vx = cx - x, vy = h / 2 - y;
+      var dist = Math.sqrt(vx * vx + vy * vy), edge = r - dist, k = 0;
+      if (edge >= 0 && edge < bezel && dist > 0) { k = tb[Math.min(128, Math.round(edge / bezel * 128))]; vx /= dist; vy /= dist; }
+      j = py * W + px;
+      dx[j] = vx * k + (w / 2 - x) * mag; dy[j] = vy * k + (h / 2 - y) * mag;
+      max = Math.max(max, Math.abs(dx[j]), Math.abs(dy[j]));
+    }
+    var c = document.createElement("canvas"); c.width = W; c.height = H;
+    var ctx = c.getContext("2d"), img = ctx.createImageData(W, H), d = img.data;
+    for (j = 0; j < W * H; j++) {
+      d[j * 4] = 128 + Math.round(dx[j] / max * 127); d[j * 4 + 1] = 128 + Math.round(dy[j] / max * 127);
+      d[j * 4 + 2] = 128; d[j * 4 + 3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+    return { url: c.toDataURL(), scale: 2 * max, w: w + 2 * M, h: h + 2 * M };
+  }
+  // скруглённый прямоугольник через arcTo (ctx.roundRect есть не во всех браузерах)
+  function rrect(ctx, x, y, w, h, r) {
+    r = Math.max(0, Math.min(r, w / 2, h / 2));
+    ctx.beginPath(); ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function canvasFor(w, h, M, R) {
+    var c = document.createElement("canvas");
+    c.width = Math.round((w + 2 * M) * R); c.height = Math.round((h + 2 * M) * R);
+    var ctx = c.getContext("2d"); ctx.scale(R, R);
+    return { c: c, ctx: ctx };
+  }
+  // блик по кромке капсулы: у Apple в цвет расходится прежде всего он
+  function makeRimLight(w, h, M, alpha, R) {
+    var k = canvasFor(w, h, M, R);
+    rrect(k.ctx, M + 1.5, M + 1.5, w - 3, h - 3, (Math.min(w, h) - 3) / 2);
+    k.ctx.lineWidth = 2.5; k.ctx.strokeStyle = "rgba(255,255,255," + alpha.toFixed(2) + ")"; k.ctx.stroke();
+    return k.c.toDataURL();
+  }
+  // маска полосы кромки шириной band: белое – кромка, прозрачное – середина
+  function makeRimMask(w, h, M, band, R) {
+    var k = canvasFor(w, h, M, R);
+    k.ctx.filter = "blur(1.5px)";  // мягкий край маски; где ctx.filter нет (Safari), край просто резче
+    k.ctx.fillStyle = "#fff"; k.ctx.fillRect(0, 0, w + 2 * M, h + 2 * M);
+    k.ctx.globalCompositeOperation = "destination-out";
+    rrect(k.ctx, M + band, M + band, w - 2 * band, h - 2 * band, Math.min(w, h) / 2 - band); k.ctx.fill();
+    return k.c.toDataURL();
+  }
+  // фильтр линзы с цветным краем: m – карта со сдвигом и увеличением, rim – карта кромки (без увеличения),
+  // ca – сила расхождения каналов, hl – блик, mask – полоса кромки для сглаживания
+  function makeLensFilter(x, y, m, ca, rim, hl, mask) {
+    var f = document.createElementNS(NS, "filter");
+    function add(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); f.appendChild(e); }
+    function img(href, result) { add("feImage", { "href": href, "x": x, "y": y, "width": m.w, "height": m.h, "preserveAspectRatio": "none", "result": result }); }
+    f.setAttribute("id", "so-lg-" + (++fid)); f.setAttribute("filterUnits", "userSpaceOnUse");
+    f.setAttribute("color-interpolation-filters", "sRGB");
+    f.setAttribute("x", x); f.setAttribute("y", y); f.setAttribute("width", m.w); f.setAttribute("height", m.h);
+    img(m.url, "raw");
+    add("feGaussianBlur", { "in": "raw", "stdDeviation": "0.7", "result": "map" });
+    img(rim.url, "rimraw");
+    add("feGaussianBlur", { "in": "rimraw", "stdDeviation": "0.7", "result": "rim" });
+    img(hl, "hl");
+    add("feComposite", { "in": "hl", "in2": "SourceGraphic", "operator": "over", "result": "src" });
+    add("feDisplacementMap", { "in": "src", "in2": "map", "scale": m.scale.toFixed(2), "xChannelSelector": "R", "yChannelSelector": "G", "result": "d" });
+    // синий свет преломляется сильнее красного: у кромки каналы расходятся, зелёный на месте
+    [["r", -ca, "1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"], ["g", 0, "0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0"],
+     ["b", ca, "0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0"]].forEach(function (c) {
+      var src = "d";
+      if (c[1]) { add("feDisplacementMap", { "in": "d", "in2": "rim", "scale": (rim.scale * c[1]).toFixed(2), "xChannelSelector": "R", "yChannelSelector": "G", "result": "e" + c[0] }); src = "e" + c[0]; }
+      add("feColorMatrix", { "in": src, "type": "matrix", "values": c[2], "result": "c" + c[0] });
+    });
+    add("feBlend", { "in": "cr", "in2": "cg", "mode": "screen", "result": "rg" });
+    add("feBlend", { "in": "rg", "in2": "cb", "mode": "screen", "result": "mix" });
+    // сглаживание только в полосе кромки: размытое – по маске, резкое – вне её, сумма
+    add("feGaussianBlur", { "in": "mix", "stdDeviation": "0.55", "result": "mixb" });
+    img(mask, "mask");
+    add("feComposite", { "in": "mixb", "in2": "mask", "operator": "in", "result": "edgeb" });
+    add("feComposite", { "in": "mix", "in2": "mask", "operator": "out", "result": "centr" });
+    add("feComposite", { "in": "edgeb", "in2": "centr", "operator": "arithmetic", "k1": 0, "k2": 1, "k3": 1, "k4": 0 });
+    defs().appendChild(f);
+    return f;
+  }
+
+  // --- линза-стекло вкладки, все браузеры (путь Aave): внутри капсулы копия подписей через
+  // обычный filter: url(); пока капсула едет, подписи под ней увеличиваются и гнутся у края,
+  // в покое капсула как прежде. Пока по флагу: ?glass=lens – запоминается в этом браузере,
+  // ?glass=nolens – выключить; ?glass=clear / ?glass=frosted – прозрачное стекло панели (ниже) ---
+  var lensOn = false, clearOn = true, slowOn = false;
+  try {
+    if (/(^|[?&])glass=lens(&|$)/.test(q)) localStorage.setItem("so-glass-lens", "1");
+    if (/(^|[?&])glass=nolens(&|$)/.test(q)) localStorage.removeItem("so-glass-lens");
+    // прозрачное стекло – по умолчанию (05.12); ?glass=frosted – матовое, ?glass=clear – снова прозрачное
+    if (/(^|[?&])glass=frosted(&|$)/.test(q)) localStorage.setItem("so-glass-frosted", "1");
+    if (/(^|[?&])glass=clear(&|$)/.test(q)) localStorage.removeItem("so-glass-frosted");
+    lensOn = localStorage.getItem("so-glass-lens") === "1";
+    clearOn = localStorage.getItem("so-glass-frosted") !== "1";
+    if (/(^|[?&])glass=slow(&|$)/.test(q)) localStorage.setItem("so-glass-slow", "1");
+    if (/(^|[?&])glass=fast(&|$)/.test(q)) localStorage.removeItem("so-glass-slow");
+    slowOn = localStorage.getItem("so-glass-slow") === "1";
+  } catch (e) {}
+  // прозрачное стекло – во всех браузерах (в Safari и Firefox без преломления, только без размытия)
+  if (clearOn) document.documentElement.classList.add("lg-clear");
+  if (slowOn) document.documentElement.classList.add("lg-slow");
+  if (lens && lensOn && !reduce) (function () {
+    var copy = document.createElement("div"), lf = null, lastW = -1, lastX = -1, lastMag = -1, running = false, t0 = 0;
+    copy.className = "lens-copy";
+    Array.prototype.forEach.call(tabs.children, function (a) {
+      if (a.tagName !== "A") return;
+      var b = a.cloneNode(true);
+      ["href", "aria-current", "id", "data-tab"].forEach(function (k) { b.removeAttribute(k); });
+      b.className = "active"; b.setAttribute("tabindex", "-1");
+      copy.appendChild(b);
+    });
+    lens.appendChild(copy);
+    lens.classList.add("lg-lens");
+    function layout() {
+      var cs = getComputedStyle(tabs);
+      copy.style.width = tabs.scrollWidth + "px"; copy.style.padding = cs.padding;
+      copy.style.gap = cs.columnGap; copy.style.justifyContent = cs.justifyContent;
+      copy.style.top = -lens.offsetTop + "px";
+    }
+    // kk – доля движения (0 в покое, 1 в середине пути): с ней растут увеличение (до 10%), цветной край и блик
+    function build(kk) {
+      var lr = lens.getBoundingClientRect(), cr = copy.getBoundingClientRect();
+      var w = Math.round(lr.width), h = Math.round(lr.height), x = Math.round(lr.left - cr.left), y = Math.round(lr.top - cr.top);
+      if (!w || !h) return;
+      if (lf && w === lastW && x === lastX && Math.abs(kk - lastMag) < 0.04) return;
+      lastW = w; lastX = x; lastMag = kk;
+      var M = 8, R = Math.min(2, Math.max(1, window.devicePixelRatio || 1)), bez = Math.min(12, h / 2);
+      var f = kk > 0.01
+        ? makeLensFilter(x - M, y - M, makeMapM(w, h, bez, 8, 0.1 * kk, M, R), 0.9 * kk,
+            makeMapM(w, h, bez, 8, 0, M, R), makeRimLight(w, h, M, 0.95 * kk, R), makeRimMask(w, h, M, 7, R))
+        : makeFilter(x, y, makeMap(w, h, bez, 8, 0, 0), 0.7), old = lf;
+      copy.style.filter = "url(#" + f.id + ")"; lf = f;
+      if (old) requestAnimationFrame(function () { if (old.parentNode) old.parentNode.removeChild(old); });
+    }
+    // увеличение, цветной край и блик растут и спадают по синусу за время движения капсулы (0.5 с)
+    function tick() {
+      var p = Math.min(1, (performance.now() - t0) / (slowOn ? 2000 : 500));
+      build(Math.sin(Math.PI * p));
+      if (p < 1 && running) requestAnimationFrame(tick);
+      else { running = false; lastW = -1; build(0); }
+    }
+    lensMoved = function (x, animate) {
+      copy.style.transition = animate ? "" : "none";
+      copy.style.transform = "translateX(" + (-x) + "px)";
+      if (animate) { t0 = performance.now(); if (!running) { running = true; requestAnimationFrame(tick); } return; }
+      void copy.offsetWidth; copy.style.transition = ""; lastW = -1;
+      requestAnimationFrame(function () { build(0); });
+    };
+    layout();
+    lensMoved(lensX, false);
+    if (window.ResizeObserver) new ResizeObserver(function () { layout(); lastW = -1; build(0); }).observe(tabs);
+  })();
+
+  // --- преломление панели над прокруткой: Chrome и Edge (backdrop-filter со ссылкой на
+  // SVG-фильтр). Safari и Firefox такой фильтр не применяют – у них размытие из CSS.
+  // ?glass=flat – без преломления, для сравнения ---
+  var chromium = !!(navigator.userAgentData && navigator.userAgentData.brands &&
+    navigator.userAgentData.brands.some(function (b) { return /Chromium/.test(b.brand); }));
+  if (!chromium || reduce || /(^|[?&])glass=flat(&|$)/.test(q) ||
+      !CSS.supports("backdrop-filter", "url(#a) blur(1px)")) return;
+  function refract(el) {
+    var f = null, timer = 0;
+    function build() {
+      var w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
+      if (!w || !h) return;
+      // прозрачное стекло (?glass=clear): почти без размытия и с более толстой кромкой – изгиб виден
+      var nf = makeFilter(0, 0, makeMap(w, h, Math.min(clearOn ? 22 : 18, h / 2), clearOn ? 40 : 22, 0, 48), 0), old = f;
+      f = nf;
+      var bf = "url(#" + nf.id + ") blur(" + (clearOn ? "0.6px" : "3px") + ") saturate(170%) brightness(1.03)";
+      el.style.webkitBackdropFilter = bf; el.style.backdropFilter = bf;
+      if (old && old.parentNode) old.parentNode.removeChild(old);
+    }
+    build();
+    if (window.ResizeObserver) new ResizeObserver(function () { clearTimeout(timer); timer = setTimeout(build, 60); }).observe(el);
+  }
+  refract(tabs);
+  document.querySelectorAll(".theme-toggle.glass").forEach(refract);
+  document.documentElement.classList.add("lg-refract");
+  if (clearOn) document.documentElement.classList.add("lg-clear");
+})();
+// Liquid Glass, часть 2: свет в точке нажатия, «прыжок» закладки, блик за курсором
+(function () {
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still) return;
+  var PRESS = ".tabs a, .theme-toggle, .pill, .vb-toggle, #g-open label, #arch-parts label, .ck-btn, .ck-seg label, .map-btn";
+  function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+  document.addEventListener("pointerdown", function (e) {
+    var t = e.target.closest && e.target.closest(PRESS);
+    if (!t) return;
+    var r = t.getBoundingClientRect();
+    t.style.setProperty("--gx", (e.clientX - r.left) + "px");
+    t.style.setProperty("--gy", (e.clientY - r.top) + "px");
+    restart(t, "lg-glow");
+  }, { passive: true });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".bm");
+    if (b) restart(b, "pop");
+  });
+  document.addEventListener("animationend", function (e) {
+    if (e.animationName === "lg-glow") e.target.classList.remove("lg-glow");
+    if (e.animationName === "lg-bounce") { var b = e.target.closest && e.target.closest(".bm"); if (b) b.classList.remove("pop"); }
+  });
+  // блик за курсором – только мышь или трекпад
+  if (!(window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches)) return;
+  document.querySelectorAll(".glassbar .glass, .theme-toggle.glass").forEach(function (g) {
+    g.addEventListener("pointermove", function (e) {
+      var r = g.getBoundingClientRect();
+      g.style.setProperty("--lx", Math.round((e.clientX - r.left) / r.width * 100) + "%");
+      g.style.setProperty("--ly", Math.round((e.clientY - r.top) / r.height * 100) + "%");
+      g.classList.add("lg-lit");
+    });
+    g.addEventListener("pointerleave", function () {
+      g.style.removeProperty("--lx"); g.style.removeProperty("--ly"); g.classList.remove("lg-lit");
+    });
+  });
+})();
+</script>
+
+<div class="layout">
+<aside class="sidebar">
+  <details class="filters glass" open>
+    <summary>Filters</summary>
+    <section class="fgroup" id="g-fmt"><h3>Position</h3><label><input type="checkbox" name="lv" value="p"><span class="flabel"> PhD positions <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="lv" value="d"><span class="flabel"> Postdocs <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="lv" value="f"><span class="flabel"> Lecturers and professors <span class="fcount">(6)</span></span></label><label><input type="checkbox" name="lv" value="s"><span class="flabel"> Researchers, curators and archivists <span class="fcount">(1)</span></span></label></section>
+    <section class="fgroup" id="g-disc"><h3>Disciplines</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="0" aria-label="All of Natural sciences" title="Select all of Natural sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="discgrp-0" title="Show the fields of Natural sciences"><i class="adot ar-natural"></i>Natural sciences <span class="fcount">(4)</span></button></div><div class="dgroup-fields" id="discgrp-0" hidden><label><input type="checkbox" name="disc" value="4"><span class="flabel"> Computer and information sciences <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="disc" value="8"><span class="flabel"> Mathematics <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="4" aria-label="All of Social sciences" title="Select all of Social sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="discgrp-4" title="Show the fields of Social sciences"><i class="adot ar-social"></i>Social sciences <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="discgrp-4" hidden><label title="Law (incl. criminology)"><input type="checkbox" name="disc" value="0"><span class="flabel"> Law <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="disc" value="7"><span class="flabel"> Other social sciences <span class="fcount">(1)</span></span></label><label title="Political science (incl. international relations and public administration)"><input type="checkbox" name="disc" value="1"><span class="flabel"> Political science <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="5" aria-label="All of Humanities and the arts" title="Select all of Humanities and the arts"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="discgrp-5" title="Show the fields of Humanities and the arts"><i class="adot ar-humanities"></i>Humanities and the arts <span class="fcount">(9)</span></button></div><div class="dgroup-fields" id="discgrp-5" hidden><label title="Arts (incl. art history, performing arts and music)"><input type="checkbox" name="disc" value="6"><span class="flabel"> Arts <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="disc" value="2"><span class="flabel"> History and archaeology <span class="fcount">(4)</span></span></label><label title="Languages and literature (incl. linguistics)"><input type="checkbox" name="disc" value="3"><span class="flabel"> Languages and literature <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="disc" value="5"><span class="flabel"> Philosophy, ethics and religion <span class="fcount">(3)</span></span></label></div></div><label><input type="checkbox" name="disc" value="-1"><span class="flabel"> Not stated <span class="fcount">(1)</span></span></label></section>
+    <section class="fgroup" id="g-reg"><h3>Region and country</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="reggrp" value="0" aria-label="All of Europe" title="Select all of Europe"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="reggrp-0" title="Show the countries of Europe">Europe <span class="fcount">(6)</span></button></div><div class="dgroup-fields" id="reggrp-0" hidden><label><input type="checkbox" name="cty" value="4"><img class="cflag" src="flags/fi.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Finland <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="cty" value="1"><img class="cflag" src="flags/de.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Germany <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="cty" value="3"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United Kingdom <span class="fcount">(3)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="reggrp" value="1" aria-label="All of North America" title="Select all of North America"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="reggrp-1" title="Show the countries of North America">North America <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="reggrp-1" hidden><label><input type="checkbox" name="cty" value="2"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> United States <span class="fcount">(2)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="reggrp" value="2" aria-label="All of Latin America &amp; Caribbean" title="Select all of Latin America &amp; Caribbean"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="reggrp-2" title="Show the countries of Latin America &amp; Caribbean">Latin America &amp; Caribbean <span class="fcount">(1)</span></button></div><div class="dgroup-fields" id="reggrp-2" hidden><label><input type="checkbox" name="cty" value="5"><img class="cflag" src="flags/br.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> Brazil <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="reggrp" value="5" aria-label="All of Asia" title="Select all of Asia"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="reggrp-5" title="Show the countries of Asia">Asia <span class="fcount">(1)</span></button></div><div class="dgroup-fields" id="reggrp-5" hidden><label><input type="checkbox" name="cty" value="0"><img class="cflag" src="flags/kr.png" alt="" width="16" height="12" loading="lazy"><span class="flabel"> South Korea <span class="fcount">(1)</span></span></label></div></div><label><input type="checkbox" name="cty" value="-1"><span class="flabel"> Not stated <span class="fcount">(2)</span></span></label></section>
+    <section class="fgroup" id="g-ct"><h3>Contract</h3><label><input type="checkbox" name="ct" value="p"><span class="flabel"> Permanent or tenure track <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="ct" value="f"><span class="flabel"> Fixed term <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="ct" value="-"><span class="flabel"> Not stated <span class="fcount">(7)</span></span></label></section>
+    <section class="fgroup" id="g-hr"><h3>Working time</h3><label><input type="checkbox" name="hr" value="f"><span class="flabel"> Full time <span class="fcount">(3)</span></span></label><label><input type="checkbox" name="hr" value="p"><span class="flabel"> Part time <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="hr" value="-"><span class="flabel"> Not stated <span class="fcount">(8)</span></span></label></section>
+    <section class="fgroup" id="g-em"><h3>Employer</h3><label><input type="checkbox" name="em" value="u"><span class="flabel"> Universities <span class="fcount">(9)</span></span></label><label><input type="checkbox" name="em" value="m"><span class="flabel"> Museums, libraries and archives <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="em" value="o"><span class="flabel"> Other <span class="fcount">(2)</span></span></label></section>
+    <section class="fgroup" id="g-more"><h3>More</h3><label><input type="checkbox" name="pay" value="1"><span class="flabel"> Salary stated in the ad <span class="fcount">(1)</span></span></label></section>
+    <section class="fgroup" id="g-src"><h3>Source</h3><label><input type="checkbox" name="src" value="5"><span class="flabel"> British Association for Victorian Studies (news) <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="src" value="0"><span class="flabel"> Council for European Studies <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="src" value="3"><span class="flabel"> European Association for Chinese Studies <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="src" value="2"><span class="flabel"> LINGUIST List <span class="fcount">(2)</span></span></label><label><input type="checkbox" name="src" value="4"><span class="flabel"> LOGIC List mailing archive (DLMPS / ILLC) <span class="fcount">(4)</span></span></label><label><input type="checkbox" name="src" value="6"><span class="flabel"> Oral History Association <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="src" value="1"><span class="flabel"> Society for the History of Technology <span class="fcount">(2)</span></span></label></section>
+    <button id="reset" type="button">Reset filters</button>
+  </details>
+</aside>
+<main class="jobs-page">
+<nav class="sect-nav kinds-nav guide-kinds guide-kinds3 guide-kinds4" aria-label="Archive of conferences, journals, funding, schools or jobs"><a href="archive" data-sn="conferences">Conferences</a><a href="archive-journals" data-sn="journals">Journals</a><a href="archive-funding" data-sn="funding">Funding</a><a href="archive-schools" data-sn="schools">Schools</a><a href="archive-jobs" data-sn="jobs" aria-current="page">Jobs</a></nav>
+<h2 class="kinds-line">Academic positions whose deadline has passed</h2>
+<nav class="sect-nav" aria-label="Statistics and archive of jobs"><a href="stats-jobs" data-sn="stats">Overview</a><a href="archive-jobs" data-sn="archive" aria-current="page">Archive</a></nav>
+<p class="jobs-lead">Positions whose deadline (or the day review of applications began) passed in the last 90 days. They are kept for reference: most cannot be applied for any more.</p>
+<div class="topbar">
+  <input id="q" type="search" placeholder="Search 12 closed positions by title, employer or place…" data-phone="Search 12 closed positions by title, employer or place…|Search 12 closed positions by title…|Search 12 closed positions…" autocomplete="off" aria-label="Search the positions">
+  <script>// 07.12: phones: the search field shows the number of calls and what it searches by, as much as fits;
+// data-phone holds the hints, longest first, separated by «|» (the last one is used when none fits)
+window.soFitHint = function (q) {
+  if (!q || !q.dataset.phone) return;
+  var all = q.dataset.phone.split("|"), cs = getComputedStyle(q), c = document.createElement("canvas").getContext("2d");
+  var room = q.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  if (c) c.font = cs.fontStyle + " " + cs.fontWeight + " " + cs.fontSize + " " + cs.fontFamily;
+  for (var i = 0; i < all.length; i++)
+    if (i === all.length - 1 || (c && c.measureText(all[i]).width <= room)) { q.placeholder = all[i]; return; }
+};
+  (function () { var q = document.getElementById("q"); if (q && window.soFitHint) soFitHint(q); })();</script>
+  <span id="counter" class="counter">showing 12 of 12</span>
+  <label class="sort" id="sort-wrap">Sort
+    <select id="sort">
+      <option value="deadline">Closed most recently</option>
+    </select>
+  </label>
+</div>
+<div class="viewbar" id="viewbar" hidden></div>
+<p class="muted jnone" id="jnone" hidden>No position fits these filters and words.</p>
+<div id="list" class="jlist sliced" data-mode="archive" data-src="jobs-archive-data.json?v=9e8ea652ad"><div class="mgroup" data-k="December 2026"><div class="mhead"><h2>December 2026</h2><span class="mn">6 positions</span></div><article class="entry is-job" id="j-50462c489557"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">11 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://councilforeuropeanstudies.org/opportunities/postdoctoral-fellowship-postdoctoral-research-position-in-public-law-philosophy-of-law-contemporary-history-or-political-science/" target="_blank" rel="noopener">Postdoctoral Fellowship, postdoctoral research position in public law, philosophy of law, contemporary history or political science</a> <a class="permalink" href="#j-50462c489557" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">Aix-Marseille University</p><p class="facts"><span>Postdoc</span></p><p class="fields" title="Law (incl. criminology); Political science (incl. international relations and public administration); History and archaeology"><span class="dfield ar-social">Law</span> <span class="dfield ar-social">Political science</span> <span class="dfield ar-humanities">History and archaeology</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">Aix-Marseille University</span></div><div class="row"><span class="label">Deadline</span><span class="value">11 December 2026</span></div></div><p class="src-line">Source: <a href="https://councilforeuropeanstudies.org/opportunities/postdoctoral-fellowship-postdoctoral-research-position-in-public-law-philosophy-of-law-contemporary-history-or-political-science/" target="_blank" rel="noopener">Council for European Studies</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-38e2db842ceb"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">11 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://www.historyoftechnology.org/2026/11/04/faculty-position-opening-postech/" target="_blank" rel="noopener">Faculty Position Opening – POSTECH</a> <a class="permalink" href="#j-38e2db842ceb" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">POSTECH</p><p class="ww fwhere"><img class="cflag" src="flags/kr.png" alt="" width="16" height="12" loading="lazy">South Korea</p><p class="facts"><span>Lecturer or professor</span><span>Full time</span></p><p class="fields" title="History and archaeology"><span class="dfield ar-humanities">History and archaeology</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">POSTECH</span></div><div class="row"><span class="label">Deadline</span><span class="value">11 December 2026</span></div></div><p class="src-line">Source: <a href="https://www.historyoftechnology.org/2026/11/04/faculty-position-opening-postech/" target="_blank" rel="noopener">Society for the History of Technology</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-b7af74e65ac8"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">8 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://linguistlist.org/issues/37/3905/" target="_blank" rel="noopener">Lehrkraft für besondere Aufgaben (unbefristet) im Bereich Didaktik der deutschen Sprache</a> <a class="permalink" href="#j-b7af74e65ac8" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">Technische Universität Dortmund</p><p class="ww fwhere"><img class="cflag" src="flags/de.png" alt="" width="16" height="12" loading="lazy">Germany</p><p class="facts"><span>Lecturer or professor</span><span>Permanent or tenure track</span></p><p class="fields" title="Languages and literature (incl. linguistics)"><span class="dfield ar-humanities">Languages and literature</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">Technische Universität Dortmund</span></div><div class="row"><span class="label">Deadline</span><span class="value">8 December 2026</span></div></div><p class="src-line">Source: <a href="https://linguistlist.org/issues/37/3905/" target="_blank" rel="noopener">LINGUIST List</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-5f6cb8582434"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">4 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://chinesestudies.eu/2026/call-for-applications-pre-doctoral-researcher-at-the-department-of-chinese-studies-at-the-eberhard-karls-universitat-tubingen/" target="_blank" rel="noopener">Call for Applications: Pre-Doctoral Researcher at the Department of Chinese Studies at the Eberhard Karls Universität Tübingen</a> <a class="permalink" href="#j-5f6cb8582434" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">the Eberhard Karls Universität Tübingen</p><p class="ww fwhere"><img class="cflag" src="flags/de.png" alt="" width="16" height="12" loading="lazy">Germany</p><p class="facts"><span>PhD position</span><span>Part time</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">the Eberhard Karls Universität Tübingen</span></div><div class="row"><span class="label">Deadline</span><span class="value">4 December 2026</span></div></div><p class="src-line">Source: <a href="https://chinesestudies.eu/2026/call-for-applications-pre-doctoral-researcher-at-the-department-of-chinese-studies-at-the-eberhard-karls-universitat-tubingen/" target="_blank" rel="noopener">European Association for Chinese Studies</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-c1594fd5ce62"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">1 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://www.historyoftechnology.org/2026/11/09/job-alert-vanderbilt-college-of-connected-computing-tenure-track/" target="_blank" rel="noopener">Vanderbilt College of Connected Computing (Tenure Track)</a> <a class="permalink" href="#j-c1594fd5ce62" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">Vanderbilt University</p><p class="ww fwhere"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy">United States</p><p class="facts"><span>Lecturer or professor</span><span>Permanent or tenure track</span></p><p class="fields" title="Computer and information sciences"><span class="dfield ar-natural">Computer and information sciences</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">Vanderbilt University</span></div><div class="row"><span class="label">Deadline</span><span class="value">1 December 2026</span></div></div><p class="src-line">Source: <a href="https://www.historyoftechnology.org/2026/11/09/job-alert-vanderbilt-college-of-connected-computing-tenure-track/" target="_blank" rel="noopener">Society for the History of Technology</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-d9915af6da74"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">1 Dec</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12679" target="_blank" rel="noopener">PhD scholarships at the Math. Structured Programming Group, University of Strathclyde (UK)</a> <a class="permalink" href="#j-d9915af6da74" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">University of Strathclyde</p><p class="ww fwhere"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy">United Kingdom</p><p class="facts"><span>PhD position</span></p><p class="fields" title="Computer and information sciences"><span class="dfield ar-natural">Computer and information sciences</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">University of Strathclyde</span></div><div class="row"><span class="label">Deadline</span><span class="value">1 December 2026</span></div><div class="row"><span class="label">Employer’s page</span><span class="value"><a href="https://msp.cis.strath.ac.uk/phd2027-JARSS.html" target="_blank" rel="noopener">msp.cis.strath.ac.uk</a></span></div></div><p class="src-line">Source: <a href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12679" target="_blank" rel="noopener">LOGIC List mailing archive (DLMPS / ILLC)</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article></div><div class="mgroup" data-k="November 2026"><div class="mhead"><h2>November 2026</h2><span class="mn">5 positions</span></div><article class="entry is-job" id="j-fb910c94c05e"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">30 Nov</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12680" target="_blank" rel="noopener">Two four-year postdoctoral positions in the project &quot;the Epistemic Significance of Concepts&quot;</a> <a class="permalink" href="#j-fb910c94c05e" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">University of Helsinki</p><p class="ww fwhere"><img class="cflag" src="flags/fi.png" alt="" width="16" height="12" loading="lazy">Finland</p><p class="facts"><span>Postdoc</span><span>Fixed term</span></p><p class="fields" title="Philosophy, ethics and religion"><span class="dfield ar-humanities">Philosophy, ethics and religion</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">University of Helsinki</span></div><div class="row"><span class="label">Deadline</span><span class="value">30 November 2026</span></div><div class="row"><span class="label">Employer’s page</span><span class="value"><a href="https://jobs.helsinki.fi/job/Helsinki-Two-Postdoctoral-Researchers-in-Theoretical-Philosophy/1375805457/" target="_blank" rel="noopener">jobs.helsinki.fi</a></span></div></div><p class="src-line">Source: <a href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12680" target="_blank" rel="noopener">LOGIC List mailing archive (DLMPS / ILLC)</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-e068460d5001"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">20 Nov</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://bavs.ac.uk/news/job-listing-departmental-tutor-in-the-history-of-art-at-oxford-lifelong-learning-university-of-oxford-deadline-20-november-2026/" target="_blank" rel="noopener">Departmental Tutor in the History of Art at Oxford Lifelong Learning, University of Oxford</a> <a class="permalink" href="#j-e068460d5001" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">University of Oxford</p><p class="ww fwhere"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy">United Kingdom</p><p class="facts"><span>Lecturer or professor</span></p><p class="fields" title="Arts (incl. art history, performing arts and music); History and archaeology"><span class="dfield ar-humanities">Arts</span> <span class="dfield ar-humanities">History and archaeology</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">University of Oxford</span></div><div class="row"><span class="label">Deadline</span><span class="value">20 November 2026</span></div></div><p class="src-line">Source: <a href="https://bavs.ac.uk/news/job-listing-departmental-tutor-in-the-history-of-art-at-oxford-lifelong-learning-university-of-oxford-deadline-20-november-2026/" target="_blank" rel="noopener">British Association for Victorian Studies (news)</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-a3a653cf52d9"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">15 Nov</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12666" target="_blank" rel="noopener">Postdoctoral Position in Logic, Probability and Rationality (RatioLog Project)</a> <a class="permalink" href="#j-a3a653cf52d9" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">FAPESP</p><p class="ww fwhere"><img class="cflag" src="flags/br.png" alt="" width="16" height="12" loading="lazy">Brazil, Brazil</p><p class="facts"><span>Postdoc</span><span>12 months</span></p><p class="fields" title="Computer and information sciences; Other social sciences; Philosophy, ethics and religion"><span class="dfield ar-natural">Computer and information sciences</span> <span class="dfield ar-social">Other social sciences</span> <span class="dfield ar-humanities">Philosophy, ethics and religion</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">FAPESP</span></div><div class="row"><span class="label">Deadline</span><span class="value">15 November 2026</span></div><div class="row"><span class="label">Employer’s page</span><span class="value"><a href="https://fapesp.br/6351/instructions-for-the-elaboration-of-a-curricular-summary" target="_blank" rel="noopener">fapesp.br</a></span></div></div><p class="src-line">Source: <a href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12666" target="_blank" rel="noopener">LOGIC List mailing archive (DLMPS / ILLC)</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-0e68c6158213"><div class="when u-closed"><span class="lbl">Review from</span><span class="date">6 Nov</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://linguistlist.org/issues/37/3686/" target="_blank" rel="noopener">Senior Professor of Practice in Spanish</a> <a class="permalink" href="#j-0e68c6158213" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">Tulane University</p><p class="ww fwhere"><img class="cflag" src="flags/us.png" alt="" width="16" height="12" loading="lazy">United States</p><p class="facts"><span>Lecturer or professor</span><span>Fixed term</span><span>Full time</span><span>$ 63,000.00</span></p><p class="fields" title="Languages and literature (incl. linguistics)"><span class="dfield ar-humanities">Languages and literature</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">Tulane University</span></div><div class="row"><span class="label">Deadline</span><span class="value">Review of applications begins 6 November 2026; open until filled</span></div></div><p class="src-line">Source: <a href="https://linguistlist.org/issues/37/3686/" target="_blank" rel="noopener">LINGUIST List</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article><article class="entry is-job" id="j-92b61fc44ce6"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">1 Nov</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12667" target="_blank" rel="noopener">Lecturer/Senior Lecturer in Mathematical Logic (Preference for Set Theory), University of Bristol (UK)</a> <a class="permalink" href="#j-92b61fc44ce6" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">University of Bristol</p><p class="ww fwhere"><img class="cflag" src="flags/gb.png" alt="" width="16" height="12" loading="lazy">United Kingdom</p><p class="facts"><span>Lecturer or professor</span><span>Permanent or tenure track</span><span>Full time</span></p><p class="fields" title="Philosophy, ethics and religion; Mathematics"><span class="dfield ar-humanities">Philosophy, ethics and religion</span> <span class="dfield ar-natural">Mathematics</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">University of Bristol</span></div><div class="row"><span class="label">Deadline</span><span class="value">1 November 2026</span></div></div><p class="src-line">Source: <a href="https://resources.illc.uva.nl/LogicList/newsitem.php?id=12667" target="_blank" rel="noopener">LOGIC List mailing archive (DLMPS / ILLC)</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article></div><div class="mgroup" data-k="September 2026"><div class="mhead"><h2>September 2026</h2><span class="mn">1 position</span></div><article class="entry is-job" id="j-2c9b6ae08769"><div class="when u-closed"><span class="lbl">Deadline</span><span class="date">30 Sep</span><span class="left">closed</span></div><div class="body"><h2><a class="ttl" href="https://oralhistory.org/2026/09/24/archivist-ii-oral-history-african-american-history-research-center-houston-public-library/" target="_blank" rel="noopener">Archivist II- Oral History: African American History Research Center, Houston Public Library</a> <a class="permalink" href="#j-2c9b6ae08769" title="Link to this position" aria-label="Link to this position">🔗</a></h2><p class="ww">Houston Public Library</p><p class="facts"><span>Researcher, curator or archivist</span></p><p class="fields" title="History and archaeology"><span class="dfield ar-humanities">History and archaeology</span></p><details class="more"><summary>Details and sources</summary><div class="rows"><div class="row"><span class="label">Employer</span><span class="value">Houston Public Library</span></div><div class="row"><span class="label">Deadline</span><span class="value">30 September 2026</span></div><div class="row"><span class="label">Employer’s page</span><span class="value"><a href="https://www.governmentjobs.com/careers/houston/jobs/5491375/archivist-ii-oral-history" target="_blank" rel="noopener">governmentjobs.com</a></span></div></div><p class="src-line">Source: <a href="https://oralhistory.org/2026/09/24/archivist-ii-oral-history-african-american-history-research-center-houston-public-library/" target="_blank" rel="noopener">Oral History Association</a>. Always read the full ad on the employer’s website before you apply.</p></details></div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" aria-label="Bookmark this position"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg></button></article></div></div>
+
+<button type="button" class="pill jmore" id="jmore" hidden>Show more closed positions</button>
+</main>
+</div>
+<script>/* Still Open: the Jobs page (jobs.py, 12.12.2026). The page holds the first cards and the filters; every position
+   comes from jobs-data.json (or the copy inside the page) in short rows:
+   0 id, 1 title, 2 employer (index of D.e), 3 city, 4 country (D.c), 5 deadline, 6 review from, 7 levels (p PhD,
+   d postdoc, f lecturer/professor, s researcher/curator), 8 fields (D.f), 9 source (D.src), 10 ad address, 11 the
+   employer's page ("k|rest": D.pre[k] + rest), 12 contract (p permanent, f fixed term), 13 hours (f, p), 14 employer
+   kind (u, i, m, o), 15 EU programme (m MSCA, e ERC), 16 days since posted, 17 salary, 18 [part of FTE, period],
+   19 the same position on other sites [[source, address]], 20 words of the ad's text (for Match).
+   Cards are drawn in parts as the reader scrolls; filters count what each choice would show. Bookmarks of
+   positions: localStorage "saved-jobs" (title, employer, deadline and address kept, so bookmarks.html shows them
+   after the position leaves the list). */
+(function () {
+  "use strict";
+  var side = document.querySelector(".layout > .sidebar"), bar = document.querySelector(".topbar"),
+      list = document.getElementById("list");
+  if (!list) return;
+  var q = document.getElementById("q"), counter = document.getElementById("counter"),
+      none = document.getElementById("jnone"), moreBtn = document.getElementById("jmore"),
+      sortSel = document.getElementById("sort"), vbar = document.getElementById("viewbar");
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var MONF = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+              "November", "December"];
+  var LV1 = {p: "PhD position", d: "Postdoc", f: "Lecturer or professor", s: "Researcher, curator or archivist"};
+  var LVN = {p: "PhD positions", d: "Postdocs", f: "Lecturers and professors", s: "Researchers curators archivists"};
+  var CT1 = {p: "Permanent or tenure track", f: "Fixed term"}, HR1 = {f: "Full time", p: "Part time"},
+      PG1 = {m: "MSCA", e: "ERC"};
+  var RING_C = 100.53, FIRST = 30, STEP = 40, NEW_DAYS = 7;
+  var BM_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg>';
+  var SAVED_KEY = "saved-jobs", ext = /[.]html$/.test(location.pathname) ? ".html" : "";
+  // open: jobs.html; match: match-jobs.html (ranked by a text); archive: archive-jobs.html (closed positions)
+  var MODE = list.getAttribute("data-mode") || "open", MQ = null;
+
+  // ---- phone (one column): the filters under the search field, folded, as on the other lists
+  if (side && bar && window.matchMedia) {
+    var layout = side.parentNode, fd = side.querySelector(".filters"), mq = matchMedia("(max-width: 760px)");
+    if (fd) fd.addEventListener("toggle", function () { side.classList.toggle("f-open", fd.open); });
+    var put = function () {
+      if (mq.matches) { if (side.parentNode !== bar) bar.appendChild(side); }
+      else if (side.parentNode !== layout) layout.insertBefore(side, layout.firstChild);
+    };
+    put();
+    if (mq.addEventListener) mq.addEventListener("change", put); else if (mq.addListener) mq.addListener(put);
+    if (mq.matches && fd) fd.open = false;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;"}[c];
+    });
+  }
+  function utc(iso) { return Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)); }
+  var now = new Date(), TODAY = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()),
+      YEAR = String(now.getFullYear());
+  function days(iso) { return Math.round((utc(iso) - TODAY) / 864e5); }
+  function shortDate(iso) {
+    return (+iso.slice(8, 10)) + " " + MON[+iso.slice(5, 7) - 1] + (iso.slice(0, 4) !== YEAR ? " " + iso.slice(0, 4) : "");
+  }
+  function fullDate(iso) { return (+iso.slice(8, 10)) + " " + MONF[+iso.slice(5, 7) - 1] + " " + iso.slice(0, 4); }
+  function ring(d) {
+    var f = 0.04 + 0.79 * (1 - Math.min(Math.max(d, 0), 90) / 90);
+    var label = d === 0 ? "Last day" : d + " day" + (d === 1 ? "" : "s") + " left";
+    return '<span class="ring" role="img" aria-label="' + label + '"><svg viewBox="0 0 48 48" aria-hidden="true">' +
+      '<circle class="ring-track" cx="24" cy="24" r="16"/>' +
+      '<circle class="ring-arc" cx="24" cy="24" r="16" transform="rotate(-90 24 24)" stroke-dasharray="' +
+      (f * RING_C).toFixed(2) + " " + RING_C + '"/></svg><span class="ring-n' + (d >= 100 ? " n3" : "") +
+      '" aria-hidden="true">' + (d ? d : "") + "</span></span>";
+  }
+
+  // ---- bookmarks
+  function loadSaved() {
+    try {
+      var v = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]");
+      return Array.isArray(v) ? v.filter(function (x) { return x && typeof x.id === "string"; }) : [];
+    } catch (e) { return []; }
+  }
+  function storeSaved(v) { try { localStorage.setItem(SAVED_KEY, JSON.stringify(v)); } catch (e) {} }
+  function savedIds() { var o = {}; loadSaved().forEach(function (x) { o[x.id] = 1; }); return o; }
+  var SAVED = savedIds();
+  function syncBm(btn, on) {
+    var t = on ? "Remove bookmark" : "Bookmark this position";
+    btn.setAttribute("aria-pressed", String(on)); btn.title = t; btn.setAttribute("aria-label", t);
+  }
+
+  // ---- the data
+  var D = null, ROWS = [], BY_ID = {}, FILT = [], shownN = 0, lastKey = null, curGroup = null, GCOUNT = {};
+  var PRE = {};  // the cards already in the page, reused while they are as the script would draw them
+  Array.prototype.forEach.call(list.querySelectorAll("article.is-job"), function (a) {
+    PRE[a.id.slice(2)] = a;
+    var b = a.querySelector(".bm"); if (b) syncBm(b, !!SAVED[a.id.slice(2)]);
+  });
+  function url(s) {
+    if (!s) return "";
+    var m = /^(\d+)\|/.exec(s);
+    return m ? D.pre[+m[1]] + s.slice(m[0].length) : s;
+  }
+  function rowOf(a, i) {
+    var r = {i: i, id: a[0], t: a[1], e: a[2] >= 0 ? D.e[a[2]] : "", city: a[3], c: a[4], dl: a[5], rv: a[6],
+             lv: a[7], f: a[8], s: a[9], u: url(a[10]), l: url(a[11]), ct: a[12], hr: a[13], em: a[14], pg: a[15],
+             ad: a[16], pay: a[17], fte: a[18][0], per: a[18][1],
+             also: a[19].map(function (x) { return [x[0], url(x[1])]; }), w: a[20] || ""};
+    r.x = r.dl ? days(r.dl) : r.rv ? days(r.rv) : null;
+    r.reg = r.c >= 0 ? D.cr[r.c] : -1;
+    return r;
+  }
+
+  // ---- one card (jobs.py card_html draws the same card in the page: keep the two alike)
+  function card(r) {
+    var w;
+    if (MODE === "archive") {
+      var cd = r.dl || r.rv;
+      w = '<div class="when u-closed"><span class="lbl">' + (r.dl ? "Deadline" : "Review from") + '</span><span class="date">' +
+          esc(cd ? shortDate(cd) : "not stated") + '</span><span class="left">closed</span></div>';
+    } else if (r.dl) {
+      var d = r.x, urg = d <= 3 ? "soon" : d <= 14 ? "near" : "open";
+      w = '<div class="when u-' + urg + '">' + ring(d) + '<span class="date">' + esc(shortDate(r.dl)) + "</span>" +
+          (d === 0 ? '<span class="left">last day</span>' : "") + "</div>";
+    } else if (r.rv) {
+      w = '<div class="when u-open"><span class="lbl">Review from</span><span class="date">' + esc(shortDate(r.rv)) +
+          "</span></div>";
+    } else {
+      w = '<div class="when u-open"><span class="lbl">Deadline</span><span class="date">not stated</span></div>';
+    }
+    var href = r.u || r.l;
+    var ttl = href ? '<a class="ttl" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(r.t) + "</a>" : esc(r.t);
+    var h = ["<h2>" + ttl + ' <a class="permalink" href="#j-' + esc(r.id) + '" title="Link to this position" ' +
+             'aria-label="Link to this position">🔗</a></h2>'];
+    if (r.e) h.push('<p class="ww">' + esc(r.e) + "</p>");
+    var country = r.c >= 0 ? D.c[r.c] : "", city = r.city;
+    if (city && !country && r.e && r.e.toLowerCase().indexOf(city.toLowerCase()) >= 0) city = "";
+    var where = [city, country].filter(Boolean).join(", ");
+    if (where) {
+      var iso = r.c >= 0 ? D.iso[r.c] : "";
+      h.push('<p class="ww fwhere">' + (iso ? '<img class="cflag" src="flags/' + iso + '.png" alt="" width="16" height="12" loading="lazy">' : "") +
+             esc(where) + "</p>");
+    }
+    var facts = r.lv.split("").map(function (c) { return LV1[c]; });
+    if (CT1[r.ct]) facts.push(CT1[r.ct]);
+    r.hr.split("").forEach(function (c) { if (HR1[c]) facts.push(HR1[c]); });
+    r.pg.split("").forEach(function (c) { if (PG1[c]) facts.push(PG1[c]); });
+    [r.fte, r.pay, r.per].forEach(function (x) { if (x) facts.push(x); });
+    h.push('<p class="facts">' + facts.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</p>");
+    if (r.f.length) {
+      var names = r.f.map(function (i) { return D.f[i]; });
+      h.push('<p class="fields" title="' + esc(names.join("; ")) + '">' + r.f.map(function (i) {
+        var a = D.fa[i] >= 0 ? D.areas[D.fa[i]] : "";
+        return '<span class="dfield ' + (a ? "ar-" + a.split(" ")[0].toLowerCase() : "") + '">' +
+               esc(D.f[i].split(" (")[0]) + "</span>";
+      }).join(" ") + "</p>");
+    }
+    var rows = [];
+    if (r.e) rows.push(["Employer", esc(r.e)]);
+    if (r.dl) rows.push(["Deadline", esc(fullDate(r.dl))]);
+    else if (r.rv) rows.push(["Deadline", esc("Review of applications begins " + fullDate(r.rv) + "; open until filled")]);
+    else rows.push(["Deadline", "Not stated in the ad: check the employer’s page"]);
+    if (r.l) rows.push(["Employer’s page", '<a href="' + esc(r.l) + '" target="_blank" rel="noopener">' +
+                        esc(r.l.replace(/^https?:\/\/(www[.])?/, "").split("/")[0]) + "</a>"]);
+    var sn = D.src[r.s] || "";
+    var src = r.u ? '<a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(sn || "the ad") + "</a>" : esc(sn);
+    var also = r.also.map(function (x) {
+      return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(D.src[x[0]] || "another site") + "</a>";
+    }).join(", ");
+    h.push('<details class="more"><summary>Details and sources</summary><div class="rows">' + rows.map(function (x) {
+      return '<div class="row"><span class="label">' + esc(x[0]) + '</span><span class="value">' + x[1] + "</span></div>";
+    }).join("") + '</div><p class="src-line">Source: ' + src + "." + (also ? " Also posted on " + also + "." : "") +
+      " Always read the full ad on the employer’s website before you apply.</p></details>");
+    return '<article class="entry is-job" id="j-' + esc(r.id) + '">' + w + '<div class="body">' + h.join("") +
+           '</div><button class="bm" type="button" aria-pressed="false" title="Bookmark this position" ' +
+           'aria-label="Bookmark this position">' + BM_SVG + "</button></article>";
+  }
+  var tpl = document.createElement("template"), reusePre = true;
+  function cardEl(r) {
+    var a = reusePre && PRE[r.id];
+    if (!a) { tpl.innerHTML = card(r); a = tpl.content.firstChild; }
+    var b = a.querySelector(".bm"); if (b) syncBm(b, !!SAVED[r.id]);
+    return a;
+  }
+
+  // ---- search
+  var COMB = new RegExp("[" + String.fromCharCode(0x300) + "-" + String.fromCharCode(0x36f) + "]", "g");
+  function fold(s) {
+    s = String(s || "").toLowerCase();
+    return (s.normalize ? s.normalize("NFD") : s).replace(COMB, "").replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function near(a, b) {  // one typo, two in long words
+    if (Math.abs(a.length - b.length) > 2) return false;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev.push(j);
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++)
+        cur.push(Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)));
+      prev = cur;
+    }
+    return prev[b.length] <= (a.length >= 8 ? 2 : 1);
+  }
+  function words(r) {
+    if (r._t == null) {
+      var parts = [r.t, r.e, r.city, r.c >= 0 ? D.c[r.c] : ""];
+      r.lv.split("").forEach(function (c) { parts.push(LVN[c]); });
+      r.f.forEach(function (i) { parts.push(D.f[i]); });
+      r._t = " " + fold(parts.join(" ")) + " ";
+      r._w = null;
+    }
+    return r._t;
+  }
+  function hit(r, w) {
+    var t = words(r);
+    if (t.indexOf(w) >= 0) return true;
+    if (w.length < 5) return false;
+    if (!r._w) r._w = t.trim().split(" ");
+    for (var i = 0; i < r._w.length; i++) if (near(w, r._w[i])) return true;
+    return false;
+  }
+
+  // ---- filters: OR inside a group, AND between groups; each count shows what the choice would add
+  var S = null, days14 = null, VIEW_SAVED = false;
+  function picked(name) {
+    var o = {}, n = 0;
+    if (side) Array.prototype.forEach.call(side.querySelectorAll('input[name="' + name + '"]:checked'),
+                                           function (i) { o[i.value] = 1; n++; });
+    return n ? o : null;
+  }
+  function anyChar(set, s) { for (var k = 0; k < s.length; k++) if (set[s[k]]) return true; return false; }
+  var TESTS = {
+    lv: function (r, p) { return anyChar(p, r.lv); },
+    disc: function (r, p) { return r.f.length ? r.f.some(function (i) { return p[i]; }) : !!p["-1"]; },
+    cty: function (r, p) { return r.reg >= 0 ? !!p[r.c] : !!p["-1"]; },
+    ct: function (r, p) { return r.ct ? !!p[r.ct] : !!p["-"]; },
+    hr: function (r, p) { return r.hr ? anyChar(p, r.hr) : !!p["-"]; },
+    em: function (r, p) { return !!p[r.em]; },
+    pg: function (r, p) { return anyChar(p, r.pg); },
+    src: function (r, p) { return !!p[r.s] || r.also.some(function (x) { return p[x[0]]; }); },
+    pay: function (r) { return !!r.pay; },
+    nw: function (r) { return r.ad <= NEW_DAYS; }
+  };
+  var NAMES = ["lv", "disc", "cty", "ct", "hr", "em", "pg", "src", "pay", "nw"];
+  function state() {
+    var s = {g: [], q: fold(q ? q.value : "").split(" ").filter(Boolean)};
+    NAMES.forEach(function (n) { var p = picked(n); if (p) s.g.push([n, p]); });
+    return s;
+  }
+  // the groups a row fails (up to two): none = shown; one = counted in that group's choices
+  function fails(r, s) {
+    var out = [];
+    if (MODE !== "archive" && r.dl && r.x < 0) return ["closed", "closed"];  // closed since the page was made
+    if (MQ && !(MQ[r.id] > 0)) return ["match", "match"];  // Match: not in the ranking of the text
+    if (VIEW_SAVED && !SAVED[r.id]) return ["view", "view"];
+    if (days14 !== null && !(r.x !== null && r.x <= days14)) out.push("when");
+    for (var j = 0; j < s.q.length && out.length < 2; j++) if (!hit(r, s.q[j])) { out.push("q"); break; }
+    for (var g = 0; g < s.g.length && out.length < 2; g++) if (!TESTS[s.g[g][0]](r, s.g[g][1])) out.push(s.g[g][0]);
+    return out;
+  }
+  var areas = [], regions = [];
+  function nestedGroups(grpName, oneName, store) {
+    if (!side) return;
+    Array.prototype.forEach.call(side.querySelectorAll('input[name="' + grpName + '"]'), function (cb) {
+      var box = cb.closest(".dgroup"), tog = box.querySelector(".dgroup-toggle"), kids = box.querySelector(".dgroup-fields");
+      var children = Array.prototype.slice.call(kids.querySelectorAll('input[name="' + oneName + '"]'));
+      var what = grpName === "discgrp" ? "fields" : "countries", label = tog.textContent.replace(/\s*\(\d+\)\s*$/, "").trim();
+      function setOpen(open) {
+        kids.hidden = !open; tog.setAttribute("aria-expanded", String(open));
+        tog.title = (open ? "Hide" : "Show") + " the " + what + " of " + label;
+      }
+      tog.addEventListener("click", function () { setOpen(kids.hidden); });
+      cb.addEventListener("change", function () { children.forEach(function (x) { x.checked = cb.checked; }); });
+      store.push({cb: cb, v: cb.value, children: children, cnt: tog.querySelector(".fcount"), setOpen: setOpen, kids: kids});
+    });
+  }
+  nestedGroups("discgrp", "disc", areas);
+  nestedGroups("reggrp", "cty", regions);
+  var quick = side ? Array.prototype.slice.call(side.querySelectorAll("#g-when .ffc")) : [];
+  quick.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var on = b.getAttribute("aria-pressed") !== "true" && b.dataset.days !== "all";
+      quick.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+      if (on) b.setAttribute("aria-pressed", "true");
+      days14 = on ? parseInt(b.dataset.days, 10) : null;
+      apply();
+    });
+  });
+  function syncNested() {
+    areas.concat(regions).forEach(function (a) {
+      var n = a.children.filter(function (x) { return x.checked; }).length;
+      a.cb.checked = n > 0 && n === a.children.length;
+      a.cb.indeterminate = n > 0 && n < a.children.length;
+      if (a.cb.indeterminate && a.kids.hidden) a.setOpen(true);
+    });
+  }
+  function bump(o, k) { o[k] = (o[k] || 0) + 1; }
+  function addCounts(C, r, only) {
+    function want(g) { return !only || only === g; }
+    if (want("lv")) for (var k = 0; k < r.lv.length; k++) bump(C.lv, r.lv[k]);
+    if (want("disc")) {
+      if (!r.f.length) bump(C.disc, "-1");
+      var seenA = {};
+      r.f.forEach(function (i) { bump(C.disc, i); var a = D.fa[i]; if (a >= 0 && !seenA[a]) { seenA[a] = 1; bump(C.discgrp, a); } });
+    }
+    if (want("cty")) { if (r.reg >= 0) { bump(C.cty, r.c); bump(C.reggrp, r.reg); } else bump(C.cty, "-1"); }
+    if (want("ct")) bump(C.ct, r.ct || "-");
+    if (want("hr")) { if (!r.hr) bump(C.hr, "-"); for (k = 0; k < r.hr.length; k++) bump(C.hr, r.hr[k]); }
+    if (want("em")) bump(C.em, r.em);
+    if (want("pg")) for (k = 0; k < r.pg.length; k++) bump(C.pg, r.pg[k]);
+    if (want("src")) {
+      var ss = {}; ss[r.s] = 1; r.also.forEach(function (x) { ss[x[0]] = 1; });
+      Object.keys(ss).forEach(function (x) { bump(C.src, x); });
+    }
+    if (want("pay") && r.pay) bump(C.pay, "1");
+    if (want("nw") && r.ad <= NEW_DAYS) bump(C.nw, String(NEW_DAYS));
+  }
+
+  // ---- order and groups of the list
+  function gkey(r) {
+    if (MQ && sortSel && sortSel.value === "fit") return r._rk < 10 ? "Best fit" : "Also fits your text";
+    if (sortSel && sortSel.value === "added")
+      return r.ad <= NEW_DAYS ? "Added in the last " + NEW_DAYS + " days" : r.ad <= 30 ? "Added 8 to 30 days ago" : "Added earlier";
+    var d = r.dl || r.rv;
+    return d ? MONF[+d.slice(5, 7) - 1] + " " + d.slice(0, 4) : "No deadline stated";
+  }
+  function sorted(rows) {
+    if (MQ && sortSel && sortSel.value === "fit")
+      return rows.slice().sort(function (a, b) { return MQ[b.id] - MQ[a.id] || a.i - b.i; });
+    if (!sortSel || sortSel.value !== "added") return rows;  // ROWS come in deadline order (the Archive: latest first)
+    return rows.slice().sort(function (a, b) { return a.ad - b.ad || a.i - b.i; });
+  }
+
+  // ---- drawing in parts
+  var io = null, sentinel = null;
+  function mkGroup(k) {
+    var g = document.createElement("div"); g.className = "mgroup"; g.dataset.k = k;
+    var hd = document.createElement("div"); hd.className = "mhead";
+    var h2 = document.createElement("h2"); h2.textContent = k;
+    var mn = document.createElement("span"); mn.className = "mn";
+    var n = GCOUNT[k] || 0; mn.textContent = n + (n === 1 ? " position" : " positions");
+    hd.appendChild(h2); hd.appendChild(mn); g.appendChild(hd);
+    return g;
+  }
+  function more(n) {
+    var end = Math.min(FILT.length, shownN + n);
+    for (; shownN < end; shownN++) {
+      var r = FILT[shownN], k = gkey(r);
+      if (k !== lastKey) { curGroup = mkGroup(k); list.appendChild(curGroup); lastKey = k; }
+      curGroup.appendChild(cardEl(r));
+    }
+    var left = FILT.length - shownN;
+    if (moreBtn) {
+      moreBtn.hidden = left <= 0;
+      moreBtn.textContent = "Show more positions (" + left + " left)";
+      // observed afresh: the observer speaks only when the button comes into reach, and after a part it may
+      // still be in reach (a tall screen): then the next part follows at once
+      if (io) { io.unobserve(moreBtn); if (left > 0) io.observe(moreBtn); }
+    }
+  }
+  // the page's own first cards are the first cards of the list as drawn now: keep them (drawn again, their rings
+  // would turn a second time)
+  function adopt() {
+    var arts = list.querySelectorAll("article.is-job");
+    if (!reusePre || !arts.length || arts.length > FILT.length) return false;
+    for (var i = 0; i < arts.length; i++) {
+      var g = arts[i].parentNode;
+      if (arts[i].id !== "j-" + FILT[i].id || !g.classList.contains("mgroup") || g.dataset.k !== gkey(FILT[i])) return false;
+    }
+    shownN = arts.length; curGroup = arts[arts.length - 1].parentNode; lastKey = curGroup.dataset.k;
+    Array.prototype.forEach.call(list.querySelectorAll(".mgroup"), function (g) {
+      var mn = g.querySelector(".mn"), n = GCOUNT[g.dataset.k] || 0;
+      if (mn) mn.textContent = n + (n === 1 ? " position" : " positions");
+    });
+    return true;
+  }
+  function render() {
+    GCOUNT = {};
+    FILT.forEach(function (r) { var k = gkey(r); GCOUNT[k] = (GCOUNT[k] || 0) + 1; });
+    if (adopt()) { more(0); return; }
+    list.replaceChildren();
+    shownN = 0; lastKey = null; curGroup = null;
+    more(FIRST);
+  }
+  if (moreBtn) moreBtn.addEventListener("click", function () { more(STEP); });
+  if (moreBtn && "IntersectionObserver" in window) {
+    io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting && !moreBtn.hidden) more(STEP); });
+    }, {rootMargin: "1600px 0px"});
+    io.observe(moreBtn);
+  }
+
+  // ---- Match (match-jobs.html): the open positions ranked by how well their title, field, ad words and employer fit a text;
+  // a word of the text counts more when few positions have it (idf); stems, and the start of a long word, match
+  var mqBox = document.getElementById("mq"), mhint = document.getElementById("mhint"), STOP = {}, DF = null;
+  ("a an and are as at be by for from has have in into is it its of on or that the this to was were will with we our " +
+   "you your my me their they them these those which who whom what when where how than then also such about across " +
+   "among between using use used based new approach approaches analysis study studies studying research researcher " +
+   "researchers position positions post posts job jobs phd doctoral doctorate doctor postdoc postdoctoral fellow " +
+   "fellows fellowship fellowships candidate candidates student students project projects university universities " +
+   "institute institutes department faculty school professor professorship lecturer lecturers lectureship assistant " +
+   "associate senior junior full time part contract year years month months mfd work working keywords keyword " +
+   "abstract paper papers topic topics field fields area areas interest interests interested application applications " +
+   "open call vacancy vacancies stelle stellen wissenschaftliche wissenschaftlicher mitarbeiter mitarbeiterin " +
+   "mitarbeitende promotion doktorand doktorandin doktoranden doctorat these doctorant doctorante dottorato assegno " +
+   "ricerca positie promovendus oio").split(" ").forEach(function (w) { STOP[w] = 1; });
+  var SUF = ["ological", "ologies", "ology", "ational", "ations", "ation", "ities", "ical", "ics", "ity", "ies", "ing",
+             "ism", "ist", "ous", "ive", "al", "ic", "ed", "es", "er", "s", "y"];
+  function stem(w) {
+    for (var i = 0; i < SUF.length; i++) {
+      var x = SUF[i];
+      if (w.length - x.length >= 4 && w.slice(-x.length) === x) return w.slice(0, -x.length);
+    }
+    return w;
+  }
+  function terms(text) {
+    var out = [], seen = {};
+    fold(text).split(" ").forEach(function (w) {
+      if (w.length < 3 || STOP[w] || /^[0-9]+$/.test(w)) return;
+      var x = stem(w);
+      if (!seen[x]) { seen[x] = 1; out.push(x); }
+    });
+    return out;
+  }
+  function rowTerms(r) {
+    if (!r._m) r._m = [terms(r.t), terms(r.f.map(function (i) { return D.f[i]; }).join(" ")), terms(r.w), terms(r.e)];
+    return r._m;
+  }
+  function sameWord(a, b) { return a === b || (Math.min(a.length, b.length) >= 5 && (a.indexOf(b) === 0 || b.indexOf(a) === 0)); }
+  var WT = [3, 2, 1, 0.5];  // title, field, words of the ad's text, employer
+  function rank(text) {
+    var qt = terms(text);
+    if (!qt.length) return null;
+    // two words of the text side by side in a title ("machine learning", "art history"): that title counts more
+    var qw = fold(text).split(" ").filter(function (w) { return w.length >= 3 && !STOP[w]; }), PH = [];
+    for (var i = 0; i + 1 < qw.length; i++) PH.push(" " + qw[i] + " " + qw[i + 1]);
+    if (!DF) {
+      DF = {};
+      ROWS.forEach(function (r) {
+        var seen = {};
+        rowTerms(r).forEach(function (part) { part.forEach(function (w) { if (!seen[w]) { seen[w] = 1; DF[w] = (DF[w] || 0) + 1; } }); });
+      });
+    }
+    var N = ROWS.length, out = {}, top = 0;
+    ROWS.forEach(function (r) {
+      if (r.dl && r.x < 0) return;
+      var parts = rowTerms(r), sc = 0, hit = 0;
+      qt.forEach(function (w) {
+        var best = 0;
+        for (var p = 0; p < WT.length && best < WT[p]; p++)
+          for (var k = 0; k < parts[p].length; k++) if (sameWord(w, parts[p][k])) { best = WT[p]; break; }
+        if (best) { sc += best * Math.log(1 + N / (DF[w] || 1)); hit++; }
+      });
+      sc *= 0.4 + 0.6 * hit / qt.length;  // more of the text's words found: a better fit than one word in a title
+      if (sc > 0 && PH.length) {
+        var ft = " " + fold(r.t) + " ";
+        if (PH.some(function (ph) { return ft.indexOf(ph + " ") >= 0; })) sc *= 1.5;
+      }
+      if (sc > 0) { out[r.id] = sc; if (sc > top) top = sc; }
+    });
+    Object.keys(out).forEach(function (k) { if (out[k] < top * 0.15) delete out[k]; });  // a weak echo of one word
+    return out;
+  }
+  function runMatch() {
+    if (!mqBox || !D) return;
+    var text = mqBox.value.trim();
+    MQ = text ? rank(text) : null;
+    if (sortSel) {
+      if (MQ) sortSel.value = "fit";
+      else if (sortSel.value === "fit") sortSel.value = "deadline";
+    }
+    apply();
+    if (!mhint) return;
+    var nf = MQ ? Object.keys(MQ).length : 0;
+    mhint.textContent = !text ? "" : MQ === null ? "Write a few words about your research: a field, a method or a topic."
+      : nf ? nf + (nf === 1 ? " open position fits" : " open positions fit") + " your text" +
+             (FILT.length < nf ? " (" + FILT.length + " with your filters)" : "") + ", the best first."
+      : "No open position fits these words. Try other keywords, a broader field, or English terms.";
+  }
+  if (MODE === "match") {
+    var mgo = document.getElementById("mgo"), mclear = document.getElementById("mclear");
+    if (mgo) mgo.addEventListener("click", runMatch);
+    if (mclear) mclear.addEventListener("click", function () { if (mqBox) mqBox.value = ""; runMatch(); if (mqBox) mqBox.focus(); });
+    if (mqBox) mqBox.addEventListener("keydown", function (ev) { if (ev.key === "Enter" && (ev.metaKey || ev.ctrlKey)) runMatch(); });
+    Array.prototype.forEach.call(document.querySelectorAll(".mtry-b"), function (bt) {
+      bt.addEventListener("click", function () { if (mqBox) mqBox.value = bt.getAttribute("data-q"); runMatch(); });
+    });
+  }
+
+  // ---- the view bar: Bookmarks (N)
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function updateViewBar() {
+    if (!vbar) return;
+    vbar.replaceChildren();
+    var nSaved = ROWS.filter(function (r) { return SAVED[r.id]; }).length;
+    if (nSaved || VIEW_SAVED) {
+      var b = el("button", "pill vb-toggle vb-bm"); b.type = "button";
+      b.innerHTML = BM_SVG; b.appendChild(document.createTextNode(" Bookmarks (" + nSaved + ")"));
+      b.setAttribute("aria-pressed", String(VIEW_SAVED));
+      b.title = VIEW_SAVED ? "Show all positions" : "Show only the positions you bookmarked";
+      b.addEventListener("click", function () { VIEW_SAVED = !VIEW_SAVED; apply(); });
+      vbar.appendChild(b);
+      if (VIEW_SAVED) {
+        var a = el("a", "pill", "All bookmarks"); a.href = "bookmarks" + ext;
+        a.title = "Your bookmarks of every kind on one page, also positions no longer listed";
+        vbar.appendChild(a);
+      }
+    }
+    vbar.hidden = !vbar.childNodes.length;
+  }
+
+  // ---- apply the filters
+  function apply() {
+    if (!D) return;
+    syncNested();
+    var s = state(), C = {lv: {}, disc: {}, discgrp: {}, cty: {}, reggrp: {}, ct: {}, hr: {}, em: {}, pg: {}, src: {}, pay: {}, nw: {}};
+    var shown = [];
+    for (var i = 0; i < ROWS.length; i++) {
+      var r = ROWS[i], f = fails(r, s);
+      if (!f.length) { shown.push(r); addCounts(C, r, null); }
+      else if (f.length === 1 && C[f[0]]) addCounts(C, r, f[0]);
+    }
+    FILT = sorted(shown);
+    FILT.forEach(function (r, k) { r._rk = k; });
+    if (side) {
+      Array.prototype.forEach.call(side.querySelectorAll("input[type=checkbox]"), function (inp) {
+        var o = C[inp.name], span;
+        if (!o) return;
+        span = inp.name === "discgrp" || inp.name === "reggrp"
+          ? inp.closest(".dgroup-head").querySelector(".fcount") : inp.parentNode.querySelector(".fcount");
+        if (span) span.textContent = "(" + (o[inp.value] || 0) + ")";
+      });
+    }
+    var total = MODE === "archive" ? ROWS.length : ROWS.filter(function (r) { return !(r.dl && r.x < 0); }).length;
+    if (counter) counter.textContent = "showing " + FILT.length + " of " + total;
+    if (none) none.hidden = !!FILT.length || !ROWS.length;
+    updateViewBar();
+    render();
+    reusePre = false;  // the page's own cards only for the first drawing
+  }
+
+  function init(data) {
+    D = data;
+    ROWS = D.j.map(rowOf);
+    ROWS.forEach(function (r) { BY_ID[r.id] = r; });
+    // the page's own cards are reused only when the page was made today (else the rings would be a day off)
+    reusePre = MODE === "archive" || D.today === new Date(TODAY).toISOString().slice(0, 10);
+    var nojs = document.getElementById("jnojs"); if (nojs) nojs.hidden = true;
+    var p = null;
+    try { p = new URLSearchParams(location.search); } catch (e) {}
+    if (p && p.get("q") && q) q.value = p.get("q");
+    if (p && p.get("view") === "bookmarks") VIEW_SAVED = true;
+    // ?lv=p, ?cty=Norway, ?disc=<field> (the bars of the Overview link here): those boxes ticked
+    if (p && side) {
+      var LOOK = {cty: D.c, disc: D.f};
+      ["lv", "cty", "disc", "ct", "hr", "em", "pg"].forEach(function (k) {
+        p.getAll(k).forEach(function (v) {
+          var val = v;
+          if (LOOK[k]) { var ix = LOOK[k].indexOf(v); if (ix < 0) return; val = String(ix); }
+          Array.prototype.forEach.call(side.querySelectorAll('input[name="' + k + '"]'), function (cb) {
+            if (cb.value === val) cb.checked = true;
+          });
+        });
+      });
+      areas.concat(regions).forEach(function (g) {
+        if (g.children.some(function (x) { return x.checked; })) g.setOpen(true);
+      });
+    }
+    if (MODE === "match" && mqBox && p && p.get("mq")) { mqBox.value = p.get("mq"); runMatch(); }
+    else apply();
+    var m = /^#j-([0-9a-f]{12})$/.exec(location.hash);
+    if (m) goTo(m[1]);
+    document.body.classList.add("ready");
+    // for the checks of the page (t_jobs_page.py): a card as the script draws it, the rows shown
+    window.soJobs = {card: function (i) { return card(ROWS[i]); }, shown: function () { return FILT.length; },
+                     ids: function (n) { return FILT.slice(0, n).map(function (r) { return r.id; }); },
+                     title: function (id) { return BY_ID[id] ? BY_ID[id].t : ""; }};
+  }
+  function goTo(id) {
+    var k = FILT.findIndex(function (r) { return r.id === id; });
+    if (k < 0) return;
+    if (k >= shownN) more(k - shownN + 5);
+    var a = document.getElementById("j-" + id);
+    if (a) a.scrollIntoView({block: "start"});
+  }
+  window.addEventListener("hashchange", function () {
+    var m = /^#j-([0-9a-f]{12})$/.exec(location.hash); if (m && D) goTo(m[1]);
+  });
+
+  // ---- events
+  if (side) side.addEventListener("change", function () { apply(); });
+  var timer = null;
+  if (q) q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(apply, 150); });
+  if (sortSel) sortSel.addEventListener("change", function () { apply(); });
+  var reset = document.getElementById("reset");
+  if (reset) reset.addEventListener("click", function () {
+    if (side) side.querySelectorAll("input[type=checkbox]").forEach(function (i) { i.checked = false; i.indeterminate = false; });
+    quick.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+    days14 = null;
+    if (q) q.value = "";
+    apply();
+  });
+  list.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest(".bm");
+    if (!b) return;
+    var a = b.closest("article.is-job"); if (!a) return;
+    var id = a.id.slice(2), have = loadSaved(), at = -1;
+    have.forEach(function (x, i) { if (x.id === id) at = i; });
+    if (at >= 0) have.splice(at, 1);
+    else {
+      var r = BY_ID[id], tt = a.querySelector(".ttl");
+      have.push(r ? {id: id, t: r.t, u: r.u || r.l, e: r.e, d: r.dl || "", s: D.src[r.s] || "", a: new Date().toISOString().slice(0, 10)}
+                  : {id: id, t: tt ? tt.textContent : "", u: tt ? tt.getAttribute("href") : "", e: "", d: "", s: ""});
+    }
+    storeSaved(have);
+    SAVED = savedIds();
+    syncBm(b, !!SAVED[id]);
+    updateViewBar();
+  });
+  window.addEventListener("storage", function (e) {
+    if (e.key !== SAVED_KEY) return;
+    SAVED = savedIds();
+    list.querySelectorAll("article.is-job .bm").forEach(function (b) { syncBm(b, !!SAVED[b.closest("article").id.slice(2)]); });
+    updateViewBar();
+  });
+
+  // ---- load the rows: from the page itself (a copy on the computer), else jobs-data.json
+  var inline = document.getElementById("jobs-data");
+  if (inline) {
+    try { init(JSON.parse(inline.textContent)); } catch (e) { document.body.classList.add("ready"); }
+    return;
+  }
+  var src = list.getAttribute("data-src");
+  if (!src || !window.fetch) { document.body.classList.add("ready"); return; }
+  fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(init).catch(function () {
+    document.body.classList.add("ready");
+    var p = document.getElementById("jnojs");
+    if (p) { p.hidden = false; p.textContent = "The full list could not be loaded. Reload the page to see all positions."; }
+    if (moreBtn) moreBtn.hidden = true;
+  });
+})();
+</script>
+
+<footer>
+  <div class="foot-top">
+    <div class="foot-brand">
+      <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
+      <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
+        listings and screened for predatory publishers and organizers.</p>
+      <p id="generated">Still Open · v0.75.7 · data updated 11 December 2026, 04:55 UTC</p>
+    </div>
+    <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
+      <li><a href="jobs">Open calls</a></li>
+      <li><a href="match-jobs">Match my paper</a></li>
+      <li><a href="archive-jobs">Archive: closed and past</a></li>
+      <li><a href="alerts">Alerts and calendars</a></li>
+      <li><a href="guide-jobs">Check a call</a></li>
+    </ul></nav>
+    <nav class="foot-col" aria-labelledby="foot-data"><h2 id="foot-data">Data</h2><ul>
+      <li><a href="stats-jobs">Statistics</a></li>
+      <li><a href="dataset">Dataset (CSV)</a></li>
+      <li><a href="stats-jobs#sources">Sources we read</a></li>
+      <li><a href="suggest">Suggest a call or a source</a></li>
+      <li><a href="suggest#report">Report a predatory source</a></li>
+    </ul></nav>
+    <div class="foot-col"><h2>About</h2><ul>
+      <li><a href="about">About Still Open</a></li>
+      <li><a href="privacy">Privacy</a></li>
+      <li>Daniil Goncharenko<br>
+        <a href="https://orcid.org/0009-0006-3893-3756" target="_blank" rel="noopener noreferrer">ORCID</a> ·
+        <a href="https://www.daniilgoncharenko.com" target="_blank" rel="noopener noreferrer">website</a></li>
+      <li>Vadim Ustyuzhanin<br>
+        <a href="https://orcid.org/0000-0003-3800-1108" target="_blank" rel="noopener noreferrer">ORCID</a> ·
+        <a href="https://vadvu.github.io" target="_blank" rel="noopener noreferrer">website</a></li>
+      <li>Calls in Russia: <a href="https://conferences-hub.com/" hreflang="ru" target="_blank" rel="noopener">Conferences Hub</a> (in Russian)</li>
+    </ul></div>
+  </div>
+  <nav class="fields-nav" aria-labelledby="foot-fields"><h2 id="foot-fields">Calls by field</h2><div class="foot-areas"><div class="foot-area"><h3><i class="adot ar-natural"></i><a href="calls-natural-sciences">Natural sciences</a></h3><ul><li><a href="calls-mathematics">Mathematics</a></li><li><a href="calls-computer-and-information-sciences">Computer and information sciences</a></li><li><a href="calls-physical-sciences">Physical sciences</a></li><li><a href="calls-chemical-sciences">Chemical sciences</a></li><li><a href="calls-earth-and-related-environmental-sciences">Earth and related environmental sciences</a></li><li><a href="calls-biological-sciences">Biological sciences</a></li><li><a href="calls-other-natural-sciences">Other natural sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-engineering"></i><a href="calls-engineering-and-technology">Engineering and technology</a></h3><ul><li><a href="calls-electrical-electronic-and-information-engineering">Electrical, electronic and information engineering</a></li><li><a href="calls-mechanical-engineering">Mechanical engineering</a></li><li><a href="calls-materials-engineering">Materials engineering</a></li><li><a href="calls-other-engineering-and-technologies">Other engineering and technologies</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-medical"></i><a href="calls-medical-and-health-sciences">Medical and health sciences</a></h3><ul><li><a href="calls-other-medical-sciences">Other medical sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-social"></i><a href="calls-social-sciences">Social sciences</a></h3><ul><li><a href="calls-psychology">Psychology</a></li><li><a href="calls-economics-and-business">Economics and business</a></li><li><a href="calls-educational-sciences">Educational sciences</a></li><li><a href="calls-sociology">Sociology</a></li><li><a href="calls-law">Law</a></li><li><a href="calls-political-science">Political science</a></li><li><a href="calls-social-and-economic-geography">Social and economic geography</a></li><li><a href="calls-media-and-communications">Media and communications</a></li><li><a href="calls-other-social-sciences">Other social sciences</a></li></ul></div><div class="foot-area"><h3><i class="adot ar-humanities"></i><a href="calls-humanities-and-the-arts">Humanities and the arts</a></h3><ul><li><a href="calls-history-and-archaeology">History and archaeology</a></li><li><a href="calls-languages-and-literature">Languages and literature</a></li><li><a href="calls-philosophy-ethics-and-religion">Philosophy, ethics and religion</a></li><li><a href="calls-arts">Arts</a></li><li><a href="calls-other-humanities">Other humanities</a></li></ul></div></div></nav>
+  <p class="license"><b>License</b>: © 2026 Daniil Goncharenko and Vadim Ustyuzhanin.
+    The data (<a href="dataset">stillopen-dataset-conferences.csv</a>,
+    <a href="dataset-journals">stillopen-dataset-journals.csv</a>,
+    <a href="dataset-schools">stillopen-dataset-schools.csv</a> and the fields of each card) is available under
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>: you can reuse and adapt it for non-commercial purposes with a link to
+    Still Open, sharing adapted data under the same license; commercial use needs our permission.
+    The site's texts, design and code: all rights reserved.
+    Call titles and announcement texts belong to their organizers. Job ads belong to their employers: a job card shows only facts from the ad, with a link to it and to the board named on the card, and job cards are not part of the Still Open dataset.</p>
+  <p class="license disclaimer">Listings are short summaries of calls published by their organizers: always check the official page before you apply. Still Open is not responsible for the accuracy of third-party information. Organizers can ask us to correct or remove a listing: use <b>Report a problem with this card</b> on its page, or write to contact [at] stillopen.org.</p>
+</footer>
+<script>/* Still Open: one look for every card and the phone top (11.12.2026, Dan 02:04-03:24; the preview "Still Open: как
+   будет выглядеть после изменений"). Icons on the card facts, the opened card without repeats, the filter icon, on a
+   phone All filters + Sort beside the quick chips and the month / Filters / Sort bar, "Not open yet (N)" among the
+   quick links, "All bookmarks" beside "Copy a link to these calls". Styles: DESIGN_CSS in style.css. */
+(function () {
+  if (window.soCards) return;
+  var root = document.documentElement;
+
+  function pick(t) {
+    if (/^fee\b|free to attend|open access|no publication fee/i.test(t)) return "fee";
+    if (/grants? available|covered|stipend|(US\$|€|£|¥|\$)\s?\d|\d[\d,]*\s?(CHF|CAD|SEK|INR|SGD)|^up to|^from /i.test(t)) return "aid";
+    if (/members/i.test(t)) return "member";
+    if (/nationalit|citizens|residents of|residence/i.test(t)) return "globe";
+    if (/only|not open|asks for|researchers|students|postdocs/i.test(t)) return "who";
+    if (/special issue|edited volume|topical collection|regular issue|fellowship|grant|award|prize/i.test(t)) return "type";
+    if (/norwegian|doaj|\bsjr q[1-4]\b/i.test(t)) return "list";
+    if (/issues? a year|continuous publication|month|year|week/i.test(t)) return "date";
+    return null;
+  }
+  function ico(n) { var i = document.createElement("i"); i.className = "so-ci so-i-" + n; i.setAttribute("aria-hidden", "true"); return i; }
+
+  /* Dan 03:05: an opened card ("Details and sources") must not repeat what the card already shows.
+     A row goes when the date line, the facts or the deadline already say it; a row that adds something keeps
+     only that part ("US$4,000; covers accommodation" -> "Covers accommodation"). The title is not counted:
+     a title that names ICTP does not say that ICTP organizes it. */
+  function norm(t) { return " " + String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " "; }
+  var MON = { january: "jan", february: "feb", march: "mar", april: "apr", may: "may", june: "jun", july: "jul",
+              august: "aug", september: "sep", october: "oct", november: "nov", december: "dec" };
+  function sameDate(seg, when) {  /* "15 January 2027" against the card's "15 Jan 2027" or "15 Jan" */
+    var m = seg.trim().match(/^(\d{1,2}) ([A-Za-z]+) (\d{4})$/), w = when.trim().match(/^(\d{1,2}) ([A-Za-z]{3})(?: (\d{4}))?$/);
+    return !!(m && w && m[1] === w[1] && MON[m[2].toLowerCase()] === w[2].toLowerCase() && (!w[3] || w[3] === m[3]));
+  }
+  function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  function dedupRows(c) {
+    var rows = c.querySelectorAll("details.more .rows > .row"); if (!rows.length) return;
+    /* the facts' spans touch without a space ("Fee €190–720Not open to..."): read them one by one */
+    function txtOf(e) { return e.children.length ? [].map.call(e.children, function (x) { return x.textContent; }).join(" · ") + " · " + e.textContent : e.textContent; }
+    var headTxt = ""; c.querySelectorAll(".body > p.ww, .body > p.facts").forEach(function (e) { headTxt += " · " + txtOf(e); });
+    var factsEl = c.querySelector(".body > p.facts"), facts = factsEl ? txtOf(factsEl) : "";
+    var wd = c.querySelector(".when .date"), when = wd ? wd.textContent : "";
+    /* names and places (Organizer, Funder, Host, Publisher, Place) count as shown when the name line or the facts
+       show them; anything else (Residence, Citizenship, Who can apply...) only when the facts do: "Residence:
+       Baden-Württemberg" is a rule, even if the funder is called Kunststiftung Baden-Württemberg */
+    var headAll = norm(headTxt), headFacts = norm(facts), head = headAll;
+    function has(t) { var n = norm(t); return n.trim() !== "" && head.indexOf(n) >= 0; }
+    function onCard(t) {  /* the whole text, or each of its comma parts ("Boston College, United States") */
+      t = t.replace(/,\s*from the [a-z ]*(website|page|call)\.?$/i, "");  /* "€50–200, from the conference website" */
+      if (has(t)) return true;
+      var parts = t.split(/,\s*/).filter(function (x) { return x.trim(); });
+      return parts.length > 1 && parts.every(has);
+    }
+    rows.forEach(function (r) {
+      var v = r.querySelector(".value"), lab = r.querySelector(".label"); if (!v) return;
+      var cl = " " + r.className + " ", txt = v.textContent.trim();
+      /* a row with a link to a site (the journal's, the publisher's, the funder's) stays as it is: readers need it
+         (Dan 11.12 03:42) */
+      var link = v.querySelector('a[href^="http"]');
+      head = /\br-(org|pub|loc|jrn)\b/.test(r.className) ? headAll : headFacts;
+      if (cl.indexOf(" r-jrn ") >= 0) {  /* the journal's name is on the card: only its ISSN is new */
+        var a = v.querySelector("a"), name = a ? a.textContent : txt.replace(/\s*\(ISSN[^)]*\)\s*$/, "");
+        if (link || !has(name)) return;
+        var iss = txt.match(/ISSN\s+([0-9Xx-]+(?:,\s*[0-9Xx-]+)*)/);
+        if (iss && lab) { lab.textContent = "ISSN"; v.textContent = iss[1]; } else r.hidden = true;
+        return;
+      }
+      if (cl.indexOf(" r-iss ") >= 0) { if (/issues? a year|continuous publication/i.test(facts)) r.hidden = true; return; }
+      if (cl.indexOf(" r-idx ") >= 0) {
+        if (/DOAJ/.test(txt) && /DOAJ/.test(facts)) { r.hidden = true; return; }
+        var lv = txt.match(/^Level (\d) in \d{4}: /), t0 = v.firstChild;
+        if (lv && new RegExp("level " + lv[1] + "\\b", "i").test(facts) && t0 && t0.nodeType === 3)
+          t0.nodeValue = cap(t0.nodeValue.replace(/^Level \d in \d{4}: /, ""));  /* the meaning of the level stays */
+        return;
+      }
+      if (cl.indexOf(" r-fee ") >= 0 && /^none\b/i.test(txt) && /no publication fee|free to attend/i.test(facts)) { r.hidden = true; return; }
+      if (cl.indexOf(" fin ") >= 0 && cl.indexOf(" yes ") >= 0) {
+        /* "Travel grants, bursaries or fee waivers offered" = the card's "Travel grants available": the quote from
+           the call and "Show all calls that offer it" stay */
+        if (!/grants?|covered|bursar|waiver|stipend/i.test(facts)) return;
+        var n = v.firstChild, cut = [];
+        while (n && !(n.nodeType === 1 && n.tagName === "BR")) { cut.push(n); n = n.nextSibling; }
+        if (!n || !n.nextSibling) return;  /* nothing would be left */
+        cut.push(n); cut.forEach(function (x) { x.remove(); });
+        return;
+      }
+      if (!v.children.length) {  /* plain text: drop the parts the card shows */
+        var segs = txt.split(/;\s*/), keep = segs.filter(function (x) { return !(onCard(x) || sameDate(x, when)); });
+        if (!keep.length) { r.hidden = true; return; }
+        var out = keep.join("; ");
+        if (lab && /^Duration$/.test(lab.textContent.trim()) && /^starts /i.test(out)) {  /* "Duration: starts 1 October 2027" */
+          lab.textContent = "Starts"; out = out.replace(/^starts /i, "");
+        }
+        if (out !== txt) v.textContent = cap(out);
+        return;
+      }
+      if (!link && onCard(txt)) r.hidden = true;  /* a name the card already shows (with no link to a site) */
+    });
+    var box = c.querySelector("details.more .rows");
+    if (box && !box.querySelector(".row:not([hidden])")) box.hidden = true;
+  }
+
+  /* the rows are looked at only when Details opens: nothing to do while the list loads */
+  function dedup(c) { if (!c.dataset.soRows) { c.dataset.soRows = "1"; dedupRows(c); } }
+  document.addEventListener("toggle", function (e) {
+    var d = e.target;
+    if (d && d.open && d.matches && d.matches("details.more")) { var c = d.closest("article.entry"); if (c) dedup(c); }
+  }, true);
+
+  function decorate(c) {
+    if (c.dataset.so) return; c.dataset.so = "1";
+    var dm = c.querySelector("details.more");
+    if (dm && dm.open) dedup(c);  /* a call's own page: open from the start */
+    c.querySelectorAll("p.facts > span").forEach(function (s) { var n = pick(s.textContent.trim()); if (n) s.insertBefore(ico(n), s.firstChild); });
+    var w = c.querySelector("p.ww"); if (!w) return;
+    var flag = w.querySelector("img.cflag"), txt = w.textContent.trim();
+    var m = txt.match(/^(.*?\d{4})(?: in |, )(.*)$/);
+    if (m && /^\d|^[A-Z][a-z]+ \d/.test(txt)) {
+      w.textContent = "";
+      w.appendChild(ico("date")); w.appendChild(document.createTextNode(m[1] + " · "));
+      if (flag) w.appendChild(flag);
+      w.appendChild(document.createTextNode(m[2]));
+    } else if (/^\d/.test(txt)) {
+      w.insertBefore(ico("date"), w.firstChild);
+    } else {
+      w.insertBefore(ico("org"), w.firstChild);
+    }
+  }
+
+  function filtersIcon() {
+    document.querySelectorAll("details.filters > summary").forEach(function (s) {
+      if (s.querySelector(".so-fi")) return;
+      var i = document.createElement("i"); i.className = "so-fi"; i.setAttribute("aria-hidden", "true"); s.insertBefore(i, s.firstChild);
+    });
+  }
+
+  /* 1 (phone): Filters and Sort (or the count) stand in one row under the search field on every kind: done in
+     design.css by the order of the search bar's items, the page's own elements stay where they are (Dan 11.12 03:58) */
+
+  function annualLink() {  /* Dan 03:06: "31 annual conferences have no open call yet" -> "Not open yet (31)" in the quick links */
+    var ql = document.querySelector("p.quick-links"), an = document.querySelector("p.annual-link");
+    if (!ql || !an || ql.querySelector(".so-annual")) return;
+    var a0 = an.querySelector("a"), n = (an.textContent.match(/(\d+)/) || [])[1];
+    if (!a0 || !n) return;
+    var a = document.createElement("a"); a.className = "so-annual"; a.href = a0.getAttribute("href"); a.textContent = "Not open yet (" + n + ")";
+    a.title = an.textContent.trim();
+    ql.appendChild(a); an.classList.add("so-moved");
+    /* the site sets the row's edge fade on scroll / resize: let it see the longer row */
+    ql.dispatchEvent(new Event("scroll")); window.dispatchEvent(new Event("resize"));
+  }
+
+  function stickyBar() {
+    var d = document.querySelector("details.filters"); if (!d) return;
+    var ctl = d.closest("aside") || d;
+    var bar = document.createElement("div"); bar.id = "so-bar";
+    var m = document.createElement("span"); m.className = "m"; bar.appendChild(m);
+    var fb = document.createElement("button"); fb.type = "button";
+    var fi = document.createElement("i"); fi.className = "so-fi"; fb.appendChild(fi); fb.appendChild(document.createTextNode("Filters"));
+    fb.addEventListener("click", function () {
+      var y = ctl.getBoundingClientRect().top + window.scrollY - 70;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+      setTimeout(function () { if (!d.open) d.querySelector("summary").click(); }, 350);
+    });
+    bar.appendChild(fb);
+    var so = document.getElementById("sort");
+    if (so) {
+      var c = so.cloneNode(true); c.removeAttribute("id"); c.setAttribute("aria-label", "Sort");
+      c.value = so.value;
+      c.addEventListener("change", function () { so.value = c.value; so.dispatchEvent(new Event("change", { bubbles: true })); so.dispatchEvent(new Event("input", { bubbles: true })); });
+      so.addEventListener("change", function () { c.value = so.value; });
+      bar.appendChild(c);
+    }
+    document.body.appendChild(bar);
+    var ticking = false;
+    function upd() {
+      ticking = false;
+      var on = ctl.getBoundingClientRect().bottom < 0;
+      bar.classList.toggle("on", on);
+      if (!on) return;
+      var hs = document.querySelectorAll(".mhead"), cur = null;
+      for (var i = 0; i < hs.length; i++) { if (hs[i].offsetParent === null) continue; if (hs[i].getBoundingClientRect().top <= 64) cur = hs[i]; else break; }
+      if (!cur) { for (var j = 0; j < hs.length; j++) { if (hs[j].offsetParent !== null) { cur = hs[j]; break; } } }
+      if (cur) {
+        var h = cur.querySelector("h2"), t = h ? h.textContent.trim() : "";
+        /* short month ("Dec 2026"): the bar is narrow; count left out for the same reason */
+        m.textContent = t.replace(/^([A-Za-z]{3})[A-Za-z]*\s+(\d{4})$/, "$1 $2");
+      }
+    }
+    window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+    upd();
+  }
+
+
+  /* "All bookmarks" beside "Copy a link to these calls" (Dan 03:24): the view buttons are drawn again at each change */
+  function allBmLink(vb) {
+    if (!vb || vb.id === "bm-bar" || vb.querySelector(".so-allbm")) return;  /* not on the bookmarks page itself */
+    var copy = [].filter.call(vb.querySelectorAll(".pill"), function (b) { return /Copy a link to these calls/.test(b.textContent); })[0];
+    if (!copy) return;
+    var a = document.createElement("a"); a.className = "pill so-allbm"; a.href = BM_URL; a.textContent = "All bookmarks";
+    a.title = "Your bookmarks of every kind on one page";
+    copy.parentNode.insertBefore(a, copy.nextSibling);
+  }
+  var BM_URL = /[.]html$/.test(location.pathname) ? "bookmarks.html" : "bookmarks";
+
+  function each(n) {
+    if (n.nodeType !== 1) return;
+    if (n.matches("article.entry")) decorate(n);
+    else n.querySelectorAll("article.entry").forEach(decorate);
+  }
+  window.soCards = function (el) { each(el || document.body); };
+  filtersIcon();
+  /* the cards already on the page: the first screens now, the rest in small steps (a slow phone stays smooth) */
+  var todo = [].slice.call(document.querySelectorAll("article.entry"));
+  todo.splice(0, 16).forEach(decorate);
+  (function step() {
+    if (!todo.length) return;
+    todo.splice(0, 25).forEach(decorate);
+    setTimeout(step, 16);
+  })();
+  annualLink();
+  (function () {  /* Journals, Funding: "showing 266 of 266" hidden on a phone while nothing is left out (design.css) */
+    var ctr = document.getElementById("counter");
+    if (!ctr || document.body.getAttribute("data-page") !== "section") return;
+    var up = function () { var m = ctr.textContent.match(/^showing (\d+) of (\d+)$/); ctr.classList.toggle("so-all", !!m && m[1] === m[2]); };
+    up();
+    new MutationObserver(up).observe(ctr, { childList: true, characterData: true, subtree: true });
+  })();
+  var mq = window.matchMedia ? matchMedia("(max-width:480px)") : null;
+  if (mq && mq.matches) stickyBar();
+  new MutationObserver(function (ms) {
+    ms.forEach(function (mu) {
+      mu.addedNodes.forEach(each);
+      var vb = mu.target.closest ? mu.target.closest(".viewbar") : null;
+      if (vb) allBmLink(vb);
+    });
+  }).observe(document.body, { childList: true, subtree: true });
+  document.querySelectorAll(".viewbar").forEach(allBmLink);
+})();
+</script>
+<script>/*so-smooth 12.12.2026: the selected pill of a switch slides to the tapped choice at once, on the page that is
+  still showing (it is idle then), with transform only, while the next page loads; that page shows the pill already
+  in place, so nothing moves while a long list is being built*/
+(function () {
+  var html = document.documentElement;
+  try { sessionStorage.removeItem("so-sn"); } catch (e) {}
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var rides = [];
+  function cleanup() {
+    rides.forEach(function (r) { r(); });
+    rides = [];
+  }
+  window.addEventListener("pageshow", function (e) { if (e.persisted) cleanup(); });   // back from the next page
+  [].slice.call(document.querySelectorAll("nav.sect-nav")).forEach(function (nav) {
+    nav.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (!a || a.parentNode !== nav || a.getAttribute("aria-current") || ev.defaultPrevented || ev.metaKey ||
+          ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button || (a.target && a.target !== "_self") ||
+          nav.classList.contains("sn-ride")) return;
+      var cur = nav.querySelector(":scope > a[aria-current]");
+      if (!cur || !nav.offsetWidth || !a.offsetWidth) return;
+      var href = a.href;
+      if (!href || a.origin !== location.origin) return;
+      ev.preventDefault();
+      var cs = getComputedStyle(cur);
+      var look = { bg: cs.backgroundColor, sh: cs.boxShadow, r: cs.borderTopLeftRadius, c: cs.color };
+      var setPos = getComputedStyle(nav).position === "static";
+      if (setPos) nav.style.position = "relative";
+      var x0 = cur.offsetLeft, w0 = cur.offsetWidth, x1 = a.offsetLeft, w1 = a.offsetWidth;
+      var lens = document.createElement("span");
+      lens.className = "sn-lens"; lens.setAttribute("aria-hidden", "true");
+      lens.style.cssText = "top:" + cur.offsetTop + "px;height:" + cur.offsetHeight + "px;width:" + w1 + "px;" +
+        "border-radius:" + look.r + ";background:" + look.bg + ";box-shadow:" + look.sh + ";" +
+        "transform:translateX(" + x0 + "px) scaleX(" + (w0 / w1) + ")";
+      nav.insertBefore(lens, nav.firstChild);
+      nav.classList.add("sn-ride");
+      a.style.color = look.c;
+      var gone = false;
+      function go() { if (!gone) { gone = true; location.href = href; } }
+      rides.push(function () {
+        gone = true;
+        nav.classList.remove("sn-ride");
+        a.style.color = "";
+        if (lens.parentNode) lens.parentNode.removeChild(lens);
+        if (setPos) nav.style.position = "";
+      });
+      void lens.offsetWidth;
+      lens.classList.add("sn-go");
+      lens.style.transform = "translateX(" + x1 + "px) scaleX(1)";
+      // the next page is asked for at once: its answer takes longer than the 0.2 s slide (Cloudflare ~0.3-0.5 s),
+      // and the page stays on screen, pill moving, until the answer comes
+      go();
+    });
+  });
+})();
+</script>
+<script src="/app.js?v=084df203a7" defer></script>
+<script>(function () { try {
+  var f = document.querySelector("body > footer"); if (!f || !("IntersectionObserver" in window)) return;
+  new IntersectionObserver(function (e) { var b = document.getElementById("so-bar");
+    if (b) b.classList.toggle("so-foot", e[0].isIntersecting); }).observe(f);
+} catch (e) {} })();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
