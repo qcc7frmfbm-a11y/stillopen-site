@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=4a738652fd"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=0bd4153fac"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 
 <style>
 .row.r-jrn { --ri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14'/%3E%3Cpath d='M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'/%3E%3C/svg%3E"); }
@@ -678,7 +678,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.75.3 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.75.4 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="funding">Open calls</a></li>
@@ -731,7 +731,12 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 </script>
 <script src="cards.js?v=f5f6dc71ae"></script>
 <script src="/app.js?v=084df203a7" defer></script>
-<script src="trk-note.js?v=895dab90ed" data-d="trk-dl.json?v=40e2d0871b" defer></script>
+<script>(function () { try {
+  var f = document.querySelector("body > footer"); if (!f || !("IntersectionObserver" in window)) return;
+  new IntersectionObserver(function (e) { var b = document.getElementById("so-bar");
+    if (b) b.classList.toggle("so-foot", e[0].isIntersecting); }).observe(f);
+} catch (e) {} })();</script>
+<script src="trk-note.js?v=895dab90ed" data-d="trk-dl.json?v=af550dcb59" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-80b6adc4c2f7@still-open
-DTSTAMP:20261212T140236Z
+DTSTAMP:20261212T140643Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Deadline: 2nd East Tennessee Rural Biomedical Ethics Conference

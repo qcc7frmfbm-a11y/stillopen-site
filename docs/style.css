@@ -2774,3 +2774,25 @@ select.st { width: auto; max-width: 100%; }
   .tr-tbl .tr-dec-in:not(#_):not(#_) { height: 40px; }
   .tr-decw { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 }
+
+/* ---- Phone check fixes (12.12.2026, iPhone check of the live site) ----
+   1. Switch of kinds with five kinds (Jobs): the segments fit inside the track at every phone width (the last
+      segment stuck out of the track by 1-8 px at 320-430 px); the font follows the screen width below 368 px (4vw). */
+@media (max-width: 480px) {
+  .sect-nav.kinds-nav:not(#_):not(#_) a { padding: 0 2px; letter-spacing: -.01em; font-size: min(.92rem, 4vw); }
+}
+/* 2. Month headings of the Not yet pages wrap on a narrow phone ("September 2027 2 grants and fellowships" made
+      annual-funding 337 px wide at 320 px) */
+.mhead:not(#_) { max-width: 100%; flex-wrap: wrap; row-gap: 0; }
+/* 3. Check a call: the one "Report a predatory ..." link wraps instead of being cut at the right edge */
+body[data-page="guide"] p.quick-links.ck-report:not(#_) { flex-wrap: wrap; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+body[data-page="guide"] p.quick-links.ck-report a:not(#_) { white-space: normal; flex: 0 1 auto; min-width: 0; }
+/* 4. Phone bar of month + Filters + Sort: the month is not cut to "Dec 2..." at 320-374 px; the bar slides away
+      over the footer (class so-foot, set by PHONE1212_JS) */
+@media (max-width: 374px) {
+  html:not(.so-off) #so-bar:not(#_) { gap: 6px; padding-left: 12px; }
+  html:not(.so-off) #so-bar button:not(#_), html:not(.so-off) #so-bar select:not(#_) { padding: 0 8px; }
+  html:not(.so-off) #so-bar select:not(#_) { max-width: 92px; text-overflow: ellipsis; }
+  html:not(.so-off) #so-bar .m small { display: none; }
+}
+@media (max-width: 480px) { html:not(.so-off) #so-bar.so-foot:not(#_) { transform: translateY(-70px); } }
