@@ -2360,6 +2360,14 @@ body:not(.rings-shown) .ring-arc { animation-duration: 1.4s; animation-timing-fu
 /* 11.12.2026 (Dan): with a "Not yet" line between the view buttons and the list, the buttons keep a row of their own
    (beside the first month heading they sat on that line) */
 .viewbar.vb-over:has(~ .annual-hits:not([hidden])) { height: auto; margin: 0 0 16px; padding-left: 0; position: static; pointer-events: auto; }
+
+/* Check a call by name (11.12.2026): the cards found by a typed name */
+.ck-out .ck-names { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+.ck-names li { margin: 0; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; }
+.ck-names .ck-nt { font-weight: var(--w-name, 500); overflow-wrap: anywhere; }
+.ck-names .ck-nm { display: block; margin-top: 2px; color: var(--muted); font-size: .88rem; line-height: 1.45; }
+.ck-names .ck-chk { margin-top: 8px; }
+.ck-out .ck-found-n { color: var(--text); font-weight: var(--w-strong, 600); }
 /* ---- Design picks (11.12.2026, Dan 02:04-03:24; preview "Still Open: как будет выглядеть после изменений").
    "html:not(.so-off)" only holds the weight the rules had in the preview (one class and one element); no page sets
    so-off. The script part is CARDS_JS (cards.js / inline on the list pages). ---- */

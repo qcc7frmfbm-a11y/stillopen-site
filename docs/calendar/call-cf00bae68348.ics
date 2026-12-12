@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-cf00bae68348@still-open
-DTSTAMP:20261212T121111Z
+DTSTAMP:20261212T121323Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: New Directions in Gender and Religious Thought: Summer Sc

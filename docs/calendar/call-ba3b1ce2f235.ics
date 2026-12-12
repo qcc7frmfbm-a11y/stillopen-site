@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-ba3b1ce2f235@still-open
-DTSTAMP:20261212T121111Z
+DTSTAMP:20261212T121323Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Bandes sonores dans la cité. Chansons urbaines\, récits

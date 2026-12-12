@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=3e8f60b5fb"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=61e740f6ed"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
 @media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
 @media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style><style>main .sect-nav.kinds-nav.guide-kinds.guide-kinds3 { grid-template-columns: repeat(3, auto); }
@@ -806,13 +806,13 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <h2>Is this funding real? Check it before you apply or pay</h2>
     <noscript><p>The questions below help you tell a real call from one that exists to collect fees.</p></noscript>
     <div class="checker" id="check" hidden>
-      <p class="ck-lead">Paste a link to a funding call or a funder’s website, and we mark which of the questions below its page answers.</p>
+      <p class="ck-lead">Paste a link to a funding call or a funder’s website, and we mark which of the questions below its page answers. No link? Type its name, and we look for it among our calls.</p>
       <form class="ck-form" id="ck-form" novalidate>
-        <label class="sr-only" for="ck-url">Link to the call or the funder’s website</label>
+        <label class="sr-only" for="ck-url">Link to the call or the funder’s website, or its name</label>
         <div class="ck-field">
           <svg class="ck-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          <input id="ck-url" type="url" inputmode="url" enterkeyhint="go" autocomplete="off"
-                 autocapitalize="off" spellcheck="false" placeholder="Paste a link to the call">
+          <input id="ck-url" type="text" enterkeyhint="go" autocomplete="off"
+                 autocapitalize="off" spellcheck="false" placeholder="Paste a link or type a name">
           <button type="button" class="ck-btn ck-paste" id="ck-paste" hidden>Paste</button>
           <button type="submit" class="ck-btn" id="ck-go">Check</button>
         </div>
@@ -1320,12 +1320,162 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     out.appendChild(r);
   }
 
+
+  // ---- Check a call by name (11.12.2026): a typed name is looked up among our own cards, the archive included ----
+  var CKN_KIND = 2, CKN_SRC = "check-names.json?v=22b9b2d002", cknData = null;
+  var CKN_LABEL = ["Conference", "Journal call", "Funding", "School"];
+  var CKN_STOP = {};
+  ("a an and are as at be by for from in into is it of on or the to with without about between within across " +
+   "their its our your this that these those new").split(" ").forEach(function (w) { CKN_STOP[w] = 1; });
+  // words that say what kind of call it is: they help the order but a card need not have them
+  var CKN_SOFT = {};
+  ("call calls cfp paper papers abstract abstracts proposal proposals annual edition conference conferences congress " +
+   "symposium workshop meeting school schools journal special issue grant grants fellowship fellowships award " +
+   "programme program").split(" ").forEach(function (w) { CKN_SOFT[w] = 1; });
+  var CKN_SUF = ["isations", "isation", "ations", "ation", "ising", "ised", "ises", "ings", "ing", "ness",
+                 "ments", "ment", "ists", "ist", "ism", "ies", "ied", "ers", "ed", "es", "s"];
+  function ckLooksLink(s) {
+    if (/^[a-z][a-z0-9+.-]*:\/\//i.test(s) || /^www[.]/i.test(s)) return true;
+    return !/\s/.test(s) && /^[^\/?#@\s]+[.][a-z]{2,}(?:[\/?#:]|$)/i.test(s);
+  }
+  function cknFold(s) {
+    return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function cknStem(w) {
+    w = w.replace(/z/g, "s");
+    for (var i = 0; i < CKN_SUF.length; i++) {
+      var x = CKN_SUF[i];
+      if (w.length - x.length >= 4 && w.slice(-x.length) === x) return w.slice(0, w.length - x.length);
+    }
+    return w;
+  }
+  function cknWords(s) {
+    return cknFold(s).split(" ").filter(function (w) { return w && !CKN_STOP[w]; });
+  }
+  function cknInitials(s) {  // "European Geosciences Union" -> egu
+    var ws = String(s || "").split(/[^A-Za-zÀ-ɏ]+/).filter(function (w) {
+      return /^[A-ZÀ-Þ]/.test(w) && !CKN_STOP[w.toLowerCase()];
+    });
+    return ws.length >= 3 ? cknFold(ws.map(function (w) { return w.charAt(0); }).join("")) : "";
+  }
+  function cknPrep(r) {  // [id, kind, status, title, org, place, deadline, start, url]
+    var set = function (s) { var o = {}; cknWords(s).forEach(function (w) { o[cknStem(w)] = 1; o[w] = 1; }); return o; };
+    var t = set(r[3]), o = set(r[4]), p = set(r[5]);
+    [cknInitials(r[3]), cknInitials(r[4])].forEach(function (a) { if (a) o[a] = 1; });
+    var years = {};
+    [r[6], r[7]].forEach(function (d) { if (d) years[d.slice(0, 4)] = 1; });
+    return {r: r, t: t, o: o, p: p, years: years};
+  }
+  function cknHas(set, q) {
+    if (set[q]) return true;
+    if (q.length < 4) return false;
+    for (var w in set) if (w.length > q.length && w.indexOf(q) === 0) return true;  // a word typed in part
+    return false;
+  }
+  function cknFind(raw, data) {
+    var qs0 = cknWords(raw), hard = [], soft = [], years = [];
+    qs0.forEach(function (w) {
+      if (/^(19|20)\d\d$/.test(w)) years.push(w);
+      else if (CKN_SOFT[w]) soft.push(cknStem(w));
+      else hard.push(cknStem(w));
+    });
+    if (!hard.length) { hard = soft; soft = []; }
+    if (!hard.length && !years.length) return {hits: [], near: false};
+    var full = [], near = [];
+    data.forEach(function (d) {
+      var score = 0, miss = 0;
+      hard.forEach(function (q) {
+        if (cknHas(d.t, q)) score += 3; else if (cknHas(d.o, q)) score += 2; else if (cknHas(d.p, q)) score += 1;
+        else miss++;
+      });
+      soft.forEach(function (q) { if (cknHas(d.t, q) || cknHas(d.o, q)) score += 1; });
+      var yearOk = true;
+      years.forEach(function (y) { if (d.t[y] || d.years[y]) score += 1; else yearOk = false; });
+      if (!hard.length && !yearOk) return;
+      if (d.r[1] === CKN_KIND) score += 0.5;
+      if (d.r[2] === "o") score += 0.25;
+      var item = {d: d, score: score - (yearOk ? 0 : 1)};
+      if (!miss) full.push(item);
+      else if (miss === 1 && hard.length >= 3) near.push(item);
+    });
+    var by = function (a, b) { return b.score - a.score || (a.d.r[3] < b.d.r[3] ? -1 : 1); };
+    if (full.length) return {hits: full.sort(by), near: false};
+    return {hits: near.sort(by), near: true};
+  }
+  var CKN_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function cknDate(s) { return +s.slice(8, 10) + " " + CKN_MON[+s.slice(5, 7) - 1] + " " + s.slice(0, 4); }
+  function cknMeta(r) {
+    var st = r[2] === "o" ? (r[6] ? "open, deadline " + cknDate(r[6]) : "open")
+      : r[2] === "p" ? "in the archive" : (r[6] ? "closed on " + cknDate(r[6]) : "closed");
+    return [CKN_LABEL[r[1]] + ": " + st].concat([r[4], r[5]].filter(Boolean)).join(" · ");
+  }
+  function cknLoad() {
+    if (!cknData) cknData = fetch(CKN_SRC).then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (j) { return j && j.calls ? j.calls.map(cknPrep) : null; });
+    return cknData;
+  }
+  input.addEventListener("input", function () {  // the list starts loading when the first word is typed
+    var v = input.value.trim();
+    if (v && /\s/.test(v) && !ckLooksLink(v)) cknLoad();
+  });
+  function ckByName(raw) {
+    if (coarse) input.blur();
+    var wait = say("Looking for it on Still Open…", "ck-wait");
+    cknLoad().then(function (data) {
+      wait.remove();
+      if (!data) { say("Our list of calls did not load. Paste a link to the call instead, and we check its page."); return; }
+      var res = cknFind(raw, data), hits = res.hits;
+      if (!hits.length) {
+        say("We have no call by this name on Still Open, open or in the archive. Paste a link to its page, " +
+            "and we check the page itself.");
+        return;
+      }
+      var top = hits.slice(0, 6);
+      say(res.near ? "No call has exactly this name. Close ones on Still Open:"
+        : top.length === 1 ? "Found on Still Open:" : "Found on Still Open (" + hits.length + "):", "ck-found-n");
+      var ext = /[.]html$/.test(location.pathname) ? ".html" : "";
+      var ul = document.createElement("ul");
+      ul.className = "ck-names";
+      top.forEach(function (h) {
+        var r = h.d.r, li = document.createElement("li"), a = document.createElement("a");
+        a.className = "ck-nt";
+        a.href = "call-" + r[0] + ext;
+        a.textContent = r[3];
+        li.appendChild(a);
+        var m = document.createElement("span");
+        m.className = "ck-nm";
+        m.textContent = cknMeta(r);
+        li.appendChild(m);
+        if (r[8]) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "pill ck-chk";
+          b.textContent = "Check its page";
+          b.title = r[8];
+          b.addEventListener("click", function () {
+            input.value = r[8];
+            syncButtons();
+            if (form.requestSubmit) form.requestSubmit(); else btn.click();
+          });
+          li.appendChild(b);
+        }
+        ul.appendChild(li);
+      });
+      out.appendChild(ul);
+      say((hits.length > top.length ? "The " + top.length + " closest are shown: add a word to narrow it down. " : "") +
+          "Not the one you mean? Paste a link to its page, and we check the page itself.");
+    });
+  }
+
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
     var raw = input.value.trim();
     clearAnswers();
     out.replaceChildren();
-    if (!raw) { say("Paste a link to a funding call or a funder’s website."); return; }
+    if (!raw) { say("Paste a link to a funding call or a funder’s website, or type its name."); return; }
+    if (!ckLooksLink(raw)) { ckByName(raw); return; }
     var key = normUrl(raw);
     if (!key) { say(ERRORS.bad_url); return; }
     var host = key.split("/")[0];
@@ -1395,7 +1545,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.74.4 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.74.5 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="funding">Open calls</a></li>
