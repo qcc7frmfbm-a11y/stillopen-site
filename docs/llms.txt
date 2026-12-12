@@ -19,7 +19,7 @@ What makes it different:
 - [Check a call](https://stillopen.org/guide): how to check a call before you submit
 - [Statistics](https://stillopen.org/stats): how many calls, from which sources, by field and month
 - [Dataset](https://stillopen.org/dataset): download the data (CSV)
-- [Academic jobs](https://stillopen.org/jobs): 174 open PhD, postdoc, lecturer, professor and research positions from H-Net, AcademicTransfer, LINGUIST List and the lists we read, with filters by position, field, country, contract and deadline; facts and links to the original ads
+- [Academic jobs](https://stillopen.org/jobs): 170 open PhD, postdoc, lecturer, professor and research positions from H-Net, AcademicTransfer, LINGUIST List and the lists we read, with filters by position, field, country, contract and deadline; facts and links to the original ads
 - [Match for jobs](https://stillopen.org/match-jobs): open positions ranked by a research topic or abstract, in the browser
 - [Academic jobs in numbers](https://stillopen.org/stats-jobs): positions by month, field, country and source, and the job boards credited
 - [About](https://stillopen.org/about): who runs the site, where the calls come from, how they become cards and how predatory calls are kept out

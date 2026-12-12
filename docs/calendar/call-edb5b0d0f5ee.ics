@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-edb5b0d0f5ee@still-open
-DTSTAMP:20261212T154255Z
+DTSTAMP:20261212T155133Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: 1st Speech and Language Technologies Evaluation Workshop
