@@ -22,7 +22,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=aa94d199b5"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=22a99a3a2d"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Unsettling Familiarity in Community Health", "startDate": "2026-10-08", "endDate": "2026-10-09", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Oxford, United Kingdom", "address": {"@type": "PostalAddress", "addressLocality": "Oxford", "addressCountry": "United Kingdom"}}, "description": "Took place 8–9 October 2026 in Oxford, United Kingdom and online.", "url": "https://stillopen.org/call-35e50bb55103", "organizer": {"@type": "Organization", "name": "TORCH Medical Humanities Research Hub"}, "image": ["https://stillopen.org/og-call-35e50bb55103.png"]}</script>
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
@@ -76,7 +76,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   try { inside = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
   var gTab = document.querySelector('nav.tabs a[data-tab="guide"]');
   var ext = gTab && /[.]html$/.test(gTab.getAttribute("href") || "") ? ".html" : "";
-  if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash) {
+  if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash && !(window.performance && performance.getEntriesByType && (performance.getEntriesByType("navigation")[0] || {}).type === "back_forward")) {
     location.replace(JOURNAL_PAGE[seg] + ext);
     return;
   }
@@ -628,7 +628,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.75.5 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.75.6 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>

@@ -2508,23 +2508,17 @@ html:not(.so-off) .mtry > *{flex:none;white-space:nowrap}
   html:not(.so-off) .mtry:not(#_){-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);padding-right:24px}
 }
 
-/* 11.12.2026 (Dan): smooth switches. The selected pill of Conferences · Journals · Funding · Schools and of
-   Overview · Archive · Dataset slides from the old choice to the new one on the new page (a copy, .sn-lens, moves
-   with transform; the link's own pill is hidden only while it moves); Yes · Not yet · Closed slides on the page it
-   opens. Phone: the tab bar stays in place while the page changes (as on a computer). Off with Reduce motion. */
-html.sn-pend-k .sect-nav.kinds-nav > a[aria-current]:not(#_):not(#_),
-html.sn-pend-s .sect-nav:not(.kinds-nav) > a[aria-current]:not(#_):not(#_),
-.sect-nav.sn-ride > a[aria-current]:not(#_):not(#_) {
-  background: transparent; box-shadow: none; color: var(--muted);
-}
+/* 11.12.2026 (Dan), changed 12.12 ("the switch lags" on a computer): the selected pill of Conferences · Journals ·
+   Funding · Schools and of Overview · Archive · Dataset slides to the tapped choice at once on the page that is still
+   showing (a copy, .sn-lens, moves with transform only: translate + scaleX), then the next page opens with the pill
+   in place; nothing animates while the next page builds its list. Phone: the tab bar stays in place while the page
+   changes. Off with Reduce motion. */
+.sect-nav.sn-ride > a[aria-current]:not(#_):not(#_) { background: transparent; box-shadow: none; color: var(--muted); }
 .sect-nav.sn-ride > a { position: relative; z-index: 1; }
-.sect-nav > .sn-lens { position: absolute; left: 0; z-index: 0; pointer-events: none; will-change: transform; }
-.sect-nav > .sn-lens.sn-go { transition: transform .45s var(--lg-spring), width .45s var(--lg-spring); }
-html.sn-o0 #g-open::after { transform: none !important; transition: none !important; }
-html.sn-o1 #g-open::after { transform: translateX(calc(100% + 6px)) !important; transition: none !important; }
-html.sn-o2 #g-open::after { transform: translateX(calc(200% + 12px)) !important; transition: none !important; }
+.sect-nav > .sn-lens { position: absolute; left: 0; z-index: 0; pointer-events: none; transform-origin: 0 50%;
+                       will-change: transform; }
+.sect-nav > .sn-lens.sn-go { transition: transform .2s cubic-bezier(.25, .8, .3, 1); }
 @media (max-width: 480px) { html.vt .glassbar:not(#_) { view-transition-name: so-bar; } }
-@media (prefers-reduced-motion: reduce) { .sect-nav > .sn-lens.sn-go { transition: none; } }
 
 /* ---- Web app (11.12.2026): the Notifications block on Alerts and Bookmarks, the offline page ---- */
 #so-push .so-opts { display: flex; flex-direction: column; gap: 2px; margin: 6px 0 10px; }

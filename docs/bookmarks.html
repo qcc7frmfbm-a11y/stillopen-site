@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=aa94d199b5"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=22a99a3a2d"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
 <body data-page="bookmarks">
@@ -64,7 +64,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   try { inside = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
   var gTab = document.querySelector('nav.tabs a[data-tab="guide"]');
   var ext = gTab && /[.]html$/.test(gTab.getAttribute("href") || "") ? ".html" : "";
-  if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash) {
+  if (kind === "journals" && page === "conferences" && !inside && !location.search && !location.hash && !(window.performance && performance.getEntriesByType && (performance.getEntriesByType("navigation")[0] || {}).type === "back_forward")) {
     location.replace(JOURNAL_PAGE[seg] + ext);
     return;
   }
@@ -613,7 +613,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.75.5 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.75.6 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
@@ -1036,5 +1036,80 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <script>window.SO_TRK="tracker-data.json?v=c73425549b";</script><script src="tracker.js?v=094b2f25c7" defer></script>
 <script src="trk-note.js?v=3af61c64fc" data-d="trk-dl.json?v=af550dcb59" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
+<style>#bm-jobs .when .lbl { display: block; font-size: .78rem; color: var(--muted); }
+#bm-jobs .src-line { color: var(--muted); font-size: .85rem; margin: 4px 0 0; }</style>
+<script>/* Still Open: bookmarked positions on the bookmarks page (jobs.py, 12.12.2026). The Jobs page keeps them in
+   localStorage "saved-jobs" with their title, employer, deadline and address, so they show here also after the
+   position has left the list. */
+(function () {
+  var box = document.getElementById("bm-list");
+  if (!box || document.getElementById("bm-jobs")) return;
+  var have = [];
+  try { have = JSON.parse(localStorage.getItem("saved-jobs") || "[]"); } catch (e) {}
+  if (!Array.isArray(have)) have = [];
+  have = have.filter(function (x) { return x && typeof x.id === "string"; });
+  if (!have.length) return;
+  var ext = /[.]html$/.test(location.pathname) ? ".html" : "";
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var BM_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"/></svg>';
+  var now = new Date(), TODAY = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function valid(d) { return /^20\d\d-\d\d-\d\d$/.test(d || ""); }
+  function left(d) { return Math.round((Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) - TODAY) / 864e5); }
+  function load() {
+    try { var v = JSON.parse(localStorage.getItem("saved-jobs") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; }
+  }
+  function store(v) { try { localStorage.setItem("saved-jobs", JSON.stringify(v)); } catch (e) {} }
+  have.sort(function (a, b) {
+    var x = valid(a.d) ? left(a.d) : 1e5, y = valid(b.d) ? left(b.d) : 1e5;
+    if (x < 0) x = 1e6 - x; if (y < 0) y = 1e6 - y;  // closed ones last
+    return x - y;
+  });
+  var sec = el("section", "bm-group"); sec.id = "bm-jobs";
+  var h = el("h2", "bm-kind"); h.appendChild(document.createTextNode("Jobs ")); h.appendChild(el("span", "bm-n", String(have.length)));
+  sec.appendChild(h);
+  var open = el("a", "bm-open", "Open them on the Jobs list"); open.href = "jobs" + ext + "?view=bookmarks";
+  sec.appendChild(open);
+  have.forEach(function (x) {
+    var a = el("article", "entry is-job"), w = el("div", "when u-open"), body = el("div", "body");
+    if (valid(x.d)) {
+      var n = left(x.d);
+      if (n < 0) { w.className = "when u-closed"; w.appendChild(el("span", "lbl", "Closed")); }
+      else w.appendChild(el("span", "lbl", n === 0 ? "Last day" : n + (n === 1 ? " day left" : " days left")));
+      w.appendChild(el("span", "date", (+x.d.slice(8, 10)) + " " + MON[+x.d.slice(5, 7) - 1] + " " + x.d.slice(0, 4)));
+    } else {
+      w.appendChild(el("span", "lbl", "Deadline")); w.appendChild(el("span", "date", "not stated"));
+    }
+    var h2 = el("h2"), t = el(/^https?:\/\//.test(x.u || "") ? "a" : "span", "ttl", x.t || "A position");
+    if (t.tagName === "A") { t.href = x.u; t.target = "_blank"; t.rel = "noopener"; }
+    h2.appendChild(t); body.appendChild(h2);
+    if (x.e) body.appendChild(el("p", "ww", x.e));
+    if (x.s) body.appendChild(el("p", "src-line", "Source: " + x.s));
+    var b = el("button", "bm"); b.type = "button"; b.innerHTML = BM_SVG;
+    var sync = function () {
+      var on = load().some(function (y) { return y && y.id === x.id; }), tt = on ? "Remove bookmark" : "Bookmark this position";
+      b.setAttribute("aria-pressed", String(on)); b.title = tt; b.setAttribute("aria-label", tt);
+    };
+    b.addEventListener("click", function () {  // the card stays until the page is opened again: a slip is undone here
+      var v = load(), i = -1;
+      v.forEach(function (y, k) { if (y && y.id === x.id) i = k; });
+      if (i >= 0) v.splice(i, 1); else v.push(x);
+      store(v); sync();
+    });
+    sync();
+    a.appendChild(w); a.appendChild(body); a.appendChild(b);
+    sec.appendChild(a);
+  });
+  box.parentNode.insertBefore(sec, box.nextSibling);
+  // with no bookmarked call, the page's "You have no bookmarks yet" would stand above the bookmarked positions
+  function hideEmpty() {
+    box.querySelectorAll(".bm-empty, .bm-go").forEach(function (p) {
+      if (/no bookmarks yet/i.test(p.textContent) || p.classList.contains("bm-go")) p.hidden = true;
+    });
+  }
+  hideEmpty();
+  new MutationObserver(hideEmpty).observe(box, {childList: true});
+})();
+</script>
 </body>
 </html>

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-5eecaf906766@still-open
-DTSTAMP:20261212T141547Z
+DTSTAMP:20261212T144257Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Music and Artistic Research: Practices and Perspectives
