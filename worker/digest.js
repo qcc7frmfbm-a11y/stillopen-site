@@ -47,11 +47,12 @@ const MORE = { travel: "Travel support offered", free: "No registration fee",
 const JKINDS = ["Special issue", "Topical collection", "Regular issue", "Edited volume", "New journal"];
 const JMORE = { oa: "Open access", nofee: "No publication fee" };
 const INDEX_FILES = { conferences: "digest-index.json", journals: "digest-index-journals.json",
-                      schools: "digest-index-schools.json", funding: "digest-index-funding.json" };
+                      schools: "digest-index-schools.json", funding: "digest-index-funding.json",
+                      jobs: "digest-index-jobs.json" };  // jobs: 12.12.2026 (jobs.py writes it)
 // the kinds an email can have (09.12.2026), in the order of its sections; funding comes with its page
-const KIND_KEYS = ["conferences", "journals", "schools", "funding"];  // funding: 10.12.2026
+const KIND_KEYS = ["conferences", "journals", "schools", "funding", "jobs"];  // funding: 10.12.2026, jobs: 12.12.2026
 const KIND_NAME = { conferences: "Conference calls", journals: "Journal and book calls", schools: "Schools",
-                    funding: "Funding" };
+                    funding: "Funding", jobs: "Jobs" };
 const SMORE = { travel: "Scholarships or travel support", free: "No fee", junior: "Only for students / early-career" };
 // funding calls (10.12.2026): the filters of /funding (build_site.py FUNDING_STAGES, FUNDING_KINDS_PL)
 const FSTAGE = { undergraduate: "Undergraduates", masters: "Master’s students", phd_student: "PhD students",
@@ -59,6 +60,12 @@ const FSTAGE = { undergraduate: "Undergraduates", masters: "Master’s students"
                  mid_career: "Mid-career researchers", senior: "Senior researchers" };
 const FKIND = { research_grant: "Research grants", fellowship: "Fellowships", scholarship: "Scholarships",
                 travel_grant: "Travel grants", residency: "Residencies" };
+// jobs (12.12.2026): the filters of /jobs (jobs.py): kind of position, region or country, contract
+const JBLV = { p: "PhD positions", d: "Postdocs", f: "Lecturers and professors",
+               s: "Researchers, curators and archivists" };
+const JBCT = { permanent: "Permanent or tenure track", fixed: "Fixed term" };
+const JOB_FOOT = "Positions on Still Open are collected automatically from job boards and from the news of "
+  + "universities and societies. Always check the details in the employer’s ad.";
 // how often (06.12): prefs.every; subscriptions made before have none and get an email every two weeks
 const EVERY = { week: 7, "2weeks": 14, month: 30 };  // no "day": the Resend limit (06.12)
 const EVERY_TEXT = { week: "every week", "2weeks": "every two weeks", month: "every month" };
@@ -199,6 +206,18 @@ export function fundOk(c, f) {
   if (nat && n.length && n[0] !== "all" && n.indexOf(nat) < 0) return false;
   return true;
 }
+// jobs (12.12.2026): the filters of /jobs; what the ad does not say is left out once a choice is made (as on
+// /jobs). A region and a country are one choice: a position in any of them fits. The same code is in alerts.html
+// (jobs.py ALERTS_JOBS_JS)
+export function jobOk(c, f) {
+  f = f || {};
+  const has = a => !!(a && a.length);
+  if (has(f.lv) && !(c.lv || []).some(x => f.lv.indexOf(x) >= 0)) return false;
+  if ((has(f.reg) || has(f.cty)) && !((has(f.reg) && f.reg.indexOf(c.r) >= 0) ||
+                                      (has(f.cty) && f.cty.indexOf(c.c) >= 0))) return false;
+  if (has(f.ct) && f.ct.indexOf(c.ct) < 0) return false;
+  return true;
+}
 // follow (11.12.2026, Dan): only the calls of some organisers (org) or of some conferences by name (fol). A name is
 // compared without years, edition numbers, ordinals and "annual", so next year's edition comes too: every word of
 // a line must be in the call's title. An organiser line is a part of the organiser's name, whole words (journals:
@@ -251,6 +270,7 @@ export function followOk(c, fq, k) {
 // the open calls of one kind that fit the choice of that kind (kindPrefs)
 export function kindSelect(index, prefs, today, k) {
   const fq = followCompile(prefs);  // organisers and conferences (11.12.2026)
+  if (k === "jobs") return dgSelect(index, prefs, today).filter(c => jobOk(c, prefs.jb) && followOk(c, fq, k));
   if (k !== "funding") return dgSelect(index, prefs, today).filter(c => followOk(c, fq, k));
   const q = dgCompile(prefs, index), q0 = { ...q, disc: new Set() };
   return (index.calls || []).filter((c, i) => dgOpen(c, today) && dgPass(c, (c.d || []).length ? q : q0, i) &&
@@ -309,9 +329,10 @@ function strList(v, max, maxLen) {
 }
 export function cleanPrefs(p) {
   p = p && typeof p === "object" ? p : {};
-  const kinds = strList(p.kinds, 4, 20).filter(k => KIND_KEYS.includes(k));
+  const kinds = strList(p.kinds, 5, 20).filter(k => KIND_KEYS.includes(k));
   const j = p.j && typeof p.j === "object" ? p.j : {}, sc = p.s && typeof p.s === "object" ? p.s : {};
   const fd = p.f && typeof p.f === "object" ? p.f : {};  // funding (10.12.2026)
+  const jb = p.jb && typeof p.jb === "object" ? p.jb : {};  // jobs (12.12.2026)
   return {
     disc: strList(p.disc, 80, 80),
     fmt: strList(p.fmt, 3, 20).filter(x => FMT.includes(x)),
@@ -333,6 +354,8 @@ export function cleanPrefs(p) {
     f: { stage: strList(fd.stage, 8, 20).filter(x => own(FSTAGE, x)),
          kind: strList(fd.kind, 5, 20).filter(x => own(FKIND, x)),
          host: strList(fd.host, 30, 60), nat: strList(fd.nat, 1, 60) },
+    jb: { lv: strList(jb.lv, 4, 2).filter(x => own(JBLV, x)), reg: strList(jb.reg, 10, 40),
+          cty: strList(jb.cty, 80, 60), ct: strList(jb.ct, 2, 12).filter(x => own(JBCT, x)) },
   };
 }
 // the choice for one kind, in the shape the matching code takes (dgSelect): shared topics and keywords and the
@@ -341,6 +364,8 @@ export function kindPrefs(p, k) {
   const base = { disc: p.disc, kw: p.kw, every: p.every, org: p.org || [], fol: p.fol || [] };
   if (k === "journals") return { ...base, fmt: [], kind: p.j.kind, region: [], more: p.j.more };
   if (k === "schools") return { ...base, fmt: p.s.fmt, kind: [], region: p.s.region, more: p.s.more };
+  if (k === "jobs") return { ...base, fmt: [], kind: [], region: [], more: [],
+                             jb: p.jb || { lv: [], reg: [], cty: [], ct: [] } };  // 12.12.2026
   if (k === "funding") return { ...base, fmt: [], kind: [], region: [], more: [],
                                 f: p.f || { stage: [], kind: [], host: [], nat: [] } };
   return { ...base, fmt: p.fmt, kind: p.kind, region: p.region, more: p.more };
@@ -429,7 +454,7 @@ function prefsLines(p) {
   if ((p.fol || []).length) out.push(["Only these", p.fol.join("; ")]);
   // the filters of each kind; with the conference calls alone, as before 09.12 (no name of the kind)
   const pre = k => (only ? "" : { conferences: "Conferences: ", journals: "Journals: ", schools: "Schools: ",
-                                  funding: "Funding: " }[k]);
+                                  funding: "Funding: ", jobs: "Jobs: " }[k]);
   if (kinds.includes("conferences")) {
     if (p.fmt.length) out.push([pre("conferences") + "Format", p.fmt.join(", ")]);
     if (p.kind.length) out.push([pre("conferences") + "Type", p.kind.join(", ")]);
@@ -450,6 +475,11 @@ function prefsLines(p) {
     if (p.f.stage.length) out.push([pre("funding") + "Career stage", p.f.stage.map(k => FSTAGE[k]).join(", ")]);
     if (p.f.kind.length) out.push([pre("funding") + "Kind of money", p.f.kind.map(k => FKIND[k]).join(", ")]);
     if (p.f.host.length) out.push([pre("funding") + "Host country", p.f.host.join(", ")]);
+  }
+  if (kinds.includes("jobs") && p.jb) {  // 12.12.2026
+    if (p.jb.lv.length) out.push([pre("jobs") + "Kind of position", p.jb.lv.map(k => JBLV[k]).join(", ")]);
+    if (p.jb.reg.length || p.jb.cty.length) out.push([pre("jobs") + "Where", p.jb.reg.concat(p.jb.cty).join(", ")]);
+    if (p.jb.ct.length) out.push([pre("jobs") + "Contract", p.jb.ct.map(k => JBCT[k]).join(", ")]);
   }
   if (out.length === (only ? 0 : 1)) out.push(["Choices", only ? "All open calls" : "All open calls of these kinds"]);
   const often = EVERY_TEXT[everyOf(p)];
@@ -499,31 +529,44 @@ function siteFilterUrl(cfg, p, kind = "conferences") {
   // 09.12: the journal page reads no filters from its address; the schools page reads them as Open calls does
   if (kind === "journals") return `${cfg.site}/journals`;
   if (kind === "funding") return `${cfg.site}/funding`;  // 10.12.2026: the page reads no filters from its address
+  if (kind === "jobs") {  // 12.12.2026: /jobs ticks its boxes from these (jobs.py)
+    const q = new URLSearchParams(), jb = p.jb || {};
+    for (const v of jb.lv || []) q.append("lv", v);
+    for (const v of jb.reg || []) q.append("reg", v);
+    for (const v of jb.cty || []) q.append("cty", v);
+    for (const v of jb.ct || []) q.append("ct", v === "permanent" ? "p" : "f");
+    for (const v of p.disc || []) q.append("disc", v);
+    const s = q.toString();
+    return `${cfg.site}/jobs${s ? "?" + s : ""}`;
+  }
   const q = new URLSearchParams();
   for (const [k, list] of [["kind", p.kind], ["fmt", p.fmt], ["disc", p.disc], ["region", p.region], ["more", p.more]])
     for (const v of list) q.append(k, v);
   const s = q.toString();
   return `${cfg.site}/${kind === "schools" ? "schools" : ""}${s ? "?" + s : ""}`;
 }
-function googleCal(cfg, c) {
+// the address of an item: a call page, or a position's card on /jobs (12.12.2026)
+const itemUrl = (cfg, c, kind) => (kind === "jobs" || c._k === "jobs" ? `${cfg.site}/jobs#j-${c.id}`
+                                                                       : `${cfg.site}/call-${c.id}`);
+function googleCal(cfg, c, kind = "conferences") {
   const d = c.dl.replace(/-/g, "");
   const next = new Date(Date.parse(c.dl + "T00:00:00Z") + DAY_MS).toISOString().slice(0, 10).replace(/-/g, "");
   return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
     `&text=${encodeURIComponent("Deadline: " + c.t)}&dates=${d}/${next}` +
-    `&details=${encodeURIComponent(`${cfg.site}/call-${c.id}`)}`;
+    `&details=${encodeURIComponent(itemUrl(cfg, c, kind))}`;
 }
 function itemHtml(cfg, c, kind = "conferences") {
   const meta = [c.dl ? `Deadline ${shortDate(c.dl)}` : c.any ? "Applications any time" : "Deadline not given",
                 c.ww].filter(Boolean).join(" · ");
   // the journal and funding calls have no calendar file of their own (09.12, 10.12): Google only
   const cal = c.dl ? `<br><span style="font-size:13px;color:#6e6e73">Add the deadline to your calendar: ` +
-    (kind === "journals" || kind === "funding" ? "" :
+    (kind === "journals" || kind === "funding" || kind === "jobs" ? "" :
      `<a href="${esc(`${cfg.site}/calendar/call-${c.id}.ics`)}" style="color:#0066cc;white-space:nowrap">Apple / Outlook</a> · `) +
-    `<a href="${esc(googleCal(cfg, c))}" style="color:#0066cc">Google</a></span>` : "";
-  return `<li style="margin:0;padding:12px 0;border-top:1px solid #e5e5ea"><a href="${esc(`${cfg.site}/call-${c.id}`)}" style="color:#0066cc;font-weight:600;text-decoration:none">${esc(c.t)}</a><br>` +
+    `<a href="${esc(googleCal(cfg, c, kind))}" style="color:#0066cc">Google</a></span>` : "";
+  return `<li style="margin:0;padding:12px 0;border-top:1px solid #e5e5ea"><a href="${esc(itemUrl(cfg, c, kind))}" style="color:#0066cc;font-weight:600;text-decoration:none">${esc(c.t)}</a><br>` +
     `<span style="color:#3a3a3c">${esc(meta)}</span>${cal}</li>`;
 }
-const itemText = (cfg, c) => `- ${c.t}\n  ${[c.dl ? `Deadline ${shortDate(c.dl)}` : c.any ? "Applications any time" : "Deadline not given", c.ww].filter(Boolean).join(" · ")}\n  ${cfg.site}/call-${c.id}`;
+const itemText = (cfg, c, kind) => `- ${c.t}\n  ${[c.dl ? `Deadline ${shortDate(c.dl)}` : c.any ? "Applications any time" : "Deadline not given", c.ww].filter(Boolean).join(" · ")}\n  ${itemUrl(cfg, c, kind)}`;
 
 export function buildDigest(index, prefs, sentIds, today, cfg, k = "conferences") {
   const sel = kindSelect(index, prefs, today, k);  // funding: its own filters (10.12.2026)
@@ -553,8 +596,9 @@ export function digestEmail(cfg, row, prefs, d) {
   // 09.12: d.parts, a section for each kind (buildDigestKinds); a digest of one index (buildDigest) is one part
   const parts = d.parts || [{ k: "conferences", prefs, fresh: d.fresh, soon: d.soon }];
   const nf = parts.reduce((n, x) => n + x.fresh.length, 0), ns = parts.reduce((n, x) => n + x.soon.length, 0);
+  const jobsOnly = parts.every(x => x.k === "jobs");  // 12.12.2026: positions, not calls
   const subject = nf
-    ? `Still Open: ${nf} new call${nf === 1 ? "" : "s"} for you`
+    ? `Still Open: ${nf} ${jobsOnly ? "new position" : "new call"}${nf === 1 ? "" : "s"} for you`
     : `Still Open: ${ns} deadline${ns === 1 ? "" : "s"} coming up`;
   const since = row.last_sent ? `since ${shortDate(row.last_sent.slice(0, 10))}` : "that match your choices";
   const many = parts.filter(x => x.fresh.length || x.soon.length).length > 1;
@@ -571,9 +615,9 @@ export function digestEmail(cfg, row, prefs, d) {
     const h2 = many ? sub : head;
     if (many) { html += head(KIND_NAME[x.k]); text += `${KIND_NAME[x.k].toUpperCase()}\n\n`; }
     if (fresh.length) {
-      const nh = many ? (row.last_sent ? `New ${since}` : "New") : `New calls ${since}`;
+      const nh = many ? (row.last_sent ? `New ${since}` : "New") : `${jobsOnly ? "New positions" : "New calls"} ${since}`;
       html += h2(nh) + `<ul style="list-style:none;padding:0;margin:0">${fresh.map(c => itemHtml(cfg, c, x.k)).join("")}</ul>`;
-      text += `${nh.toUpperCase()}\n\n${fresh.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
+      text += `${nh.toUpperCase()}\n\n${fresh.map(c => itemText(cfg, c, x.k)).join("\n\n")}\n\n`;
       if (more > 0) {
         html += `<p>And ${more} more: <a href="${esc(all)}" style="color:#0066cc">see them on Still Open</a>.</p>`;
         text += `And ${more} more: ${all}\n\n`;
@@ -581,10 +625,10 @@ export function digestEmail(cfg, row, prefs, d) {
     }
     if (soon.length) {
       html += h2("Deadlines before your next email") + `<ul style="list-style:none;padding:0;margin:0">${soon.map(c => itemHtml(cfg, c, x.k)).join("")}</ul>`;
-      text += `DEADLINES BEFORE YOUR NEXT EMAIL\n\n${soon.map(c => itemText(cfg, c)).join("\n\n")}\n\n`;
+      text += `DEADLINES BEFORE YOUR NEXT EMAIL\n\n${soon.map(c => itemText(cfg, c, x.k)).join("\n\n")}\n\n`;
     }
   }
-  const foot = parts.every(x => x.k === "funding")  // 10.12.2026
+  const foot = jobsOnly ? JOB_FOOT : parts.every(x => x.k === "funding")  // 10.12.2026
     ? "Funding calls on Still Open are collected automatically and screened for signs of fake or predatory " +
       "offers. Always check the rules on the funder’s website."
     : `Calls on Still Open are collected automatically and screened for predatory ` +
@@ -635,7 +679,8 @@ export function kindsPrefsFromQuery(sp) {
                       fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"),
                       j: { kind: g("jkind"), more: g("jmore") },
                       s: { fmt: g("sfmt"), region: g("sregion"), more: g("smore") },
-                      f: { stage: g("fstage"), kind: g("fkind"), host: g("fhost"), nat: g("fnat") } });
+                      f: { stage: g("fstage"), kind: g("fkind"), host: g("fhost"), nat: g("fnat") },
+                      jb: { lv: g("jblv"), reg: g("jbreg"), cty: g("jbcty"), ct: g("jbct") } });  // jobs: 12.12.2026
 }
 function icsText(s) {
   return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,")
@@ -669,10 +714,11 @@ export function calendarIcs(cfg, calls, now, kind = "conferences") {
                  "X-WR-TIMEZONE:UTC", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"];
   for (const c of calls) {
     if (!c.dl) continue;
-    const link = `${cfg.site}/call-${c.id}`;
-    const desc = [`Submission deadline: ${c.t}`, c.ww, link,
+    const link = itemUrl(cfg, c, kind);
+    const desc = [`${c._k === "jobs" || kind === "jobs" ? "Application" : "Submission"} deadline: ${c.t}`, c.ww, link,
                   j || (mixed && c._k === "journals") ? "Always check the details on the journal's website."
                     : mixed && c._k === "funding" ? "Always check the rules on the funder's website."
+                    : mixed && c._k === "jobs" ? "Always check the details in the employer's ad."
                     : "Always check the details on the organizer's website."]
       .filter(Boolean).join("\n");
     lines.push("BEGIN:VEVENT", `UID:deadline-${c.id}@still-open`, `DTSTAMP:${stamp}`,
@@ -698,7 +744,7 @@ async function calendar(request, env, cfg, deps) {
     }
     const seen = new Set();
     calls = calls.filter(c => c.dl && !seen.has(c.id) && seen.add(c.id)).sort((a, b) => cmp(a.dl, b.dl));
-    if (kind === "schools" || kind === "funding") kind = "mixed";  // their wording is the mixed one
+    if (kind === "schools" || kind === "funding" || kind === "jobs") kind = "mixed";  // their wording is the mixed one
   } else {
     const index = await loadIndex(env, cfg, deps, kind);
     if (!index) return new Response("Calendar is not available right now", { status: 503 });

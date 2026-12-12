@@ -36,7 +36,8 @@ const ID = /^[0-9a-f]{12}$/;
 const PUSH_HOSTS = /^(?:fcm\.googleapis\.com|android\.googleapis\.com|updates\.push\.services\.mozilla\.com|push\.services\.mozilla\.com|web\.push\.apple\.com|[a-z0-9-]+\.notify\.windows\.com|[a-z0-9-]+\.push\.apple\.com)$/i;
 const KIND_WORD = { conferences: "conference", journals: "journal", schools: "school", funding: "funding" };
 const INDEX_FILES = { conferences: "digest-index.json", journals: "digest-index-journals.json",
-                      schools: "digest-index-schools.json", funding: "digest-index-funding.json" };
+                      schools: "digest-index-schools.json", funding: "digest-index-funding.json",
+                      jobs: "digest-index-jobs.json" };  // jobs: 12.12.2026
 
 // ---------- small helpers ----------
 const enc = new TextEncoder();
@@ -272,12 +273,19 @@ export function newsNote(fresh, badge) {
   if (!fresh.length) return null;
   if (fresh.length === 1) {
     const [id, title, k] = fresh[0];
+    if (k === "jobs")  // 12.12.2026: a position is a card on /jobs
+      return { title: "A new position fits your filters", body: title, url: `/jobs#j-${id}`, tag: "so-news", badge };
     return { title: `A new ${KIND_WORD[k] || ""} call fits your filters`.replace("  ", " "), body: title,
              url: `/call-${id}`, tag: "so-news", badge };
   }
-  return { title: `${fresh.length} new calls fit your filters`,
+  // 12.12.2026: positions open /jobs; with calls too, the list of new calls (positions have no call page)
+  const calls = fresh.filter(x => x[2] !== "jobs"), nj = fresh.length - calls.length;
+  if (!calls.length)
+    return { title: `${nj} new positions fit your filters`, body: fresh.slice(0, 3).map(x => x[1]).join(" · "),
+             url: "/jobs", tag: "so-news", badge };
+  return { title: nj ? `${fresh.length} new calls and positions fit your filters` : `${fresh.length} new calls fit your filters`,
            body: fresh.slice(0, 3).map(x => x[1]).join(" · "),
-           url: "/bookmarks?new=1&calls=" + fresh.slice(0, 60).map(x => x[0]).join(","), tag: "so-news", badge };
+           url: "/bookmarks?new=1&calls=" + calls.slice(0, 60).map(x => x[0]).join(","), tag: "so-news", badge };
 }
 // new calls that fit: the open calls of the chosen kinds minus those seen; seen === null: the first run after the
 // filters were set, which only records what is there now
