@@ -3,14 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-a9ca13634a3a@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Entrepreneuses des sciences et des techniques en Europe e
  t dans ses prolongements impériaux (XVIe-XVIIIe siècle)
-DESCRIPTION:Event: 15 January 2027\nCity: Nantes\nFormat: In person\nhttps:
- //sfhstnantes2027.sciencesconf.org/774460\nAlways check the details on the
-  organizer's website.
+DESCRIPTION:City: Nantes\nFormat: In person\nhttps://sfhstnantes2027.scienc
+ esconf.org/774460\nAlways check the details on the organizer's website.
 URL:https://sfhstnantes2027.sciencesconf.org/774460
 BEGIN:VALARM
 ACTION:DISPLAY

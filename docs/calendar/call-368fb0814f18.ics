@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-368fb0814f18@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: La paix retrouvée\, comment relever les architectures mi
  litaires ? Réparations\, reconstructions et modernisations de l’Antiqui
  té à nos jours
-DESCRIPTION:Event: 1 April 2027\nCity: Paris\nFormat: In person\nhttps://ca
- lenda.org/1448992\nAlways check the details on the organizer's website.
+DESCRIPTION:City: Paris\nFormat: In person\nhttps://calenda.org/1448992\nAl
+ ways check the details on the organizer's website.
 URL:https://calenda.org/1448992
 BEGIN:VALARM
 ACTION:DISPLAY

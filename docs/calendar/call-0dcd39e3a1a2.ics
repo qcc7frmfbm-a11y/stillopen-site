@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-0dcd39e3a1a2@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Imaginer la pensée\, penser les imaginaires. Fictions\, 

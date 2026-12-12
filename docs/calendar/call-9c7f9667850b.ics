@@ -3,17 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-9c7f9667850b@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Sensory Systems: Interoception and Exteroception
 DESCRIPTION:Event: 18–21 January 2027\nCity: Keystone\, CO\nFormat: In pe
- rson\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat
- =737a30664d792f674a543461706b5a486653773830432f446537426f2b5055677a4d536b4
- 55345464f316b3d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=73
- 7a30664d792f674a543461706b5a486653773830432f446537426f2b5055677a4d536b4553
- 45464f316b3d
+ rson\nhttps://www.keystonesymposia.org/conferences/conference-listing/meet
+ ing/J32027\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J32027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

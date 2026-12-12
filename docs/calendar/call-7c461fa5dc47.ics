@@ -3,18 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-7c461fa5dc47@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline: Cardiometabolism and Interorgan Crosstalk: Novel Mechanis
  ms and Therapies
 DESCRIPTION:Event: 16–19 February 2027\nCity: Breckenridge\nFormat: In pe
- rson\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat
- =32334f5858716168694230743478476d436665436a6c766a78696f4b514f7833694a35656
- e6459645845513d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=32
- 334f5858716168694230743478476d436665436a6c766a78696f4b514f7833694a35656e64
- 59645845513d
+ rson\nhttps://www.keystonesymposia.org/conferences/conference-listing/meet
+ ing/B22027\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /B22027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

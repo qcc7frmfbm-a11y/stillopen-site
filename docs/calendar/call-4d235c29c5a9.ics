@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-4d235c29c5a9@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Poétique de la surimpression au cinéma et à la télév
  ision
-DESCRIPTION:Event: 1 March 2027\nFormat: In person\nhttps://rirra21.www.ump
- v.fr/fr/news/aac-je-poetique-de-la-surimpression-au-cinema-et-la-televisio
- n\nAlways check the details on the organizer's website.
+DESCRIPTION:Format: In person\nhttps://rirra21.www.umpv.fr/fr/news/aac-je-p
+ oetique-de-la-surimpression-au-cinema-et-la-television\nAlways check the d
+ etails on the organizer's website.
 URL:https://rirra21.www.umpv.fr/fr/news/aac-je-poetique-de-la-surimpression
  -au-cinema-et-la-television
 BEGIN:VALARM

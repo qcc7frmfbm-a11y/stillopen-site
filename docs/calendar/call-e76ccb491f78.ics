@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-e76ccb491f78@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Les temps sociaux à l'épreuve des transformations conte
  mporaines
-DESCRIPTION:Event: 30 December 2026\nhttps://calenda.org/1449731\nAlways ch
- eck the details on the organizer's website.
+DESCRIPTION:https://calenda.org/1449731\nAlways check the details on the or
+ ganizer's website.
 URL:https://calenda.org/1449731
 BEGIN:VALARM
 ACTION:DISPLAY

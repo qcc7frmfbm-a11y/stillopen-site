@@ -3,18 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-0d31ba3e72a8@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Cancer Neuroscience: Neural Mechanisms as Therapeutic Tar
  gets in Cancer
 DESCRIPTION:Event: 21–24 February 2027\nCity: Keystone\nFormat: Hybrid\nh
- ttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=354d49
- 775a483673534a496a615152634635384639686d6238464a516f315a48706951587753784e
- 39696b3d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=35
- 4d49775a483673534a496a615152634635384639686d6238464a516f315a48706951587753
- 784e39696b3d
+ ttps://www.keystonesymposia.org/conferences/conference-listing/meeting/B52
+ 027\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /B52027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

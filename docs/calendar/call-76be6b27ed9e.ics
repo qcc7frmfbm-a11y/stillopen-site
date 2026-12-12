@@ -3,17 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-76be6b27ed9e@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Tissue and Spatial Immunology
 DESCRIPTION:Event: 15–18 February 2027\nCity: Banff\nFormat: Hybrid\nhttp
- s://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=316b626b3
- 2794741594f415461726e2f504c37415533594649367574435466627743336a49614d4c455
- 1553d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=31
- 6b626b32794741594f415461726e2f504c37415533594649367574435466627743336a4961
- 4d4c4551553d
+ s://www.keystonesymposia.org/conferences/conference-listing/meeting/K52027
+ \nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K52027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open – deadlines: Medical and health sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-fa1991c13e0d@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: International SynAGE Conference on Healthy Ageing
@@ -20,7 +20,7 @@ URL:http://rtg2413.med.ovgu.de/isync2
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-131a5b5652bb@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Joint ICTP-IAEA Workshop on Dose Management Systems: from
@@ -33,22 +33,8 @@ TRANSP:TRANSPARENT
 URL:https://indico.ictp.it/event/11421
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-67a24f43c765@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Deadline: Cell & Developmental Biology of Xenopus: Gene Discovery &
-  Disease
-DESCRIPTION:Submission deadline: Cell & Developmental Biology of Xenopus: G
- ene Discovery & Disease\nEvent: 6–20 April 2027\nCity: Cold Spring Harbo
- r\nFormat: In person\nhttps://meetings.cshl.edu/courses.aspx?course=c-xeno
- \nAlways check the details on the organizer's website.
-TRANSP:TRANSPARENT
-URL:https://meetings.cshl.edu/courses.aspx?course=c-xeno
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-e24b8ee5e4cb@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: 2027 Injury Prevention Research Summit
@@ -61,106 +47,94 @@ URL:https://injurycenter.umich.edu/2027-injury-prevention-research-summit/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6c6f2ebdd52c@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Innate Immunity: Molecular Mechanisms\, Diseases & Therap
  eutics
 DESCRIPTION:Submission deadline: Innate Immunity: Molecular Mechanisms\, Di
  seases & Therapeutics\nEvent: 11–14 January 2027\nCity: Banff\nFormat: I
- n person\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx
- ?aat=524b4c697878374e4d63584561535666635536515432303458446f3151364e4c4e626
- 66f4558325745586b3d\nAlways check the details on the organizer's website.
+ n person\nhttps://www.keystonesymposia.org/conferences/conference-listing/
+ meeting/J12027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=52
- 4b4c697878374e4d63584561535666635536515432303458446f3151364e4c4e62666f4558
- 325745586b3d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J12027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8026a35caba5@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: T Cells: From Basic Biology to Therapeutic Applications
 DESCRIPTION:Submission deadline: T Cells: From Basic Biology to Therapeutic
   Applications\nEvent: 11–14 January 2027\nCity: Banff\nFormat: In person
- \nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=537
- 578325573766c6a344e37585174356e65367841544173613030656d2f76335568677433386
- a4f44346b3d\nAlways check the details on the organizer's website.
+ \nhttps://www.keystonesymposia.org/conferences/conference-listing/meeting/
+ J22027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=53
- 7578325573766c6a344e37585174356e65367841544173613030656d2f7633556867743338
- 6a4f44346b3d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J22027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-58475c6019d3@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Neurobiology of Appetite Control
 DESCRIPTION:Submission deadline: Neurobiology of Appetite Control\nEvent: 1
- 8–21 January 2027\nCity: Keystone\, CO\nFormat: In person\nhttps://keyst
- onesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=31485a68546d662f41
- 6e697a5133587257332b766d5977775a77424d6848724547795a4676564d686263303d\nAl
- ways check the details on the organizer's website.
+ 8–21 January 2027\nCity: Keystone\, CO\nFormat: In person\nhttps://www.k
+ eystonesymposia.org/conferences/conference-listing/meeting/J42027\nAlways 
+ check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=31
- 485a68546d662f416e697a5133587257332b766d5977775a77424d6848724547795a467656
- 4d686263303d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J42027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9c7f9667850b@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Sensory Systems: Interoception and Exteroception
 DESCRIPTION:Submission deadline: Sensory Systems: Interoception and Exteroc
  eption\nEvent: 18–21 January 2027\nCity: Keystone\, CO\nFormat: In perso
- n\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=73
- 7a30664d792f674a543461706b5a486653773830432f446537426f2b5055677a4d536b4553
- 45464f316b3d\nAlways check the details on the organizer's website.
+ n\nhttps://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J32027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=73
- 7a30664d792f674a543461706b5a486653773830432f446537426f2b5055677a4d536b4553
- 45464f316b3d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J32027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a7ed7a963573@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Neural Plasticity and Recovery after Traumatic CNS Injury
   & Stroke
 DESCRIPTION:Submission deadline: Neural Plasticity and Recovery after Traum
  atic CNS Injury & Stroke\nEvent: 19–22 January 2027\nCity: Breckenridge\
- nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/reg
- ister.aspx?aat=4d5769434f3635444b59795a54464d746a4c4d4c4551726358717155484
- d412b585163714e344f455678383d\nAlways check the details on the organizer's
-  website.
+ nFormat: In person\nhttps://www.keystonesymposia.org/conferences/conferenc
+ e-listing/meeting/J62027\nAlways check the details on the organizer's webs
+ ite.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4d
- 5769434f3635444b59795a54464d746a4c4d4c4551726358717155484d412b585163714e34
- 4f455678383d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J62027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c3a3822c33b4@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Neurodevelopmental Disorders: Mechanisms and Therapeutics
 DESCRIPTION:Submission deadline: Neurodevelopmental Disorders: Mechanisms a
  nd Therapeutics\nEvent: 19–22 January 2027\nCity: Breckenridge\nFormat: 
- In person\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.asp
- x?aat=6d47515a544d555a4c532b36314b452b6f77636a596b7570745842554c385441434e
- 4572596d6c6978556f3d\nAlways check the details on the organizer's website.
+ In person\nhttps://www.keystonesymposia.org/conferences/conference-listing
+ /meeting/J52027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=6d
- 47515a544d555a4c532b36314b452b6f77636a596b7570745842554c385441434e4572596d
- 6c6978556f3d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J52027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-616d32b59998@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Collaborating Frontiers
@@ -172,25 +146,23 @@ URL:https://www.imsi.institute/activities/collaborating-frontiers/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-da6a88a24836@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Cancer Immunotherapy: Bridging Basic Research and Clinica
  l Translation
 DESCRIPTION:Submission deadline: Cancer Immunotherapy: Bridging Basic Resea
  rch and Clinical Translation\nEvent: 24–27 January 2027\nCity: Breckenri
- dge\nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/prod/emc00
- /register.aspx?aat=7438373750396943586d50776d6449694c7276307758342b3048717
- 54a6c2b6e5279527354422f484176513d\nAlways check the details on the organiz
- er's website.
+ dge\nFormat: In person\nhttps://www.keystonesymposia.org/conferences/confe
+ rence-listing/meeting/A12027\nAlways check the details on the organizer's 
+ website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=74
- 38373750396943586d50776d6449694c7276307758342b304871754a6c2b6e527952735442
- 2f484176513d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /A12027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2fcffdb2222c@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Call for Symposia for K-Brain 2027
@@ -202,61 +174,54 @@ URL:https://www.ksbns.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-53c1474157ee@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Reimagining Diabetes: From Molecular Mechanisms to Transf
  ormative Therapies
 DESCRIPTION:Submission deadline: Reimagining Diabetes: From Molecular Mecha
  nisms to Transformative Therapies\nEvent: 1–4 February 2027\nCity: Keyst
- one\, CO\nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/prod/
- emc00/register.aspx?aat=513644713773776648426245494b444144536c5542504a7952
- 385565786d6f55425a3567456e66624a4a673d\nAlways check the details on the or
- ganizer's website.
+ one\, CO\nFormat: In person\nhttps://www.keystonesymposia.org/conferences/
+ conference-listing/meeting/A32027\nAlways check the details on the organiz
+ er's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=51
- 3644713773776648426245494b444144536c5542504a7952385565786d6f55425a3567456e
- 66624a4a673d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /A32027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-ecf29a53c65e@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Global Virome in Health and Disease: From Individuals to 
  Ecosystems
 DESCRIPTION:Submission deadline: Global Virome in Health and Disease: From 
  Individuals to Ecosystems\nEvent: 1–4 February 2027\nCity: Geneva\nForma
- t: In person\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.
- aspx?aat=782f45645a544e717159773435717a6f707a4d613769414d58797956576450515
- 84748754d6f4f487972383d\nAlways check the details on the organizer's websi
- te.
+ t: In person\nhttps://www.keystonesymposia.org/conferences/conference-list
+ ing/meeting/K12027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=78
- 2f45645a544e717159773435717a6f707a4d613769414d5879795657645051584748754d6f
- 4f487972383d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K12027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aadf4e0c434a@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Vector-Pathogen Interactions: From Vector Biology to Inno
  vative Control Strategies (K2)
 DESCRIPTION:Submission deadline: Vector-Pathogen Interactions: From Vector 
  Biology to Innovative Control Strategies (K2)\nEvent: 1–4 February 2027\
- nCity: Geneva\nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/
- prod/emc00/register.aspx?aat=42383654457875704243626c625031513877704559653
- 75a743574616358355074364156622f30322b63633d\nAlways check the details on t
- he organizer's website.
+ nCity: Geneva\nFormat: In person\nhttps://www.keystonesymposia.org/confere
+ nces/conference-listing/meeting/K22027\nAlways check the details on the or
+ ganizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=42
- 383654457875704243626c62503151387770455965375a743574616358355074364156622f
- 30322b63633d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K22027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-52a77b29223e@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Targeting proteolysis at the membrane: mechanisms\, funct
@@ -269,38 +234,8 @@ TRANSP:TRANSPARENT
 URL:https://meetings.embo.org/event/27-proteolysis
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-4648ce123798@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Deadline: Spectral flow cytometry: principles\, hands on\, and data
-  analysis
-DESCRIPTION:Submission deadline: Spectral flow cytometry: principles\, hand
- s on\, and data analysis\nEvent: 15–19 March 2027\nCity: Amsterdam\nForm
- at: In person\nhttps://meetings.embo.org/event/27-flow-cytometry\nAlways c
- heck the details on the organizer's website.
-TRANSP:TRANSPARENT
-URL:https://meetings.embo.org/event/27-flow-cytometry
-END:VEVENT
-BEGIN:VEVENT
-UID:deadline-f62b425e591a@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Deadline: Biological surfaces and interfaces: applications\, challe
- nges\, and opportunities across disciplines
-DESCRIPTION:Submission deadline: Biological surfaces and interfaces: applic
- ations\, challenges\, and opportunities across disciplines\nEvent: 20–25
-  June 2027\nCity: Sant Feliu de Guixols\nFormat: In person\nhttps://www.fe
- bs.org/events/advanced-courses/febs-youth-travel-fund-grants\nAlways check
-  the details on the organizer's website.
-TRANSP:TRANSPARENT
-URL:https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
- nts
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-8d55a7a5a077@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: FENS Regional Meeting 2027
@@ -312,23 +247,21 @@ URL:https://frm2027.org/abstracts
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-cb56a1b163c5@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Drug Delivery to the Brain
 DESCRIPTION:Submission deadline: Drug Delivery to the Brain\nEvent: 15–18
-  February 2027\nCity: Banff\nFormat: Hybrid\nhttps://keystonesymposia.unge
- rboeck.net/prod/emc00/register.aspx?aat=4e37792f664e646155506d4e5239504f49
- 75777231594b497564736932425074684a466235797554456a513d\nAlways check the d
- etails on the organizer's website.
+  February 2027\nCity: Banff\nFormat: Hybrid\nhttps://www.keystonesymposia.
+ org/conferences/conference-listing/meeting/B32027\nAlways check the detail
+ s on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4e
- 37792f664e646155506d4e5239504f4975777231594b497564736932425074684a46623579
- 7554456a513d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /B32027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d3f1efdf4702@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Brain Barriers
@@ -340,74 +273,66 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=bbb
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-6c19f44611b4@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Single Cell Biology: Expanding Potential Across Diseases
 DESCRIPTION:Submission deadline: Single Cell Biology: Expanding Potential A
  cross Diseases\nEvent: 15–18 February 2027\nCity: Banff\nFormat: In pers
- on\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=5
- 938757a392f4134556e7574397772517336464d5867524962432f6c4665784a7971624f307
- 06b413479733d\nAlways check the details on the organizer's website.
+ on\nhttps://www.keystonesymposia.org/conferences/conference-listing/meetin
+ g/K62027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=59
- 38757a392f4134556e7574397772517336464d5867524962432f6c4665784a7971624f3070
- 6b413479733d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K62027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-76be6b27ed9e@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Tissue and Spatial Immunology
 DESCRIPTION:Submission deadline: Tissue and Spatial Immunology\nEvent: 15
- –18 February 2027\nCity: Banff\nFormat: Hybrid\nhttps://keystonesymposia
- .ungerboeck.net/prod/emc00/register.aspx?aat=316b626b32794741594f415461726
- e2f504c37415533594649367574435466627743336a49614d4c4551553d\nAlways check 
- the details on the organizer's website.
+ –18 February 2027\nCity: Banff\nFormat: Hybrid\nhttps://www.keystonesymp
+ osia.org/conferences/conference-listing/meeting/K52027\nAlways check the d
+ etails on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=31
- 6b626b32794741594f415461726e2f504c37415533594649367574435466627743336a4961
- 4d4c4551553d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K52027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-7c461fa5dc47@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline: Cardiometabolism and Interorgan Crosstalk: Novel Mechanis
  ms and Therapies
 DESCRIPTION:Submission deadline: Cardiometabolism and Interorgan Crosstalk:
   Novel Mechanisms and Therapies\nEvent: 16–19 February 2027\nCity: Breck
- enridge\nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/prod/e
- mc00/register.aspx?aat=32334f5858716168694230743478476d436665436a6c766a786
- 96f4b514f7833694a35656e6459645845513d\nAlways check the details on the org
- anizer's website.
+ enridge\nFormat: In person\nhttps://www.keystonesymposia.org/conferences/c
+ onference-listing/meeting/B22027\nAlways check the details on the organize
+ r's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=32
- 334f5858716168694230743478476d436665436a6c766a78696f4b514f7833694a35656e64
- 59645845513d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /B22027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8f8013b02cd4@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Emerging Cell Therapies: A New Era of Regenerative Medici
  ne
 DESCRIPTION:Submission deadline: Emerging Cell Therapies: A New Era of Rege
  nerative Medicine\nEvent: 21–24 February 2027\nCity: Monte Carlo\nFormat
- : Hybrid\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx
- ?aat=55665479637a764476734c48795a497a337a76676e316d3246694b554a6f456f587a5
- 953324d6e4a316c383d\nAlways check the details on the organizer's website.
+ : Hybrid\nhttps://www.keystonesymposia.org/conferences/conference-listing/
+ meeting/B42027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=55
- 665479637a764476734c48795a497a337a76676e316d3246694b554a6f456f587a5953324d
- 6e4a316c383d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /B42027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-9a958fbb2142@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Microglia in health and disease
@@ -420,7 +345,7 @@ URL:https://meetings.embo.org/event/27-microglia
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-26f30a6ec656@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: The Future of Recovery Studies
@@ -432,7 +357,7 @@ URL:https://sites.utu.fi/readingrecovery/workshop/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8244d3a0c3a6@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: EDT 2027
@@ -444,25 +369,23 @@ URL:https://ifac-control.org/conferences/edt-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0d31ba3e72a8@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Cancer Neuroscience: Neural Mechanisms as Therapeutic Tar
  gets in Cancer
 DESCRIPTION:Submission deadline: Cancer Neuroscience: Neural Mechanisms as 
  Therapeutic Targets in Cancer\nEvent: 21–24 February 2027\nCity: Keyston
- e\nFormat: Hybrid\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/regi
- ster.aspx?aat=354d49775a483673534a496a615152634635384639686d6238464a516f31
- 5a48706951587753784e39696b3d\nAlways check the details on the organizer's 
- website.
+ e\nFormat: Hybrid\nhttps://www.keystonesymposia.org/conferences/conference
+ -listing/meeting/B52027\nAlways check the details on the organizer's websi
+ te.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=35
- 4d49775a483673534a496a615152634635384639686d6238464a516f315a48706951587753
- 784e39696b3d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /B52027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-b863d0889bf1@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Lymphatic tissues and germinal centres in immune reaction
@@ -476,7 +399,7 @@ URL:https://meetings.embo.org/event/27-lymph-tissues
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-31dd47cddf7c@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Conservation and Contagion: Nature Protection\, Biodivers
@@ -491,41 +414,36 @@ URL:https://conserveglobalhealth.org/s/conserving-global-health/page/home
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-5a1b0330f449@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Computational Drug Discovery: Tools Across the Translatio
  nal Pipeline
 DESCRIPTION:Submission deadline: Computational Drug Discovery: Tools Across
   the Translational Pipeline\nEvent: 22–25 February 2027\nCity: Banff\nFo
- rmat: Hybrid\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.
- aspx?aat=48485a6a6b5462762f477a6c30552b6b6254757865365752717278714a4665565
- 57371762b486750322b513d\nAlways check the details on the organizer's websi
- te.
+ rmat: Hybrid\nhttps://www.keystonesymposia.org/conferences/conference-list
+ ing/meeting/K82027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=48
- 485a6a6b5462762f477a6c30552b6b6254757865365752717278714a466556557371762b48
- 6750322b513d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K82027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-2919d2601aab@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Tuberculosis: Basic Science Addressing Clinical Needs
 DESCRIPTION:Submission deadline: Tuberculosis: Basic Science Addressing Cli
  nical Needs\nEvent: 1–4 March 2027\nCity: London\nFormat: Hybrid\nhttps:
- //keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=39436b2b6d7
- 14172414c524553516776754674553173545867484769575a78304a77674131627a6879524
- d3d\nAlways check the details on the organizer's website.
+ //www.keystonesymposia.org/conferences/conference-listing/meeting/C12027\n
+ Always check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=39
- 436b2b6d714172414c524553516776754674553173545867484769575a78304a7767413162
- 7a6879524d3d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /C12027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-cd9b22b0ee45@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: Fibrosis Frontiers: From Basic Mechanisms to Precision Th
@@ -540,56 +458,50 @@ URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-79a441846f3b@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: Metabolic Approaches to Chronic Liver Disease
 DESCRIPTION:Submission deadline: Metabolic Approaches to Chronic Liver Dise
- ase\nEvent: 1–4 March 2027\nCity: Keystone\nFormat: In person\nhttps://k
- eystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=535165322b744f
- 46617232386e6a6b61674839637376726f6b473733327a5976576b45456359516a4d47673d
- \nAlways check the details on the organizer's website.
+ ase\nEvent: 1–4 March 2027\nCity: Keystone\nFormat: In person\nhttps://w
+ ww.keystonesymposia.org/conferences/conference-listing/meeting/L22027\nAlw
+ ays check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=53
- 5165322b744f46617232386e6a6b61674839637376726f6b473733327a5976576b45456359
- 516a4d47673d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L22027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-8039bf367988@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Somatic Mosaicism in Human Development\, Aging\, and Dise
  ases
 DESCRIPTION:Submission deadline: Somatic Mosaicism in Human Development\, A
  ging\, and Diseases\nEvent: 7–10 March 2027\nCity: Vancouver\nFormat: Hy
- brid\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat
- =4253743059306b7735594a703670747747495074356159747a4e3238396d6e62567539383
- 44651476671453d\nAlways check the details on the organizer's website.
+ brid\nhttps://www.keystonesymposia.org/conferences/conference-listing/meet
+ ing/L32027\nAlways check the details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=42
- 53743059306b7735594a703670747747495074356159747a4e3238396d6e62567539383446
- 51476671453d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L32027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-d1a6555dde62@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Early Life Immunity and Tolerance
 DESCRIPTION:Submission deadline: Early Life Immunity and Tolerance\nEvent: 
- 7–10 March 2027\nCity: Banff\nFormat: In person\nhttps://keystonesymposi
- a.ungerboeck.net/prod/emc00/register.aspx?aat=75434e63673743685439465a347a
- 6f3831717651692b57772f6d624a354573373951373470452f624830303d\nAlways check
-  the details on the organizer's website.
+ 7–10 March 2027\nCity: Banff\nFormat: In person\nhttps://www.keystonesym
+ posia.org/conferences/conference-listing/meeting/L52027\nAlways check the 
+ details on the organizer's website.
 TRANSP:TRANSPARENT
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=75
- 434e63673743685439465a347a6f3831717651692b57772f6d624a35457337395137347045
- 2f624830303d
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L52027
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e70dc8ebd823@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Mechanisms of Metabolic Signaling
@@ -602,7 +514,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=metab
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4a083f236ed1@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Deadline: Next generation cancer immunotherapy targets
@@ -615,21 +527,8 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSehwEBH8grbMK9t0PbXcx8j3w3jJmB
  DRTv5RbgzQzAoKhM1Sw/viewform
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-89e025b8dd6a@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:Deadline: Pancreatic Cancer
-DESCRIPTION:Submission deadline: Pancreatic Cancer\nEvent: 7–14 June 2027
- \nCity: Cold Spring Harbor\nFormat: In person\nhttps://meetings.cshl.edu/c
- ourses.aspx?course=c-pancan\nAlways check the details on the organizer's w
- ebsite.
-TRANSP:TRANSPARENT
-URL:https://meetings.cshl.edu/courses.aspx?course=c-pancan
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-c1bde1f36811@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: XXI Meeting of the Spanish Society for Neuroscience (SENC
@@ -643,7 +542,7 @@ URL:http://www.senc.es
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e4b694ede3f1@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Deadline: In vitro immunology: Advanced multicellular models across
@@ -657,34 +556,8 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSe5ka2UvBklFThud96izlp9qvA2S-t
  _NWcwjCxxmQ0En0L7wQ/viewform
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-b266caa74e62@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
-SUMMARY:Deadline: Autism Spectrum Disorders
-DESCRIPTION:Submission deadline: Autism Spectrum Disorders\nEvent: 21–28 
- July 2027\nCity: Cold Spring Harbor\nFormat: In person\nhttps://meetings.c
- shl.edu/courses.aspx?course=c-autism\nAlways check the details on the orga
- nizer's website.
-TRANSP:TRANSPARENT
-URL:https://meetings.cshl.edu/courses.aspx?course=c-autism
-END:VEVENT
-BEGIN:VEVENT
-UID:deadline-ead1ada13c07@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
-SUMMARY:Deadline: Neuroscience of Addiction
-DESCRIPTION:Submission deadline: Neuroscience of Addiction\nEvent: 28 July 
- – 4 August 2027\nCity: Cold Spring Harbor\nFormat: In person\nhttps://me
- etings.cshl.edu/courses.aspx?course=c-drug\nAlways check the details on th
- e organizer's website.
-TRANSP:TRANSPARENT
-URL:https://meetings.cshl.edu/courses.aspx?course=c-drug
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-f82e0b87cfae@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: 29. Internationale Konferenz für Pflegephilosophie
@@ -696,7 +569,7 @@ URL:https://ipons2027.com/de/
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-a1a96e394d82@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline: Bridging the gap between clinical and academic immunologi
@@ -712,7 +585,7 @@ URL:https://www.immunology.org/events/bridging-gap-between-clinical-and-aca
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4e7864cc2ded@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline: AI x BIO
@@ -725,7 +598,7 @@ URL:https://eventswcs.eventsair.com/ai-x-bio-2027/registration
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-348723e92755@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Deadline: Advances in Brain Tumor Research & Therapy
@@ -738,7 +611,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=btumor
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-532df2e251ee@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Deadline: The Brain Conference on Decoding Somatosensory Ganglia: F
@@ -755,7 +628,7 @@ URL:https://www.fens.org/news-activities/fens-and-societies-calendar/meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-e55ae95188d7@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Deadline: Microbial Pathogenesis & Host Response
@@ -768,7 +641,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=host
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-0d064e414af9@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Deadline: Mitochondria & Brain Energetics in Neurodevelopment & Dis
@@ -784,7 +657,7 @@ URL:https://fusion-conferences.com/conference/221?tab=synopsis&utm_source=F
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-54155985e118@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Deadline: Biology of Cancer: Microenvironment & Metastasis
@@ -796,21 +669,8 @@ TRANSP:TRANSPARENT
 URL:https://meetings.cshl.edu/meetings.aspx?meet=tumbio
 END:VEVENT
 BEGIN:VEVENT
-UID:deadline-8f9ef72a09e9@still-open
-DTSTAMP:20261212T135646Z
-DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270717
-SUMMARY:Deadline: Mood Disorders
-DESCRIPTION:Submission deadline: Mood Disorders\nEvent: 25 September – 1 
- October 2027\nCity: Cold Spring Harbor\nFormat: In person\nhttps://meeting
- s.cshl.edu/courses.aspx?course=c-mood\nAlways check the details on the org
- anizer's website.
-TRANSP:TRANSPARENT
-URL:https://meetings.cshl.edu/courses.aspx?course=c-mood
-END:VEVENT
-BEGIN:VEVENT
 UID:deadline-daa2f26b5b34@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Deadline: Neurobiology of Drosophila
@@ -823,7 +683,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=dros
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-98db24500c3b@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Deadline: Organoids and Beyond: From Development to Disease
@@ -838,7 +698,7 @@ URL:https://eventswcs.eventsair.com/organoids-and-beyond-from-development-t
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-c98b283091b5@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Deadline: Zebrafish Neurobiology
@@ -851,7 +711,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=zebra
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-278c37f526b8@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Deadline: Assembloids and Complex Cell-Cell Interactions across Tis
@@ -865,7 +725,7 @@ URL:https://meetings.cshl.edu/meetings.aspx?meet=assembl
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-4b0e5180f7ea@still-open
-DTSTAMP:20261212T135646Z
+DTSTAMP:20261212T140155Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Deadline: The Making of Brain Circuits: From Cell Types to Function

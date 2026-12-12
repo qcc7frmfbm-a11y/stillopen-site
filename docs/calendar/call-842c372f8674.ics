@@ -3,14 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-842c372f8674@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: 7th International Conference on the Entrepreneurial Ecosy
  stem (ICEE 2027)
 DESCRIPTION:Event: 5–8 May 2027\nCity: Kigali\nFormat: In person\nhttps:/
- /calenda.org/1446591\nAlways check the details on the organizer's website.
-URL:https://calenda.org/1446591
+ /www.entrepreneurial360.com\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://www.entrepreneurial360.com
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

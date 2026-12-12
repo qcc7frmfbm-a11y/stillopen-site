@@ -3,18 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-aadf4e0c434a@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Vector-Pathogen Interactions: From Vector Biology to Inno
  vative Control Strategies (K2)
 DESCRIPTION:Event: 1–4 February 2027\nCity: Geneva\nFormat: In person\nht
- tps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4238365
- 4457875704243626c62503151387770455965375a743574616358355074364156622f30322
- b63633d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=42
- 383654457875704243626c62503151387770455965375a743574616358355074364156622f
- 30322b63633d
+ tps://www.keystonesymposia.org/conferences/conference-listing/meeting/K220
+ 27\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K22027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

@@ -3,17 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-79a441846f3b@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: Metabolic Approaches to Chronic Liver Disease
 DESCRIPTION:Event: 1–4 March 2027\nCity: Keystone\nFormat: In person\nhtt
- ps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=53516532
- 2b744f46617232386e6a6b61674839637376726f6b473733327a5976576b45456359516a4d
- 47673d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=53
- 5165322b744f46617232386e6a6b61674839637376726f6b473733327a5976576b45456359
- 516a4d47673d
+ ps://www.keystonesymposia.org/conferences/conference-listing/meeting/L2202
+ 7\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L22027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

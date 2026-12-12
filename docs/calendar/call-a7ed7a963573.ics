@@ -3,18 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-a7ed7a963573@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Neural Plasticity and Recovery after Traumatic CNS Injury
   & Stroke
 DESCRIPTION:Event: 19–22 January 2027\nCity: Breckenridge\nFormat: In per
- son\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=
- 4d5769434f3635444b59795a54464d746a4c4d4c4551726358717155484d412b585163714e
- 344f455678383d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4d
- 5769434f3635444b59795a54464d746a4c4d4c4551726358717155484d412b585163714e34
- 4f455678383d
+ son\nhttps://www.keystonesymposia.org/conferences/conference-listing/meeti
+ ng/J62027\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J62027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

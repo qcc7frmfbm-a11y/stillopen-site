@@ -3,18 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-da6a88a24836@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Cancer Immunotherapy: Bridging Basic Research and Clinica
  l Translation
 DESCRIPTION:Event: 24–27 January 2027\nCity: Breckenridge\nFormat: In per
- son\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=
- 7438373750396943586d50776d6449694c7276307758342b304871754a6c2b6e5279527354
- 422f484176513d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=74
- 38373750396943586d50776d6449694c7276307758342b304871754a6c2b6e527952735442
- 2f484176513d
+ son\nhttps://www.keystonesymposia.org/conferences/conference-listing/meeti
+ ng/A12027\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /A12027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

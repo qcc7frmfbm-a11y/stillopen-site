@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-f175be473660@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: EHBEA2027
 DESCRIPTION:Event: 30 March – 2 April 2027\nCity: Zurich\nFormat: In pers
- on\nhttps://evoldir.net/django/posts/conferences/1334-zurich-ch-ehbea2027/
- #site-nav\nAlways check the details on the organizer's website.
-URL:https://evoldir.net/django/posts/conferences/1334-zurich-ch-ehbea2027/#
- site-nav
+ on\nhttps://www.ehbea2027.com\nAlways check the details on the organizer's
+  website.
+URL:https://www.ehbea2027.com
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

@@ -3,18 +3,16 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6c6f2ebdd52c@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Innate Immunity: Molecular Mechanisms\, Diseases & Therap
  eutics
 DESCRIPTION:Event: 11–14 January 2027\nCity: Banff\nFormat: In person\nht
- tps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=524b4c6
- 97878374e4d63584561535666635536515432303458446f3151364e4c4e62666f455832574
- 5586b3d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=52
- 4b4c697878374e4d63584561535666635536515432303458446f3151364e4c4e62666f4558
- 325745586b3d
+ tps://www.keystonesymposia.org/conferences/conference-listing/meeting/J120
+ 27\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /J12027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

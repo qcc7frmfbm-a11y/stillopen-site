@@ -1,6 +1,6 @@
 {
-  "version": "0.75.2",
-  "generated_at": "2026-12-12T13:56:46+00:00",
+  "version": "0.75.3",
+  "generated_at": "2026-12-12T14:01:55+00:00",
   "crawled_at": "2026-12-11T04:55:07+00:00",
   "today": "2026-12-12",
   "license": {
@@ -1029,22 +1029,22 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 725
+      "n": 699
     },
     {
       "name": "Natural sciences",
       "file": "calendar/natural-sciences.ics",
-      "n": 175
+      "n": 150
     },
     {
       "name": "Engineering and technology",
       "file": "calendar/engineering-and-technology.ics",
-      "n": 24
+      "n": 23
     },
     {
       "name": "Medical and health sciences",
       "file": "calendar/medical-and-health-sciences.ics",
-      "n": 59
+      "n": 52
     },
     {
       "name": "Agricultural and veterinary sciences",
@@ -1054,7 +1054,7 @@
     {
       "name": "Social sciences",
       "file": "calendar/social-sciences.ics",
-      "n": 337
+      "n": 336
     },
     {
       "name": "Humanities and the arts",
@@ -5934,109 +5934,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "67a24f43c765",
-      "title": "Cell & Developmental Biology of Xenopus: Gene Discovery & Disease",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences",
-        "Other medical sciences"
-      ],
-      "event_start": "2027-04-06",
-      "event_end": "2027-04-20",
-      "submission_deadline": "2026-12-16",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-xeno",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 4935.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Gene manipulation",
-        "CRISPR/Cas9 knock-out",
-        "Antisense Morpholino knock-down",
-        "mRNA and DNA over-expression",
-        "Small molecule drug treatment",
-        "Transgenesis",
-        "Targeted microinjections",
-        "Tissue transplantation",
-        "Organoid generation",
-        "Dissections and ex vivo organ culture",
-        "Biomechanics",
-        "Single cell technologies",
-        "Immuno-fluorescence and labeling",
-        "mRNA in situ hybridization and hybridization chain reaction (HCR)",
-        "Bioinformatics and imaging analysis",
-        "High-resolution confocal microscopy",
-        "Spinning-disc microscopy",
-        "2-photon microscopy",
-        "Time-lapse imaging",
-        "Live-cell imaging",
-        "Plate-based imaging",
-        "Optical coherence tomography",
-        "Genes, genomes, phenotypes",
-        "Xenbase",
-        "NXR, USA / EXRC, UK / NBRP, Japan"
-      ],
-      "keywords": [
-        "xenopus",
-        "developmental biology",
-        "gene discovery",
-        "disease models",
-        "crispr",
-        "morpholino",
-        "imaging",
-        "xenbase",
-        "cell biology",
-        "genetics",
-        "molecular biology",
-        "vertebrate development",
-        "birth defects",
-        "stem cells",
-        "immunology"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "9ba179d2f41e",
       "title": "Annual Conference: Glasgow 2027",
       "organizer": "SASE",
@@ -8492,7 +8389,7 @@
       "submission_deadline": "2026-12-21",
       "location": "Banff",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=524b4c697878374e4d63584561535666635536515432303458446f3151364e4c4e62666f4558325745586b3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J12027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -8501,7 +8398,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -8581,7 +8478,7 @@
       "submission_deadline": "2026-12-21",
       "location": "Banff",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=537578325573766c6a344e37585174356e65367841544173613030656d2f76335568677433386a4f44346b3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J22027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -8590,7 +8487,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -9455,7 +9352,7 @@
       "submission_deadline": "2026-12-28",
       "location": "Keystone, CO",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=31485a68546d662f416e697a5133587257332b766d5977775a77424d6848724547795a4676564d686263303d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J42027",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -9467,7 +9364,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -9550,7 +9447,7 @@
       "submission_deadline": "2026-12-28",
       "location": "Keystone, CO",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=737a30664d792f674a543461706b5a486653773830432f446537426f2b5055677a4d536b455345464f316b3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J32027",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -9561,7 +9458,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -9635,7 +9532,7 @@
       "submission_deadline": "2026-12-29",
       "location": "Breckenridge",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4d5769434f3635444b59795a54464d746a4c4d4c4551726358717155484d412b585163714e344f455678383d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J62027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -9645,7 +9542,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -9719,7 +9616,7 @@
       "submission_deadline": "2026-12-29",
       "location": "Breckenridge",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=6d47515a544d555a4c532b36314b452b6f77636a596b7570745842554c385441434e4572596d6c6978556f3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J52027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -9728,7 +9625,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -9807,90 +9704,6 @@
         "neurogenetics"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "e76ccb491f78",
-      "title": "Les temps sociaux à l'épreuve des transformations contemporaines",
-      "organizer": "Héritages, tensions et recompositions",
-      "disciplines": [
-        "Economics and business",
-        "Sociology (incl. demography, anthropology and gender studies)"
-      ],
-      "event_start": "2026-12-30",
-      "event_end": "2026-12-30",
-      "submission_deadline": "2026-12-30",
-      "location": null,
-      "format": null,
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.8,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1449731",
-          "published_date": "2026-12-03"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "Héritages, tensions et recompositions",
-        "Penser le temps comme un fait social",
-        "Temporalités héritées aux temporalités contemporaines",
-        "Temps, modernité et accélération sociale",
-        "Les tensions entre les temps sociaux",
-        "Axe de communication",
-        "Titre de la communication",
-        "Résumé"
-      ],
-      "keywords": [
-        "time",
-        "social rhythms",
-        "temporalities",
-        "acceleration",
-        "heritage",
-        "modernity",
-        "digitalization",
-        "family",
-        "work",
-        "leisure",
-        "sociology",
-        "social change",
-        "cultural studies",
-        "political sociology"
-      ],
-      "event_kind": null
     },
     {
       "id": "5dc0ef6df8e8",
@@ -10334,6 +10147,90 @@
         "cognitive science"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "e76ccb491f78",
+      "title": "Les temps sociaux à l'épreuve des transformations contemporaines",
+      "organizer": "Héritages, tensions et recompositions",
+      "disciplines": [
+        "Economics and business",
+        "Sociology (incl. demography, anthropology and gender studies)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2026-12-30",
+      "location": null,
+      "format": null,
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1449731",
+          "published_date": "2026-12-03"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Héritages, tensions et recompositions",
+        "Penser le temps comme un fait social",
+        "Temporalités héritées aux temporalités contemporaines",
+        "Temps, modernité et accélération sociale",
+        "Les tensions entre les temps sociaux",
+        "Axe de communication",
+        "Titre de la communication",
+        "Résumé"
+      ],
+      "keywords": [
+        "time",
+        "social rhythms",
+        "temporalities",
+        "acceleration",
+        "heritage",
+        "modernity",
+        "digitalization",
+        "family",
+        "work",
+        "leisure",
+        "sociology",
+        "social change",
+        "cultural studies",
+        "political sociology"
+      ],
+      "event_kind": null
     },
     {
       "id": "5599091631ea",
@@ -13077,7 +12974,7 @@
       "submission_deadline": "2027-01-01",
       "location": "Zurich",
       "format": "In person",
-      "official_url": "www.ehbea2027.com",
+      "official_url": "https://www.ehbea2027.com",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -13086,7 +12983,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -14507,7 +14404,7 @@
       "submission_deadline": "2027-01-04",
       "location": "Breckenridge",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=7438373750396943586d50776d6449694c7276307758342b304871754a6c2b6e5279527354422f484176513d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/A12027",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -14517,7 +14414,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -15441,91 +15338,6 @@
       "event_kind": null
     },
     {
-      "id": "5dc59ad947e4",
-      "title": "L’histoire sociale à hauteur d’immeubles : usages et effets d’une échelle singulière",
-      "organizer": "Université de Le Mans",
-      "disciplines": [
-        "Other social sciences",
-        "History and archaeology"
-      ],
-      "event_start": "2027-01-05",
-      "event_end": "2027-01-05",
-      "submission_deadline": "2027-01-05",
-      "location": "France",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "submission_deadline",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1447409",
-          "published_date": "2026-12-01"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French",
-        "English"
-      ],
-      "sections": [
-        "Qu'est-ce qu'un immeuble ?",
-        "Posséder, gérer, transformer",
-        "Habiter et peupler",
-        "Cohabiter",
-        "Suivre les habitant·es"
-      ],
-      "keywords": [
-        "early modern",
-        "urban history",
-        "urban studies",
-        "urban sociology",
-        "social history",
-        "housing",
-        "generation",
-        "residence",
-        "neighborhood",
-        "social practices",
-        "tenant",
-        "property",
-        "cohabitation",
-        "migration",
-        "biographies"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
       "id": "990047e4a25c",
       "title": "NIA-Sponsored Biomarker Network Meeting",
       "organizer": "NIA",
@@ -16252,6 +16064,91 @@
         "imagery",
         "holocaust",
         "jewish studies"
+      ],
+      "event_kind": "Workshop"
+    },
+    {
+      "id": "5dc59ad947e4",
+      "title": "L’histoire sociale à hauteur d’immeubles : usages et effets d’une échelle singulière",
+      "organizer": "Université de Le Mans",
+      "disciplines": [
+        "Other social sciences",
+        "History and archaeology"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-05",
+      "location": "France",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.933,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "submission_deadline",
+        "format",
+        "official_url"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447409",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "sections": [
+        "Qu'est-ce qu'un immeuble ?",
+        "Posséder, gérer, transformer",
+        "Habiter et peupler",
+        "Cohabiter",
+        "Suivre les habitant·es"
+      ],
+      "keywords": [
+        "early modern",
+        "urban history",
+        "urban studies",
+        "urban sociology",
+        "social history",
+        "housing",
+        "generation",
+        "residence",
+        "neighborhood",
+        "social practices",
+        "tenant",
+        "property",
+        "cohabitation",
+        "migration",
+        "biographies"
       ],
       "event_kind": "Workshop"
     },
@@ -17029,92 +16926,6 @@
         "genomics",
         "bioinformatics",
         "plant biology"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "796c0c5d18f5",
-      "title": "Cryo-Electron Microscopy",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Computer and information sciences",
-        "Chemical sciences",
-        "Biological sciences"
-      ],
-      "event_start": "2027-03-10",
-      "event_end": "2027-03-24",
-      "submission_deadline": "2027-01-08",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-cryoem",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 4935.0,
-      "fee_max": 4935.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Electron microscope optics and alignment",
-        "Negative stain and cryo-EM sample preparation",
-        "Sample screening and optimization",
-        "Automated single particle data acquisition",
-        "Single particle analysis and 3D reconstruction",
-        "EM density visualization, interpretation, and validation",
-        "Atomic model building and validation"
-      ],
-      "keywords": [
-        "cryo-em",
-        "structural biology",
-        "image processing",
-        "model building",
-        "protein complexes",
-        "viruses",
-        "ribosomes",
-        "ion channels",
-        "sample preparation",
-        "microscopy",
-        "resolution",
-        "conformation",
-        "biomolecules",
-        "structural determination",
-        "molecular physiology"
       ],
       "event_kind": null
     },
@@ -19717,7 +19528,7 @@
       "submission_deadline": "2027-01-11",
       "location": "Keystone, CO",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=513644713773776648426245494b444144536c5542504a7952385565786d6f55425a3567456e66624a4a673d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/A32027",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -19729,7 +19540,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -20519,7 +20330,7 @@
       "submission_deadline": "2027-01-12",
       "location": "Geneva",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=782f45645a544e717159773435717a6f707a4d613769414d5879795657645051584748754d6f4f487972383d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K12027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -20529,7 +20340,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -20610,7 +20421,7 @@
       "submission_deadline": "2027-01-12",
       "location": "Geneva",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=42383654457875704243626c62503151387770455965375a743574616358355074364156622f30322b63633d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K22027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -20620,7 +20431,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -21383,7 +21194,7 @@
       "submission_deadline": "2027-01-14",
       "location": "Boston",
       "format": "In person",
-      "official_url": "www.americanliteratureassociation.org",
+      "official_url": "https://www.americanliteratureassociation.org",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -21393,7 +21204,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -21461,105 +21272,6 @@
         "cultural studies"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "a9ca13634a3a",
-      "title": "Entrepreneuses des sciences et des techniques en Europe et dans ses prolongements impériaux (XVIe-XVIIIe siècle)",
-      "organizer": "Société française d’histoire des sciences et des techniques (SFHST)",
-      "disciplines": [
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-01-15",
-      "event_end": "2027-01-15",
-      "submission_deadline": "2027-01-15",
-      "location": "Nantes",
-      "format": "In person",
-      "official_url": "https://sfhstnantes2027.sciencesconf.org/774460",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1447221",
-          "published_date": "2026-11-30"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "histoire des sciences et des techniques",
-        "histoire du commerce",
-        "histoire des femmes et du genre",
-        "veuves ou femmes d'exception",
-        "logiques marchandes et stratégies d'autonomie",
-        "savantes, artisanes et techniciennes",
-        "contraintes juridiques et sociales",
-        "mondialisation des échanges",
-        "expansion coloniale",
-        "capitaine d’industrie",
-        "économie d’Ancien Régime",
-        "commerce",
-        "manufactures",
-        "économies portuaires",
-        "entrepreneuriat féminin",
-        "affirmation des figures de savantes",
-        "productrices et consommatrices des sciences",
-        "logiques de rentabilité",
-        "prise de risque",
-        "investissement de capitaux",
-        "réseaux et des circuits économiques",
-        "expertise féminine",
-        "logiques d’agency",
-        "recherche du profit"
-      ],
-      "keywords": [
-        "early modern",
-        "women's history",
-        "gender studies",
-        "trade",
-        "craftsmanship",
-        "imperialism",
-        "colonialism",
-        "innovation",
-        "agency",
-        "risk-taking",
-        "capital investment",
-        "economic history",
-        "labor history",
-        "european history",
-        "science and technology"
-      ],
-      "event_kind": "Symposium"
     },
     {
       "id": "9dd78b9854ec",
@@ -22256,97 +21968,6 @@
         "autobiography"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "4648ce123798",
-      "title": "Spectral flow cytometry: principles, hands on, and data analysis",
-      "organizer": "EMBO Practical Course",
-      "disciplines": [
-        "Biological sciences",
-        "Other medical sciences"
-      ],
-      "event_start": "2027-03-15",
-      "event_end": "2027-03-19",
-      "submission_deadline": "2027-01-15",
-      "location": "Amsterdam",
-      "format": "In person",
-      "official_url": "https://meetings.embo.org/event/27-flow-cytometry",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-flow-cytometry",
-          "published_date": null
-        }
-      ],
-      "country": "Netherlands",
-      "region": "Europe",
-      "fee_min": 500.0,
-      "fee_max": 1200.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "no",
-        "masters": "no",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Spectral cytometry enables high-dimensional cellular analysis",
-        "Panel design",
-        "High-order panels",
-        "Autofluorescence profiles",
-        "Unmixing errors",
-        "Computational demands",
-        "Panel design to data processing",
-        "Experimental artifacts",
-        "Quality control strategies",
-        "Unmixing artifacts",
-        "Autofluorescence extraction errors",
-        "Panel design flaws",
-        "High-dimensional analysis software",
-        "Automated pipelines",
-        "Standardized publishing metrics"
-      ],
-      "keywords": [
-        "flow cytometry",
-        "spectral cytometry",
-        "cellular analysis",
-        "multicolor flow cytometry",
-        "autofluorescence",
-        "unmixing",
-        "panel design",
-        "data analysis",
-        "high-dimensional",
-        "antibody panels",
-        "quality control",
-        "algorithms",
-        "cellular autofluorescence",
-        "signal resolution",
-        "troubleshooting"
-      ],
-      "event_kind": null
     },
     {
       "id": "0914d5c73836",
@@ -23517,88 +23138,6 @@
         "cultural history"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "5eaa9e3586e2",
-      "title": "Small angle neutron and X-ray scattering from biomacromolecules in solution",
-      "organizer": "EMBO",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-04-12",
-      "event_end": "2027-04-17",
-      "submission_deadline": "2027-01-15",
-      "location": "Grenoble",
-      "format": "In person",
-      "official_url": "https://meetings.embo.org/event/27-biomacromolecules",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-biomacromolecules",
-          "published_date": null
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": 200.0,
-      "fee_max": 1500.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Small-angle scattering (SAS) of both neutrons and X-rays",
-        "Sample preparation",
-        "Analysis and interpretation of SAS data in a biological context",
-        "Small-angle X-ray and neutron scattering theory",
-        "Sample requirements for a successful small-angle scattering experiment",
-        "Data analysis, model building and interpretation",
-        "Isotope labelling strategies for small-angle neutron scattering"
-      ],
-      "keywords": [
-        "biomacromolecules",
-        "solution scattering",
-        "neutron scattering",
-        "x-ray scattering",
-        "isotope labelling",
-        "structural biology",
-        "macromolecular complexes",
-        "contrast variation",
-        "nmr",
-        "sec-malls",
-        "protein structure",
-        "biophysics",
-        "structural determination",
-        "molecular weight",
-        "molecular shape"
-      ],
-      "event_kind": null
     },
     {
       "id": "253ff1ac6618",
@@ -25857,93 +25396,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "f62b425e591a",
-      "title": "Biological surfaces and interfaces: applications, challenges, and opportunities across disciplines",
-      "organizer": "EMBO | FEBS",
-      "disciplines": [
-        "Biological sciences",
-        "Other engineering and technologies",
-        "Other medical sciences"
-      ],
-      "event_start": "2027-06-20",
-      "event_end": "2027-06-25",
-      "submission_deadline": "2027-01-15",
-      "location": "Sant Feliu de Guixols",
-      "format": "In person",
-      "official_url": "https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-grants",
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-bio-interfaces",
-          "published_date": null
-        }
-      ],
-      "country": "Spain",
-      "region": "Europe",
-      "fee_min": 840.0,
-      "fee_max": 1550.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Molecular recognition and cellular communication",
-        "Interactions with advanced biomaterials",
-        "Biomedical Devices and Implants",
-        "Bioprinting and Tissue Engineering",
-        "Nanoparticles Applications at the Biointerface",
-        "Tools for Understanding the Biointerface",
-        "Diagnostics",
-        "Therapeutics",
-        "Bioengineering"
-      ],
-      "keywords": [
-        "biomaterials",
-        "biointerfaces",
-        "biomedical engineering",
-        "cellular communication",
-        "molecular recognition",
-        "nanoparticles",
-        "tissue engineering",
-        "bioprinting",
-        "surface chemistry",
-        "biomimetics",
-        "drug delivery",
-        "medical devices",
-        "biofilms",
-        "protein interactions",
-        "surface modification"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "da5df9d491b3",
       "title": "ASPHS Annual Conference, Oxford 2027",
       "organizer": "Association for Spanish and Portuguese Historical Studies",
@@ -26791,7 +26243,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Durham",
       "format": "In person",
-      "official_url": "conference.bshs.org.uk/",
+      "official_url": "https://conference.bshs.org.uk/",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -26800,7 +26252,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-07",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -28049,6 +27501,105 @@
       "event_kind": "Conference"
     },
     {
+      "id": "a9ca13634a3a",
+      "title": "Entrepreneuses des sciences et des techniques en Europe et dans ses prolongements impériaux (XVIe-XVIIIe siècle)",
+      "organizer": "Société française d’histoire des sciences et des techniques (SFHST)",
+      "disciplines": [
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-15",
+      "location": "Nantes",
+      "format": "In person",
+      "official_url": "https://sfhstnantes2027.sciencesconf.org/774460",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447221",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "histoire des sciences et des techniques",
+        "histoire du commerce",
+        "histoire des femmes et du genre",
+        "veuves ou femmes d'exception",
+        "logiques marchandes et stratégies d'autonomie",
+        "savantes, artisanes et techniciennes",
+        "contraintes juridiques et sociales",
+        "mondialisation des échanges",
+        "expansion coloniale",
+        "capitaine d’industrie",
+        "économie d’Ancien Régime",
+        "commerce",
+        "manufactures",
+        "économies portuaires",
+        "entrepreneuriat féminin",
+        "affirmation des figures de savantes",
+        "productrices et consommatrices des sciences",
+        "logiques de rentabilité",
+        "prise de risque",
+        "investissement de capitaux",
+        "réseaux et des circuits économiques",
+        "expertise féminine",
+        "logiques d’agency",
+        "recherche du profit"
+      ],
+      "keywords": [
+        "early modern",
+        "women's history",
+        "gender studies",
+        "trade",
+        "craftsmanship",
+        "imperialism",
+        "colonialism",
+        "innovation",
+        "agency",
+        "risk-taking",
+        "capital investment",
+        "economic history",
+        "labor history",
+        "european history",
+        "science and technology"
+      ],
+      "event_kind": "Symposium"
+    },
+    {
       "id": "78d7e0881465",
       "title": "The Humanities Write Back: Reclaiming the Value of Critical Thought and Creative Texts",
       "organizer": "Portuguese Association for English and American Studies",
@@ -28060,7 +27611,7 @@
       "submission_deadline": "2027-01-15",
       "location": "Aveiro",
       "format": "In person",
-      "official_url": "47APEAA2027Aveiro.web.ua.pt",
+      "official_url": "https://47APEAA2027Aveiro.web.ua.pt",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -28070,7 +27621,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -28738,88 +28289,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "cc799f5f6c47",
-      "title": "Interroger les espaces germanophones au prisme des Sound Studies : enjeux sociaux, culturels, politiques et mémoriels",
-      "organizer": "CEREG, Université Paris Nanterre & MGNE / UR 1341, Université de Strasbourg; ILLE / UR 4363, Université de Haute-Alsace & MGNE / UR 1341, Université de Strasbourg; Stiftung Historische Museen Hamburg; MGNE / UR 1341, Université de Strasbourg & Doktoratsprogramm Literaturwissenschaft, Université de Bâle",
-      "disciplines": [
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-01-18",
-      "event_end": "2027-01-18",
-      "submission_deadline": "2027-01-18",
-      "location": "Strasbourg",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1447479",
-          "published_date": "2026-12-01"
-        }
-      ],
-      "country": "France",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French",
-        "English",
-        "German"
-      ],
-      "sections": [
-        "Epistemology and methodology",
-        "Sonic turn",
-        "Germanic world",
-        "Sound archives"
-      ],
-      "keywords": [
-        "sound studies",
-        "germanophone",
-        "auditory culture",
-        "sonic heritage",
-        "political acoustics",
-        "listening practices",
-        "acoustic ecology",
-        "media history",
-        "cultural history",
-        "memory studies",
-        "social history",
-        "cultural studies",
-        "historical linguistics",
-        "soundscape",
-        "perception"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "f513ad4a9c92",
       "title": "Femmes en mouvement : réseaux interurbains et enjeux politiques des mobilités dans les mouvements pour les droits des femmes, XVIIIe-XXIe s.",
       "organizer": "Université Gustave Eiffel",
@@ -29055,6 +28524,88 @@
         "political networks",
         "material culture",
         "spatial history"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "cc799f5f6c47",
+      "title": "Interroger les espaces germanophones au prisme des Sound Studies : enjeux sociaux, culturels, politiques et mémoriels",
+      "organizer": "CEREG, Université Paris Nanterre & MGNE / UR 1341, Université de Strasbourg; ILLE / UR 4363, Université de Haute-Alsace & MGNE / UR 1341, Université de Strasbourg; Stiftung Historische Museen Hamburg; MGNE / UR 1341, Université de Strasbourg & Doktoratsprogramm Literaturwissenschaft, Université de Bâle",
+      "disciplines": [
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-18",
+      "location": "Strasbourg",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.967,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1447479",
+          "published_date": "2026-12-01"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English",
+        "German"
+      ],
+      "sections": [
+        "Epistemology and methodology",
+        "Sonic turn",
+        "Germanic world",
+        "Sound archives"
+      ],
+      "keywords": [
+        "sound studies",
+        "germanophone",
+        "auditory culture",
+        "sonic heritage",
+        "political acoustics",
+        "listening practices",
+        "acoustic ecology",
+        "media history",
+        "cultural history",
+        "memory studies",
+        "social history",
+        "cultural studies",
+        "historical linguistics",
+        "soundscape",
+        "perception"
       ],
       "event_kind": "Conference"
     },
@@ -29684,7 +29235,7 @@
       "submission_deadline": "2027-01-22",
       "location": "Banff",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4e37792f664e646155506d4e5239504f4975777231594b497564736932425074684a466235797554456a513d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/B32027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -29694,7 +29245,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -29855,95 +29406,6 @@
         "political iconography"
       ],
       "event_kind": "Workshop"
-    },
-    {
-      "id": "49170b2f9081",
-      "title": "Quantitative Imaging: From Acquisition to Analysis",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-04-05",
-      "event_end": "2027-04-20",
-      "submission_deadline": "2027-01-22",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-qicm",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 5225.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Widefield fluorescence microscopy",
-        "Laser scanning and spinning disk confocal microscopy",
-        "CCD, EMCCD & sCMOS cameras",
-        "Total internal reflection fluorescence microscopy (TIRF)",
-        "Light sheet microscopy",
-        "3D Structured Illumination & STED microscopy",
-        "Imaging and analyzing ratiometric “biosensors” (including FRET)",
-        "Fluorescent proteins and live sample imaging",
-        "Image processing (filtering, de-noising, corrections, deconvolution)",
-        "Image segmentation",
-        "Quantitative shape and intensity measurements",
-        "Object detection and tracking",
-        "Machine learning",
-        "Designing and troubleshooting quantitative imaging experiments",
-        "Expansion microscopy"
-      ],
-      "keywords": [
-        "fluorescence microscopy",
-        "quantitative imaging",
-        "image analysis",
-        "microscopy",
-        "ratiometric biosensors",
-        "fret",
-        "image processing",
-        "machine learning",
-        "cell biology",
-        "molecular biology",
-        "biophysics",
-        "bioengineering",
-        "light microscopy",
-        "image segmentation",
-        "biological specimens"
-      ],
-      "event_kind": null
     },
     {
       "id": "d3f1efdf4702",
@@ -31077,7 +30539,7 @@
       "submission_deadline": "2027-01-25",
       "location": "Banff",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=5938757a392f4134556e7574397772517336464d5867524962432f6c4665784a7971624f30706b413479733d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K62027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -31088,7 +30550,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -31171,7 +30633,7 @@
       "submission_deadline": "2027-01-25",
       "location": "Banff",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=316b626b32794741594f415461726e2f504c37415533594649367574435466627743336a49614d4c4551553d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K52027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -31182,7 +30644,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -32031,7 +31493,7 @@
       "submission_deadline": "2027-01-26",
       "location": "Breckenridge",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=32334f5858716168694230743478476d436665436a6c766a78696f4b514f7833694a35656e6459645845513d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/B22027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -32042,7 +31504,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -32490,7 +31952,7 @@
       "submission_deadline": "2027-01-29",
       "location": "Monte Carlo",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=55665479637a764476734c48795a497a337a76676e316d3246694b554a6f456f587a5953324d6e4a316c383d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/B42027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -32500,7 +31962,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -33321,91 +32783,6 @@
       "event_kind": "Symposium"
     },
     {
-      "id": "0b00b5ca381f",
-      "title": "Population genomics: background and tools",
-      "organizer": "EMBO",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-06-05",
-      "event_end": "2027-06-12",
-      "submission_deadline": "2027-01-29",
-      "location": "Torre del Greco",
-      "format": "In person",
-      "official_url": "https://meetings.embo.org/event/27-pop-gen",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "location",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-pop-gen",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 550.0,
-      "fee_max": 1100.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Study methods in population genomics",
-        "Demographic history of populations",
-        "Natural selection",
-        "Machine learning-based techniques",
-        "Evolutionary genomics",
-        "Programming skills",
-        "Machine learning",
-        "Poster specifications"
-      ],
-      "keywords": [
-        "population genomics",
-        "dna sequence",
-        "evolutionary biology",
-        "bioinformatics",
-        "r programming",
-        "python programming",
-        "machine learning",
-        "demography",
-        "natural selection",
-        "genetics",
-        "phylogenetics",
-        "computational biology",
-        "statistics",
-        "algorithms",
-        "genomics"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "6c1c44f2d33d",
       "title": "Association of Business Historians Conference — Brighton 2027",
       "organizer": "Association of Business Historians (ABH)",
@@ -33893,109 +33270,6 @@
         "postcolonialism",
         "critical theory",
         "public policy"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "cf8baa0d5249",
-      "title": "Reconfigurer la sphère publique au féminin : pratiques, réseaux et mobilités en Amérique Latine (fin XIXe s-début XXe s)",
-      "organizer": "CRIIA/CRALMI, LER",
-      "disciplines": [
-        "Sociology (incl. demography, anthropology and gender studies)",
-        "Political science (incl. international relations and public administration)",
-        "History and archaeology"
-      ],
-      "event_start": "2027-01-30",
-      "event_end": "2027-01-30",
-      "submission_deadline": "2027-01-30",
-      "location": null,
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.8,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "format"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1446983",
-          "published_date": "2026-11-30"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "éducation",
-        "travail",
-        "associations",
-        "initiatives sociales",
-        "relations entre genre",
-        "organisation sociale",
-        "droits",
-        "réglementation du travail",
-        "santé publique",
-        "enseignement",
-        "accès aux universités",
-        "publication de la presse",
-        "immigration",
-        "diplomatie",
-        "rôles traditionnels",
-        "activités professionnelles",
-        "participation publique",
-        "formes d’autorité",
-        "témoignages de la vie des femmes",
-        "relations de genre",
-        "expériences urbaines et ruraux",
-        "communautés autochtones",
-        "circulation des savoirs",
-        "formation de réseaux",
-        "articulations locales, nationales et transnationales"
-      ],
-      "keywords": [
-        "gender",
-        "feminism",
-        "public sphere",
-        "latin america",
-        "social movements",
-        "women's history",
-        "gender relations",
-        "colonialism",
-        "migration",
-        "networks",
-        "archives",
-        "education",
-        "labor",
-        "politics",
-        "identity"
       ],
       "event_kind": null
     },
@@ -34600,6 +33874,109 @@
         "political science"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "cf8baa0d5249",
+      "title": "Reconfigurer la sphère publique au féminin : pratiques, réseaux et mobilités en Amérique Latine (fin XIXe s-début XXe s)",
+      "organizer": "CRIIA/CRALMI, LER",
+      "disciplines": [
+        "Sociology (incl. demography, anthropology and gender studies)",
+        "Political science (incl. international relations and public administration)",
+        "History and archaeology"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-01-30",
+      "location": null,
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "organizer",
+        "location",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1446983",
+          "published_date": "2026-11-30"
+        }
+      ],
+      "country": null,
+      "region": null,
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "éducation",
+        "travail",
+        "associations",
+        "initiatives sociales",
+        "relations entre genre",
+        "organisation sociale",
+        "droits",
+        "réglementation du travail",
+        "santé publique",
+        "enseignement",
+        "accès aux universités",
+        "publication de la presse",
+        "immigration",
+        "diplomatie",
+        "rôles traditionnels",
+        "activités professionnelles",
+        "participation publique",
+        "formes d’autorité",
+        "témoignages de la vie des femmes",
+        "relations de genre",
+        "expériences urbaines et ruraux",
+        "communautés autochtones",
+        "circulation des savoirs",
+        "formation de réseaux",
+        "articulations locales, nationales et transnationales"
+      ],
+      "keywords": [
+        "gender",
+        "feminism",
+        "public sphere",
+        "latin america",
+        "social movements",
+        "women's history",
+        "gender relations",
+        "colonialism",
+        "migration",
+        "networks",
+        "archives",
+        "education",
+        "labor",
+        "politics",
+        "identity"
+      ],
+      "event_kind": null
     },
     {
       "id": "badbb1f101d8",
@@ -35643,7 +35020,7 @@
       "submission_deadline": "2027-01-31",
       "location": "Kigali",
       "format": "In person",
-      "official_url": "www.entrepreneurial360.com",
+      "official_url": "https://www.entrepreneurial360.com",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -35653,7 +35030,7 @@
         "format"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -36430,7 +35807,7 @@
       "submission_deadline": "2027-01-31",
       "location": "Oxford",
       "format": "In person",
-      "official_url": "medhum torch.ox.ac.uk",
+      "official_url": null,
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -36438,7 +35815,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -39464,7 +38841,7 @@
       "submission_deadline": "2027-02-01",
       "location": "Keystone",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=354d49775a483673534a496a615152634635384639686d6238464a516f315a48706951587753784e39696b3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/B52027",
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -39476,7 +38853,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -42230,7 +41607,7 @@
       "submission_deadline": "2027-02-02",
       "location": "Banff",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=48485a6a6b5462762f477a6c30552b6b6254757865365752717278714a466556557371762b486750322b513d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K82027",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -42239,7 +41616,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -43133,7 +42510,7 @@
       "submission_deadline": "2027-02-08",
       "location": "London",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=39436b2b6d714172414c524553516776754674553173545867484769575a78304a77674131627a6879524d3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/C12027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -43144,7 +42521,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -43298,7 +42675,7 @@
       "submission_deadline": "2027-02-09",
       "location": "Keystone",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/L12027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -43310,7 +42687,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -43387,7 +42764,7 @@
       "submission_deadline": "2027-02-09",
       "location": "Keystone",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=535165322b744f46617232386e6a6b61674839637376726f6b473733327a5976576b45456359516a4d47673d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/L22027",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -43397,7 +42774,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -43797,7 +43174,7 @@
       "submission_deadline": "2027-02-12",
       "location": "Vancouver",
       "format": "Hybrid",
-      "official_url": null,
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/L42027",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -43808,7 +43185,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -43894,7 +43271,7 @@
       "submission_deadline": "2027-02-12",
       "location": "Vancouver",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4253743059306b7735594a703670747747495074356159747a4e3238396d6e6256753938344651476671453d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/L32027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -43905,7 +43282,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -45087,7 +44464,7 @@
       "submission_deadline": "2027-02-15",
       "location": "Banff",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=75434e63673743685439465a347a6f3831717651692b57772f6d624a354573373951373470452f624830303d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/L52027",
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
@@ -45098,7 +44475,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -45758,87 +45135,6 @@
         "political science"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "58a992e87857",
-      "title": "Physical virology: from form to function",
-      "organizer": "EMBO | FEBS",
-      "disciplines": [
-        "Computer and information sciences",
-        "Chemical sciences",
-        "Biological sciences"
-      ],
-      "event_start": "2027-06-13",
-      "event_end": "2027-06-18",
-      "submission_deadline": "2027-02-15",
-      "location": "Sant Feliu de Guixols",
-      "format": "In person",
-      "official_url": "https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-grants",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-physical-virology",
-          "published_date": null
-        }
-      ],
-      "country": "Spain",
-      "region": "Europe",
-      "fee_min": 850.0,
-      "fee_max": 1800.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "viral architecture",
-        "capsid mechanics and assembly",
-        "membrane biophysics, fusion and entry",
-        "single-molecule and single-particle studies of virus-host interactions",
-        "organelle remodelling",
-        "mathematical modelling, computation and AI",
-        "synthetic biology and engineered virus-inspired systems",
-        "next-generation optical, AFM and cell-free methods",
-        "meet-the-speaker discussions",
-        "forward-looking round table"
-      ],
-      "keywords": [
-        "virology",
-        "biophysics",
-        "structural biology",
-        "chemistry",
-        "engineering",
-        "computational science",
-        "viral structure",
-        "capsid mechanics",
-        "membrane fusion",
-        "virus-host interactions",
-        "synthetic biology",
-        "optical methods",
-        "afm",
-        "cell-free systems",
-        "mathematical modeling"
-      ],
-      "event_kind": null
     },
     {
       "id": "49c2cba81cf4",
@@ -48186,89 +47482,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "ae585ccb757f",
-      "title": "Integrated analysis of post-translational modifications in cell signalling",
-      "organizer": "EMBO",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-05-13",
-      "event_end": "2027-05-20",
-      "submission_deadline": "2027-02-23",
-      "location": "Odense",
-      "format": "In person",
-      "official_url": "https://meetings.embo.org/event/27-cellsignalling",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "submission_deadline",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-cellsignalling",
-          "published_date": null
-        }
-      ],
-      "country": "Denmark",
-      "region": "Europe",
-      "fee_min": 550.0,
-      "fee_max": 1100.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Post-translational modifications (PTMs)",
-        "PTM crosstalk",
-        "quantitative PTMomics",
-        "phosphorylation",
-        "acetylation",
-        "cysteine modifications",
-        "glycosylation",
-        "EGF-stimulated HeLa cells",
-        "sample preparation",
-        "PTM-specific peptide enrichment",
-        "mass spectrometry-based identification and quantification",
-        "data analysis",
-        "bioinformatics",
-        "strategies for large-scale quantitative PTMomics"
-      ],
-      "keywords": [
-        "post-translational modifications",
-        "phosphorylation",
-        "acetylation",
-        "glycosylation",
-        "mass spectrometry",
-        "bioinformatics",
-        "cell signaling",
-        "proteomics",
-        "hella cells",
-        "cysteine",
-        "protein function",
-        "cellular processes",
-        "quantitative analysis",
-        "molecular biology",
-        "signal transduction"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "e70dc8ebd823",
       "title": "Mechanisms of Metabolic Signaling",
       "organizer": "Bart Deplancke, EPFL, Switzerland Sarah-Maria Fendt , VIB-KU Leuven, Belgium Deborah Muoio, Duke University School of Medicine",
@@ -48953,7 +48166,7 @@
       "submission_deadline": "2027-02-28",
       "location": "Cork",
       "format": "In person",
-      "official_url": "ARTFICTIONS Conference 2027 – Fill out form by 28 February 2027",
+      "official_url": null,
       "site_is_form": false,
       "confidence": 0.95,
       "field_flags": [
@@ -48964,7 +48177,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-03",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -49897,89 +49110,6 @@
         "homo ludens"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "4d235c29c5a9",
-      "title": "Poétique de la surimpression au cinéma et à la télévision",
-      "organizer": "RIRRA21",
-      "disciplines": [
-        "Media and communications"
-      ],
-      "event_start": "2027-03-01",
-      "event_end": "2027-03-01",
-      "submission_deadline": "2027-03-01",
-      "location": null,
-      "format": "In person",
-      "official_url": "https://rirra21.www.umpv.fr/fr/news/aac-je-poetique-de-la-surimpression-au-cinema-et-la-television",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "submission_deadline",
-        "format"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1448972",
-          "published_date": "2026-12-04"
-        }
-      ],
-      "country": null,
-      "region": null,
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French"
-      ],
-      "sections": [
-        "La surimpression comme forme de montage simultané et opérateur de pensée",
-        "Le fondu enchaîné comme surimpression transitoire",
-        "Les poétiques de la surimpression chez un·e cinéaste ou un·e showrunner·euse",
-        "Le cinéma de Stanley Kubrick",
-        "Les expérimentations de Man Ray",
-        "Le cinéma soviétique (Eisenstein, Vertov)",
-        "Le cinéma classique (Chaplin, Keaton, Hitchcock)",
-        "Le cinéma expérimental (Brakhage, Paik)",
-        "Le cinéma moderne (Pasolini, Tarkovski)",
-        "Le cinéma contemporain (Coppola, Jarmusch, Weerasethakul)",
-        "L’œuvre de Nicole Brenez (Abel Ferrara)",
-        "L’œuvre de David Lynch"
-      ],
-      "keywords": [
-        "superimposition",
-        "double exposure",
-        "fade-in",
-        "image composite",
-        "visual strata",
-        "archives",
-        "memory",
-        "perception",
-        "modernism",
-        "experimental cinema",
-        "television",
-        "digital aesthetics",
-        "representation",
-        "ethics",
-        "audiovisual"
-      ],
-      "event_kind": "Workshop"
     },
     {
       "id": "1097fccf869e",
@@ -51288,41 +50418,40 @@
       "event_kind": "Conference"
     },
     {
-      "id": "1c3b6d958ebb",
-      "title": "Ingénierie pédagogique au service de la transformation des systèmes éducatifs",
-      "organizer": "École Normale Supérieure de l’Université de Yaoundé I",
+      "id": "4d235c29c5a9",
+      "title": "Poétique de la surimpression au cinéma et à la télévision",
+      "organizer": "RIRRA21",
       "disciplines": [
-        "Educational sciences"
+        "Media and communications"
       ],
-      "event_start": "2027-03-02",
-      "event_end": "2027-03-02",
-      "submission_deadline": "2027-03-02",
-      "location": "Yaoundé",
-      "format": "Hybrid",
-      "official_url": null,
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-03-01",
+      "location": null,
+      "format": "In person",
+      "official_url": "https://rirra21.www.umpv.fr/fr/news/aac-je-poetique-de-la-surimpression-au-cinema-et-la-television",
       "site_is_form": false,
-      "confidence": 0.8,
+      "confidence": 0.95,
       "field_flags": [
-        "title",
         "organizer",
         "location",
-        "event_start",
-        "event_end",
-        "official_url"
+        "disciplines",
+        "submission_deadline",
+        "format"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
           "source": "calenda_cfp",
           "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1448702",
+          "url": "https://calenda.org/1448972",
           "published_date": "2026-12-04"
         }
       ],
-      "country": "Cameroon",
-      "region": "Sub-Saharan Africa",
+      "country": null,
+      "region": null,
       "fee_min": null,
       "fee_max": null,
       "fee_currency": null,
@@ -51339,28 +50468,37 @@
         "French"
       ],
       "sections": [
-        "Fondements épistémologiques et théoriques de l’ingénierie pédagogique",
-        "Modèles et démarches de conception et instrumentation des dispositifs innovants",
-        "Dispositifs, médiation et pratiques didactique"
+        "La surimpression comme forme de montage simultané et opérateur de pensée",
+        "Le fondu enchaîné comme surimpression transitoire",
+        "Les poétiques de la surimpression chez un·e cinéaste ou un·e showrunner·euse",
+        "Le cinéma de Stanley Kubrick",
+        "Les expérimentations de Man Ray",
+        "Le cinéma soviétique (Eisenstein, Vertov)",
+        "Le cinéma classique (Chaplin, Keaton, Hitchcock)",
+        "Le cinéma expérimental (Brakhage, Paik)",
+        "Le cinéma moderne (Pasolini, Tarkovski)",
+        "Le cinéma contemporain (Coppola, Jarmusch, Weerasethakul)",
+        "L’œuvre de Nicole Brenez (Abel Ferrara)",
+        "L’œuvre de David Lynch"
       ],
       "keywords": [
-        "pedagogy",
-        "didactics",
-        "curriculum reform",
-        "competency-based learning",
-        "educational technology",
-        "african education",
-        "cameroun",
-        "cognitive mediation",
-        "digital inclusion",
-        "assessment",
-        "innovation",
-        "resilience",
-        "teaching practices",
-        "learning design",
-        "educational systems"
+        "superimposition",
+        "double exposure",
+        "fade-in",
+        "image composite",
+        "visual strata",
+        "archives",
+        "memory",
+        "perception",
+        "modernism",
+        "experimental cinema",
+        "television",
+        "digital aesthetics",
+        "representation",
+        "ethics",
+        "audiovisual"
       ],
-      "event_kind": "Symposium"
+      "event_kind": "Workshop"
     },
     {
       "id": "4a083f236ed1",
@@ -51438,6 +50576,81 @@
         "translational medicine"
       ],
       "event_kind": "Conference"
+    },
+    {
+      "id": "1c3b6d958ebb",
+      "title": "Ingénierie pédagogique au service de la transformation des systèmes éducatifs",
+      "organizer": "École Normale Supérieure de l’Université de Yaoundé I",
+      "disciplines": [
+        "Educational sciences"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-03-02",
+      "location": "Yaoundé",
+      "format": "Hybrid",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "title",
+        "organizer",
+        "location",
+        "event_start",
+        "event_end",
+        "official_url"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1448702",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "Cameroon",
+      "region": "Sub-Saharan Africa",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French"
+      ],
+      "sections": [
+        "Fondements épistémologiques et théoriques de l’ingénierie pédagogique",
+        "Modèles et démarches de conception et instrumentation des dispositifs innovants",
+        "Dispositifs, médiation et pratiques didactique"
+      ],
+      "keywords": [
+        "pedagogy",
+        "didactics",
+        "curriculum reform",
+        "competency-based learning",
+        "educational technology",
+        "african education",
+        "cameroun",
+        "cognitive mediation",
+        "digital inclusion",
+        "assessment",
+        "innovation",
+        "resilience",
+        "teaching practices",
+        "learning design",
+        "educational systems"
+      ],
+      "event_kind": "Symposium"
     },
     {
       "id": "f21154d88375",
@@ -51523,334 +50736,6 @@
         "graduate student"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "12c6377b4c26",
-      "title": "Bacterial Genetics & Pathogenesis",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-06-07",
-      "event_end": "2027-06-27",
-      "submission_deadline": "2027-03-05",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-abg",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 6440.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Genetic, molecular, and cellular mechanisms of bacterial interaction with hosts",
-        "Virulence",
-        "Host–pathogen interactions",
-        "Antimicrobial resistance",
-        "Bacterial adaptation to host environments",
-        "Classical and cutting-edge bacterial genetics",
-        "Identification and functional characterization of virulence determinants",
-        "Regulation of pathogenicity",
-        "Bacterial secretion systems",
-        "Host colonization",
-        "Genetic mechanisms for bacterial survival and proliferation",
-        "Classical and high-throughput mutagenesis",
-        "Recombineering with single- and double-stranded DNA",
-        "CRISPR/Cas-mediated genome editing",
-        "Mapping and characterization of mutations",
-        "Generation and screening of targeted mutant libraries",
-        "Transposon insertion sequencing (Tn-seq)",
-        "Analysis of bacterial gene regulation",
-        "Fluorescence microscopy and live-cell imaging",
-        "Bioinformatic analysis of bacterial genomes",
-        "Escherichia coli",
-        "Salmonella enterica",
-        "Vibrio cholerae",
-        "Bacillus subtilis"
-      ],
-      "keywords": [
-        "bacterial genetics",
-        "pathogenesis",
-        "virulence",
-        "host-pathogen interaction",
-        "antimicrobial resistance",
-        "genome editing",
-        "mutagenesis",
-        "biofilm formation",
-        "secretion systems",
-        "transcriptomics",
-        "microscopy",
-        "bioinformatics",
-        "functional genomics",
-        "molecular microbiology",
-        "infection biology"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "05a5f7686772",
-      "title": "Mouse Development and Disease Modeling",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-06-07",
-      "event_end": "2027-06-27",
-      "submission_deadline": "2027-03-05",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-mous",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 6440.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Mouse models",
-        "Mammalian development",
-        "Disease modeling",
-        "Embryogenesis",
-        "Organogenesis",
-        "CRISPR/Cas9 allele design and electroporation",
-        "Non-surgical embryo transfer",
-        "Blastocyst flushing and outgrowth",
-        "iGONAD",
-        "Dissection of post-implantation embryos",
-        "Embryo roller bottle culture",
-        "Hybridization chain reaction",
-        "Mouse embryonic fibroblast cell culture",
-        "Cryosectioning and immunofluorescence analysis",
-        "Organ culture",
-        "Live imaging and confocal microscopy",
-        "Skeletal preparations"
-      ],
-      "keywords": [
-        "mouse models",
-        "disease modeling",
-        "embryogenesis",
-        "organogenesis",
-        "crispr",
-        "allele design",
-        "in vitro fertilization",
-        "live imaging",
-        "developmental biology",
-        "genetics",
-        "molecular biology",
-        "mammalian biology",
-        "disease",
-        "immunofluorescence"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "89e025b8dd6a",
-      "title": "Pancreatic Cancer",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences",
-        "Other medical sciences"
-      ],
-      "event_start": "2027-06-07",
-      "event_end": "2027-06-14",
-      "submission_deadline": "2027-03-05",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-pancan",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 3360.0,
-      "fee_max": 3360.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Organ Overview: Anatomy, Physiology",
-        "Clinical Aspects of Pancreatic Cancer: Diagnosis, Treatment",
-        "Resources: Biobanks, Funding Strategies"
-      ],
-      "keywords": [
-        "pancreatic cancer",
-        "oncology",
-        "genetics",
-        "molecular biology",
-        "pathology",
-        "immunotherapy",
-        "clinical trials",
-        "bioinformatics",
-        "mouse models",
-        "imaging",
-        "proteomics",
-        "metabolomics",
-        "tumor microenvironment",
-        "cancer biology",
-        "precision medicine"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "d4c1a1033d27",
-      "title": "High Throughput Neuroanatomy",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-06-11",
-      "event_end": "2027-06-25",
-      "submission_deadline": "2027-03-05",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-htna",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 4935.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "viral tracing tools",
-        "anterograde tracers",
-        "retrograde tracers",
-        "transsynaptic tracers",
-        "brain clearing",
-        "whole brain analysis of axonal data",
-        "MAPseq",
-        "BARseq",
-        "RNA in situ sequencing technologies",
-        "BARseq2 experiment"
-      ],
-      "keywords": [
-        "neuroanatomy",
-        "tracing methods",
-        "viral vectors",
-        "brain clearing",
-        "axonal transport",
-        "mapseq",
-        "barseq",
-        "rna sequencing",
-        "neuroscience",
-        "molecular biology",
-        "genetics",
-        "brain structure",
-        "neural circuits",
-        "high-throughput",
-        "systems biology"
-      ],
-      "event_kind": null
     },
     {
       "id": "c1bde1f36811",
@@ -52372,181 +51257,6 @@
         "molecular biology"
       ],
       "event_kind": "Symposium"
-    },
-    {
-      "id": "07245908cd69",
-      "title": "Advanced Techniques in Molecular Neuroscience",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-07-01",
-      "event_end": "2027-07-18",
-      "submission_deadline": "2027-03-12",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-atmn",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 5675.0,
-      "fee_max": 5675.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Assessment of open chromatin in specified neural populations by ATAC-seq",
-        "Assays of mRNA expression in specified neural subtypes by TRAP",
-        "Introduction to overall strategies, use and design of BAC transgenic vectors",
-        "Methods for preparing purified cell cultures of defined neuronal and glial cells",
-        "Preparation methods, isolation and analysis of proteins for proteomics",
-        "Preparation and stereotaxic delivery of lentiviral vectors",
-        "Identification of nuclear factor binding sites in brain by Cut & Run",
-        "Tissue clearing",
-        "Expansion Microscopy",
-        "Multiphoton Microscopy Theory and Practice for Neuroscience",
-        "Spatial Transcriptomics using MERFISH"
-      ],
-      "keywords": [
-        "molecular neuroscience",
-        "neuroscience",
-        "genetics",
-        "proteomics",
-        "transcriptomics",
-        "crispr",
-        "viral vectors",
-        "glia",
-        "neurons",
-        "brain",
-        "epigenetics",
-        "bioinformatics",
-        "multiphoton microscopy",
-        "spatial transcriptomics",
-        "molecular biology"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "c079a9a7157b",
-      "title": "Frontiers and Techniques in Plant Science",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-07-01",
-      "event_end": "2027-07-22",
-      "submission_deadline": "2027-03-12",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-plan",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "graduate",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Plant morphology and anatomy",
-        "Development",
-        "Evolution",
-        "Photobiology",
-        "Mechanical biology",
-        "Hormones",
-        "Lipid biology",
-        "Small RNAs and epigenetic inheritance",
-        "Biotic and abiotic interactions",
-        "Plant biochemistry",
-        "Crop domestication",
-        "Applications addressing current agronomic problems",
-        "Plant development",
-        "Regulatory networks",
-        "Transient gene expression",
-        "Lipid extraction and profiling",
-        "Cell-type specific gene expression analysis",
-        "AI-assisted research and analysis",
-        "Computational large-scale data analysis",
-        "Applications of fluorescent proteins including live imaging",
-        "Genome editing",
-        "Chromatin, RNA, and ribosome immunoprecipitation",
-        "Agentic AI tools for analysis",
-        "Computational tools",
-        "Programming"
-      ],
-      "keywords": [
-        "plant biology",
-        "genomics",
-        "genetics",
-        "physiology",
-        "biochemistry",
-        "development",
-        "evolution",
-        "arabidopsis",
-        "maize",
-        "morphology",
-        "hormones",
-        "lipids",
-        "genome editing",
-        "synthetic biology",
-        "transcriptomics"
-      ],
-      "event_kind": null
     },
     {
       "id": "3fb7961560e0",
@@ -53165,101 +51875,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "cfcb92fed732",
-      "title": "Mitochondrial form, function and signalling across biological scales",
-      "organizer": "EMBO",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-07-26",
-      "event_end": "2027-07-30",
-      "submission_deadline": "2027-03-15",
-      "location": "Hyderabad",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-mito-across-scales",
-          "published_date": null
-        }
-      ],
-      "country": "India",
-      "region": "Asia",
-      "fee_min": 9000.0,
-      "fee_max": 30000.0,
-      "fee_currency": "INR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": null,
-      "submission_types": [
-        "abstract",
-        "poster"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "nucleotide metabolism",
-        "immune signalling",
-        "ion signalling",
-        "inflammation",
-        "lipid synthesis",
-        "protein synthesis",
-        "mitochondrial architecture",
-        "mitochondrial dynamics",
-        "spatiotemporal signalling",
-        "cellular homeostasis",
-        "tissue homeostasis",
-        "organismal physiology",
-        "structural perspectives",
-        "mechanistic perspectives",
-        "physiological perspectives",
-        "grant-writing workshop",
-        "meet-the-editors session",
-        "local outreach session",
-        "poster sessions",
-        "flash talks",
-        "oral presentations",
-        "session chairs",
-        "abstract quality",
-        "relevance to the meeting theme",
-        "scientific diversity across concepts, model systems, and methodologies"
-      ],
-      "keywords": [
-        "mitochondria",
-        "signalling",
-        "dynamics",
-        "homeostasis",
-        "architecture",
-        "physiology",
-        "metabolism",
-        "inflammation",
-        "cellular",
-        "tissue",
-        "organismal",
-        "structural biology",
-        "molecular biology",
-        "cell biology",
-        "biochemistry"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
       "id": "35653896aff1",
       "title": "7th Asian Legal History Conference",
       "organizer": "Thammasat University, Faculty of Law",
@@ -53442,98 +52057,6 @@
         "social engagement"
       ],
       "event_kind": "Conference"
-    },
-    {
-      "id": "b80810b16c69",
-      "title": "Biological organization and the evolution of form",
-      "organizer": "EMBO|FEBS",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-08-22",
-      "event_end": "2027-08-27",
-      "submission_deadline": "2027-03-15",
-      "location": "Venice",
-      "format": "In person",
-      "official_url": "https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-grants",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-bio-organization",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 870.0,
-      "fee_max": 870.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "early_career",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Morphogenesis",
-        "Organization",
-        "Development",
-        "Cell communication",
-        "Tissue shape",
-        "Extracellular properties",
-        "Mechanical properties",
-        "Patterning",
-        "Self-organizing processes",
-        "Genetic changes",
-        "Cellular organization",
-        "Tissue organization",
-        "Morphological change",
-        "Evolutionary timescales",
-        "Tissue mechanics",
-        "Gene regulation",
-        "Cell–cell interaction",
-        "Evolutionary genetics",
-        "Mathematical modelling",
-        "Machine learning",
-        "Physics-based modelling",
-        "Journal clubs",
-        "Thematic discussion groups",
-        "Elevator pitches",
-        "Conceptual problems in development and evolution"
-      ],
-      "keywords": [
-        "morphogenesis",
-        "development",
-        "evolution",
-        "organization",
-        "mechanics",
-        "genetics",
-        "cells",
-        "tissues",
-        "patterning",
-        "modeling",
-        "interactions",
-        "form",
-        "function",
-        "complex systems",
-        "evo-devo"
-      ],
-      "event_kind": null
     },
     {
       "id": "979207dde009",
@@ -54449,330 +52972,6 @@
       "event_kind": "Workshop"
     },
     {
-      "id": "b266caa74e62",
-      "title": "Autism Spectrum Disorders",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences",
-        "Other medical sciences",
-        "Psychology"
-      ],
-      "event_start": "2027-07-21",
-      "event_end": "2027-07-28",
-      "submission_deadline": "2027-03-26",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-autism",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 3360.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "graduate",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Clinical Syndrome",
-        "Neuropathology",
-        "Imaging",
-        "Cognitive Neuroscience",
-        "Circuits and Systems",
-        "Human Genetics",
-        "Experimental Models",
-        "Etiological Theories & Hypotheses",
-        "Controversial topics and challenges"
-      ],
-      "keywords": [
-        "autism spectrum disorders",
-        "neurodevelopmental disorders",
-        "genetics",
-        "neuropathology",
-        "cognitive neuroscience",
-        "behavioral phenotypes",
-        "social abilities",
-        "repetitive behaviors",
-        "etiology",
-        "neurobiology",
-        "clinical syndrome",
-        "imaging",
-        "developmental models",
-        "heritability",
-        "neuropsychiatric disorders"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
-      "id": "c7cbad7db474",
-      "title": "Synthetic Biology",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-07-27",
-      "event_end": "2027-08-10",
-      "submission_deadline": "2027-03-26",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-synbio",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 4935.0,
-      "fee_max": 4935.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Gene regulation technologies",
-        "Epigenetic Engineering",
-        "Design and modular assembly of gene expression cassettes",
-        "Model-driven approach to genetic circuits design",
-        "Programmable DNA motifs for live-cell",
-        "Membrane Engineering",
-        "renewable chemical production",
-        "therapeutics",
-        "human practices",
-        "socially responsible innovation"
-      ],
-      "keywords": [
-        "synthetic biology",
-        "gene regulation",
-        "epigenetics",
-        "genetic circuits",
-        "dna motifs",
-        "membrane engineering",
-        "biochemical production",
-        "therapeutic applications",
-        "cellular engineering",
-        "biological design",
-        "genetic engineering",
-        "molecular biology",
-        "systems biology",
-        "bioengineering",
-        "metabolic engineering"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "ead1ada13c07",
-      "title": "Neuroscience of Addiction",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences",
-        "Other medical sciences"
-      ],
-      "event_start": "2027-07-28",
-      "event_end": "2027-08-04",
-      "submission_deadline": "2027-03-26",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.967,
-      "field_flags": [
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-drug",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 3360.0,
-      "fee_max": 3360.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Noninvasive brain imaging",
-        "Neuroadaptative processes at the molecular and cellular level",
-        "Neural networks and their modulation",
-        "Relevance of genotype to susceptibility and drug response",
-        "Tolerance and adaptation at the cellular level",
-        "Approaches to exploiting the daunting volume generated by neuroinformatics"
-      ],
-      "keywords": [
-        "neuroscience",
-        "addiction",
-        "neuroadaptation",
-        "molecular biology",
-        "brain imaging",
-        "genetics",
-        "proteomics",
-        "relapse",
-        "withdrawal",
-        "craving",
-        "neuroinformatics",
-        "brain function",
-        "neuropsychiatric disorder",
-        "drug response",
-        "public policy"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "5c468c2652b4",
-      "title": "Proteomics",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-08-11",
-      "event_end": "2027-08-24",
-      "submission_deadline": "2027-03-26",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-proteo",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 4935.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "sample preparation with in-solution digestion",
-        "high-sensitivity nano LC-ESI-MS and tandem mass spectrometry",
-        "manual interpretation of data",
-        "search engines and bioinformatic approaches for data evaluation",
-        "label-free and covalent isotopic-labeling quantitative approaches",
-        "Skyline to quantify peptides at the MS1 level",
-        "PRM targeted assays for quantification at the MS2 level",
-        "DIA analysis for more comprehensive fragmentation analysis",
-        "unexpected post-translational modifications",
-        "PTM peptide enrichment",
-        "affinity chromatography",
-        "immune-enrichment",
-        "protein complex and interaction analysis",
-        "proximity-labeled samples",
-        "intact protein or large peptide analysis",
-        "cross-linking analysis for structural studies",
-        "de novo sequence analysis",
-        "chemoproteomics techniques",
-        "data analysis",
-        "individual research projects"
-      ],
-      "keywords": [
-        "proteomics",
-        "mass spectrometry",
-        "bioinformatics",
-        "lc-esi-ms",
-        "ptm",
-        "dia",
-        "prm",
-        "cross-linking",
-        "structural biology",
-        "data analysis",
-        "quantitative proteomics",
-        "sample preparation",
-        "protein complex",
-        "chemoproteomics",
-        "biological research"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "7c52be0535b8",
       "title": "4th ABS World Conference",
       "organizer": "Association for Borderlands Studies (ABS), Portalegre Polytechnic University (PPU), through VALORIZA Research Center, and the University of Extremadura (UEx)",
@@ -55366,82 +53565,6 @@
         "cultural studies"
       ],
       "event_kind": null
-    },
-    {
-      "id": "755b73502855",
-      "title": "Corps intermédiaires et communautés dans les Etats de Savoie – Appartenances, représentations et pratiques du pouvoir entre le XVe et le XIXe siècle",
-      "organizer": "univ-cotedazur",
-      "disciplines": [
-        "History and archaeology"
-      ],
-      "event_start": "2027-03-31",
-      "event_end": "2027-03-31",
-      "submission_deadline": "2027-03-31",
-      "location": "Cuneo",
-      "format": "In person",
-      "official_url": "https://doi.org/10.58079/178n6",
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "calenda_cfp",
-          "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1448903",
-          "published_date": "2026-12-04"
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "French",
-        "Italian",
-        "English"
-      ],
-      "sections": [
-        "Autonomies, juridictions et pratiques de négociation",
-        "Représentation et médiation politique",
-        "Assistance, religion et travail",
-        "Organisation des territoires",
-        "Réformes et configurations institutionnelles"
-      ],
-      "keywords": [
-        "intermediate bodies",
-        "legal history",
-        "political representation",
-        "territorial autonomy",
-        "collective action",
-        "social networks",
-        "local communities",
-        "religious orders",
-        "corporate bodies",
-        "mountain regions",
-        "early modern period",
-        "political science",
-        "history of law",
-        "social history",
-        "regional studies"
-      ],
-      "event_kind": "Conference"
     },
     {
       "id": "e4541a44c4c7",
@@ -56428,38 +54551,37 @@
       "event_kind": "Conference"
     },
     {
-      "id": "368fb0814f18",
-      "title": "La paix retrouvée, comment relever les architectures militaires ? Réparations, reconstructions et modernisations de l’Antiquité à nos jours",
-      "organizer": "musée de l’Armée",
+      "id": "755b73502855",
+      "title": "Corps intermédiaires et communautés dans les Etats de Savoie – Appartenances, représentations et pratiques du pouvoir entre le XVe et le XIXe siècle",
+      "organizer": "univ-cotedazur",
       "disciplines": [
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)"
+        "History and archaeology"
       ],
-      "event_start": "2027-04-01",
-      "event_end": "2027-04-01",
-      "submission_deadline": "2027-04-01",
-      "location": "Paris",
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-03-31",
+      "location": "Cuneo",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://doi.org/10.58079/178n6",
       "site_is_form": false,
-      "confidence": 0.8,
+      "confidence": 0.95,
       "field_flags": [
+        "organizer",
         "disciplines",
-        "submission_deadline",
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
           "source": "calenda_cfp",
           "source_name": "Calenda (calls for papers)",
-          "url": "https://calenda.org/1448992",
+          "url": "https://calenda.org/1448903",
           "published_date": "2026-12-04"
         }
       ],
-      "country": "France",
+      "country": "Italy",
       "region": "Europe",
       "fee_min": null,
       "fee_max": null,
@@ -56475,28 +54597,32 @@
       ],
       "languages": [
         "French",
+        "Italian",
         "English"
       ],
       "sections": [
-        "Après la bataille, réparer et reconstruire les fortifications",
-        "Réparer et adapter les bâtiments et infrastructures de soutien"
+        "Autonomies, juridictions et pratiques de négociation",
+        "Représentation et médiation politique",
+        "Assistance, religion et travail",
+        "Organisation des territoires",
+        "Réformes et configurations institutionnelles"
       ],
       "keywords": [
-        "fortification",
-        "military architecture",
-        "military history",
-        "reconstruction",
-        "post-war",
-        "heritage",
-        "urban history",
-        "artillery",
-        "infrastructure",
-        "warfare",
+        "intermediate bodies",
+        "legal history",
+        "political representation",
+        "territorial autonomy",
+        "collective action",
+        "social networks",
+        "local communities",
+        "religious orders",
+        "corporate bodies",
+        "mountain regions",
+        "early modern period",
         "political science",
-        "comparative politics",
-        "cultural history",
-        "archaeology",
-        "material culture"
+        "history of law",
+        "social history",
+        "regional studies"
       ],
       "event_kind": "Conference"
     },
@@ -56899,6 +55025,79 @@
         "semiotics",
         "cultural studies",
         "cognitive science"
+      ],
+      "event_kind": "Conference"
+    },
+    {
+      "id": "368fb0814f18",
+      "title": "La paix retrouvée, comment relever les architectures militaires ? Réparations, reconstructions et modernisations de l’Antiquité à nos jours",
+      "organizer": "musée de l’Armée",
+      "disciplines": [
+        "History and archaeology",
+        "Languages and literature (incl. linguistics)"
+      ],
+      "event_start": null,
+      "event_end": null,
+      "submission_deadline": "2027-04-01",
+      "location": "Paris",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.8,
+      "field_flags": [
+        "disciplines",
+        "submission_deadline",
+        "official_url"
+      ],
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "calenda_cfp",
+          "source_name": "Calenda (calls for papers)",
+          "url": "https://calenda.org/1448992",
+          "published_date": "2026-12-04"
+        }
+      ],
+      "country": "France",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": null,
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "sections": [
+        "Après la bataille, réparer et reconstruire les fortifications",
+        "Réparer et adapter les bâtiments et infrastructures de soutien"
+      ],
+      "keywords": [
+        "fortification",
+        "military architecture",
+        "military history",
+        "reconstruction",
+        "post-war",
+        "heritage",
+        "urban history",
+        "artillery",
+        "infrastructure",
+        "warfare",
+        "political science",
+        "comparative politics",
+        "cultural history",
+        "archaeology",
+        "material culture"
       ],
       "event_kind": "Conference"
     },
@@ -60394,84 +58593,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "2f2b5ab206e1",
-      "title": "Mitochondria in life, death and disease",
-      "organizer": "EMBO | FEBS",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-09-13",
-      "event_end": "2027-09-17",
-      "submission_deadline": "2027-06-04",
-      "location": "Landshut",
-      "format": "In person",
-      "official_url": "https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-grants",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "disciplines",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "embo_courses",
-          "source_name": "EMBO (practical and lecture courses)",
-          "url": "https://meetings.embo.org/event/27-mitochondria",
-          "published_date": null
-        }
-      ],
-      "country": "Germany",
-      "region": "Europe",
-      "fee_min": 850.0,
-      "fee_max": 1200.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Mitochondrial Biogenesis",
-        "Mitochondrial Gene Expression",
-        "Structural Biology in Mitochondria",
-        "Mitochondria and Metabolism",
-        "Mitochondrial Dynamics and Quality Control",
-        "Mitochondrial Communication",
-        "Poster sessions",
-        "Flash talks",
-        "Participant-driven round tables",
-        "Meet the PI-Speed Dating events"
-      ],
-      "keywords": [
-        "mitochondria",
-        "metabolism",
-        "dynamics",
-        "structural biology",
-        "cryo-em",
-        "yeast",
-        "drosophila",
-        "plants",
-        "trypanosomes",
-        "cellular biology",
-        "molecular biology",
-        "organelles",
-        "aging",
-        "disease",
-        "physiology"
-      ],
-      "event_kind": null
-    },
-    {
       "id": "259c68834505",
       "title": "Lipid droplets and metabolism: from cell physiology to disease",
       "organizer": "EMBO",
@@ -61681,85 +59802,6 @@
       "event_kind": null
     },
     {
-      "id": "8f9ef72a09e9",
-      "title": "Mood Disorders",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Other medical sciences"
-      ],
-      "event_start": "2027-09-25",
-      "event_end": "2027-10-01",
-      "submission_deadline": "2027-07-16",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-mood",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 3360.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "molecular changes",
-        "cellular changes",
-        "systems changes",
-        "clinical aspects",
-        "epidemiological aspects",
-        "genetic underpinnings",
-        "neurobiological underpinnings",
-        "immune-metabolic underpinnings",
-        "controversial topics",
-        "challenges to basic assumptions"
-      ],
-      "keywords": [
-        "mood disorders",
-        "bipolar disorder",
-        "genetics",
-        "neurobiology",
-        "immunometabolism",
-        "psychiatry",
-        "clinical trials",
-        "brain function",
-        "epidemiology",
-        "mental health",
-        "psychopharmacology",
-        "molecular biology",
-        "immune system",
-        "collaboration"
-      ],
-      "event_kind": "Workshop"
-    },
-    {
       "id": "daa2f26b5b34",
       "title": "Neurobiology of Drosophila",
       "organizer": "Katherine Nagel, NYU School of Medicine Dion Dickman, University of Southern California",
@@ -61842,177 +59884,6 @@
         "neural circuits",
         "evolution",
         "genetics"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "bea0c6557586",
-      "title": "Macromolecular Crystallography",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Biological sciences"
-      ],
-      "event_start": "2027-10-11",
-      "event_end": "2027-10-27",
-      "submission_deadline": "2027-07-16",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-crys",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 5640.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Basic Diffraction Theory",
-        "Structure Presentation",
-        "Coordinate Deposition",
-        "Structure Validation",
-        "Model Building and Refinement",
-        "Electron Density Maps",
-        "Improvement Using Predicted Models in Structure Solution and Completion",
-        "Protein Structure Prediction",
-        "Structure Solution by Experimental Phasing Methods (SAD, MAD, MIR, and others)",
-        "Molecular Replacement",
-        "Data Collection and Processing",
-        "Synchrotron X-ray Sources and Optics",
-        "Crystallization (Proteins, Nucleic Acids, Complexes and Membrane Proteins)"
-      ],
-      "keywords": [
-        "crystallography",
-        "macromolecules",
-        "protein structure",
-        "x-ray diffraction",
-        "structure-based drug discovery",
-        "protein prediction",
-        "crystal structure",
-        "phasing methods",
-        "data processing",
-        "synchrotron",
-        "crystallization",
-        "structural biology",
-        "molecular biology",
-        "biophysics",
-        "computational biology"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "ad12650048cc",
-      "title": "Metabolomics",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Computer and information sciences",
-        "Chemical sciences",
-        "Biological sciences"
-      ],
-      "event_start": "2027-10-13",
-      "event_end": "2027-10-27",
-      "submission_deadline": "2027-07-16",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "call_type",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-metab",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": null,
-      "fee_max": 5225.0,
-      "fee_currency": "USD",
-      "fee_source_url": null,
-      "travel_support": true,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Advances in genomics, transcriptomics, and proteomics",
-        "Measuring biochemical contents and activities",
-        "Biochemical phenotypes",
-        "Mass spectrometry (MS)",
-        "Gas-chromatography (GC) mass spectrometry data",
-        "Liquid-chromatography (LC) mass spectrometry data",
-        "Quantitative and qualitative analysis of GC- and LC-MS data",
-        "Metabolomics instrumentation",
-        "Experimental design and sample preparation",
-        "Metabolic flux using stable isotope labeling (kinetic flux profiling)",
-        "Reaction kinetics using enzyme assays",
-        "Glycolytic and respiratory rate by Seahorse XF analysis",
-        "Chromatographic and ionization conditions",
-        "Development of mass spectral transitions for targeted metabolite analysis",
-        "Full scan/untargeted analysis",
-        "Identification of significantly changed metabolites and pathways",
-        "Method validation",
-        "Identification of metabolic constituents of complex fermentation products"
-      ],
-      "keywords": [
-        "metabolomics",
-        "mass spectrometry",
-        "chromatography",
-        "metabolic flux",
-        "enzyme assays",
-        "biological samples",
-        "data analysis",
-        "metabolite identification",
-        "biochemistry",
-        "genomics",
-        "proteomics",
-        "biological systems",
-        "stable isotopes",
-        "kinetic profiling",
-        "molecular biology"
       ],
       "event_kind": null
     },
@@ -62329,80 +60200,6 @@
         "translational medicine",
         "cell culture",
         "stem cells"
-      ],
-      "event_kind": null
-    },
-    {
-      "id": "df8084bfafac",
-      "title": "Advanced Sequencing Technologies & Bioinformatics Analysis",
-      "organizer": "Cold Spring Harbor Laboratory",
-      "disciplines": [
-        "Computer and information sciences",
-        "Biological sciences"
-      ],
-      "event_start": "2027-11-07",
-      "event_end": "2027-11-20",
-      "submission_deadline": "2027-08-06",
-      "location": "Cold Spring Harbor",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "location",
-        "disciplines",
-        "call_type",
-        "submission_deadline",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
-      "status": "open",
-      "sources": [
-        {
-          "source": "cshl_courses",
-          "source_name": "Cold Spring Harbor Laboratory (courses)",
-          "url": "https://meetings.cshl.edu/courses.aspx?course=c-seqtec",
-          "published_date": null
-        }
-      ],
-      "country": "United States",
-      "region": "North America",
-      "fee_min": 0.0,
-      "fee_max": 0.0,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": null,
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Sequencing Technology Lectures"
-      ],
-      "keywords": [
-        "genomics",
-        "bioinformatics",
-        "sequencing",
-        "transcriptomics",
-        "variant analysis",
-        "r",
-        "python",
-        "data analysis",
-        "cancer genomics",
-        "agriculture",
-        "clinical diagnostics",
-        "long read sequencing",
-        "short read sequencing",
-        "spatial transcriptomics",
-        "epigenomics"
       ],
       "event_kind": null
     },
@@ -66073,7 +63870,7 @@
       "submission_deadline": "2026-10-14",
       "location": "Keystone",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=556a6e2f4a34535841546279705457785458504b42697442394355354a2b52667136584c38664e544569303d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/A22027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -66084,7 +63881,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -66449,7 +64246,7 @@
       "submission_deadline": "2026-10-15",
       "location": "Keystone, CO",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=397762446843763174555979465444346e646e313453737a645a516d516a534969624c3254674a367676633d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J72027",
       "site_is_form": false,
       "confidence": 1.0,
       "field_flags": [
@@ -66461,7 +64258,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -66951,7 +64748,7 @@
       "submission_deadline": "2026-10-22",
       "location": "London",
       "format": "Hybrid",
-      "official_url": "https://keystonesymposia.smapply.us/",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/B12027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -66961,7 +64758,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -67273,7 +65070,7 @@
       "submission_deadline": "2026-10-28",
       "location": "Banff",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=47745369684a2b50517a395272323770526d57524d45734254357a4e4149736e32536536626c757a44554d3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K42027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -67284,7 +65081,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -67353,7 +65150,7 @@
       "submission_deadline": "2026-10-28",
       "location": "Banff",
       "format": "In person",
-      "official_url": null,
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/K32027",
       "site_is_form": false,
       "confidence": 0.967,
       "field_flags": [
@@ -67363,7 +65160,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -67435,7 +65232,7 @@
       "submission_deadline": "2026-10-29",
       "location": "Keystone",
       "format": "In person",
-      "official_url": "https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=47522b4556646f4f554a315449316931563472616e6f67755562444b33574e4753437a755138563641566f3d",
+      "official_url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/J82027",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -67447,7 +65244,7 @@
         "official_url"
       ],
       "first_seen": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {
@@ -68847,7 +66644,7 @@
       "submission_deadline": "2026-11-11",
       "location": "Rome",
       "format": "In person",
-      "official_url": "wc2027ipsa.org",
+      "official_url": "https://wc2027ipsa.org",
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
@@ -68855,7 +66652,7 @@
         "format"
       ],
       "first_seen": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {

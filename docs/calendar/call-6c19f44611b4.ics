@@ -3,17 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-6c19f44611b4@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Single Cell Biology: Expanding Potential Across Diseases
 DESCRIPTION:Event: 15–18 February 2027\nCity: Banff\nFormat: In person\nh
- ttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=593875
- 7a392f4134556e7574397772517336464d5867524962432f6c4665784a7971624f30706b41
- 3479733d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=59
- 38757a392f4134556e7574397772517336464d5867524962432f6c4665784a7971624f3070
- 6b413479733d
+ ttps://www.keystonesymposia.org/conferences/conference-listing/meeting/K62
+ 027\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /K62027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

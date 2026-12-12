@@ -3,17 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-2919d2601aab@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Tuberculosis: Basic Science Addressing Clinical Needs
 DESCRIPTION:Event: 1–4 March 2027\nCity: London\nFormat: Hybrid\nhttps://
- keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=39436b2b6d714
- 172414c524553516776754674553173545867484769575a78304a77674131627a6879524d3
- d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=39
- 436b2b6d714172414c524553516776754674553173545867484769575a78304a7767413162
- 7a6879524d3d
+ www.keystonesymposia.org/conferences/conference-listing/meeting/C12027\nAl
+ ways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /C12027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H

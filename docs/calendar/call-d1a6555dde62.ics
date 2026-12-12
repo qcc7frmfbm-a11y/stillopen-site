@@ -3,17 +3,15 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-d1a6555dde62@still-open
-DTSTAMP:20261212T135727Z
+DTSTAMP:20261212T140236Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Early Life Immunity and Tolerance
 DESCRIPTION:Event: 7–10 March 2027\nCity: Banff\nFormat: In person\nhttps
- ://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=75434e6367
- 3743685439465a347a6f3831717651692b57772f6d624a354573373951373470452f624830
- 303d\nAlways check the details on the organizer's website.
-URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=75
- 434e63673743685439465a347a6f3831717651692b57772f6d624a35457337395137347045
- 2f624830303d
+ ://www.keystonesymposia.org/conferences/conference-listing/meeting/L52027\
+ nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L52027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P6DT15H
