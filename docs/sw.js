@@ -1,7 +1,7 @@
 /* Still Open service worker (11.12.2026). Made by build_site.py (WEBAPP_SW_JS). Same-origin GET only; /api/,
    calendars and feeds are never touched. Pages: network first (6 s, then the saved copy), saved copies offline. */
 "use strict";
-var V = "4c8bc877f42c";
+var V = "20b3690ea752";
 var SHELL = "so-shell-" + V, TOP = "so-top", PAGES = "so-pages", BM = "so-bm", ASSETS = "so-assets", META = "so-meta";
 var PRE = ["/offline", "/bookmarks", "/style.css", "/cards.js", "/app.js", "/app-deadlines.json", "/bookmark-kinds.json",
            "/icon-192.png", "/favicon.svg"];

@@ -1311,6 +1311,8 @@ footer .fields-nav { margin: 30px 0 0; padding-top: 24px; border-top: 1px solid 
 .foot-area h3 a { color: var(--text); }
 .foot-area li { margin: 0 0 5px; }
 footer .license { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--border); font-size: .8rem; }
+/* Disclaimer and removal (11.12.2026) */
+footer .license.disclaimer { margin: 8px 0 0; padding-top: 0; border-top: 0; }
 @media (max-width: 760px) {
   .foot-top { grid-template-columns: 1fr 1fr; }
   .foot-brand { grid-column: 1 / -1; }
