@@ -7,7 +7,7 @@
 /* Safari 26+ on iPhone: its bottom bar floats and leaves room itself, our tab bar needs no padding */
 try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hone|od)/.test(u) && v && +v[1] >= 26 && /Safari[/]/.test(u) && !/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|DuckDuckGo|GSA[/]|FBAN|FBAV|Instagram/.test(u)) document.documentElement.classList.add("sf26"); } catch (e) {} try { if (navigator.standalone === true || matchMedia("(display-mode: standalone)").matches) document.documentElement.classList.add("pwa"); } catch (e) {}</script>
 <title>About | Still Open</title>
-<meta name="description" content="Who runs Still Open, where its calls for papers come from, how each call becomes a card and is screened for predatory publishers and organizers, and how to reuse the data.">
+<meta name="description" content="Who runs Still Open, where its calls for papers, funding, schools and academic jobs come from, how each call becomes a card and is screened for predatory publishers and organizers, and how to reuse the data.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
@@ -612,10 +612,11 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <main class="stats guide about-page">
   <section class="chart method">
     <h2>About Still Open</h2>
-    <p class="about-lead">Still Open collects open calls for papers from every academic discipline, every day, from
-      sources we chose one by one, and screens them for predatory publishers and organizers. It is free and needs
-      no account.</p>
-    <p class="muted">Now on the site: 702 open conference calls and 369 journal and book calls, from 214 sources. Data updated 11 December 2026, 04:55 UTC.</p>
+    <p class="about-lead">Still Open collects open academic calls across disciplines: calls for papers for conferences,
+      journal special issues and edited books, funding, schools and academic jobs. It is updated about once a day
+      from sources we chose one by one and screens the calls for predatory publishers and organizers. It is free and needs no
+      account.</p>
+    <p class="muted" id="about-now">Open now: <a href="./">702 conference calls</a>, <a href="journals">369 journal and book calls</a>, <a href="funding">79 funding calls</a>, <a href="schools">85 schools</a>, <a href="jobs.html">169 academic jobs</a>. We read 214 sources; they were last read 11 December 2026, 04:55 UTC.</p>
     <nav class="about-toc" aria-label="On this page">
       <a href="#why">Why it exists</a>
       <a href="#features">What you can do</a>
@@ -641,70 +642,88 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <p>An invented but typical example: this is what you often find when you search for upcoming conferences.
       Predatory events like this hold hundreds of "conferences" on the same day in the same hotel, and predatory
       journals send letters like it to almost everyone who has published a paper.</p>
-    <p>Real calls for papers are scattered across the websites of associations and publishers, mailing lists and
-      research networks. Still Open gathers them in one place, across all disciplines, with the details that
-      decide whether a call is worth your time: the deadline, the dates and place, the format, the fee, travel
-      support and who can apply.</p>
+    <p>Real calls are scattered across the websites of associations, publishers and funders, mailing lists and
+      research networks. Still Open gathers them in one place, across disciplines, with the details that
+      decide whether a call is worth your time: the deadline, the dates and place, the format, the fee, the money
+      on offer, travel support and who can apply.</p>
   </section>
 
   <section class="chart method" id="features">
     <h2>What you can do here</h2>
     <ul>
-      <li><b>Browse open calls.</b> Conferences, symposia and workshops are on <a href="./">Open
-        calls</a>, calls for special issues of journals and for chapters in edited books on
-        <a href="journals">Journals</a>. Filter by deadline, event dates, type, format (in person, hybrid
-        or online), discipline and region. Every discipline also has its own page.</li>
-      <li><b>Find calls for your paper.</b> On <a href="match">Match</a>, paste its title and keywords or
-        the abstract, and the conference calls are ranked by how well they fit.</li>
-      <li><b>Search everything.</b> The magnifier (or <kbd>/</kbd>) searches the titles, organizers, places
-        and disciplines of all conference calls, closed and past ones included, and forgives typos.</li>
-      <li><b>Keep a shortlist.</b> Bookmark calls with ★; bookmarks stay in this browser. Copy a link to your
-        bookmarks to open them on another device or send them to a colleague, or copy a link to any search
-        with its filters.</li>
-      <li><b>Never miss a deadline.</b> Add a deadline to Apple Calendar, Outlook or Google Calendar from its
-        card. On <a href="alerts">Alerts</a>, pick topics, keywords, format or region and get the matching new calls by email, as often as you choose, or subscribe to a calendar of their deadlines. The same email or calendar can bring journal and book calls and schools
-        too.</li>
-      <li><b>Check a call before you submit.</b> <a href="guide">Check a call</a> and
-        <a href="guide-journals">Check a journal</a> walk you through the questions that tell a real call
-        from one that exists to collect fees. Paste a link, and the site marks the questions the page
-        answers.</li>
-      <li><b>Look back and dig in.</b> The <a href="archive">Archive</a> keeps closed and past calls, of
-        conferences and of <a href="archive-journals">journals</a>. <a href="stats">Statistics</a>
-        shows where and when conferences take place, what they cost and how often the models agree; journal
-        calls have <a href="stats-journals">their own</a>. Both datasets are CSV files on the
-        <a href="dataset">Dataset</a> page.</li>
-      <li><b>Help it grow.</b> <a href="suggest">Suggest</a> a call or a source we have missed, or report
-        a problem with a card right from the card.</li>
+      <li><b>Browse open calls of five kinds.</b> <a href="./">Conferences</a> (conferences, symposia and
+        workshops), <a href="journals">Journals</a> (special issues and chapters in edited books),
+        <a href="funding">Funding</a> (research grants, fellowships, PhD scholarships and travel grants),
+        <a href="schools">Schools</a> (summer, winter and spring schools and short courses) and
+        <a href="jobs.html">Jobs</a> (PhD, postdoc, teaching and research posts). Each list has the filters that
+        matter for its kind: format, fees and who can apply for conferences and schools; indexing, level and fees
+        for journals; citizenship, career stage, kind of money and host country for funding. Fields of research
+        have their own pages too.</li>
+      <li><b>See what opens next.</b> Annual conferences and <a href="annual-funding.html">grants</a> whose next
+        call is not out yet are on <a href="annual.html">Not open yet</a>, with the deadline we expect from past
+        years.</li>
+      <li><b>Find calls for your paper or project.</b> On <a href="match">Match</a>, paste a title and
+        keywords or an abstract, and the conference, journal, funding or school calls are ranked by how well they
+        fit. For journals, Match also lists top journals that publish on your topic.</li>
+      <li><b>Search.</b> The magnifier (or <kbd>/</kbd>) searches the titles, organizers, places and disciplines
+        of conference calls, closed and past ones included, and of the annual calls not open yet, and
+        forgives typos.</li>
+      <li><b>Keep a shortlist and track your applications.</b> Bookmark any call or job with ★.
+        <a href="bookmarks.html">Bookmarks</a> gathers them in one place, and its Applications tab follows each
+        one: status, decision date, what the call asks you to send, a word counter for the abstract, your notes,
+        and an archive for finished applications. All this stays in this browser, and Safari can clear a site's
+        data after seven days without a visit: download a copy as CSV from time to time. You can also copy a link
+        to your bookmarks, or to any search with its filters.</li>
+      <li><b>Keep track of deadlines.</b> Add a deadline to Apple Calendar, Outlook or Google Calendar from its
+        card. On <a href="alerts">Alerts</a>, pick topics, keywords, format or region and get the matching new calls by email, as often as you choose, or subscribe to a calendar of their deadlines. Alerts work for conferences, journal and book calls, funding and schools, and can
+        follow chosen organizers or conferences by name, next editions included.</li>
+      <li><b>Use it as an app.</b> Add Still Open to your phone's home screen. It can then remind you 7 days and
+        1 day before the deadlines of your bookmarks and tell you when new calls fit your Alerts filters. Its icon
+        shows how many bookmarked deadlines fall within a week, and your bookmarked calls and the pages you opened
+        recently work without a connection. On Android, share a link to Still Open to check it.</li>
+      <li><b>Check a call before you submit or pay.</b> <a href="guide">Check a call</a>, with a page for
+        conferences, journals, funding and schools, walks you through the questions that tell a real call from one
+        that exists to collect fees. Paste a link, and the site marks the questions the page answers; type a name,
+        and it looks for the call among ours, closed ones included.</li>
+      <li><b>Look back and dig in.</b> The <a href="archive">Archive</a> keeps closed and past calls of
+        conferences, journals, funding and schools. <a href="stats">Statistics</a> shows where and when
+        conferences take place, what they cost and how often the models agree, with pages for the other kinds too.
+        Four datasets are CSV files on the <a href="dataset">Dataset</a> page.</li>
+      <li><b>Help it grow.</b> <a href="suggest">Suggest</a> a call or a source we have missed,
+        <a href="suggest#report">report a predatory source</a>, or report a problem with a card right from the
+        card.</li>
     </ul>
   </section>
 
   <section class="chart method" id="sources">
     <h2>Where the calls come from</h2>
-    <p>With every daily update Still Open reads 214 sources we chose one by one: scholarly
-      associations and learned societies, research networks, university announcements, curated aggregators of
-      calls for papers, the pages of calls of publishers, and academic mailing lists. Every source is listed on
-      the <a href="stats#sources">Statistics</a> page, with the result of its latest check and how many
-      calls on the site came from it.</p>
+    <p>At each update Still Open reads 214 sources we chose one by one: scholarly
+      associations and learned societies, research networks, university announcements, curated aggregators and
+      listings of calls for papers, the pages of calls of publishers and funders, and academic mailing lists.
+      The sources are listed on the <a href="stats#sources">Statistics</a> page, with the result of its
+      latest check and how many calls on the site came from it. Jobs come from the job ads in these sources and
+      from job boards whose terms allow it.</p>
     <p>The pages of standing grants, fellowships and travel grants that we read draw in part on the <a href="https://ecrcentral.org/" target="_blank" rel="noopener">ECRcentral</a>
       lists of funding schemes and travel grants (<a href="https://github.com/ecrcentral/ecrcentral.github.io" target="_blank" rel="noopener">data</a> of 14 April 2026, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>).
       We changed the list: we kept the schemes whose pages still work and still announce calls, and we read every
       call on the funder's own page.</p>
     <p>Some sources are open listings, where anyone can post an event. Their calls get a stricter check for
       predatory events (see below). A call that a visitor suggests on <a href="suggest">Suggest</a> is
-      always checked by hand before it appears.</p>
+      always checked by hand before it appears. A few calls come from pages we cannot read automatically: we add
+      them by hand from the official page, and their cards say "Added by hand".</p>
   </section>
 
   <section class="chart method" id="method">
     <h2>How a call becomes a card</h2>
     <ol>
-      <li><b>Collect.</b> Every day the site gathers the new news, events and calls of all sources.</li>
+      <li><b>Collect.</b> At each update the site gathers the new news, events and calls of its sources.</li>
       <li><b>Filter.</b> A keyword pre-filter, then a majority vote of three open-source language models,
         <a href="https://ollama.com/library/gemma4" target="_blank" rel="noopener noreferrer">Gemma 4 12B</a>,
         <a href="https://ollama.com/library/qwen3.5" target="_blank" rel="noopener noreferrer">Qwen3.5-9B</a>
         and
         <a href="https://ollama.com/library/clef-flash" target="_blank" rel="noopener noreferrer">Clef-Flash</a>,
-        keep only the texts that invite researchers to submit their work. Calls for journal issues and edited
-        books are recognised and go to <a href="journals">Journals</a>.</li>
+        keep only the texts that invite researchers to submit their work or to apply. Calls for journal issues
+        and edited books, funding calls and schools are recognised and go to their own lists.</li>
       <li><b>Extract.</b> Three other models,
         <a href="https://ollama.com/library/qwen3:8b" target="_blank" rel="noopener noreferrer">Qwen3-8B</a>,
         <a href="https://ollama.com/library/gemma3:12b" target="_blank" rel="noopener noreferrer">Gemma 3 12B</a>
@@ -738,6 +757,12 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       publish there. The SJR and its quartile come from <a href="https://www.scimagojr.com/" target="_blank" rel="noopener noreferrer">SCImago Journal &amp; Country Rank</a>
       (Scopus data), matched by ISSN; a journal outside Scopus shows none. The citation filters use OpenAlex's citations per article over the last two years; they
       are not an impact factor, and usual values differ a lot between fields.</p>
+    <p>For a funding call the same three models read who gives the money, how much and for how long, what it
+      covers, the career stage, the rules on citizenship and residence, and whether you need a host institution.
+      A value is kept only when at least two models give it, and "not stated" never hides a call from a filter.
+      School cards show credits (ECTS) and financial aid only where the call says so in plain words. Jobs are read
+      without language models, from the fields of the job boards and the plain words of the ad; what an ad does
+      not say is shown as not stated.</p>
     <p>All the models are open-source and run on our own computer: the texts are not sent to an AI
       service.</p>
     <p><b>How consistent the models are.</b> In the latest large run, the three filtering models agreed on whether a text is a call for papers with κ = 0.60 (512 texts); all three extraction models gave the same submission deadline for 76% of calls and the same start date for 81% of calls (632 calls). Agreement is not the same as accuracy: models can agree on the same mistake. A hand-checked accuracy estimate is being prepared.</p>
@@ -770,20 +795,23 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
         publisher counts in the journal's favour. Calls with several warning signs wait for a check by
         hand.</li>
     </ul>
+    <p>Funding calls and schools come from the same sources and pass the same check of organizers; their pages
+      on <a href="guide-funding">Check a call</a> list what to look out for, such as a fee for applying.</p>
     <p>This catches the worst cases, not all of them, and a call on Still Open is not an endorsement. Before
-      you submit, go through <a href="guide">Check a call</a> or
-      <a href="guide-journals">Check a journal</a>: both can check a link for you.</p>
+      you submit or pay, go through <a href="guide">Check a call</a>: it can check a link for you.</p>
   </section>
 
   <section class="chart method" id="match">
     <h2>How Match works</h2>
-    <p><a href="match">Match</a> compares your title, abstract or keywords with each call's title,
-      sections and themes, key topics, disciplines, organizer and announcement text. A word in the title counts
-      three times, in a section, key topic or discipline twice. The calls are ranked by similarity (BM25 on
-      word stems, so "polarisation" also finds "polarized").</p>
+    <p><a href="match">Match</a> works for conference, journal, funding and school calls. It compares your
+      title, abstract or keywords with each call's title, sections and themes, key topics, disciplines, organizer
+      and announcement text. A word in the title counts three times, in a section, key topic or discipline twice.
+      The calls are ranked by similarity (BM25 on word stems, so "polarisation" also finds "polarized").</p>
     <p>Key topics are short English phrases a language model writes for each call, including English versions
-      of the topics of calls in other languages; they are used only for matching. Match runs entirely in your
-      browser: your text is never sent anywhere.</p>
+      of the topics of calls in other languages; they are used only for matching. For journals, Match also lists
+      top journals that publish on your topic: journals in the first quartile of SCImago or at level 2 of the
+      Norwegian register, found through the <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a>
+      topics of what they publish. Match runs entirely in your browser: your text is never sent anywhere.</p>
   </section>
 
   <section class="chart method" id="people">
@@ -808,7 +836,8 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
   <section class="chart method" id="data">
     <h2>Data, license and privacy</h2>
     <p>The data is open: <a href="dataset">stillopen-dataset-conferences.csv</a>,
-      <a href="dataset-journals">stillopen-dataset-journals.csv</a> and
+      <a href="dataset-journals">stillopen-dataset-journals.csv</a>,
+      <a href="dataset-funding">stillopen-dataset-funding.csv</a> and
       <a href="dataset-schools">stillopen-dataset-schools.csv</a>, one row per call, with the fields of each card.
       It is available under
       <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>:
@@ -819,9 +848,10 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     <p>Places: the cities on the cards are matched with
       <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>
       (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).</p>
-    <p>Still Open has no accounts and no ads, and sets no cookies. Bookmarks, filters and display settings stay
-      in your browser, and the text you paste into Match never leaves it. What reaches our server, and why: see
-      <a href="privacy">Privacy</a>.</p>
+    <p>Still Open has no accounts and no ads, and sets no cookies. Bookmarks, your applications, filters and
+      display settings stay in your browser, and the text you paste into Match never leaves it. If you subscribe
+      to emails or turn on reminders in the app, we keep only what is needed to send them. What reaches our
+      server, and why: see <a href="privacy">Privacy</a>.</p>
   </section>
 </main>
 
@@ -831,7 +861,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.75.6 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.75.7 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="./">Open calls</a></li>
