@@ -21,9 +21,16 @@
   function waiting(st) { return st === "submitted" || st === "review"; }  /* sent, the answer is theirs to give */
   var STN = {}; ST.forEach(function (s) { STN[s[0]] = s[1]; });
   var KN = { conferences: "Conference", journals: "Journal", funding: "Funding", schools: "School", other: "Other" };
+  var KNI = { conferences: 1, journals: 1, funding: 1, schools: 1, jobs: 1, other: 1 };  /* the kinds' icons (tracker.css .tk-*) */
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var D = {}, T = loadT(), filter = "", editing = null, msg = "", msgAct = null, ready = false, dateOrder = "dmy";
+  var cellEd = null;  /* "id|ev" or "id|mo": the dates-and-place or fee-and-support cell being filled in */
+  var SORTK = "so-trk-sort", SORTS = [["status", "Status"], ["deadline", "Deadline"], ["decision", "Decision date"], ["kind", "Kind"], ["title", "Title"]];
+  var sortBy = String(getJ(SORTK, "status")), query = "";  /* Dan 12.12 14:35: sort and search the list */
+  if (!SORTS.some(function (x) { return x[0] === sortBy; })) sortBy = "status";
   var SEEN = "so-trk-seen", CUR = "so-trk-cur", NX = {}, dOk = false, openCl = null, flushAb = null, clFocus = false, scrolled = false;
+  /* the site's data could not be loaded (dFail); the copy from the last good load in use, made at dFrom (see getData) */
+  var DC = "so-trk-dc", dFail = false, dFrom = "";
   /* what a call asks for (tracker_reqs.py): the item, and the length limit that goes with it */
   var ML = { abstract: "Abstract", bio: "Short bio", cv: "CV", refs: "Reference letters", supervisor: "Letter from the supervisor",
              motivation: "Motivation or cover letter", proposal: "Research proposal", budget: "Budget", transcript: "Transcripts",
@@ -110,7 +117,12 @@
   }
   function saveT() {
     try { localStorage.setItem(KEY, JSON.stringify(T)); return true; }
-    catch (e) { msg = "Could not save: this browser does not let the page store data (private mode?)."; return false; }
+    catch (e) {
+      try {  /* storage full: the copy of the site's data (so-trk-dc) goes first, the visitor's own data stays */
+        if (localStorage.getItem(DC) != null) { localStorage.removeItem(DC); localStorage.setItem(KEY, JSON.stringify(T)); return true; }
+      } catch (e2) {}
+      msg = "Could not save: this browser does not let the page store data (private mode?)."; return false;
+    }
   }
   function loadB() {
     try { return [].concat(JSON.parse(localStorage.getItem(BKEY) || "[]") || []).map(String).filter(function (x) { return ID.test(x); }); }
@@ -145,13 +157,15 @@
       if (seen[id]) return; seen[id] = 1;
       var it = T.items[id] || {}, d = it.c ? null : D[id] || null;
       if (!it.c && !ID.test(id)) return;
+      /* nod: a call of the site whose data did not load (Dan 12.12 15:53): not "gone", only unknown for now */
+      var nod = !it.c && !d && !dOk;
       var r = {
-        id: id, it: it, d: d, own: !!it.c,
-        title: it.c ? it.t || "Untitled" : d ? d.t : it.t || (NX[id] && NX[id][1]) || "A call no longer on Still Open",
+        id: id, it: it, d: d, own: !!it.c, nod: nod,
+        title: it.c ? it.t || "Untitled" : d ? d.t : it.t || (NX[id] && NX[id][1]) || (nod ? "A saved call (its details did not load)" : "A call no longer on Still Open"),
         kind: it.c ? it.k || "other" : d ? d.k : it.k || "other",
         loc: eff(it, d, "loc"), cty: eff(it, d, "cty"), fee: eff(it, d, "fee"), aid: eff(it, d, "aid"), dl: eff(it, d, "dl"), es: eff(it, d, "es"), ee: eff(it, d, "ee"),
         dec: eff(it, d, "d", "dec"), st: STN[it.s] ? it.s : "planning", sd: it.sd || "", rd: it.rd || "", dd: it.dd || "", n: it.n || "",
-        url: it.c ? (/^https?:\/\//.test(it.url || "") ? it.url : "") : d ? "call-" + id + ext : "",
+        url: it.c ? (/^https?:\/\//.test(it.url || "") ? it.url : "") : d || nod ? "call-" + id + ext : "",
         sid: it.sid || "", pu: /^https?:\/\//.test(it.pu || "") ? it.pu : "", vs: VSN[it.vs] ? it.vs : "", tc: num(it.tc), ts: num(it.ts),
         cu: it.cu || "", ar: !!it.ar, est: it.est === 2 ? 2 : it.est ? 1 : 0, rq: d && d.rq || null, nx: d && d.nx || (!it.c && NX[id]) || null, acc: d && d.acc || null
       };
@@ -412,15 +426,15 @@
       }));
       tx.appendChild(nx);
     }
-    var x = btn("×", "trk-x", function () { t.remove(); }); x.setAttribute("aria-label", "Close");
+    var x = btn("×", "trk-x", function () { bye(t); }); x.setAttribute("aria-label", "Close");
     t.appendChild(tx); t.appendChild(x); document.body.appendChild(t);
-    setTimeout(function () { if (t.isConnected && !t.contains(document.activeElement)) t.remove(); }, 10000);
+    autoHide(t, 7000);
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var cf = el("div", "tr-cf"); cf.setAttribute("aria-hidden", "true");
     for (var i = 0; i < 28; i++) {
       var pc = el("i", "c" + (i % 5)), a = Math.PI * (0.15 + 0.7 * Math.random()), v = 140 + Math.random() * 120;
       pc.style.setProperty("--dx", Math.round(Math.cos(a) * v * (Math.random() < .5 ? -1 : 1)) + "px");
-      pc.style.setProperty("--dy", Math.round(-Math.sin(a) * v) + "px");
+      pc.style.setProperty("--dy", Math.round(Math.sin(a) * v * .35) + "px");  /* the toast is at the top now: out of its lower edge, down */
       pc.style.setProperty("--r", Math.round(360 + Math.random() * 540) + "deg");
       pc.style.animationDelay = Math.round(Math.random() * 120) + "ms";
       cf.appendChild(pc);
@@ -431,6 +445,27 @@
 
   /* Dan 12.12 14:04: an archive instead of deleting. Archived: out of the table, the bookmarks and the warnings, with its
      dates, notes and checklist kept (and its line in the CSV); Restore brings it back. Delete (for good) only there */
+  /* Dan 12.12 14:15: the toasts sit at the top and go away by themselves, as toasts do elsewhere: 6-8 s, a thin line
+     shows the time left; the time stops while the pointer is over it or a button in it has the focus; Esc closes it */
+  function bye(t) {
+    if (!t || !t.isConnected || t.dataset.out) return;
+    t.dataset.out = "1"; clearTimeout(t._tm); t.removeAttribute("id");  /* gone at once for the page; it only fades out */
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { t.remove(); return; }
+    t.classList.add("out"); setTimeout(function () { t.remove(); }, 220);
+  }
+  function autoHide(t, ms) {
+    var left = ms, t0 = 0, over = false, line = el("i", "tr-tl");
+    line.setAttribute("aria-hidden", "true"); line.style.animationDuration = ms + "ms"; t.appendChild(line);
+    function go() { clearTimeout(t._tm); t0 = Date.now(); t._tm = setTimeout(function () { bye(t); }, left); t.classList.remove("held"); }
+    function hold() { if (t.classList.contains("held")) return; clearTimeout(t._tm); left = Math.max(left - (Date.now() - t0), 0); t.classList.add("held"); }
+    function free() { if (over || t.contains(document.activeElement)) return; left = Math.max(left, 2500); go(); }
+    t.addEventListener("mouseenter", function () { over = true; hold(); });
+    t.addEventListener("mouseleave", function () { over = false; free(); });
+    t.addEventListener("focusin", hold);
+    t.addEventListener("focusout", function () { setTimeout(free, 0); });
+    t.addEventListener("keydown", function (e) { if (e.key === "Escape") bye(t); });
+    go();
+  }
   function toast(cls, head, text, acts) {
     var old = document.getElementById("tr-cheer"); if (old) old.remove();
     var t = el("div", "tr-cheer " + cls), tx = el("div", "tr-cheer-t"); t.id = "tr-cheer"; t.setAttribute("role", "status");
@@ -438,12 +473,12 @@
     tx.appendChild(document.createTextNode(text));
     if (acts && acts.length) {
       var row = el("span", "tr-cheer-n");
-      acts.forEach(function (a) { row.appendChild(btn(a[0], a[2] || "tr-ed", function () { t.remove(); a[1](); })); });
+      acts.forEach(function (a) { row.appendChild(btn(a[0], a[2] || "tr-ed", function () { bye(t); a[1](); })); });
       tx.appendChild(row);
     }
-    var x = btn("×", "trk-x", function () { t.remove(); }); x.setAttribute("aria-label", "Close");
+    var x = btn("×", "trk-x", function () { bye(t); }); x.setAttribute("aria-label", "Close");
     t.appendChild(tx); t.appendChild(x); document.body.appendChild(t);
-    setTimeout(function () { if (t.isConnected && !t.contains(document.activeElement)) t.remove(); }, 12000);
+    autoHide(t, acts && acts.length ? 8000 : 6000);
     return t;
   }
   function short(title) { return title.length > 90 ? title.slice(0, 85).replace(/\s+\S*$/, "").replace(/[\s,;:.\u2013\u2014-]+$/, "") + "…" : title; }
@@ -479,6 +514,207 @@
           short(r.title) + ": move it to the archive? It keeps its dates, notes and checklist, and you can bring it back.",
           [["Move to the archive", function () { archive(r); }, "pill tr-arc"], ["Keep it in the list", function () {}]]);
   }
+  /* ---- Dan 12.12 14:10: Safari's calendar is small and its size cannot be set: on a computer the date fields open our
+     own, larger calendar (days of 40 px, weeks from Monday, "31 Jan 2027" as on the site); phones keep their own picker.
+     The native field stays (hidden) as the value the rest of the code reads and its change event ---- */
+  var FINE = !!(window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches);
+  var MONL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var cal = null;
+  function calClose(back) {
+    if (!cal) return;
+    var b = cal._btn; cal.remove(); cal = null;
+    document.removeEventListener("mousedown", calOut, true); window.removeEventListener("scroll", calScroll, true); window.removeEventListener("resize", calShut);
+    if (back && b && b.isConnected) b.focus();
+  }
+  function calShut() { calClose(false); }
+  function calOut(e) { if (cal && !cal.contains(e.target) && e.target !== cal._btn && !cal._btn.contains(e.target)) calClose(false); }
+  function calScroll(e) { if (cal && e.target !== document && e.target !== document.documentElement && !cal.contains(e.target)) calClose(false); }
+  function calOpen(b, value, pick, o) {
+    calClose(false);
+    var c = el("div", "tr-cal"); c.setAttribute("role", "dialog"); c.setAttribute("aria-label", o.title || "Choose a date"); c._btn = b;
+    var sel = okIso(value) ? value : "", base = sel || (okIso(o.near) ? o.near : today), y = +base.slice(0, 4), m = +base.slice(5, 7) - 1, focusIso = sel || (okIso(o.near) && o.near.slice(0, 7) === base.slice(0, 7) ? o.near : today);
+    var head = el("div", "tr-cal-h"), mt = el("b", "tr-cal-m"), grid = el("div", "tr-cal-g"), foot = el("div", "tr-cal-f");
+    var pv = btn("‹", "tr-cal-nav", function () { shift(-1); }), nx = btn("›", "tr-cal-nav", function () { shift(1); });
+    pv.setAttribute("aria-label", "Previous month"); nx.setAttribute("aria-label", "Next month");
+    mt.setAttribute("aria-live", "polite");
+    head.appendChild(pv); head.appendChild(mt); head.appendChild(nx);
+    grid.setAttribute("role", "grid");
+    function shift(k) { m += k; while (m < 0) { m += 12; y--; } while (m > 11) { m -= 12; y++; } var f = new Date(y, m, Math.min(+focusIso.slice(8, 10), new Date(y, m + 1, 0).getDate()), 12); focusIso = isoOf(f); paint(); }
+    function paint(focus) {
+      mt.textContent = MONL[m] + " " + y; grid.replaceChildren();
+      ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"].forEach(function (w) { var h = el("span", "tr-cal-wd", w); h.setAttribute("aria-hidden", "true"); grid.appendChild(h); });
+      var first = new Date(y, m, 1, 12), lead = (first.getDay() + 6) % 7, d0 = new Date(y, m, 1 - lead, 12);
+      for (var i = 0; i < 42; i++) {
+        var d = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + i, 12), iso = isoOf(d), out = d.getMonth() !== m;
+        if (i === 35 && out) break;  /* five weeks are enough this month */
+        var db = el("button", "tr-cal-d" + (out ? " out" : "") + (iso === today ? " today" : "") + (iso === sel ? " sel" : ""), String(d.getDate()));
+        db.type = "button"; db.dataset.iso = iso; db.tabIndex = iso === focusIso ? 0 : -1;
+        db.setAttribute("aria-label", d.getDate() + " " + MONL[d.getMonth()] + " " + d.getFullYear() + (iso === today ? ", today" : ""));
+        if (iso === sel) db.setAttribute("aria-pressed", "true");
+        grid.appendChild(db);
+      }
+      if (focus) { var f = grid.querySelector('[data-iso="' + focusIso + '"]'); if (f) f.focus(); }
+    }
+    grid.addEventListener("click", function (e) { var t = e.target.closest(".tr-cal-d"); if (t) { calClose(true); pick(t.dataset.iso); } });
+    c.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); calClose(true); return; }
+      if (e.key === "Tab") {  /* the focus stays in the calendar */
+        var fs = [].filter.call(c.querySelectorAll("button"), function (x) { return x.tabIndex >= 0; });
+        if (!fs.length) return;
+        var i = fs.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); fs[fs.length - 1].focus(); } else if (!e.shiftKey && i === fs.length - 1) { e.preventDefault(); fs[0].focus(); }
+        return;
+      }
+      var t = e.target.closest && e.target.closest(".tr-cal-d"); if (!t) return;
+      var k = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key];
+      if (k) { e.preventDefault(); focusIso = addDays(t.dataset.iso, k); y = +focusIso.slice(0, 4); m = +focusIso.slice(5, 7) - 1; paint(true); }
+      else if (e.key === "PageUp" || e.key === "PageDown") { e.preventDefault(); focusIso = t.dataset.iso; shift(e.key === "PageUp" ? -1 : 1); paint(true); }
+    });
+    var tb = btn("Today", "tr-cal-b", function () { calClose(true); pick(today); }); foot.appendChild(tb);
+    if (o.reset) foot.appendChild(btn(o.reset[0], "tr-cal-b", function () { calClose(true); pick(o.reset[1] || ""); }));
+    else if (sel && o.clear !== false) foot.appendChild(btn("Clear", "tr-cal-b", function () { calClose(true); pick(""); }));
+    c.appendChild(head); c.appendChild(grid); c.appendChild(foot);
+    paint(); document.body.appendChild(c); cal = c;
+    var r = b.getBoundingClientRect(), w = c.offsetWidth, h = c.offsetHeight, vw = document.documentElement.clientWidth;
+    var left = Math.min(Math.max(8, r.left), vw - w - 8), top = r.bottom + 6;
+    if (top + h > innerHeight - 8 && r.top - h - 6 > 8) top = r.top - h - 6;  /* no room below: above the field */
+    c.style.left = Math.round(left + scrollX) + "px"; c.style.top = Math.round(top + scrollY) + "px";
+    document.addEventListener("mousedown", calOut, true); window.addEventListener("scroll", calScroll, true); window.addEventListener("resize", calShut);
+    var f0 = grid.querySelector('[data-iso="' + focusIso + '"]') || grid.querySelector(".tr-cal-d:not(.out)"); if (f0) { f0.tabIndex = 0; f0.focus(); }
+  }
+  /* a date field: on a computer a button with the date ("31 Jan 2027") that opens the calendar; elsewhere the field itself */
+  function dateBtn(i, o) {
+    o = o || {};
+    if (!FINE) return i;
+    var w = el("span", "tr-dp"), b = el("button", "tr-dp-b"); b.type = "button"; b.setAttribute("aria-haspopup", "dialog");
+    var ic = el("i", "so-ci so-i-date"); ic.setAttribute("aria-hidden", "true");
+    var tx = el("span", "tr-dp-t");
+    function label() {
+      var ok = okIso(i.value); tx.textContent = ok ? fmt(i.value, true) : o.ph || "Set a date"; b.classList.toggle("ph", !ok);
+      b.setAttribute("aria-label", (i.getAttribute("aria-label") || o.name || "Date") + ": " + (ok ? fmt(i.value, true) : "not set") + ". Opens a calendar");
+    }
+    b.appendChild(ic); b.appendChild(tx);
+    i.classList.add("tr-dp-i");  /* hidden: the button shows it */
+    b.addEventListener("click", function () {
+      if (cal && cal._btn === b) { calClose(true); return; }
+      calOpen(b, i.value, function (v) { if (v === i.value) return; i.value = v; label(); i.dispatchEvent(new Event("change", { bubbles: true })); },
+              { near: typeof o.near === "function" ? o.near() : o.near, reset: o.reset, clear: o.clear, title: i.getAttribute("aria-label") || o.name });
+    });
+    w.appendChild(i); w.appendChild(b); label(); w._label = label;
+    return w;
+  }
+  function dateFields(root) {  /* every date field in a form (the edit form, the place-and-dates form) */
+    if (!FINE) return;
+    [].forEach.call(root.querySelectorAll('input[type="date"]:not(.tr-dp-i)'), function (i) {
+      var p = i.parentNode, nx = i.nextSibling, lb = i.closest("label");
+      var w = dateBtn(i, { name: lb ? (lb.firstChild && lb.firstChild.textContent) : "" }); p.insertBefore(w, nx);
+    });
+  }
+  /* ---- Dan 12.12 14:10: where Still Open has no dates, place, fee or support for a call, the visitor fills them in, in
+     the cell itself. Only what the call lacks (the call's own values keep flowing); saved over it as es, ee, loc, fee,
+     aid, like the edit form, so they count in the overlap warning, This week, the .ics and the CSV ---- */
+  function lacks(r, which) {
+    var d = r.d || {}, o = {};
+    if (which === "ev") { o.dates = !d.es; o.place = !(d.loc || d.cty); }
+    else { o.fee = !d.fee; o.aid = !d.aid; }
+    return o;
+  }
+  function cellBtn(r, which, text) {
+    var b = btn(text, "tr-add", function () { cellEd = r.id + "|" + which; draw(); });
+    var what = which === "ev" ? (text === "+ Dates" ? "the dates" : text === "+ Place" ? "the place" : text === "Change" ? "your dates and place" : "the dates and place")
+                              : (text === "+ Fee" ? "the fee" : text === "+ Support" ? "the support" : text === "Change" ? "your fee and support" : "the fee and support");
+    b.title = (text === "Change" ? "Change " : "Add ") + what + " (Still Open has none for this call)";
+    b.setAttribute("aria-label", b.title.replace(/ \(.*$/, "") + ": " + r.title);
+    return b;
+  }
+  function cellForm(r, which) {
+    var f = el("form", "tr-cform"), it = r.it, lk = lacks(r, which), ins = {};
+    f.setAttribute("aria-label", (which === "ev" ? "Dates and place of " : "Fee and support of ") + r.title);
+    function add(label, name, type, val, ph) {
+      var l = el("label"), i = el("input", "tr-cin"); l.appendChild(el("span", "", label));
+      i.type = type; i.name = name; i.value = val || ""; if (ph) i.placeholder = ph; if (type === "text") i.maxLength = 120;
+      i.setAttribute("aria-label", label + ", " + r.title);
+      l.appendChild(i); f.appendChild(l); ins[name] = i; return i;
+    }
+    if (which === "ev") {
+      if (lk.dates) {
+        add(r.kind === "funding" ? "Starts" : "From", "es", "date", okIso(it.es) ? it.es : "");
+        add(r.kind === "funding" ? "Ends" : "To", "ee", "date", okIso(it.ee) && it.ee !== it.es ? it.ee : "");
+      }
+      if (lk.place) add("Place", "loc", "text", [it.loc, it.cty].filter(Boolean).join(", "), "City, country or Online");
+    } else {
+      if (lk.fee) add("Fee", "fee", "text", it.fee, "e.g. €120 or free");
+      if (lk.aid) add("Support", "aid", "text", it.aid, "e.g. travel grants");
+    }
+    var a = el("div", "tr-cacts"), sv = el("button", "pill tr-save", "Save"); sv.type = "submit"; a.appendChild(sv);
+    a.appendChild(btn("Cancel", "pill", function () { cellEd = null; draw(); }));
+    f.appendChild(a);
+    f.addEventListener("keydown", function (e) { if (e.key === "Escape" && !cal) { cellEd = null; draw(); } });
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var ch = {}, v = {};
+      Object.keys(ins).forEach(function (k) { v[k] = ins[k].value.trim(); });
+      if ("es" in v) {
+        var es = okIso(v.es) ? v.es : okIso(v.ee) ? v.ee : "", ee = okIso(v.ee) && v.ee > es ? v.ee : "";
+        ch.es = es || undefined; ch.ee = ee || undefined;
+      }
+      if ("loc" in v) { ch.loc = v.loc ? v.loc.slice(0, 120) : undefined; ch.cty = undefined; }
+      if ("fee" in v) ch.fee = v.fee ? v.fee.slice(0, 120) : undefined;
+      if ("aid" in v) ch.aid = v.aid ? v.aid.slice(0, 120) : undefined;
+      if (!T.items[r.id]) {
+        if (!Object.keys(ch).some(function (k) { return ch[k] !== undefined; })) { cellEd = null; draw(); return; }  /* nothing typed */
+        ch.s = r.st;
+      }
+      setItem(r.id, ch); cellEd = null; draw();
+    });
+    dateFields(f);
+    setTimeout(function () { var x = f.querySelector("input:not(.tr-dp-i),.tr-dp-b"); if (x && FINE) x.focus(); }, 0);
+    return f;
+  }
+  /* ---- Dan 12.12 14:35: sort (by status as before, deadline, decision date, kind, title) and search the list ---- */
+  function norm(x) { return String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function hit(r, words) {
+    if (!words.length) return true;
+    var h = norm([r.title, r.n, r.loc, r.cty, r.fee, r.aid, KN[r.kind], STN[r.st], r.sid].join(" "));
+    return words.every(function (w) { return h.indexOf(w) >= 0; });
+  }
+  var KORD = { conferences: 0, journals: 1, funding: 2, schools: 3, jobs: 4, other: 5 };
+  function dueOf(r) { return r.st === "revise" && okIso(r.rd) ? r.rd : okIso(r.dl) ? r.dl : ""; }
+  function byDue(a, b) {  /* coming deadlines first (soonest on top), then none, then passed ones (latest first) */
+    var x = dueOf(a), y = dueOf(b), gx = !x ? 1 : x >= today ? 0 : 2, gy = !y ? 1 : y >= today ? 0 : 2;
+    if (gx !== gy) return gx - gy;
+    return gx === 0 ? (x < y ? -1 : x > y ? 1 : 0) : gx === 2 ? (x > y ? -1 : x < y ? 1 : 0) : 0;
+  }
+  function decOf(r) { return r.st === "accepted" || r.st === "rejected" ? [1, r.dd] : r.st === "withdrawn" ? [2, ""] : [0, r.dec]; }
+  function sortRows(list) {
+    if (sortBy === "status") return list;  /* rows() order: by status, then dates */
+    var idx = new Map(); list.forEach(function (r, i) { idx.set(r, i); });
+    var f = sortBy === "deadline" ? byDue
+      : sortBy === "decision" ? function (a, b) {  /* answers still to come first (soonest on top), then the ones that came, then none */
+          var x = decOf(a), y = decOf(b), ex = okIso(x[1]) ? 0 : 1, ey = okIso(y[1]) ? 0 : 1;
+          return ex - ey || x[0] - y[0] || (x[1] < y[1] ? -1 : x[1] > y[1] ? 1 : 0);
+        }
+      : sortBy === "kind" ? function (a, b) { return (KORD[a.kind] == null ? 9 : KORD[a.kind]) - (KORD[b.kind] == null ? 9 : KORD[b.kind]) || byDue(a, b); }
+      : function (a, b) { return a.title.localeCompare(b.title, "en", { sensitivity: "base", numeric: true }); };
+    return list.slice().sort(function (a, b) { return f(a, b) || idx.get(a) - idx.get(b); });
+  }
+  function toolsRow() {
+    var row = el("div", "tr-tools"), fw = el("label", "tr-find"), fi = el("input", "tr-find-in");
+    var ic = el("i", "tr-find-ic"); ic.setAttribute("aria-hidden", "true"); fw.appendChild(ic);
+    fi.type = "search"; fi.value = query; fi.placeholder = "Search your list"; fi.autocomplete = "off"; fi.spellcheck = false;
+    fi.setAttribute("aria-label", "Search the calls you track (title, notes, place, fee)");
+    function again(pos) { draw(); var n = box.querySelector(".tr-find-in"); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} } }
+    fi.addEventListener("input", function () { query = fi.value; again(fi.selectionStart); });
+    fi.addEventListener("keydown", function (e) { if (e.key === "Escape" && fi.value) { e.preventDefault(); query = ""; again(0); } });
+    fw.appendChild(fi); row.appendChild(fw);
+    var sl = el("label", "sort tr-sort"); sl.appendChild(document.createTextNode("Sort "));
+    var ss = el("select", "tr-sort-sel");
+    SORTS.forEach(function (o) { var op = el("option", "", o[1]); op.value = o[0]; ss.appendChild(op); });
+    ss.value = sortBy;
+    ss.addEventListener("change", function () { sortBy = ss.value; putJ(SORTK, sortBy); draw(); var n = box.querySelector(".tr-sort-sel"); if (n) n.focus(); });
+    sl.appendChild(ss); row.appendChild(sl);
+    return row;
+  }
   var COLS_N = 8;  /* columns of the table (Dan 12.12: no column of its own for Edit) */
   /* Dan 12.12: the expected decision date is a field in the table. Saved on change; the table is drawn again when
      the field is left (Safari changes the value at every part of the date typed: drawing then would drop the focus) */
@@ -495,10 +731,11 @@
       if (document.activeElement !== i) { dirty = false; draw(); }
     });
     i.addEventListener("blur", function () { if (dirty) { dirty = false; setTimeout(draw, 0); } });
-    w.appendChild(i);
+    w.appendChild(dateBtn(i, { ph: "Set a date", near: okIso(r.dl) && r.dl > today ? r.dl : today,
+                               reset: r.d && r.d.dec && r.decSrc === "mine" ? ["The call's date (" + fmt(r.d.dec, true) + ")", ""] : null }));
     var q = r.d && r.d.dq ? "The call says: " + r.d.dq : "";
-    if (r.decSrc === "call") w.appendChild(r.decP ? small("the call says " + decFmt(r), q) : small("expected, from the call", q));
-    else if (r.decSrc === "mine") w.appendChild(small("expected, your date"));
+    if (r.decSrc === "call") w.appendChild(r.decP ? small("the call says " + decFmt(r), q) : small("from the call", q));
+    else if (r.decSrc === "mine") w.appendChild(small("your date"));
     else w.appendChild(small(r.own || !r.d ? "when they will answer" : "not in the call"));
     return w;
   }
@@ -541,14 +778,14 @@
       field("Fee", "fee", "text", r.fee);
       field("Financial support", "aid", "text", r.aid);
     }
-    field("Deadline", "dl", "date", r.dl);
+    field("Deadline", "dl", "date", r.dl).parentNode.classList.add("nl");  /* the dates, then the submission and the trip, each from a new line */
     field("Submitted on", "sd", "date", r.sd);
     if (r.st === "revise") field("Revision due", "rd", "date", r.rd);
     field("Decision expected", "d", "date", r.dec);
     if (r.st === "accepted" || r.st === "rejected") field("Decided on", "dd", "date", r.dd);
     field(r.kind === "funding" ? "Starts" : "Event starts", "es", "date", r.es);
     field(r.kind === "funding" ? "Ends" : "Event ends", "ee", "date", r.ee === r.es && !(r.it.ee) ? "" : r.ee);
-    field("Submission no.", "sid", "text", r.sid).maxLength = 80;
+    var sidI = field("Submission no.", "sid", "text", r.sid); sidI.maxLength = 80; sidI.parentNode.classList.add("nl");
     field("Submission portal (link)", "pu", "url", r.it.pu || "");
     if (r.kind !== "journals") {
       field("Visa", "vs", "select", r.vs, false, VS);
@@ -592,8 +829,9 @@
       if (!r.own && !T.items[r.id] && !ch.s) ch.s = r.st;
       setItem(r.id, ch); editing = null; draw();
     });
-    if (window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches)  /* a phone would open its keyboard or date wheel */
-      setTimeout(function () { var x = f.querySelector("input,textarea"); if (x) x.focus(); }, 0);
+    dateFields(f);
+    if (FINE)  /* a phone would open its keyboard or date wheel */
+      setTimeout(function () { var x = f.querySelector("input:not(.tr-dp-i),textarea,.tr-dp-b"); if (x) x.focus(); }, 0);
     else setTimeout(function () { tr.scrollIntoView({ block: "nearest" }); }, 0);
     return tr;
   }
@@ -792,18 +1030,92 @@
     T.exp = now(); saveT(); draw();
   }
 
+  /* ---- the site's data (tracker-data.json). Dan 12.12 15:53: one failed request made every saved call read "A call
+     no longer on Still Open" (a plain bookmark keeps only its id). Now: a second try past the browser's cache, then the
+     copy of the saved calls' entries from the last good load (so-trk-dc), and "no longer on Still Open" only after a
+     good load. The copy never feeds the "changed on Still Open" notes (dOk stays false), and nothing of the visitor's
+     own data is written while the site's data is missing ---- */
+  function savedIds() {
+    var ids = loadB();
+    Object.keys(T.items).forEach(function (id) { if (!T.items[id].c && ID.test(id) && ids.indexOf(id) < 0) ids.push(id); });
+    return ids;
+  }
+  function keepData() {
+    var o = { at: now(), d: {}, nx: {} };
+    savedIds().slice(0, 500).forEach(function (id) { if (D[id]) o.d[id] = D[id]; if (NX[id]) o.nx[id] = NX[id]; });
+    putJ(DC, o);
+  }
+  function fromCopy() {
+    var c = getJ(DC, null);
+    if (!c || !c.d || typeof c.d !== "object" || Array.isArray(c.d)) return false;
+    D = c.d; NX = c.nx && typeof c.nx === "object" && !Array.isArray(c.nx) ? c.nx : {}; dFrom = typeof c.at === "string" ? c.at : "";
+    return true;
+  }
+  function getData(fresh) {
+    if (!window.fetch) return Promise.reject(0);
+    return fetch(window.SO_TRK || "tracker-data.json", fresh ? { cache: "reload" } : {})
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) {
+        if (!j || typeof j !== "object" || Array.isArray(j)) throw 0;
+        NX = j["~nx"] && typeof j["~nx"] === "object" ? j["~nx"] : {}; delete j["~nx"];  /* past calls off the site: their next call */
+        D = j; dOk = true; dFail = false; dFrom = "";
+        keepData();
+      });
+  }
+  function whenTxt(s) {  /* "12 Dec, 15:40" in the visitor's time */
+    var t = new Date(s); if (!s || isNaN(t.getTime())) return "";
+    var p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return fmt(t.getFullYear() + "-" + p(t.getMonth() + 1) + "-" + p(t.getDate())) + ", " + p(t.getHours()) + ":" + p(t.getMinutes());
+  }
+  function noData() {
+    var p = el("p", "tr-msg tr-nodata"), w = whenTxt(dFrom);
+    p.appendChild(el("b", "", "Could not reach Still Open just now. "));
+    p.appendChild(document.createTextNode((dFrom ? "The titles and dates of the calls are from your last visit" + (w ? " (" + w + ")" : "") + ". "
+      : "The titles and dates of the calls did not load. ") + "Your statuses, dates and notes are safe in this browser. "));
+    var b = btn("Try again", "tr-ed", function () {
+      b.disabled = true; b.textContent = "Trying…";
+      getData(true).then(null, function () { msg = "Still no answer from Still Open. Check the connection and try again."; })
+        .then(function () { draw(); });
+    });
+    p.appendChild(b);
+    return p;
+  }
+  /* a redraw that does not pull a field from under the visitor's fingers: the second try may end while they type */
+  var drawLater = false;
+  function busy() {
+    var a = document.activeElement;
+    return editing != null || cellEd != null ||
+      !!(a && box.contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !a.classList.contains("tr-find-in"));
+  }
+  function drawSoon() {
+    if (!main.classList.contains("tr-on")) return;  /* the Applications view draws when it is opened */
+    if (!busy()) { draw(); return; }
+    if (drawLater) return; drawLater = true;
+    box.addEventListener("focusout", function f() {
+      setTimeout(function () {
+        if (busy()) return;
+        box.removeEventListener("focusout", f); drawLater = false;
+        if (main.classList.contains("tr-on")) draw();
+      }, 0);
+    });
+  }
+
   function draw() {
     if (flushAb) flushAb();  /* an abstract being typed is saved before the table is drawn again */
     box.replaceChildren();
     if (!ready) { box.appendChild(el("p", "bm-empty", "Loading…")); return; }
+    /* Dan 12.12 14:35: a short line on what this is */
+    var intro = el("p", "tr-intro"); intro.appendChild(el("b", "", "Your application tracker. "));
+    intro.appendChild(document.createTextNode("Every call you bookmark appears here. Mark where each application stands, tick off what the call " +
+      "asks for and when the answer is due; the tracker reminds you of close deadlines, overlapping dates and late answers."));
+    box.appendChild(intro);
     var allR = rows(), rs = allR.filter(function (r) { return !r.ar; }), arc = allR.filter(function (r) { return r.ar; }), w = warnings(rs);
-    box.appendChild(el("p", "tr-priv", "Statuses, dates and notes stay in this browser only. To move them to another device, " +
-      "download the CSV and import it there."));
     if (msg) {
       var mp = el("p", "tr-msg", msg + " ");
       if (msgAct) mp.appendChild(btn(msgAct[0], "tr-ed", msgAct[1]));
       box.appendChild(mp); msg = ""; msgAct = null;
     }
+    if (dFail) box.appendChild(noData());
     var bn = backupNote(); if (bn) box.appendChild(bn);
     if (Object.keys(T.items).length) keep();
     var chs = changes(rs), chIds = {};
@@ -864,7 +1176,7 @@
       /* no share of accepted applications (Dan 11.12 22:08: it can discourage) */
       if (waits.length) { var avg = Math.round(waits.reduce(function (a, b) { return a + b; }, 0) / waits.length); parts.push("answers took " + avg + (avg === 1 ? " day" : " days") + " on average"); }
       if (nw) parts.push(nw + " waiting for an answer");
-      if (parts.length) box.appendChild(el("p", "tr-stats", parts.join(" · ")));
+      if (parts.length) { var pj = parts.join(" · "); box.appendChild(el("p", "tr-stats", pj.charAt(0).toUpperCase() + pj.slice(1))); }
       /* trip budget per year and currency, from the costs and support the visitor typed */
       var bud = {};
       rs.forEach(function (r) {
@@ -880,6 +1192,9 @@
         return t + bits.join("; ");
       });
       if (bl.length) box.appendChild(el("p", "tr-stats tr-bud", "Trip costs · " + bl.join(" · ")));
+      var words = norm(query).split(/\s+/).filter(Boolean), base = filter === "ar" ? arc : rs;
+      var shown = sortRows(base.filter(function (r) { return (!filter || filter === "ar" || r.st === filter) && hit(r, words); }));
+      if (rs.length + arc.length > 1 || query) box.appendChild(toolsRow());
       var tb = el("table", "tr-tbl"), th = el("thead"), hr = el("tr");
       /* Dan 11.12 22:08: icons in the column names as on the cards; "To send" as its own column */
       [["Call", "so-i-type"], ["Status", "tr-i-st"], ["Deadline", "tr-i-dl"], ["To send", "tr-i-send"], ["Decision date", "tr-i-dec"],
@@ -892,17 +1207,21 @@
       th.appendChild(hr); tb.appendChild(th);
       var body = el("tbody");
       if (filter === "ar") box.appendChild(el("p", "tr-stats", "The archive: calls you moved out of the list and the bookmarks. Restore brings one back."));
-      (filter === "ar" ? arc : rs).forEach(function (r) {
-        if (filter && filter !== "ar" && r.st !== filter) return;
+      shown.forEach(function (r) {
         var tr = el("tr", "st-row-" + r.st + (r.missed ? " missed" : ""));
         var c1 = el("td", "c-call");
+        /* Dan 12.12 14:10: the kind first, with its icon, above the title */
+        var kd = el("span", "tr-kind"), kic = el("i", "so-ci tr-ki tk-" + (KNI[r.kind] ? r.kind : "other")); kic.setAttribute("aria-hidden", "true");
+        kd.appendChild(kic); kd.appendChild(document.createTextNode(KN[r.kind] || (r.kind === "jobs" ? "Job" : "Other")));
+        if (r.own) kd.appendChild(el("span", "tr-kind-x", r.est ? " · next call, expected" : " · added by you"));
+        if (!r.nod || r.it.k) c1.appendChild(kd);  /* no data: no guessed "Other" */
         if (r.url) { var a = el("a", "", r.title); a.href = r.url; if (r.own) { a.target = "_blank"; a.rel = "noopener"; } c1.appendChild(a); }
         else c1.appendChild(el("span", "ttl", r.title));
-        var kl = el("span", "tr-k", r.own ? (r.est ? "Next call, expected" : "Added by you") : KN[r.kind] || "");
+        var kl = el("span", "tr-k");
         var eb = btn(editing === r.id ? "Close" : "Edit", "tr-ed tr-edb", function () { editing = editing === r.id ? null : r.id; draw(); });
         eb.setAttribute("aria-label", (editing === r.id ? "Close the details of " : "Edit the dates and details of ") + r.title);
         eb.setAttribute("aria-expanded", String(editing === r.id));
-        kl.appendChild(eb);
+        if (!r.nod) kl.appendChild(eb);  /* without the call's data the form would show its dates as empty and saving would drop them */
         if (r.ar) {
           var rb = btn("Restore", "tr-ed tr-edb", function () { restore(r.id); }); rb.setAttribute("aria-label", "Bring back to the list: " + r.title); kl.appendChild(rb);
           var db = btn("Delete", "tr-ed tr-edb tr-del", function () {
@@ -994,30 +1313,44 @@
         tr.appendChild(c4);
         /* dates and place in one column, as the cards' date line ("20–21 May 2027 · flag Regensburg, Germany") */
         var c5 = el("td", "c-ev"); c5.dataset.l = r.kind === "funding" ? "Runs" : "When and where";
-        if (okIso(r.es)) {
+        var lkE = lacks(r, "ev"), editE = cellEd === r.id + "|ev";
+        if (editE) c5.appendChild(cellForm(r, "ev"));
+        else if (okIso(r.es)) {
           var evd = el("span", "tr-evd" + (r.clash ? " clash" : ""), range(r.es, r.ee) + (r.clash ? " ⚠" : ""));
           if (r.clash) evd.title = "Overlaps with another call in this list";
           c5.appendChild(evd);
         }
         var place = r.loc && r.cty && r.loc.toLowerCase().indexOf(r.cty.toLowerCase()) < 0 ? r.loc + ", " + r.cty : r.loc || r.cty;
-        if (place) {
+        if (place && !editE) {
           var pl = el("span", "tr-pl");
           if (r.d && r.d.fl && /^[a-z]{2}(-[a-z]+)?$/.test(r.d.fl) && r.cty === r.d.cty) {  /* the card's flag */
             var fg = el("img", "cflag"); fg.src = "flags/" + r.d.fl + ".png"; fg.alt = ""; fg.width = 16; fg.height = 12; pl.appendChild(fg);
           }
           pl.appendChild(document.createTextNode(place)); c5.appendChild(pl);
         }
-        if (r.vs) { var vsp = small("Visa: " + VSN[r.vs].toLowerCase()); vsp.classList.add("v-" + r.vs); c5.appendChild(vsp); }
+        if (r.vs && !editE) { var vsp = small("Visa: " + VSN[r.vs].toLowerCase()); vsp.classList.add("v-" + r.vs); c5.appendChild(vsp); }
+        if (!editE && r.st !== "withdrawn" && r.st !== "rejected" && !r.ar && !r.nod) {  /* fill in what the call does not say */
+          var needD = lkE.dates && !okIso(r.es), needP = lkE.place && !place;
+          if (needD || needP) c5.appendChild(cellBtn(r, "ev", needD && needP ? "+ Add" : needD ? "+ Dates" : "+ Place"));
+          else if ((lkE.dates && okIso(r.es)) || (lkE.place && place)) c5.appendChild(cellBtn(r, "ev", "Change")).classList.add("tr-chg-b");
+        }
         if (!c5.childNodes.length) { c5.textContent = "—"; c5.classList.add("empty"); }
         tr.appendChild(c5);
         var cm = el("td", "c-mo"); cm.dataset.l = "Fee and support";
-        if (r.fee) cm.appendChild(document.createTextNode(/^free/i.test(r.fee) ? "Free to attend" : /^fee\b/i.test(r.fee) ? r.fee : "Fee " + r.fee));
-        if (r.aid) { var ai = el("span", "tr-aid", r.aid); cm.appendChild(ai); }
-        if (!r.fee && !r.aid && r.tc == null && r.ts == null) cm.textContent = "—";
-        if (r.tc != null || r.ts != null) {
+        var lkM = lacks(r, "mo"), editM = cellEd === r.id + "|mo";
+        if (editM) cm.appendChild(cellForm(r, "mo"));
+        else if (r.fee) cm.appendChild(document.createTextNode(/^free/i.test(r.fee) ? "Free to attend" : /^fee\b/i.test(r.fee) ? r.fee : "Fee " + r.fee));
+        if (r.aid && !editM) { var ai = el("span", "tr-aid", r.aid); cm.appendChild(ai); }
+        if ((r.tc != null || r.ts != null) && !editM) {
           var cu0 = r.cu ? " " + r.cu : "";
           cm.appendChild(small([r.tc != null ? "trip " + money(r.tc) + cu0 : "", r.ts != null ? "support received " + money(r.ts) + cu0 : ""].filter(Boolean).join(", ")));
-        } else if (!r.fee && !r.aid) cm.classList.add("empty");
+        }
+        if (!editM && r.st !== "withdrawn" && r.st !== "rejected" && !r.ar && !r.nod) {
+          var needF = lkM.fee && !r.fee, needA = lkM.aid && !r.aid;
+          if (needF || needA) cm.appendChild(cellBtn(r, "mo", needF && needA ? "+ Add" : needF ? "+ Fee" : "+ Support"));
+          else if ((lkM.fee && r.fee) || (lkM.aid && r.aid)) cm.appendChild(cellBtn(r, "mo", "Change")).classList.add("tr-chg-b");
+        }
+        if (!cm.childNodes.length) { cm.textContent = "—"; cm.classList.add("empty"); }
         tr.appendChild(cm);
         var c6 = el("td", "c-n"); c6.dataset.l = "Notes"; c6.appendChild(noteInput(r));
         tr.appendChild(c6);
@@ -1032,6 +1365,10 @@
       tb.appendChild(body);
       var tw = el("div", "tr-tw"); tw.appendChild(tb);  /* a narrow window scrolls the table, not the page */
       if (body.childNodes.length) box.appendChild(tw);
+      else if (words.length) {
+        var nm = el("p", "bm-empty", "Nothing in " + (filter === "ar" ? "the archive" : "your list") + " matches “" + query.trim() + "”. ");
+        nm.appendChild(btn("Clear the search", "tr-ed", function () { query = ""; draw(); })); box.appendChild(nm);
+      }
       else box.appendChild(el("p", "bm-empty", "Nothing in the list now. Bookmark calls on the lists, or open the archive to bring one back."));
       tb.querySelectorAll("select.st").forEach(fitSt);
       tb.querySelectorAll("textarea.tr-note-in").forEach(grow);
@@ -1051,12 +1388,17 @@
     }));
     if (rs.length) {
       acts.appendChild(btn("📅 Add to my calendar (.ics)", "pill", function () { download(ics(rows().filter(function (r) { return !r.ar; })), "still-open-applications.ics", "text/calendar"); }));
-      acts.appendChild(btn("⬇ Download as CSV (opens in Excel)", "pill", exportCsv));
+      acts.appendChild(btn("⬇ Download for Excel (.xlsx)", "pill", exportXlsx));
+      acts.appendChild(btn("⬇ Download as CSV", "pill", exportCsv));
+      var gs = btn("Copy for Google Sheets", "pill", copySheets); gs.title = "Copies the list as a table: paste it into a new Google Sheet (or any spreadsheet)"; acts.appendChild(gs);
     }
     var imp = btn("⬆ Import a sheet (Excel or CSV)", "pill", function () { file.click(); });
     imp.title = "A CSV this page made, or your own sheet (.xlsx or CSV) with columns like Title, Status, Deadline, Decision, Start, End, Country, Notes";
     acts.appendChild(imp);
     box.appendChild(acts);
+    /* Dan 12.12 14:10 ("looks strange"): this line under the buttons it is about, not above the list */
+    box.appendChild(el("p", "tr-priv", "Statuses, dates and notes stay in this browser only. To move them to another device, " +
+      "download the CSV and import it there."));
     if (!scrolled && dOk && location.hash === "#changes") {
       scrolled = true;
       var cg = document.getElementById("changes");
@@ -1066,7 +1408,7 @@
 
   /* ---- files ---- */
   function download(text, name, type) {
-    var b = new Blob([text], { type: type + ";charset=utf-8" }), u = URL.createObjectURL(b), a = el("a");
+    var b = text instanceof Blob ? text : new Blob([text], { type: type + ";charset=utf-8" }), u = URL.createObjectURL(b), a = el("a");
     a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(u); }, 4000);
   }
@@ -1085,6 +1427,120 @@
                 r.sid, r.pu, r.vs ? VSN[r.vs] : "", r.tc == null ? "" : r.tc, r.ts == null ? "" : r.ts, r.cu, cl, Object.keys(x).length ? JSON.stringify(x) : ""].map(q).join(","));
     });
     return out.join("\r\n") + "\r\n";
+  }
+  /* ---- Dan 12.12 14:35: a real Excel file (.xlsx: bold header row that stays on top, filters, dates as dates, links)
+     and a copy for Google Sheets (a table on the clipboard: paste it into a new sheet). The .xlsx can be imported here
+     again: its headers are the ones the import knows, and two hidden columns keep the id and the rest ---- */
+  var CRC = null;
+  function crc32(u) {
+    if (!CRC) { CRC = []; for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; CRC[n] = c >>> 0; } }
+    var x = 0xFFFFFFFF; for (var i = 0; i < u.length; i++) x = CRC[(x ^ u[i]) & 255] ^ (x >>> 8);
+    return (x ^ 0xFFFFFFFF) >>> 0;
+  }
+  function zipBlob(files, type) {  /* [[name, text]] -> a zip with the files stored as they are */
+    var enc = new TextEncoder(), parts = [], cd = [], off = 0, t = new Date();
+    var tm = ((t.getHours() << 11) | (t.getMinutes() << 5) | (t.getSeconds() >> 1)) & 0xFFFF;
+    var dm = (((t.getFullYear() - 1980) << 9) | ((t.getMonth() + 1) << 5) | t.getDate()) & 0xFFFF;
+    files.forEach(function (f) {
+      var nm = enc.encode(f[0]), data = enc.encode(f[1]), crc = crc32(data), h = new DataView(new ArrayBuffer(30)), c = new DataView(new ArrayBuffer(46));
+      h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x0800, true); h.setUint16(8, 0, true); h.setUint16(10, tm, true); h.setUint16(12, dm, true);
+      h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, nm.length, true); h.setUint16(28, 0, true);
+      c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true); c.setUint16(10, 0, true);
+      c.setUint16(12, tm, true); c.setUint16(14, dm, true); c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true);
+      c.setUint16(28, nm.length, true); c.setUint32(42, off, true);
+      parts.push(new Uint8Array(h.buffer), nm, data); cd.push(new Uint8Array(c.buffer), nm);
+      off += 30 + nm.length + data.length;
+    });
+    var cdLen = cd.reduce(function (a, x) { return a + x.length; }, 0), e = new DataView(new ArrayBuffer(22));
+    e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, cdLen, true); e.setUint32(16, off, true);
+    return new Blob(parts.concat(cd, [new Uint8Array(e.buffer)]), { type: type });
+  }
+  function xe(v) { return String(v).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F￾￿]/g, "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function clText(r) { return clItems(r).concat(goItems(r)).map(function (c) { return (c.done ? "[x] " : "[ ] ") + (c.k === "refs" && c.n ? c.n + " reference letters" : c.t); }).join("; "); }
+  function extraOf(r) { var x = {}, it = r.it; ["ck", "cx", "rf", "hx", "ab", "al", "est", "nxt", "ar"].forEach(function (k) { if (it[k] != null && it[k] !== "") x[k] = it[k]; }); return Object.keys(x).length ? JSON.stringify(x) : ""; }
+  /* [header, width, value, type]: s text, w wrapped text, d date, n number, l link; h = hidden */
+  var XC = [["Title", 48, function (r) { return r.title; }, "w"], ["Kind", 12, function (r) { return KN[r.kind] || (r.kind === "jobs" ? "Job" : "Other"); }],
+    ["Status", 17, function (r) { return STN[r.st]; }], ["Deadline", 13, "dl", "d"], ["Decision expected", 13, "dec", "d"], ["Submitted on", 13, "sd", "d"],
+    ["Decided on", 13, "dd", "d"], ["Revision due", 13, "rd", "d"], ["Event start", 13, "es", "d"], ["Event end", 13, function (r) { return r.es ? r.ee : ""; }, "d"],
+    ["Place", 22, "loc"], ["Country", 16, "cty"], ["Fee", 18, "fee", "w"], ["Support", 22, "aid", "w"], ["Notes", 40, "n", "w"], ["Checklist", 40, clText, "w"],
+    ["Link", 34, function (r) { return absUrl(r); }, "l"], ["Submission no.", 14, "sid"], ["Portal", 28, "pu", "l"], ["Visa", 11, function (r) { return r.vs ? VSN[r.vs] : ""; }],
+    ["Trip costs", 11, "tc", "n"], ["Support received", 11, "ts", "n"], ["Currency", 9, "cu"], ["In the archive", 10, function (r) { return r.ar ? "yes" : ""; }],
+    ["id", 14, "id", "h"], ["extra", 14, extraOf, "h"]];
+  function xval(c, r) { var v = typeof c[2] === "function" ? c[2](r) : r[c[2]]; return v == null ? "" : v; }
+  function colName(i) { var s = ""; i++; while (i) { var m = (i - 1) % 26; s = String.fromCharCode(65 + m) + s; i = Math.floor((i - 1) / 26); } return s; }
+  function xlsx(rs) {
+    var rowsX = [], last = colName(XC.length - 1), n = rs.length + 1;
+    rowsX.push('<row r="1">' + XC.map(function (c, i) { return '<c r="' + colName(i) + '1" t="inlineStr" s="1"><is><t>' + xe(c[0]) + "</t></is></c>"; }).join("") + "</row>");
+    rs.forEach(function (r, k) {
+      var y = k + 2, cells = "";
+      XC.forEach(function (c, i) {
+        var v = xval(c, r), ref = colName(i) + y, t = c[3] || "s";
+        if (v === "" || v == null) return;
+        if (t === "d" && okIso(v)) { var a = v.split("-"); cells += '<c r="' + ref + '" s="2"><v>' + Math.round((Date.UTC(+a[0], +a[1] - 1, +a[2]) - Date.UTC(1899, 11, 30)) / 864e5) + "</v></c>"; return; }
+        if (t === "n" && typeof v === "number" && isFinite(v)) { cells += '<c r="' + ref + '"><v>' + v + "</v></c>"; return; }
+        v = String(v).slice(0, 32000);
+        if (t === "l" && /^https?:\/\/\S+$/.test(v) && v.length <= 250) { cells += '<c r="' + ref + '" t="str" s="4"><f>' + xe('HYPERLINK("' + v.replace(/"/g, '""') + '")') + "</f><v>" + xe(v) + "</v></c>"; return; }
+        cells += '<c r="' + ref + '" t="inlineStr" s="' + (t === "w" ? 3 : 0) + '"><is><t xml:space="preserve">' + xe(v) + "</t></is></c>";
+      });
+      rowsX.push('<row r="' + y + '">' + cells + "</row>");
+    });
+    var NS = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
+    var sheet = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet ' + NS + ">" +
+      '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft" activeCell="A2" sqref="A2"/></sheetView></sheetViews>' +
+      '<sheetFormatPr defaultRowHeight="15"/><cols>' + XC.map(function (c, i) { return '<col min="' + (i + 1) + '" max="' + (i + 1) + '" width="' + c[1] + '" customWidth="1"' + (c[3] === "h" ? ' hidden="1"' : "") + "/>"; }).join("") + "</cols>" +
+      "<sheetData>" + rowsX.join("") + "</sheetData>" + '<autoFilter ref="A1:' + last + n + '"/></worksheet>';
+    var styles = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+      '<numFmts count="1"><numFmt numFmtId="164" formatCode="d mmm yyyy"/></numFmts>' +
+      '<fonts count="3"><font><sz val="11"/><name val="Calibri"/><family val="2"/></font><font><b/><sz val="11"/><name val="Calibri"/><family val="2"/></font>' +
+      '<font><u/><sz val="11"/><color rgb="FF0563C1"/><name val="Calibri"/><family val="2"/></font></fonts>' +
+      '<fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>' +
+      '<fill><patternFill patternType="solid"><fgColor rgb="FFE7EEF8"/><bgColor indexed="64"/></patternFill></fill></fills>' +
+      '<borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>' +
+      '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="5">' +
+      '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment vertical="top"/></xf>' +
+      '<xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment vertical="top"/></xf>' +
+      '<xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyAlignment="1"><alignment horizontal="left" vertical="top"/></xf>' +
+      '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf>' +
+      '<xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment vertical="top"/></xf>' +
+      '</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>';
+    var wb = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<workbook ' + NS + '><sheets><sheet name="Applications" sheetId="1" r:id="rId1"/></sheets>' +
+      '<definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">Applications!$A$1:$' + last + "$" + n + "</definedName></definedNames></workbook>";
+    var RT = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+    return zipBlob([
+      ["[Content_Types].xml", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+        '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>' +
+        '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
+        '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' +
+        '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>'],
+      ["_rels/.rels", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+        '<Relationship Id="rId1" Type="' + RT + '/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
+      ["xl/workbook.xml", wb],
+      ["xl/_rels/workbook.xml.rels", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+        '<Relationship Id="rId1" Type="' + RT + '/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="' + RT + '/styles" Target="styles.xml"/></Relationships>'],
+      ["xl/styles.xml", styles],
+      ["xl/worksheets/sheet1.xml", sheet]
+    ], "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+  }
+  function forExport() { var a = rows(); return a.filter(function (r) { return !r.ar; }).concat(a.filter(function (r) { return r.ar; })); }
+  function exportXlsx() {
+    download(xlsx(forExport()), "still-open-applications-" + today + ".xlsx");
+    T.exp = now(); saveT(); draw();
+  }
+  function copySheets() {
+    var vis = XC.filter(function (c) { return c[3] !== "h"; }), list = forExport();
+    var tsv = [vis.map(function (c) { return c[0]; })].concat(list.map(function (r) {
+      return vis.map(function (c) { var v = xval(c, r); return String(v == null ? "" : v).replace(/[\t\r\n]+/g, " ").trim(); });
+    })).map(function (l) { return l.join("\t"); }).join("\n");
+    function done() {
+      toast("tr-bye", "Copied " + list.length + (list.length === 1 ? " row. " : " rows. "), "Open a new Google Sheet and paste (⌘V or Ctrl+V) into cell A1.",
+            [["Open Google Sheets", function () { window.open("https://sheets.new", "_blank", "noopener"); }, "pill tr-arc"]]);
+    }
+    function fallback() {
+      var ta = el("textarea"); ta.value = tsv; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0";
+      document.body.appendChild(ta); ta.select(); var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} ta.remove();
+      if (ok) done(); else toast("tr-bye", "", "This browser did not allow copying. Download for Excel instead: Google Sheets opens .xlsx files (File › Import).");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tsv).then(done, fallback); else fallback();
   }
   function icsEsc(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
   function fold(line) {  /* lines of at most 75 bytes (RFC 5545), never inside a character */
@@ -1415,11 +1871,9 @@
   var v0 = "apps"; try { v0 = localStorage.getItem(VKEY) || "apps"; } catch (e) {}
   if (location.hash === "#changes") v0 = "apps";  /* opened from the note about changed dates */
   view(v0 === "cards" ? "cards" : "apps");
-  var src = window.SO_TRK || "tracker-data.json";
-  (window.fetch ? fetch(src).then(function (r) { if (!r.ok) throw 0; return r.json(); }) : Promise.reject(0))
-    .then(function (j) {
-      D = j && typeof j === "object" ? j : {}; dOk = !!(j && typeof j === "object");
-      NX = D["~nx"] && typeof D["~nx"] === "object" ? D["~nx"] : {}; delete D["~nx"];  /* past calls off the site: their next call */
-    }, function () { msg = "Could not load the dates of the calls from Still Open: showing what you saved. Reload the page to try again."; })
-    .then(function () { ready = true; if (main.classList.contains("tr-on")) draw(); });
+  getData(false).catch(function () {
+    if (fromCopy()) { ready = true; drawSoon(); }  /* the last visit's titles and dates while the second try runs */
+    return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { return getData(true); });
+  }).catch(function () { dFail = true; })
+    .then(function () { ready = true; drawSoon(); });
 })();
