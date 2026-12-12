@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-8b9d1798afad@still-open
-DTSTAMP:20261212T125659Z
+DTSTAMP:20261212T135727Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Deadline: Fêtes et quartiers dans les villes espagnoles et latino-
  américaines (XXe-XXIe siècles)
-DESCRIPTION:Event: 25–26 November 2027\nCity: Paris\nFormat: In person\nh
- ttps://calenda.org/1449188\nAlways check the details on the organizer's we
- bsite.
+DESCRIPTION:Event: 25–26 November 2027\nCity: Champs-sur-Marne\nFormat: I
+ n person\nhttps://calenda.org/1449188\nAlways check the details on the org
+ anizer's website.
 URL:https://calenda.org/1449188
 BEGIN:VALARM
 ACTION:DISPLAY

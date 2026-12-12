@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-433836f4581b@still-open
-DTSTAMP:20261212T125659Z
+DTSTAMP:20261212T135727Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Name Studies 2027
-DESCRIPTION:Event: 27–29 March 2027\nCity: United Kingdom\nFormat: In per
- son\nhttps://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/\
- nAlways check the details on the organizer's website.
+DESCRIPTION:Event: 16–18 April 2027\nCity: Bath\nFormat: In person\nhttps
+ ://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/\nAlways ch
+ eck the details on the organizer's website.
 URL:https://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/
 BEGIN:VALARM
 ACTION:DISPLAY

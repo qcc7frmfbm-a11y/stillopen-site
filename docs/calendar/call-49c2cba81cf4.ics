@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-49c2cba81cf4@still-open
-DTSTAMP:20261212T125659Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
+DTSTAMP:20261212T135727Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: EuroFoodChem XXIV
 DESCRIPTION:Event: 15–18 June 2027\nCity: Parma\nFormat: In person\nhttps
  ://www.eurofoodchem2027.unipr.it/registration/\nAlways check the details o

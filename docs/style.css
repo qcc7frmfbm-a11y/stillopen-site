@@ -2544,6 +2544,11 @@ html.sn-o2 #g-open::after { transform: translateX(calc(200% + 12px)) !important;
 main.tr-on #bm-list, main.tr-on #bm-bar { display: none !important; }
 main.bm-page:not(.tr-on) #tr-box { display: none; }
 main.bm-page.tr-on { max-width: 1240px; }  /* the table needs the width; the cards keep 900 px */
+/* Dan 12.12: on a computer the table takes the window's width, centred (the text above keeps the page's column) */
+@media (min-width: 1100px) {
+  main.bm-page.tr-on { max-width: none; }
+  main.bm-page.tr-on .tr-tw { --trw: max(100%, min(100vw - 64px, 1760px)); width: var(--trw); margin-left: calc(50% - var(--trw) / 2); }
+}
 .tr-tabs { display: flex; gap: 6px; margin: 2px 0 14px; }
 .tr-tabs .pill { font-weight: 600; }
 .tr-tabs .pill.on { background: var(--primary-bg); color: var(--primary-tx); border-color: transparent; }
@@ -2559,10 +2564,14 @@ main.bm-page.tr-on { max-width: 1240px; }  /* the table needs the width; the car
 .tr-sum .chip.on { border-color: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--card)); }
 .tr-sum .tr-next { color: var(--muted); padding: 0 4px; }
 .tr-tbl { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; font-size: .92rem; }
-.tr-tbl th { text-align: left; font-weight: 600; color: var(--muted); font-size: .8rem; padding: 9px 10px; border-bottom: 1px solid var(--border); }
-.tr-tbl td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.tr-tbl th { text-align: left; font-weight: 600; color: var(--muted); font-size: .8rem; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+.tr-tbl td { padding: 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+@media (min-width: 761px) {  /* not against the table's edge (the phone's cards have their own padding) */
+  .tr-tbl th:first-child, .tr-tbl tbody tr > td:first-child { padding-left: 18px; }
+  .tr-tbl th:last-child, .tr-tbl tbody tr > td:last-child { padding-right: 18px; }
+}
 .tr-tbl tbody tr:last-child td { border-bottom: 0; }
-.tr-tbl .c-call { min-width: 13rem; }
+.tr-tbl .c-call { min-width: 11.5rem; }
 .tr-tbl .c-call a, .tr-tbl .c-call .ttl { color: var(--text); font-weight: 600; text-decoration: none; }
 .tr-tbl .c-call a:hover { color: var(--accent); text-decoration: underline; }
 .tr-k, .tr-src { display: block; color: var(--muted); font-size: .78rem; margin-top: 2px; font-weight: 400; }
@@ -2572,7 +2581,7 @@ main.bm-page.tr-on { max-width: 1240px; }  /* the table needs the width; the car
 .tr-tbl td.c-wh { min-width: 7rem; }
 .tr-tbl td.c-mo { min-width: 8.5rem; }
 .tr-aid { display: block; color: var(--green-tx); font-size: .82rem; margin-top: 2px; }
-.tr-tbl td.c-n { color: var(--muted); white-space: pre-wrap; min-width: 8rem; max-width: 14rem; overflow-wrap: break-word; }
+.tr-tbl td.c-n { min-width: 9.5rem; width: 16rem; }
 .tr-tbl tr.missed td.c-call a, .tr-tbl tr.st-row-withdrawn td.c-call a, .tr-tbl tr.st-row-rejected td.c-call a { color: var(--muted); }
 select.st { font: inherit; font-size: .82rem; font-weight: 600; border: 0; border-radius: 999px; padding: 4px 24px 4px 10px; cursor: pointer;
   -webkit-appearance: none; appearance: none; color: var(--gray-tx); background: var(--gray-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 9px center / 9px 6px; }
@@ -2599,12 +2608,10 @@ select.st-withdrawn { color: var(--muted); background-color: var(--chip); }
   .tr-tbl tbody tr { border-bottom: 1px solid var(--border); padding: 8px 2px; position: relative; }
   .tr-tbl tbody tr:last-child { border-bottom: 0; }
   .tr-tbl td { border: 0 !important; padding: 3px 12px; white-space: normal !important; max-width: none !important; }
-  .tr-tbl td.c-call { padding-right: 56px; }
   .tr-tbl td[data-l]::before { content: attr(data-l) ": "; color: var(--muted); font-size: .8rem; font-weight: 400; }
   .tr-tbl td[data-l] .tr-src { display: inline; margin-left: 6px; }
-  .tr-tbl td.c-n.empty, .tr-tbl td.c-wh.empty, .tr-tbl td.c-mo.empty { display: none; }
+  .tr-tbl td.c-wh.empty, .tr-tbl td.c-ev.empty, .tr-tbl td.c-mo.empty { display: none; }
   .tr-tbl td.c-mo .tr-aid { display: inline; margin-left: 6px; }
-  .tr-tbl td.c-ed { position: absolute; top: 8px; right: 4px; padding: 0 8px; }
   .tr-tbl tr.tr-edit > td { padding: 10px 12px; }
   select.st { font-size: 16px; padding: 5px 28px 5px 12px; }  /* iPhone zooms into fields under 16 px */
 }
@@ -2721,7 +2728,7 @@ select.st-withdrawn { color: var(--muted); background-color: var(--chip); }
 .tr-chg-m { display: inline-flex; align-items: center; gap: 4px; }
 .tr-ex { display: inline-grid; place-items: center; width: 13px; height: 13px; border-radius: 50%; background: currentColor; font-style: normal; font-size: .62rem; font-weight: 800; line-height: 1; }
 .tr-ex { color: var(--card); background: var(--accent); }
-.tr-tbl td.c-send { min-width: 9.5rem; max-width: 15rem; }
+.tr-tbl td.c-send { min-width: 10rem; max-width: 16rem; }
 .tr-send { list-style: none; margin: 0 0 2px; padding: 0; font-size: .84rem; line-height: 1.35; }
 .tr-send li { display: grid; grid-template-columns: 13px minmax(0, 1fr); column-gap: 6px; align-items: baseline; padding: 1px 0; }
 .tr-send li.done { color: var(--muted); }
@@ -2744,3 +2751,26 @@ select.st { width: auto; max-width: 100%; }
 .tr-tbl td.c-send .tr-step { display: block; margin-top: 4px; font-size: .82rem; color: var(--text); }
 .tr-tbl td.c-send .tr-step b { font-weight: 600; }
 .tr-tbl td.c-send .tr-step.soon { color: var(--orange-tx); }
+/* 12.12.2026 (Dan): the decision date and the notes are fields in the table; Edit sits under the title */
+.tr-k .tr-edb { margin-left: 10px; font-size: inherit; padding: 0; }
+.tr-decw .tr-src { white-space: normal; max-width: 11rem; }
+.tr-tbl .tr-dec-in:not(#_):not(#_) { font: inherit; font-size: .86rem; color: var(--text); background: var(--card); border: 1.5px solid var(--field-edge, var(--border)); border-radius: 999px; height: 34px; padding: 0 10px; max-width: 100%; outline: none; }
+.tr-tbl td.c-dec.late .tr-dec-in:not(#_):not(#_) { border-color: var(--orange-tx); color: var(--orange-tx); }
+.tr-tbl .tr-note-in:not(#_):not(#_) { display: block; width: 100%; min-height: 36px; font: inherit; font-size: .88rem; line-height: 1.4; color: var(--text); background: var(--card); border: 1.5px solid var(--field-edge, var(--border)); border-radius: 14px; padding: 7px 11px; resize: none; overflow: hidden; outline: none; }
+:is(.tr-tbl .tr-dec-in, .tr-tbl .tr-note-in):focus:not(#_):not(#_) { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+/* Safari draws the list of a select in a serif font when the select's weight is not 400 (WebKit bug 266211):
+   the choices get weight 400 and a named system font, the closed pill keeps its 600 */
+.tr-box select option { font-weight: 400; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif; }
+.tr-tw { overflow-x: auto; }
+@media (min-width: 761px) and (max-width: 1399px) {  /* closer cells so that the table fits a 1280 px window */
+  .tr-tbl th, .tr-tbl td { padding-left: 9px; padding-right: 9px; }
+  .tr-tbl th:first-child, .tr-tbl tbody tr > td:first-child { padding-left: 14px; }
+  .tr-tbl th:last-child, .tr-tbl tbody tr > td:last-child { padding-right: 14px; }
+  .tr-tbl .tr-dec-in:not(#_):not(#_) { padding: 0 7px; font-size: .84rem; }
+}
+@media (max-width: 760px) {  /* iPhone zooms into fields under 16 px; the notes field as wide as the card */
+  .tr-tbl td.c-n { width: auto; }
+  .tr-tbl .tr-dec-in:not(#_):not(#_), .tr-tbl .tr-note-in:not(#_):not(#_) { font-size: 16px; }
+  .tr-tbl .tr-dec-in:not(#_):not(#_) { height: 40px; }
+  .tr-decw { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+}

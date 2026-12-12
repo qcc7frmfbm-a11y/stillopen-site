@@ -1,6 +1,6 @@
 {
-  "version": "0.75.1",
-  "generated_at": "2026-12-12T12:56:18+00:00",
+  "version": "0.75.2",
+  "generated_at": "2026-12-12T13:56:46+00:00",
   "crawled_at": "2026-12-11T04:55:07+00:00",
   "today": "2026-12-12",
   "license": {
@@ -1029,7 +1029,7 @@
     {
       "name": "All disciplines",
       "file": "deadlines.ics",
-      "n": 727
+      "n": 725
     },
     {
       "name": "Natural sciences",
@@ -1059,7 +1059,7 @@
     {
       "name": "Humanities and the arts",
       "file": "calendar/humanities-and-the-arts.ics",
-      "n": 347
+      "n": 345
     }
   ],
   "feeds": [
@@ -22911,93 +22911,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "433836f4581b",
-      "title": "Name Studies 2027",
-      "organizer": "SNSBI and other onomastic societies",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-03-27",
-      "event_end": "2027-03-29",
-      "submission_deadline": "2027-01-15",
-      "location": "United Kingdom",
-      "format": "In person",
-      "official_url": null,
-      "site_is_form": false,
-      "confidence": 0.95,
-      "field_flags": [
-        "title",
-        "organizer",
-        "location",
-        "disciplines",
-        "event_start",
-        "event_end",
-        "format"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "rhs_calendar",
-          "source_name": "Royal Historical Society (calendar)",
-          "url": "https://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/",
-          "published_date": null
-        },
-        {
-          "source": "upenn_cfp_interdisc",
-          "source_name": "UPenn CFP (interdisciplinary)",
-          "url": "https://call-for-papers.sas.upenn.edu/node/110701",
-          "published_date": "2026-11-29"
-        }
-      ],
-      "country": "United Kingdom",
-      "region": "Europe",
-      "fee_min": null,
-      "fee_max": null,
-      "fee_currency": null,
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Names in the west of England",
-        "name-studies in Britain and Ireland"
-      ],
-      "keywords": [
-        "onomastics",
-        "naming",
-        "names",
-        "britain",
-        "ireland",
-        "linguistics",
-        "history",
-        "etymology",
-        "place names",
-        "personal names",
-        "cultural studies",
-        "regional studies",
-        "historical linguistics",
-        "genealogy",
-        "anthroponymy"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "d8a2453e95dd",
       "title": "Les voyages du cinéma amateur",
       "organizer": "Université de Lille (CEAC – ULR 3587)",
@@ -23785,6 +23698,90 @@
         "potentiality"
       ],
       "event_kind": "Workshop"
+    },
+    {
+      "id": "433836f4581b",
+      "title": "Name Studies 2027",
+      "organizer": "SNSBI and other onomastic societies",
+      "disciplines": [
+        "Other humanities"
+      ],
+      "event_start": "2027-04-16",
+      "event_end": "2027-04-18",
+      "submission_deadline": "2027-01-15",
+      "location": "Bath",
+      "format": "In person",
+      "official_url": null,
+      "site_is_form": false,
+      "confidence": 0.95,
+      "field_flags": [
+        "title",
+        "organizer",
+        "disciplines",
+        "format"
+      ],
+      "first_seen": "2026-12-03",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "rhs_calendar",
+          "source_name": "Royal Historical Society (calendar)",
+          "url": "https://royalhistsoc.org/calendar/name-studies-2027-call-for-papers/",
+          "published_date": null
+        },
+        {
+          "source": "upenn_cfp_interdisc",
+          "source_name": "UPenn CFP (interdisciplinary)",
+          "url": "https://call-for-papers.sas.upenn.edu/node/110701",
+          "published_date": "2026-11-29"
+        }
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "fee_min": null,
+      "fee_max": null,
+      "fee_currency": null,
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Names in the west of England",
+        "name-studies in Britain and Ireland"
+      ],
+      "keywords": [
+        "onomastics",
+        "naming",
+        "names",
+        "britain",
+        "ireland",
+        "linguistics",
+        "history",
+        "etymology",
+        "place names",
+        "personal names",
+        "cultural studies",
+        "regional studies",
+        "historical linguistics",
+        "genealogy",
+        "anthroponymy"
+      ],
+      "event_kind": "Conference"
     },
     {
       "id": "eb2202ada1aa",
@@ -45844,6 +45841,95 @@
       "event_kind": null
     },
     {
+      "id": "49c2cba81cf4",
+      "title": "EuroFoodChem XXIV",
+      "organizer": "Division of Food Chemistry of the European Chemical Society (DFC-EuChemS) and the Food Chemistry Division of the Italian Chemical Society (SCI), University of Parma, University of Eastern Piedmont \"A. Avogadro\", University of Florence",
+      "disciplines": [
+        "Chemical sciences"
+      ],
+      "event_start": "2027-06-15",
+      "event_end": "2027-06-18",
+      "submission_deadline": "2027-02-15",
+      "location": "Parma",
+      "format": "In person",
+      "official_url": "https://www.eurofoodchem2027.unipr.it/registration/",
+      "site_is_form": false,
+      "confidence": 0.983,
+      "field_flags": [
+        "organizer",
+        "disciplines",
+        "official_url"
+      ],
+      "first_seen": "2026-12-07",
+      "updated": "2026-12-12",
+      "status": "open",
+      "sources": [
+        {
+          "source": "euchems_events",
+          "source_name": "EuChemS (events calendar)",
+          "url": "https://www.euchems.eu/events/eurofoodchem-xxiv/",
+          "published_date": null
+        }
+      ],
+      "country": "Italy",
+      "region": "Europe",
+      "fee_min": 320.0,
+      "fee_max": 800.0,
+      "fee_currency": "EUR",
+      "fee_source_url": null,
+      "travel_support": null,
+      "panel_deadline": null,
+      "deadline_extended": null,
+      "audience": "open",
+      "eligibility": {
+        "undergraduate": "not_stated",
+        "masters": "not_stated",
+        "phd": "not_stated",
+        "members_only": false,
+        "asks_degree": false
+      },
+      "submission_types": [
+        "abstract"
+      ],
+      "languages": [
+        "English"
+      ],
+      "sections": [
+        "Food composition and quality",
+        "Residues and Contaminants in Food",
+        "Traceability, Food Fraud and Food Integrity",
+        "AI and Food Chemistry",
+        "Food Supplements and Botanicals: Integrity and Quality",
+        "Food Chemistry and Technology",
+        "Food Chemistry and Nutrition",
+        "Chemical Reactions in Food",
+        "Upacycling",
+        "Novel Ingredients and Novel Food",
+        "Food Flavor and Sensomics",
+        "New Food Additives: Quality and Safety",
+        "Future of Food and Space Food",
+        "Food stability and shelf-life"
+      ],
+      "keywords": [
+        "food chemistry",
+        "food quality",
+        "food safety",
+        "food fraud",
+        "traceability",
+        "novel food",
+        "food additives",
+        "space food",
+        "food processing",
+        "food technology",
+        "sensomics",
+        "artificial intelligence",
+        "food composition",
+        "food supplements",
+        "food stability"
+      ],
+      "event_kind": "Conference"
+    },
+    {
       "id": "a49a900b3e1e",
       "title": "32nd International Lexical-Functional Grammar Conference",
       "organizer": "HF, University of Oslo",
@@ -48027,19 +48113,18 @@
       "event_start": "2027-08-02",
       "event_end": "2027-08-06",
       "submission_deadline": "2027-02-22",
-      "location": "Santa Cruz",
+      "location": "Pasadena",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.983,
       "field_flags": [
         "organizer",
-        "location",
         "format",
         "official_url"
       ],
       "first_seen": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -54014,198 +54099,6 @@
       "event_kind": "Conference"
     },
     {
-      "id": "bf7b9765cc60",
-      "title": "Bologna–Venice 2027 — The Renaissance Reimagined",
-      "organizer": "SGEM WORLD SCIENCE (SWS) Scholarly Society — SWS Bologna Team",
-      "disciplines": [
-        "Other humanities"
-      ],
-      "event_start": "2027-05-12",
-      "event_end": "2027-05-15",
-      "submission_deadline": "2027-03-22",
-      "location": "Bologna",
-      "format": "In person",
-      "official_url": "https://sgemitaly.org/call-for-papers.php",
-      "site_is_form": false,
-      "confidence": 1.0,
-      "field_flags": [
-        "organizer",
-        "location",
-        "disciplines",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "ica_cfp",
-          "source_name": "ICA (calls for papers)",
-          "url": "https://www.icahdq.org/mpage/CFP-BolognaVenice2027",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 319.0,
-      "fee_max": 401.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract",
-        "full_paper",
-        "panel"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Art history",
-        "Visual and performing arts",
-        "Music",
-        "Architecture and design",
-        "History",
-        "Archaeology",
-        "Philosophy",
-        "Literature and languages",
-        "Cultural heritage",
-        "Museums",
-        "Digital humanities",
-        "Medieval & Renaissance Studies",
-        "Humanism, Memory & Cultural Identity",
-        "The Human Measure — Art, Memory and the Spaces We Share"
-      ],
-      "keywords": [
-        "renaissance",
-        "humanism",
-        "memory",
-        "cultural identity",
-        "heritage",
-        "art history",
-        "visual arts",
-        "performing arts",
-        "archaeology",
-        "literature",
-        "digital humanities",
-        "cultural heritage",
-        "venice",
-        "bologna",
-        "arts & humanities"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "cb4117d08cc3",
-      "title": "The Human Measure – Art, Memory and the Spaces We Share",
-      "organizer": "SWS Scholarly Society / Secretariat Bureau",
-      "disciplines": [
-        "History and archaeology",
-        "Languages and literature (incl. linguistics)"
-      ],
-      "event_start": "2027-05-12",
-      "event_end": "2027-05-15",
-      "submission_deadline": "2027-03-22",
-      "location": "Bologna",
-      "format": "Hybrid",
-      "official_url": "https://sgemitaly.org",
-      "site_is_form": false,
-      "confidence": 0.933,
-      "field_flags": [
-        "disciplines",
-        "event_end",
-        "format",
-        "official_url"
-      ],
-      "first_seen": "2026-12-03",
-      "updated": "2026-12-03",
-      "status": "open",
-      "sources": [
-        {
-          "source": "dgs_cfp",
-          "source_name": "Deutsche Gesellschaft für Soziologie (Call for Papers)",
-          "url": "https://soziologie.de/call-for-papers/news/article/the-human-measure-art-memory-and-the-spaces-we-share",
-          "published_date": "2026-11-26"
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 319.0,
-      "fee_max": 401.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "yes",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "full_paper",
-        "poster",
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "History",
-        "Philosophy",
-        "Archaeology",
-        "Literature",
-        "Languages and linguistics",
-        "Visual and performing arts",
-        "Musicology",
-        "Art history",
-        "Architecture and design",
-        "Cultural heritage",
-        "Museology",
-        "Archives",
-        "Museums",
-        "Digital humanities",
-        "Arts & Humanities",
-        "Medieval & Renaissance Studies",
-        "Humanism, Memory & Cultural Identity",
-        "Who is heritage for?",
-        "The Renaissance Reimagined",
-        "Arts & Humanities in a New Light"
-      ],
-      "keywords": [
-        "art",
-        "memory",
-        "heritage",
-        "renaissance",
-        "humanism",
-        "identity",
-        "archaeology",
-        "literature",
-        "visual arts",
-        "bologna",
-        "venice",
-        "cultural identity",
-        "digital humanities",
-        "historical scholarship",
-        "contemporary enquiry"
-      ],
-      "event_kind": "Conference"
-    },
-    {
       "id": "e4b694ede3f1",
       "title": "In vitro immunology: Advanced multicellular models across human and veterinary species",
       "organizer": "BSI Comparative and Veterinary Immunology Group",
@@ -57846,21 +57739,20 @@
       "event_start": "2027-11-25",
       "event_end": "2027-11-26",
       "submission_deadline": "2027-04-15",
-      "location": "Paris",
+      "location": "Champs-sur-Marne",
       "format": "In person",
       "official_url": null,
       "site_is_form": false,
       "confidence": 0.933,
       "field_flags": [
         "organizer",
-        "location",
         "disciplines",
         "submission_deadline",
         "format",
         "official_url"
       ],
       "first_seen": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "status": "open",
       "sources": [
         {
@@ -58615,96 +58507,6 @@
         "neuro-symbolic",
         "quantum computing",
         "proof assistants"
-      ],
-      "event_kind": "Conference"
-    },
-    {
-      "id": "49c2cba81cf4",
-      "title": "EuroFoodChem XXIV",
-      "organizer": "Division of Food Chemistry of the European Chemical Society (DFC-EuChemS) and the Food Chemistry Division of the Italian Chemical Society (SCI), University of Parma, University of Eastern Piedmont \"A. Avogadro\", University of Florence",
-      "disciplines": [
-        "Chemical sciences"
-      ],
-      "event_start": "2027-06-15",
-      "event_end": "2027-06-18",
-      "submission_deadline": "2027-04-30",
-      "location": "Parma",
-      "format": "In person",
-      "official_url": "https://www.eurofoodchem2027.unipr.it/registration/",
-      "site_is_form": false,
-      "confidence": 0.983,
-      "field_flags": [
-        "organizer",
-        "disciplines",
-        "submission_deadline",
-        "official_url"
-      ],
-      "first_seen": "2026-12-07",
-      "updated": "2026-12-07",
-      "status": "open",
-      "sources": [
-        {
-          "source": "euchems_events",
-          "source_name": "EuChemS (events calendar)",
-          "url": "https://www.euchems.eu/events/eurofoodchem-xxiv/",
-          "published_date": null
-        }
-      ],
-      "country": "Italy",
-      "region": "Europe",
-      "fee_min": 320.0,
-      "fee_max": 800.0,
-      "fee_currency": "EUR",
-      "fee_source_url": null,
-      "travel_support": null,
-      "panel_deadline": null,
-      "deadline_extended": null,
-      "audience": "open",
-      "eligibility": {
-        "undergraduate": "not_stated",
-        "masters": "not_stated",
-        "phd": "not_stated",
-        "members_only": false,
-        "asks_degree": false
-      },
-      "submission_types": [
-        "abstract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "sections": [
-        "Food composition and quality",
-        "Residues and Contaminants in Food",
-        "Traceability, Food Fraud and Food Integrity",
-        "AI and Food Chemistry",
-        "Food Supplements and Botanicals: Integrity and Quality",
-        "Food Chemistry and Technology",
-        "Food Chemistry and Nutrition",
-        "Chemical Reactions in Food",
-        "Upacycling",
-        "Novel Ingredients and Novel Food",
-        "Food Flavor and Sensomics",
-        "New Food Additives: Quality and Safety",
-        "Future of Food and Space Food",
-        "Food stability and shelf-life"
-      ],
-      "keywords": [
-        "food chemistry",
-        "food quality",
-        "food safety",
-        "food fraud",
-        "traceability",
-        "novel food",
-        "food additives",
-        "space food",
-        "food processing",
-        "food technology",
-        "sensomics",
-        "artificial intelligence",
-        "food composition",
-        "food supplements",
-        "food stability"
       ],
       "event_kind": "Conference"
     },
@@ -74389,7 +74191,7 @@
       "disciplines": [
         "Computer and information sciences"
       ],
-      "event_start": "2027-06-17",
+      "event_start": "2027-06-14",
       "event_end": "2027-06-17",
       "submission_deadline": "2026-12-07",
       "location": "Fort Collins",
@@ -74399,14 +74201,13 @@
       "confidence": 0.933,
       "field_flags": [
         "disciplines",
-        "event_start",
         "event_end",
         "submission_deadline",
         "format",
         "official_url"
       ],
       "first_seen": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "status": "closed",
       "sources": [
         {

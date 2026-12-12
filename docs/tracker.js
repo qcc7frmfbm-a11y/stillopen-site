@@ -428,6 +428,45 @@
     setTimeout(function () { cf.remove(); }, 1900);
   }
 
+  var COLS_N = 8;  /* columns of the table (Dan 12.12: no column of its own for Edit) */
+  /* Dan 12.12: the expected decision date is a field in the table. Saved on change; the table is drawn again when
+     the field is left (Safari changes the value at every part of the date typed: drawing then would drop the focus) */
+  function decInput(r) {
+    var w = el("div", "tr-decw"), i = el("input", "tr-dec-in"), dirty = false;
+    i.type = "date"; i.value = okIso(r.dec) ? r.dec : "";
+    i.setAttribute("aria-label", "Date the decision is expected for " + r.title);
+    i.addEventListener("change", function () {
+      var v = okIso(i.value) ? i.value : "", site = r.d && r.d.dec || "", ch = {};
+      if (i.value && !v) return;
+      ch.d = !v || (r.d && v === site) ? undefined : v;  /* empty, or the call's own date: the call's date (if any) again */
+      if (!T.items[r.id]) ch.s = r.st;
+      setItem(r.id, ch); dirty = true;
+      if (document.activeElement !== i) { dirty = false; draw(); }
+    });
+    i.addEventListener("blur", function () { if (dirty) { dirty = false; setTimeout(draw, 0); } });
+    w.appendChild(i);
+    var q = r.d && r.d.dq ? "The call says: " + r.d.dq : "";
+    if (r.decSrc === "call") w.appendChild(r.decP ? small("the call says " + decFmt(r), q) : small("expected, from the call", q));
+    else if (r.decSrc === "mine") w.appendChild(small("expected, your date"));
+    else w.appendChild(small(r.own || !r.d ? "when they will answer" : "not in the call"));
+    return w;
+  }
+  function grow(t) { t.style.height = "auto"; t.style.height = Math.max(t.scrollHeight + 3, 36) + "px"; }
+  function noteInput(r) {  /* Dan 12.12: a text field instead of the Edit button; saved as it is typed */
+    var t = el("textarea", "tr-note-in"), tmr = null;
+    t.rows = 1; t.maxLength = 2000; t.value = r.n || ""; t.placeholder = "Add a note";
+    t.setAttribute("aria-label", "Notes on " + r.title);
+    function flush() {
+      clearTimeout(tmr); tmr = null; if (flushAb === flush) flushAb = null;
+      var v = t.value.trim(), ch = { n: v ? v : undefined };
+      if ((T.items[r.id] || {}).n === ch.n || (!T.items[r.id] && !v)) return;
+      if (!T.items[r.id]) ch.s = r.st;
+      setItem(r.id, ch);
+    }
+    t.addEventListener("input", function () { grow(t); clearTimeout(tmr); flushAb = flush; tmr = setTimeout(flush, 600); });
+    t.addEventListener("blur", function () { if (flushAb === flush) flush(); });
+    return t;
+  }
   function editRow(r, cols) {
     var tr = el("tr", "tr-edit"), td = el("td"); td.colSpan = cols; tr.appendChild(td);
     var f = el("form", "tr-form"); td.appendChild(f);
@@ -466,7 +505,7 @@
       field("Support received", "ts", "number", r.ts == null ? "" : String(r.ts));
       var cuI = field("Currency", "cu", "text", r.cu || getJ(CUR, "") || "EUR"); cuI.maxLength = 8; cuI.setAttribute("autocapitalize", "characters");
     }
-    field("Notes", "n", "textarea", r.n, true);
+    if (r.own && !T.items[r.id]) field("Notes", "n", "textarea", r.n, true);  /* a new call of one's own; the others: Notes in the table */
     if (r.d && r.d.dq) f.appendChild(el("p", "tr-q", "The call says: " + r.d.dq + (r.decP ? (/[.!?…]$/.test(r.d.dq) ? " " : ". ") + "No exact day, so the decision date above is the end of " + decFmt(r, true) + "." : "")));
     var acts = el("div", "tr-facts");
     var save = el("button", "pill tr-save", "Save"); save.type = "submit"; acts.appendChild(save);
@@ -492,7 +531,7 @@
       ch.sd = v.sd || undefined;
       if ("rd" in v) ch.rd = v.rd || undefined;
       if ("dd" in v) ch.dd = v.dd || undefined;
-      ch.n = v.n || undefined;
+      if ("n" in v) ch.n = v.n || undefined;
       ch.sid = v.sid ? v.sid.slice(0, 80) : undefined;
       ch.pu = /^https?:\/\//.test(v.pu || "") ? v.pu : undefined;
       if ("vs" in v) {
@@ -796,9 +835,10 @@
       if (bl.length) box.appendChild(el("p", "tr-stats tr-bud", "Trip costs · " + bl.join(" · ")));
       var tb = el("table", "tr-tbl"), th = el("thead"), hr = el("tr");
       /* Dan 11.12 22:08: icons in the column names as on the cards; "To send" as its own column */
-      [["Call", "so-i-type"], ["Status", "tr-i-st"], ["Deadline", "tr-i-dl"], ["To send", "tr-i-send"], ["Decision", "tr-i-dec"],
-       ["When and where", "so-i-date"], ["Fee and support", "so-i-fee"], ["Notes", "tr-i-note"], ["", ""]].forEach(function (h) {
+      [["Call", "so-i-type"], ["Status", "tr-i-st"], ["Deadline", "tr-i-dl"], ["To send", "tr-i-send"], ["Decision date", "tr-i-dec"],
+       ["When and where", "so-i-date"], ["Fee and support", "so-i-fee"], ["Notes", "tr-i-note"]].forEach(function (h) {
         var c = el("th");
+        if (h[0] === "Decision date") c.title = "When the answer is expected (or came), not the answer itself";
         if (h[1]) { var ic = el("i", "so-ci " + h[1]); ic.setAttribute("aria-hidden", "true"); c.appendChild(ic); }
         c.appendChild(document.createTextNode(h[0])); hr.appendChild(c);
       });
@@ -810,7 +850,11 @@
         var c1 = el("td", "c-call");
         if (r.url) { var a = el("a", "", r.title); a.href = r.url; if (r.own) { a.target = "_blank"; a.rel = "noopener"; } c1.appendChild(a); }
         else c1.appendChild(el("span", "ttl", r.title));
-        c1.appendChild(el("span", "tr-k", r.own ? (r.est ? "Next call, expected" : "Added by you") : KN[r.kind] || ""));
+        var kl = el("span", "tr-k", r.own ? (r.est ? "Next call, expected" : "Added by you") : KN[r.kind] || "");
+        var eb = btn(editing === r.id ? "Close" : "Edit", "tr-ed tr-edb", function () { editing = editing === r.id ? null : r.id; draw(); });
+        eb.setAttribute("aria-label", (editing === r.id ? "Close the details of " : "Edit the dates and details of ") + r.title);
+        eb.setAttribute("aria-expanded", String(editing === r.id));
+        kl.appendChild(eb); c1.appendChild(kl);
         if (r.acc && (r.acc[0] != null || r.acc[1] != null)) {  /* only where the journal publishes its figures */
           var ap = [];
           if (r.acc[0] != null) ap.push(r.acc[0] + "% of submissions accepted");
@@ -881,14 +925,13 @@
         if (r.st !== "rejected" && r.st !== "withdrawn" || openCl === r.id) cs.appendChild(clBtn(r));
         if (!cs.childNodes.length) { cs.textContent = "—"; cs.classList.add("empty"); }
         tr.appendChild(cs);
-        var c4 = el("td", "c-dec"); c4.dataset.l = "Decision";
-        if (r.st === "accepted" || r.st === "rejected") c4.textContent = (r.st === "accepted" ? "✓" : "✗") + (okIso(r.dd) ? " " + fmt(r.dd) : "");
-        else if (r.st === "withdrawn") c4.textContent = "—";
-        else if (okIso(r.dec)) {
-          c4.appendChild(document.createTextNode(decFmt(r)));
-          c4.appendChild(r.decSrc === "call" ? small("from the call", r.d && r.d.dq ? "The call says: " + r.d.dq : "") : small("your date"));
-          if (waiting(r.st) && r.dec < today) c4.classList.add("late");
-        } else { c4.appendChild(document.createTextNode("—")); c4.appendChild(small(r.own || !r.d ? "not set" : "the call gives no date")); }
+        var c4 = el("td", "c-dec"); c4.dataset.l = "Decision date";
+        if (r.st === "accepted" || r.st === "rejected") {
+          c4.appendChild(document.createTextNode(okIso(r.dd) ? fmt(r.dd) : "—"));
+          c4.appendChild(small(okIso(r.dd) ? "the answer came" : "date not set"));
+        } else if (r.st === "withdrawn") c4.textContent = "—";
+        else c4.appendChild(decInput(r));
+        if (waiting(r.st) && okIso(r.dec) && r.dec < today) c4.classList.add("late");
         tr.appendChild(c4);
         /* dates and place in one column, as the cards' date line ("20–21 May 2027 · flag Regensburg, Germany") */
         var c5 = el("td", "c-ev"); c5.dataset.l = r.kind === "funding" ? "Runs" : "When and where";
@@ -917,29 +960,27 @@
           cm.appendChild(small([r.tc != null ? "trip " + money(r.tc) + cu0 : "", r.ts != null ? "support received " + money(r.ts) + cu0 : ""].filter(Boolean).join(", ")));
         } else if (!r.fee && !r.aid) cm.classList.add("empty");
         tr.appendChild(cm);
-        var c6 = el("td", "c-n", r.n); c6.dataset.l = "Notes"; if (!r.n) c6.classList.add("empty");
+        var c6 = el("td", "c-n"); c6.dataset.l = "Notes"; c6.appendChild(noteInput(r));
         tr.appendChild(c6);
-        var c7 = el("td", "c-ed");
-        var eb = btn(editing === r.id ? "Close" : "Edit", "tr-ed", function () { editing = editing === r.id ? null : r.id; draw(); });
-        eb.setAttribute("aria-label", "Edit dates and notes of " + r.title); c7.appendChild(eb);
-        tr.appendChild(c7);
         body.appendChild(tr);
-        if (openCl === r.id) body.appendChild(clRow(r, 9));
-        if (editing === r.id) body.appendChild(editRow(r, 9));
+        if (openCl === r.id) body.appendChild(clRow(r, COLS_N));
+        if (editing === r.id) body.appendChild(editRow(r, COLS_N));
       });
       if (editing && /^u/.test(editing) && !T.items[editing]) {  /* a new call of your own */
         body.insertBefore(editRow({ id: editing, it: {}, d: null, own: true, title: "", kind: "conferences", loc: "", dl: "", es: "", ee: "",
-                                    dec: "", st: "planning", sd: "", dd: "", n: "", cty: "", fee: "", aid: "", sid: "", vs: "", tc: null, ts: null, cu: "", est: 0 }, 9), body.firstChild);
+                                    dec: "", st: "planning", sd: "", dd: "", n: "", cty: "", fee: "", aid: "", sid: "", vs: "", tc: null, ts: null, cu: "", est: 0 }, COLS_N), body.firstChild);
       }
-      tb.appendChild(body); box.appendChild(tb);
+      tb.appendChild(body);
+      var tw = el("div", "tr-tw"); tw.appendChild(tb); box.appendChild(tw);  /* a narrow window scrolls the table, not the page */
       tb.querySelectorAll("select.st").forEach(fitSt);
+      tb.querySelectorAll("textarea.tr-note-in").forEach(grow);
       if (document.fonts && document.fonts.ready && !fitSt.f) { fitSt.f = 1; document.fonts.ready.then(function () { document.querySelectorAll(".tr-tbl select.st").forEach(fitSt); }); }
     } else {
       box.appendChild(el("p", "bm-empty", "Nothing to track yet. Bookmark calls on the lists and they appear here, or add a call that is not on Still Open."));
       if (editing && /^u/.test(editing)) {
         var t0 = el("table", "tr-tbl tr-only-form"), b0 = el("tbody");
         b0.appendChild(editRow({ id: editing, it: {}, d: null, own: true, title: "", kind: "conferences", loc: "", dl: "", es: "", ee: "",
-                                 dec: "", st: "planning", sd: "", dd: "", n: "", cty: "", fee: "", aid: "", sid: "", vs: "", tc: null, ts: null, cu: "", est: 0 }, 9));
+                                 dec: "", st: "planning", sd: "", dd: "", n: "", cty: "", fee: "", aid: "", sid: "", vs: "", tc: null, ts: null, cu: "", est: 0 }, COLS_N));
         t0.appendChild(b0); box.appendChild(t0);
       }
     }

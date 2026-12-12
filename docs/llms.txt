@@ -2,7 +2,7 @@
 
 > Open calls for papers across all academic disciplines, collected daily from scholarly associations, research networks, university announcements, curated aggregators and mailing lists, and screened for predatory publishers and organizers. Free, no account.
 
-Still Open lists 730 calls for papers whose submission deadline is still ahead, with the deadline, dates and place, format (in person, hybrid, online), fees, travel support and who can apply.
+Still Open lists 728 calls for papers whose submission deadline is still ahead, with the deadline, dates and place, format (in person, hybrid, online), fees, travel support and who can apply.
 
 What makes it different:
 - Every discipline, not only computer science: social sciences, humanities, natural, medical and engineering sciences, grouped by the OECD Fields of Science.
@@ -47,12 +47,12 @@ What makes it different:
 - [Social and economic geography conferences: calls for papers](https://stillopen.org/calls-social-and-economic-geography): 16 open calls
 - [Media and communications conferences: calls for papers](https://stillopen.org/calls-media-and-communications): 37 open calls
 - [Other social sciences conferences: calls for papers](https://stillopen.org/calls-other-social-sciences): 127 open calls
-- [Humanities and the arts conferences: calls for papers](https://stillopen.org/calls-humanities-and-the-arts): 347 open calls
-- [History and archaeology conferences: calls for papers](https://stillopen.org/calls-history-and-archaeology): 135 open calls
-- [Languages and literature conferences: calls for papers](https://stillopen.org/calls-languages-and-literature): 82 open calls
+- [Humanities and the arts conferences: calls for papers](https://stillopen.org/calls-humanities-and-the-arts): 345 open calls
+- [History and archaeology conferences: calls for papers](https://stillopen.org/calls-history-and-archaeology): 134 open calls
+- [Languages and literature conferences: calls for papers](https://stillopen.org/calls-languages-and-literature): 81 open calls
 - [Philosophy, ethics and religion conferences: calls for papers](https://stillopen.org/calls-philosophy-ethics-and-religion): 68 open calls
 - [Arts conferences: calls for papers](https://stillopen.org/calls-arts): 8 open calls
-- [Other humanities conferences: calls for papers](https://stillopen.org/calls-other-humanities): 114 open calls
+- [Other humanities conferences: calls for papers](https://stillopen.org/calls-other-humanities): 113 open calls
 
 ## Optional
 - [Archive](https://stillopen.org/archive): closed calls and past conferences
