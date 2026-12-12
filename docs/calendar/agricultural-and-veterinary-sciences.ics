@@ -7,7 +7,7 @@ X-WR-CALNAME:Still Open – deadlines: Agricultural and veterinary sciences
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
 UID:deadline-53c1474157ee@still-open
-DTSTAMP:20261212T144215Z
+DTSTAMP:20261212T145125Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Reimagining Diabetes: From Molecular Mechanisms to Transf
@@ -23,7 +23,7 @@ URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:deadline-aadf4e0c434a@still-open
-DTSTAMP:20261212T144215Z
+DTSTAMP:20261212T145125Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Vector-Pathogen Interactions: From Vector Biology to Inno
