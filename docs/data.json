@@ -1,6 +1,6 @@
 {
-  "version": "0.72.9",
-  "generated_at": "2026-12-12T06:13:31+00:00",
+  "version": "0.72.11",
+  "generated_at": "2026-12-12T12:04:34+00:00",
   "crawled_at": "2026-12-11T04:55:07+00:00",
   "today": "2026-12-12",
   "license": {
@@ -3141,7 +3141,7 @@
     {
       "id": "fa1991c13e0d",
       "title": "International SynAGE Conference on Healthy Ageing",
-      "organizer": "Other",
+      "organizer": "",
       "disciplines": [
         "Biological sciences",
         "Other medical sciences"
@@ -4631,7 +4631,7 @@
       "event_start": "2027-05-25",
       "event_end": "2027-05-28",
       "submission_deadline": "2026-12-15",
-      "location": "WebSci '27 All Day",
+      "location": "",
       "format": null,
       "official_url": null,
       "site_is_form": false,
@@ -7525,7 +7525,7 @@
     {
       "id": "6545abc9bd56",
       "title": "Imagining Europe: Representations of European Countries in Modern Korea",
-      "organizer": "unknown",
+      "organizer": "",
       "disciplines": [
         "Other social sciences"
       ],
@@ -47140,7 +47140,7 @@
     {
       "id": "81b3c6fa942e",
       "title": "Wandering Theologies",
-      "organizer": "unknown",
+      "organizer": "",
       "disciplines": [
         "Other social sciences"
       ],
@@ -51980,7 +51980,7 @@
     {
       "id": "c1bde1f36811",
       "title": "XXI Meeting of the Spanish Society for Neuroscience (SENC)",
-      "organizer": "Other",
+      "organizer": "",
       "disciplines": [
         "Biological sciences",
         "Other medical sciences"
@@ -61843,7 +61843,7 @@
     {
       "id": "0d064e414af9",
       "title": "Mitochondria & Brain Energetics in Neurodevelopment & Disorders Conference",
-      "organizer": "Other",
+      "organizer": "",
       "disciplines": [
         "Biological sciences",
         "Other medical sciences"
@@ -73256,7 +73256,7 @@
     {
       "id": "a199d2e25ef3",
       "title": "52nd Meeting of the European Brain and Behaviour Society (EBBS)",
-      "organizer": "Other",
+      "organizer": "",
       "disciplines": [
         "Other medical sciences"
       ],

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-52acf4936e-2027-08-14@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Check for the call: Burroughs Wellcome Fund: Career Awards at the S
+ cientific Interface
+DESCRIPTION:The call of Burroughs Wellcome Fund: Career Awards at the Scien
+ tific Interface is not out yet. From past years its deadline is expected a
+ round 14 August 2027. Check the page: https://www.bwfund.org/grants/interf
+ aces-in-science/career-awards-at-the-scientific-interface/
+END:VEVENT
+END:VCALENDAR

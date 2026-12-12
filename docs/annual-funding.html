@@ -7,7 +7,6 @@
 <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <title>Grants and fellowships not open yet | Still Open</title>
 <meta name="description" content="Grants and fellowships not open yet: the deadline to expect from past years, until the call is out. Updated daily.">
-<meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -58,7 +57,18 @@
 <meta property="og:image:alt" content="Still Open: open academic calls across disciplines">
 <meta name="twitter:card" content="summary_large_image">
 </head>
-<body data-page="annual">
+<body data-page="annual"><script>/*so-smooth-early*/(function () {
+  try {
+    var p = JSON.parse(sessionStorage.getItem("so-sn") || "null");
+    if (!p || !/^[kso]$/.test(p.g) || !(p.i >= 0 && p.i < 6) || Date.now() - p.t > 5000 || p.u === location.pathname + location.search) return;
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var c = document.documentElement.classList, k = p.g === "o" ? "sn-o" + p.i : "sn-pend-" + p.g;
+    c.add(k);
+    window.soSnPrev = p;
+    setTimeout(function () { if (window.soSnPrev === p) { window.soSnPrev = null; c.remove(k); } }, 2500);
+  } catch (e) {}
+})();
+</script>
 <header>
   <a class="theme-toggle glass search-btn" href="./#q" aria-label="Search" title="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></a>
   <a class="theme-toggle glass add-call" href="suggest" aria-label="Suggest a call or a source" title="Suggest a call or a source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
@@ -731,7 +741,7 @@
     </p>
     <p>More about the sources, the models, the checks and the people behind the site:
       <a href="about">About Still Open</a>.</p>
-    <p id="about-generated" class="muted">30 open calls on this page. The list is updated about once a day.</p>
+    <p id="about-generated" class="muted">80 open calls on this page. The list is updated about once a day.</p>
   </div>
 </details>
 
@@ -817,6 +827,7 @@
     <summary>Filters</summary>
     <section class="fgroup two" id="g-open"><h3>Open for applications?</h3><label><input type="radio" name="open" value="yes" data-href="funding"> Yes</label><label><input type="radio" name="open" value="soon" checked> Not yet</label></section>
     <section class="fgroup" id="g-when"><h3>Expected deadline</h3><div class="dl-quick" role="group" aria-label="Expected deadline within"><button type="button" class="ffc" data-days="31" aria-pressed="false">Within a month</button><button type="button" class="ffc" data-days="92" aria-pressed="false">Within 3 months</button><button type="button" class="ffc" data-days="183" aria-pressed="false">Within 6 months</button><button type="button" class="ffc" data-days="all" aria-pressed="false">Any time</button></div></section>
+    <section class="fgroup" id="g-disc"><h3>Disciplines</h3><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Natural sciences" aria-label="All of Natural sciences" title="Select all of Natural sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-0" title="Show the fields of Natural sciences"><i class="adot ar-natural"></i>Natural sciences <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="dg-0" hidden><label><input type="checkbox" name="disc" value="Computer and information sciences"><span class="flabel"> Computer and information sciences <span class="fcount">(1)</span></span></label><label title="Physical sciences (incl. astronomy)"><input type="checkbox" name="disc" value="Physical sciences (incl. astronomy)"><span class="flabel"> Physical sciences <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="disc" value="Biological sciences"><span class="flabel"> Biological sciences <span class="fcount">(2)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Engineering and technology" aria-label="All of Engineering and technology" title="Select all of Engineering and technology"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-1" title="Show the fields of Engineering and technology"><i class="adot ar-engineering"></i>Engineering and technology <span class="fcount">(2)</span></button></div><div class="dgroup-fields" id="dg-1" hidden><label><input type="checkbox" name="disc" value="Environmental biotechnology"><span class="flabel"> Environmental biotechnology <span class="fcount">(1)</span></span></label><label><input type="checkbox" name="disc" value="Other engineering and technologies"><span class="flabel"> Other engineering and technologies <span class="fcount">(1)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Medical and health sciences" aria-label="All of Medical and health sciences" title="Select all of Medical and health sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-2" title="Show the fields of Medical and health sciences"><i class="adot ar-medical"></i>Medical and health sciences <span class="fcount">(6)</span></button></div><div class="dgroup-fields" id="dg-2" hidden><label><input type="checkbox" name="disc" value="Other medical sciences"><span class="flabel"> Other medical sciences <span class="fcount">(6)</span></span></label></div></div><div class="dgroup"><div class="dgroup-head"><input type="checkbox" name="discgrp" value="Social sciences" aria-label="All of Social sciences" title="Select all of Social sciences"><button class="dgroup-toggle" type="button" aria-expanded="false" aria-controls="dg-4" title="Show the fields of Social sciences"><i class="adot ar-social"></i>Social sciences <span class="fcount">(1)</span></button></div><div class="dgroup-fields" id="dg-4" hidden><label><input type="checkbox" name="disc" value="Other social sciences"><span class="flabel"> Other social sciences <span class="fcount">(1)</span></span></label></div></div></section>
     <button id="reset" type="button">Reset filters</button>
   </details>
 </aside>
@@ -826,7 +837,7 @@
 <h2 class="annual-title">Grants and fellowships not open yet</h2>
 <p class="annual-lead">Grants, fellowships and travel grants that open every year and have no open round yet. The deadline is our estimate from past years: check the funder&#x27;s page before you plan around it.</p>
 <div class="topbar">
-  <input id="q" type="search" placeholder="Search 0 grants and fellowships by name, organizer or place…" data-phone="Search 0 grants and fellowships by name, organizer or place…|Search 0 grants and fellowships by name…|Search 0 grants and fellowships…" autocomplete="off" aria-label="Search the grants and fellowships not open yet">
+  <input id="q" type="search" placeholder="Search 9 grants and fellowships by name, organizer or place…" data-phone="Search 9 grants and fellowships by name, organizer or place…|Search 9 grants and fellowships by name…|Search 9 grants and fellowships…" autocomplete="off" aria-label="Search the grants and fellowships not open yet">
   <script>// 07.12: phones: the search field shows the number of calls and what it searches by, as much as fits;
 // data-phone holds the hints, longest first, separated by «|» (the last one is used when none fits)
 window.soFitHint = function (q) {
@@ -838,11 +849,10 @@ window.soFitHint = function (q) {
     if (i === all.length - 1 || (c && c.measureText(all[i]).width <= room)) { q.placeholder = all[i]; return; }
 };
   (function () { var q = document.getElementById("q"); if (q && window.soFitHint) soFitHint(q); })();</script>
-  <span id="counter" class="counter">showing 0 of 0</span>
+  <span id="counter" class="counter">showing 9 of 9</span>
 </div>
 <p class="muted jnone" id="jnone" hidden>No grant or fellowship not open yet fits these filters and words.</p>
-<div id="list" class="jlist"></div>
-<p class="muted">Nothing here yet: we list a programme once we have seen at least one of its past deadlines and its next call is not out yet.</p>
+<div id="list" class="jlist"><div class="mgroup"><div class="mhead"><h2>March 2027</h2><span class="mn">1 grant or fellowship</span></div><article class="entry is-exp" id="s-647f0e0953" data-d="Other medical sciences" data-f="Not stated" data-r="Not stated" data-x="96" data-s="Sontag Foundation: Distinguished Scientist Awards Sontag Foundation Distinguished Scientist Awards 2026 Other medical sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">18 Mar 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://sontagfoundation.org/grant-application-process/" target="_blank" rel="noopener">Sontag Foundation: Distinguished Scientist Awards</a></h2><p class="fields" title="Other medical sciences"><span class="dfield ar-medical">Other medical sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value"><a href="call-48c678948f89">Distinguished Scientist Awards 2026</a></span></div></div><ul class="hist"><li>2026: 18 March (<a href="call-48c678948f89">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://sontagfoundation.org/grant-application-process/" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-647f0e0953.ics" download>📅 Remind me six weeks before</a></div></details></div></article></div><div class="mgroup"><div class="mhead"><h2>April 2027</h2><span class="mn">1 grant or fellowship</span></div><article class="entry is-exp" id="s-10ee16ac46" data-d="Other medical sciences" data-f="Not stated" data-r="Not stated" data-x="139" data-s="American Speech-Language-Hearing Association: Advancing Academic-Research Careers Award American Speech-Language-Hearing Association Advancing Academic-Research Careers Award 2026 Other medical sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">30 Apr 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://www.asha.org/students/AARC-Award/" target="_blank" rel="noopener">American Speech-Language-Hearing Association: Advancing Academic-Research Careers Award</a></h2><p class="fields" title="Other medical sciences"><span class="dfield ar-medical">Other medical sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value">Advancing Academic-Research Careers Award 2026</span></div></div><ul class="hist"><li>2026: 30 April (<a href="https://www.asha.org/students/AARC-Award/#edition-2026-b87af6" target="_blank" rel="noopener">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://www.asha.org/students/AARC-Award/" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-10ee16ac46.ics" download>📅 Remind me six weeks before</a></div></details></div></article></div><div class="mgroup"><div class="mhead"><h2>May 2027</h2><span class="mn">1 grant or fellowship</span></div><article class="entry is-exp" id="s-9d782fa2ab" data-d="Other medical sciences" data-f="Not stated" data-r="Not stated" data-x="154" data-s="Alliance for Cancer Gene Therapy: research funding Alliance for Cancer Gene Therapy Research funding 2026 Other medical sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">15 May 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://acgtfoundation.org/groundbreaking-research/apply-for-funding/" target="_blank" rel="noopener">Alliance for Cancer Gene Therapy: research funding</a></h2><p class="fields" title="Other medical sciences"><span class="dfield ar-medical">Other medical sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value"><a href="call-fbcb83c573df">Research funding 2026</a></span></div></div><ul class="hist"><li>2026: 15 May (<a href="call-fbcb83c573df">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://acgtfoundation.org/groundbreaking-research/apply-for-funding/" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-9d782fa2ab.ics" download>📅 Remind me six weeks before</a></div></details></div></article></div><div class="mgroup"><div class="mhead"><h2>August 2027</h2><span class="mn">2 grants and fellowships</span></div><article class="entry is-exp" id="s-dc46938846" data-d="Other medical sciences" data-f="Not stated" data-r="Not stated" data-x="234" data-s="Rheumatology Research Foundation: Scientist Development Award Rheumatology Research Foundation Scientist Development Award 2026 Other medical sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">3 Aug 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://www.rheumresearch.org/career-development-research-awards" target="_blank" rel="noopener">Rheumatology Research Foundation: Scientist Development Award</a></h2><p class="fields" title="Other medical sciences"><span class="dfield ar-medical">Other medical sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value">Scientist Development Award 2026</span></div></div><ul class="hist"><li>2026: 3 August (<a href="https://www.rheumresearch.org/career-development-research-awards#edition-2026-147e47" target="_blank" rel="noopener">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://www.rheumresearch.org/career-development-research-awards" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-dc46938846.ics" download>📅 Remind me six weeks before</a></div></details></div></article><article class="entry is-exp" id="s-52acf4936e" data-d="Computer and information sciences|Physical sciences (incl. astronomy)|Biological sciences|Other engineering and technologies" data-f="Not stated" data-r="Not stated" data-x="245" data-s="Burroughs Wellcome Fund: Career Awards at the Scientific Interface Burroughs Wellcome Fund Career Awards at the Scientific Interface Computer and information sciences Physical sciences (incl. astronomy) Biological sciences Other engineering and technologies"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">14 Aug 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/" target="_blank" rel="noopener">Burroughs Wellcome Fund: Career Awards at the Scientific Interface</a></h2><p class="fields" title="Computer and information sciences; Physical sciences (incl. astronomy); Biological sciences; Other engineering and technologies"><span class="dfield ar-natural">Computer and information sciences</span><span class="dfield ar-natural">Physical sciences</span><span class="dfield ar-natural">Biological sciences</span><span class="dfield ar-engineering">Other engineering and technologies</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value">Career Awards at the Scientific Interface</span></div></div><ul class="hist"><li>2026: 14 August (<a href="https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/#edition-2027-9a4740" target="_blank" rel="noopener">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-52acf4936e.ics" download>📅 Remind me six weeks before</a></div></details></div></article></div><div class="mgroup"><div class="mhead"><h2>September 2027</h2><span class="mn">2 grants and fellowships</span></div><article class="entry is-exp" id="s-aac7186763" data-d="Other social sciences" data-f="Not stated" data-r="Not stated" data-x="263" data-s="Wissenschaftskolleg zu Berlin: early career calls Wissenschaftskolleg zu Berlin Wiko Early Career Calls Other social sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">1 Sep 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://www.wiko-berlin.de/fellow-werden/wiko-early-career-calls" target="_blank" rel="noopener">Wissenschaftskolleg zu Berlin: early career calls</a></h2><p class="fields" title="Other social sciences"><span class="dfield ar-social">Other social sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value"><a href="call-1c26eac2fa0d">Wiko Early Career Calls</a></span></div></div><ul class="hist"><li>2026: 1 September (<a href="call-1c26eac2fa0d">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://www.wiko-berlin.de/fellow-werden/wiko-early-career-calls" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-aac7186763.ics" download>📅 Remind me six weeks before</a></div></details></div></article><article class="entry is-exp" id="s-3c11607dab" data-d="Biological sciences|Other medical sciences" data-f="Not stated" data-r="Not stated" data-x="291" data-s="Lung Cancer Research Foundation: Grant Program Lung Cancer Research Foundation Grant Program 2026 Biological sciences Other medical sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">29 Sep 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://www.lungcancerresearchfoundation.org/research/funding-opportunities-2026/" target="_blank" rel="noopener">Lung Cancer Research Foundation: Grant Program</a></h2><p class="fields" title="Biological sciences; Other medical sciences"><span class="dfield ar-natural">Biological sciences</span><span class="dfield ar-medical">Other medical sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value"><a href="call-02c58029ee78">Grant Program 2026</a></span></div></div><ul class="hist"><li>2026: 29 September (<a href="call-02c58029ee78">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://www.lungcancerresearchfoundation.org/research/funding-opportunities-2026/" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-3c11607dab.ics" download>📅 Remind me six weeks before</a></div></details></div></article></div><div class="mgroup"><div class="mhead"><h2>November 2027</h2><span class="mn">2 grants and fellowships</span></div><article class="entry is-exp" id="s-30ffcc8264" data-d="Environmental biotechnology" data-f="Not stated" data-r="Not stated" data-x="339" data-s="Yale University: Donnelley and YIBS Postdoctoral Environmental Fellows Yale University Donnelley and YIBS Postdoctoral Environmental Fellows 2026 Environmental biotechnology"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">16 Nov 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://yibs.yale.edu/donnelley-fellows" target="_blank" rel="noopener">Yale University: Donnelley and YIBS Postdoctoral Environmental Fellows</a></h2><p class="fields" title="Environmental biotechnology"><span class="dfield ar-engineering">Environmental biotechnology</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value">Donnelley and YIBS Postdoctoral Environmental Fellows 2026</span></div></div><ul class="hist"><li>2026: 16 November (<a href="https://yibs.yale.edu/donnelley-fellows#edition-2026-4848e3" target="_blank" rel="noopener">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://yibs.yale.edu/donnelley-fellows" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-30ffcc8264.ics" download>📅 Remind me six weeks before</a></div></details></div></article><article class="entry is-exp" id="s-411312abb8" data-d="Other medical sciences" data-f="Not stated" data-r="Not stated" data-x="341" data-s="National Ataxia Foundation: ATF Young Investigator Awards National Ataxia Foundation ATF Young Investigator Awards 2027 Atlanta Other medical sciences"><div class="when u-exp"><span class="exp-ico"><svg class="ny-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg></span><span class="lbl">Expected</span><span class="date">18 Nov 2027</span><span class="left">not announced yet</span></div><div class="body"><h2><a class="ttl" href="https://www.ataxia.org/researcher-resources/" target="_blank" rel="noopener">National Ataxia Foundation: ATF Young Investigator Awards</a></h2><p class="ww">Last time: Atlanta</p><p class="fields" title="Other medical sciences"><span class="dfield ar-medical">Other medical sciences</span></p><p class="exp-note">Estimated from the deadline of 2026.</p><details class="more"><summary>Past deadlines and the page</summary><div class="rows"><div class="row"><span class="label">Last call</span><span class="value"><a href="call-78e69edc10f7">ATF Young Investigator Awards 2027</a></span></div></div><ul class="hist"><li>2026: 18 November (<a href="call-78e69edc10f7">our card</a>)</li></ul><div class="acts"><a class="pill" href="https://www.ataxia.org/researcher-resources/" target="_blank" rel="noopener">🌐 Programme page</a><a class="pill" href="calendar/annual-411312abb8.ics" download>📅 Remind me six weeks before</a></div></details></div></article></div></div>
 </main>
 </div>
 <script>
@@ -1008,7 +1018,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.8 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.11 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="funding">Open calls</a></li>
@@ -1061,7 +1071,7 @@ window.soFitHint = function (q) {
     if (/nationalit|citizens|residents of|residence/i.test(t)) return "globe";
     if (/only|not open|asks for|researchers|students|postdocs/i.test(t)) return "who";
     if (/special issue|edited volume|topical collection|regular issue|fellowship|grant|award|prize/i.test(t)) return "type";
-    if (/norwegian|doaj/i.test(t)) return "list";
+    if (/norwegian|doaj|\bsjr q[1-4]\b/i.test(t)) return "list";
     if (/issues? a year|continuous publication|month|year|week/i.test(t)) return "date";
     return null;
   }
@@ -1180,23 +1190,9 @@ window.soFitHint = function (q) {
     });
   }
 
-  /* 1 (phone): All filters and Sort go into the row of quick chips, under the search field; back where they were
-     when the window gets wider than a phone (a turned phone, a resized window) */
-  var moved = null;
-  function phoneTop() {
-    var q = document.getElementById("qchips"), s = document.getElementById("sort-wrap"), f = document.querySelector("aside.sidebar");
-    if (!q || q.hidden || !f || moved || !f.contains(document.querySelector("details.filters"))) return;  /* Match, Archive: no quick chips */
-    moved = { f: [f, f.parentNode, f.nextSibling], s: s ? [s, s.parentNode, s.nextSibling] : null };
-    q.classList.add("so-top");
-    q.insertBefore(f, q.firstChild); if (s) q.insertBefore(s, f.nextSibling);
-  }
-  function phoneTopBack() {
-    if (!moved) return;
-    var q = document.getElementById("qchips");
-    [moved.s, moved.f].forEach(function (m) { if (m) m[1].insertBefore(m[0], m[2] && m[2].parentNode === m[1] ? m[2] : null); });
-    if (q) q.classList.remove("so-top");
-    moved = null;
-  }
+  /* 1 (phone): Filters and Sort (or the count) stand in one row under the search field on every kind: done in
+     design.css by the order of the search bar's items, the page's own elements stay where they are (Dan 11.12 03:58) */
+
   function annualLink() {  /* Dan 03:06: "31 annual conferences have no open call yet" -> "Not open yet (31)" in the quick links */
     var ql = document.querySelector("p.quick-links"), an = document.querySelector("p.annual-link");
     if (!ql || !an || ql.querySelector(".so-annual")) return;
@@ -1211,7 +1207,7 @@ window.soFitHint = function (q) {
 
   function stickyBar() {
     var d = document.querySelector("details.filters"); if (!d) return;
-    var ctl = document.getElementById("qchips") && document.getElementById("qchips").contains(d) ? document.getElementById("qchips") : d;
+    var ctl = d.closest("aside") || d;
     var bar = document.createElement("div"); bar.id = "so-bar";
     var m = document.createElement("span"); m.className = "m"; bar.appendChild(m);
     var fb = document.createElement("button"); fb.type = "button";
@@ -1278,12 +1274,15 @@ window.soFitHint = function (q) {
     setTimeout(step, 16);
   })();
   annualLink();
+  (function () {  /* Journals, Funding: "showing 266 of 266" hidden on a phone while nothing is left out (design.css) */
+    var ctr = document.getElementById("counter");
+    if (!ctr || document.body.getAttribute("data-page") !== "section") return;
+    var up = function () { var m = ctr.textContent.match(/^showing (\d+) of (\d+)$/); ctr.classList.toggle("so-all", !!m && m[1] === m[2]); };
+    up();
+    new MutationObserver(up).observe(ctr, { childList: true, characterData: true, subtree: true });
+  })();
   var mq = window.matchMedia ? matchMedia("(max-width:480px)") : null;
-  if (mq && mq.matches) { phoneTop(); stickyBar(); }
-  if (mq) {
-    var onMq = function () { if (mq.matches) phoneTop(); else phoneTopBack(); };
-    if (mq.addEventListener) mq.addEventListener("change", onMq); else if (mq.addListener) mq.addListener(onMq);
-  }
+  if (mq && mq.matches) stickyBar();
   new MutationObserver(function (ms) {
     ms.forEach(function (mu) {
       mu.addedNodes.forEach(each);
@@ -1292,6 +1291,79 @@ window.soFitHint = function (q) {
     });
   }).observe(document.body, { childList: true, subtree: true });
   document.querySelectorAll(".viewbar").forEach(allBmLink);
+})();
+</script>
+<script>/*so-smooth 11.12.2026: the selected pill of a switch slides to the new choice across pages*/
+(function () {
+  var html = document.documentElement, prev = window.soSnPrev || null;
+  window.soSnPrev = null;
+  try { sessionStorage.removeItem("so-sn"); } catch (e) {}
+  function save(g, i) {
+    try { sessionStorage.setItem("so-sn", JSON.stringify({ g: g, i: i, t: Date.now(), u: location.pathname + location.search })); } catch (e) {}
+  }
+  function navOf(g) {
+    return g === "k" ? document.querySelector("nav.sect-nav.kinds-nav") : document.querySelector("nav.sect-nav:not(.kinds-nav)");
+  }
+  function links(nav) { return [].slice.call(nav.querySelectorAll(":scope > a")); }
+  // 1. remember which pill was selected when a switch link is followed
+  ["k", "s"].forEach(function (g) {
+    var nav = navOf(g);
+    if (!nav) return;
+    nav.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (!a || a.getAttribute("aria-current") || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
+      var all = links(nav), cur = nav.querySelector(":scope > a[aria-current]");
+      if (cur) save(g, all.indexOf(cur));
+    });
+  });
+  // Yes / Not yet / Closed: window capture runs before the page's own change handlers, which may stop the event
+  var opens = [].slice.call(document.querySelectorAll('#g-open input[name="open"]'));
+  if (opens.length) {
+    var was = opens.findIndex(function (x) { return x.checked; });
+    window.addEventListener("change", function (e) {
+      var i = opens.indexOf(e.target);
+      if (i < 0) return;
+      if (was >= 0 && was !== i) save("o", was);
+      was = i;
+    }, true);
+  }
+  if (!prev) return;
+  // 2. on the new page: slide from the old place to the selected one
+  if (prev.g === "o") {
+    requestAnimationFrame(function () { requestAnimationFrame(function () { html.classList.remove("sn-o" + prev.i); }); });
+    return;
+  }
+  var pend = "sn-pend-" + prev.g, nav = navOf(prev.g);
+  function done() { html.classList.remove(pend); }
+  if (!nav) return done();
+  var all = links(nav), cur = nav.querySelector(":scope > a[aria-current]"), from = all[prev.i];
+  if (!cur || !from || from === cur || !nav.offsetWidth) return done();
+  html.classList.remove(pend);            // read the pill's real look, then hide it under the moving copy
+  var cs = getComputedStyle(cur);
+  var look = { bg: cs.backgroundColor, sh: cs.boxShadow, r: cs.borderTopLeftRadius };
+  nav.classList.add("sn-ride");
+  var setPos = getComputedStyle(nav).position === "static";
+  if (setPos) nav.style.position = "relative";
+  var lens = document.createElement("span");
+  lens.className = "sn-lens"; lens.setAttribute("aria-hidden", "true");
+  lens.style.cssText = "top:" + cur.offsetTop + "px;height:" + cur.offsetHeight + "px;border-radius:" + look.r +
+    ";background:" + look.bg + ";box-shadow:" + look.sh + ";width:" + from.offsetWidth + "px;transform:translateX(" + from.offsetLeft + "px)";
+  nav.insertBefore(lens, nav.firstChild);
+  var ended = false;
+  function end() {
+    if (ended) return; ended = true;
+    nav.classList.remove("sn-ride");
+    if (lens.parentNode) lens.parentNode.removeChild(lens);
+    if (setPos) nav.style.position = "";
+  }
+  void lens.offsetWidth;
+  requestAnimationFrame(function () { requestAnimationFrame(function () {
+    lens.classList.add("sn-go");
+    lens.style.width = cur.offsetWidth + "px";
+    lens.style.transform = "translateX(" + cur.offsetLeft + "px)";
+    lens.addEventListener("transitionend", function (e) { if (e.propertyName === "transform") end(); });
+    setTimeout(end, 900);                 // in case transitionend never comes (tab hidden)
+  }); });
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->

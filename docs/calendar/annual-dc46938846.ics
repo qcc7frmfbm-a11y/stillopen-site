@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-dc46938846-2027-08-03@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Check for the call: Rheumatology Research Foundation: Scientist Dev
+ elopment Award
+DESCRIPTION:The call of Rheumatology Research Foundation: Scientist Develop
+ ment Award is not out yet. From past years its deadline is expected around
+  3 August 2027. Check the page: https://www.rheumresearch.org/career-devel
+ opment-research-awards
+END:VEVENT
+END:VCALENDAR

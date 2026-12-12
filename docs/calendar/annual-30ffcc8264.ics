@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-30ffcc8264-2027-11-16@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Check for the call: Yale University: Donnelley and YIBS Postdoctora
+ l Environmental Fellows
+DESCRIPTION:The call of Yale University: Donnelley and YIBS Postdoctoral En
+ vironmental Fellows is not out yet. From past years its deadline is expect
+ ed around 16 November 2027. Check the page: https://yibs.yale.edu/donnelle
+ y-fellows
+END:VEVENT
+END:VCALENDAR

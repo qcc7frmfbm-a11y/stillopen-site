@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-bc6a416337-2027-04-01@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Check for the call: Association for Education in Journalism and Mas
+ s Communication (AEJMC): Annual Conference
+DESCRIPTION:The call of Association for Education in Journalism and Mass Co
+ mmunication (AEJMC): Annual Conference is not out yet. From past years its
+  deadline is expected around 1 April 2027. Check the page: https://www.aej
+ mc.org/aejmc-events/conference
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-10ee16ac46-2027-04-30@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Check for the call: American Speech-Language-Hearing Association: A
+ dvancing Academic-Research Careers Award
+DESCRIPTION:The call of American Speech-Language-Hearing Association: Advan
+ cing Academic-Research Careers Award is not out yet. From past years its d
+ eadline is expected around 30 April 2027. Check the page: https://www.asha
+ .org/students/AARC-Award/
+END:VEVENT
+END:VCALENDAR

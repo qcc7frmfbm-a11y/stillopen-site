@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-3fe2fb8736-2027-11-30@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Check for the call: Music and/as Process Study Group Annual Confere
+ nce
+DESCRIPTION:The call of Music and/as Process Study Group Annual Conference 
+ is not out yet. From past years its deadline is expected around 30 Novembe
+ r 2027. Check the page: 
+END:VEVENT
+END:VCALENDAR

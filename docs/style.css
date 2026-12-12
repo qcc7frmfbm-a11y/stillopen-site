@@ -2393,32 +2393,28 @@ html:not(.so-off) .dgroup-toggle{display:flex;align-items:baseline;gap:4px}
 html:not(.so-off) .dgroup-toggle .fcount{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
 html:not(.so-off) .sidebar label .flabel{display:inline-flex;align-items:baseline;gap:4px;flex:1;min-width:0}
 html:not(.so-off) .sidebar label .flabel .fcount{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* the fields and countries inside a group keep the site's own hanging indent (padding 22 px, text-indent -22 px):
+   a flex box there took the indent into its text in Safari and drew it over the box and the flag (Dan 11.12 03:58) */
+html:not(.so-off) .dgroup-fields label .flabel{display:inline;flex:none;text-indent:0}
+html:not(.so-off) .dgroup-fields label .flabel .fcount{margin-left:0}
 
 /* 1: phone top shorter. About stays where it is (Dan 03:05); the "31 annual conferences..." line becomes
    "Not open yet (31)" at the end of the quick links, on every screen (Dan's pick 03:06) */
 html:not(.so-off) p.annual-link.so-moved{display:none!important}
+/* 1 (phone, Dan 11.12 03:58, 12:17): one row on every kind under the search field: Filters at the left, Sort at the
+   right; the quick chips (Conferences, Schools) keep their own row above it. Only the order
+   of the search bar's items changes. The folded pill's arrow is centred by the flex box, not by top:50% - 2 px. */
+@media (max-width:760px){
+  html:not(.so-off) body:is([data-page="main"],[data-page="section"]) .topbar > .sidebar{order:2}
+  html:not(.so-off) body:is([data-page="main"],[data-page="section"]) .topbar > #sort-wrap{order:3;margin-left:auto}
+  /* Journals, Funding: "showing N of N" only once a filter or the search leaves some calls out, on a line of its own
+     under Filters and Sort, as the count of Conferences and Schools (Dan 12:17) */
+  html:not(.so-off) body[data-page="section"] .topbar > .counter{order:4}
+  html:not(.so-off) body[data-page="section"] .topbar > .counter.so-all{display:none}
+  html:not(.so-off) .topbar > .sidebar .filters:not([open]) > summary:not(#_){display:flex;align-items:center;padding-right:0}
+  html:not(.so-off) .topbar > .sidebar .filters:not([open]) > summary:not(#_)::after{position:static;transform:none;margin:0 0 0 8px;flex:none}
+}
 @media (max-width:480px){
-  html:not(.so-off) #qchips.so-top{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;align-items:center;scrollbar-width:none}
-  html:not(.so-off) #qchips.so-top::-webkit-scrollbar{display:none}
-  html:not(.so-off) #qchips.so-top > *{flex:0 0 auto}
-  html:not(.so-off) #qchips.so-top aside.sidebar{order:-2;margin:0!important;width:auto!important}
-  html:not(.so-off) #qchips.so-top #sort-wrap{order:-1;margin:0!important;display:inline-flex!important;align-items:center;gap:6px}
-  html:not(.so-off) #qchips.so-top aside.sidebar details.filters > summary{min-height:0!important;height:34px!important;padding:0 32px 0 12px!important;display:flex;align-items:center;justify-content:flex-start;box-shadow:none!important}
-  /* the pill's own side padding goes, so the icon sits 12 px from its left edge; open, the panel keeps its padding
-     and the summary reaches over it */
-  html:not(.so-off) #qchips.so-top aside.sidebar details.filters:not([open]){padding:0!important}
-  html:not(.so-off) #qchips.so-top aside.sidebar details.filters[open] > summary{margin:0 -16px!important}
-  html:not(.so-off) #qchips.so-top aside.sidebar details.filters > summary::after{right:13px!important}
-
-  /* 2: date as a line above the title, title full width */
-  html:not(.so-off) article.entry{display:block!important}
-  html:not(.so-off) article.entry .when{display:flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;width:auto!important;margin:0 40px 6px 0!important;text-align:left!important}
-  html:not(.so-off) article.entry .when .ring,html:not(.so-off) article.entry .when .ring svg{width:22px!important;height:22px!important;margin:0!important}
-  html:not(.so-off) article.entry .when .ring-n{font-size:9px!important}
-  html:not(.so-off) article.entry .when .date,html:not(.so-off) article.entry .when .left{font-size:.9rem!important;margin:0!important;display:inline!important}
-  html:not(.so-off) article.entry .when .left::before{content:"· "}
-  html:not(.so-off) article.entry p.facts{display:flex;flex-wrap:wrap;column-gap:14px;row-gap:2px}
-
   /* 9: the month pill no longer sticks over the card date; the bar below shows month + Filters + Sort */
   html:not(.so-off) .mhead{position:static!important}
 }
@@ -2434,11 +2430,6 @@ html:not(.so-off) p.annual-link.so-moved{display:none!important}
   #so-bar select{appearance:none;-webkit-appearance:none;padding-right:10px}
 }
 @media (prefers-reduced-motion:reduce){#so-bar{transition:none}}
-@media (max-width:480px){
-  /* an open "All filters" panel takes the whole width under the row */
-  html:not(.so-off) #qchips.so-top:has(details.filters[open]){flex-wrap:wrap!important;overflow:visible}
-  html:not(.so-off) #qchips.so-top aside.sidebar:has(details.filters[open]){flex:1 1 100%;width:100%!important}
-}
 
 /* 12: one "selected" look everywhere = the kinds switch's (blue text on a 12% blue tint, thin blue ring).
    Now: kinds switch blue-tint, phone tab bar blue text, desktop top nav white text, Yes / Not yet / Closed grey thumb. */
@@ -2474,7 +2465,8 @@ html:not(.so-off) body{background:var(--bg)}
 @media (min-width:761px){html:not(.so-off) p.quick-links{flex-wrap:wrap!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important}}
 
 /* All bookmarks (Dan 03:24): bookmarks.html, every kind on one page, the cards as on the lists */
-main.bm-page { max-width: 900px; margin: 0 auto; padding: 4px 0 40px; }
+/* the left edge of the header and of the other pages (Dan 11.12 03:50: it stood off to the right) */
+main.bm-page { max-width: 900px; margin: 0; padding: 4px 0 40px; }
 .bm-page > h1 { font-size: 1.6rem; line-height: 1.25; margin: 6px 0 4px; }
 .bm-page > .bm-sub { color: var(--muted); margin: 0 0 14px; }
 .bm-group { margin: 0 0 26px; }
@@ -2484,6 +2476,27 @@ main.bm-page { max-width: 900px; margin: 0 auto; padding: 4px 0 40px; }
 .bm-group > .bm-open:hover { text-decoration: underline; }
 .bm-page .bm-empty, .bm-page .bm-gone { color: var(--muted); }
 .bm-page .bm-go a { color: var(--accent); text-decoration: none; }
+
+/* ---- 12.12.2026 (Dan 02:25) ----
+   Phone: with the filters panel open, Sort keeps its place above the panel instead of moving under it */
+@media (max-width:760px){
+  html:not(.so-off) body:is([data-page="main"],[data-page="section"]) .topbar:has(> .sidebar details.filters[open]) > #sort-wrap{order:1}
+}
+/* 320-374 px: About | How it works | Feedback in one line */
+@media (max-width:374px){
+  html:not(.so-off) .about-group.closed > .about-toggle:not(#_){font-size:.86rem;white-space:nowrap;padding-left:12px;padding-right:28px}
+  html:not(.so-off) .about-group.closed > .about-toggle .about-sep{margin:0 8px}
+  /* Filters and Sort stay in one row: the word "Sort" is hidden (it still names the list for screen readers) */
+  html:not(.so-off) body:is([data-page="main"],[data-page="section"]) .topbar > #sort-wrap{font-size:0;gap:0}
+  html:not(.so-off) body:is([data-page="main"],[data-page="section"]) .topbar > #sort-wrap select{font-size:.88rem;max-width:136px}
+}
+/* Match: the "Try:" examples in one row that scrolls sideways (proposal 8) */
+html:not(.so-off) .mtry:not(#_){flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+html:not(.so-off) .mtry::-webkit-scrollbar{display:none}
+html:not(.so-off) .mtry > *{flex:none;white-space:nowrap}
+@media (max-width:760px){
+  html:not(.so-off) .mtry:not(#_){-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);padding-right:24px}
+}
 
 /* 11.12.2026 (Dan): smooth switches. The selected pill of Conferences · Journals · Funding · Schools and of
    Overview · Archive · Dataset slides from the old choice to the new one on the new page (a copy, .sn-lens, moves

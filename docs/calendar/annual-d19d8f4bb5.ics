@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-d19d8f4bb5-2027-12-11@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Check for the call: Hannah Arendt Circle
+DESCRIPTION:The call of Hannah Arendt Circle is not out yet. From past year
+ s its deadline is expected around 11 December 2027. Check the page: https:
+ //www.thearendtcircle.com/
+END:VEVENT
+END:VCALENDAR

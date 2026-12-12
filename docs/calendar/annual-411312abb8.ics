@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-411312abb8-2027-11-18@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Check for the call: National Ataxia Foundation: ATF Young Investiga
+ tor Awards
+DESCRIPTION:The call of National Ataxia Foundation: ATF Young Investigator 
+ Awards is not out yet. From past years its deadline is expected around 18 
+ November 2027. Check the page: https://www.ataxia.org/researcher-resources
+ /
+END:VEVENT
+END:VCALENDAR

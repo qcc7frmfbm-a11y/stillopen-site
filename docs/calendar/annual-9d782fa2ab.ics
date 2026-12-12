@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-9d782fa2ab-2027-05-15@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Check for the call: Alliance for Cancer Gene Therapy: research fund
+ ing
+DESCRIPTION:The call of Alliance for Cancer Gene Therapy: research funding 
+ is not out yet. From past years its deadline is expected around 15 May 202
+ 7. Check the page: https://acgtfoundation.org/groundbreaking-research/appl
+ y-for-funding/
+END:VEVENT
+END:VCALENDAR

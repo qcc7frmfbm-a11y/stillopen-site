@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=a190564687"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=af2f4dd348"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>
 #list .mgroup[hidden], #list article.jcall[hidden], .jnone[hidden] { display: none; }
 #list.jlist.matching { display: flex; flex-direction: column; }
@@ -1059,7 +1059,7 @@ window.soFitHint = function (q) {
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.9 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.72.11 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="journals">Open calls</a></li>
@@ -1380,12 +1380,17 @@ window.soFitHint = function (q) {
   if (MATCH) {
     q.value = "";
     q.style.display = "none";
+  }
+  // 11.12.2026 (Dan 12:17): Sort on the lists of journal and funding calls too, as on conferences and schools
+  // (Deadline, Recently added); Match adds Best match; the archive keeps its one order
+  if (MATCH || !/archive/.test(location.pathname)) {
     var sortLab = document.createElement("label");
     sortLab.className = "sort"; sortLab.id = "sort-wrap";
     sortLab.appendChild(document.createTextNode("Sort "));
     sortSel = document.createElement("select");
     sortSel.id = "sort";
-    [["match", "Best match"], ["deadline", "Deadline"], ["added", "Recently added"]].forEach(function (o) {
+    (MATCH ? [["match", "Best match"], ["deadline", "Deadline"], ["added", "Recently added"]]
+           : [["deadline", "Deadline"], ["added", "Recently added"]]).forEach(function (o) {
       sortSel.appendChild(new Option(o[1], o[0]));
     });
     sortLab.appendChild(sortSel);
@@ -1582,7 +1587,7 @@ window.soFitHint = function (q) {
     if (/nationalit|citizens|residents of|residence/i.test(t)) return "globe";
     if (/only|not open|asks for|researchers|students|postdocs/i.test(t)) return "who";
     if (/special issue|edited volume|topical collection|regular issue|fellowship|grant|award|prize/i.test(t)) return "type";
-    if (/norwegian|doaj/i.test(t)) return "list";
+    if (/norwegian|doaj|\bsjr q[1-4]\b/i.test(t)) return "list";
     if (/issues? a year|continuous publication|month|year|week/i.test(t)) return "date";
     return null;
   }
@@ -1701,23 +1706,9 @@ window.soFitHint = function (q) {
     });
   }
 
-  /* 1 (phone): All filters and Sort go into the row of quick chips, under the search field; back where they were
-     when the window gets wider than a phone (a turned phone, a resized window) */
-  var moved = null;
-  function phoneTop() {
-    var q = document.getElementById("qchips"), s = document.getElementById("sort-wrap"), f = document.querySelector("aside.sidebar");
-    if (!q || q.hidden || !f || moved || !f.contains(document.querySelector("details.filters"))) return;  /* Match, Archive: no quick chips */
-    moved = { f: [f, f.parentNode, f.nextSibling], s: s ? [s, s.parentNode, s.nextSibling] : null };
-    q.classList.add("so-top");
-    q.insertBefore(f, q.firstChild); if (s) q.insertBefore(s, f.nextSibling);
-  }
-  function phoneTopBack() {
-    if (!moved) return;
-    var q = document.getElementById("qchips");
-    [moved.s, moved.f].forEach(function (m) { if (m) m[1].insertBefore(m[0], m[2] && m[2].parentNode === m[1] ? m[2] : null); });
-    if (q) q.classList.remove("so-top");
-    moved = null;
-  }
+  /* 1 (phone): Filters and Sort (or the count) stand in one row under the search field on every kind: done in
+     design.css by the order of the search bar's items, the page's own elements stay where they are (Dan 11.12 03:58) */
+
   function annualLink() {  /* Dan 03:06: "31 annual conferences have no open call yet" -> "Not open yet (31)" in the quick links */
     var ql = document.querySelector("p.quick-links"), an = document.querySelector("p.annual-link");
     if (!ql || !an || ql.querySelector(".so-annual")) return;
@@ -1732,7 +1723,7 @@ window.soFitHint = function (q) {
 
   function stickyBar() {
     var d = document.querySelector("details.filters"); if (!d) return;
-    var ctl = document.getElementById("qchips") && document.getElementById("qchips").contains(d) ? document.getElementById("qchips") : d;
+    var ctl = d.closest("aside") || d;
     var bar = document.createElement("div"); bar.id = "so-bar";
     var m = document.createElement("span"); m.className = "m"; bar.appendChild(m);
     var fb = document.createElement("button"); fb.type = "button";
@@ -1799,12 +1790,15 @@ window.soFitHint = function (q) {
     setTimeout(step, 16);
   })();
   annualLink();
+  (function () {  /* Journals, Funding: "showing 266 of 266" hidden on a phone while nothing is left out (design.css) */
+    var ctr = document.getElementById("counter");
+    if (!ctr || document.body.getAttribute("data-page") !== "section") return;
+    var up = function () { var m = ctr.textContent.match(/^showing (\d+) of (\d+)$/); ctr.classList.toggle("so-all", !!m && m[1] === m[2]); };
+    up();
+    new MutationObserver(up).observe(ctr, { childList: true, characterData: true, subtree: true });
+  })();
   var mq = window.matchMedia ? matchMedia("(max-width:480px)") : null;
-  if (mq && mq.matches) { phoneTop(); stickyBar(); }
-  if (mq) {
-    var onMq = function () { if (mq.matches) phoneTop(); else phoneTopBack(); };
-    if (mq.addEventListener) mq.addEventListener("change", onMq); else if (mq.addListener) mq.addListener(onMq);
-  }
+  if (mq && mq.matches) stickyBar();
   new MutationObserver(function (ms) {
     ms.forEach(function (mu) {
       mu.addedNodes.forEach(each);

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Opens every year//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:annual-844eb8e676-2027-12-11@stillopen.org
+DTSTAMP:20261212T120502Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Check for the call: Duke Graduate Conference in Political Theory
+DESCRIPTION:The call of Duke Graduate Conference in Political Theory is not
+  out yet. From past years its deadline is expected around 11 December 2027
+ . Check the page: https://duke.qualtrics.com/jfe/form/SV_6LsgRFULsOnPVvE
+END:VEVENT
+END:VCALENDAR

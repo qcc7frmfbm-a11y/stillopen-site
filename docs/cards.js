@@ -13,7 +13,7 @@
     if (/nationalit|citizens|residents of|residence/i.test(t)) return "globe";
     if (/only|not open|asks for|researchers|students|postdocs/i.test(t)) return "who";
     if (/special issue|edited volume|topical collection|regular issue|fellowship|grant|award|prize/i.test(t)) return "type";
-    if (/norwegian|doaj/i.test(t)) return "list";
+    if (/norwegian|doaj|\bsjr q[1-4]\b/i.test(t)) return "list";
     if (/issues? a year|continuous publication|month|year|week/i.test(t)) return "date";
     return null;
   }
@@ -132,23 +132,9 @@
     });
   }
 
-  /* 1 (phone): All filters and Sort go into the row of quick chips, under the search field; back where they were
-     when the window gets wider than a phone (a turned phone, a resized window) */
-  var moved = null;
-  function phoneTop() {
-    var q = document.getElementById("qchips"), s = document.getElementById("sort-wrap"), f = document.querySelector("aside.sidebar");
-    if (!q || q.hidden || !f || moved || !f.contains(document.querySelector("details.filters"))) return;  /* Match, Archive: no quick chips */
-    moved = { f: [f, f.parentNode, f.nextSibling], s: s ? [s, s.parentNode, s.nextSibling] : null };
-    q.classList.add("so-top");
-    q.insertBefore(f, q.firstChild); if (s) q.insertBefore(s, f.nextSibling);
-  }
-  function phoneTopBack() {
-    if (!moved) return;
-    var q = document.getElementById("qchips");
-    [moved.s, moved.f].forEach(function (m) { if (m) m[1].insertBefore(m[0], m[2] && m[2].parentNode === m[1] ? m[2] : null); });
-    if (q) q.classList.remove("so-top");
-    moved = null;
-  }
+  /* 1 (phone): Filters and Sort (or the count) stand in one row under the search field on every kind: done in
+     design.css by the order of the search bar's items, the page's own elements stay where they are (Dan 11.12 03:58) */
+
   function annualLink() {  /* Dan 03:06: "31 annual conferences have no open call yet" -> "Not open yet (31)" in the quick links */
     var ql = document.querySelector("p.quick-links"), an = document.querySelector("p.annual-link");
     if (!ql || !an || ql.querySelector(".so-annual")) return;
@@ -163,7 +149,7 @@
 
   function stickyBar() {
     var d = document.querySelector("details.filters"); if (!d) return;
-    var ctl = document.getElementById("qchips") && document.getElementById("qchips").contains(d) ? document.getElementById("qchips") : d;
+    var ctl = d.closest("aside") || d;
     var bar = document.createElement("div"); bar.id = "so-bar";
     var m = document.createElement("span"); m.className = "m"; bar.appendChild(m);
     var fb = document.createElement("button"); fb.type = "button";
@@ -230,12 +216,15 @@
     setTimeout(step, 16);
   })();
   annualLink();
+  (function () {  /* Journals, Funding: "showing 266 of 266" hidden on a phone while nothing is left out (design.css) */
+    var ctr = document.getElementById("counter");
+    if (!ctr || document.body.getAttribute("data-page") !== "section") return;
+    var up = function () { var m = ctr.textContent.match(/^showing (\d+) of (\d+)$/); ctr.classList.toggle("so-all", !!m && m[1] === m[2]); };
+    up();
+    new MutationObserver(up).observe(ctr, { childList: true, characterData: true, subtree: true });
+  })();
   var mq = window.matchMedia ? matchMedia("(max-width:480px)") : null;
-  if (mq && mq.matches) { phoneTop(); stickyBar(); }
-  if (mq) {
-    var onMq = function () { if (mq.matches) phoneTop(); else phoneTopBack(); };
-    if (mq.addEventListener) mq.addEventListener("change", onMq); else if (mq.addListener) mq.addListener(onMq);
-  }
+  if (mq && mq.matches) stickyBar();
   new MutationObserver(function (ms) {
     ms.forEach(function (mu) {
       mu.addedNodes.forEach(each);
