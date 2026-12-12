@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5d12cbf2654d@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Gouverner la culture à l’échelle locale. Référentie
+ ls\, acteurs et dispositifs des politiques culturelles territoriales
+DESCRIPTION:Event: 19–21 May 2027\nCity: Louvain-la-Neuve\nFormat: In per
+ son\nhttps://doi.org/10.58079/1777g\nAlways check the details on the organ
+ izer's website.
+URL:https://doi.org/10.58079/1777g
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Gouverner la culture à l’échelle locale
+ . Référentiels\, acteurs et dispositifs des politiques culturelles terri
+ toriales
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Gouverner la culture à l’échelle locale
+ . Référentiels\, acteurs et dispositifs des politiques culturelles terri
+ toriales
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Gouverner la culture à l’échelle locale.
+  Référentiels\, acteurs et dispositifs des politiques culturelles territ
+ oriales
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-deaa00e79026@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Hydrid Ukrainian School in Evolutionary Biology
+DESCRIPTION:Event: 24–30 January 2027\nCity: Uzhhorod\nFormat: Hybrid\nht
+ tps://sites.google.com/karazin.ua/useb/useb-2027/application?authuser=0\nA
+ lways check the details on the organizer's website.
+URL:https://sites.google.com/karazin.ua/useb/useb-2027/application?authuser
+ =0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Hydrid Ukrainian School in Evolutionary Bio
+ logy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Hydrid Ukrainian School in Evolutionary Bio
+ logy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Hydrid Ukrainian School in Evolutionary Biol
+ ogy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

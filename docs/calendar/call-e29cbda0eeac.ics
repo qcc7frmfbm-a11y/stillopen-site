@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e29cbda0eeac@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: ASLE 2027 Biennial Conference: Territory: Terra\, Terroir
+ \, Terror
+DESCRIPTION:Event: 22–24 June 2027\nCity: College Park\nFormat: In person
+ \nhttps://www.asle.org/conference/biennial-conference/\nAlways check the d
+ etails on the organizer's website.
+URL:https://www.asle.org/conference/biennial-conference/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: ASLE 2027 Biennial Conference: Territory: T
+ erra\, Terroir\, Terror
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: ASLE 2027 Biennial Conference: Territory: T
+ erra\, Terroir\, Terror
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: ASLE 2027 Biennial Conference: Territory: Te
+ rra\, Terroir\, Terror
+END:VALARM
+END:VEVENT
+END:VCALENDAR

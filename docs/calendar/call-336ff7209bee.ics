@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-336ff7209bee@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Quand l’industrie fait territoire : pratiques\, savoirs
+  et mémoires
+DESCRIPTION:Event: 21–23 April 2027\nCity: Nantes\nFormat: In person\nhtt
+ ps://sfhstnantes2027.sciencesconf.org\nAlways check the details on the org
+ anizer's website.
+URL:https://sfhstnantes2027.sciencesconf.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Quand l’industrie fait territoire : prati
+ ques\, savoirs et mémoires
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Quand l’industrie fait territoire : prati
+ ques\, savoirs et mémoires
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Quand l’industrie fait territoire : pratiq
+ ues\, savoirs et mémoires
+END:VALARM
+END:VEVENT
+END:VCALENDAR

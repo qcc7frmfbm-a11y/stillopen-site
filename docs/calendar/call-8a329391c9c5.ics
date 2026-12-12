@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8a329391c9c5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Bibliothèques fragmentées : collections disparues\, ét
+ agères pillées\, pages retrouvées et livres rêvés dans les littératu
+ res du monde
+DESCRIPTION:Event: 9–10 June 2027\nCity: Orléans\nFormat: In person\nhtt
+ ps://www.lestudium-ias.com/events/libraries-fragments-absent-collections-l
+ ooted-shelves-recovered-pages-and-dreamed-books\nAlways check the details 
+ on the organizer's website.
+URL:https://www.lestudium-ias.com/events/libraries-fragments-absent-collect
+ ions-looted-shelves-recovered-pages-and-dreamed-books
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Bibliothèques fragmentées : collections d
+ isparues\, étagères pillées\, pages retrouvées et livres rêvés dans 
+ les littératures du monde
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Bibliothèques fragmentées : collections d
+ isparues\, étagères pillées\, pages retrouvées et livres rêvés dans 
+ les littératures du monde
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Bibliothèques fragmentées : collections di
+ sparues\, étagères pillées\, pages retrouvées et livres rêvés dans l
+ es littératures du monde
+END:VALARM
+END:VEVENT
+END:VCALENDAR

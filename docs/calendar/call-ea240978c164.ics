@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ea240978c164@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: Switzerland Guarda Summer School in Evolutionary Biology
+DESCRIPTION:Event: 12–19 June 2027\nCity: Guarda\nFormat: In person\nhttp
+ s://tb.ethz.ch/education/guarda.html\nAlways check the details on the orga
+ nizer's website.
+URL:https://tb.ethz.ch/education/guarda.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Switzerland Guarda Summer School in Evoluti
+ onary Biology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Switzerland Guarda Summer School in Evoluti
+ onary Biology
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Switzerland Guarda Summer School in Evolutio
+ nary Biology
+END:VALARM
+END:VEVENT
+END:VCALENDAR

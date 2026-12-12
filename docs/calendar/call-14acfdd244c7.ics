@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-14acfdd244c7@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Deadline: Independent Publishing of Narrative Literature and Comics
+  in the United States (1974-2024)
+DESCRIPTION:Event: 10–11 February 2028\nCity: France\nFormat: In person\n
+ https://call-for-papers.sas.upenn.edu/node/111083\nAlways check the detail
+ s on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/111083
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Independent Publishing of Narrative Literat
+ ure and Comics in the United States (1974-2024)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Independent Publishing of Narrative Literat
+ ure and Comics in the United States (1974-2024)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Independent Publishing of Narrative Literatu
+ re and Comics in the United States (1974-2024)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

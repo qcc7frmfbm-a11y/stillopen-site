@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2deb9ee105c4@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Sixth Worldwide Congress of the World Society of Mixed Ju
+ risdiction Jurists
+DESCRIPTION:Event: 1–2 July 2027\nCity: Nicosia\nFormat: In person\nhttps
+ ://esclh.blogspot.com/2026/12/call-for-papers-sixth-worldwide.html\nAlways
+  check the details on the organizer's website.
+URL:https://esclh.blogspot.com/2026/12/call-for-papers-sixth-worldwide.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Sixth Worldwide Congress of the World Socie
+ ty of Mixed Jurisdiction Jurists
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Sixth Worldwide Congress of the World Socie
+ ty of Mixed Jurisdiction Jurists
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Sixth Worldwide Congress of the World Societ
+ y of Mixed Jurisdiction Jurists
+END:VALARM
+END:VEVENT
+END:VCALENDAR

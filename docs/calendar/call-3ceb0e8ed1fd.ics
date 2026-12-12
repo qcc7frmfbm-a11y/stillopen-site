@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3ceb0e8ed1fd@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Hétérographies : plurilinguisme et typographie (XXe-XXI
+ e siècles)
+DESCRIPTION:Event: 13 May 2027\nCity: Lille\nFormat: In person\nhttps://cal
+ enda.org/1448985\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1448985
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Hétérographies : plurilinguisme et typogr
+ aphie (XXe-XXIe siècles)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Hétérographies : plurilinguisme et typogr
+ aphie (XXe-XXIe siècles)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Hétérographies : plurilinguisme et typogra
+ phie (XXe-XXIe siècles)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

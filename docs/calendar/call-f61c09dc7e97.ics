@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f61c09dc7e97@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: 2027 EPTC (Society for Existential and Phenomenological T
+ heory and Culture) Annual Conference
+DESCRIPTION:Event: 10–13 June 2027\nCity: St. Catharines\nFormat: In pers
+ on\nhttps://eptc-tcep.net/\nAlways check the details on the organizer's we
+ bsite.
+URL:https://eptc-tcep.net/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 EPTC (Society for Existential and Phen
+ omenological Theory and Culture) Annual Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 EPTC (Society for Existential and Phen
+ omenological Theory and Culture) Annual Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 EPTC (Society for Existential and Pheno
+ menological Theory and Culture) Annual Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

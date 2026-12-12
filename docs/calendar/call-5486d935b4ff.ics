@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5486d935b4ff@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Deadline: Jouer avec les transitions des territoires. L’apport de
+ s jeux sérieux pour la compréhension des crises par les sociétés
+DESCRIPTION:Event: 7 December 2027\nCity: Aubervilliers\nFormat: In person\
+ nhttps://cist2027.sciencesconf.org\nAlways check the details on the organi
+ zer's website.
+URL:https://cist2027.sciencesconf.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Jouer avec les transitions des territoires.
+  L’apport des jeux sérieux pour la compréhension des crises par les so
+ ciétés
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Jouer avec les transitions des territoires.
+  L’apport des jeux sérieux pour la compréhension des crises par les so
+ ciétés
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Jouer avec les transitions des territoires. 
+ L’apport des jeux sérieux pour la compréhension des crises par les soc
+ iétés
+END:VALARM
+END:VEVENT
+END:VCALENDAR

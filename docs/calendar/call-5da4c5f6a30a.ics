@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5da4c5f6a30a@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Summer 2027 South Asian Language Study
+DESCRIPTION:Event: 14 June – 6 August 2027\nFormat: Online\nhttps://wisli
+ .wisc.edu/sasli/\nAlways check the details on the organizer's website.
+URL:https://wisli.wisc.edu/sasli/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Summer 2027 South Asian Language Study
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Summer 2027 South Asian Language Study
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Summer 2027 South Asian Language Study
+END:VALARM
+END:VEVENT
+END:VCALENDAR

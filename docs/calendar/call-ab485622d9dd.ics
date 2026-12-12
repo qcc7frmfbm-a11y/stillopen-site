@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ab485622d9dd@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: 5th Amsterdam/Saint-Etienne Workshop on Social Choice
+DESCRIPTION:Event: 4–5 March 2027\nCity: Amsterdam\nFormat: In person\nht
+ tps://sites.google.com/view/amsterdam-saint-etienne-2027/\nAlways check th
+ e details on the organizer's website.
+URL:https://sites.google.com/view/amsterdam-saint-etienne-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 5th Amsterdam/Saint-Etienne Workshop on Soc
+ ial Choice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 5th Amsterdam/Saint-Etienne Workshop on Soc
+ ial Choice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 5th Amsterdam/Saint-Etienne Workshop on Soci
+ al Choice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-92f020c10c78@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: 2027 WSFS Annual Meeting "Folklore Across Borders"
+DESCRIPTION:Event: 15–17 April 2027\nCity: Vancouver\nFormat: In person\n
+ https://www.westernfolklore.org/event-details/2027-annual-meeting\nAlways 
+ check the details on the organizer's website.
+URL:https://www.westernfolklore.org/event-details/2027-annual-meeting
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 WSFS Annual Meeting "Folklore Across B
+ orders"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 WSFS Annual Meeting "Folklore Across B
+ orders"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 WSFS Annual Meeting "Folklore Across Bo
+ rders"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-071744955428@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: L’appropriation des images
+DESCRIPTION:Event: 3 May 2027\nhttps://calenda.org/1448626\nAlways check th
+ e details on the organizer's website.
+URL:https://calenda.org/1448626
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: L’appropriation des images
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: L’appropriation des images
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: L’appropriation des images
+END:VALARM
+END:VEVENT
+END:VCALENDAR

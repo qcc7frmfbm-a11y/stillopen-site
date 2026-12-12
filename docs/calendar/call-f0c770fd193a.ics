@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f0c770fd193a@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Stochastic optimal transport
+DESCRIPTION:Event: 26–30 April 2027\nCity: Cambridge\nFormat: In person\n
+ https://www.newton.ac.uk/event/optw03/\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.newton.ac.uk/event/optw03/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Stochastic optimal transport
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Stochastic optimal transport
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Stochastic optimal transport
+END:VALARM
+END:VEVENT
+END:VCALENDAR

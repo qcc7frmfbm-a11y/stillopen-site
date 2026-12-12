@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-13f69cf2d73d@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Deadline: Young Economists’ Meeting 2027
+DESCRIPTION:Event: 20–21 May 2027\nCity: Brno\nFormat: In person\nhttps:/
+ /yem.econ.muni.cz/\nAlways check the details on the organizer's website.
+URL:https://yem.econ.muni.cz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Young Economists’ Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Young Economists’ Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Young Economists’ Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ba3b1ce2f235@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Bandes sonores dans la cité. Chansons urbaines\, récits
+  historiques et nouvelles formes d'engagement citoyen en Afrique
+DESCRIPTION:Event: 26 January 2027\nCity: Ottawa\nFormat: In person\nhttps:
+ //calenda.org/1449781\nAlways check the details on the organizer's website
+ .
+URL:https://calenda.org/1449781
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Bandes sonores dans la cité. Chansons urba
+ ines\, récits historiques et nouvelles formes d'engagement citoyen en Afr
+ ique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Bandes sonores dans la cité. Chansons urba
+ ines\, récits historiques et nouvelles formes d'engagement citoyen en Afr
+ ique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Bandes sonores dans la cité. Chansons urbai
+ nes\, récits historiques et nouvelles formes d'engagement citoyen en Afri
+ que
+END:VALARM
+END:VEVENT
+END:VCALENDAR

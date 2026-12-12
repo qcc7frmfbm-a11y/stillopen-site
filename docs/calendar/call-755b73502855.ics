@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-755b73502855@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Corps intermédiaires et communautés dans les Etats de S
+ avoie – Appartenances\, représentations et pratiques du pouvoir entre l
+ e XVe et le XIXe siècle
+DESCRIPTION:Event: 31 March 2027\nCity: Cuneo\nFormat: In person\nhttps://d
+ oi.org/10.58079/178n6\nAlways check the details on the organizer's website
+ .
+URL:https://doi.org/10.58079/178n6
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Corps intermédiaires et communautés dans 
+ les Etats de Savoie – Appartenances\, représentations et pratiques du p
+ ouvoir entre le XVe et le XIXe siècle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Corps intermédiaires et communautés dans 
+ les Etats de Savoie – Appartenances\, représentations et pratiques du p
+ ouvoir entre le XVe et le XIXe siècle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Corps intermédiaires et communautés dans l
+ es Etats de Savoie – Appartenances\, représentations et pratiques du po
+ uvoir entre le XVe et le XIXe siècle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

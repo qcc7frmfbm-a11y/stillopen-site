@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0ddcc4f43e13@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Deadline: L’argent au château
+DESCRIPTION:Event: 24–26 September 2027\nCity: Périgueux\nFormat: In per
+ son\nhttps://calenda.org/1449068\nAlways check the details on the organize
+ r's website.
+URL:https://calenda.org/1449068
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: L’argent au château
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: L’argent au château
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: L’argent au château
+END:VALARM
+END:VEVENT
+END:VCALENDAR

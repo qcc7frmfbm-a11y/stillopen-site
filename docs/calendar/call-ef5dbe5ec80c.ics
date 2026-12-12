@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ef5dbe5ec80c@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Deadline: CHET–FKNE Summer School 2027 – Becoming a Research Le
+ ader: Building and Leading a Successful Neuroscience Lab
+DESCRIPTION:Event: 21–23 June 2027\nCity: Braga\nFormat: In person\nhttps
+ ://www.fens.org/news-activities/fens-and-societies-calendar/training-event
+ /chet-fkne-summer-school-2027-becoming-a-research-leader-building-and-lead
+ ing-a-successful-neuroscience-lab\nAlways check the details on the organiz
+ er's website.
+URL:https://www.fens.org/news-activities/fens-and-societies-calendar/traini
+ ng-event/chet-fkne-summer-school-2027-becoming-a-research-leader-building-
+ and-leading-a-successful-neuroscience-lab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: CHET–FKNE Summer School 2027 – Becoming
+  a Research Leader: Building and Leading a Successful Neuroscience Lab
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: CHET–FKNE Summer School 2027 – Becoming
+  a Research Leader: Building and Leading a Successful Neuroscience Lab
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: CHET–FKNE Summer School 2027 – Becoming 
+ a Research Leader: Building and Leading a Successful Neuroscience Lab
+END:VALARM
+END:VEVENT
+END:VCALENDAR

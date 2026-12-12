@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-83bf65dc3ae7@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Workshop on Body Movements in Language and Communication
+DESCRIPTION:Event: 27–29 October 2027\nCity: Bergen\nFormat: In person\nh
+ ttps://nonmanual-uib.github.io/conference2027.html\nAlways check the detai
+ ls on the organizer's website.
+URL:https://nonmanual-uib.github.io/conference2027.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Body Movements in Language and 
+ Communication
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Body Movements in Language and 
+ Communication
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Body Movements in Language and C
+ ommunication
+END:VALARM
+END:VEVENT
+END:VCALENDAR

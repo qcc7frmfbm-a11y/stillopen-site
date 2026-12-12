@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-616d32b59998@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Collaborating Frontiers
+DESCRIPTION:Event: 6 March – 26 May 2028\nhttps://www.imsi.institute/acti
+ vities/collaborating-frontiers/\nAlways check the details on the organizer
+ 's website.
+URL:https://www.imsi.institute/activities/collaborating-frontiers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Collaborating Frontiers
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Collaborating Frontiers
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Collaborating Frontiers
+END:VALARM
+END:VEVENT
+END:VCALENDAR

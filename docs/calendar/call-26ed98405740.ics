@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-26ed98405740@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Modeling and Representations of Effectiveness and Perform
+ ance in Combat Sports and Martial Arts
+DESCRIPTION:Event: 14–16 June 2027\nCity: Paris\nFormat: In person\nhttps
+ ://jorrescam2027.sciencesconf.org/\nAlways check the details on the organi
+ zer's website.
+URL:https://jorrescam2027.sciencesconf.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Modeling and Representations of Effectivene
+ ss and Performance in Combat Sports and Martial Arts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Modeling and Representations of Effectivene
+ ss and Performance in Combat Sports and Martial Arts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Modeling and Representations of Effectivenes
+ s and Performance in Combat Sports and Martial Arts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

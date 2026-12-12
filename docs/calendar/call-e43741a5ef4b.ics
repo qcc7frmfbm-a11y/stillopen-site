@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e43741a5ef4b@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: New Call for Abstracts and Posters: NIA-Sponsored Biomark
+ er Network Meeting
+DESCRIPTION:Event: 31 March 2027\nCity: Seattle\nFormat: In person\nhttps:/
+ /csde.washington.edu/news-events/new-call-for-abstracts-and-posters-nia-sp
+ onsored-biomarker-network-meeting-01-05-27/\nAlways check the details on t
+ he organizer's website.
+URL:https://csde.washington.edu/news-events/new-call-for-abstracts-and-post
+ ers-nia-sponsored-biomarker-network-meeting-01-05-27/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: New Call for Abstracts and Posters: NIA-Spo
+ nsored Biomarker Network Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: New Call for Abstracts and Posters: NIA-Spo
+ nsored Biomarker Network Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: New Call for Abstracts and Posters: NIA-Spon
+ sored Biomarker Network Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

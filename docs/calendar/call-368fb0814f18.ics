@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-368fb0814f18@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: La paix retrouvée\, comment relever les architectures mi
+ litaires ? Réparations\, reconstructions et modernisations de l’Antiqui
+ té à nos jours
+DESCRIPTION:Event: 1 April 2027\nCity: Paris\nFormat: In person\nhttps://ca
+ lenda.org/1448992\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1448992
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La paix retrouvée\, comment relever les ar
+ chitectures militaires ? Réparations\, reconstructions et modernisations 
+ de l’Antiquité à nos jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La paix retrouvée\, comment relever les ar
+ chitectures militaires ? Réparations\, reconstructions et modernisations 
+ de l’Antiquité à nos jours
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La paix retrouvée\, comment relever les arc
+ hitectures militaires ? Réparations\, reconstructions et modernisations d
+ e l’Antiquité à nos jours
+END:VALARM
+END:VEVENT
+END:VCALENDAR

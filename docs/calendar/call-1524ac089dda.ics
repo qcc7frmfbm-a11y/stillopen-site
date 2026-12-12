@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1524ac089dda@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: Workshop on Molecular Evolution
+DESCRIPTION:Event: 22 May – 1 June 2027\nCity: Woods Hole\, MA\nFormat: I
+ n person\nhttps://www.mbl.edu/education/advanced-research-training-courses
+ /course-offerings/workshop-molecular-evolution\nAlways check the details o
+ n the organizer's website.
+URL:https://www.mbl.edu/education/advanced-research-training-courses/course
+ -offerings/workshop-molecular-evolution
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Molecular Evolution
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Molecular Evolution
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Molecular Evolution
+END:VALARM
+END:VEVENT
+END:VCALENDAR

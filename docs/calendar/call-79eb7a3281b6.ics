@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-79eb7a3281b6@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Cognitive Neuroimaging Skills Training in Cambridge
+DESCRIPTION:Event: 13–24 September 2027\nCity: Cambridge\nFormat: In pers
+ on\nhttps://www.cmbi.cam.ac.uk/our-courses/short-courses/cognestic/\nAlway
+ s check the details on the organizer's website.
+URL:https://www.cmbi.cam.ac.uk/our-courses/short-courses/cognestic/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Cognitive Neuroimaging Skills Training in C
+ ambridge
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Cognitive Neuroimaging Skills Training in C
+ ambridge
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Cognitive Neuroimaging Skills Training in Ca
+ mbridge
+END:VALARM
+END:VEVENT
+END:VCALENDAR

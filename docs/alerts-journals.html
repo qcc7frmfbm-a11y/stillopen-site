@@ -730,7 +730,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
     </p>
     <p>More about the sources, the models, the checks for predatory calls and the people behind the site:
       <a href="about">About Still Open</a>.</p>
-    <p id="about-generated" class="muted">266 open calls on this page. The list is updated about once a day.</p>
+    <p id="about-generated" class="muted">377 open calls on this page. The list is updated about once a day.</p>
   </div>
 </details>
 
@@ -912,7 +912,7 @@ body[data-page="section"] .quick-links { display: flex; }</style>
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.8 · data updated 9 December 2026, 12:58 UTC</p>
+      <p id="generated">Still Open · v0.72.8 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="journals">Open calls</a></li>
@@ -1123,8 +1123,8 @@ function dgSelect(index, prefs, today) {
   function loadIx(url) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
-  var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=cb270779e3"),
-                                      loadIx("digest-index-schools.json?v=fd89508fa5")])
+  var ixP = KINDS_PAGE ? Promise.all([loadIx("digest-index-journals.json?v=adca043701"),
+                                      loadIx("digest-index-schools.json?v=001a6dd189")])
                        : Promise.resolve([null, null]);
   function chosen(p) {  // the kinds that count: those chosen here, or the one list of the page
     return kindsOn ? p.kinds.filter(function (k) { return IX[k]; }) : ["conferences"];
@@ -1647,7 +1647,7 @@ function dgSelect(index, prefs, today) {
 
   // ---------- запуск ----------
   // 07.12 (Dan): the filters show as soon as the list of calls is here; the calendar and email parts wait for the server
-  var indexP = fetch("digest-index-journals.json?v=cb270779e3").then(function (r) { return r.ok ? r.json() : null; })
+  var indexP = fetch("digest-index-journals.json?v=adca043701").then(function (r) { return r.ok ? r.json() : null; })
     .catch(function () { return null; });
   // 09.12: the lists of the other kinds come with it (this page only); a list that does not load leaves its kind out
   var bootP = Promise.all([indexP, ixP]).then(function (all) {

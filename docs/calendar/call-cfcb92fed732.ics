@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cfcb92fed732@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Mitochondrial form\, function and signalling across biolo
+ gical scales
+DESCRIPTION:Event: 26–30 July 2027\nCity: Hyderabad\nFormat: In person\nh
+ ttps://meetings.embo.org/event/27-mito-across-scales\nAlways check the det
+ ails on the organizer's website.
+URL:https://meetings.embo.org/event/27-mito-across-scales
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mitochondrial form\, function and signallin
+ g across biological scales
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mitochondrial form\, function and signallin
+ g across biological scales
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mitochondrial form\, function and signalling
+  across biological scales
+END:VALARM
+END:VEVENT
+END:VCALENDAR

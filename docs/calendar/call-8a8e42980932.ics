@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8a8e42980932@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Heidegger Circle 2027
+DESCRIPTION:Event: 14–16 May 2027\nCity: Cincinnati\nFormat: In person\nh
+ ttps://heidegger-circle.org\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://heidegger-circle.org
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Heidegger Circle 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Heidegger Circle 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Heidegger Circle 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

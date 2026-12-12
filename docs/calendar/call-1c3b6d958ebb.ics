@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-1c3b6d958ebb@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Deadline: Ingénierie pédagogique au service de la transformation 
+ des systèmes éducatifs
+DESCRIPTION:Event: 2 March 2027\nCity: Yaoundé\nFormat: Hybrid\nhttps://ca
+ lenda.org/1448702\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1448702
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Ingénierie pédagogique au service de la t
+ ransformation des systèmes éducatifs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Ingénierie pédagogique au service de la t
+ ransformation des systèmes éducatifs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Ingénierie pédagogique au service de la tr
+ ansformation des systèmes éducatifs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

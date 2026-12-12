@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-83856162f8f5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: Neue Perspektiven auf die Geschichte von Imperien und Kol
+ onisierung in der Frühen Neuzeit
+DESCRIPTION:Event: 14–18 June 2027\nCity: Paris\nFormat: In person\nhttps
+ ://www.dhi-paris.fr/de/aktuelles/detailseite/cfp-neue-perspektiven-geschic
+ hte-imperien-und-kolonisierung-in-der-fruehen-neuzeit.html\nAlways check t
+ he details on the organizer's website.
+URL:https://www.dhi-paris.fr/de/aktuelles/detailseite/cfp-neue-perspektiven
+ -geschichte-imperien-und-kolonisierung-in-der-fruehen-neuzeit.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Neue Perspektiven auf die Geschichte von Im
+ perien und Kolonisierung in der Frühen Neuzeit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Neue Perspektiven auf die Geschichte von Im
+ perien und Kolonisierung in der Frühen Neuzeit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Neue Perspektiven auf die Geschichte von Imp
+ erien und Kolonisierung in der Frühen Neuzeit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

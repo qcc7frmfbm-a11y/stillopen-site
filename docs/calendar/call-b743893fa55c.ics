@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b743893fa55c@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Cell Competition: Fitness\, Diversity\, and Adaptation Ac
+ ross Scales and Species
+DESCRIPTION:Event: 7–10 March 2027\nCity: Vancouver\nFormat: Hybrid\nhttp
+ s://www.keystonesymposia.org/conferences/conference-listing/meeting/L42027
+ \nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L42027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Cell Competition: Fitness\, Diversity\, and
+  Adaptation Across Scales and Species
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Cell Competition: Fitness\, Diversity\, and
+  Adaptation Across Scales and Species
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Cell Competition: Fitness\, Diversity\, and 
+ Adaptation Across Scales and Species
+END:VALARM
+END:VEVENT
+END:VCALENDAR

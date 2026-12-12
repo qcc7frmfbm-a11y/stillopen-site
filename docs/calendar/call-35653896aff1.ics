@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-35653896aff1@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: 7th Asian Legal History Conference
+DESCRIPTION:Event: 29–30 July 2027\nCity: Bangkok\nFormat: In person\nhtt
+ ps://esclh.blogspot.com/2026/12/cfp-7th-asian-legal-history-conference.htm
+ l\nAlways check the details on the organizer's website.
+URL:https://esclh.blogspot.com/2026/12/cfp-7th-asian-legal-history-conferen
+ ce.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 7th Asian Legal History Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 7th Asian Legal History Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 7th Asian Legal History Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

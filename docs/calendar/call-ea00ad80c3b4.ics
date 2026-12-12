@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ea00ad80c3b4@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Geschlecht und Arbeit
+DESCRIPTION:Event: 20–21 May 2027\nCity: Jena\nFormat: In person\nhttps:/
+ /akhfg.de/\nAlways check the details on the organizer's website.
+URL:https://akhfg.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Geschlecht und Arbeit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Geschlecht und Arbeit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Geschlecht und Arbeit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

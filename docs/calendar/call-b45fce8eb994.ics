@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b45fce8eb994@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Deadline: Rencontres jeunes chercheur·es de l’école doctorale 6
+ 61 de sciences du langage de l’université Sorbonne Nouvelle (Paris 3)
+DESCRIPTION:Event: 14–15 June 2027\nCity: Paris\nFormat: Hybrid\nhttps://
+ rjc2027.sciencesconf.org/\nAlways check the details on the organizer's web
+ site.
+URL:https://rjc2027.sciencesconf.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rencontres jeunes chercheur·es de l’éco
+ le doctorale 661 de sciences du langage de l’université Sorbonne Nouvel
+ le (Paris 3)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rencontres jeunes chercheur·es de l’éco
+ le doctorale 661 de sciences du langage de l’université Sorbonne Nouvel
+ le (Paris 3)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rencontres jeunes chercheur·es de l’écol
+ e doctorale 661 de sciences du langage de l’université Sorbonne Nouvell
+ e (Paris 3)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

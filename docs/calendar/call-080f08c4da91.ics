@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-080f08c4da91@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Junge Städteforschung
+DESCRIPTION:Event: 2 July 2027\nCity: Münster\nFormat: In person\nhttps://
+ www.uni-muenster.de/Staedtegeschichte/\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.uni-muenster.de/Staedtegeschichte/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Junge Städteforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Junge Städteforschung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Junge Städteforschung
+END:VALARM
+END:VEVENT
+END:VCALENDAR

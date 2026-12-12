@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-db0549e87a21@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: Fungal Pathogen Genomics (Virtual)
+DESCRIPTION:Event: 7–11 June 2027\nFormat: Online\nhttps://coursesandconf
+ erences.wellcomeconnectingscience.org/event/fungal-pathogen-genomics-virtu
+ al-20270607/\nAlways check the details on the organizer's website.
+URL:https://coursesandconferences.wellcomeconnectingscience.org/event/funga
+ l-pathogen-genomics-virtual-20270607/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Fungal Pathogen Genomics (Virtual)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Fungal Pathogen Genomics (Virtual)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Fungal Pathogen Genomics (Virtual)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ba67df7030f8@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Levelling IR Research: How Studies of Individuals\, State
+ s and the System Speak to Each Other
+DESCRIPTION:Event: 31 March – 2 April 2027\nCity: Tutzing\nFormat: In per
+ son\nhttps://www.dvpw.de/informationen/call-papers/details?tx_bcacademicev
+ ents_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Ev
+ ent&tx_bcacademicevents_events%5Bevent%5D=2568%7D&cHash=0f033ca2b771f32339
+ f956d243788fdc\nAlways check the details on the organizer's website.
+URL:https://www.dvpw.de/informationen/call-papers/details?tx_bcacademiceven
+ ts_events%5Baction%5D=show&tx_bcacademicevents_events%5Bcontroller%5D=Even
+ t&tx_bcacademicevents_events%5Bevent%5D=2568%7D&cHash=0f033ca2b771f32339f9
+ 56d243788fdc
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Levelling IR Research: How Studies of Indiv
+ iduals\, States and the System Speak to Each Other
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Levelling IR Research: How Studies of Indiv
+ iduals\, States and the System Speak to Each Other
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Levelling IR Research: How Studies of Indivi
+ duals\, States and the System Speak to Each Other
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2a6f88375d89@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Comparative Germanic Syntax Workshop 39
+DESCRIPTION:Event: 24–25 June 2027\nCity: Amsterdam\nFormat: In person\nh
+ ttps://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-worksho
+ p-39/\nAlways check the details on the organizer's website.
+URL:https://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-wor
+ kshop-39/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Comparative Germanic Syntax Workshop 39
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Comparative Germanic Syntax Workshop 39
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Comparative Germanic Syntax Workshop 39
+END:VALARM
+END:VEVENT
+END:VCALENDAR

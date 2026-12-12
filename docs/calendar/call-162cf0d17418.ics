@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-162cf0d17418@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: Cartographie des futurismes africains. Utopies et dystopi
+ es dans la littérature et le cinéma contemporains
+DESCRIPTION:Event: 12 February – 18 June 2027\nFormat: Hybrid\nhttps://ca
+ lenda.org/1449770\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1449770
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Cartographie des futurismes africains. Utop
+ ies et dystopies dans la littérature et le cinéma contemporains
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Cartographie des futurismes africains. Utop
+ ies et dystopies dans la littérature et le cinéma contemporains
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Cartographie des futurismes africains. Utopi
+ es et dystopies dans la littérature et le cinéma contemporains
+END:VALARM
+END:VEVENT
+END:VCALENDAR

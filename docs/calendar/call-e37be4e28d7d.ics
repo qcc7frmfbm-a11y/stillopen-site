@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e37be4e28d7d@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Deadline: Les femmes dans la Résistance en France pendant la Secon
+ de Guerre mondiale\, avec un éclairage particulier sur la Normandie
+DESCRIPTION:Event: 17–19 November 2027\nCity: Caen\nFormat: In person\nht
+ tps://calenda.org/1446526\nAlways check the details on the organizer's web
+ site.
+URL:https://calenda.org/1446526
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les femmes dans la Résistance en France pe
+ ndant la Seconde Guerre mondiale\, avec un éclairage particulier sur la N
+ ormandie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les femmes dans la Résistance en France pe
+ ndant la Seconde Guerre mondiale\, avec un éclairage particulier sur la N
+ ormandie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les femmes dans la Résistance en France pen
+ dant la Seconde Guerre mondiale\, avec un éclairage particulier sur la No
+ rmandie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

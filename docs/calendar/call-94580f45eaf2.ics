@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-94580f45eaf2@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Methods in Cancer Neuroscience
+DESCRIPTION:Event: 9–24 March 2027\nCity: Cold Spring Harbor\nFormat: In 
+ person\nhttps://meetings.cshl.edu/courses.aspx?course=c-mcn\nAlways check 
+ the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-mcn
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Methods in Cancer Neuroscience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Methods in Cancer Neuroscience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Methods in Cancer Neuroscience
+END:VALARM
+END:VEVENT
+END:VCALENDAR

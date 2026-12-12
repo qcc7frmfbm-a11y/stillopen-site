@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c31ca1dc6709@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Language at Crossroads II
+DESCRIPTION:Event: 2 April 2027\nCity: New Brunswick\nFormat: Hybrid\nhttps
+ ://docs.google.com/forms/d/e/1FAIpQLScBWC2WwZ9_wQb_rBy8ZidGbbeSD7wn3v9nKXF
+ yKEGSuqa-bQ/viewform?usp=header\nAlways check the details on the organizer
+ 's website.
+URL:https://docs.google.com/forms/d/e/1FAIpQLScBWC2WwZ9_wQb_rBy8ZidGbbeSD7w
+ n3v9nKXFyKEGSuqa-bQ/viewform?usp=header
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Language at Crossroads II
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Language at Crossroads II
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Language at Crossroads II
+END:VALARM
+END:VEVENT
+END:VCALENDAR

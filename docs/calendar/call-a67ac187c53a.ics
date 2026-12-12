@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a67ac187c53a@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: 2027 APALCE Spring Seminar on Korean Studies
+DESCRIPTION:Event: 22 May 2027\nCity: Seoul\nFormat: In person\nhttps://apa
+ lce.org/conferences\nAlways check the details on the organizer's website.
+URL:https://apalce.org/conferences
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2027 APALCE Spring Seminar on Korean Studie
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2027 APALCE Spring Seminar on Korean Studie
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2027 APALCE Spring Seminar on Korean Studies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

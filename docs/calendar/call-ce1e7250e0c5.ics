@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ce1e7250e0c5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Creative Approaches to the Disability Archive: A Symposiu
+ m
+DESCRIPTION:Event: 4–6 March 2027\nCity: Ann Arbor\nFormat: In person\nht
+ tps://networks.h-net.org/group/announcements/20171139/creative-approaches-
+ disability-archive-symposium-university-michigan\nAlways check the details
+  on the organizer's website.
+URL:https://networks.h-net.org/group/announcements/20171139/creative-approa
+ ches-disability-archive-symposium-university-michigan
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Creative Approaches to the Disability Archi
+ ve: A Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Creative Approaches to the Disability Archi
+ ve: A Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Creative Approaches to the Disability Archiv
+ e: A Symposium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

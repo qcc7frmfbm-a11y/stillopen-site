@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5eecaf906766@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Music and Artistic Research: Practices and Perspectives
+DESCRIPTION:Event: 27–29 May 2027\nCity: Prague\nFormat: In person\nhttps
+ ://calenda.org/1448462\nAlways check the details on the organizer's websit
+ e.
+URL:https://calenda.org/1448462
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Music and Artistic Research: Practices and 
+ Perspectives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Music and Artistic Research: Practices and 
+ Perspectives
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Music and Artistic Research: Practices and P
+ erspectives
+END:VALARM
+END:VEVENT
+END:VCALENDAR

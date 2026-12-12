@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-80b6adc4c2f7@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Deadline: 2nd East Tennessee Rural Biomedical Ethics Conference
+DESCRIPTION:Event: 20 February 2027\nFormat: Online\nhttps://philevents.org
+ /event/show/153605\nAlways check the details on the organizer's website.
+URL:https://philevents.org/event/show/153605
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 2nd East Tennessee Rural Biomedical Ethics 
+ Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 2nd East Tennessee Rural Biomedical Ethics 
+ Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 2nd East Tennessee Rural Biomedical Ethics C
+ onference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

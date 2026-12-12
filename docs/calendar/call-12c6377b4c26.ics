@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-12c6377b4c26@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: Bacterial Genetics & Pathogenesis
+DESCRIPTION:Event: 7–27 June 2027\nCity: Cold Spring Harbor\nFormat: In p
+ erson\nhttps://meetings.cshl.edu/courses.aspx?course=c-abg\nAlways check t
+ he details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-abg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Bacterial Genetics & Pathogenesis
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Bacterial Genetics & Pathogenesis
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Bacterial Genetics & Pathogenesis
+END:VALARM
+END:VEVENT
+END:VCALENDAR

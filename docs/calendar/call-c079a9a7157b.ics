@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c079a9a7157b@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Frontiers and Techniques in Plant Science
+DESCRIPTION:Event: 1–22 July 2027\nCity: Cold Spring Harbor\nFormat: In p
+ erson\nhttps://meetings.cshl.edu/courses.aspx?course=c-plan\nAlways check 
+ the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-plan
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Frontiers and Techniques in Plant Science
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Frontiers and Techniques in Plant Science
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Frontiers and Techniques in Plant Science
+END:VALARM
+END:VEVENT
+END:VCALENDAR

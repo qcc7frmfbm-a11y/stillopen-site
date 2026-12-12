@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dc828c8c7f23@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Don’t represent me that way! The science and ethics of 
+ social prediction in machine learning
+DESCRIPTION:Event: 29–30 April 2027\nCity: Edinburgh\nFormat: In person\n
+ https://philevents.org/event/show/157285\nAlways check the details on the 
+ organizer's website.
+URL:https://philevents.org/event/show/157285
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Don’t represent me that way! The science 
+ and ethics of social prediction in machine learning
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Don’t represent me that way! The science 
+ and ethics of social prediction in machine learning
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Don’t represent me that way! The science a
+ nd ethics of social prediction in machine learning
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ad12650048cc@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Deadline: Metabolomics
+DESCRIPTION:Event: 13–27 October 2027\nCity: Cold Spring Harbor\nFormat: 
+ In person\nhttps://meetings.cshl.edu/courses.aspx?course=c-metab\nAlways c
+ heck the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-metab
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Metabolomics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Metabolomics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Metabolomics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8026a35caba5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: T Cells: From Basic Biology to Therapeutic Applications
+DESCRIPTION:Event: 11–14 January 2027\nCity: Banff\nFormat: In person\nht
+ tps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=5375783
+ 25573766c6a344e37585174356e65367841544173613030656d2f76335568677433386a4f4
+ 4346b3d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=53
+ 7578325573766c6a344e37585174356e65367841544173613030656d2f7633556867743338
+ 6a4f44346b3d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: T Cells: From Basic Biology to Therapeutic 
+ Applications
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: T Cells: From Basic Biology to Therapeutic 
+ Applications
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: T Cells: From Basic Biology to Therapeutic A
+ pplications
+END:VALARM
+END:VEVENT
+END:VCALENDAR

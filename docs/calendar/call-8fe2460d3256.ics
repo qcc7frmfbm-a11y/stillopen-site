@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8fe2460d3256@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Deadline: Second Algorithmacy Conference (2027): Decision Experienc
+ e Design
+DESCRIPTION:Event: 25–31 October 2027\nCity: Port-of-Spain\nFormat: In pe
+ rson\nhttps://algorithmacy.org/\nAlways check the details on the organizer
+ 's website.
+URL:https://algorithmacy.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Second Algorithmacy Conference (2027): Deci
+ sion Experience Design
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Second Algorithmacy Conference (2027): Deci
+ sion Experience Design
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Second Algorithmacy Conference (2027): Decis
+ ion Experience Design
+END:VALARM
+END:VEVENT
+END:VCALENDAR

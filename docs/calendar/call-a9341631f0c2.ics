@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a9341631f0c2@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Revenir au travail? Normes\, injonctions et expériences
+DESCRIPTION:Event: 24–25 June 2027\nCity: Lausanne\nFormat: In person\nht
+ tps://calenda.org/1446846\nAlways check the details on the organizer's web
+ site.
+URL:https://calenda.org/1446846
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Revenir au travail? Normes\, injonctions et
+  expériences
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Revenir au travail? Normes\, injonctions et
+  expériences
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Revenir au travail? Normes\, injonctions et 
+ expériences
+END:VALARM
+END:VEVENT
+END:VCALENDAR

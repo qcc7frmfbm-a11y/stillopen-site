@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-db7aa2d754ce@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Single Cell & Spatial Transcriptomics Analysis
+DESCRIPTION:Event: 1–19 July 2027\nCity: Cold Spring Harbor\nFormat: In p
+ erson\nhttps://meetings.cshl.edu/courses.aspx?course=c-single\nAlways chec
+ k the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-single
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Single Cell & Spatial Transcriptomics Analy
+ sis
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Single Cell & Spatial Transcriptomics Analy
+ sis
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Single Cell & Spatial Transcriptomics Analys
+ is
+END:VALARM
+END:VEVENT
+END:VCALENDAR

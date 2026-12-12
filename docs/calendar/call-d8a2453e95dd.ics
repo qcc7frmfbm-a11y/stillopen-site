@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d8a2453e95dd@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Les voyages du cinéma amateur
+DESCRIPTION:Event: 31 March 2027\nCity: Lille\nFormat: In person\nhttps://a
+ rchipop.org/\nAlways check the details on the organizer's website.
+URL:https://archipop.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les voyages du cinéma amateur
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les voyages du cinéma amateur
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les voyages du cinéma amateur
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-06a400fed113@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Nouveaux chantiers en histoire environnementale
+DESCRIPTION:Event: 16–17 June 2027\nCity: Paris\nFormat: In person\nhttps
+ ://calenda.org/1450422\nAlways check the details on the organizer's websit
+ e.
+URL:https://calenda.org/1450422
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Nouveaux chantiers en histoire environnemen
+ tale
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Nouveaux chantiers en histoire environnemen
+ tale
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Nouveaux chantiers en histoire environnement
+ ale
+END:VALARM
+END:VEVENT
+END:VCALENDAR

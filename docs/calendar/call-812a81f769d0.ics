@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-812a81f769d0@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Gothic Ecologies and Environmental Hauntings
+DESCRIPTION:Event: 26–29 May 2027\nCity: Boston\nFormat: In person\nhttps
+ ://americanliteratureassociation.org/ala-conferences/ala-annual-conference
+ /\nAlways check the details on the organizer's website.
+URL:https://americanliteratureassociation.org/ala-conferences/ala-annual-co
+ nference/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Gothic Ecologies and Environmental Haunting
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Gothic Ecologies and Environmental Haunting
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Gothic Ecologies and Environmental Hauntings
+END:VALARM
+END:VEVENT
+END:VCALENDAR

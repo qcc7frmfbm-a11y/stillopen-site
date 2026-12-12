@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ee76bb7823e1@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Filmer depuis les « profonds » sous-terrains et sous-co
+ mmuns du cinéma à l’ère de l’extractivisme globalisé
+DESCRIPTION:Event: 20–21 April 2027\nCity: Montpellier\nFormat: Hybrid\nh
+ ttps://calenda.org/1448483\nAlways check the details on the organizer's we
+ bsite.
+URL:https://calenda.org/1448483
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Filmer depuis les « profonds » sous-terra
+ ins et sous-communs du cinéma à l’ère de l’extractivisme globalisé
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Filmer depuis les « profonds » sous-terra
+ ins et sous-communs du cinéma à l’ère de l’extractivisme globalisé
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Filmer depuis les « profonds » sous-terrai
+ ns et sous-communs du cinéma à l’ère de l’extractivisme globalisé
+END:VALARM
+END:VEVENT
+END:VCALENDAR

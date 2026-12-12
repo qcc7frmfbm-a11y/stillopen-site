@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2aef802e6a54@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Data Is the New Oil — Energy and Computing as Critical 
+ Infrastructures
+DESCRIPTION:Event: 12–13 July 2027\nCity: Rome\nFormat: In person\nhttps:
+ //sites.google.com/uniroma1.it/ditno/cfp-ditno\nAlways check the details o
+ n the organizer's website.
+URL:https://sites.google.com/uniroma1.it/ditno/cfp-ditno
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Data Is the New Oil — Energy and Computin
+ g as Critical Infrastructures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Data Is the New Oil — Energy and Computin
+ g as Critical Infrastructures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Data Is the New Oil — Energy and Computing
+  as Critical Infrastructures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

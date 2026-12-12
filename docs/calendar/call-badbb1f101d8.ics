@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-badbb1f101d8@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: RCELL International Conference 2027: Literature in the Ag
+ e of AI: Posthumanism\, Digital Humanities\, and Ecological Futures
+DESCRIPTION:Event: 13–14 February 2027\nFormat: Online\nhttps://conferenc
+ e2027.rcell.co.in\nAlways check the details on the organizer's website.
+URL:https://conference2027.rcell.co.in
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: RCELL International Conference 2027: Litera
+ ture in the Age of AI: Posthumanism\, Digital Humanities\, and Ecological 
+ Futures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: RCELL International Conference 2027: Litera
+ ture in the Age of AI: Posthumanism\, Digital Humanities\, and Ecological 
+ Futures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: RCELL International Conference 2027: Literat
+ ure in the Age of AI: Posthumanism\, Digital Humanities\, and Ecological F
+ utures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

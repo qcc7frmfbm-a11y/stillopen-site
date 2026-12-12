@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-61cd2b2d050d@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Deadline: Le religieux et le végétal
+DESCRIPTION:Event: 27–28 May 2027\nCity: Strasbourg\nFormat: Hybrid\nhttp
+ s://calenda.org/1448381\nAlways check the details on the organizer's websi
+ te.
+URL:https://calenda.org/1448381
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Le religieux et le végétal
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Le religieux et le végétal
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Le religieux et le végétal
+END:VALARM
+END:VEVENT
+END:VCALENDAR

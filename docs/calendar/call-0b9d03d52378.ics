@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0b9d03d52378@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Malaise – IABA Europe 2027 Conference
+DESCRIPTION:Event: 6–9 July 2027\nCity: Amsterdam\nFormat: In person\nhtt
+ ps://call-for-papers.sas.upenn.edu/node/111055\nAlways check the details o
+ n the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/111055
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Malaise – IABA Europe 2027 Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Malaise – IABA Europe 2027 Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Malaise – IABA Europe 2027 Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

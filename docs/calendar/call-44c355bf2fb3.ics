@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-44c355bf2fb3@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: Populäre Musiktraditionen und musikethnologische Sammlun
+ gen
+DESCRIPTION:Event: 28–29 January 2027\nCity: Freiburg im Breisgau\nFormat
+ : In person\nhttps://uni-freiburg.de/zpkm/\nAlways check the details on th
+ e organizer's website.
+URL:https://uni-freiburg.de/zpkm/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Populäre Musiktraditionen und musikethnolo
+ gische Sammlungen
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Populäre Musiktraditionen und musikethnolo
+ gische Sammlungen
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Populäre Musiktraditionen und musikethnolog
+ ische Sammlungen
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Still Open – deadlines: Agricultural and veterinary sciences
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:deadline-53c1474157ee@still-open
+DTSTAMP:20261212T061047Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Reimagining Diabetes: From Molecular Mechanisms to Transf
+ ormative Therapies
+DESCRIPTION:Submission deadline: Reimagining Diabetes: From Molecular Mecha
+ nisms to Transformative Therapies\nEvent: 1–4 February 2027\nCity: Keyst
+ one\, CO\nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/prod/
+ emc00/register.aspx?aat=513644713773776648426245494b444144536c5542504a7952
+ 385565786d6f55425a3567456e66624a4a673d\nAlways check the details on the or
+ ganizer's website.
+TRANSP:TRANSPARENT
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=51
+ 3644713773776648426245494b444144536c5542504a7952385565786d6f55425a3567456e
+ 66624a4a673d
+END:VEVENT
+BEGIN:VEVENT
+UID:deadline-aadf4e0c434a@still-open
+DTSTAMP:20261212T061047Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Vector-Pathogen Interactions: From Vector Biology to Inno
+ vative Control Strategies (K2)
+DESCRIPTION:Submission deadline: Vector-Pathogen Interactions: From Vector 
+ Biology to Innovative Control Strategies (K2)\nEvent: 1–4 February 2027\
+ nCity: Geneva\nFormat: In person\nhttps://keystonesymposia.ungerboeck.net/
+ prod/emc00/register.aspx?aat=42383654457875704243626c625031513877704559653
+ 75a743574616358355074364156622f30322b63633d\nAlways check the details on t
+ he organizer's website.
+TRANSP:TRANSPARENT
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=42
+ 383654457875704243626c62503151387770455965375a743574616358355074364156622f
+ 30322b63633d
+END:VEVENT
+END:VCALENDAR

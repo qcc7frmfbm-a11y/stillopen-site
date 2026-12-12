@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0b00b5ca381f@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Population genomics: background and tools
+DESCRIPTION:Event: 5–12 June 2027\nCity: Torre del Greco\nFormat: In pers
+ on\nhttps://meetings.embo.org/event/27-pop-gen\nAlways check the details o
+ n the organizer's website.
+URL:https://meetings.embo.org/event/27-pop-gen
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Population genomics: background and tools
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Population genomics: background and tools
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Population genomics: background and tools
+END:VALARM
+END:VEVENT
+END:VCALENDAR

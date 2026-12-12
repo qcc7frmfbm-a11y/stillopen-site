@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f951e53bab33@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: FEBS-IUBMB-ENABLE Conference
+DESCRIPTION:City: Kraków\nhttps://www.febs.org/announcements/febs-iubmb-en
+ able-conference-open-call-for-host-institutions-for-2028/\nAlways check th
+ e details on the organizer's website.
+URL:https://www.febs.org/announcements/febs-iubmb-enable-conference-open-ca
+ ll-for-host-institutions-for-2028/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: FEBS-IUBMB-ENABLE Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: FEBS-IUBMB-ENABLE Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: FEBS-IUBMB-ENABLE Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

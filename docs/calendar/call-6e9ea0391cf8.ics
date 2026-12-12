@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6e9ea0391cf8@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Deadline: Présence\, inteligence artificielle générative et anth
+ ropologie du corps dans les arts performatifs
+DESCRIPTION:Event: 21 May 2027\nCity: Lille\nFormat: In person\nhttps://cal
+ enda.org/1447156\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1447156
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Présence\, inteligence artificielle géné
+ rative et anthropologie du corps dans les arts performatifs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Présence\, inteligence artificielle géné
+ rative et anthropologie du corps dans les arts performatifs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Présence\, inteligence artificielle génér
+ ative et anthropologie du corps dans les arts performatifs
+END:VALARM
+END:VEVENT
+END:VCALENDAR

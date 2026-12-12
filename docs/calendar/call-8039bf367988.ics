@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8039bf367988@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Somatic Mosaicism in Human Development\, Aging\, and Dise
+ ases
+DESCRIPTION:Event: 7–10 March 2027\nCity: Vancouver\nFormat: Hybrid\nhttp
+ s://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=425374305
+ 9306b7735594a703670747747495074356159747a4e3238396d6e625675393834465147667
+ 1453d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=42
+ 53743059306b7735594a703670747747495074356159747a4e3238396d6e62567539383446
+ 51476671453d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Somatic Mosaicism in Human Development\, Ag
+ ing\, and Diseases
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Somatic Mosaicism in Human Development\, Ag
+ ing\, and Diseases
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Somatic Mosaicism in Human Development\, Agi
+ ng\, and Diseases
+END:VALARM
+END:VEVENT
+END:VCALENDAR

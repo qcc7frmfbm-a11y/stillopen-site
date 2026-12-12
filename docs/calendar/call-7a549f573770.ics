@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7a549f573770@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Value and Responsibility in AI Technologies
+DESCRIPTION:Event: 18–20 April 2027\nCity: Spokane\nFormat: In person\nht
+ tps://forms.gle/iSwBm5zWB4oAKWqE8\nAlways check the details on the organiz
+ er's website.
+URL:https://forms.gle/iSwBm5zWB4oAKWqE8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Value and Responsibility in AI Technologies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Value and Responsibility in AI Technologies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Value and Responsibility in AI Technologies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-53ed4c310889@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: APA Convention 2027
+DESCRIPTION:Event: 12–14 August 2027\nCity: San Francisco\nFormat: Hybrid
+ \nhttps://convention.apa.org/proposals#edition-2027-4458fc\nAlways check t
+ he details on the organizer's website.
+URL:https://convention.apa.org/proposals#edition-2027-4458fc
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: APA Convention 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: APA Convention 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: APA Convention 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

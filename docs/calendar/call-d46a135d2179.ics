@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d46a135d2179@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Royal Musical Association Annual Conference 2027
+DESCRIPTION:Event: 1–3 September 2027\nCity: York\nFormat: In person\nhtt
+ ps://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association
+ -annual-conference-2027-university-of-york-1-3-september-2027/\nAlways che
+ ck the details on the organizer's website.
+URL:https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-assoc
+ iation-annual-conference-2027-university-of-york-1-3-september-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Royal Musical Association Annual Conference
+  2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Royal Musical Association Annual Conference
+  2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Royal Musical Association Annual Conference 
+ 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

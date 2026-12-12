@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ae585ccb757f@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Deadline: Integrated analysis of post-translational modifications i
+ n cell signalling
+DESCRIPTION:Event: 13–20 May 2027\nCity: Odense\nFormat: In person\nhttps
+ ://meetings.embo.org/event/27-cellsignalling\nAlways check the details on 
+ the organizer's website.
+URL:https://meetings.embo.org/event/27-cellsignalling
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Integrated analysis of post-translational m
+ odifications in cell signalling
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Integrated analysis of post-translational m
+ odifications in cell signalling
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Integrated analysis of post-translational mo
+ difications in cell signalling
+END:VALARM
+END:VEVENT
+END:VCALENDAR

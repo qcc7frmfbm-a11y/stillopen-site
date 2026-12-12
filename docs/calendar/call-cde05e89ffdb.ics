@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cde05e89ffdb@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Entre ombres et lumières : l'ambivalence du religieux
+DESCRIPTION:Event: 11 March 2027\nCity: Montréal\nFormat: In person\nhttps
+ ://doi.org/10.58079/177eb\nAlways check the details on the organizer's web
+ site.
+URL:https://doi.org/10.58079/177eb
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Entre ombres et lumières : l'ambivalence d
+ u religieux
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Entre ombres et lumières : l'ambivalence d
+ u religieux
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Entre ombres et lumières : l'ambivalence du
+  religieux
+END:VALARM
+END:VEVENT
+END:VCALENDAR

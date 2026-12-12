@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-990047e4a25c@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: NIA-Sponsored Biomarker Network Meeting
+DESCRIPTION:Event: 5 January 2027\nhttps://csde.washington.edu/news-events/
+ new-call-for-abstracts-and-posters-nia-sponsored-biomarker-network-meeting
+ -01-05-27-2/\nAlways check the details on the organizer's website.
+URL:https://csde.washington.edu/news-events/new-call-for-abstracts-and-post
+ ers-nia-sponsored-biomarker-network-meeting-01-05-27-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: NIA-Sponsored Biomarker Network Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: NIA-Sponsored Biomarker Network Meeting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: NIA-Sponsored Biomarker Network Meeting
+END:VALARM
+END:VEVENT
+END:VCALENDAR

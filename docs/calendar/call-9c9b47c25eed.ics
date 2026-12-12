@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-9c9b47c25eed@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Child Language Acquisition Symposium for Indigenous Commu
+ nities
+DESCRIPTION:Event: 2–4 June 2027\nCity: Albuquerque\nFormat: In person\nh
+ ttps://iclrc.unm.edu/clasic/\nAlways check the details on the organizer's 
+ website.
+URL:https://iclrc.unm.edu/clasic/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Child Language Acquisition Symposium for In
+ digenous Communities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Child Language Acquisition Symposium for In
+ digenous Communities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Child Language Acquisition Symposium for Ind
+ igenous Communities
+END:VALARM
+END:VEVENT
+END:VCALENDAR

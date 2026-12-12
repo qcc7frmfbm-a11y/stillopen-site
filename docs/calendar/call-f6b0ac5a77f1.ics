@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f6b0ac5a77f1@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Negotiating Authority: Institutions\, Expertise\, and Age
+ ncy in History
+DESCRIPTION:Event: 14–15 May 2027\nCity: Hong Kong\nFormat: In person\nht
+ tps://shs.history.hku.hk/\nAlways check the details on the organizer's web
+ site.
+URL:https://shs.history.hku.hk/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Negotiating Authority: Institutions\, Exper
+ tise\, and Agency in History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Negotiating Authority: Institutions\, Exper
+ tise\, and Agency in History
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Negotiating Authority: Institutions\, Expert
+ ise\, and Agency in History
+END:VALARM
+END:VEVENT
+END:VCALENDAR

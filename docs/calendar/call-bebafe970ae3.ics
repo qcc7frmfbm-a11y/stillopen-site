@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bebafe970ae3@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Midwest Ethics Symposium
+DESCRIPTION:Event: 13–15 April 2027\nCity: Greencastle\nFormat: In person
+ \nhttps://www.prindleinstitute.org/mes/\nAlways check the details on the o
+ rganizer's website.
+URL:https://www.prindleinstitute.org/mes/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Midwest Ethics Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Midwest Ethics Symposium
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Midwest Ethics Symposium
+END:VALARM
+END:VEVENT
+END:VCALENDAR

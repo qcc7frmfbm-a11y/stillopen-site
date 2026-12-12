@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-075d8612d6cc@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: 11th Annual Conference
+DESCRIPTION:Event: 30 April – 1 May 2027\nCity: New Brunswick\nFormat: In
+  person\nhttp://tempo-conference.net\nAlways check the details on the orga
+ nizer's website.
+URL:http://tempo-conference.net
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 11th Annual Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 11th Annual Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 11th Annual Conference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

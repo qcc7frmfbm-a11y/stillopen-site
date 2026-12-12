@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-21306fc5b9a8@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: V4 AI Researchers Meetup (V4AIR)
+DESCRIPTION:Event: 28–30 April 2027\nCity: Kostelec nad Černými lesy\nF
+ ormat: In person\nhttps://v4air.eu/?utm_source=egu&utm_medium=listing&utm_
+ campaign=call2027\nAlways check the details on the organizer's website.
+URL:https://v4air.eu/?utm_source=egu&utm_medium=listing&utm_campaign=call20
+ 27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: V4 AI Researchers Meetup (V4AIR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: V4 AI Researchers Meetup (V4AIR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: V4 AI Researchers Meetup (V4AIR)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

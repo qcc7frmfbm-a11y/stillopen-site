@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bb8ae22f8b92@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Deadline: Les divinités féminines dans l'histoire des religions :
+  littérature\, poésie et arts visuels
+DESCRIPTION:Event: 23–25 September 2027\nCity: Nicosie\nFormat: In person
+ \nhttps://www.icsah.eu\nAlways check the details on the organizer's websit
+ e.
+URL:https://www.icsah.eu
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les divinités féminines dans l'histoire d
+ es religions : littérature\, poésie et arts visuels
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les divinités féminines dans l'histoire d
+ es religions : littérature\, poésie et arts visuels
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les divinités féminines dans l'histoire de
+ s religions : littérature\, poésie et arts visuels
+END:VALARM
+END:VEVENT
+END:VCALENDAR

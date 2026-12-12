@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5dc59ad947e4@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: L’histoire sociale à hauteur d’immeubles : usages et
+  effets d’une échelle singulière
+DESCRIPTION:Event: 5 January 2027\nCity: France\nFormat: In person\nhttps:/
+ /calenda.org/1447409\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1447409
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: L’histoire sociale à hauteur d’immeubl
+ es : usages et effets d’une échelle singulière
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: L’histoire sociale à hauteur d’immeubl
+ es : usages et effets d’une échelle singulière
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: L’histoire sociale à hauteur d’immeuble
+ s : usages et effets d’une échelle singulière
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5ce59adb5761@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: York University Seminar in Early Modern Philosophy
+DESCRIPTION:Event: 11–12 June 2027\nCity: Toronto\nFormat: In person\nhtt
+ ps://yusemp.wordpress.com/\nAlways check the details on the organizer's we
+ bsite.
+URL:https://yusemp.wordpress.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: York University Seminar in Early Modern Phi
+ losophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: York University Seminar in Early Modern Phi
+ losophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: York University Seminar in Early Modern Phil
+ osophy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

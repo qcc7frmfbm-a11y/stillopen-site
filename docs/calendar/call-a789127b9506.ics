@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a789127b9506@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Neue Forschungen zu Kanonissenstiften des Hoch- und Spät
+ mittelalters
+DESCRIPTION:Event: 27–28 September 2027\nCity: Wien\nFormat: In person\nh
+ ttps://www.hsozkult.de/event/id/event-166181\nAlways check the details on 
+ the organizer's website.
+URL:https://www.hsozkult.de/event/id/event-166181
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Neue Forschungen zu Kanonissenstiften des H
+ och- und Spätmittelalters
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Neue Forschungen zu Kanonissenstiften des H
+ och- und Spätmittelalters
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Neue Forschungen zu Kanonissenstiften des Ho
+ ch- und Spätmittelalters
+END:VALARM
+END:VEVENT
+END:VCALENDAR

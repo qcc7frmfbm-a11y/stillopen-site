@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0ca0ea26894b@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: La Lance : mythe\, objet\, signe
+DESCRIPTION:Event: 21–22 May 2027\nCity: Paris\nFormat: In person\nhttps:
+ //www.fabula.org/actualites/138299/la-lance-mythe-objet-signe.html\nAlways
+  check the details on the organizer's website.
+URL:https://www.fabula.org/actualites/138299/la-lance-mythe-objet-signe.htm
+ l
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: La Lance : mythe\, objet\, signe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: La Lance : mythe\, objet\, signe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: La Lance : mythe\, objet\, signe
+END:VALARM
+END:VEVENT
+END:VCALENDAR

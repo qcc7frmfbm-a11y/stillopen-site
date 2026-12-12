@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-809a79cd8fac@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Continuous Assurance for Agentic Digital Twins
+DESCRIPTION:Event: 4–5 March 2027\nCity: York\nFormat: In person\nhttps:/
+ /forms.cloud.microsoft/e/aECTVA03dF\nAlways check the details on the organ
+ izer's website.
+URL:https://forms.cloud.microsoft/e/aECTVA03dF
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Continuous Assurance for Agentic Digital Tw
+ ins
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Continuous Assurance for Agentic Digital Tw
+ ins
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Continuous Assurance for Agentic Digital Twi
+ ns
+END:VALARM
+END:VEVENT
+END:VCALENDAR

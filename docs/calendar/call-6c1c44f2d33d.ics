@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6c1c44f2d33d@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Association of Business Historians Conference — Brighto
+ n 2027
+DESCRIPTION:Event: 16–18 June 2027\nCity: Brighton\nFormat: In person\nht
+ tps://www.theabh.org/2027-conference\nAlways check the details on the orga
+ nizer's website.
+URL:https://www.theabh.org/2027-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Association of Business Historians Conferen
+ ce — Brighton 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Association of Business Historians Conferen
+ ce — Brighton 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Association of Business Historians Conferenc
+ e — Brighton 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

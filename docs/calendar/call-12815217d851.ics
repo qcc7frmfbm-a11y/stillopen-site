@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-12815217d851@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Philosophising with the Greats
+DESCRIPTION:Event: 28–29 June 2027\nCity: Corpus Christi\nFormat: In pers
+ on\nhttps://www.withthegreats.org/\nAlways check the details on the organi
+ zer's website.
+URL:https://www.withthegreats.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Philosophising with the Greats
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Philosophising with the Greats
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Philosophising with the Greats
+END:VALARM
+END:VEVENT
+END:VCALENDAR

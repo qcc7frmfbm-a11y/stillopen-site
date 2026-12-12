@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-eec282a9b239@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Self-determination and Recognition in Decolonial Contexts
+DESCRIPTION:Event: 25–26 February 2027\nCity: Tilburg\nFormat: In person\
+ nhttps://esclh.blogspot.com/2026/11/call-for-papers-self-determination-and
+ .html\nAlways check the details on the organizer's website.
+URL:https://esclh.blogspot.com/2026/11/call-for-papers-self-determination-a
+ nd.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Self-determination and Recognition in Decol
+ onial Contexts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Self-determination and Recognition in Decol
+ onial Contexts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Self-determination and Recognition in Decolo
+ nial Contexts
+END:VALARM
+END:VEVENT
+END:VCALENDAR

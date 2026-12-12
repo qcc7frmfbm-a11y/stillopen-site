@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-aa8b2b1adf78@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: 16th International Congress on Current Debates in Social 
+ Sciences
+DESCRIPTION:Event: 25–26 December 2026\nFormat: Online\nhttps://currentde
+ bates.org/ojs-portal.html\nAlways check the details on the organizer's web
+ site.
+URL:https://currentdebates.org/ojs-portal.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 16th International Congress on Current Deba
+ tes in Social Sciences
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 16th International Congress on Current Deba
+ tes in Social Sciences
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 16th International Congress on Current Debat
+ es in Social Sciences
+END:VALARM
+END:VEVENT
+END:VCALENDAR

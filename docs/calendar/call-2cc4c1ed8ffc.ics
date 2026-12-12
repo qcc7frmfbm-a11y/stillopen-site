@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2cc4c1ed8ffc@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Deadline: Workshop on Special Geometries in Dimensions 6\,7\,8
+DESCRIPTION:Event: 15–19 November 2027\nCity: Fields Institute\, Room 230
+ \nFormat: In person\nhttps://survey.alchemer.com/s3/8898435/27-11-November
+ -15-19-2027-Workshop-on-Special-Geometries-in-Dimensions-6-7-8\nAlways che
+ ck the details on the organizer's website.
+URL:https://survey.alchemer.com/s3/8898435/27-11-November-15-19-2027-Worksh
+ op-on-Special-Geometries-in-Dimensions-6-7-8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Workshop on Special Geometries in Dimension
+ s 6\,7\,8
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Workshop on Special Geometries in Dimension
+ s 6\,7\,8
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Workshop on Special Geometries in Dimensions
+  6\,7\,8
+END:VALARM
+END:VEVENT
+END:VCALENDAR

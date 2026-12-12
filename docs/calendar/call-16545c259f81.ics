@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-16545c259f81@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Joint ICTP-IAEA-WiN (Women in Nuclear) Workshop on Career
+  Advancement and Professional Growth
+DESCRIPTION:Event: 19–21 May 2027\nCity: Trieste\nFormat: In person\nhttp
+ s://indico.ictp.it/event/11429\nAlways check the details on the organizer'
+ s website.
+URL:https://indico.ictp.it/event/11429
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Joint ICTP-IAEA-WiN (Women in Nuclear) Work
+ shop on Career Advancement and Professional Growth
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Joint ICTP-IAEA-WiN (Women in Nuclear) Work
+ shop on Career Advancement and Professional Growth
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Joint ICTP-IAEA-WiN (Women in Nuclear) Works
+ hop on Career Advancement and Professional Growth
+END:VALARM
+END:VEVENT
+END:VCALENDAR

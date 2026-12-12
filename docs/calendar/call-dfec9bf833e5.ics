@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-dfec9bf833e5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Revisiting the Common: Collective Life\, Territory\, and 
+ Power in Latin America and the Caribbean
+DESCRIPTION:Event: 19 February 2027\nCity: Physical Sciences Building\nForm
+ at: In person\nhttps://einaudi.cornell.edu/programs/latin-american-and-car
+ ibbean-studies\nAlways check the details on the organizer's website.
+URL:https://einaudi.cornell.edu/programs/latin-american-and-caribbean-studi
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Revisiting the Common: Collective Life\, Te
+ rritory\, and Power in Latin America and the Caribbean
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Revisiting the Common: Collective Life\, Te
+ rritory\, and Power in Latin America and the Caribbean
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Revisiting the Common: Collective Life\, Ter
+ ritory\, and Power in Latin America and the Caribbean
+END:VALARM
+END:VEVENT
+END:VCALENDAR

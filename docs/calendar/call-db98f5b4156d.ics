@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-db98f5b4156d@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Gabon FieldCourse TropicalFieldEcology ForestHistory June
+ -July2027
+DESCRIPTION:City: Gabon\nFormat: In person\nhttps://www.lsuneworleans.edu/s
+ tudyabroad/gabon\nAlways check the details on the organizer's website.
+URL:https://www.lsuneworleans.edu/studyabroad/gabon
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Gabon FieldCourse TropicalFieldEcology Fore
+ stHistory June-July2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Gabon FieldCourse TropicalFieldEcology Fore
+ stHistory June-July2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Gabon FieldCourse TropicalFieldEcology Fores
+ tHistory June-July2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

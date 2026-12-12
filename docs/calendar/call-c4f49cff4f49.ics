@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c4f49cff4f49@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Deadline: Voi(x)es plurilingues et hospitalité langagière : repen
+ ser l’éducation aux langues et aux cultures
+DESCRIPTION:Event: 25–26 March 2027\nCity: Taroudant\nFormat: In person\n
+ https://calenda.org/1450063\nAlways check the details on the organizer's w
+ ebsite.
+URL:https://calenda.org/1450063
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Voi(x)es plurilingues et hospitalité langa
+ gière : repenser l’éducation aux langues et aux cultures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Voi(x)es plurilingues et hospitalité langa
+ gière : repenser l’éducation aux langues et aux cultures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Voi(x)es plurilingues et hospitalité langag
+ ière : repenser l’éducation aux langues et aux cultures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

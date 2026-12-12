@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-77e3f42228f5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Society for Industrial Archeology and Mining History Asso
+ ciation — Joint Conference 2027
+DESCRIPTION:Event: 3–6 June 2027\nCity: Houghton\nFormat: In person\nhttp
+ s://www.sia-web.org/houghton-2027-cfp/\nAlways check the details on the or
+ ganizer's website.
+URL:https://www.sia-web.org/houghton-2027-cfp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Society for Industrial Archeology and Minin
+ g History Association — Joint Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Society for Industrial Archeology and Minin
+ g History Association — Joint Conference 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Society for Industrial Archeology and Mining
+  History Association — Joint Conference 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cb56a1b163c5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Drug Delivery to the Brain
+DESCRIPTION:Event: 15–18 February 2027\nCity: Banff\nFormat: Hybrid\nhttp
+ s://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4e37792f6
+ 64e646155506d4e5239504f4975777231594b497564736932425074684a466235797554456
+ a513d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=4e
+ 37792f664e646155506d4e5239504f4975777231594b497564736932425074684a46623579
+ 7554456a513d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Drug Delivery to the Brain
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Drug Delivery to the Brain
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Drug Delivery to the Brain
+END:VALARM
+END:VEVENT
+END:VCALENDAR

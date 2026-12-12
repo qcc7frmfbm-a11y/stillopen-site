@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-58475c6019d3@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Neurobiology of Appetite Control
+DESCRIPTION:Event: 18–21 January 2027\nCity: Keystone\, CO\nFormat: In pe
+ rson\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat
+ =31485a68546d662f416e697a5133587257332b766d5977775a77424d6848724547795a467
+ 6564d686263303d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=31
+ 485a68546d662f416e697a5133587257332b766d5977775a77424d6848724547795a467656
+ 4d686263303d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Neurobiology of Appetite Control
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Neurobiology of Appetite Control
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Neurobiology of Appetite Control
+END:VALARM
+END:VEVENT
+END:VCALENDAR

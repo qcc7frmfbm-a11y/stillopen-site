@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-4666190ffef1@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Canals and Riverine Infrastructure in Antiquity (6th cent
+ ury BCE – 6th century CE): Design and Persistence of Ancient Hydraulic W
+ orks
+DESCRIPTION:Event: 8–10 December 2027\nCity: Arles\nFormat: In person\nht
+ tps://calenda.org/1450154\nAlways check the details on the organizer's web
+ site.
+URL:https://calenda.org/1450154
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Canals and Riverine Infrastructure in Antiq
+ uity (6th century BCE – 6th century CE): Design and Persistence of Ancie
+ nt Hydraulic Works
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Canals and Riverine Infrastructure in Antiq
+ uity (6th century BCE – 6th century CE): Design and Persistence of Ancie
+ nt Hydraulic Works
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Canals and Riverine Infrastructure in Antiqu
+ ity (6th century BCE – 6th century CE): Design and Persistence of Ancien
+ t Hydraulic Works
+END:VALARM
+END:VEVENT
+END:VCALENDAR

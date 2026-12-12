@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e48041da9648@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Les pouvoirs du roman
+DESCRIPTION:Event: 28–29 October 2027\nCity: Tunis\nFormat: In person\nht
+ tps://calenda.org/1450636\nAlways check the details on the organizer's web
+ site.
+URL:https://calenda.org/1450636
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Les pouvoirs du roman
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Les pouvoirs du roman
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Les pouvoirs du roman
+END:VALARM
+END:VEVENT
+END:VCALENDAR

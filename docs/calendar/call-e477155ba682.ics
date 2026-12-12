@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-e477155ba682@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Mundane Religion — 2027 Graduate Student Conference
+DESCRIPTION:Event: 27 March 2027\nCity: Syracuse\nFormat: In person\nhttps:
+ //docs.google.com/forms/d/e/1FAIpQLScZaUhMcwz1zfKxcWs1QxSmXIJ9MSQt_30v2S44
+ GGhnl72IMw/viewform?pli=1\nAlways check the details on the organizer's web
+ site.
+URL:https://docs.google.com/forms/d/e/1FAIpQLScZaUhMcwz1zfKxcWs1QxSmXIJ9MSQ
+ t_30v2S44GGhnl72IMw/viewform?pli=1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Mundane Religion — 2027 Graduate Student 
+ Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Mundane Religion — 2027 Graduate Student 
+ Conference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Mundane Religion — 2027 Graduate Student C
+ onference
+END:VALARM
+END:VEVENT
+END:VCALENDAR

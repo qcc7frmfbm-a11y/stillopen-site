@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-53c1474157ee@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Reimagining Diabetes: From Molecular Mechanisms to Transf
+ ormative Therapies
+DESCRIPTION:Event: 1–4 February 2027\nCity: Keystone\, CO\nFormat: In per
+ son\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=
+ 513644713773776648426245494b444144536c5542504a7952385565786d6f55425a356745
+ 6e66624a4a673d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=51
+ 3644713773776648426245494b444144536c5542504a7952385565786d6f55425a3567456e
+ 66624a4a673d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Reimagining Diabetes: From Molecular Mechan
+ isms to Transformative Therapies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Reimagining Diabetes: From Molecular Mechan
+ isms to Transformative Therapies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Reimagining Diabetes: From Molecular Mechani
+ sms to Transformative Therapies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

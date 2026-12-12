@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-7c29e42877fc@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Which Future\, if any\, for the Continental/Analytical Di
+ vide? Graduate & Early Career Workshop
+DESCRIPTION:Event: 2–3 March 2027\nCity: Milan Segrate\, Italy\nFormat: I
+ n person\nhttps://docs.google.com/forms/d/e/1FAIpQLSdmn8Vqx_pSvz-zIfac8nD0
+ BueFzpNRZHjKBXgYIrr1UcvTfA/viewform?usp=header\nAlways check the details o
+ n the organizer's website.
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdmn8Vqx_pSvz-zIfac8nD0BueFzpN
+ RZHjKBXgYIrr1UcvTfA/viewform?usp=header
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Which Future\, if any\, for the Continental
+ /Analytical Divide? Graduate & Early Career Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Which Future\, if any\, for the Continental
+ /Analytical Divide? Graduate & Early Career Workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Which Future\, if any\, for the Continental/
+ Analytical Divide? Graduate & Early Career Workshop
+END:VALARM
+END:VEVENT
+END:VCALENDAR

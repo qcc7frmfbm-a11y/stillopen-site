@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cd9b22b0ee45@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Deadline: Fibrosis Frontiers: From Basic Mechanisms to Precision Th
+ erapies
+DESCRIPTION:Event: 1–4 March 2027\nCity: Keystone\nFormat: In person\nhtt
+ ps://www.keystonesymposia.org/conferences/conference-listing/meeting/L1202
+ 7\nAlways check the details on the organizer's website.
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /L12027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Fibrosis Frontiers: From Basic Mechanisms t
+ o Precision Therapies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Fibrosis Frontiers: From Basic Mechanisms t
+ o Precision Therapies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Fibrosis Frontiers: From Basic Mechanisms to
+  Precision Therapies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

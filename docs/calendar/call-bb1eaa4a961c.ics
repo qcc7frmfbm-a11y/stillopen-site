@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-bb1eaa4a961c@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: Hospitable Densities? Saturation and the Possibility of D
+ welling in Everyday Switzerland
+DESCRIPTION:Event: 11 March 2027\nCity: Lausanne\nFormat: In person\nhttps:
+ //www.epfl.ch/labs/lasur/swiss-habitat-workshop/\nAlways check the details
+  on the organizer's website.
+URL:https://www.epfl.ch/labs/lasur/swiss-habitat-workshop/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Hospitable Densities? Saturation and the Po
+ ssibility of Dwelling in Everyday Switzerland
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Hospitable Densities? Saturation and the Po
+ ssibility of Dwelling in Everyday Switzerland
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Hospitable Densities? Saturation and the Pos
+ sibility of Dwelling in Everyday Switzerland
+END:VALARM
+END:VEVENT
+END:VCALENDAR

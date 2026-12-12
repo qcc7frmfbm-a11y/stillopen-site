@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c3a3822c33b4@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Deadline: Neurodevelopmental Disorders: Mechanisms and Therapeutics
+DESCRIPTION:Event: 19–22 January 2027\nCity: Breckenridge\nFormat: In per
+ son\nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=
+ 6d47515a544d555a4c532b36314b452b6f77636a596b7570745842554c385441434e457259
+ 6d6c6978556f3d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=6d
+ 47515a544d555a4c532b36314b452b6f77636a596b7570745842554c385441434e4572596d
+ 6c6978556f3d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Neurodevelopmental Disorders: Mechanisms an
+ d Therapeutics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Neurodevelopmental Disorders: Mechanisms an
+ d Therapeutics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Neurodevelopmental Disorders: Mechanisms and
+  Therapeutics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

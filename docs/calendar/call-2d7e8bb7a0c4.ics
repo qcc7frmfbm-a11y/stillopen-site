@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2d7e8bb7a0c4@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: 53rd Annual Meeting of the SPP
+DESCRIPTION:Event: 24–26 June 2027\nCity: Ann Arbor\nFormat: In person\nh
+ ttps://openreview.net/group?id=SPP/2027/Conference\nAlways check the detai
+ ls on the organizer's website.
+URL:https://openreview.net/group?id=SPP/2027/Conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: 53rd Annual Meeting of the SPP
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: 53rd Annual Meeting of the SPP
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: 53rd Annual Meeting of the SPP
+END:VALARM
+END:VEVENT
+END:VCALENDAR

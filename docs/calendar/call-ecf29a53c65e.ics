@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ecf29a53c65e@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Global Virome in Health and Disease: From Individuals to 
+ Ecosystems
+DESCRIPTION:Event: 1–4 February 2027\nCity: Geneva\nFormat: In person\nht
+ tps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=782f456
+ 45a544e717159773435717a6f707a4d613769414d5879795657645051584748754d6f4f487
+ 972383d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=78
+ 2f45645a544e717159773435717a6f707a4d613769414d5879795657645051584748754d6f
+ 4f487972383d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Global Virome in Health and Disease: From I
+ ndividuals to Ecosystems
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Global Virome in Health and Disease: From I
+ ndividuals to Ecosystems
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Global Virome in Health and Disease: From In
+ dividuals to Ecosystems
+END:VALARM
+END:VEVENT
+END:VCALENDAR

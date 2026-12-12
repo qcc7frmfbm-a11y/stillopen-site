@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6e03cc01a3d5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Drosophila Neurobiology: Genes\, Circuits & Behavior
+DESCRIPTION:Event: 1–22 July 2027\nCity: Cold Spring Harbor\nFormat: In p
+ erson\nhttps://meetings.cshl.edu/courses.aspx?course=c-dros\nAlways check 
+ the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-dros
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Drosophila Neurobiology: Genes\, Circuits &
+  Behavior
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Drosophila Neurobiology: Genes\, Circuits &
+  Behavior
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Drosophila Neurobiology: Genes\, Circuits & 
+ Behavior
+END:VALARM
+END:VEVENT
+END:VCALENDAR

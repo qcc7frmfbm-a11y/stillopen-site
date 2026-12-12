@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c93f2bc43742@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Annual International Conference 2028
+DESCRIPTION:Event: 19–23 April 2028\nCity: Calgary\nFormat: In person\nht
+ tps://sah.org/jobs-opportunities/current-open-calls/#edition-2028-d4b87c\n
+ Always check the details on the organizer's website.
+URL:https://sah.org/jobs-opportunities/current-open-calls/#edition-2028-d4b
+ 87c
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Annual International Conference 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Annual International Conference 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Annual International Conference 2028
+END:VALARM
+END:VEVENT
+END:VCALENDAR

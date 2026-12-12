@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a0ff4fd55533@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Scottish Philosophy Beyond the Canon
+DESCRIPTION:Event: 21–23 October 2027\nCity: International Christian Univ
+ ersity\, Tokyo Japan Mitaka-shi\, Japan\nFormat: In person\nhttps://philev
+ ents.org/event/show/155537\nAlways check the details on the organizer's we
+ bsite.
+URL:https://philevents.org/event/show/155537
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Scottish Philosophy Beyond the Canon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Scottish Philosophy Beyond the Canon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Scottish Philosophy Beyond the Canon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-aa6649102d6a@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Deadline: Communication\, Management\, Ingénierie de la formation 
+ et IA dans la région MENA : Regards croisés dans la perspective 2030
+DESCRIPTION:Event: 23–24 April 2027\nCity: Béni Mellal\nFormat: In perso
+ n\nhttps://cici.sciencesconf.org/\nAlways check the details on the organiz
+ er's website.
+URL:https://cici.sciencesconf.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Communication\, Management\, Ingénierie de
+  la formation et IA dans la région MENA : Regards croisés dans la perspe
+ ctive 2030
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Communication\, Management\, Ingénierie de
+  la formation et IA dans la région MENA : Regards croisés dans la perspe
+ ctive 2030
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Communication\, Management\, Ingénierie de 
+ la formation et IA dans la région MENA : Regards croisés dans la perspec
+ tive 2030
+END:VALARM
+END:VEVENT
+END:VCALENDAR

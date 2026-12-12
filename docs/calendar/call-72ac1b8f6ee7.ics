@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-72ac1b8f6ee7@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Retrospective Workshop on the Thematic Program in Commuta
+ tive Algebra and Applications
+DESCRIPTION:Event: 14–18 June 2027\nCity: Fields Institute\, Room 230\nFo
+ rmat: In person\nhttps://survey.alchemer.com/s3/8996845/Funding-Applicatio
+ n-Form-for-Retrospective-Workshop-on-the-Major-Thematic-Program-on-Commuta
+ tive-Algebra-and-Applications-June-14-18-2027\nAlways check the details on
+  the organizer's website.
+URL:https://survey.alchemer.com/s3/8996845/Funding-Application-Form-for-Ret
+ rospective-Workshop-on-the-Major-Thematic-Program-on-Commutative-Algebra-a
+ nd-Applications-June-14-18-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Retrospective Workshop on the Thematic Prog
+ ram in Commutative Algebra and Applications
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Retrospective Workshop on the Thematic Prog
+ ram in Commutative Algebra and Applications
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Retrospective Workshop on the Thematic Progr
+ am in Commutative Algebra and Applications
+END:VALARM
+END:VEVENT
+END:VCALENDAR

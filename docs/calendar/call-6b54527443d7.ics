@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6b54527443d7@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Deadline: Potentiality\, Actuality\, and Activity in Late Ancient P
+ hilosophy
+DESCRIPTION:Event: 16–17 July 2027\nCity: Munich\nFormat: In person\nhttp
+ s://philevents.org/event/show/155861\nAlways check the details on the orga
+ nizer's website.
+URL:https://philevents.org/event/show/155861
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Potentiality\, Actuality\, and Activity in 
+ Late Ancient Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Potentiality\, Actuality\, and Activity in 
+ Late Ancient Philosophy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Potentiality\, Actuality\, and Activity in L
+ ate Ancient Philosophy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

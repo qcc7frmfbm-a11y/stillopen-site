@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-d6ce1d09ab70@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Under the Big Sky: The Montana Writer's Retreat
+DESCRIPTION:Event: 9–13 June 2027\nCity: Emigrant\, Montana\nFormat: In p
+ erson\nhttps://www.montana.edu/lettersandscience/news/writers-retreat.html
+ \nAlways check the details on the organizer's website.
+URL:https://www.montana.edu/lettersandscience/news/writers-retreat.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Under the Big Sky: The Montana Writer's Ret
+ reat
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Under the Big Sky: The Montana Writer's Ret
+ reat
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Under the Big Sky: The Montana Writer's Retr
+ eat
+END:VALARM
+END:VEVENT
+END:VCALENDAR

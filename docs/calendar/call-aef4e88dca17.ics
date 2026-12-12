@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-aef4e88dca17@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Early Modern Image Cultures
+DESCRIPTION:Event: 24–26 November 2027\nCity: Stockholm\nFormat: In perso
+ n\nhttps://arthist.net/archive/58135\nAlways check the details on the orga
+ nizer's website.
+URL:https://arthist.net/archive/58135
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Early Modern Image Cultures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Early Modern Image Cultures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Early Modern Image Cultures
+END:VALARM
+END:VEVENT
+END:VCALENDAR

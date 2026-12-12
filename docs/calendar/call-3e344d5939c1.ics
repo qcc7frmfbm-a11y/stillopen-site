@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-3e344d5939c1@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Du ralentissement à l’immobilité dans l’art
+DESCRIPTION:Event: 20 March 2027\nCity: Paris\nFormat: Hybrid\nhttps://cale
+ nda.org/1447759\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1447759
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Du ralentissement à l’immobilité dans l
+ ’art
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Du ralentissement à l’immobilité dans l
+ ’art
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Du ralentissement à l’immobilité dans l
+ ’art
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b266caa74e62@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: Autism Spectrum Disorders
+DESCRIPTION:Event: 21–28 July 2027\nCity: Cold Spring Harbor\nFormat: In 
+ person\nhttps://meetings.cshl.edu/courses.aspx?course=c-autism\nAlways che
+ ck the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-autism
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Autism Spectrum Disorders
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Autism Spectrum Disorders
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Autism Spectrum Disorders
+END:VALARM
+END:VEVENT
+END:VCALENDAR

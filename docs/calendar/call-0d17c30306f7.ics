@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-0d17c30306f7@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Deadline: Artificial Intelligence in Materials Science
+DESCRIPTION:Event: 13 September – 17 December 2027\nhttps://www.ipam.ucla
+ .edu/programs/long-programs/artificial-intelligence-in-materials-science/\
+ nAlways check the details on the organizer's website.
+URL:https://www.ipam.ucla.edu/programs/long-programs/artificial-intelligenc
+ e-in-materials-science/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Artificial Intelligence in Materials Scienc
+ e
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Artificial Intelligence in Materials Scienc
+ e
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Artificial Intelligence in Materials Science
+END:VALARM
+END:VEVENT
+END:VCALENDAR

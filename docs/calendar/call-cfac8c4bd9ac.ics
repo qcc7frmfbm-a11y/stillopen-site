@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cfac8c4bd9ac@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Forced to Serve
+DESCRIPTION:Event: 27–28 May 2027\nCity: Riga\nFormat: In person\nhttps:/
+ /calenda.org/1447304\nAlways check the details on the organizer's website.
+URL:https://calenda.org/1447304
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Forced to Serve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Forced to Serve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Forced to Serve
+END:VALARM
+END:VEVENT
+END:VCALENDAR

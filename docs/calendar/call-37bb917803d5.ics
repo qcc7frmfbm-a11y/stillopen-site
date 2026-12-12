@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-37bb917803d5@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Annual Meeting 2027
+DESCRIPTION:Event: 8–12 February 2027\nCity: New York\nFormat: Hybrid\nht
+ tps://aag.secure-platform.com/aag2027#edition-2027-7e22e3\nAlways check th
+ e details on the organizer's website.
+URL:https://aag.secure-platform.com/aag2027#edition-2027-7e22e3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Annual Meeting 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Annual Meeting 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

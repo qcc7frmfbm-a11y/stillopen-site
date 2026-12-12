@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-60e7a04a8ace@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: Plastic Reading: Catherine Malabou and the Future of Crit
+ ique
+DESCRIPTION:Event: 17 September 2027\nCity: Lancaster Castle\nFormat: In pe
+ rson\nhttps://call-for-papers.sas.upenn.edu/node/111085\nAlways check the 
+ details on the organizer's website.
+URL:https://call-for-papers.sas.upenn.edu/node/111085
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Plastic Reading: Catherine Malabou and the 
+ Future of Critique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Plastic Reading: Catherine Malabou and the 
+ Future of Critique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Plastic Reading: Catherine Malabou and the F
+ uture of Critique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

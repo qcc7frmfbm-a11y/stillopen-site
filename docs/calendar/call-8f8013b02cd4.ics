@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8f8013b02cd4@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Emerging Cell Therapies: A New Era of Regenerative Medici
+ ne
+DESCRIPTION:Event: 21–24 February 2027\nCity: Monte Carlo\nFormat: Hybrid
+ \nhttps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=556
+ 65479637a764476734c48795a497a337a76676e316d3246694b554a6f456f587a5953324d6
+ e4a316c383d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=55
+ 665479637a764476734c48795a497a337a76676e316d3246694b554a6f456f587a5953324d
+ 6e4a316c383d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Emerging Cell Therapies: A New Era of Regen
+ erative Medicine
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Emerging Cell Therapies: A New Era of Regen
+ erative Medicine
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Emerging Cell Therapies: A New Era of Regene
+ rative Medicine
+END:VALARM
+END:VEVENT
+END:VCALENDAR

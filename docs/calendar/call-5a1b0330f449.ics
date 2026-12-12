@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-5a1b0330f449@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Deadline: Computational Drug Discovery: Tools Across the Translatio
+ nal Pipeline
+DESCRIPTION:Event: 22–25 February 2027\nCity: Banff\nFormat: Hybrid\nhttp
+ s://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=48485a6a6
+ b5462762f477a6c30552b6b6254757865365752717278714a466556557371762b486750322
+ b513d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=48
+ 485a6a6b5462762f477a6c30552b6b6254757865365752717278714a466556557371762b48
+ 6750322b513d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Computational Drug Discovery: Tools Across 
+ the Translational Pipeline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Computational Drug Discovery: Tools Across 
+ the Translational Pipeline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Computational Drug Discovery: Tools Across t
+ he Translational Pipeline
+END:VALARM
+END:VEVENT
+END:VCALENDAR

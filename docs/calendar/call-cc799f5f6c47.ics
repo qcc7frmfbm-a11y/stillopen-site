@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-cc799f5f6c47@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: Interroger les espaces germanophones au prisme des Sound 
+ Studies : enjeux sociaux\, culturels\, politiques et mémoriels
+DESCRIPTION:Event: 18 January 2027\nCity: Strasbourg\nFormat: In person\nht
+ tps://calenda.org/1447479\nAlways check the details on the organizer's web
+ site.
+URL:https://calenda.org/1447479
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Interroger les espaces germanophones au pri
+ sme des Sound Studies : enjeux sociaux\, culturels\, politiques et mémori
+ els
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Interroger les espaces germanophones au pri
+ sme des Sound Studies : enjeux sociaux\, culturels\, politiques et mémori
+ els
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Interroger les espaces germanophones au pris
+ me des Sound Studies : enjeux sociaux\, culturels\, politiques et mémorie
+ ls
+END:VALARM
+END:VEVENT
+END:VCALENDAR

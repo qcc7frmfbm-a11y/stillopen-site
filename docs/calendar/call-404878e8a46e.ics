@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-404878e8a46e@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Deadline: Scientific Writing Retreat
+DESCRIPTION:Event: 1–6 November 2027\nCity: Cold Spring Harbor\nFormat: I
+ n person\nhttps://meetings.cshl.edu/courses.aspx?course=c-write\nAlways ch
+ eck the details on the organizer's website.
+URL:https://meetings.cshl.edu/courses.aspx?course=c-write
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Scientific Writing Retreat
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Scientific Writing Retreat
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Scientific Writing Retreat
+END:VALARM
+END:VEVENT
+END:VCALENDAR

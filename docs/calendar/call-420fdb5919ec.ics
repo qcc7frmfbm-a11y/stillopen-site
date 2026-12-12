@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-420fdb5919ec@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: L’enseignement des génocides du XXe siècle à l’èr
+ e du numérique\, des réseaux sociaux et de l’intelligence artificielle
+DESCRIPTION:Event: 5–6 July 2027\nCity: Marseille\nFormat: In person\nhtt
+ ps://ares-assomemoire.fr\nAlways check the details on the organizer's webs
+ ite.
+URL:https://ares-assomemoire.fr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: L’enseignement des génocides du XXe siè
+ cle à l’ère du numérique\, des réseaux sociaux et de l’intelligenc
+ e artificielle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: L’enseignement des génocides du XXe siè
+ cle à l’ère du numérique\, des réseaux sociaux et de l’intelligenc
+ e artificielle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: L’enseignement des génocides du XXe sièc
+ le à l’ère du numérique\, des réseaux sociaux et de l’intelligence
+  artificielle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

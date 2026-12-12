@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-78db3652dd47@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Créations\, reprises\, transformations
+DESCRIPTION:Event: 23–24 November 2027\nCity: Paris\nFormat: In person\nh
+ ttps://calenda.org/1448809\nAlways check the details on the organizer's we
+ bsite.
+URL:https://calenda.org/1448809
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Créations\, reprises\, transformations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Créations\, reprises\, transformations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Créations\, reprises\, transformations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

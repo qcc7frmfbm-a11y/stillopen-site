@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-a48a625d5773@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Philosophical Threads in the Work of Marcia Muelder Eaton
+DESCRIPTION:Event: 23–25 July 2027\nCity: Galesburg\nFormat: In person\nh
+ ttps://philevents.org/event/show/153957\nAlways check the details on the o
+ rganizer's website.
+URL:https://philevents.org/event/show/153957
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Philosophical Threads in the Work of Marcia
+  Muelder Eaton
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Philosophical Threads in the Work of Marcia
+  Muelder Eaton
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Philosophical Threads in the Work of Marcia 
+ Muelder Eaton
+END:VALARM
+END:VEVENT
+END:VCALENDAR

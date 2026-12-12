@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-03bac0451e6b@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Dire l’indicible\, malgré tout. Aux frontières du dis
+ cours : formes\, contraintes et stratégies
+DESCRIPTION:Event: 20–22 October 2027\nCity: Brest\nFormat: In person\nht
+ tps://www.univ-brest.fr/hcti/fr/membre/michael-rinn\nAlways check the deta
+ ils on the organizer's website.
+URL:https://www.univ-brest.fr/hcti/fr/membre/michael-rinn
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Dire l’indicible\, malgré tout. Aux fron
+ tières du discours : formes\, contraintes et stratégies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Dire l’indicible\, malgré tout. Aux fron
+ tières du discours : formes\, contraintes et stratégies
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Dire l’indicible\, malgré tout. Aux front
+ ières du discours : formes\, contraintes et stratégies
+END:VALARM
+END:VEVENT
+END:VCALENDAR

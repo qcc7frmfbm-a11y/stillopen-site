@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-6c6f2ebdd52c@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Innate Immunity: Molecular Mechanisms\, Diseases & Therap
+ eutics
+DESCRIPTION:Event: 11–14 January 2027\nCity: Banff\nFormat: In person\nht
+ tps://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=524b4c6
+ 97878374e4d63584561535666635536515432303458446f3151364e4c4e62666f455832574
+ 5586b3d\nAlways check the details on the organizer's website.
+URL:https://keystonesymposia.ungerboeck.net/prod/emc00/register.aspx?aat=52
+ 4b4c697878374e4d63584561535666635536515432303458446f3151364e4c4e62666f4558
+ 325745586b3d
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Innate Immunity: Molecular Mechanisms\, Dis
+ eases & Therapeutics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Innate Immunity: Molecular Mechanisms\, Dis
+ eases & Therapeutics
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Innate Immunity: Molecular Mechanisms\, Dise
+ ases & Therapeutics
+END:VALARM
+END:VEVENT
+END:VCALENDAR

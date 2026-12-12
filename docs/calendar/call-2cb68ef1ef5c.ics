@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-2cb68ef1ef5c@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Habiter\, se déplacer : la fabrique matérielle du confo
+ rt France-Europe\, XVIIIe-XXIe siècle
+DESCRIPTION:Event: 21–23 April 2027\nCity: Nantes\nFormat: In person\nhtt
+ ps://sfhstnantes2027.sciencesconf.org/\nAlways check the details on the or
+ ganizer's website.
+URL:https://sfhstnantes2027.sciencesconf.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Habiter\, se déplacer : la fabrique matér
+ ielle du confort France-Europe\, XVIIIe-XXIe siècle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Habiter\, se déplacer : la fabrique matér
+ ielle du confort France-Europe\, XVIIIe-XXIe siècle
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Habiter\, se déplacer : la fabrique matéri
+ elle du confort France-Europe\, XVIIIe-XXIe siècle
+END:VALARM
+END:VEVENT
+END:VCALENDAR

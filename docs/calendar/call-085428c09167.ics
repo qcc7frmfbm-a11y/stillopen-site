@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-085428c09167@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Nudités collectives\, émancipatrices et politiques
+DESCRIPTION:Event: 3 May 2027\nhttps://calenda.org/1448421\nAlways check th
+ e details on the organizer's website.
+URL:https://calenda.org/1448421
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Nudités collectives\, émancipatrices et p
+ olitiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Nudités collectives\, émancipatrices et p
+ olitiques
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Nudités collectives\, émancipatrices et po
+ litiques
+END:VALARM
+END:VEVENT
+END:VCALENDAR

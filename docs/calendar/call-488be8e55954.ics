@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-488be8e55954@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: International Online Course on Pathogenesis of Epilepsy
+DESCRIPTION:Event: 25 February 2027\nFormat: Online\nhttps://4euepilepsy.lf
+ 2.cuni.cz/\nAlways check the details on the organizer's website.
+URL:https://4euepilepsy.lf2.cuni.cz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: International Online Course on Pathogenesis
+  of Epilepsy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: International Online Course on Pathogenesis
+  of Epilepsy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: International Online Course on Pathogenesis 
+ of Epilepsy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

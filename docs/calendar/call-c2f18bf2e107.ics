@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-c2f18bf2e107@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Rutgers/Puerto Rico Archival Collaboration: Graduate Stud
+ ent Summer Internship Program 2027
+DESCRIPTION:Event: 13 June – 20 August 2027\nCity: Puerto Rico\nFormat: I
+ n person\nhttps://prac.rutgers.edu/rutgers-puerto-rico-archival-collaborat
+ ion-graduate-student-summer-internship-program-2027/\nAlways check the det
+ ails on the organizer's website.
+URL:https://prac.rutgers.edu/rutgers-puerto-rico-archival-collaboration-gra
+ duate-student-summer-internship-program-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Rutgers/Puerto Rico Archival Collaboration:
+  Graduate Student Summer Internship Program 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Rutgers/Puerto Rico Archival Collaboration:
+  Graduate Student Summer Internship Program 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Rutgers/Puerto Rico Archival Collaboration: 
+ Graduate Student Summer Internship Program 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-b57cdad9e0ed@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Shifting the Geography of Reason
+DESCRIPTION:Event: 14–17 July 2027\nCity: Birmingham\nFormat: In person\n
+ https://caribbeanphilosophy.org/conference#edition-2027-2e6311\nAlways che
+ ck the details on the organizer's website.
+URL:https://caribbeanphilosophy.org/conference#edition-2027-2e6311
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Shifting the Geography of Reason
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Shifting the Geography of Reason
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Shifting the Geography of Reason
+END:VALARM
+END:VEVENT
+END:VCALENDAR

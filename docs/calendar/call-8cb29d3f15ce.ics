@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-8cb29d3f15ce@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Transforming Antiquities in the Midwest
+DESCRIPTION:Event: 21 May 2027\nCity: Milwaukee\nFormat: In person\nhttps:/
+ /krismclain.com/taim-transforming-antiquities-in-the-midwest/\nAlways chec
+ k the details on the organizer's website.
+URL:https://krismclain.com/taim-transforming-antiquities-in-the-midwest/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Transforming Antiquities in the Midwest
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Transforming Antiquities in the Midwest
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Transforming Antiquities in the Midwest
+END:VALARM
+END:VEVENT
+END:VCALENDAR

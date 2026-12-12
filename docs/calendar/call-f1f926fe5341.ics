@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-f1f926fe5341@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: The medieval reception of Greek antiquity
+DESCRIPTION:Event: 22–24 April 2027\nCity: Tampa\nFormat: In person\nhttp
+ s://philevents.org/event/show/153805\nAlways check the details on the orga
+ nizer's website.
+URL:https://philevents.org/event/show/153805
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: The medieval reception of Greek antiquity
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: The medieval reception of Greek antiquity
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: The medieval reception of Greek antiquity
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-58a992e87857@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Physical virology: from form to function
+DESCRIPTION:Event: 13–18 June 2027\nCity: Sant Feliu de Guixols\nFormat: 
+ In person\nhttps://www.febs.org/events/advanced-courses/febs-youth-travel-
+ fund-grants\nAlways check the details on the organizer's website.
+URL:https://www.febs.org/events/advanced-courses/febs-youth-travel-fund-gra
+ nts
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Physical virology: from form to function
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Physical virology: from form to function
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Physical virology: from form to function
+END:VALARM
+END:VEVENT
+END:VCALENDAR

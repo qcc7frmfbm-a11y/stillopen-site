@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Still Open//Conferences Hub//EN
+BEGIN:VEVENT
+UID:deadline-ad1a916571f9@still-open
+DTSTAMP:20261212T061113Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Thomas Carlyle and the Twenty-First Century: Reexamining 
+ Carlyle Amid Political\, Economic\, Technological\, and Religious Change
+DESCRIPTION:Event: 28–29 May 2027\nCity: Durham\nFormat: In person\nhttps
+ ://cola.unh.edu/responsible-governance-sustainable-citizenship-project/rgs
+ cp-events/carlyle-conference\nAlways check the details on the organizer's 
+ website.
+URL:https://cola.unh.edu/responsible-governance-sustainable-citizenship-pro
+ ject/rgscp-events/carlyle-conference
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:Deadline in 7 days: Thomas Carlyle and the Twenty-First Century
+ : Reexamining Carlyle Amid Political\, Economic\, Technological\, and Reli
+ gious Change
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:Deadline in 3 days: Thomas Carlyle and the Twenty-First Century
+ : Reexamining Carlyle Amid Political\, Economic\, Technological\, and Reli
+ gious Change
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Deadline tomorrow: Thomas Carlyle and the Twenty-First Century:
+  Reexamining Carlyle Amid Political\, Economic\, Technological\, and Relig
+ ious Change
+END:VALARM
+END:VEVENT
+END:VCALENDAR
