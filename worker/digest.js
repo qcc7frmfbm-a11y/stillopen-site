@@ -199,12 +199,62 @@ export function fundOk(c, f) {
   if (nat && n.length && n[0] !== "all" && n.indexOf(nat) < 0) return false;
   return true;
 }
+// follow (11.12.2026, Dan): only the calls of some organisers (org) or of some conferences by name (fol). A name is
+// compared without years, edition numbers, ordinals and "annual", so next year's edition comes too: every word of
+// a line must be in the call's title. An organiser line is a part of the organiser's name, whole words (journals:
+// the journal and publisher, funding: the funder). Lines of both lists together: a call that fits any of them. The
+// other filters still apply. The same code is in alerts.html (build_site.py FOLLOW_JS).
+const FOL_SKIP = /^(19|20)[0-9][0-9]$|^[0-9]+$|^[0-9]+(st|nd|rd|th|e|er|re|eme|ere|o|a)$|^(annual|biennial|biannual|edition|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)$/;
+const FOL_ROMAN = /^(?=[ivxlcdm]{2,7}$)m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+export function nameWords(s) { return dgFold(s).split(" ").filter(w => w && !FOL_SKIP.test(w) && !FOL_ROMAN.test(w)); }
+// 11.12.2026 (Dan 21:25): nobody types the full name: "ECPR" finds "European Consortium for Political Research"
+// and back. An acronym = the first letters of the words of one part of the name (parts: between commas, brackets,
+// "·", "/"), without of / for / and / the and their French, German, Italian and Spanish kin; 3 letters or more
+const FOL_STOP = new Set("of for and the in on at to de des du la le les et fur und der die das di del della dei y e a an".split(" "));
+export function acronym(s) {
+  const w = dgFold(s).split(" ").filter(x => x && !FOL_STOP.has(x));
+  const a = w.length >= 2 ? w.map(x => x[0]).join("") : "";
+  return a.length >= 3 ? a : "";
+}
+export function orgAcronyms(o) {
+  return new Set(String(o || "").split(/[,;()\[\]\/|\u00b7]| [-\u2013] /).map(acronym).filter(Boolean));
+}
+export function followCompile(p) {
+  const org = ((p && p.org) || []).map(s => ({ f: dgFold(s), a: acronym(s) })).filter(x => x.f.length >= 2);
+  const fol = ((p && p.fol) || []).map(nameWords).filter(w => w.length);
+  return org.length || fol.length ? { org, fol } : null;
+}
+const folMemo = new WeakMap();  // call -> folded organiser and title words, while the index stays cached
+export function followOk(c, fq, k) {
+  if (!fq) return true;
+  if (fq.org.length) {
+    let m = folMemo.get(c);
+    if (!m) folMemo.set(c, m = {});
+    if (!m.o) {
+      const raw = c.o != null ? c.o : k === "journals" || k === "funding" ? c.ww : "";
+      m.o = " " + dgFold(raw) + " ";
+      m.a = orgAcronyms(raw);
+    }
+    const o = m.o, A = m.a;
+    // the words of the line in the name, the line is the acronym of the name, or the name has the line's acronym
+    if (fq.org.some(x => o.indexOf(" " + x.f + " ") >= 0 || A.has(x.f) || (x.a && o.indexOf(" " + x.a + " ") >= 0)))
+      return true;
+  }
+  if (fq.fol.length) {
+    let m = folMemo.get(c);
+    if (!m) folMemo.set(c, m = {});
+    const t = m.t || (m.t = new Set(nameWords(c.t)));
+    if (fq.fol.some(ws => ws.every(w => t.has(w)))) return true;
+  }
+  return false;
+}
 // the open calls of one kind that fit the choice of that kind (kindPrefs)
 export function kindSelect(index, prefs, today, k) {
-  if (k !== "funding") return dgSelect(index, prefs, today);
+  const fq = followCompile(prefs);  // organisers and conferences (11.12.2026)
+  if (k !== "funding") return dgSelect(index, prefs, today).filter(c => followOk(c, fq, k));
   const q = dgCompile(prefs, index), q0 = { ...q, disc: new Set() };
   return (index.calls || []).filter((c, i) => dgOpen(c, today) && dgPass(c, (c.d || []).length ? q : q0, i) &&
-                                             fundOk(c, prefs.f));
+                                             fundOk(c, prefs.f) && followOk(c, fq, k));
 }
 
 // ---------- responses ----------
@@ -270,6 +320,8 @@ export function cleanPrefs(p) {
     more: strList(p.more, 3, 10).filter(x => own(MORE, x)),
     kw: strList(p.kw, 20, 60),
     every: everyOf(p),
+    // 11.12.2026: only these organisers (part of the name) or these conferences (by name, any edition)
+    org: strList(p.org, 10, 120), fol: strList(p.fol, 30, 160),
     // 09.12.2026: the kinds to send (none given: the conference calls, as every choice saved before) and the
     // filters of the journal calls (j) and of the schools (s); the conference filters stay at the top level
     kinds: kinds.length ? KIND_KEYS.filter(k => kinds.includes(k)) : ["conferences"],
@@ -286,7 +338,7 @@ export function cleanPrefs(p) {
 // the choice for one kind, in the shape the matching code takes (dgSelect): shared topics and keywords and the
 // filters of that kind
 export function kindPrefs(p, k) {
-  const base = { disc: p.disc, kw: p.kw, every: p.every };
+  const base = { disc: p.disc, kw: p.kw, every: p.every, org: p.org || [], fol: p.fol || [] };
   if (k === "journals") return { ...base, fmt: [], kind: p.j.kind, region: [], more: p.j.more };
   if (k === "schools") return { ...base, fmt: p.s.fmt, kind: [], region: p.s.region, more: p.s.more };
   if (k === "funding") return { ...base, fmt: [], kind: [], region: [], more: [],
@@ -304,6 +356,7 @@ export function cleanJPrefs(p) {
     more: strList(p.more, 2, 10).filter(x => own(JMORE, x)),
     kw: strList(p.kw, 20, 60),
     every: everyOf(p),
+    org: strList(p.org, 10, 120), fol: strList(p.fol, 30, 160),  // 11.12.2026
   };
 }
 function maskEmail(e) {
@@ -372,6 +425,8 @@ function prefsLines(p) {
   if (!only) out.push(["Send", kinds.map(k => KIND_NAME[k]).join(", ")]);
   if (p.disc.length) out.push(["Topics", p.disc.map(x => x.split(" (")[0]).join(", ")]);
   if (p.kw.length) out.push(["Keywords", p.kw.join(", ")]);
+  if ((p.org || []).length) out.push(["Only from", p.org.join(", ")]);  // 11.12.2026
+  if ((p.fol || []).length) out.push(["Only these", p.fol.join("; ")]);
   // the filters of each kind; with the conference calls alone, as before 09.12 (no name of the kind)
   const pre = k => (only ? "" : { conferences: "Conferences: ", journals: "Journals: ", schools: "Schools: ",
                                   funding: "Funding: " }[k]);
@@ -566,7 +621,8 @@ async function loadIndex(env, cfg, deps, kind = "conferences") {
 export function kindFromQuery(sp) { return sp.get("k") === "journals" ? "journals" : "conferences"; }
 export function prefsFromQuery(sp) {
   const g = k => sp.getAll(k);
-  const p = { disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"), kw: g("kw") };
+  const p = { disc: g("disc"), fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"), kw: g("kw"),
+              org: g("org"), fol: g("fol") };
   return kindFromQuery(sp) === "journals" ? cleanJPrefs(p) : cleanPrefs(p);
 }
 // 09.12: a calendar of several kinds: ks (conferences, journals, schools), the shared topics and keywords, the
@@ -575,7 +631,7 @@ export function prefsFromQuery(sp) {
 export function kindsPrefsFromQuery(sp) {
   if (!sp.has("ks")) return null;
   const g = k => sp.getAll(k);
-  return cleanPrefs({ kinds: g("ks").flatMap(x => x.split(",")), disc: g("disc"), kw: g("kw"),
+  return cleanPrefs({ kinds: g("ks").flatMap(x => x.split(",")), disc: g("disc"), kw: g("kw"), org: g("org"), fol: g("fol"),
                       fmt: g("fmt"), kind: g("kind"), region: g("region"), more: g("more"),
                       j: { kind: g("jkind"), more: g("jmore") },
                       s: { fmt: g("sfmt"), region: g("sregion"), more: g("smore") },
@@ -646,7 +702,7 @@ async function calendar(request, env, cfg, deps) {
   } else {
     const index = await loadIndex(env, cfg, deps, kind);
     if (!index) return new Response("Calendar is not available right now", { status: 503 });
-    calls = dgSelect(index, prefsFromQuery(sp), dayOf(now))
+    calls = kindSelect(index, prefsFromQuery(sp), dayOf(now), kind)  // + organisers and conferences (11.12)
       .filter(c => c.dl).sort((a, b) => cmp(a.dl, b.dl));
   }
   const file = kind === "journals" ? "still-open-journal-deadlines.ics" : "still-open-deadlines.ics";
