@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-a9341631f0c2@still-open
-DTSTAMP:20261212T124744Z
+DTSTAMP:20261212T125659Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Revenir au travail? Normes\, injonctions et expériences

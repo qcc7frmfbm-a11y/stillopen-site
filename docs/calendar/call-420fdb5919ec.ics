@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-420fdb5919ec@still-open
-DTSTAMP:20261212T124744Z
+DTSTAMP:20261212T125659Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Deadline: L’enseignement des génocides du XXe siècle à l’èr
