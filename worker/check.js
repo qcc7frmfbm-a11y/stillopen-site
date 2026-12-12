@@ -27,6 +27,7 @@ import { analyseJournal, journalLookups, pickSignals, journalHomeSignal, siteOf 
 import { pdfText, PDF_MAX_BYTES } from "./pdf.js";  // fees and guidelines in PDF files of journal sites (07.12)
 import { analyseSchool, schoolLookups, schoolHomeSignal, pickSchoolSignals } from "./school.js";  // schools (08.12)
 import { analyseFunding, fundingLookups } from "./funding.js";  // funding calls (10.12)
+import { handlePush, runPushCron, pushReady } from "./push.js";  // web app notifications (11.12.2026)
 
 const SITE_ORIGINS = ["https://stillopen.org", "https://www.stillopen.org"];
 const MAX_BYTES = 300 * 1024;   // parsing 300 KB takes about 6 ms of CPU (the Free limit is 10 ms)
@@ -71,12 +72,16 @@ export default {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/check") return handleCheck(request, env);
     if (pathname.startsWith("/api/digest/")) return handleDigest(request, env);
+    if (pathname.startsWith("/api/push/")) return handlePush(request, env);  // web app (11.12.2026)
     // other /api/* and anything without a file, as before (the static site's 404 page)
     return env.ASSETS ? env.ASSETS.fetch(request) : new Response("Not found", { status: 404 });
   },
   // scheduled digests (wrangler.jsonc: triggers.crons); without the database and the Resend key it does nothing
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(runDigestCron(env));
+    // 11.12.2026: the 5-minute slots take turns: digests, then web app notifications (push.js), so one run stays
+    // inside the CPU limit; without the push keys every slot is the digest's, as before
+    const slot = Math.floor(((event && event.scheduledTime) || Date.now()) / 300000) % 2;
+    ctx.waitUntil(slot && pushReady(env) ? runPushCron(env) : runDigestCron(env));
   },
 };
 
