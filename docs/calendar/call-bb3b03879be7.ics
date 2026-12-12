@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Still Open//Conferences Hub//EN
 BEGIN:VEVENT
 UID:deadline-bb3b03879be7@still-open
-DTSTAMP:20261212T061113Z
+DTSTAMP:20261212T061356Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: Vision: A Platform for Linking Circuits\, Behavior & Perc

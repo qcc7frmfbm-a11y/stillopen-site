@@ -2484,3 +2484,21 @@ main.bm-page { max-width: 900px; margin: 0 auto; padding: 4px 0 40px; }
 .bm-group > .bm-open:hover { text-decoration: underline; }
 .bm-page .bm-empty, .bm-page .bm-gone { color: var(--muted); }
 .bm-page .bm-go a { color: var(--accent); text-decoration: none; }
+
+/* 11.12.2026 (Dan): smooth switches. The selected pill of Conferences · Journals · Funding · Schools and of
+   Overview · Archive · Dataset slides from the old choice to the new one on the new page (a copy, .sn-lens, moves
+   with transform; the link's own pill is hidden only while it moves); Yes · Not yet · Closed slides on the page it
+   opens. Phone: the tab bar stays in place while the page changes (as on a computer). Off with Reduce motion. */
+html.sn-pend-k .sect-nav.kinds-nav > a[aria-current]:not(#_):not(#_),
+html.sn-pend-s .sect-nav:not(.kinds-nav) > a[aria-current]:not(#_):not(#_),
+.sect-nav.sn-ride > a[aria-current]:not(#_):not(#_) {
+  background: transparent; box-shadow: none; color: var(--muted);
+}
+.sect-nav.sn-ride > a { position: relative; z-index: 1; }
+.sect-nav > .sn-lens { position: absolute; left: 0; z-index: 0; pointer-events: none; will-change: transform; }
+.sect-nav > .sn-lens.sn-go { transition: transform .45s var(--lg-spring), width .45s var(--lg-spring); }
+html.sn-o0 #g-open::after { transform: none !important; transition: none !important; }
+html.sn-o1 #g-open::after { transform: translateX(calc(100% + 6px)) !important; transition: none !important; }
+html.sn-o2 #g-open::after { transform: translateX(calc(200% + 12px)) !important; transition: none !important; }
+@media (max-width: 480px) { html.vt .glassbar:not(#_) { view-transition-name: so-bar; } }
+@media (prefers-reduced-motion: reduce) { .sect-nav > .sn-lens.sn-go { transition: none; } }

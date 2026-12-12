@@ -11,7 +11,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=7a6d9ab96f">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=874b95e76c">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=0d8c7cc009">
-<link rel="stylesheet" href="style.css?v=12be461c98"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css?v=a190564687"><meta name="theme-color" content="#d3e0f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172536" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Still Open"><meta name="application-name" content="Still Open"><link rel="manifest" href="site.webmanifest">
 <style>main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, auto); margin: 0 0 14px; }
 @media (min-width: 481px) { main .sect-nav.kinds-nav.guide-kinds { width: max-content; } main .sect-nav.kinds-nav.guide-kinds a { padding: 0 20px; } }
 @media (max-width: 480px) { main .sect-nav.kinds-nav.guide-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }</style><style>main .sect-nav.kinds-nav.guide-kinds.guide-kinds3 { grid-template-columns: repeat(3, auto); }
@@ -31,7 +31,18 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Still Open: new open calls" href="https://stillopen.org/feed.xml">
 </head>
-<body data-page="guide">
+<body data-page="guide"><script>/*so-smooth-early*/(function () {
+  try {
+    var p = JSON.parse(sessionStorage.getItem("so-sn") || "null");
+    if (!p || !/^[kso]$/.test(p.g) || !(p.i >= 0 && p.i < 6) || Date.now() - p.t > 5000 || p.u === location.pathname + location.search) return;
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var c = document.documentElement.classList, k = p.g === "o" ? "sn-o" + p.i : "sn-pend-" + p.g;
+    c.add(k);
+    window.soSnPrev = p;
+    setTimeout(function () { if (window.soSnPrev === p) { window.soSnPrev = null; c.remove(k); } }, 2500);
+  } catch (e) {}
+})();
+</script>
 <header>
   <a class="theme-toggle glass search-btn" href="./#q" aria-label="Search" title="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></a>
   <a class="theme-toggle glass add-call" href="suggest" aria-label="Suggest a call or a source" title="Suggest a call or a source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
@@ -1411,7 +1422,7 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
       <p class="foot-name"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="11" fill="#0066cc"/><path d="M24 10 A14 14 0 1 1 11.88 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/></svg><span>Still Open</span></p>
       <p>Open academic calls across disciplines, collected daily from scholarly associations and academic
         listings and screened for predatory publishers and organizers.</p>
-      <p id="generated">Still Open · v0.72.8 · data updated 11 December 2026, 04:55 UTC</p>
+      <p id="generated">Still Open · v0.72.9 · data updated 11 December 2026, 04:55 UTC</p>
     </div>
     <nav class="foot-col" aria-labelledby="foot-find"><h2 id="foot-find">Find calls</h2><ul>
       <li><a href="journals">Open calls</a></li>
@@ -1451,6 +1462,79 @@ try { var u = navigator.userAgent, v = /Version[/]([0-9]+)/.exec(u); if (/iP(hon
     Call titles and announcement texts belong to their organizers.</p>
 </footer>
 <script src="cards.js?v=192755ad22"></script>
+<script>/*so-smooth 11.12.2026: the selected pill of a switch slides to the new choice across pages*/
+(function () {
+  var html = document.documentElement, prev = window.soSnPrev || null;
+  window.soSnPrev = null;
+  try { sessionStorage.removeItem("so-sn"); } catch (e) {}
+  function save(g, i) {
+    try { sessionStorage.setItem("so-sn", JSON.stringify({ g: g, i: i, t: Date.now(), u: location.pathname + location.search })); } catch (e) {}
+  }
+  function navOf(g) {
+    return g === "k" ? document.querySelector("nav.sect-nav.kinds-nav") : document.querySelector("nav.sect-nav:not(.kinds-nav)");
+  }
+  function links(nav) { return [].slice.call(nav.querySelectorAll(":scope > a")); }
+  // 1. remember which pill was selected when a switch link is followed
+  ["k", "s"].forEach(function (g) {
+    var nav = navOf(g);
+    if (!nav) return;
+    nav.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a");
+      if (!a || a.getAttribute("aria-current") || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
+      var all = links(nav), cur = nav.querySelector(":scope > a[aria-current]");
+      if (cur) save(g, all.indexOf(cur));
+    });
+  });
+  // Yes / Not yet / Closed: window capture runs before the page's own change handlers, which may stop the event
+  var opens = [].slice.call(document.querySelectorAll('#g-open input[name="open"]'));
+  if (opens.length) {
+    var was = opens.findIndex(function (x) { return x.checked; });
+    window.addEventListener("change", function (e) {
+      var i = opens.indexOf(e.target);
+      if (i < 0) return;
+      if (was >= 0 && was !== i) save("o", was);
+      was = i;
+    }, true);
+  }
+  if (!prev) return;
+  // 2. on the new page: slide from the old place to the selected one
+  if (prev.g === "o") {
+    requestAnimationFrame(function () { requestAnimationFrame(function () { html.classList.remove("sn-o" + prev.i); }); });
+    return;
+  }
+  var pend = "sn-pend-" + prev.g, nav = navOf(prev.g);
+  function done() { html.classList.remove(pend); }
+  if (!nav) return done();
+  var all = links(nav), cur = nav.querySelector(":scope > a[aria-current]"), from = all[prev.i];
+  if (!cur || !from || from === cur || !nav.offsetWidth) return done();
+  html.classList.remove(pend);            // read the pill's real look, then hide it under the moving copy
+  var cs = getComputedStyle(cur);
+  var look = { bg: cs.backgroundColor, sh: cs.boxShadow, r: cs.borderTopLeftRadius };
+  nav.classList.add("sn-ride");
+  var setPos = getComputedStyle(nav).position === "static";
+  if (setPos) nav.style.position = "relative";
+  var lens = document.createElement("span");
+  lens.className = "sn-lens"; lens.setAttribute("aria-hidden", "true");
+  lens.style.cssText = "top:" + cur.offsetTop + "px;height:" + cur.offsetHeight + "px;border-radius:" + look.r +
+    ";background:" + look.bg + ";box-shadow:" + look.sh + ";width:" + from.offsetWidth + "px;transform:translateX(" + from.offsetLeft + "px)";
+  nav.insertBefore(lens, nav.firstChild);
+  var ended = false;
+  function end() {
+    if (ended) return; ended = true;
+    nav.classList.remove("sn-ride");
+    if (lens.parentNode) lens.parentNode.removeChild(lens);
+    if (setPos) nav.style.position = "";
+  }
+  void lens.offsetWidth;
+  requestAnimationFrame(function () { requestAnimationFrame(function () {
+    lens.classList.add("sn-go");
+    lens.style.width = cur.offsetWidth + "px";
+    lens.style.transform = "translateX(" + cur.offsetLeft + "px)";
+    lens.addEventListener("transitionend", function (e) { if (e.propertyName === "transform") end(); });
+    setTimeout(end, 900);                 // in case transitionend never comes (tab hidden)
+  }); });
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ecd1a419a854d6a905e5cb75b2aa71f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
